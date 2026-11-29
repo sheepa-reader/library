@@ -1,20 +1,22 @@
 *Phần IV*
 
+
+
 # CHƯƠNG BA MƯƠI TƯ
 
 Khu nhà trọ do Đức Giáo Hoàng bố trí cho Chrétien, Bá tước d’Évreux cùng tiểu đồng của hắn nằm lọt thỏm ngay dưới cái bóng sừng sững của cung điện, sát cạnh nhà thờ Thánh Phêrô. Dãy nhà xập xệ, xiêu vẹo của những người lao động từng mọc lên ở chốn này đã bị triệt hạ từ bốn năm trước, gỗ tận dụng được chở thẳng về cung điện để rồi vui vẻ rực cháy trong những gian bếp và dưới các phòng tắm của họ hệt như thể cung điện đã nuốt chửng lấy cả khu dân cư ấy. Đức Giáo Hoàng Clement vẫn tiếp tục duy trì chính sách của vị tiền nhiệm, biến một Avignon bằng gỗ thành một Avignon bằng đá, và Ngôi nhà Elysium chính là một minh chứng xuất sắc cho sự xa hoa mới mẻ đó.
 
-Thomas và Delphine tự giam mình trong căn phòng, cáo từ bữa tiệc trưa do một vị công tước người Anh khoản đãi dưới khoảng sân trong. Tiếng cười nói hân hoan vẳng lên đến tai họ suốt gần một giờ đồng hồ, và khi những kẻ dự tiệc dốc hết vò rượu này đến vò rượu khác của Đức Giáo Hoàng vào cổ họng, các lãnh chúa nhà Valois cùng người Anh, những kẻ từng chĩa vũ khí vào mặt nhau ở hai chiến tuyến, nay lại càng thêm hùa vào trêu chọc hướng về phía ô cửa sổ của người mà họ đinh ninh là Chrétien, Bá tước d’Évreux cùng tiểu đồng người Navarre. Đây chính xác là điều Thomas vẫn luôn sợ hãi; dù mang khuôn mặt và thể xác của kẻ đã khuất, anh lại chẳng hề có lấy một ký ức nào của hắn, và thế giới của những kẻ đứng ở đỉnh cao quyền lực, dù trải dài khắp châu Âu, vẫn nhỏ bé và hẹp hòi chẳng khác nào một ngôi làng.
+Thomas và Delphine tự giam mình trong căn phòng, cáo từ bữa tiệc trưa do một vị công tước người Gã khoản đãi dưới khoảng sân trong. Tiếng cười nói hân hoan vẳng lên đến tai họ suốt gần một giờ đồng hồ, và khi những kẻ dự tiệc dốc hết vò rượu này đến vò rượu khác của Đức Giáo Hoàng vào cổ họng, các lãnh chúa nhà Valois cùng người Gã, những kẻ từng chĩa vũ khí vào mặt nhau ở hai chiến tuyến, nay lại càng thêm hùa vào trêu chọc hướng về phía ô cửa sổ của người mà họ đinh ninh là Chrétien, Bá tước d’Évreux cùng tiểu đồng người Navarre. Đây chính xác là điều Thomas vẫn luôn sợ hãi; dù mang khuôn mặt và thể xác của kẻ đã khuất, gã lại chẳng hề có lấy một ký ức nào của hắn, và thế giới của những kẻ đứng ở đỉnh cao quyền lực, dù trải dài khắp châu Âu, vẫn nhỏ bé và hẹp hòi chẳng khác nào một ngôi làng.
 
 Thomas đang đứng bên bờ vực nguy hiểm, suýt thì bại lộ thân phận kẻ mạo danh.
 
-“Lãnh chúa xứ Navarre của chúng ta ngã bệnh rồi sao?” William Montacute trẻ tuổi, Bá tước xứ Salisbury, lớn tiếng gào lên bằng thứ tiếng Pháp thô kệch, ngắn ngủn của giới quý tộc Anh. “Ta cứ tưởng hắn sẽ muốn vật nhau với ta một trận chứ.”
+“Lãnh chúa xứ Navarre của chúng ta ngã bệnh rồi sao?” William Montacute trẻ tuổi, Bá tước xứ Salisbury, lớn tiếng gào lên bằng thứ tiếng Pháp thô kệch, ngắn ngủn của giới quý tộc Gã. “Ta cứ tưởng hắn sẽ muốn vật nhau với ta một trận chứ.”
 
 Delphine dùng đầu chiếc lược vạch những đường nét trên viền chiếc váy của người phụ nữ in trên tấm thảm treo tường gần cửa sổ. Đó chỉ là chiếc lược đơn giản của người mẹ quá cố mang theo từ vùng Normandy, chiếc lược ngà voi từ khu rừng săn hươu đã bị cô bé ném thẳng xuống con đường bùn lầy ngay khoảnh khắc Thomas trao nó cho cô bé.
 
 “Không đâu, thưa bá tước Salisbury, ngài ấy sẽ không vật lộn với ngài đâu. Ngài ấy vốn chỉ quen vật lộn với đứa em trai bé bỏng của mình cho đến khi Charles mọc ria mép. Giờ thì ngài ấy chỉ đi vật vợ của những người đàn ông khác thôi.”
 
-“Thế thì quá quắt thật đấy, thưa ngài,” một vị quý tộc người Pháp khác cười lớn, dù rất khó để nghe rõ tiếng ông ta giữa những tiếng cười hô hố như ngựa hí của ngài William, một kẻ thể hiện rõ sự thán phục thái quá của người ngoại quốc đối với trò chơi chữ tiếng Pháp, cũng như sự hả hê đậm chất Anh quốc trước thói ngoại tình của người Pháp.
+“Thế thì quá quắt thật đấy, thưa ngài,” một vị quý tộc người Pháp khác cười lớn, dù rất khó để nghe rõ tiếng ông ta giữa những tiếng cười hô hố như ngựa hí của ngài William, một kẻ thể hiện rõ sự thán phục thái quá của người ngoại quốc đối với trò chơi chữ tiếng Pháp, cũng như sự hả hê đậm chất Gã quốc trước thói ngoại tình của người Pháp.
 
 “Ta chỉ đùa thôi mà. Nếu người bạn Chrétien tốt bụng của chúng ta chịu thò đầu ra cửa sổ, hắn sẽ thấy ta đang cười tươi thế nào.”
 
@@ -34,11 +36,11 @@ Chẳng quan trọng nữa.
 
 Ta đến đây là để chết cơ mà.
 
-“Xin ngài dẫu sao cũng ló mặt ra đây một cái, hỡi lãnh chúa xứ Navarre, để chúng tôi biết rằng ngài chưa chết!” vị công tước người Anh gọi với lên.
+“Xin ngài dẫu sao cũng ló mặt ra đây một cái, hỡi lãnh chúa xứ Navarre, để chúng tôi biết rằng ngài chưa chết!” vị công tước người Gã gọi với lên.
 
 “Ngài tốt nhất nên làm thế đi,” Delphine nói, lúc này đang vẽ viền cho một chú chó nhỏ.
 
-Thomas vuốt lại mái tóc được cắt tỉa sát da đầu vốn chẳng lấy gì làm quen thuộc, quẹt tay lên chiếc cằm nhẵn nhụi không râu ria trước khi thò đầu ra cửa sổ trong tiếng vỗ tay rào rào của đám đông bên dưới. Anh giơ tay chào những kẻ đang chè chén.
+Thomas vuốt lại mái tóc được cắt tỉa sát da đầu vốn chẳng lấy gì làm quen thuộc, quẹt tay lên chiếc cằm nhẵn nhụi không râu ria trước khi thò đầu ra cửa sổ trong tiếng vỗ tay rào rào của đám đông bên dưới. Gã giơ tay chào những kẻ đang chè chén.
 
 “Xuống đây đi,” một kẻ gọi lớn.
 
@@ -46,21 +48,21 @@ Thomas vuốt lại mái tóc được cắt tỉa sát da đầu vốn chẳng 
 
 Cả bàn tiệc bên dưới bật cười phá lên.
 
-“Don Eduardo de Burgos đâu rồi?” một kẻ khác gào lên. “Hắn sẽ dùng rượu jerez để tống sạch thứ đó ra khỏi người ngài cho xem!”
+“Don Eduardo de Burgos đâu rồi?” một kẻ khác gào lên. “Hắn sẽ dùng rượu *jerez* để tống sạch thứ đó ra khỏi người ngài cho xem!”
 
 Thomas nuốt khan khi nghe câu nói đó.
 
-“Nhưng,” anh tiếp lời, xua tay gạt đi câu bình luận vừa rồi, “với sự điều độ và những lời cầu nguyện, ta sẽ khỏe lại vào tối nay thôi. Miễn là ngài bá tước đây không ném ta xuống đất quá thô bạo.”
+“Nhưng,” gã tiếp lời, xua tay gạt đi câu bình luận vừa rồi, “với sự điều độ và những lời cầu nguyện, ta sẽ khỏe lại vào tối nay thôi. Miễn là ngài bá tước đây không ném ta xuống đất quá thô bạo.”
 
 Họ lại cười rộ lên.
 
 “Thế thì, cứ quay về giường bệnh của ngươi đi,” tên quý tộc nhà Valois nói, “và tối nay không được cáo lỗi nữa đấy. Dù sao thì ngươi cũng nên sai tiểu đồng xuống lấy một bát súp này đi. Nó sẽ giúp thằng bé trở thành một người đàn ông thực thụ đấy. Có hàu, gừng và tiêu hạt.”
 
-Thomas làm bộ như sắp nôn mửa, khiến cả bàn tiệc vang lên một tiếng “Hoooo” đầy phấn khích, rồi anh rụt đầu lại và đóng sập chớp cửa. Một vật gì đó nghe như quả mận vừa nện thẳng vào khung cửa.
+Thomas làm bộ như sắp nôn mửa, khiến cả bàn tiệc vang lên một tiếng “Hoooo” đầy phấn khích, rồi gã rụt đầu lại và đóng sập chớp cửa. Một vật gì đó nghe như quả mận vừa nện thẳng vào khung cửa.
 
 Delphine nhướng một bên mày, tỏ ý thán phục.
 
-“Giờ thì đi lấy cho ta một bát súp đó đi,” anh bảo.
+“Giờ thì đi lấy cho ta một bát súp đó đi,” gã bảo.
 
 Bọn lính kéo đến một tiếng đồng hồ sau đó.
 
@@ -92,19 +94,19 @@ Delphine xác thực nỗi sợ của mình bằng cách ghé mắt nhìn qua m�
 
 Delphine ôm chặt lấy chiếc hộp đựng Mũi giáo Thánh.
 
-“Ta đang bệnh,” Thomas nói. “Cổ ta sưng tấy và đau rát.” Anh hắt hơi một cái thật to để làm bằng chứng.
+“Ta đang bệnh,” Thomas nói. “Cổ ta sưng tấy và đau rát.” Gã hắt hơi một cái thật to để làm bằng chứng.
 
 “Thật kỳ lạ là đám người mà bọn ta ghé thăm đều sắp mắc dịch hạch cả. Mở cửa ra nếu không tao phá nát nó đấy. Và mày sẽ không thích thú gì chuyến đi đến giáo cung đâu nếu tao phải làm thế.”
 
-Thomas cầm lấy thanh kiếm còn Delphine trừng mắt lắc đầu nhìn anh.
+Thomas cầm lấy thanh kiếm còn Delphine trừng mắt lắc đầu nhìn gã.
 
-Vậy phải làm sao? anh thì thầm.
+*Vậy phải làm sao?* gã thì thầm.
 
-Con không biết, nhưng tuyệt đối không phải cách đó!
+*Con không biết, nhưng tuyệt đối không phải cách đó!*
 
 Gã đàn ông bên ngoài lao người tông vào cánh cửa; đó là một cánh cửa mới và được đóng rất chắc chắn.
 
-“Nếu mày buộc tao phải dùng rìu chặt nát cái thứ khốn kiếp này, mày sẽ không thể tự bước chân ra khỏi đây đâu. Mở cửa ra!”
+“Nếu mày buộc tao phải dùng rìu chặt nát cái thứ khốn kiếp này, mày sẽ không thể tự bước chân ra khỏi đây đâu. *Mở cửa ra!*”
 
 Đôi mắt Delphine trở nên nặng trĩu.
 
@@ -112,47 +114,49 @@ Sau tiếng gã đàn ông gầm gào, Delphine nhận thấy có thứ ánh sá
 
 Khoảng sân bên dưới đã biến mất.
 
-Khung cửa sổ giờ đây mở ra hướng bờ sông, nằm ngoài bức tường thành, và có cảm giác như cửa sổ đã được hạ thấp xuống; khoảng cách từ bệ cửa nhảy xuống vô cùng dễ dàng, chưa đầy năm thước.
+Khung cửa sổ giờ đây mở ra hướng bờ sông, nằm ngoài bức tường thành, và có cảm giác như cửa sổ đã được hạ thấp xuống; khoảng cách từ bệ cửa nhảy xuống vô cùng dễ dàng, chưa đầy năm bộ (khoảng mét rưỡi).
 
 Một nhát rìu nện vào cửa.
 
 Gã đàn ông ngoài hành lang đang chửi rủa tục tĩu.
 
-Thomas sẽ chiến đấu để bảo vệ cô bé, nhưng có lẽ anh sẽ không làm thế nếu cô bé bỏ đi.
+Thomas sẽ chiến đấu để bảo vệ cô bé, nhưng có lẽ gã sẽ không làm thế nếu cô bé bỏ đi.
 
-Anh phải để bọn chúng bắt giữ.
+Gã phải để bọn chúng bắt giữ.
 
 “Hãy để bọn chúng bắt ngài đi,” cô bé nghe thấy chính mình cất lời.
 
-Hãy để bọn chúng bắt con đi, Peter.
+*Hãy để bọn chúng bắt Ta đi, Phêrô.*
 
-Đi nào, Delphine.
+*Đi nào, Delphine.*
 
-Tai hắn đứt rồi kìa! Tai hắn đấy!
+*Tai hắn đứt rồi kìa! Tai hắn đấy!*
 
 Cô bé nhắm nghiền mắt lại.
 
-Còn Thomas thì sao!
+*Còn Thomas thì sao!*
 
 Cô bé ngửi thấy mùi hương hoa.
 
-Lại một mùi hương nữa.
+*Lại một vị nữa.*
 
-Nồng nàn hơn của con bé.
+*Mạnh mẽ hơn thiên thần của ta.*
 
-Nó sẽ bảo vệ con bé.
+*Ngài sẽ bảo vệ cô bé.*
 
-CÒN THOMAS THÌ SAO?
+*CÒN THOMAS THÌ SAO?*
 
-Đi thôi, Vầng trăng nhỏ của ta.
+*Đi thôi, Vầng trăng nhỏ của ta.*
 
 Cô bé lộn người lao ra khỏi khung cửa sổ.
+
+---
 
 Thomas vẫn cầm thanh kiếm trong tay, dù nó hãy còn nằm trong vỏ.
 
 Thứ gì đó trông như một đôi cánh thoáng hiện gần cửa sổ, một đôi cánh vô cùng lớn, và Delphine mở toang tấm cửa chớp.
 
-Căn phòng vốn dĩ tối tăm, ánh ban ngày chói lọi khiến anh lóa cả mắt.
+Căn phòng vốn dĩ tối tăm, ánh ban ngày chói lọi khiến gã lóa cả mắt.
 
 Một nhát rìu giáng xuống cánh cửa.
 
@@ -164,30 +168,30 @@ Thomas rút gươm.
 
 Đôi gò má cô bé đẫm nước mắt.
 
-Cô bé quay mặt đi khỏi anh rồi lộn người lao qua cửa sổ, nhưng anh chưa từng nghe thấy tiếng cô bé chạm đất.
+Cô bé quay mặt đi khỏi gã rồi lộn người lao qua cửa sổ, nhưng gã chưa từng nghe thấy tiếng cô bé chạm đất.
 
-Anh cứ ngỡ mình nghe thấy tiếng vỗ cánh.
+Gã cứ ngỡ mình nghe thấy tiếng vỗ cánh.
 
-Thomas lao thẳng vào gã vừa phá cửa xông vào, định bụng húc ngã hắn, với hy vọng sẽ tóm được một tên nhỏ con hơn ở phía sau. Anh lao vào tên lính to lớn, nhưng lực va chạm vẫn chưa đủ mạnh.
+Thomas lao thẳng vào gã vừa phá cửa xông vào, định bụng húc ngã hắn, với hy vọng sẽ tóm được một tên nhỏ con hơn ở phía sau. Gã lao vào tên lính to lớn, nhưng lực va chạm vẫn chưa đủ mạnh.
 
-Ta cứ tưởng đã tóm được hắn
+*Ta cứ tưởng đã tóm được hắn*
 
-Ta đang ở trong thể xác vị bá tước nên sức lực chẳng được như xưa
+*Ta đang ở trong thể xác vị bá tước nên sức lực chẳng được như xưa*
 
 Gã đàn ông lảo đảo ngã ngửa vào tường nhưng nhanh chóng lấy lại thăng bằng, vung phần chuôi rìu nện thẳng vào mặt d’Évreux, làm gãy rụng cả răng.
 
-Xác của hắn nhưng ta cảm nhận được tất cả, LẠY CHÚA
+*Xác của hắn nhưng ta cảm nhận được tất cả, LẠY CHÚA*
 
 Thomas ngã gục.
 
-Anh quơ tay tìm kiếm thanh kiếm của mình, nhưng chẳng thấy đâu.
+Gã quơ tay tìm kiếm thanh kiếm của mình, nhưng chẳng thấy đâu.
 
-LẠY CHÚA
+*LẠY CHÚA*
 
 Bọn chúng lại giáng đòn lên người anh.
 
 Thomas không bị lôi đến cung điện giáo hoàng bằng hạ bộ của mình.
 
-Anh được chở đi bằng một chiếc xe kéo.
+Gã được chở đi bằng một chiếc xe kéo.
 
-Sau khi bọn chúng đã bẻ gãy đôi chân anh.
+Sau khi bọn chúng đã bẻ gãy đôi chân gã.

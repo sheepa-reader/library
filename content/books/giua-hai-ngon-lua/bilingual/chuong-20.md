@@ -1,5 +1,7 @@
 *Phần II*
 
+
+
 # CHƯƠNG MƯỜI TÁM
 
 <p class="para-en">The first sign of the group they were following was their tracks. They had pocked the damp ground of the road with their footprints, as any large group walking would have; but every hundred yards or so they left an imprint where it seemed as though they had all fallen and pressed their bodies into the mud. Also, Thomas had noticed the white stumps of freshly snapped branches on trees near the road, with tracks leading up to those trees. When they got to the town of Ponchelvert, a strange sight greeted them.</p>
@@ -12,7 +14,7 @@
 
 <p class="para-en">He was still very much alive, however.</p>
 
-<p class="para-vi-sub">Tuy nhiên, anh ta vẫn còn rất sống.</p>
+<p class="para-vi-sub">Tuy nhiên, anh ta vẫn còn sống sờ sờ.</p>
 
 <p class="para-en">As the cart drew closer, they saw that he had been tied in place rather than nailed there, and his feet rested on a little platform, although he was wearing a crown of very real thorns. A ladder lay in the grass near him, as well as a bucket of water with a sponge on a long stick.</p>
 
@@ -264,7 +266,7 @@
 
 <p class="para-en">Emma LaTour looked out from the darkness of her house, stunned by the beauty of the day; except for visits to the well, she had not left her home since her Richard had been racked with pains by the fence and died there. At the end, he had been grabbing his knees, and now his joints had locked him in a parody of childbirth, bloated like a dead dog or sheep. How was she to believe man was anything special when he looked so much like any other animal in death? He was just a rained-on, ruined carcass, as if he had never kissed her, as if he had never danced. The beautiful blue sky seemed to mock him, as did the bulk of the St. Etienne cathedral and the spire of the abbey, both of these stabbing upward from the high ground across the river in Auxerre. Nothing but false promises lay across the river, or up in the sky.</p>
 
-<p class="para-vi-sub">Emma LaTour nhìn ra từ bóng tối trong ngôi nhà của mình, bàng hoàng trước vẻ đẹp của ngày hôm nay; ngoại trừ những lần ra giếng múc nước, bà đã không rời khỏi nhà kể từ khi Richard của bà bị những cơn đau hành hạ bên hàng rào rồi ngã xuống ở đó. Vào những giờ phút cuối cùng, ông đã ôm chặt lấy đôi đầu gối, và giờ đây các khớp xương đã đông cứng ông lại trong một tư thế kỳ quái giống như lúc sinh nở, sưng phồng lên như một con chó hay con chó con đã chết. Làm sao bà có thể tin con người là một sinh thể đặc biệt nào đó khi trông họ chẳng khác gì bất kỳ loài động vật nào khác khi chết đi? Ông chỉ là một cái xác tàn tạ đẫm nước mưa, cứ như thể ông chưa từng hôn bà, cứ như thể ông chưa từng khiêu vũ. Bầu trời xanh thẳm đẹp đẽ dường như đang chế giễu ông, cũng giống như khối kiến trúc sừng sững của nhà thờ lớn St. Etienne và ngọn tháp của tu viện, cả hai cùng chọc thẳng lên bầu trời từ vùng đất cao bên kia sông ở Auxerre. Chẳng có gì ngoài những lời hứa hão huyền nằm ở bên kia sông, hoặc tận trên bầu trời cao.</p>
+<p class="para-vi-sub">Emma LaTour nhìn ra từ bóng tối trong ngôi nhà của mình, bàng hoàng trước vẻ đẹp của ngày hôm nay; ngoại trừ những lần ra giếng múc nước, bà đã không rời khỏi nhà kể từ khi Richard của bà bị những cơn đau hành hạ bên hàng rào rồi ngã xuống ở đó. Vào những giờ phút cuối cùng, ông đã ôm chặt lấy đôi đầu gối, và giờ đây các khớp xương đã đông cứng ông lại trong một tư thế kỳ quái giống như lúc sinh nở, sưng phồng lên như một con chó hay con cừu đã chết. Làm sao bà có thể tin con người là một sinh thể đặc biệt nào đó khi trông họ chẳng khác gì bất kỳ loài động vật nào khác khi chết đi? Ông chỉ là một cái xác tàn tạ đẫm nước mưa, cứ như thể ông chưa từng hôn bà, cứ như thể ông chưa từng khiêu vũ. Bầu trời xanh thẳm đẹp đẽ dường như đang chế giễu ông, cũng giống như khối kiến trúc sừng sững của nhà thờ lớn St. Etienne và ngọn tháp của tu viện, cả hai cùng chọc thẳng lên bầu trời từ vùng đất cao bên kia sông ở Auxerre. Chẳng có gì ngoài những lời hứa hão huyền nằm ở bên kia sông, hoặc tận trên bầu trời cao.</p>
 
 <p class="para-en">Her carrots were nearly gone, and she was sick to death of them; they hurt her few teeth and she checked the skin of her arms constantly because she had the idea the carrots were turning her yellow. She needed to cross the bridge into town, though the thought made her shiver with fear. If only her sons would come; but they had their own children to think of, and she had not seen any of them in a week or more. Her little cottage had been forgotten.</p>
 
@@ -292,11 +294,11 @@
 
 <p class="para-en">For they are afraid, but now der holy men are come</p>
 
-<p class="para-vi-sub">Auxerre muôn nẻo cùng nhau ngước nhìn. Dẫu lòng khiếp sợ, lặng thinh,</p>
+<p class="para-vi-sub">Auxerre muôn nẻo cùng nhau ngước nhìn.</p>
 
 <p class="para-en">So holy from Gott in Heaven, to make miracles on der square,</p>
 
-<p class="para-vi-sub">Người thiêng nay đã hiện hình nơi đây.</p>
+<p class="para-vi-sub">Dẫu lòng khiếp sợ, lặng thinh, Người thiêng nay đã hiện hình nơi đây.</p>
 
 <p class="para-en">Come and see!</p>
 
@@ -320,11 +322,11 @@
 
 <p class="para-en">Come and see! Come and see!</p>
 
-<p class="para-vi-sub">Giám mục cũng đã nằm im bên đường. Đến xem! Hãy đến mà tường!</p>
+<p class="para-vi-sub">Giám mục cũng đã nằm im bên đường.</p>
 
 <p class="para-en">People of Auxerre, come and see!</p>
 
-<p class="para-vi-sub">Hỡi dân Auxerre, mau đường đến xem!</p>
+<p class="para-vi-sub">Đến xem! Hãy đến mà tường! Hỡi dân Auxerre, mau đường đến xem!</p>
 
 <p class="para-en">He leapt off the fence and over the birthing corpse of her husband and ran through the field, which was spotted purple with new growths of thistles; Emma had a mother’s instinct to yell at him not to stick his feet on their evil little crowns of spines, but he ran through them as if on purpose, then dove and actually rolled through the thickest patch of them, laughing and shouting, “Iesu! Iesu! Iesu!”</p>
 
@@ -336,15 +338,15 @@
 
 <p class="para-en">The threescore farmers, carpenters, drapers, vintners, wives, and daughters who stood in cool sunlight near the St. Etienne cathedral had all been summoned by the beautiful boy. He gathered them with his songs and gambols, but especially with his promises of miracles against the plague. Hucksters of every stripe had tried to profit from the disease, especially in the early days, before they, too, sickened or grew afraid; so many relic sellers and apothecaries had come that soon any stranger with a case and a gleam in his eye was in danger of being beaten and flung into the Yonne, along with his sweetly herbed potions, deer bones, magic feathers, Galen cakes, or sap from the Cedars of Lebanon.</p>
 
-<p class="para-vi-sub">Sáu mươi người gồm nông dân, thợ mộc, thợ dệt vải, chủ tiệm rượu, những người vợ và các cô con gái đang đứng dưới ánh nắng dịu nhẹ gần nhà thờ lớn St. Etienne đều được triệu tập bởi đứa trẻ tuấn tú ấy. Nó tập hợp họ bằng những bài ca và vũ điệu, nhưng đặc biệt nhất là bằng những lời hứa về phép lạ chống lại bệnh dịch hạch. Những kẻ bịp bợm đủ mọi thành phần từng cố gắng kiếm chác từ căn bệnh này, nhất là trong những ngày đầu tiên, trước khi chính chúng cũng ngã bệnh hoặc trở nên khiếp sợ; rất nhiều kẻ buôn bán thánh tích và thầy thuốc đã kéo đến đến mức chẳng mấy chốc, bất kỳ kẻ lạ mặt nào mang theo một chiếc hòm thuốc và ánh mắt gian xảo đều có nguy cơ bị đánh đập nhừ tử rồi ném xuống sông Yonne, cùng với những thứ nước thuốc thơm ngọt, xương nai, lông vũ thần kỳ, bánh Galen, hay nhựa cây từ rừng tuyết tùng Lebanon của chúng.</p>
+<p class="para-vi-sub">Sáu mươi người gồm nông dân, thợ mộc, thợ dệt vải, chủ tiệm rượu, những người vợ và các cô con gái đang đứng dưới ánh nắng dịu nhẹ gần nhà thờ lớn St. Etienne đều được triệu tập bởi đứa trẻ tuấn tú ấy. Nó tập hợp họ bằng những bài ca và vũ điệu, nhưng đặc biệt nhất là bằng những lời hứa về phép lạ chống lại bệnh dịch hạch. Những kẻ bịp bợm đủ mọi thành phần từng cố gắng kiếm chác từ căn bệnh này, nhất là trong những ngày đầu tiên, trước khi chính chúng cũng ngã bệnh hoặc trở nên khiếp sợ; rất nhiều kẻ buôn bán thánh tích và thầy thuốc đã kéo đến đông đến mức chẳng mấy chốc, bất kỳ kẻ lạ mặt nào mang theo một chiếc hòm thuốc và ánh mắt gian xảo đều có nguy cơ bị đánh đập nhừ tử rồi ném xuống sông Yonne, cùng với những thứ nước thuốc thơm ngọt, xương nai, lông vũ thần kỳ, bánh Galen, hay nhựa cây từ rừng tuyết tùng Lebanon của chúng.</p>
 
 <p class="para-en">When the disease bore down and the die-off began, the town was left alone, although her gates stood open. The bishop had said, when asked for his counsel on whether to impose a quarantine, “the fox already makes his bed among the hens,” which was very close in spirit to the seigneur’s observation that “closing those gates would be leading hens to piss.” Auxerre, thus, dutifully flew the black banner announcing the presence of the Great Death but remained open to whoever cared to brave it, be they pilgrims, refugees, or men with pretty lies to tell.</p>
 
-<p class="para-vi-sub">Khi dịch bệnh hoành hành dữ dội và những cái chết bắt đầu chồng chất, thị trấn bị bỏ mặc tự sinh tự diệt, mặc dù các cổng thành vẫn mở toang. Vị giám mục từng nói, khi được hỏi ý kiến về việc có nên áp đặt lệnh giới nghiêm hay không, rằng bất cứ ai đã chịu lễ xưng tội và rước lễ đều không việc gì phải sợ cơn dịch bệnh.</p>
+<p class="para-vi-sub">Khi dịch bệnh hoành hành dữ dội và những cái chết bắt đầu chồng chất, thị trấn bị bỏ mặc tự sinh tự diệt, mặc dù các cổng thành vẫn mở toang. Vị giám mục từng nói, khi được hỏi ý kiến về việc có nên áp đặt lệnh cách ly hay không, rằng “con cáo đã làm ổ giữa đàn gà mái rồi,” lời ấy gần như trùng khớp với nhận xét của vị lãnh chúa rằng “đóng cổng thành thì khác nào dắt gà mái đi đái.” Thế nên Auxerre vẫn treo cờ đen báo hiệu sự hiện diện của Đại Diệt Vong nhưng vẫn mở cửa đón bất cứ ai dám liều mình bước vào, dù đó là người hành hương, dân tị nạn, hay những kẻ biết kể những lời dối trá ngọt ngào.</p>
 
 <p class="para-en">But now the boy had come, and he was different.</p>
 
-<p class="para-vi-sub">“Hỡi các con của Chúa, hãy cất lời der ALLELUIA!”</p>
+<p class="para-vi-sub">Nhưng lần này cậu bé kia đã đến, và cậu ta khác biệt. Cậu ta trông rất đáng tin cậy trong vai trò người báo tin cho một vị tiên tri, với đôi mắt xanh thẳm như biển phương bắc và nụ cười lúm đồng tiền. Ngay cả giọng Đức của cậu, thứ vốn thường gây bất lợi trong thời buổi bài ngoại này, lại mang đến vẻ huyền bí phương xa; suy cho cùng, nếu một phương thuốc thánh nào đó đến với Auxerre, hẳn nó không thể đến từ vùng Burgundy. Sao lại không thể là từ những cánh rừng thông phương bắc chứ? Nhưng cậu bé này chẳng bán phương thuốc nào cả. Cậu ta thậm chí chẳng bao giờ nhắc đến tiền nong. “Khoan đã!” cậu ta nói, thu hút đám đông bằng một ngón tay giơ cao và cái nghiêng đầu đầy kịch tính. “Tôi tin là tôi nghe thấy họ rồi. Nhưng biết đâu các người cũng sẽ nghe thấy họ, nếu các người đồng thanh hô Alleluia.” Chẳng ai lên tiếng. “Hỡi các con của Chúa, hãy đồng thanh hô ALLELUIA!”</p>
 
 <p class="para-en">He was quite credible as the herald to a prophet, with his eyes of northern ocean blue and his dimpled smile. Even his German accent, normally a hindrance in these xenophobic times, lent him an air of exoticism; after all, if some holy cure were to come to Auxerre, it would not come from Burgundy. Why not the piney forests of the north?</p>
 
@@ -360,7 +362,7 @@
 
 <p class="para-en">“Wait!” he said, capturing his audience with an up-pointed finger and a theatrical tilt to his head. “I believes I hear them. But perhaps you will hear them, too, if you make der Alleluia.”</p>
 
-<p class="para-vi-sub">Jesus ơi, ngài sẽ chết vì chúng ta chứ?</p>
+<p class="para-vi-sub">Giê-su ơi, ngài sẽ chết vì chúng ta chứ?</p>
 
 <p class="para-en">Nobody spoke.</p>
 
@@ -428,19 +430,19 @@
 
 <p class="para-en">In His steps?</p>
 
-<p class="para-vi-sub">Rutger the Fair bấy giờ đặt chiếc trống xuống và nhìn chăm chăm vào đám đông.</p>
+<p class="para-vi-sub">Rutger Hào Hoa bấy giờ đặt chiếc trống xuống và nhìn chăm chăm vào đám đông.</p>
 
 <p class="para-en">To show Him that our love is true</p>
 
-<p class="para-vi-sub">“Ta là Rutger the Fair,” gã lên tiếng, ngẩng cao đầu với vóc dáng sừng sững. Cái tên Fair có lẽ bắt nguồn từ thời tuổi trẻ của gã; nó dường như thích hợp để gắn cho một kẻ phong lưu đa tình hơn là cho một gã đàn ông đẹp mã nhưng đầy vẻ chấn động ở độ tuổi ba mươi, sở hữu lồng ngực vạm vỡ, rộng rãi của một kẻ đốn củi hay một kiếm sĩ, với những vết sẹo tàn nhẫn hằn lên sau nhiều tháng tự tra tấn bản thân bằng roi vọt. Da đầu được cạo cẩu thả của gã rất phù hợp với một kẻ điên, thế nhưng đôi mắt sâu thẳm của gã lại ánh lên sự thông minh, thậm chí là cả sự khôn ngoan. Một bộ râu dê điểm màu vàng và xám mọc tua tủa trên cằm gã. Gã trông ít giống một giáo sĩ mà giống như một liều thuốc giải độc cho giáo lý hơn. Nếu Chúa Kitô cũng là người Đức bên cạnh việc là một thợ mộc, và nếu Ngài sống sót sau những trận đòn roi, và nếu Ngài cạo đầu bằng một mảnh chai vỡ, thì Ngài hoàn toàn có thể trông giống như gã đàn ông này.</p>
+<p class="para-vi-sub">“Ta là Rutger Hào Hoa,” gã lên tiếng, ngẩng cao đầu với vóc dáng sừng sững. Cái tên Fair có lẽ bắt nguồn từ thời tuổi trẻ của gã; nó dường như thích hợp để gắn cho một kẻ phong lưu đa tình hơn là cho một gã đàn ông đẹp mã nhưng đầy vẻ chấn động ở độ tuổi ba mươi, sở hữu lồng ngực vạm vỡ, rộng rãi của một kẻ đốn củi hay một kiếm sĩ, với những vết sẹo tàn nhẫn hằn lên sau nhiều tháng tự tra tấn bản thân bằng roi vọt. Da đầu được cạo cẩu thả của gã rất phù hợp với một kẻ điên, thế nhưng đôi mắt sâu thẳm của gã lại ánh lên sự thông minh, thậm chí là cả sự khôn ngoan. Một bộ râu dê điểm màu vàng và xám mọc tua tủa trên cằm gã. Gã trông ít giống một giáo sĩ mà giống như một liều thuốc giải độc cho giáo lý hơn. Nếu Chúa Kitô cũng là người Đức bên cạnh việc là một thợ mộc, và nếu Ngài sống sót sau những trận đòn roi, và nếu Ngài cạo đầu bằng một mảnh chai vỡ, thì Ngài hoàn toàn có thể trông giống như gã đàn ông này.</p>
 
 <p class="para-en">Thirty days!</p>
 
-<p class="para-vi-sub">“Ta đến với các ngươi, hỡi Auxerre, từ vùng đất Saxony, nơi dịch bệnh vẫn chưa bén mảng tới, và sẽ không bao giờ tới; ta đứng trước các ngươi để mang đến cho các ngươi chiếc Chúc Thư hoặc thanh gươm giáo. Chúc Thư chính là sự tha thứ, và thanh gươm giáo chính là cơn thịnh nộ.”</p>
+<p class="para-vi-sub">“Ta đến với các ngươi, hỡi Auxerre, từ vùng đất Saxony, nơi dịch bệnh vẫn chưa bén mảng tới, và sẽ không bao giờ tới; ta đứng trước các ngươi để mang đến cho các ngươi chiếc cốc hoặc thanh gươm giáo. Chiếc cốc chính là sự tha thứ, và thanh gươm giáo chính là cơn thịnh nộ.”</p>
 
 <p class="para-en">Behind these eight and the drummer trained a score or so who had clearly been recruited from other towns, all stripped to the waist, though less uniform in appearance. Some of them whipped themselves with tree branches; a girl walked behind bearing a bundle of sticks on her back to replace those that split.</p>
 
-<p class="para-vi-sub">Lúc này cậu bé tóc vàng người Đức từ phía sau đám đông bước lên, mang theo một chiếc cốc thiếc và một thanh kiếm ngắn. Cậu bé đứng cạnh Rutger the Fair, dậm chân hai lần.</p>
+<p class="para-vi-sub">Lúc này cậu bé tóc vàng người Đức từ phía sau đám đông bước lên, mang theo một chiếc cốc thiếc và một thanh kiếm ngắn. Cậu bé đứng cạnh Rutger Hào Hoa, dậm chân hai lần.</p>
 
 <p class="para-en">Now the drummer beat three beats and they all stopped. They shouted “Iesu!” and flung themselves facedown into the street, arms out, cruciform, eliciting a gasp from the crowd. The ones at the rear then stood and came forward, giving a stroke of the whip or the branch to each prone figure they passed, until they reached the front and flung themselves down again. In this way, like some horrible caterpillar, the entire line worked its way toward the square in front of St. Etienne and the astonished crowd of onlookers, then collapsed all at once.</p>
 
@@ -456,7 +458,7 @@
 
 <p class="para-en">“I am Rutger the Fair,” he said, drawing himself up to his full height. Fair might have been a name from his youth; it seemed a better word to hang on an urbane womanizer than on this handsome but shocking man of thirty or so, graced with the broad, muscular chest of a woodcutter or a swordsman, brutally scarred from months of flagellation. His carelessly shaven (or intentionally cut) scalp would have sat well on a madman, but his deep-set eyes shone with intelligence, even wisdom. A goatish beard of blond and gray erupted from his chin. He seemed less a cleric than the antidote to clericism. If Christ had been German as well as a carpenter, and if He had survived His scourging, and if He had shorn His head with a broken bottle, He might well have looked like this man.</p>
 
-<p class="para-vi-sub">“Hup!” Rutger the Fair hô lớn, và Tín đồ Hành xác nằm hình thánh giá phía sau gã lập tức đứng dậy, hai tay dang rộng, khuôn mặt ngước lên bầu trời.</p>
+<p class="para-vi-sub">“Hup!” Rutger Hào Hoa hô lớn, và Tín đồ Hành xác nằm hình thánh giá phía sau gã lập tức đứng dậy, hai tay dang rộng, khuôn mặt ngước lên bầu trời.</p>
 
 <p class="para-en">“I come to you, Auxerre, from the land of Saxony, where the plague is not yet come, and shall never come; I stand before you to offer you either the cup or the sword. The cup is that of forgiveness, and the sword is that of wrath.”</p>
 
@@ -464,7 +466,7 @@
 
 <p class="para-en">Now the boy came up from behind the crowd, bearing a pewter goblet and a small sword. He stood by the man, stomping his feet twice.</p>
 
-<p class="para-vi-sub">Rutger the Fair cất tiếng nói.</p>
+<p class="para-vi-sub">Rutger Hào Hoa cất tiếng nói.</p>
 
 <p class="para-en">“God demands a tithe. If one in ten of you turn from your lives of false comfort and walk with us for thirty days, your town will be spared. Or if three of you will sit the cross for three days, your town will also be spared. But if you stay here and do not show the Lord your love, you will all die the death of the stone under the arm, or the stone in the crotch, or the death of the spitting of the blood. I see by your faces you know these deaths, ja? Well, you have now the chance to turn the face of death away from you. Shall I speak further on God’s offer, or will you harden your hearts and go to your houses to die in sin?”</p>
 
@@ -492,7 +494,7 @@
 
 <p class="para-en">Emma watched, amazed, as the butcher and a vintner named Jules, who had once courted her sister, came bearing a two-wheeled cart. They put her poor, stiff husband in it, revolted by his decomposition but seemingly unafraid of his disease. Why were they not calling out to her? Because she sat in shadow and they thought she was dead, too, like almost everyone on this side of the Yonne. Or they thought that she had run away.</p>
 
-<p class="para-vi-sub">Mặt trời đang lặn dần khi ba cái xác người Auxerre được khiêng đến trước nhà thờ lớn St. Etienne. Richard là thảm hại nhất trong số đó, vì đã chết được một tuần, nhưng hai người khác cũng đã được chọn. Một thiếu nữ xinh đẹp từng làm tan nát bao con tim ở quán rượu gần cổng trước chỉ mới qua đời một ngày, mặc dù vẻ đẹp của cô đã sớm lụi tàn; cô vẫn khỏe mạnh vào lúc bình minh, nhưng đến giờ Kinh Nhật Tịch, dịch hạch đã biến cô thành màu của một quả cà tím và cướp đi sinh mạng ngay tức khắc.</p>
+<p class="para-vi-sub">Mặt trời đang lặn dần khi ba cái xác người Auxerre được khiêng đến trước nhà thờ lớn St. Etienne. Richard là thảm hại nhất trong số đó, vì đã chết được một tuần, nhưng hai người khác cũng đã được chọn. Một thiếu nữ xinh đẹp từng làm tan nát bao con tim ở quán rượu gần cổng trước chỉ mới qua đời một ngày, mặc dù vẻ đẹp của cô đã sớm lụi tàn; cô vẫn khỏe mạnh vào lúc bình minh, nhưng đến Giờ Kinh Trưa, dịch hạch đã biến cô thành màu của một quả cà tím và cướp đi sinh mạng ngay tức khắc.</p>
 
 <p class="para-en">“Where are you taking him?” she asked, letting a little sunlight fall on her face so they could see her. She winced as much from the sunlight as from her fear of their reaction to her color, but she did not startle them. If they thought she was yellow, they were very polite about it.</p>
 
@@ -616,7 +618,7 @@
 
 <p class="para-en">When Giles the armorer suggested that these bones might be put into broth, the monks knew they would get nowhere appealing to the better natures of the Auxerrois, and the candles were surrendered.</p>
 
-<p class="para-vi-sub">Một kẻ cầm nến đã đưa ngọn nến sát vào mặt Rutger, làm cháy bộ râu, rồi tát tắt nó đi với một tiếng thét khản đặc.</p>
+<p class="para-vi-sub">Một kẻ cầm nến đã đưa ngọn nến sát vào mặt mình, làm cháy bộ râu chính mình, rồi tát tắt nó đi với một tiếng thét khản đặc.</p>
 
 <p class="para-en">Rutger beat his drum, slowly at first, then faster and faster.</p>
 
@@ -692,7 +694,7 @@
 
 <p class="para-en">Death, where are your teeth?</p>
 
-<p class="para-vi-sub">Hỡi Tử Thần, tấm gương ngươi ở đâu?</p>
+<p class="para-vi-sub">Hỡi Tử Thần, đồng hồ cát của ngươi ở đâu?</p>
 
 <p class="para-en">—Broken!</p>
 
@@ -720,7 +722,7 @@
 
 <p class="para-en">—Gone!</p>
 
-<p class="para-vi-sub">Vâng, thưa tình yêu!</p>
+<p class="para-vi-sub">Vâng, thưa ngài!</p>
 
 <p class="para-en">With this last stroke, the body of Yvette Michonneau jerked.</p>
 
@@ -728,7 +730,7 @@
 
 <p class="para-en">The crowd gasped.</p>
 
-<p class="para-vi-sub">Vâng, thưa tình yêu!</p>
+<p class="para-vi-sub">Vâng, thưa ngài!</p>
 
 <p class="para-en">Death, whom do you serve?</p>
 
@@ -768,7 +770,7 @@
 
 <p class="para-en">Yvette stood in her shroud. A stain spread from where her mouth was. A woman screamed while a few men cheered, and more ran.</p>
 
-<p class="para-vi-sub">Sau ba nhát roi tàn bạo, Richard duỗi thẳng đôi chân và lật ngửa người nằm sấp xuống. Ông ta không còn đủ sức lực ở chân tay để tự đứng dậy, thế nên các tín đồ cận vệ đã đỡ ông ta. Ông ta lảo đảo đứng đó, chiếc mũ vải giản dị vẫn buộc dưới cằm, cử động cái hàm dập nát như muốn nói điều gì, nhưng chẳng có âm thanh nào phát ra. Thêm nửa tá người hoảng sợ bỏ chạy, trong đó có hai thành viên Tín đồ Hành xác cởi trần đến từ thị trấn trước.</p>
+<p class="para-vi-sub">Sau ba nhát roi tàn bạo, Richard duỗi thẳng đôi chân và lật người nằm sấp xuống. Ông ta không còn đủ sức lực ở chân tay để tự đứng dậy, thế nên các tín đồ cận vệ đã đỡ ông ta. Ông ta lảo đảo đứng đó, chiếc mũ vải giản dị vẫn buộc dưới cằm, cử động cái hàm dập nát như muốn nói điều gì, nhưng chẳng có âm thanh nào phát ra. Thêm nửa tá người hoảng sợ bỏ chạy, trong đó có hai thành viên Tín đồ Hành xác cởi trần đến từ thị trấn trước.</p>
 
 <p class="para-en">Death, will you release this girl?</p>
 
@@ -792,7 +794,7 @@
 
 <p class="para-en">After three savage whip blows, Richard unbent his legs and rolled over on his stomach. He lacked the strength in his limbs to stand unaided, so the acolytes helped him. He swayed there, his simple cap still tied below his chin, moving his ruined jaw as if to speak, but nothing came out. Another half dozen broke and ran, including two shirtless Penitents who had come from the last town.</p>
 
-<p class="para-vi-sub">“Chỉ có Đấng Christ mới có quyền làm cho kẻ chết sống lại. Và ta không cho rằng ngươi chính là Ngài.”</p>
+<p class="para-vi-sub">“Chỉ có Đấng Kitô mới có quyền làm cho kẻ chết sống lại. Và ta không cho rằng ngươi chính là Ngài.”</p>
 
 <p class="para-en">“When these sisters and this brother are strong enough, I will send them to find the unbelievers who ran from this holy place. They are very good at finding. And all of you who march with me shall be proof against the plague; for if you die, I will make you live again, as you have seen with your own eyes.”</p>
 

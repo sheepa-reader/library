@@ -1,10 +1,12 @@
 *Phần IV*
 
+
+
 # CHƯƠNG BA MƯƠI HAI
 
 <p class="para-en">“What are you doing here?” Robert Hanicotte said.</p>
 
-<p class="para-vi-sub">Đó là một con giòi.</p>
+<p class="para-vi-sub">“Cậu đang làm cái quái gì ở đây thế?” Robert Hanicotte hỏi.</p>
 
 <p class="para-en">He had come for his nocturnal visit with Guêpe and had nearly leapt out of his skin to see the small girl in her dirty gown hugging her knees in the back corner of the Arab’s stall.</p>
 
@@ -48,7 +50,7 @@
 
 <p class="para-en">Matthieu’s name for him when he hid from his chores in the bushes behind their house. Matthieu, eight years older, who had done what he could to deflect their martial father’s scorn from the younger and even more feminine brother.</p>
 
-<p class="para-vi-sub">Đó là biệt danh mà Père Matthieu Hanicotte đặt cho anh mỗi khi anh trốn việc nhà để chui rúc vào những bụi cây sau nhà. Père Matthieu Hanicotte, người anh hơn anh tám tuổi, kẻ đã làm mọi cách để gạt đi cơn thịnh nộ của người cha thượng võ nhắm vào đứa em trai mềm mỏng và có phần yểu điệu hơn.</p>
+<p class="para-vi-sub">Đó là biệt danh mà Cha Matthieu Hanicotte đặt cho anh mỗi khi anh trốn việc nhà để chui rúc vào những bụi cây sau nhà. Cha Matthieu Hanicotte, người anh hơn anh tám tuổi, kẻ đã làm mọi cách để gạt đi cơn thịnh nộ của người cha thượng võ nhắm vào đứa em trai mềm mỏng và có phần yểu điệu hơn.</p>
 
 <p class="para-en">She had used his childhood nickname.</p>
 
@@ -80,7 +82,7 @@
 
 <p class="para-en">“Père Matthieu opened his mouth like that when he wanted to speak but had no words. Now saddle your wasp. I have something to show you.”</p>
 
-<p class="para-vi-sub">“Père Matthieu cũng từng há cái miệng ra y hệt thế mỗi khi muốn nói gì nhưng lại chẳng tìm nổi từ ngữ. Giờ thì lắp yên cho con ong bắp cày của anh đi. Tôi có cái này muốn cho anh xem.”</p>
+<p class="para-vi-sub">“Cha Matthieu cũng từng há cái miệng ra y hệt thế mỗi khi muốn nói gì nhưng lại chẳng tìm nổi từ ngữ. Giờ thì lắp yên cho con ong bắp cày của anh đi. Tôi có cái này muốn cho anh xem.”</p>
 
 <p class="para-en">“I…the cardinal won’t like it.”</p>
 
@@ -132,7 +134,7 @@
 
 <p class="para-en">Delphine sat before the handsome, perfumed man as he cantered the horse through the steep streets of Villeneuve, just across the river from Avignon. It was in this city, away from the press of workers’ houses, Jewish ghettos, market stalls, and ordure, that Cardinal Cyriac kept his great stone house with its tiles and garden and fountain. Most of the cardinals lived here. This was a city of ivy and warm stone and plane trees. Delphine closed her eyes so the beauty of Villeneuve would not distract her—it was going to be so hard to turn this man, she would need to be a clear vessel for…</p>
 
-<p class="para-vi-sub">Delphine ngồi phía trước người đàn ông tuấn tú và thơm phức mùi nước hoa khi anh điều khiển con ngựa phi nước đại qua những con đường dốc đứng ở Villeneuve, nằm ngay bên kia con sông đối diện với Avignon. Chính tại thành phố này, tách biệt khỏi sự xô bồ của những khu nhà thợ mỏ, khu ổ chuột của người Do Thái, các sạp hàng ở chợ và rác rưởi, Hồng y Cyriac đã xây dựng dinh cơ bằng đá đồ sộ có lợp ngói, kèm theo khu vườn và đài phun nước. Hầu hết các hồng y đều sinh sống ở đây. Nơi này là một thành phố của dây thường xuân, những bức tường đá ấm áp và hàng cây phong. Delphine nhắm nghiền đôi mắt lại để vẻ đẹp của Villeneuve không làm cô phân tâm, bởi việc lay chuyển người đàn ông này sẽ vô cùng khó khăn, cô cần phải trở thành một chiếc bình thanh sạch để…</p>
+<p class="para-vi-sub">Delphine ngồi phía trước người đàn ông tuấn tú và thơm phức mùi nước hoa khi anh điều khiển con ngựa phi nước đại qua những con đường dốc đứng ở Villeneuve, nằm ngay bên kia con sông đối diện với Avignon. Chính tại thành phố này, tách biệt khỏi sự xô bồ của những khu nhà thợ thuyền, khu ổ chuột của người Do Thái, các sạp hàng ở chợ và rác rưởi, Hồng y Cyriac đã xây dựng dinh cơ bằng đá đồ sộ có lợp ngói, kèm theo khu vườn và đài phun nước. Hầu hết các hồng y đều sinh sống ở đây. Nơi này là một thành phố của dây thường xuân, những bức tường đá ấm áp và hàng cây phong. Delphine nhắm nghiền đôi mắt lại để vẻ đẹp của Villeneuve không làm cô phân tâm, bởi việc lay chuyển người đàn ông này sẽ vô cùng khó khăn, cô cần phải trở thành một chiếc bình thanh sạch để…</p>
 
 <p class="para-en">For what?</p>
 
@@ -140,7 +142,7 @@
 
 <p class="para-en">For God</p>
 
-<p class="para-vi-sub">Để dâng lên Chúa</p>
+<p class="para-vi-sub">Cho Thiên Chúa</p>
 
 <p class="para-en">God is gone</p>
 
@@ -148,7 +150,7 @@
 
 <p class="para-en">For His angels then</p>
 
-<p class="para-vi-sub">Vậy thì dâng lên các thiên thần của Ngài</p>
+<p class="para-vi-sub">Vậy thì cho các thiên thần của Ngài</p>
 
 <p class="para-en">But Robert had agreed to come with her, and she had not thought he would. He might yet do what she wanted of him.</p>
 
@@ -180,7 +182,7 @@
 
 <p class="para-en">The horse stumbled on loose stones and jarred her eyes open just beneath the massive tower Phillip the Fair had built to menace the city of the popes some forty years before; Villeneuve was in France, not Provence, while Avignon had just been bought outright by the pope himself, making an earthly sovereign of him. The tower had been built by a bullying king to bully a weak pope; now both were dead and France and Avignon were in bed together, for good it seemed. The tower’s murder-slits were dark, unlike many windows behind her; sleep was not coming easily to the city of cardinals, where important men could afford candles to burn against their nightmares. The people of Villeneuve did not know how close those nightmares were to birthing themselves in the world.</p>
 
-<p class="para-vi-sub">Con ngựa vấp phải những hòn đá dăm khiến mắt cô bừng mở ngay dưới bóng tòa tháp khổng lồ do Philippe the Fair cho xây dựng nhằm uy hiếp thành phố của các giáo hoàng cách đó chừng bốn mươi năm; Villeneuve thuộc địa phận nước Pháp chứ không phải Provence, trong khi Avignon vừa được chính giáo hoàng mua đứt, biến ngài thành một vị quân vương trần thế. Ngọn tháp ấy được dựng lên bởi một vị vua hách dịch nhằm chèn ép một đời giáo hoàng yếu đuối; giờ đây cả hai đều đã chết và Pháp với Avignon đã chung chăn gối cùng nhau, dường như là mãi mãi. Những ô cửa chớp để phóng tên của ngọn tháp tối thui, khác hẳn với rất nhiều ô cửa sổ phía sau lưng cô; giấc ngủ chẳng hề dễ dàng gì đối với thành phố của các hồng y, nơi những kẻ có quyền lực thừa sức mua nến để thắp suốt đêm chống lại những cơn ác mộng. Người dân Villeneuve hoàn toàn không hay biết những cơn ác mộng ấy đang đến gần nhường nào để chuẩn bị giáng thế vào cõi đời này.</p>
+<p class="para-vi-sub">Con ngựa vấp phải những hòn đá dăm khiến mắt cô bừng mở ngay dưới bóng tòa tháp khổng lồ do Philippe Đẹp trai cho xây dựng nhằm uy hiếp thành phố của các giáo hoàng cách đó chừng bốn mươi năm; Villeneuve thuộc địa phận nước Pháp chứ không phải Provence, trong khi Avignon vừa được chính giáo hoàng mua đứt, biến ngài thành một vị quân vương trần thế. Ngọn tháp ấy được dựng lên bởi một vị vua hách dịch nhằm chèn ép một đời giáo hoàng yếu đuối; giờ đây cả hai đều đã chết và Pháp với Avignon đã chung chăn gối cùng nhau, dường như là mãi mãi. Những ô cửa chớp để phóng tên của ngọn tháp tối thui, khác hẳn với rất nhiều ô cửa sổ phía sau lưng cô; giấc ngủ chẳng hề dễ dàng gì đối với thành phố của các hồng y, nơi những kẻ có quyền lực thừa sức mua nến để thắp suốt đêm chống lại những cơn ác mộng. Người dân Villeneuve hoàn toàn không hay biết những cơn ác mộng ấy đang đến gần nhường nào để chuẩn bị giáng thế vào cõi đời này.</p>
 
 <p class="para-en">They rode across the torchlit bridge into Avignon, then took the northern gate toward Sorgues, and toward Châteauneuf.</p>
 
@@ -448,7 +450,7 @@
 
 <p class="para-en">“You know when you swear that I’ll say ‘don’t swear,’ and then you won’t for a while. Why not just not swear in the first place? But I suppose that’s asking a horse not to whinny. Anyway, you’re not a thief. And as long as you’re with me, I’m not an orphan.”</p>
 
-<p class="para-vi-sub">“Ngài biết rõ là khi ngài thề thốt, con sẽ bảo xin đừng thề rồi sau đó ngài sẽ nhịn một thời gian mà. Sao ngài không chịu bỏ thói quen thề thốt ngay từ đầu cho rồi? Nhưng chắc là con đang đòi hỏi quá sức khi bảo một con ngựa đừng hí vang. Dù sao thì, ngài đâu phải là tên trộm. Và chừng nào còn ở bên ngài, con cũng chẳng phải đứa trẻ mồ côi.”</p>
+<p class="para-vi-sub">“Chú biết rõ là hễ chú chửi thề, con sẽ bảo đừng chửi rồi sau đó chú sẽ nhịn được một lúc mà. Sao chú không bỏ hẳn thói chửi thề ngay từ đầu cho rồi? Nhưng chắc là con đang đòi hỏi quá sức khi bảo một con ngựa đừng hí vang. Dù sao thì, ngài đâu phải là tên trộm. Và chừng nào còn ở bên ngài, con cũng chẳng phải đứa trẻ mồ côi.”</p>
 
 <p class="para-en">Thomas grunted.</p>
 
@@ -508,7 +510,7 @@
 
 <p class="para-en">“The stags in the Grand Tinel. They were readied before the great hearth in the dressoir, out of sight. They were perfumed and then filled with warm olive oil and honey, and then they were all backed up against the fire to heat their loins. Hot brass was put in their mouths and hands to warm those. So nobody would notice. That they were dead. The knights and cardinals had intercourse with the dead.”</p>
 
-<p class="para-vi-sub">“Những người hầu gái trong Đại sảnh Grand Tinel. Họ đã được chuẩn bị sẵn trước lò sưởi lớn trong phòng chứa đồ dressoir, khuất tầm mắt mọi người. Xác họ được tẩm nước hoa rồi bơm đầy dầu ô-liu ấm cùng mật ong, sau đó được áp sát vào lò sưởi để làm ấm phần hông. Người ta nhét đồng thau nóng vào miệng và tay họ để làm ấm những bộ phận đó. Nhờ vậy sẽ chẳng ai nhận ra rằng… họ đã chết. Các hiệp sĩ và hồng y đã ân ái với người chết.”</p>
+<p class="para-vi-sub">“Những “con hươu” trong Đại sảnh Grand Tinel. Họ đã được chuẩn bị sẵn trước lò sưởi lớn trong phòng chứa đồ dressoir, khuất tầm mắt mọi người. Xác họ được tẩm nước hoa rồi bơm đầy dầu ô-liu ấm cùng mật ong, sau đó được áp sát vào lò sưởi để làm ấm phần hông. Người ta nhét đồng thau nóng vào miệng và tay họ để làm ấm những bộ phận đó. Nhờ vậy sẽ chẳng ai nhận ra rằng… họ đã chết. Các hiệp sĩ và hồng y đã ân ái với người chết.”</p>
 
 <p class="para-en">Thomas turned around now, his massive silhouette blocking the moonlight, but not the cool breeze that blew in the window.</p>
 

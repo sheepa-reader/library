@@ -1,5 +1,7 @@
 *Phần I*
 
+
+
 # CHƯƠNG BA
 
 Một ngọn tháp cổ kính với những ô cửa sổ hẹp đang đăm đăm nhìn xuống họ từ trên đỉnh đồi; đó là một pháo đài nhỏ của vị lãnh chúa nào đó để lại từ thời người Norman, không khác mấy so với nơi mà Thomas đã bỏ lại đằng sau ở Picardy. Trong những ngày tháng tốt đẹp hơn, một kỵ sĩ có thể phi ngựa từ đây ra và thu phí qua đường, nhưng giờ đây có lẽ cả ngựa lẫn kỵ sĩ đều đang nằm trong bụng lũ quạ đang kêu quàng quạc nhìn xuống từ trên tường thành. Bóng ngọn tháp trườn xuống sườn đồi phủ cỏ úa vàng về phía họ, và Thomas nghĩ họ vẫn còn khoảng ba tiếng đồng hồ ánh sáng nữa.
@@ -18,7 +20,7 @@ Một ngọn tháp cổ kính với những ô cửa sổ hẹp đang đăm đă
 
 “Câm miệng.”
 
-Đây là một thị trấn nhỏ, nhưng lớn hơn nơi mà gã tìm thấy cô bé. Dưới sườn đồi từ phía ngọn tháp, một nhà thờ bằng đá sừng sững tọa lạc giữa cụm cửa hiệu và vài chục ngôi nhà. Hoa diếp xoăn dại trổ những đốm xanh ngắt trên mảnh đất bỏ hoang, trong khi xung quanh là lúa đại mạch và lúa mì spenta mọc hoang phế đung đưa trong làn gió ấm áp. Lễ hội thu hoạch Lammas đã đến rồi đi mà chẳng có bóng dáng cuộc ăn mừng nào ở chốn này.
+Đây là một thị trấn nhỏ, nhưng lớn hơn nơi mà gã tìm thấy cô bé. Dưới sườn đồi từ phía ngọn tháp, một nhà thờ bằng đá sừng sững tọa lạc giữa cụm cửa hiệu và vài chục ngôi nhà. Hoa diếp xoăn dại trổ những đốm xanh ngắt trên mảnh đất bỏ hoang, trong khi xung quanh là lúa đại mạch và lúa mì spelt mọc hoang phế đung đưa trong làn gió ấm áp. Lễ hội thu hoạch Lammas đã đến rồi đi mà chẳng có bóng dáng cuộc ăn mừng nào ở chốn này.
 
 Gã ngước nhìn lên ngọn tháp. Leo lên ngọn đồi đó để quan sát con đường và thị trấn sẽ rất hữu ích. Ngọn tháp thật thu hút, nhưng cũng đầy rủi ro. Cánh cửa nặng nề dường như đang hé mở. Một lời mời chào ư? Đó sẽ là một ổ phục kích tuyệt vời nếu có kẻ nào nổi máu; mười phần chắc đến chín là nó trống không nhưng chính cái phần mười còn lại ấy mới là thứ gây ra bao nỗi thống khổ.
 
@@ -34,17 +36,21 @@ Lẽ ra gã đã có thể đi vào lùng sục bên trong ngọn tháp, nhưng 
 
 Thật khó lòng tin rằng Jacquot có thể xổng chuỗi nhanh đến thế. Thomas đã tóm được hắn đang nhét đầy những chiếc dây chuyền vàng giật từ cổ Godefroy và những đồng bạc trong chiếc túi da của gã béo vào quần lót; một trận đòn nhừ tử nữa lại giáng xuống, được nương tay đôi chút nhờ sự can thiệp của cô bé, nhưng rồi Thomas đã quyết định rằng thật thích hợp khi để Jacquot bị trói vào chính cái cây mà gã đã lôi cô bé ra. Gã còn treo trước ngực hắn một tấm biển gỗ, thứ mà cô bé đã dùng than viết lên theo đúng chỉ thị của Thomas.
 
-HÃY XỬ LÝ TANHƯ NHỮNG GÌ MÀY THẤY LÀ ĐÚNGĐỐI VỚI LŨ TRỘM CƯỚP
+HÃY XỬ LÝ TA
+NHƯ NHỮNG GÌ MÀY THẤY LÀ ĐÚNG
+ĐỐI VỚI LŨ TRỘM CƯỚP
 
 Ít nhất thì đó là những gì Thomas ra lệnh cho cô bé viết. Biết rằng hắn đọc được chữ nhưng lại không sõi cho lắm, cô bé đã dịch lại có phần phóng tay hơn.
 
-LŨ TRỘM CHÚNG TA SẼ LÀMĐIỀU TƯƠNG TỰ VỚI MÀYNẾU TÚM ĐƯỢC MÀY
+LŨ TRỘM CHÚNG TAO SẼ LÀM
+ĐIỀU TƯƠNG TỰ VỚI MÀY
+NẾU TÚM ĐƯỢC MÀY
 
 Cây nỏ của Jacquot đã được giấu trên cái cây ngay gần đó, treo lủng lẳng như thứ quả quái đản cùng chiếc túi nhỏ đựng những mũi tên ngắn. Hắn ta từng la lối om sòm khi Thomas dùng sợi dây thừng mà cô bé xin được trong nhà để trói siết chân tay hắn, gào thét rằng dây quá chặt, rằng hắn sẽ chẳng sống nổi qua đêm nay, hoặc lũ chó hoang sẽ đến và xé xác hắn ra ăn thịt.
 
 “Chó nào cơ? Chúng chết sạch rồi. Mày có nguy cơ bị bọn nông dân chết đói ăn thịt cao hơn đấy.”
 
-Thế là Jacquot đổi chiến thuật, nhắc nhở Thomas về những khoảng thời gian tuyệt vời họ từng có cùng nhau khi nhảy múa những vũ điệu brawls và dansas tại bữa tiệc lễ nến gần Évreux.
+Thế là Jacquot đổi chiến thuật, nhắc nhở Thomas về những khoảng thời gian tuyệt vời họ từng có cùng nhau khi nhảy múa những vũ điệu *brawls* và *dansas* tại bữa tiệc lễ nến gần Évreux.
 
 “Mày thì lăn quay ra bất tỉnh và tao phải cõng mày về trại. Mày mới là kẻ có khoảng thời gian tuyệt vời đấy chứ.”
 
@@ -64,7 +70,7 @@ Cô bé cúi gằm mặt và tiếp bước.
 
 Khi Thomas và cô bé đã đi ra xa gần hết tầm với của tiếng gọi, Jacquot kịp vớt vát bằng một câu đầy cay độc: “Chúa ban phúc cho cả hai tụi mày vì điều này đấy,” rồi gào thét cho đến khi khản đặc cả giọng.
 
-Khi họ đi ngang qua một ngôi nhà lợp mái tranh ngả màu vàng lục, từ bên trong vọng ra tiếng một người phụ nữ ho sặc sụa ướt át, rồi bà cất giọng đọc lớn bài kinh Pater Noster ngắt quãng bởi những tiếng ho dữ dội hơn. Cô bé định bước về phía cửa sổ, nhưng Thomas đã tóm tay áo giật con bé lại.
+Khi họ đi ngang qua một ngôi nhà lợp mái tranh ngả màu vàng lục, từ bên trong vọng ra tiếng một người phụ nữ ho sặc sụa ướt át, rồi bà cất giọng đọc lớn bài kinh *Pater Noster* ngắt quãng bởi những tiếng ho dữ dội hơn. Cô bé định bước về phía cửa sổ, nhưng Thomas đã tóm tay áo giật con bé lại.
 
 “Cháu quen người phụ nữ này,” cô bé nói. “Vào những ngày lễ, bà hay bày bàn bán bánh ngọt tẩm mật ong và quả óc chó. Bà ấy tốt tính lắm.”
 
@@ -72,13 +78,13 @@ Khi họ đi ngang qua một ngôi nhà lợp mái tranh ngả màu vàng lục,
 
 “Cháu không tài nào nhớ nổi tên bà ấy.”
 
-“Nó không còn quan trọng nữa rồi.”
+“Bà ta chẳng còn tên nữa đâu.”
 
 Cô bé trông có vẻ như sắp khóc, đoạn làm dấu thánh rồi cả hai bước xuống phía giáo xứ.
 
 “Mày có quen ai ở đây không?”
 
-“Cha xứ là Père Raoul. Cha đã đưa cháu đến đây xem các Kịch tôn giáo dân gian vào mùa xuân. Đó là tích Adam và Eva, rồi đến Vợ ông Lot. Mấy người diễn kịch thường mời cha xứ trong làng tham gia; Père Raoul đóng vai con rắn, rồi đến kẻ đồi bại thành Sodom, và sau đó là ác quỷ. Ngài có một cặp sừng đỏ. Cháu nghĩ ngài thích làm kẻ xấu miễn là chỉ là đóng kịch.”
+“Cha xứ là Cha Raoul. Cha đã đưa cháu đến đây xem các vở kịch tôn giáo dân gian vào mùa xuân. Đó là tích Adam và Eva, rồi đến Vợ ông Lot. Mấy người diễn kịch thường mời cha xứ trong làng tham gia; Cha Raoul đóng vai con rắn, rồi đến kẻ đồi bại thành Sodom, và sau đó là ác quỷ. Ngài có một cặp sừng đỏ. Cháu nghĩ ngài thích làm kẻ xấu miễn là chỉ là đóng kịch.”
 
 “Mày có biết nhà ông ta ở đâu không?”
 
@@ -116,7 +122,7 @@ Những ngôi sao chổi ấy suy cho cùng chỉ là một dấu hiệu nữa c
 
 Mười hai mạng người bỏ mạng chỉ trong hai tuần.
 
-Thomas nhớ xa hơn về quá khứ, về những ngày tháng sau khi gã bị phế truất và phản bội, khi gã lần đầu đặt chân đến xứ Normandy với ý định tự đọa đày bản thân và kiếm thật nhiều tiền. Một ả điếm từng cảnh báo gã đừng có đi con đường từ Normanville đến Évreux vào cái đêm mùa xuân định mệnh ấy bởi ả biết có đám cướp đang phục kích ở đó. Thomas đã trả tiền để ả dẫn gã đi con đường nồng nặc mùi hương mùa xuân sặc sỡ, nhưng đậm đặc nhất vẫn là hương kim ngân hoa, và giới thiệu gã với bọn chúng.
+Thomas nhớ xa hơn về quá khứ, về những ngày tháng sau khi gã bị thương và phản bội, khi gã lần đầu đặt chân đến xứ Normandy với ý định tự đọa đày bản thân và kiếm thật nhiều tiền. Một ả điếm từng cảnh báo gã đừng có đi con đường từ Normanville đến Évreux vào cái đêm mùa xuân định mệnh ấy bởi ả biết có đám cướp đang phục kích ở đó. Thomas đã trả tiền để ả dẫn gã đi con đường nồng nặc mùi hương mùa xuân sặc sỡ, nhưng đậm đặc nhất vẫn là hương kim ngân hoa, và giới thiệu gã với bọn chúng.
 
 Gặp Godefroy.
 

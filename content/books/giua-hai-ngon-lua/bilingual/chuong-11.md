@@ -1,5 +1,7 @@
 *Phần II*
 
+
+
 # CHƯƠNG CHÍN
 
 <p class="para-en">Paris first announced herself with a column of smoke rising over a hill. They knew they were close, as they had been following the river from the west, and Thomas and the priest wondered if the whole city might be burning. When they crested the hill, Thomas felt ashamed of his naïveté; the city dwarfed the fire, which was outside the walls in any case. A fire big enough to burn that city would have rivaled the furnaces of Hell, and the smoke from it would have blackened the bottoms of the clouds.</p>
@@ -8,11 +10,11 @@
 
 <p class="para-en">All that was burning was a wheat field, and the fire was at its end, burning itself out against the banks of the Seine. Several houses had been reduced to blackened skeletons, as had two cows. One calf lowed from a hillock, barely visible from behind the curtain of white smoke that surrounded it; the fire would spare this beast. The octet of ragged figures around it, however, would not. Already they were testing the smoking earth to see if it would burn them through the rags and bad shoes on their feet. Already they were hefting their axes and daggers. They didn’t look like farmers. Thomas scanned the fields and saw a pair of legs jutting from a patch of unburned wheat. Murder, then. Thomas was suddenly sure these men had set the fire. He should have waited and watched longer before they approached; but it was too late now. Several of the killers looked at the cart as it passed, but nothing in the cart could possibly interest them as much as the calf. One of them looked at Thomas, and he met the man’s gaze, not in threat, but to let him know he would fight if he had to. The man quickly assessed that they could take the cart, but not without cost. He looked back up the hillock. Now Thomas lowered his eyes in shame to remember that, had things fallen out differently, he might be standing in that group, along with Godefroy and Jacquot, waiting to carve the dead man’s calf.</p>
 
-<p class="para-vi-sub">Tất cả những gì đang cháy chỉ là một cánh đồng lúa mì, và ngọn lửa cũng đang dần lụi tàn, tự tắt ngấm dọc theo bờ sông Seine. Vài ngôi nhà đã biến thành những bộ khung đen thui, cùng với hai con bò. Một con bê cất tiếng kêu nghé ọ từ một gò đất, gần như bị che khuất sau bức màn khói trắng bao quanh; ngọn lửa sẽ tha mạng cho con thú này. Tuy nhiên, tám bóng người rách rưới xung quanh nó thì không. Chúng đã bắt đầu thử dò dẫm trên lớp đất còn đang bốc khói xem liệu nó có làm cháy xuyên qua những thứ giẻ rách và giày dép rách nát dưới chân chúng hay không. Chúng đã bắt đầu xách rìu và dao găm lên. Trông chúng chẳng giống nông dân chút nào. Thomas đảo mắt nhìn cánh đồng và thấy một đôi chân nhô ra từ một đám lúa mì chưa bị cháy. Vậy là có án mạng. Thomas bỗng chắc chắn rằng chính những kẻ này đã phóng hỏa. Lẽ ra anh nên chờ đợi và quan sát lâu hơn trước khi đến gần; nhưng giờ thì đã quá muộn. Vài kẻ sát nhân liếc nhìn chiếc xe kéo khi nó đi qua, nhưng chẳng có gì trên xe có thể thu hút sự chú ý của chúng bằng con bê cả. Một trong số chúng nhìn Thomas, và anh đón nhận ánh mắt của tên đó, không phải để đe dọa, mà để cho hắn biết rằng anh sẽ chiến đấu nếu buộc phải làm vậy. Tên cướp nhanh chóng đánh giá rằng bọn chúng có thể cướp chiếc xe, nhưng sẽ phải trả giá đắt. Hắn quay lại nhìn lên gò đất. Giờ đây, Thomas hạ mắt xuống trong nỗi hổ thẹn khi nhớ rằng, nếu mọi chuyện diễn ra theo một hướng khác, rất có thể anh cũng đang đứng trong nhóm người đó, cùng với Godefroy và Jacquot, chờ đợi để xẻ thịt con bê của người đã khuất.</p>
+<p class="para-vi-sub">Tất cả những gì đang cháy chỉ là một cánh đồng lúa mì, và ngọn lửa cũng đang dần lụi tàn, tự tắt ngấm dọc theo bờ sông Seine. Vài ngôi nhà đã biến thành những bộ khung đen thui, cùng với hai con bò. Một con bê cất tiếng kêu nghé ọ từ một gò đất, gần như bị che khuất sau bức màn khói trắng bao quanh; ngọn lửa sẽ tha mạng cho con thú này. Tuy nhiên, tám bóng người rách rưới xung quanh nó thì không. Chúng đã bắt đầu thử dò dẫm trên lớp đất còn đang bốc khói xem liệu nó có làm cháy xuyên qua những thứ giẻ rách và giày dép rách nát dưới chân chúng hay không. Chúng đã bắt đầu xách rìu và dao găm lên. Trông chúng chẳng giống nông dân chút nào. Thomas đảo mắt nhìn cánh đồng và thấy một đôi chân nhô ra từ một đám lúa mì chưa bị cháy. Vậy là có án mạng. Thomas bỗng chắc chắn rằng chính những kẻ này đã phóng hỏa. Lẽ ra gã nên chờ đợi và quan sát lâu hơn trước khi đến gần; nhưng giờ thì đã quá muộn. Vài kẻ sát nhân liếc nhìn chiếc xe kéo khi nó đi qua, nhưng chẳng có gì trên xe có thể thu hút sự chú ý của chúng bằng con bê cả. Một trong số chúng nhìn Thomas, và gã đón nhận ánh mắt của tên đó, không phải để đe dọa, mà để cho hắn biết rằng gã sẽ chiến đấu nếu buộc phải làm vậy. Tên cướp nhanh chóng đánh giá rằng bọn chúng có thể cướp chiếc xe, nhưng sẽ phải trả giá đắt. Hắn quay lại nhìn lên gò đất. Giờ đây, Thomas hạ mắt xuống trong nỗi hổ thẹn khi nhớ rằng, nếu mọi chuyện diễn ra theo một hướng khác, rất có thể gã cũng đang đứng trong nhóm người đó, cùng với Godefroy và Jacquot, chờ đợi để xẻ thịt con bê của người đã khuất.</p>
 
 <p class="para-en">I saw it.</p>
 
-<p class="para-vi-sub">Ta đã nhìn thấy nó.</p>
+<p class="para-vi-sub">Cháu đã nhìn thấy nó.</p>
 
 <p class="para-en">What?</p>
 
@@ -20,7 +22,7 @@
 
 <p class="para-en">Your soul.</p>
 
-<p class="para-vi-sub">Linh hồn của ngươi.</p>
+<p class="para-vi-sub">Linh hồn của ngài.</p>
 
 <p class="para-en">Thomas remembered the last winter with Godefroy, when his were the most feared brigands in High Normandy. In the better months they had restricted themselves to robbing merchants, particularly on the roads leading south and east toward the Champagne fairs, trundling away carts laden with food and wool on the way down and gold and spices on the way up. December came, however, with rain and sleet in its fists and breath that numbed them to their feet. Food ran scarce and their reputation now worked against them—what merchants traveled then did so under arms. Villages set watches for them and hid their grain in caves and under clever hidden doors and pits in the fields. Their very few coins and other small goods went down wells or in coffers buried under straw. They hid themselves, too, because they knew that Godefroy, whom they called “the black cat,” would stop at nothing, even torture, to learn where they hid their meager treasures.</p>
 
@@ -40,11 +42,11 @@
 
 <p class="para-en">Thomas grabbed the sheepskin and yanked it down, rolling awkwardly through the window with his sword drawn. A calf lay in the middle of the dirt floor, with a goat and two children sleeping against it. They woke up at the sound of Thomas’s heavy feet, and stared at him; they thought a devil from Hell had come to them, and they weren’t far wrong. The others leapt in as well. One of the children cried out and the rest of the house woke up, all in one room, six adults on a moss-stuffed bed. An old man at the end reached for something on the floor, but a nearly toothless little killer named Pepin leapt the calf and the children in two steps and stabbed the man’s belly. He dropped whatever it was he’d grabbed for and palmed his wound, huffing, “Oh, oh.”</p>
 
-<p class="para-vi-sub">Thomas chộp lấy tấm da cừu rồi giật mạnh xuống, lách qua cửa sổ vụng về với thanh kiếm đã tuốt trần. Một con bê nằm ở giữa nền đất, cùng một con dê và hai đứa trẻ đang ngủ tựa vào nó. Chúng giật mình tỉnh giấc bởi tiếng bước chân nặng nề của Thomas và trợn mắt nhìn anh; chúng cứ nghĩ rằng một con quỷ từ Địa Ngục đã đến tìm mình, và suy nghĩ ấy cũng chẳng sai lệch là bao. Những kẻ khác cũng lao vào. Một đứa trẻ ré lên và tất cả những người trong nhà đều tỉnh giấc, tất cả nằm chung trong một phòng, sáu người lớn trên chiếc giường nhồi rêu. Một ông lão ở phía cuối giường với tay lấy thứ gì đó dưới nền nhà, nhưng tên sát thủ lùn gần như rụng hết răng tên là Pepin đã vượt qua con bê và lũ trẻ chỉ trong hai bước chân rồi đâm thẳng vào bụng ông lão. Ông thả vật vừa với tay lấy ra và ôm lấy vết thương, thở hổn hển: “Ôi, ôi.”</p>
+<p class="para-vi-sub">Thomas chộp lấy tấm da cừu rồi giật mạnh xuống, lách qua cửa sổ vụng về với thanh kiếm đã tuốt trần. Một con bê nằm ở giữa nền đất, cùng một con dê và hai đứa trẻ đang ngủ tựa vào nó. Chúng giật mình tỉnh giấc bởi tiếng bước chân nặng nề của Thomas và trợn mắt nhìn gã; chúng cứ nghĩ rằng một con quỷ từ Địa Ngục đã đến tìm mình, và suy nghĩ ấy cũng chẳng sai lệch là bao. Những kẻ khác cũng lao vào. Một đứa trẻ ré lên và tất cả những người trong nhà đều tỉnh giấc, tất cả nằm chung trong một phòng, sáu người lớn trên chiếc giường nhồi rêu. Một ông lão ở phía cuối giường với tay lấy thứ gì đó dưới nền nhà, nhưng tên sát thủ lùn gần như rụng hết răng tên là Pepin đã vượt qua con bê và lũ trẻ chỉ trong hai bước chân rồi đâm thẳng vào bụng ông lão. Ông thả vật vừa với tay lấy ra và ôm lấy vết thương, thở hổn hển: “Ôi, ôi.”</p>
 
 <p class="para-en">The only other men, probably an in-law and a hired man, froze and offered no fight; they were soon shamed by an old woman who swung at Thomas with a fire poker. He ducked it and shoved her down, where another man sat on her. She yelled and this man punched her until she stopped.</p>
 
-<p class="para-vi-sub">Những người đàn ông duy nhất còn lại, có lẽ là một người họ hàng và một người làm thuê, chết trân tại chỗ và không chống trả; họ nhanh chóng bị qua mặt bởi một bà cụ dùng cái vồ lò sưởi phang thẳng vào Thomas. Anh né được và xô ngã bà xuống đất, nơi một tên khác đang ngồi đè lên người bà. Bà la hét và tên này đấm liên tiếp cho đến khi bà im bặt.</p>
+<p class="para-vi-sub">Những người đàn ông duy nhất còn lại, có lẽ là một người họ hàng và một người làm thuê, chết trân tại chỗ và không chống trả; họ nhanh chóng bị qua mặt bởi một bà cụ dùng cái vồ lò sưởi phang thẳng vào Thomas. Gã né được và xô ngã bà xuống đất, nơi một tên khác đang ngồi đè lên người bà. Bà la hét và tên này đấm liên tiếp cho đến khi bà im bặt.</p>
 
 <p class="para-en">Godefroy noticed that one of those on the bed was a decent-looking girl of perhaps fourteen. Probably already married. He yanked her off the bed by the foot while Pepin hovered over the rest of them with his knife.</p>
 
@@ -96,15 +98,15 @@
 
 <p class="para-en">Thomas shook away his ghosts and turned his eyes now to Paris. Her walls were the faintly yellowed white of bones, and her turrets stood proudly, each a lazy bowshot from its neighbor. He could see what must have been the Louvre, the king’s fortress, strong and white, cut from the same stone as the city walls. The spires of cathedrals poked at the sky, and the roofs of the shops and houses tumbled against one another. Even dead, if she was dead, Paris made a lovely corpse.</p>
 
-<p class="para-vi-sub">Thomas xua đi những bóng ma quá khứ và dời ánh nhìn về phía Paris. Những bức tường thành mang sắc trắng ngả vàng nhợt nhạt của xương cốt, các pháo đài sừng sững kiêu hãnh, mỗi tháp canh cách nhau chừng một tầm tên bắn uể oải. Anh có thể nhận ra nơi hẳn là điện Louvre, pháo đài của nhà vua, kiên cố và trắng muốt, được tạc từ cùng một loại đá với tường thành. Những ngọn tháp nhà thờ chọc thủng bầu trời, mái nhà của các cửa hiệu và nhà cửa tựa sát vào nhau. Ngay cả khi đã chết, nếu quả thực thành phố này đã chết, Paris vẫn tạo nên một thây ma kiều diễm.</p>
+<p class="para-vi-sub">Thomas xua đi những bóng ma quá khứ và dời ánh nhìn về phía Paris. Những bức tường thành mang sắc trắng ngả vàng nhợt nhạt của xương cốt, các pháo đài sừng sững kiêu hãnh, mỗi tháp canh cách nhau chừng một tầm tên bắn uể oải. Gã có thể nhận ra nơi hẳn là điện Louvre, pháo đài của nhà vua, kiên cố và trắng muốt, được tạc từ cùng một loại đá với tường thành. Những ngọn tháp nhà thờ chọc thủng bầu trời, mái nhà của các cửa hiệu và nhà cửa tựa sát vào nhau. Ngay cả khi đã chết, nếu quả thực thành phố này đã chết, Paris vẫn tạo nên một thây ma kiều diễm.</p>
 
 <p class="para-en">And yet Thomas wished she had burned. He would have embraced any excuse to keep going, as they had been, on small roads or no roads, meeting few living souls, foraging as best they could. How long could they live like that? Until winter. But what then?</p>
 
-<p class="para-vi-sub">Thế mà Thomas lại ước gì nó đã cháy trụi. Anh sẽ chào đón bất kỳ cái cớ nào để tiếp tục hành trình, giống như những gì họ từng làm, đi trên những con đường mòn nhỏ hoặc chẳng có đường nào, gặp gỡ rất ít sinh linh còn sống, bới móc tìm đồ ăn thức uống bất cứ khi nào có thể. Họ có thể sống như thế được bao lâu? Đến mùa đông. Nhưng rồi sau đó thì sao?</p>
+<p class="para-vi-sub">Thế mà Thomas lại ước gì nó đã cháy trụi. Gã sẽ chào đón bất kỳ cái cớ nào để tiếp tục hành trình, giống như những gì họ từng làm, đi trên những con đường mòn nhỏ hoặc chẳng có đường nào, gặp gỡ rất ít sinh linh còn sống, bới móc tìm đồ ăn thức uống bất cứ khi nào có thể. Họ có thể sống như thế được bao lâu? Đến mùa đông. Nhưng rồi sau đó thì sao?</p>
 
 <p class="para-en">“I don’t care,” Thomas said, at the end of this chain of thoughts, and neither of his cartmates pressed him for what he meant. There was a great deal in this world not to care about.</p>
 
-<p class="para-vi-sub">“Ta mặc kệ,” Thomas nói, khi chuỗi suy nghĩ ấy đi đến hồi kết, và chẳng ai trong số những kẻ ngồi chung xe gặng hỏi ý anh là gì. Trên thế giới này có quá nhiều thứ không đáng để bận tâm.</p>
+<p class="para-vi-sub">“Ta mặc kệ,” Thomas nói, khi chuỗi suy nghĩ ấy đi đến hồi kết, và chẳng ai trong số những kẻ ngồi chung xe gặng hỏi ý gã là gì. Trên thế giới này có quá nhiều thứ không đáng để bận tâm.</p>
 
 <p class="para-en">The Port du Louvre was the closest gate, and, luckily, one of the few that remained open; the provost of Paris, on the authority of the king, who had long since fled, had shut most of the other gates in a vain attempt to close out the scourge that was killing the city. Rare carts bearing food were allowed in; anyone at all was allowed out; strangers could enter so long as they appeared healthy.</p>
 
@@ -192,7 +194,7 @@
 
 <p class="para-en">“Don’t let Sir Jean hear you.”</p>
 
-<p class="para-vi-sub">“Đừng để Sir Jean nghe thấy mày nói thế.”</p>
+<p class="para-vi-sub">“Đừng để Ngài Jean nghe thấy mày nói thế.”</p>
 
 <p class="para-en">“Fuck him, he went with the king.”</p>
 
@@ -244,7 +246,7 @@
 
 <p class="para-en">They were coming to the southern part of Île de la Cité, where the Hôtel Dieu stood near the Petit Pont that led to the Latin Quarter. The Hôtel-Dieu would have let any poor travelers stay one night, as was its custom, had the great hospital not been overwhelmed with those dying of plague. A staggering heap of bodies lay outside awaiting removal, two of them filles blanches, young nuns in white who had been taking care of the sick. A glimpse through an open door revealed a hell of vomiting, coughing, and sobbing with a very few wretched figures in white trying to ease the torments of far, far too many.</p>
 
-<p class="para-vi-sub">Họ đang tiến đến khu vực phía nam của Île de la Cité, nơi Bệnh viện Hôtel-Dieu tọa lạc gần cây cầu Petit Pont dẫn sang Khu phố La Tinh. Bệnh viện Hôtel-Dieu vốn sẵn lòng cho bất kỳ lữ khách nghèo nào trọ lại một đêm theo phong tục, ngặt nỗi bệnh viện lớn này đang quá tải bởi những người chết vì dịch hạch. Một đống thi thể chất cao như núi nằm bên ngoài đang chờ được mang đi, trong đó có hai thi thể là nữ tu áo trắng, những cô gái trẻ mặc tu phục trắng đã tận tụy chăm sóc người bệnh. Liếc nhìn qua cánh cửa đang mở rộng, người ta có thể thấy một khung cảnh địa ngục tràn ngập tiếng nôn mửa, ho hắng và tiếng khóc nức nở, với vô số những bóng hình tiều tụy mặc áo trắng đang chật vật tìm cách xoa dịu nỗi thống khổ cho một lượng bệnh nhân quá đỗi, quá đỗi đông đúc.</p>
+<p class="para-vi-sub">Họ đang tiến đến khu vực phía nam của Île de la Cité, nơi Bệnh viện Hôtel-Dieu tọa lạc gần cây cầu Petit Pont dẫn sang Khu phố La Tinh. Bệnh viện Hôtel-Dieu vốn sẵn lòng cho bất kỳ lữ khách nghèo nào trọ lại một đêm theo phong tục, ngặt nỗi bệnh viện lớn này đang quá tải bởi những người chết vì dịch hạch. Một đống thi thể chất cao như núi nằm bên ngoài đang chờ được mang đi, trong đó có hai thi thể là nữ tu áo trắng, những cô gái trẻ mặc tu phục trắng đã tận tụy chăm sóc người bệnh. Liếc nhìn qua cánh cửa đang mở rộng, người ta có thể thấy một khung cảnh địa ngục tràn ngập tiếng nôn mửa, ho hắng và tiếng khóc nức nở, với chỉ lác đác vài bóng hình tiều tụy mặc áo trắng đang chật vật tìm cách xoa dịu nỗi thống khổ cho một lượng bệnh nhân quá đỗi, quá đỗi đông đúc.</p>
 
 <p class="para-en">The girl sobbed and the priest held her. Thomas’s hand jerked with the long-suppressed reflex to cross himself, but he did not do that. He ground his teeth and shook his head.</p>
 
@@ -272,11 +274,11 @@
 
 <p class="para-en">“You look lost,” she said to them.</p>
 
-<p class="para-vi-sub">“Trông hai người có vẻ lạc đường,” bà bảo họ.</p>
+<p class="para-vi-sub">“Trông các người có vẻ lạc đường,” bà bảo họ.</p>
 
 <p class="para-en">The priest looked first at her greasy blue stockings, then up at her tangled hair, and finally at her face. She had the look of a wary mastiff. She also had a moustache that might have better suited a thirteen-year-old boy.</p>
 
-<p class="para-vi-sub">Père Matthieu liếc nhìn đôi tất xanh bám đầy mỡ của bà trước, rồi ngước lên mái tóc rối bù, và cuối cùng dừng lại ở khuôn mặt. Bà mang vẻ mặt của một con chó ngao cảnh giác. Bà còn có chùm râu mép trông hợp với một đứa con trai mười ba tuổi hơn.</p>
+<p class="para-vi-sub">Cha Matthieu liếc nhìn đôi tất xanh bám đầy mỡ của bà trước, rồi ngước lên mái tóc rối bù, và cuối cùng dừng lại ở khuôn mặt. Bà mang vẻ mặt của một con chó ngao cảnh giác. Bà còn có chùm râu mép trông hợp với một đứa con trai mười ba tuổi hơn.</p>
 
 <p class="para-en">“We are,” he said.</p>
 
@@ -308,11 +310,11 @@
 
 <p class="para-en">“A bed,” the priest said. “A stable. Anything.”</p>
 
-<p class="para-vi-sub">“Một cái giường,” vị linh mục nói. “Một cỗ xe ngựa. Bất cứ thứ gì cũng được.”</p>
+<p class="para-vi-sub">“Một cái giường,” vị linh mục nói. “Một cái chuồng ngựa. Bất cứ chỗ nào cũng được.”</p>
 
 <p class="para-en">“You’re in luck,” the woman said. “I own a few buildings in this neighborhood; the renters all died in one just down the street, you see it there by the big puddle, with the blue door. But it’s dry and it’s got two decent beds. How much have you got?”</p>
 
-<p class="para-vi-sub">“Hai người gặp may đấy,” người phụ nữ nói. “Ta sở hữu vài căn nhà ở khu này; đám người thuê đều chết sạch ở căn nhà tuốt đằng cuối phố kìa, thấy cái vũng nước lớn có cánh cửa màu xanh ở đó không? Nhưng phòng ốc khô ráo và có sẵn hai chiếc giường đàng hoàng. Hai người có bao nhiêu tiền?”</p>
+<p class="para-vi-sub">“Các người gặp may đấy,” người phụ nữ nói. “Ta sở hữu vài căn nhà ở khu này; đám người thuê đều chết sạch ở căn nhà tuốt đằng cuối phố kìa, thấy cái vũng nước lớn có cánh cửa màu xanh ở đó không? Nhưng phòng ốc khô ráo và có sẵn hai chiếc giường đàng hoàng. Các người có bao nhiêu tiền?”</p>
 
 <p class="para-en">“How much do you want?” the priest said.</p>
 
@@ -364,7 +366,7 @@
 
 <p class="para-en">The priest said, “He’s a bit gruff at first, but he has a good heart. How about one sou, five deniers?”</p>
 
-<p class="para-vi-sub">Père Matthieu liền nói: “Hắn hơi cộc cằn lúc đầu thôi, nhưng có một trái tim nhân hậu. Một đồng sou rưỡi thì sao?”</p>
+<p class="para-vi-sub">Cha Matthieu liền nói: “Hắn hơi cộc cằn lúc đầu thôi, nhưng có một trái tim nhân hậu. Một đồng sou năm đồng denier thì sao?”</p>
 
 <p class="para-en">“I’m not the one who has to bargain. It’s three sous.”</p>
 
@@ -392,7 +394,7 @@
 
 <p class="para-en">“What about this young gentleman?” Père Matthieu said, indicating the sly young man.</p>
 
-<p class="para-vi-sub">“Còn cậu thanh niên tuấn tú này thì sao?” Père Matthieu nói, ra hiệu về phía gã thanh niên xảo quyệt.</p>
+<p class="para-vi-sub">“Còn cậu thanh niên tuấn tú này thì sao?” Cha Matthieu nói, ra hiệu về phía gã thanh niên xảo quyệt.</p>
 
 <p class="para-en">“He’s busy.”</p>
 
@@ -428,7 +430,7 @@
 
 <p class="para-en">“Oh,” she said, “Am I a liar now as well as your servant? Then give it back to me and go your ways. Go and sleep in shit for all I care.”</p>
 
-<p class="para-vi-sub">“Ồ,” ả ta bảo, “giờ thì tao lại thành kẻ dối trá chứ không phải đầy tớ của các ngươi nữa sao? Vậy thì trả lại đây rồi muốn xéo đi đâu thì đi. Cứ việc ra đống phân mà ngủ cho tao nhờ.”</p>
+<p class="para-vi-sub">“Ồ,” ả ta bảo, “giờ tao không chỉ là đầy tớ của chúng mày mà còn thành kẻ dối trá nữa sao? Vậy thì trả lại đây rồi muốn xéo đi đâu thì đi. Cứ việc ra đống phân mà ngủ cho tao nhờ.”</p>
 
 <p class="para-en">“I’m a priest, you know.”</p>
 
@@ -572,7 +574,7 @@
 
 <p class="para-en">Her simplicity made Père Matthieu embarrassed for his anger at having been cheated. He gave it to her, and she smiled up at him.</p>
 
-<p class="para-vi-sub">Sự ngây thơ của cô bé khiến Père Matthieu ngượng ngùng vì cơn giận khi nãy lúc bị lừa gạt. Ông đưa nó cho cô bé, và con bé ngước lên mỉm cười với ông.</p>
+<p class="para-vi-sub">Sự ngây thơ của cô bé khiến Cha Matthieu ngượng ngùng vì cơn giận khi nãy lúc bị lừa gạt. Ông đưa nó cho cô bé, và con bé ngước lên mỉm cười với ông.</p>
 
 <p class="para-en">“If it made you smile, it’s not completely worthless,” he said, smiling back at her.</p>
 
@@ -584,11 +586,11 @@
 
 <p class="para-en">“You have food on you,” said the girl.</p>
 
-<p class="para-vi-sub">“Ngài mang bộ mặt đưa đám kìa,” cô bé bảo.</p>
+<p class="para-vi-sub">“Trên người ngài dính thức ăn kìa,” cô bé bảo.</p>
 
 <p class="para-en">“I’ve worn worse. Now what?”</p>
 
-<p class="para-vi-sub">“Tao từng mang những bộ mặt thảm hại hơn thế. Giờ thì sao đây?”</p>
+<p class="para-vi-sub">“Tao từng khoác lên người những thứ tởm hơn thế nhiều. Giờ thì sao đây?”</p>
 
 <p class="para-en">“I suppose we sleep in the cart,” said the priest.</p>
 
@@ -716,7 +718,7 @@
 
 <p class="para-en">Jehan de Rouen was a woodcarver. He sold wooden statues of Christ and the saints, but especially Mary, from his first-floor shop, and he and his wife lived above this. His success meant that they did not share their house with another family, as most merchants were obliged to. The workshop was neatly kept except for the odd piles of shavings, and the priest felt bad about bringing the mule inside.</p>
 
-<p class="para-vi-sub">Jehan de Rouen là một thợ chạm khắc gỗ. Anh bán những bức tượng điêu khắc bằng gỗ hình Chúa Kitô và các vị thánh, nhưng nhiều nhất là Đức Mẹ, ngay tại cửa hàng ở tầng trệt của mình, còn vợ chồng anh sinh sống ở tầng trên. Nhờ việc làm ăn phát đạt, họ không phải chia sẻ ngôi nhà với một gia đình nào khác như hầu hết các thương gia bắt buộc phải làm. Xưởng mộc được giữ gìn ngăn nắp, ngoại trừ những đống phôi bào rải rác đây đó, và vị linh mục cảm thấy áy náy khi dắt cả con la vào bên trong.</p>
+<p class="para-vi-sub">Jehan de Rouen là một thợ chạm khắc gỗ. Gã bán những bức tượng điêu khắc bằng gỗ hình Chúa Kitô và các vị thánh, nhưng nhiều nhất là Đức Mẹ, ngay tại cửa hàng ở tầng trệt của mình, còn vợ chồng gã sinh sống ở tầng trên. Nhờ việc làm ăn phát đạt, họ không phải chia sẻ ngôi nhà với một gia đình nào khác như hầu hết các thương gia bắt buộc phải làm. Xưởng mộc được giữ gìn ngăn nắp, ngoại trừ những đống phôi bào rải rác đây đó, và vị linh mục cảm thấy áy náy khi dắt cả con la vào bên trong.</p>
 
 <p class="para-en">Jehan insisted.</p>
 
@@ -724,7 +726,7 @@
 
 <p class="para-en">While his guests sat down to table between the kitchen and the workshop, Jehan fetched a bottle of pale spirits, setting out a bowl and pouring some in. He gave it first to the girl.</p>
 
-<p class="para-vi-sub">Trong lúc những vị khách ngồi vào bàn ăn nằm giữa khu bếp và xưởng mộc, Jehan đi lấy một chai rượu mạnh trong vắt, bày ra một cái bát rồi rót vào đó một ít. Anh đưa nó cho cô bé trước.</p>
+<p class="para-vi-sub">Trong lúc những vị khách ngồi vào bàn ăn nằm giữa khu bếp và xưởng mộc, Jehan đi lấy một chai rượu mạnh trong vắt, bày ra một cái bát rồi rót vào đó một ít. Gã đưa nó cho cô bé trước.</p>
 
 <p class="para-en">“Do you recognize that?”</p>
 
@@ -892,11 +894,11 @@
 
 <p class="para-en">Morning came. The sky was a bright gray that neither threatened rain nor allowed for the possibility of sunshine, but it was welcome after the night the men had spent huddled on the workshop floor listening for the knocking of God knew what. Thomas was up first, and he opened the window enough so that he could try to scrub the worst of the rust off his armor. The sound woke the priest, but the woodcarver snored on, the scent of his Norman apple brandy still spicing his exhalations.</p>
 
-<p class="para-vi-sub">Buổi sáng đã đến. Bầu trời mang một màu xám rực rỡ chẳng đe dọa mưa cũng chẳng hứa hẹn chút nắng nào, nhưng điều đó lại thật đáng hoan nghênh sau một đêm mà mấy người đàn ông phải cuộn tròn trên sàn xưởng mộc để lắng nghe tiếng gõ cửa của chúa mới biết là thứ quái quỷ gì. Thomas thức dậy trước, và anh mở hé cửa sổ đủ để cố gắng cọ rửa sạch những vết rỉ sét bám tồi tệ nhất trên bộ áo giáp của mình. Tiếng động làm vị linh mục thức giấc, nhưng người thợ mộc vẫn tiếp tục ngáy khò khò, mùi hương rượu táo xứ Normandy của anh vẫn phảng phất cay nồng trong từng nhịp thở.</p>
+<p class="para-vi-sub">Buổi sáng đã đến. Bầu trời mang một màu xám rực rỡ chẳng đe dọa mưa cũng chẳng hứa hẹn chút nắng nào, nhưng điều đó lại thật đáng hoan nghênh sau một đêm mà mấy người đàn ông phải cuộn tròn trên sàn xưởng mộc để lắng nghe tiếng gõ cửa của chúa mới biết là thứ quái quỷ gì. Thomas thức dậy trước, và gã mở hé cửa sổ đủ để cố gắng cọ rửa sạch những vết rỉ sét bám tồi tệ nhất trên bộ áo giáp của mình. Tiếng động làm vị linh mục thức giấc, nhưng người thợ mộc vẫn tiếp tục ngáy khò khò, mùi hương rượu táo xứ Normandy của gã vẫn phảng phất cay nồng trong từng nhịp thở.</p>
 
 <p class="para-en">The priest sat close to Thomas and spoke quietly into his ear.</p>
 
-<p class="para-vi-sub">Vị linh mục ngồi sát bên Thomas và thì thầm nhỏ vào tai anh.</p>
+<p class="para-vi-sub">Vị linh mục ngồi sát bên Thomas và thì thầm nhỏ vào tai gã.</p>
 
 <p class="para-en">“What are you going to do if the girl stays?”</p>
 
@@ -928,7 +930,7 @@
 
 <p class="para-en">“Your catamite brother?”</p>
 
-<p class="para-vi-sub">“Gặp linh mục đồng tính của cha à?”</p>
+<p class="para-vi-sub">“Cậu em trai làm nam sủng của cha à?”</p>
 
 <p class="para-en">The priest winced at that, but nodded. There was something flinty about Thomas this morning.</p>
 
@@ -992,7 +994,7 @@
 
 <p class="para-en">Thomas nodded, then stood up from the floor without the use of his hands, as a fit young squire might have; as if his anger made him youthful. With his brow creased and his eyes set belligerently he looked thirty, not forty. He looked like figures of Mars. Or Lucifer. He got his sword and sharpening stone and squatted nimbly back on his heels.</p>
 
-<p class="para-vi-sub">Thomas gật đầu, rồi đứng phắt dậy từ dưới sàn mà không cần dùng đến tay để chống, giống như một gã cận vệ trẻ tuổi khỏe mạnh; cứ như thể sự tức giận đã mang lại cho anh vẻ trẻ trung. Với đôi mày cau lại và ánh mắt đầy vẻ hiếu chiến, trông anh chỉ mới ba mươi chứ không phải bốn mươi tuổi. Trông anh hệt như bức tượng của vị thần chiến tranh Mars. Hoặc Lucifer. Anh với lấy thanh kiếm cùng hòn đá mài rồi lẹ làng ngồi xổm xuống trên đôi gót chân.</p>
+<p class="para-vi-sub">Thomas gật đầu, rồi đứng phắt dậy từ dưới sàn mà không cần dùng đến tay để chống, giống như một gã cận vệ trẻ tuổi khỏe mạnh; cứ như thể sự tức giận đã mang lại cho gã vẻ trẻ trung. Với đôi mày cau lại và ánh mắt đầy vẻ hiếu chiến, trông gã chỉ mới ba mươi chứ không phải bốn mươi tuổi. Trông gã hệt như bức tượng của vị thần chiến tranh Mars. Hoặc Lucifer. Gã với lấy thanh kiếm cùng hòn đá mài rồi lẹ làng ngồi xổm xuống trên đôi gót chân.</p>
 
 <p class="para-en">“When?” the priest said.</p>
 

@@ -1,5 +1,7 @@
 *Phần II*
 
+
+
 # CHƯƠNG MƯỜI BẢY
 
 Bọn lính vượt qua họ gần thị trấn Nemours, ngay lúc những khu rừng sâu và lạnh giá nhường chỗ cho những trang trại hoang phế cỏ mọc um tùm. Chúng vừa dỡ trại, và cơn đói đang cào xé ruột gan họ. Họ bắt đầu bàn về khả năng ăn thịt con la của mình. Đúng hơn, Thomas đã khơi mào câu chuyện đó, vấp phải sự phản kháng quyết liệt từ Delphine và khiến vị linh mục phải thốt lên rằng: “Tôi thà chịu chết đói còn hơn là phải đi bộ.”
@@ -14,11 +16,11 @@ Bọn lính vượt qua họ gần thị trấn Nemours, ngay lúc những khu r
 
 “Ta phải ăn thứ gì đó chứ. Ta sắp phát điên vì cái sự đói khát khốn kiếp này rồi.”
 
-“KHÔNG được ăn con la,” cô bé nói, và điều đó đã chấm dứt câu chuyện.
+“*KHÔNG* được ăn con la,” cô bé nói, và điều đó đã chấm dứt câu chuyện.
 
 Bọn lính xuất hiện ngay sau đó, đúng vào lúc rạng sáng. Không dưới sáu hiệp sĩ và thêm khoảng hai mươi lính chiến tiến đến chỗ họ, tiếng móng ngựa làm rung chuyển cả con đường. Một giọng nói thét lên: “Tránh cái xe hàng đó ra,” vừa vặn cho họ chút ít thời gian để nép sang bên, làm cho cha Matthieu giật mình đến mức ông giật mạnh dây cương con la, khiến một bên bánh xe lệch khỏi mặt đường và tất cả bọn họ bị những cành cây thấp quất vào người. Một trong số các hiệp sĩ hô lên: “Hooo,” kìm ngựa lại cho đến khi dừng hẳn và buộc những người khác cũng phải dừng lại theo.
 
-“Ta biết kẻ đó,” tên hiệp sĩ nói, quay ngựa lại để nhìn Thomas rõ hơn. Thomas cũng nhận ra hắn, dù anh không thể nhớ nổi tên hay tước hiệu của hắn; áo giáp khoác ngoài của hắn có hình chữ V màu đỏ cắt đôi một con sư tử có cánh bằng bạc trên nền xanh.
+“Ta biết kẻ đó,” tên hiệp sĩ nói, quay ngựa lại để nhìn Thomas rõ hơn. Thomas cũng nhận ra hắn, dù gã không thể nhớ nổi tên hay tước hiệu của hắn; áo giáp khoác ngoài của hắn có hình chữ V màu đỏ cắt đôi một con sư tử có cánh bằng bạc trên nền xanh.
 
 “Gã đó từng chiến đấu ở Crécy, và chiến đấu rất dũng cảm nữa.”
 
@@ -32,17 +34,17 @@ Thomas quằn quại vì hổ thẹn trước bộ giáp tồi tàn cùng chiế
 
 “Ta thua canh súc sắc mất rồi.”
 
-Gã đàn ông trừng mắt nhìn Thomas một lúc trong khi hắn cân nhắc xem lời của anh là một lời nói đùa hay một sự sỉ nhục. Cuối cùng hắn quyết định đó chỉ là một lời nói đùa.
+Gã đàn ông trừng mắt nhìn Thomas một lúc trong khi hắn cân nhắc xem lời của gã là một lời nói đùa hay một sự sỉ nhục. Cuối cùng hắn quyết định đó chỉ là một lời nói đùa.
 
-“Ha!” hắn phá lên cười. “Ngươi đang làm gì trên chiếc xe đó thế, hở bạn?”
+*“Ha!”* hắn phá lên cười. “Ngươi đang làm gì trên chiếc xe đó thế, hở bạn?”
 
 “Chúng tôi đang đến Đất Thánh để mang Thập Giá Thật trở về.”
 
-“Ha! Đúng là một gã hay đùa cợt. Gã có thể làm cuộc hành trình của chúng ta bớt nhàm chán với mấy trò tiêu khiển nếu gã chịu đi cùng chúng ta đấy.”
+*“Ha!* Đúng là một gã hay đùa cợt. Gã có thể làm cuộc hành trình của chúng ta bớt nhàm chán với mấy trò tiêu khiển nếu gã chịu đi cùng chúng ta đấy.”
 
 “Mặc kệ hắn đi,” một hiệp sĩ trẻ tuổi có mái tóc vàng óng lên tiếng. “Anh không thấy hắn đã sa cơ lỡ vận rồi sao? Tên này chẳng qua chỉ là một tên cướp.”
 
-Thomas phát bực, nhưng Delphine đã đặt tay lên tay anh trước khi anh kịp đặt tay lên chuôi kiếm.
+Thomas phát bực, nhưng Delphine đã đặt tay lên tay gã trước khi gã kịp đặt tay lên chuôi kiếm.
 
 “Thời buổi này thì ai chẳng là cướp? Trong số các anh có ai là kẻ không thu tiền mãi lộ của khách qua đường không? Và khốn thay cho những kẻ không chịu nộp đủ, phải thế không? Thề có Chúa, ta sẽ không để các anh sỉ nhục một người từng xông pha lên ngọn đồi đó trong khi các anh chỉ lo ôm búp bê ở Évry.”
 
@@ -50,7 +52,7 @@ Tên hiệp sĩ tóc vàng nhăn mặt nhưng không đáp lời.
 
 “Ý ngươi sao, bạn hiền? Chúng ta có một con ngựa thừa. Nó là của ngươi nếu ngươi chịu đi cùng chúng ta.”
 
-Bàn tay của Delphine siết chặt tay Thomas hơn, nhưng anh đã gạt tay cô bé ra.
+Bàn tay của Delphine siết chặt tay Thomas hơn, nhưng gã đã gạt tay cô bé ra.
 
 “Các ngươi định đi đâu?”
 
@@ -80,27 +82,27 @@ Tên hiệp sĩ rướn người lại gần, đảo mắt nhìn vị linh mục
 
 “Cứ đi đường các người đi,” Thomas lạnh lùng nói, “còn ta sẽ đi đường của ta.”
 
-Mũi tên hiệp sĩ vừa nhăn lại giống như mũi sư tử phải không?
+*Mũi tên hiệp sĩ vừa nhăn lại giống như mũi sư tử phải không?*
 
 Áo giáp khoác ngoài của gã giờ đã khác; phía sau hình chữ V, một con sư tử đứng bằng hai chân sau đang xé xác một ông già trong đấu trường.
 
-Những con khỉ đang ăn thịt một con ngựa mắt trợn trừng.
+*Những con khỉ đang ăn thịt một con ngựa mắt trợn trừng.*
 
-Cái lưng đầy nốt ruồi của người phụ nữ đã chết dưới hố sâu.
+*Cái lưng đầy nốt ruồi của người phụ nữ đã chết dưới hố sâu.*
 
 “Con nhỏ đó là ai vậy?” tên hiệp sĩ cất lời hỏi.
 
 “Chỉ là một đứa trẻ mồ côi thôi.”
 
-“Nó thực sự là ai?”
+“Nó *thực sự* là ai?”
 
 “Hỏi mẹ ngươi ấy.”
 
 “Ha.”
 
-Bàn tay Thomas lại lướt tìm cán kiếm, và một lần nữa Delphine lại gạt tay anh ra, thì thầm trong miệng: “Đó là điều chúng muốn. Bọn chúng chỉ là những cái bóng, nhưng sự giận dữ của chú đang tiếp thêm sức mạnh cho chúng đấy. Hãy vứt bỏ nó đi.”
+Bàn tay Thomas lại lướt tìm cán kiếm, và một lần nữa Delphine lại gạt tay gã ra, thì thầm trong miệng: *“Đó là điều chúng muốn. Bọn chúng chỉ là những cái bóng, nhưng sự giận dữ của chú đang tiếp thêm sức mạnh cho chúng đấy. Hãy vứt bỏ nó đi.”*
 
-“Ha,” Thomas thốt lên. Sau đó, anh tưởng tượng mũi của tên hiệp sĩ chính là cái đuôi của một con ngựa. Anh hình dung nó đang nhấc lên và một đống phân ngựa rơi ra từ miệng tên hiệp sĩ. Tiếng cười thách thức “Ha” của anh biến thành một tiếng cười thực sự, và anh thả lỏng để mặc mình cười sảng khoái.
+“Ha,” Thomas thốt lên. Sau đó, gã tưởng tượng mũi của tên hiệp sĩ chính là cái đuôi của một con ngựa. Gã hình dung nó đang nhấc lên và một đống phân ngựa rơi ra từ miệng tên hiệp sĩ. Tiếng cười thách thức “Ha” của gã biến thành một tiếng cười thực sự, và gã thả lỏng để mặc mình cười sảng khoái.
 
 Khuôn mặt tên hiệp sĩ đỏ bừng lên.
 
@@ -128,7 +130,7 @@ Nemours không cho ba người họ vào. Các cổng thành đã bị chặn b�
 
 “Chúng tôi có thể tìm thức ăn ở đâu?”
 
-“Hãy đợi cho đến khi một trong số các người chết đói,” hắn khuyên. “Rồi ăn kẻ đó. Chúng tôi vẫn đang xoay xở như thế đấy. Bọn tôi gọi đó là Món đùi người Nemours. Nhưng không một ai được bước vào, và thề có Chúa là không một ai được bước ra.”
+“Hãy đợi cho đến khi một trong số các người chết đói,” hắn khuyên. “Rồi ăn kẻ đó. Chúng tôi vẫn đang xoay xở như thế đấy. Bọn tôi gọi đó là *Gigot de Nemours* (Món đùi Nemours). Nhưng không một ai được bước vào, và thề có Chúa là không một ai được bước ra.”
 
 Ở phía bên kia thị trấn, gần bờ sông Loing, họ bắt gặp một trại khoảng hai mươi người cả nam lẫn nữ đang kéo lưới và làm việc trên những mảnh ruộng nhỏ. Thật hiếm hoi khi thấy cảnh làm ăn chăm chỉ đến thế vào lúc này. Có thứ gì đó đang sôi sục trong một cái nồi hầm lớn, và nó sực nức mùi thơm béo ngậy tựa như mùi thức ăn nóng hổi từ Thiên Đàng. Vị linh mục kéo chiếc xe kéo lại gần hàng rào gỗ mới dựng sơ sài.
 
@@ -185,6 +187,8 @@ Người phụ nữ ăn trước cùng các con trai của bà. Sau đó họ ph
 Người phụ nữ liền bảo cho ông biết.
 
 Bắp cải. Củ cải trắng. Nấm. Thịt ba rọi heo. Và vài nhúm tiêu thật.
+
+---
 
 Và đúng vào khoảnh khắc đó, một con chim sẻ đậu trên cành cây ngay phía trên đầu Thomas đã phóng uế vào bát thức ăn của gã.
 

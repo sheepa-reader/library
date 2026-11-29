@@ -1,5 +1,7 @@
 *Phần I*
 
+
+
 # CHƯƠNG BỐN
 
 Họ cùng nhau hành trình trong hai ngày, và vào ngày đầu tiên họ không thấy bóng người nào, chỉ ăn mấy cọng cỏ xanh, một củ cải dại cô bé bứt lên từ mặt đất với vạt áo quấn quanh tay, một con châu chấu con bé vồ được, cùng một chút xíu mật ong. Họ đang hướng về phía Paris, dù cô bé chẳng thể nói rõ lý do tại sao. Bất chấp chiếc sừng quỷ mà Thomas đã thấy tối hôm trước, gã đã nghĩ đến việc bỏ rơi cô bé không dưới chục lần, và vì mục đích đó, gã hầu như chẳng buồn đáp lại những nỗ lực trò chuyện của con bé. Cô bé có giọng nói dễ thương cùng phép tắc lịch sự, và Thomas chắc chắn sẽ dễ dàng nảy sinh tình cảm với con bé nếu gã buông lơi bản thân, nhưng gã quyết định không làm thế.
@@ -100,11 +102,13 @@ Họ nhìn thấy tu viện vào ngày thứ hai, và chỉ vì họ đi vào r�
 
 “Ồ, Chúa nhân từ, xin hãy ban may mắn cho chúng con,” Thomas nói, rồi cả hai tiến về phía cổng. Đó là một chiếc cổng đơn giản được đan bằng những cành cây, đang mở rộng. Một tấm biển gỗ treo trên cổng đề bằng chữ Latinh được khắc cháy:
 
-CỔNG NÀY RỘNG MỞCHO TẤT CẢ NHỮNG AI BƯỚC VÀOTRONG SỰ BÌNH AN CỦA CHÚA KITÔ
+CỔNG NÀY RỘNG MỞ
+CHO TẤT CẢ NHỮNG AI BƯỚC VÀO
+TRONG SỰ BÌNH AN CỦA CHÚA KITÔ
 
 Thomas rút kiếm ra và bước vào.
 
-Cô bé bước theo sau anh với hai tay đan vào nhau như đang cầu nguyện, rồi vượt qua anh và tiến thẳng đến nhà thờ đá nhỏ, phớt lờ tiếng “Này! Chờ đã!” của Thomas. Gã mặc kệ con bé, lắc đầu ngán ngẩm rồi bắt đầu đánh giá khu vực xung quanh.
+Cô bé bước theo sau gã với hai tay đan vào nhau như đang cầu nguyện, rồi vượt qua gã và tiến thẳng đến nhà thờ đá nhỏ, phớt lờ tiếng “Này! Chờ đã!” của Thomas. Gã mặc kệ con bé, lắc đầu ngán ngẩm rồi bắt đầu đánh giá khu vực xung quanh.
 
 Đó là một tu viện nhỏ, thoạt nhìn có lẽ không quá hai mươi tu sĩ sinh sống. Chỉ có nhà thờ và những bức tường bên ngoài làm bằng đá; các hành lang tu viện và khu ký túc xá đều làm bằng phên trát bùn. Một con thỏ khác, hoặc chính là con thỏ đó, phóng vụt ra từ khu vườn, nhưng Thomas thậm chí còn chẳng thèm lao tới bắt nó, thay vào đó gã đi thẳng đến căn hầm đất nơi gã phỏng đoán là phòng đựng thức ăn. Nơi đó đã trống hoác. Được dọn sạch chu đáo, tôn trọng và triệt để.
 
@@ -132,17 +136,17 @@ Cô bé đi về phía khu vườn thảo mộc và ra hiệu cho Thomas đi the
 
 “Gì thế? Sao lại thế?”
 
-Cô bé dùng ngón tay viết chữ ô đầu lên nền đất.
+Cô bé dùng ngón tay viết chữ *ô đầu* lên nền đất.
 
 Thomas nheo mày đọc lại, đánh vần từng chữ cái một.
 
-Ô đầu.
+*Ô đầu*.
 
 Độc dược.
 
 “Ồ. Cảm ơn nhé. Thế nào, mày không nói chuyện nữa à?”
 
-Không ở đây.
+*Không ở đây.*
 
 Thomas cũng đánh vần từng chữ cái này, vừa đọc vừa chỉ vào từng chữ.
 
@@ -152,7 +156,7 @@ Cô bé gật đầu.
 
 “Mày có tuyên khấn gì đâu.”
 
-Có chứ, cô bé viết. Trước nhà thờ. Trong tim cháu.
+*Có chứ*, cô bé viết. *Trước nhà thờ. Trong tim cháu.*
 
 Thomas đọc mất nhiều thời gian quá nên con bé đành chỉ thẳng vào nhà thờ rồi đặt tay lên ngực mình.
 
@@ -174,25 +178,25 @@ Họ ăn chỗ rau xanh và những bông hoa rực rỡ trong xô. Cùng với 
 
 “Cái này là gì thế?”
 
-Chua me đất, cô bé viết.
+*Chua me đất*, cô bé viết.
 
 Thomas dùng ngón tay dò theo từng con chữ, phát âm từng âm tiết ngập ngừng như dáng đi của một chú ngựa con tập bước. Cô bé gật đầu khi gã ghép các chữ lại với nhau chính xác.
 
 “Ngon phết. Giống như chanh ấy, nhưng mà ngon. Thế còn cái này?”
 
-Đương quy
+*Đương quy*
 
 “Cái này?”
 
-Liên mộc
+*Liên mộc*
 
 “Cái này thì tao biết. Đừng có ăn hết đấy. Sáng mai đi hái thêm đi, nếu còn nhiều. Loại này đắp vào vết thương thì cầm máu rất tốt.”
 
-Cỏ thi
+*Cỏ thi*
 
 “Sao mày rành mấy thứ này thế?”
 
-Mẹ, cô bé viết, và một nụ cười khẽ nở trên gương mặt đến mức Thomas phải cắn chặt lưỡi để kìm nén cơn khóc nghẹn cho chính người mẹ của mình.
+*Mẹ*, cô bé viết, và một nụ cười khẽ nở trên gương mặt đến mức Thomas phải cắn chặt lưỡi để kìm nén cơn khóc nghẹn cho chính người mẹ của mình.
 
 Họ ngủ ngoài trời ngay trong khu tu viện, gần các bức tượng của Thánh Bernard xứ Clairvaux, Thánh Genevieve xứ Paris, cùng hai vị tổng lãnh thiên thần Michael và Gabriel. Thomas tỉnh dậy giữa đêm và ra ngắm ngôi sao chổi của mình. Nó đã di chuyển đến vùng cổ của chòm sao Thiên Nga, và đầu sao chổi có vẻ ánh lên sắc đỏ, tựa như có một tia máu nhỏ xíu bên trong. Gã dụi mắt rồi quay đi, nhưng khi nhìn lại thì nó vẫn nằm ở đó. Giờ đây gã lại nhận ra thêm một ngôi sao chổi thứ hai nữa, nằm sát bên cạnh và rất mờ ảo.
 
@@ -206,7 +210,9 @@ Nó cũng mang hương thơm của những loài hoa dại.
 
 Cả hai người họ đều đã được phủ đầy những cánh hoa.
 
-Hôm sau, họ gặp những lữ khách: một thương gia buôn vải đến từ thành Bruges, gia đình ông ta, cùng hai binh sĩ người Flem, tính cả thảy có năm con ngựa. Tất cả trông đều khỏe mạnh. Hẳn Thomas đã rất vui mừng khi gặp họ từ hai tháng trước, lúc Godefroy cùng đám sát thủ của hắn còn bám đuổi theo sau; những con ngựa còn trẻ, cỗ xe hứa hẹn những món đồ cướp bóc tuyệt vời, và Godefroy sẽ chẳng đời nào hãm hiếp cô bé.
+---
+
+Hôm sau, họ gặp những lữ khách: một thương gia buôn vải đến từ thành Bruges, gia đình ông ta, cùng hai binh sĩ người Flem, tính cả thảy có năm con ngựa. Tất cả trông đều khỏe mạnh. Hẳn Thomas đã rất vui mừng khi gặp họ từ hai tháng trước, lúc vẫn còn có Godefroy cùng băng sát thủ của hắn sau lưng; những con ngựa còn trẻ, cỗ xe hứa hẹn những món đồ cướp bóc tuyệt vời, và Godefroy sẽ chẳng thèm đụng tới người đàn bà này.
 
 Hai tốp người đứng cách nhau năm mươi bước chân và Thomas cùng viên thương gia lần lượt hét lớn để trao đổi tin tức về những gì ở phía sau lưng mỗi người. Tin tức theo cả hai chiều đều chẳng mấy tốt lành gì. Sau đó người đàn ông ngỏ ý muốn mua đồ ăn. Thomas đáp rằng gã không có gì để bán, và gã cũng sẽ trả lời y như vậy dù cái túi của cô bé có đang nhét đầy xúc xích và đậu đi chăng nữa; tiền bạc dạo này chẳng còn giá trị như trước. Viên thương gia nhìn vào cái túi. Người lớn tuổi hơn trong hai binh sĩ người Flem chợt tỏ ra lo lắng, và Thomas đoán rằng gã sợ viên thương gia sẽ ra lệnh lục soát chiếc túi. Chẳng ai trong số họ muốn dây dưa với Thomas cả. Viên thương gia, kẻ thực chất đang đánh giá con người Thomas, sau khi quan sát xong bèn chào gã và thúc đoàn người tiếp tục lên đường.
 
@@ -270,13 +276,13 @@ Vị linh mục hạ chiếc đèn lồng xuống.
 
 “Không có cây cầu nào cả. Lần cuối cùng ngài hiệp sĩ uống rượu là khi nào? Ý tôi là rượu ngon ấy.”
 
-Thomas cười lớn, để lộ hàm răng vẫn còn ở trạng thái đáng ngạc nhiên so với tuổi của anh. Những chiếc răng mà anh rất sẵn lòng nhuộm cho nó thành màu tím.
+Thomas cười lớn, để lộ hàm răng vẫn còn ở trạng thái đáng ngạc nhiên so với tuổi của gã. Những chiếc răng mà gã rất sẵn lòng nhuộm cho nó thành màu tím.
 
 Người dân ở thị trấn gần con sông đã đốt cháy cây cầu để cố gắng tự cô lập mình, nhưng Thần Chết ở cả hai bên và vẫn tìm thấy họ. Một kẻ buôn hàng rong đã trả tiền cho một người nông dân để được ngủ nhờ trong chuồng ngựa, bất chấp lệnh của lãnh chúa, nhưng sáng hôm sau người nông dân phát hiện gã nằm ở đó với khuôn mặt đông cứng vì đau đớn và sợ hãi, cùng với chất dịch bẩn từ những vết sưng hạch khủng khiếp làm bẩn phần nách áo. Người nông dân có bảy đứa con, những đứa trẻ làm việc và vui chơi trên đồng ruộng với con cái nhà hàng xóm và giúp việc tại quán rượu của góa phụ. Chẳng mấy chốc, một nửa số gia đình ở phía đông thị trấn đã ngã bệnh, cùng với người góa phụ. Cơn đại dịch bắt đầu, như mọi khi, với những người tốt bụng đến chăm sóc người bệnh và chôn cất người chết, cùng với những người tụ tập tại quán rượu, bao gồm cả đám dân quân. Khi nghĩa trang đã đầy, các gia đình ném các thi thể xuống sông và lũ lươn ăn thịt họ.
 
 Sau đó, một thứ khác đã di chuyển đến, thứ cũng thích ăn những gì mà lũ lươn đã ăn đến béo múp. Những ngư dân phóng lao hoặc thả lưới bắt cá hồi, lươn và cá chó bắt đầu biến mất, ngay cả khi họ đi theo nhóm hai hoặc ba người.
 
-Không ai biết chuyện gì đang xảy ra cho đến khi một cậu bé chạy thục mạng trở về thị trấn và kể rằng cha và chú của cậu đã bị ăn thịt bởi một Thủy quái sông St. Martin với một cái miệng dẹt ẩn nấp trong vùng nước nông đục ngầu. Nó đã quất phần đuôi vào họ và kéo những người đàn ông xuống, sau đó xé họ bằng những chiếc gai, rồi cái miệng lớn như loài ếch của nó mở ra và ngoạm lấy đầu họ, nuốt chửng từng người một trong vài ngụm nhanh chóng. Cậu bé đứng chết trân cho đến khi thấy nó đang trườn lên bờ về phía mình, và rồi cậu cắm cổ chạy bán sống bán chết ra đường cái. Quái vật đã tóm được cậu, nhưng cuộc trốn chạy hoảng loạn của cậu đã làm con la của chú cậu hoảng sợ, khi đó vẫn đang bị cột vào xe đẩy, khiến nó lồng lên và thu hút sự chú ý của sinh vật đó. Nó muốn con la hơn là cậu bé, vì vậy nó cuộn tròn xung quanh con vật tội nghiệp và cắn đứt đầu nó, kéo cả thi thể lẫn xe đẩy lùi xuống bờ sông.
+Không ai biết chuyện gì đang xảy ra cho đến khi một cậu bé chạy thục mạng trở về thị trấn và kể rằng cha và chú của cậu đã bị ăn thịt bởi một “con cá hay rắn đen khổng lồ” với cái “miệng dẹt” ẩn nấp trong vùng nước nông đục ngầu. Nó đã quất phần đuôi vào họ và kéo những người đàn ông xuống, sau đó xé họ bằng những chiếc gai, rồi cái miệng lớn như loài ếch của nó mở ra và ngoạm lấy đầu họ, nuốt chửng từng người một trong vài ngụm nhanh chóng. Cậu bé đứng chết trân cho đến khi thấy nó đang trườn lên bờ về phía mình, và rồi cậu cắm cổ chạy bán sống bán chết ra đường cái. Lẽ ra con quái vật đã tóm được cậu, nhưng cuộc trốn chạy hoảng loạn của cậu đã làm con la của chú cậu hoảng sợ, khi đó vẫn đang bị cột vào xe đẩy, khiến nó lồng lên và thu hút sự chú ý của sinh vật đó. Nó muốn con la hơn là cậu bé, vì vậy nó cuộn tròn xung quanh con vật tội nghiệp và cắn đứt đầu nó, kéo cả thi thể lẫn xe đẩy lùi xuống bờ sông.
 
 “Nó dài bao nhiêu, hả con?” vị linh mục hỏi.
 
@@ -290,9 +296,9 @@ Cậu bé lắc đầu.
 
 Cậu bé giơ tám ngón tay lên, rồi sửa lại thành chín.
 
-Một số người đàn ông trong thị trấn vẫn còn khỏe mạnh và đủ dũng cảm để rời khỏi nhà đã tụ tập tại quán rượu và uống cho đến khi họ có đủ dũng khí đi xuống sông để tìm kiếm nó. Họ mang theo rìu và gậy gộc bằng gỗ, gậy tầm vong và lưỡi hái, và họ thề trước các Thánh Martin, Michael và Denis rằng sẽ chẻ đôi sinh vật đó hoặc chết trong lúc cố gắng. Vị linh mục, người uống rượu cùng họ, đã chứng kiến những lời thề này, và đồng ý đi cùng họ, mang theo cây gậy mục vụ có hình Chúa Jesus đang chịu nỗi đau đớn thống khổ để che chở cho những người đàn ông. Tất cả sự dũng cảm nhờ hơi men của họ đều biến mất khi họ ra đến bờ sông và nhìn thấy đống đổ nát của chiếc xe đẩy, cùng những đống phân mà sinh vật đó để lại trên bờ, đầy những chiếc ủng, xương xẩu, dụng cụ bị hỏng, và thậm chí cả bộ giáp ngực rách nát của một tráng sĩ. Ngay cả khi cây cầu đã sập, dường như vẫn có một số kẻ đang cố gắng băng qua sông. Nhưng họ đã không thể sang được bờ bên kia.
+Một số người đàn ông trong thị trấn vẫn còn khỏe mạnh và đủ dũng cảm để rời khỏi nhà đã tụ tập tại quán rượu và uống cho đến khi họ có đủ dũng khí đi xuống sông để tìm kiếm nó. Họ mang theo rìu và gậy gộc bằng gỗ, gậy tầm vong và lưỡi hái, và họ thề trước các Thánh Martin, Michael và Denis rằng sẽ chẻ đôi sinh vật đó hoặc chết trong lúc cố gắng. Vị linh mục, người uống rượu cùng họ, đã chứng kiến những lời thề này, và đồng ý đi cùng họ, mang theo cây gậy mục vụ có hình Chúa Giê-su đang chịu nỗi đau đớn thống khổ để che chở cho những người đàn ông. Tất cả sự dũng cảm nhờ hơi men của họ đều biến mất khi họ ra đến bờ sông và nhìn thấy đống đổ nát của chiếc xe đẩy, cùng những đống phân mà sinh vật đó để lại trên bờ, đầy những chiếc ủng, xương xẩu, dụng cụ bị hỏng, và thậm chí cả bộ giáp ngực rách nát của một tráng sĩ. Ngay cả khi cây cầu đã sập, dường như vẫn có một số kẻ đang cố gắng băng qua sông. Nhưng họ đã không thể sang được bờ bên kia.
 
-“Việc này vượt quá sức chúng ta, các anh em,” vị linh mục nói. “Chúa tha thứ cho những lời thề chúng ta lỡ thốt ra trong sự thiếu hiểu biết. Hãy quay lại thị trấn trước khi chúng ta chuốc lấy họa vào thân bởi chính mỡ và máu của mình.”
+“Việc này vượt quá sức chúng ta, các anh em,” vị linh mục nói. “Chúa tha thứ cho những lời thề chúng ta lỡ thốt ra trong sự thiếu hiểu biết. Hãy quay lại thị trấn trước khi chúng ta nuôi nó khỏe thêm bằng chính mỡ và máu của mình.”
 
 Không ai trong số họ phản đối.
 
@@ -308,9 +314,9 @@ Vị linh mục mỉm cười với nụ cười đặc trưng và đượm bu�
 
 “Vậy tính ra chỉ đủ cho một tuần thôi nhỉ?”
 
-Vị linh mục cười lớn và định vỗ tay Thomas để bày tỏ tình thân ái, nhưng Thomas rụt cánh tay bọc giáp của mình lại với âm thanh giống như tiếng tiền được rút ra từ một ván bài ngửa. Anh giơ ngón tay ra hiệu cảnh báo nhưng vẫn đang cười. Vị linh mục cũng vậy.
+Vị linh mục cười lớn và định vỗ tay Thomas để bày tỏ tình thân ái, nhưng Thomas rụt cánh tay bọc giáp của mình lại với âm thanh giống như tiếng tiền được rút ra từ một ván bài ngửa. Gã giơ ngón tay ra hiệu cảnh báo nhưng vẫn đang cười. Vị linh mục cũng vậy.
 
-Vị linh mục nhận ra những vết muối bám trên y phục tối màu của người hiệp sĩ và những vết rỉ sét trên bộ đồ sáng màu hơn của anh. Liệu anh từng có tiểu đồng và cận vệ không? Hay một người vợ? Hoặc anh đã nhếch nhác thế này từ trước khi Đại Diệt Vong bùng phát?
+Vị linh mục nhận ra những vết muối bám trên y phục tối màu của người hiệp sĩ và những vết rỉ sét trên bộ đồ sáng màu hơn của gã. Liệu gã từng có tiểu đồng và cận vệ không? Hay một người vợ? Hoặc gã đã nhếch nhác thế này từ trước khi Đại Diệt Vong bùng phát?
 
 “Cô bé đó là gì của ngài?” vị linh mục hỏi, hất cằm về phía nơi con bé đang nằm ngủ trên chiếc nệm rơm. “Và đừng có nói là con gái ngài đấy nhé.”
 
@@ -330,7 +336,7 @@ Vị linh mục nhận ra những vết muối bám trên y phục tối màu c�
 
 “Gì cơ?” vị linh mục hỏi, ra chiều thích thú.
 
-“Một trái tim khác.”
+“Trái tim kia của nàng.”
 
 Vị linh mục nghiêng thùng rượu nhỏ để những giọt chất lỏng màu đỏ đẹp đẽ cuối cùng nhỏ giọt ra ngoài và chảy vào chiếc bình rót.
 
@@ -372,7 +378,7 @@ Thomas cười lớn.
 
 Vị linh mục cúi nhìn đôi bàn tay đang siết chặt lấy nhau.
 
-“Họ biết tôi ở đâu mà. Vài kẻ vẫn đến xưng tội; họ hét tội lỗi của mình từ ngoài lối đi và tôi hét phần hình phạt từ cửa sổ nhà mình. Dù rằng chuyện đó cũng ngưng được gần một tuần nay rồi. Dù thế nào đi nữa thì cũng chẳng còn lễ lạt gì sảng khoái nữa. Và chỗ rượu này có lẽ đang phục vụ một mục đích thiêng liêng hơn trong cái bụng của ngài đấy.”
+“Họ biết tôi ở đâu mà. Vài kẻ vẫn đến xưng tội; họ hét tội lỗi của mình từ ngoài lối đi và tôi hét phần hình phạt từ cửa sổ nhà mình. Dù rằng chuyện đó cũng ngưng được gần một tuần nay rồi. Dù thế nào đi nữa thì cũng chẳng còn Thánh lễ Misa nào nữa. Và chỗ rượu này có lẽ đang phục vụ một mục đích thiêng liêng hơn trong cái bụng của ngài đấy.”
 
 “Thế à?”
 

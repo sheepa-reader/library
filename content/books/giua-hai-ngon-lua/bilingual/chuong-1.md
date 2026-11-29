@@ -10,7 +10,7 @@
 
 <p class="para-en">And one of the fallen angels, whose name was Uzziel, said, it was for man’s sake that we were cast down, for we would not bend our knee to him; let us test the Lord and see what He will do if we afflict their mightiest kingdoms with hunger. And this angel rose from the waters of the sea and made rain; and the spikes of wheat and the ears of barley were heavy with that rain, and they fell into the mud, or withered, or went to rot; and the livestock were made sick, and they died in great numbers; and in their turn, the children of Adam knew hunger; and men devoured all there was, and there was no more. And many died. And some would go into the dead-yard and eat of the newly buried. And the babes born during those years who lived to be children had only twenty-two teeth.</p>
 
-<p class="para-vi-sub">Và một trong số các ác quỷ, tên là Uzziel, nói rằng, chính vì loài người mà chúng ta bị đày xuống đây, bởi chúng ta từ chối quỳ gối trước hắn; hãy thử thách Chúa Trời và xem Ngài sẽ làm gì nếu chúng ta giáng nạn đói xuống những vương quốc hùng mạnh nhất của chúng. Và vị thiên thần ấy trỗi dậy từ lòng biển sâu và làm mưa rơi xuống; những bông lúa mì và lúa mạch nặng trĩu hạt vì trận mưa ấy, rồi ngã rạp xuống bùn lầy, héo úa hoặc mục nát; gia súc nhiễm bệnh, chết hàng loạt; và đến lượt mình, con cháu của Adam phải nếm mùi đói khát; loài người ngấu nghiến mọi thứ có thể, cho đến khi chẳng còn gì sót lại. Rất nhiều kẻ đã chết. Và có những kẻ đi vào bãi tha ma để ăn thịt những người vừa được chôn cất. Những đứa trẻ sinh ra trong những năm ấy nếu sống sót đến tuổi trưởng thành thì cũng chỉ có hai mươi hai chiếc răng.</p>
+<p class="para-vi-sub">Và một trong số các ác quỷ, tên là Uzziel, nói rằng, chính vì loài người mà chúng ta bị đày xuống đây, bởi chúng ta từ chối quỳ gối trước hắn; hãy thử thách Chúa Trời và xem Ngài sẽ làm gì nếu chúng ta giáng nạn đói xuống những vương quốc hùng mạnh nhất của chúng. Và vị thiên thần ấy trỗi dậy từ lòng biển sâu và làm mưa rơi xuống; những bông lúa mì và lúa mạch nặng trĩu nước mưa từ trận mưa ấy, rồi ngã rạp xuống bùn lầy, héo úa hoặc mục nát; gia súc nhiễm bệnh, chết hàng loạt; và đến lượt mình, con cháu của Adam phải nếm mùi đói khát; loài người ngấu nghiến mọi thứ có thể, cho đến khi chẳng còn gì sót lại. Rất nhiều kẻ đã chết. Và có những kẻ đi vào bãi tha ma để ăn thịt những người vừa được chôn cất. Những đứa trẻ sinh ra trong những năm ấy nếu sống sót qua tuổi thơ ấu thì cũng chỉ có hai mươi hai chiếc răng.</p>
 
 <p class="para-en">And the Lord made no answer.</p>
 
@@ -18,7 +18,7 @@
 
 <p class="para-en">Now another of the fallen, whose name was Beliel, said, it was for man’s sake that the war began in Heaven; so let us try them with wars in their greatest kingdoms; and he rose through the wells of a king who ruled a mighty island, and blew pride into his mouth; and when this king spoke, he swore that he would have the crown of an even greater kingdom, which he would take with the sword. And so he came upon his neighbor’s shore under arms and with banners. Now the greater king, seeing that his land was in peril, sent out a mighty host in armor of iron and silver; and they rode against the men of the island, who shot them with arrows, even through their armor, and they died. And so the long war began.</p>
 
-<p class="para-vi-sub">Lại có một kẻ sa ngã khác, tên là Beliel, nói rằng, chính vì loài người mà cuộc chiến đã bùng nổ trong Thiên Đàng; vậy hãy thử thách chúng bằng những cuộc chiến tranh tại các vương quốc vĩ đại nhất của chúng; hắn trỗi dậy qua những giếng nước của một vị vua cai trị một hòn đảo hùng cường, và thì thầm sự kiêu ngạo vào tai vị vua ấy; để rồi khi cất lời, nhà vua thề rằng sẽ chiếm lấy vương miện của một vương quốc còn vĩ đại hơn thế bằng lưỡi gươm. Và thế là hắn kéo quân giáp trụ cùng cờ hiệu đổ bộ lên bờ biển của nước láng giềng. Vị vua hùng mạnh hơn thấy lãnh thổ bị đe dọa bèn cử một đại đạo quân trong chiến giáp sắt và bạc tiến ra; họ phi ngựa nghênh chiến những kẻ đến từ hòn đảo nọ, nhưng chúng dùng cung bắn xuyên qua cả giáp trụ của họ, khiến họ ngã gục và bỏ mạng. Và thế là cuộc chiến trường kỳ bắt đầu.</p>
+<p class="para-vi-sub">Lại có một kẻ sa ngã khác, tên là Beliel, nói rằng, chính vì loài người mà cuộc chiến đã bùng nổ trong Thiên Đàng; vậy hãy thử thách chúng bằng những cuộc chiến tranh tại các vương quốc vĩ đại nhất của chúng; hắn trỗi dậy qua những giếng nước của một vị vua cai trị một hòn đảo hùng cường, và thổi luồng kiêu ngạo vào miệng vị vua ấy; để rồi khi cất lời, nhà vua thề rằng sẽ chiếm lấy vương miện của một vương quốc còn vĩ đại hơn thế bằng lưỡi gươm. Và thế là hắn kéo quân giáp trụ cùng cờ hiệu đổ bộ lên bờ biển của nước láng giềng. Vị vua hùng mạnh hơn thấy lãnh thổ bị đe dọa bèn cử một đại đạo quân trong chiến giáp sắt và bạc tiến ra; họ phi ngựa nghênh chiến những kẻ đến từ hòn đảo nọ, nhưng chúng dùng cung bắn xuyên qua cả giáp trụ của họ, khiến họ ngã gục và bỏ mạng. Và thế là cuộc chiến trường kỳ bắt đầu.</p>
 
 <p class="para-en">And the Lord made no answer.</p>
 
@@ -50,7 +50,7 @@
 
 <p class="para-en">What then, said the wicked angel.</p>
 
-<p class="para-vi-sub">Thế thì bằng gì, vị ác quỷ cất tiếng hỏi.</p>
+<p class="para-vi-sub">Thế thì bằng gì, tên ác quỷ cất tiếng hỏi.</p>
 
 <p class="para-en">With a Great Plague, answered Lucifer.</p>
 

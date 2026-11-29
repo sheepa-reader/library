@@ -2,7 +2,7 @@
 
 <p class="para-en">The walls of God’s kingdom held. And though the devils despaired of breaking the walls and burning the deep architecture of Heaven, yet were the angels stoppered in and could not come safely out; and so, unchallenged in the middle lands, the wicked ones delighted in what they wrought there. So they resolved among them to hold the plains and the mountains in their fist, and not to suffer the cities of men to live; but rather to reign there, on the thrones of their second Hell, with the first as their footstool and the angels of God trapped above.</p>
 
-<p class="para-vi-sub">Thành lũy vương quốc của Chúa vẫn đứng vững. Và dẫu lũ ác quỷ tuyệt vọng vì không thể phá vỡ tường thành và thiêu rụi nền móng sâu thẳm của Thiên Đàng, thì các thiên thần vẫn bị bịt kín bên trong và không thể bước ra ngoài an toàn; thế nên, hoành hành vô sự chốn trần gian, lũ ác nhân tha hồ hoan hỉ trước những gì chúng tạo ra nơi ấy. Chúng bèn quyết định với nhau sẽ nắm trọn đồng bằng và núi non trong lòng bàn tay, không dung tha cho các thành phố của loài người được sống sót; mà thay vào đó sẽ trị vì ở đó, trên ngai vàng của Địa Ngục thứ hai, lấy Địa Ngục đầu tiên làm bệ gác chân và các thiên thần của Chúa bị mắc kẹt ở phía trên.</p>
+<p class="para-vi-sub">Thành lũy vương quốc của Chúa vẫn đứng vững. Và dẫu lũ ác quỷ tuyệt vọng vì không thể phá vỡ tường thành và thiêu rụi nền móng sâu thẳm của Thiên Đàng, thì các thiên thần vẫn bị bịt kín bên trong và không thể bước ra ngoài an toàn; thế nên, hoành hành vô sự chốn trần gian, lũ ác quỷ tha hồ hoan hỉ trước những gì chúng tạo ra nơi ấy. Chúng bèn quyết định với nhau sẽ nắm trọn đồng bằng và núi non trong lòng bàn tay, không dung tha cho các thành phố của loài người được sống sót; mà thay vào đó sẽ trị vì ở đó, trên ngai vàng của Địa Ngục thứ hai, lấy Địa Ngục đầu tiên làm bệ gác chân và các thiên thần của Chúa bị mắc kẹt ở phía trên.</p>
 
 <p class="para-en">They would weave sackcloth to mask the sun.</p>
 
@@ -14,7 +14,7 @@
 
 <p class="para-en">They would replace the beasts with clockwork things and the birds with dead hands that flew.</p>
 
-<p class="para-vi-sub">Chúng sẽ thay thế muôn thú bằng những cỗ máy dây cót và loài chim bằng những bàn tay chết chóc biết bay.</p>
+<p class="para-vi-sub">Chúng sẽ thay thế muôn thú bằng những cỗ máy dây cót và loài chim bằng những bàn tay tử thi biết bay.</p>
 
 <p class="para-en">It had already begun.</p>
 
@@ -34,7 +34,7 @@
 
 <p class="para-en">And a call had risen up from he who wore the sultan’s crown in the east.</p>
 
-<p class="para-vi-sub">Và một lời hiệu triệu đã vang lên từ kẻ đang đội vương miện của quốc vương ở phương Đông.</p>
+<p class="para-vi-sub">Và một lời hiệu triệu đã vang lên từ kẻ đang đội vương miện của Quốc vương Sultan ở phương Đông.</p>
 
 <p class="para-en">And men of great valor gathered in the city by the river and swore to take Jerusalem, and if they could not hold it, to put it to fire and sword.</p>
 

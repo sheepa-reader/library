@@ -1,14 +1,16 @@
 *Phần V*
 
+
+
 # CHƯƠNG BỐN MƯƠI HAI
 
-Thomas quên mất tên mình. Việc gã đã ở đó bao lâu chẳng còn mang chút ý nghĩa nào nữa. Gã bị ném từ cực hình này sang cực hình khác, bắt đầu bằng nỗi đau thể xác rồi chuyển thành tan nát cõi lòng; gã bị lột da rồi bắt phải kéo tấm da của chính mình đi phía sau, sau đó lại bị ép phải tự khâu tấm da ấy vào người, với thứ bùn đất và sỏi đá mà nó đã vơ vét nay nằm ngổn ngang bên dưới; gã bị xé tơi ra từng mảnh nhỏ, bị nhồi đầy gai nhọn rồi buộc phải khạc chúng ra, bị nhồi nhét chung với những đám đông trần truồng rồi bị luộc sôi, bị ép phải tranh giành từng ngụm nước mát hay một thoáng nhìn thấy bầu trời, và khi bọn chúng nhận ra Thomas thích đấu tranh, bọn chúng liền bắt gã phải chiến đấu hết lần này đến lần khác vì mọi thứ, suốt nhiều năm trời, cho đến khi ngay cả cơn giận dữ của gã cũng bị bẻ gãy, để rồi gã chỉ biết khóc lóc và khuất phục khi đối mặt; gã bị phản bội và sát hại bởi những kẻ gã yêu thương, rồi lại bị bắt phải sát hại và phản bội họ, rồi báng bổ họ, phanh thây họ, nôn mửa họ ra. Chẳng có gì là không bị bỏ sót.
+Thomas quên mất tên mình. Việc gã đã ở đó bao lâu chẳng còn mang chút ý nghĩa nào nữa. Gã bị ném từ cực hình này sang cực hình khác, bắt đầu bằng nỗi đau thể xác rồi chuyển thành tan nát cõi lòng; gã bị lột da rồi bắt phải kéo tấm da của chính mình đi phía sau, sau đó lại bị ép phải tự khâu tấm da ấy vào người, với thứ bùn đất và sỏi đá mà nó đã vơ vét nay nằm ngổn ngang bên dưới; gã bị xé tơi ra từng mảnh nhỏ, bị nhồi đầy gai nhọn rồi buộc phải khạc chúng ra, bị nhồi nhét chung với những đám đông trần truồng rồi bị luộc sôi, bị ép phải tranh giành từng ngụm nước mát hay một thoáng nhìn thấy bầu trời, và khi bọn chúng nhận ra Thomas thích đấu tranh, bọn chúng liền bắt gã phải chiến đấu hết lần này đến lần khác vì mọi thứ, suốt nhiều năm trời, cho đến khi ngay cả cơn giận dữ của gã cũng bị bẻ gãy, để rồi gã chỉ biết khóc lóc và khuất phục khi đối mặt; gã bị phản bội và sát hại bởi những kẻ gã yêu thương, rồi lại bị bắt phải sát hại và phản bội họ, rồi báng bổ họ, phanh thây họ, nôn mửa họ ra. Chẳng cực hình nào bị bỏ sót.
 
 Không một điểm yếu nào lọt khỏi tầm ngắm.
 
 Vì sự kiêu ngạo đối với sức mạnh của bản thân, gã bị biến thành một món đồ chơi. Vì bản năng xác thịt của mình, gã bị tước bỏ mọi giới tính.
 
-Gã buộc phải sống lại từng lời thề mà mình từng thốt ra, dù nó có ngớ ngẩn đến đâu, liếm láp những vết thương của Chúa Kitô, chết đuối cùng Chúa Kitô trong đống phân, bị luộc chín trong dòng sữa chua của Đức Mẹ, bị đâm thọc hậu môn bởi dương vật của các Tông đồ, cho đến khi gã bị tước sạch khả năng cười cợt, hay thậm chí cả khả năng hoài nghi trước những điều quái đản nhất. Bọn chúng tước đi sự hài hước của Thomas không phải vì bản thân bọn chúng thiếu vắng sự hài hước, chắc chắn là không, mà bởi vì bọn chúng vô cùng căm phẫn khi con người lại được ban cho cả đặc ân đó.
+Gã buộc phải sống lại từng câu chửi thề mà mình từng buông ra, dù nó có ngớ ngẩn đến đâu, liếm láp những vết thương của Chúa Kitô, chết đuối cùng Chúa Kitô trong đống phân, bị luộc chín trong dòng sữa chua của Đức Mẹ, bị đâm thọc hậu môn bởi dương vật của các Tông đồ, cho đến khi gã bị tước sạch khả năng cười cợt, hay thậm chí cả khả năng hoài nghi trước những điều quái đản nhất. Bọn chúng tước đi sự hài hước của Thomas không phải vì bản thân bọn chúng thiếu vắng sự hài hước, chắc chắn là không, mà bởi vì bọn chúng vô cùng căm phẫn khi con người lại được ban cho cả đặc ân đó.
 
 Địa Ngục vừa biến hóa khôn lường lại vừa cứng nhắc, vừa tầm thường lại vừa gây sốc, vừa đau đớn lại vừa tê liệt, vừa thiêu đốt lại vừa băng giá, nhưng hơn hết thảy, nó là sự thật.
 
@@ -72,13 +74,13 @@ Thứ từng là Thomas cất tiếng kêu khàn đục qua cái miệng há h�
 
 Thomas chưa từng chứng kiến cảnh tượng nào đẹp đẽ đến thế; gã đã quên mất vẻ đẹp thực sự là gì.
 
-Lại một sự phản bội nữa
+*Lại một sự phản bội nữa*
 
-Đây chỉ là những hình thù giả dối được phái đến để khơi gợi ký ức
+*Đây chỉ là những hình thù giả dối được phái đến để khơi gợi ký ức*
 
-Và ký ức chính là nỗi đau
+*Và ký ức chính là nỗi đau*
 
-Sự thật duy nhất ở chốn này
+*Sự thật duy nhất ở chốn này*
 
 Thomas nhắm nghiền mắt lại trước bọn chúng và chờ đợi những đợt tra tấn tiếp theo bắt đầu. Gã cảm nhận được sự ấm áp từ Delphine đang đến gần hơn, quỳ xuống ngay trước mặt gã.
 
@@ -100,27 +102,27 @@ Người mà Thomas từng yêu thương như con gái, và hơn thế nữa, n�
 
 Thomas nổi giận.
 
-Đây là ảo ảnh hoàn hảo nhất mà bọn chúng từng tạo ra, nhưng không phải lần đầu tiên. Đã bao nhiêu lần chúng sai Delphine đến vẫy gọi rồi lại bỏ rơi anh, đã bao nhiêu lần đôi tay anh khước từ mọi mệnh lệnh phải dừng lại trong lúc anh bóp nghẹt sự sống khỏi cô bé, cưỡng bức cô bé hay xẻ thịt cô bé như một con cừu non?
+Đây là ảo ảnh hoàn hảo nhất mà bọn chúng từng tạo ra, nhưng không phải lần đầu tiên. Đã bao nhiêu lần chúng sai Delphine đến vẫy gọi rồi lại bỏ rơi gã, đã bao nhiêu lần đôi tay gã khước từ mọi mệnh lệnh phải dừng lại trong lúc gã bóp nghẹt sự sống khỏi cô bé, cưỡng bức cô bé hay xẻ thịt cô bé như một con cừu non?
 
 Thomas mở mắt, và Delphine vẫn ở đó.
 
-TA NHÌN THẤY MÀY ĐỒ KHỐN
+*TA NHÌN THẤY MÀY ĐỒ KHỐN*
 
 Thomas nhổ nước bọt vào mặt Delphine và cô bé mỉm cười.
 
-Ta hiểu mà.
+*Ta hiểu mà.*
 
-Biến đi.
+*Biến đi.*
 
-Không thể thiếu ngươi được, Thomas.
+*Không thể thiếu ngươi được, Thomas.*
 
-Mày vừa gọi tao là gì?
+*Mày vừa gọi tao là gì?*
 
-Tên của ngươi. Ngươi có muốn nghe lại lần nữa không?
+*Tên của ngươi. Ngươi có muốn nghe lại lần nữa không?*
 
-Tao không sập bẫy đâu.
+*Tao không sập bẫy đâu.*
 
-Ta sẽ đợi.
+*Ta sẽ đợi.*
 
 Những sinh vật ghê rợn gầm rú sau lưng Delphine, chồm lên cắn xé, nhưng chẳng con nào dám bước vào thứ ánh sáng tỏa ra bao bọc lấy cô bé và chiếc xe bò. Thomas trân trân nhìn Delphine suốt một ngày một đêm, hoặc có vẻ như dài đằng đẵng là thế ở chốn này, nơi thời gian đã bị đày ải đến mức chẳng còn hình thù gì nữa.
 
@@ -130,77 +132,77 @@ Những thứ gớm ghiếc xung quanh ngừng gầm rú, quay phắt lại nhì
 
 Sáu vị vương công Địa Ngục, mỗi kẻ cao bằng bức tường thành bên ngoài, giáng xuống từ vòm trời, mang theo thi thể đang bốc khói của một vị thiên thần đẹp đến mức vượt quá sức tưởng tượng của con người, tấm thân rũ rượi buông thõng như một vị tử đạo trong vòng tay chúng khi chúng nghiến ken két hàm răng rồi mang người lao xuống qua lòng đất, tiến thẳng vào những hầm mộ sâu thẳm nhất, kín đáo nhất và an toàn nhất của Địa Ngục.
 
-Làn da tái nhợt của vị thiên thần.
+*Làn da tái nhợt của vị thiên thần.*
 
-Đôi cánh của người bốc khói hệt như tờ giấy sắp bén lửa.
+*Đôi cánh của người bốc khói hệt như tờ giấy sắp bén lửa.*
 
-Lucifer đã sa ngã.
+*Lucifer đã bại trận.*
 
-Mammon giờ là Chúa tể ở đây.
+*Mammon giờ là Chúa tể ở đây.*
 
 Cuối cùng, Delphine nhìn thấy một tia tin tưởng le lói xuất hiện trong đôi mắt của Thomas.
 
-Ngươi đã sẵn sàng chưa?
+*Ngươi đã sẵn sàng chưa?*
 
 Thomas gật đầu.
 
-Khẽ khàng đến mức khó nhận ra, nhưng anh đã gật đầu.
+Khẽ khàng đến mức khó nhận ra, nhưng gã đã gật đầu.
 
-Delphine hà hơi vào đôi bàn tay Thomas để sưởi ấm sự sống trở lại. Cô bé hôn lên đôi bàn chân anh. Cô bé hôn lên trán anh.
+Delphine hà hơi vào đôi bàn tay Thomas để sưởi ấm sự sống trở lại. Cô bé hôn lên đôi bàn chân gã. Cô bé hôn lên trán gã.
 
 Cô bé mang hương thơm của gỗ tuyết tùng và của biển cả.
 
-Ngài là Ngài ấy.
+*Ngài là Ngài ấy.*
 
-Chẳng có ngài ấy hay cô ấy nào cả.
+*Chẳng có ngài ấy hay cô ấy nào cả.*
 
-Tại sao ngài không hiện diện trong hình hài mà con có thể nhận ra?
+*Tại sao ngài không hiện diện trong hình hài mà con có thể nhận ra?*
 
-Ta đã đến trong hình hài mà con sẽ đi theo ta. Ta đã đến trong hình hài mà con sẽ yêu thương ta bằng sự ngây thơ thuần khiết.
+*Ta đã đến trong hình hài mà con sẽ đi theo ta. Ta đã đến trong hình hài mà con sẽ yêu thương ta bằng sự ngây thơ thuần khiết.*
 
-Tại sao lại là con?
+*Tại sao lại là con?*
 
-Câu hỏi đó chưa từng có ai trả lời mà làm vừa lòng tất cả. Nhưng con là kẻ cuối cùng. Kẻ cuối cùng mà ta vẫn còn có thể cứu vãn.
+*Câu hỏi đó chưa từng có ai trả lời mà làm vừa lòng tất cả. Nhưng con là kẻ cuối cùng. Kẻ cuối cùng mà ta vẫn còn có thể cứu vãn.*
 
-Nhưng đây lại là Địa Ngục. Con đang ở đây mà.
+*Nhưng đây lại là Địa Ngục. Con đang ở đây mà.*
 
-Sẽ không lâu đâu.
+*Sẽ không lâu đâu.*
 
-Con đã bị đọa đày.
+*Con đã bị đọa đày.*
 
-Không còn nữa.
+*Không còn nữa.*
 
-Bóng tối ngự trị phía sau đầu Delphine, nhưng đó là màn đêm đích thực, với những vì sao nằm đúng vị trí của chúng, chẳng có sao chổi nào đến quấy rầy. Thomas đang nằm trên xe bò. Delphine cúi xuống nhìn anh.
+Bóng tối ngự trị phía sau đầu Delphine, nhưng đó là màn đêm đích thực, với những vì sao nằm đúng vị trí của chúng, chẳng có sao chổi nào đến quấy rầy. Thomas đang nằm trên xe bò. Delphine cúi xuống nhìn gã.
 
-Ta muốn hỏi ngươi một câu, Thomas.
+*Ta muốn hỏi ngươi một câu, Thomas.*
 
-Được.
+*Thưa vâng.*
 
-Ngươi có muốn nhớ lại không?
+*Ngươi có muốn nhớ lại không?*
 
-Đôi mắt Thomas ngấn lệ và anh lắc đầu, khuôn mặt méo mó vì sắp nức nở.
+Đôi mắt Thomas ngấn lệ và gã lắc đầu, khuôn mặt méo mó vì sắp nức nở.
 
-Không phải Địa Ngục. Ý ta là ta. Là chúng ta.
+*Không phải Địa Ngục. Ý ta là ta. Là chúng ta.*
 
-Con bé ư?
+*Ngài ư?*
 
-Cô bé ấy. Delphine.
+*Cô bé ấy. Delphine.*
 
-Tôi không biết. Ngài là gì?
+*Con không biết. Ngài là gì?*
 
-Ta từng là hai thực thể hòa làm một. Rồi thành một. Giờ lại là hai, tách rời nhau.
+*Ta từng là hai thực thể hòa làm một. Rồi thành một. Giờ lại là hai, tách rời nhau.*
 
-Tôi không hiểu.
+*Con không hiểu.*
 
-Ngươi không cần phải hiểu. Ngươi chỉ cần nói có hoặc không. Nhưng sẽ khó khăn hơn cho ngươi nếu ngươi nhớ lại. Tình yêu luôn luôn khó khăn hơn thế. Tình yêu đồng nghĩa với việc gánh chịu những đòn roi vì người khác mà chẳng màng đếm xỉa. Tình yêu là sự đánh mất bản ngã, đánh mất đối phương, và là niềm tin đối diện với mất mát.
+*Ngươi không cần phải hiểu. Ngươi chỉ cần nói có hoặc không. Nhưng sẽ khó khăn hơn cho ngươi nếu ngươi nhớ lại. Tình yêu luôn luôn khó khăn hơn thế. Tình yêu đồng nghĩa với việc gánh chịu những đòn roi vì người khác mà chẳng màng đếm xỉa. Tình yêu là sự đánh mất bản ngã, đánh mất đối phương, và là đức tin vào cái chết của mọi mất mát.*
 
 Đôi mắt xám ấy.
 
 Đôi mắt xám ấy thấu suốt từng ngóc ngách trong tâm hồn Thomas, ôm ấp cả những phần mạnh mẽ lẫn những phần yếu đuối bằng một sự bao dung đồng điệu.
 
-Có.
+*Có.*
 
-Tôi đồng ý.
+*Con xin vâng.*
 
 Delphine bước lên phía trước xe bò và cầm lấy dây cương.
 

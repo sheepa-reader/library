@@ -1,30 +1,32 @@
 *Phần IV*
 
+
+
 # CHƯƠNG BA MƯƠI LĂM
 
 Cậu thiếu niên phục vụ cho vị y sư của Đức Giáo Hoàng thức dậy từ chiếc giường nhỏ ở đầu bên kia căn phòng và cầm một cây nến bước đến chỗ chủ nhân, người đang rên rỉ và oằn mình trong một cơn ác mộng khác. Đã bao nhiêu đêm liên tiếp cậu thấy ông bị làm phiền bởi những giấc mơ như thế này? Cậu biết vị y sư, Maître de Chauliac, là một người tốt, và tự hỏi những ác quỷ nào có thể hành hạ một con người nhân hậu đến vậy.
 
 Đây là cơn ác mộng tồi tệ nhất từ trước tới nay.
 
-Cậu rướn người lại gần để quan sát, nhưng cẩn thận không để sáp nến nhỏ lên đôi má đầy đặn hay chiếc mũi to của người đàn ông. Việc đó sẽ giống như câu chuyện mà ông từng kể cho cậu nghe về một người phụ nữ tò mò đã xua đuổi một vị thiên thần. Có phải là thiên thần không? Có lẽ chỉ là một cậu bé có đôi cánh. Vị maître đã kể cho cậu quá nhiều câu chuyện đến mức cậu không thể nhớ rạch ròi tất cả.
+Cậu rướn người lại gần để quan sát, nhưng cẩn thận không để sáp nến nhỏ lên đôi má đầy đặn hay chiếc mũi to của người đàn ông. Việc đó sẽ giống như câu chuyện mà ông từng kể cho cậu nghe về một người phụ nữ tò mò đã xua đuổi một vị thiên thần. Có phải là thiên thần không? Có lẽ chỉ là một cậu bé có đôi cánh. Vị *maître* đã kể cho cậu quá nhiều câu chuyện đến mức cậu không thể nhớ rạch ròi tất cả.
 
-“Maître?” cậu cất lời, nhưng rất khẽ.
+*“Maître?”* cậu cất lời, nhưng rất khẽ.
 
-Cậu đã học được cách không đánh thức ông trong những lúc như thế này, nhưng cậu rất muốn chấm dứt giấc mơ cụ thể ấy. Con người có chết vì những giấc mơ không? Cậu sẽ cố gắng nhớ để hỏi bác sĩ vào buổi sáng. Tuy nhiên, không phải tối nay, cậu thầm nghĩ. Cậu đứng đó với ngọn nến sẵn sàng soi đường cho bất cứ thứ gì vị maître có thể yêu cầu.
+Cậu đã học được cách không đánh thức ông trong những lúc như thế này, nhưng cậu rất muốn chấm dứt giấc mơ cụ thể ấy. Con người có chết vì những giấc mơ không? Cậu sẽ cố gắng nhớ để hỏi bác sĩ vào buổi sáng. Tuy nhiên, không phải tối nay, cậu thầm nghĩ. Cậu đứng đó với ngọn nến sẵn sàng soi đường cho bất cứ thứ gì vị *maître* có thể yêu cầu.
 
-Rượu, cậu bé nghĩ.
+*Rượu,* cậu bé nghĩ.
 
-Những giấc mơ tồi tệ nhất luôn đánh thức ông ấy và ông sẽ đòi ta rót rượu.
+*Những giấc mơ tồi tệ nhất luôn đánh thức ông ấy và ông sẽ đòi ta rót rượu.*
 
-Nhưng nếu ta rót rượu mà ông ấy không tỉnh giấc, ta sẽ phải đổ nó lại vào bình và cọ rửa chiếc cốc để mấy con côn trùng nhỏ không chui vào đó.
+*Nhưng nếu ta rót rượu mà ông ấy không tỉnh giấc, ta sẽ phải đổ nó lại vào bình và cọ rửa chiếc cốc để mấy con côn trùng nhỏ không chui vào đó.*
 
-Hãy rót rượu đi, Tristan.
+*Hãy rót rượu đi, Tristan.*
 
 Cậu cầm một chiếc cốc nhỏ tráng men trên kệ và rót rượu từ một chiếc bình thiếc có ba chân gà. Cậu rất thích chiếc bình đó, cũng như rất thích mùi hương của rượu. Dù vậy, dạo gần đây thì không hẳn. Có gì đó không ổn, giống như một chút mùi thối rữa. Phải chăng họ đã đợi quá muộn mới thu hoạch nho? Cậu từng làm phụ việc cho một thợ làm bánh, và từng nghĩ đến chuyện phấn đấu để trở thành quản gia kiêm trông coi hầm trái cây của Đức Giáo Hoàng nằm dưới chân tháp nhà bếp, bởi cậu rất giỏi trong việc đánh hơi thấy sự mục rữa. Mẹ cậu nói rằng cậu sở hữu chiếc mũi của một chú chó. Nhưng vị bác sĩ vĩ đại đã nhận ra cậu là một đứa trẻ lanh lợi thế nào và kéo cậu rời khỏi nhà bếp để thay thế cho người phụ việc trước đó đã chết vì bệnh dịch hạch.
 
 Thực ra, ba trợ lý của bác sĩ đã chết vì bệnh dịch hạch, nhưng vị bác sĩ nhân hậu thì chưa từng mắc phải.
 
-Vẫn chưa, ông hẳn đã đính chính như vậy. Hoặc ông có thể đã nói insh’allah, một từ mà cậu học được từ các văn bản tiếng Ả Rập. Nó có nghĩa đại loại như Nguyện xin ơn trên chứng giám, nhưng Tristan không hiểu tại sao ông không nói thẳng như thế cho rồi.
+*Vẫn chưa,* ông hẳn đã đính chính như vậy. Hoặc ông có thể đã nói *insh’allah*, một từ mà cậu học được từ các văn bản tiếng Ả Rập. Nó có nghĩa đại loại như *Nguyện xin ơn trên chứng giám*, nhưng Tristan không hiểu tại sao ông không nói thẳng như thế cho rồi.
 
 “Tristan.”
 
@@ -32,7 +34,7 @@ Vị bác sĩ lúc này đã ngồi dậy, đôi mắt to thân thiện của ô
 
 “Tristan, giúp ta mặc y phục.”
 
-“Vâng, thưa maître. Ngài có chắc không? Vẫn còn lâu mới đến sáng.”
+“Vâng, thưa *maître*. Ngài có chắc không? Vẫn còn lâu mới đến sáng.”
 
 “Cứ chuẩn bị quần áo giúp ta, làm ơn.”
 
@@ -62,17 +64,17 @@ Giờ thì họ lại rời đi, cậu bé vội vã rảo bước để theo k�
 
 Một người đàn ông rên rỉ vang lên trong bóng tối phía trước họ.
 
-Hầm ngục.
+*Hầm ngục.*
 
-Đây chính là hầm ngục.
+*Đây chính là hầm ngục.*
 
-Họ nhốt những tên trộm và phù thủy ở đây.
+*Họ nhốt những tên trộm và phù thủy ở đây.*
 
 Tristan vốn đặt trọn niềm tin sâu sắc vào Maître de Chauliac, nên mãi cho đến khoảnh khắc ấy, cậu mới cảm thấy sợ hãi.
 
 “Ở đây chúng ta không chữa bệnh cho người, thưa vị lương y tài giỏi, mà là bẻ gãy họ. Ta nghĩ ngài đã nhầm tầng rồi đấy.”
 
-Khu ngục tối từng bị bỏ hoang đến mức trở thành nơi cất trữ xe đẩy và dụng cụ cũ trong những năm đầu của triều đại vị Giáo hoàng mang cái tên Clement mỉa mai ấy, nay đã hồi sinh trở lại. Sournois, trước kia là một thợ rèn, đã được chính vị Clement đầy biến chất và bất nhân này chọn riêng để đứng đầu cái gọi là cánh ngục tối mới của cung điện, nơi giam giữ những kẻ thù chống lại sự bình yên của Chúa và, khi cần thiết, sẽ được đem ra tra khảo. Gã đàn ông đang bị treo thòng lọng bằng đôi tay với đôi chân tơi tả trông như vừa được hỏi một câu hỏi vô cùng nghiêm trọng, một câu hỏi mà d’Évreux không thể hoặc không chịu tiết lộ câu trả lời.
+Khu ngục tối từng bị bỏ hoang đến mức trở thành nơi cất trữ xe đẩy và dụng cụ cũ trong những năm đầu của triều đại vị Giáo hoàng mang cái tên Clement rất hợp với ngài, nay đã hồi sinh trở lại. Sournois, trước kia là một thợ rèn, đã được chính vị Clement đầy biến chất và bất nhân này chọn riêng để đứng đầu cái gọi là cánh ngục tối mới của cung điện, nơi giam giữ những kẻ thù chống lại sự bình yên của Chúa và, khi cần thiết, sẽ được đem ra tra khảo. Gã đàn ông đang bị treo thòng lọng bằng đôi tay với đôi chân tơi tả trông như vừa được hỏi một câu hỏi vô cùng nghiêm trọng, một câu hỏi mà d’Évreux không thể hoặc không chịu tiết lộ câu trả lời.
 
 Vị bác sĩ nhận thấy với một sự ghê tởm nhất định rằng người đàn ông đó không còn núm vú lẫn móng tay, và đôi vai đã bị trật khớp.
 
@@ -98,7 +100,7 @@ Sournois tiến lại gần vị bác sĩ hơn, nhưng vị bác sĩ không hề
 
 Vị bác sĩ nhận thức rõ lớp mồ hôi lạnh bắt đầu túa ra bên dưới lớp áo choàng.
 
-Xin chớ đến lúc này, làm ơn đừng đến lúc này, insh’allah.
+*Xin chớ đến lúc này, làm ơn đừng đến lúc này,* insh’allah.
 
 “Còn ta có lệnh từ vị Clement nhân từ rằng d’Évreux phải rời đi cùng ta. Chắc ngươi nhận ra con dấu đó chứ,” vị bác sĩ nói, đồng thời trao tờ giấy da cho đối phương, người đã nhận ra tên mình ở mặt ngoài và bẻ gãy con dấu.
 
@@ -118,7 +120,7 @@ Thomas thấy lạnh buốt.
 
 Thomas đau đớn dữ dội ở rất nhiều nơi đến mức một thứ cảm giác tê dại kỳ lạ đã bao trùm lấy cơ thể anh. Nỗi khổ lớn nhất của anh lúc này là cái lạnh, thứ cảm giác như thể sẽ chẳng bao giờ chịu rời khỏi người anh.
 
-Thomas không biết kẻ đã đẩy xe đưa anh ra khỏi hầm ngục tối và đi qua một cánh cửa dành cho ngựa với xe là ai, nhưng anh linh cảm rằng mình đã chết nếu cứ ở lại đó. Không phải vì những vết thương. Có cái gì đó đang tìm đến anh, và anh vừa mới trốn thoát được. Nếu ở lại, anh không chỉ chết, mà sẽ chết ngoạn mục.
+Thomas không biết kẻ đã đẩy xe đưa anh ra khỏi hầm ngục tối và đi qua một cánh cửa dành cho ngựa với xe là ai, nhưng anh linh cảm rằng mình đã chết nếu cứ ở lại đó. Không phải vì những vết thương. Có cái gì đó đang tìm đến anh, và anh vừa mới trốn thoát được. Nếu ở lại, anh không chỉ chết, mà sẽ chết thảm khốc.
 
 Kinh hoàng.
 
@@ -180,7 +182,7 @@ Có thứ gì đó đang nhô lên từ dưới sông, được ánh trăng chi�
 
 Một người đàn ông.
 
-Một người đàn ông mặc bộ giáp rỉ sét, tay cầm chuôi một thanh gươm dài có hình thánh giá.
+Một người đàn ông mặc bộ giáp rỉ sét, tay nắm lấy lưỡi một thanh gươm dài giơ ngược thành hình thánh giá.
 
 Một người đàn ông vạm vỡ với bộ râu điểm bạc và khuôn mặt đầy sẹo.
 
@@ -188,9 +190,9 @@ Một người đàn ông vạm vỡ với bộ râu điểm bạc và khuôn m�
 
 Thomas yếu ớt lắc cái đầu tơi tả vốn không thực sự là của mình.
 
-Thân xác thật của Thomas bước lên từ dòng sông trong trạng thái nhỏ giọt nước, đôi mắt nhắm nghiền như kẻ mộng du.
+Thomas de Givras ướt sũng bước lên từ dòng sông trong trạng thái nhỏ giọt nước, đôi mắt nhắm nghiền như kẻ mộng du.
 
-Delphine tránh đường cho bóng hình đang rỉ nước ấy, và nó tiến đến chiếc xe kéo. Thomas đang sợ hãi. Phải chăng anh đã chết rồi sao?
+Delphine tránh đường cho bóng hình đang rỉ nước ấy, và nó tiến đến chiếc xe kéo. Thomas đang sợ hãi. Phải chăng gã đã chết rồi sao?
 
 Thomas nhìn chính mình cúi người xuống, tiến lại gần hơn.
 
@@ -198,19 +200,19 @@ Những giọt nước nhỏ tong tong lên người anh.
 
 Thomas cảm thấy vô cùng chóng mặt và thế giới đang tối sầm lại.
 
-Lúc này, anh đang được chính cái miệng của mình hôn, không phải kiểu hôn của những kẻ yêu nhau bằng lưỡi, mà là nụ hôn của những người tình thực sự khi họ trao nhau hơi thở.
+Lúc này, gã đang được chính cái miệng của mình hôn, không phải kiểu hôn của những kẻ yêu nhau bằng lưỡi, mà là nụ hôn của những người tình thực sự khi họ trao nhau hơi thở.
 
-Anh thở ra từ buồng phổi của vị bá tước và hít vào buồng phổi của chính mình.
+Gã thở ra từ buồng phổi của vị bá tước và hít vào buồng phổi của chính mình.
 
-Con tàu linh hồn của anh tròng trành rời khỏi cái thân xác giả tạo kia.
+Con tàu linh hồn của gã tròng trành rời khỏi cái thân xác giả tạo kia.
 
 Và nhập vào thân xác thật của mình.
 
-Anh mở mắt ra.
+Gã mở mắt ra.
 
-Thi thể của vị bá tước giờ đây giật nảy lên một cái, rồi hai cái, chỉ có điều lúc này nó đang nằm ở bên dưới anh. Cái miệng của anh, cái miệng thực sự của anh, đang áp lên cái xác chết, và anh ngẩng phắt dậy. Anh hít một hơi thật sâu, bầu không khí tràn ngập vào buồng phổi lực lưỡng, hai bàn tay bấu chặt lại, sẵn sàng vớ lấy vũ khí hay cần gạt hoặc bám víu vào những trụ cột của ngôi đền. Anh đã mạnh mẽ trở lại. Anh luồn tay cào qua bộ râu rậm rạp và giật nhẹ mái tóc dài của mình.
+Thi thể của vị bá tước giờ đây giật nảy lên một cái, rồi hai cái, chỉ có điều lúc này nó đang nằm ở bên dưới gã. Cái miệng của gã, cái miệng thực sự của gã, đang áp lên cái xác chết, và gã ngẩng phắt dậy. Gã hít một hơi thật sâu, bầu không khí tràn ngập vào buồng phổi lực lưỡng, hai bàn tay bấu chặt lại, sẵn sàng vớ lấy vũ khí hay cần gạt hoặc bám víu vào những trụ cột của ngôi đền. Gã đã mạnh mẽ trở lại. Gã luồn tay cào qua bộ râu rậm rạp và giật nhẹ mái tóc dài của mình.
 
-Anh bật cười, và Delphine cũng cười theo, ra hiệu bảo anh giữ im lặng khi anh khoác chiếc áo choàng của thầy thuốc ra ngoài bộ giáp lạnh lẽo còn đang ướt sũng.
+Gã bật cười, và Delphine cũng cười theo, ra hiệu bảo gã giữ im lặng khi gã khoác chiếc áo choàng của thầy thuốc ra ngoài bộ giáp lạnh lẽo còn đang ướt sũng.
 
 Bấy giờ cô bé cúi xuống đặt một nụ hôn lên má cái xác chết nằm trên xe kéo.
 

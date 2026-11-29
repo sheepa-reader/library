@@ -1,5 +1,7 @@
 *Phần I*
 
+
+
 # CHƯƠNG HAI
 
 <p class="para-en">Thomas and the girl slept in the barn on separate piles of rotten hay with the droopy-eyed man tied up in the donkey’s old stall. He didn’t make trouble in the evening because he knew how close to dying he had been, but near morning he forgot and woke Thomas up.</p>
@@ -56,7 +58,7 @@
 
 <p class="para-en">“No. They’ll want to see Jesus coming.”</p>
 
-<p class="para-vi-sub">“Không. Bọn họ sẽ muốn nhìn thấy Chúa Jesus đang đến.”</p>
+<p class="para-vi-sub">“Không. Bọn họ sẽ muốn nhìn thấy Chúa Giê-su đang đến.”</p>
 
 <p class="para-en">“At least the rooster’s dead. There’s one happy thing. Will you leave me my sword and crossbow?”</p>
 
@@ -92,23 +94,23 @@
 
 <p class="para-en">He went over to Jacquot and punched him with his mailed fist until the man lost consciousness and loosed his bowels.</p>
 
-<p class="para-vi-sub">Anh bước tới chỗ Jacquot và đấm gã bằng nắm đấm bọc sắt cho đến khi gã bất tỉnh và đại tiện ra quần.</p>
+<p class="para-vi-sub">Gã bước tới chỗ Jacquot và đấm gã bằng nắm đấm bọc sắt cho đến khi gã bất tỉnh và đại tiện ra quần.</p>
 
 <p class="para-en">The smell offended Thomas, so he walked over to the barn door and breathed in the morning air, which was cool and good. A very few stars were twinkling in a clear sky just beginning to lighten in the east. It was too light to see the comet, and he was glad for that. He didn’t want anything else to worry about just now.</p>
 
-<p class="para-vi-sub">Mùi hôi thối làm Thomas khó chịu, thế nên anh bước ra cửa kho lúa và hít thở bầu không khí buổi sáng vừa mát mẻ lại vừa trong lành. Vài ngôi sao nhỏ đang lấp lánh trên bầu trời quang đãng vừa bắt đầu hửng sáng ở phương Đông. Trời quá sáng để nhìn thấy sao chổi, và anh cảm thấy nhẹ nhõm vì điều đó. Anh chẳng muốn phải bận tâm thêm điều gì nữa vào lúc này.</p>
+<p class="para-vi-sub">Mùi hôi thối làm Thomas khó chịu, thế nên gã bước ra cửa kho lúa và hít thở bầu không khí buổi sáng vừa mát mẻ lại vừa trong lành. Vài ngôi sao nhỏ đang lấp lánh trên bầu trời quang đãng vừa bắt đầu hửng sáng ở phương Đông. Trời quá sáng để nhìn thấy sao chổi, và anh cảm thấy nhẹ nhõm vì điều đó. Gã chẳng muốn phải bận tâm thêm điều gì nữa vào lúc này.</p>
 
 <p class="para-en">The girl was making noise in her sleep, just sounds at first, but then she said, “Papa…Papa…They see you through the painting. The little boys…are devils. Get away from it.” Thomas woke her then, his huge hand swallowing her shoulder as he shook her.</p>
 
-<p class="para-vi-sub">Cô bé đang phát ra những âm thanh trong giấc ngủ, thoạt đầu chỉ là những tiếng ú ớ, nhưng rồi con bé nói, “Cha ơi… Cha ơi… Bọn chúng nhìn cha qua bức tranh kìa. Mấy đứa trẻ… là lũ quỷ. Tránh xa nó ra đi.” Thomas liền đánh thức con bé dậy, bàn tay khổng lồ của anh ôm trọn lấy vai nó khi anh lay người nó.</p>
+<p class="para-vi-sub">Cô bé đang phát ra những âm thanh trong giấc ngủ, thoạt đầu chỉ là những tiếng ú ớ, nhưng rồi con bé nói, “Cha ơi… Cha ơi… Bọn chúng nhìn cha qua bức tranh kìa. Mấy đứa trẻ… là lũ quỷ. Tránh xa nó ra đi.” Thomas liền đánh thức con bé dậy, bàn tay khổng lồ của gã ôm trọn lấy vai nó khi gã lay người nó.</p>
 
 <p class="para-en">She looked warily up at him at first, and then she remembered him as the man who had protected her. Then she remembered more and looked like she might cry.</p>
 
-<p class="para-vi-sub">Thoạt đầu con bé ngước nhìn anh đầy cảnh giác, rồi nó nhớ ra anh là người đã bảo vệ mình. Sau đó nó nhớ lại nhiều hơn và trông có vẻ sắp khóc.</p>
+<p class="para-vi-sub">Thoạt đầu con bé ngước nhìn gã đầy cảnh giác, rồi nó nhớ ra gã là người đã bảo vệ mình. Sau đó nó nhớ lại nhiều hơn và trông có vẻ sắp khóc.</p>
 
 <p class="para-en">“No tears,” he said. “And no talk of devils.”</p>
 
-<p class="para-vi-sub">“Không nước mắt,” anh nói. “Và không nhắc gì đến quỷ sứ.”</p>
+<p class="para-vi-sub">“Không nước mắt,” gã nói. “Và không nhắc gì đến quỷ sứ.”</p>
 
 <p class="para-en">“I’ll try not to cry,” she said. “But I’m not sure I can stop.”</p>
 
@@ -144,11 +146,11 @@
 
 <p class="para-en">Thomas walked over to where the fat man’s severed hand still clutched the war hammer. He tried to unwrap the stiff fingers, then gave up and grabbed the hammer above them, bringing it over to where Jacquot’s crossbow lay. The girl thought he would smash the bow, but instead he smashed the crank lying next to it, beating it into junk.</p>
 
-<p class="para-vi-sub">Thomas bước đến chỗ bàn tay bị đứt lìa của gã béo vẫn đang nắm chặt cây búa chiến. Anh cố tháo những ngón tay đã cứng đờ ra, rồi bỏ cuộc và túm lấy phần cán búa phía trên chúng, mang nó đến chỗ cây nỏ của Jacquot đang nằm. Con bé tưởng anh sẽ đập nát cái nỏ, nhưng thay vào đó anh lại đập nát phần tay quay lên dây nỏ nằm bên cạnh, đánh tơi nó thành một đống phế liệu.</p>
+<p class="para-vi-sub">Thomas bước đến chỗ bàn tay bị đứt lìa của gã béo vẫn đang nắm chặt cây búa chiến. Gã cố tháo những ngón tay đã cứng đờ ra, rồi bỏ cuộc và túm lấy phần cán búa phía trên chúng, mang nó đến chỗ cây nỏ của Jacquot đang nằm. Con bé tưởng gã sẽ đập nát cái nỏ, nhưng thay vào đó gã lại đập nát phần tay quay lên dây nỏ nằm bên cạnh, đánh tơi nó thành một đống phế liệu.</p>
 
 <p class="para-en">“Why not the bow?” said the girl. He looked at her standing with her delicate arms and legs and thought how odd it was that children were small, and that they found this normal. He could not remember being small. What must he look like to her, standing so far above her, holding that murderous hammer? What did it feel like to know you lived or died at the whim of the giants around you?</p>
 
-<p class="para-vi-sub">“Sao lại không đập nỏ?” cô bé hỏi. Anh nhìn con bé đang đứng với đôi tay và đôi chân mảnh dẻ và nghĩ thật kỳ lạ khi trẻ con lại nhỏ bé đến thế, và rằng chúng coi điều đó là bình thường. Anh không thể nhớ nổi hồi nhỏ mình trông ra sao. Trông anh như thế nào trong mắt con bé, khi đứng sừng sững cao hơn nó và cầm cây búa chết chóc ấy? Cảm giác thế nào khi biết rằng sống hay chết đều nằm ở sự bất chợt của những kẻ khổng lồ xung quanh mình?</p>
+<p class="para-vi-sub">“Sao lại không đập nỏ?” cô bé hỏi. Gã nhìn con bé đang đứng với đôi tay và đôi chân mảnh dẻ và nghĩ thật kỳ lạ khi trẻ con lại nhỏ bé đến thế, và rằng chúng coi điều đó là bình thường. Gã không thể nhớ nổi hồi nhỏ mình trông ra sao. Trông gã như thế nào trong mắt con bé, khi đứng sừng sững cao hơn nó và cầm cây búa chết chóc ấy? Cảm giác thế nào khi biết rằng sống hay chết đều nằm ở sự bất chợt của những kẻ khổng lồ xung quanh mình?</p>
 
 <p class="para-en">“Why not the bow?” she said again, a little louder.</p>
 
@@ -160,7 +162,7 @@
 
 <p class="para-en">It was indeed a beautiful thing, its polished cherrywood handle paneled with carved ivory depicting the Last Supper.</p>
 
-<p class="para-vi-sub">Đúng là một vật phẩm tuyệt đẹp, phần tay cầm bằng gỗ anh đào đánh bóng được khảm những mảnh ngà voi chạm khắc mô tả Bữa Tiệc Ly.</p>
+<p class="para-vi-sub">Đúng là một vật phẩm tuyệt đẹp, phần tay cầm bằng gỗ gã đào đánh bóng được khảm những mảnh ngà voi chạm khắc mô tả Bữa Tiệc Ly.</p>
 
 <p class="para-en">“He’ll kill you with it.”</p>
 
@@ -192,7 +194,7 @@
 
 <p class="para-en">“We’ll talk about that in a minute. But he can’t load the crossbow until he finds another manivel. He’s not strong enough. I’m not strong enough. Hell, Samson’s not strong enough.”</p>
 
-<p class="para-vi-sub">“Chúng ta sẽ bàn chuyện đó sau một phút nữa. Nhưng hắn không thể lên dây chiếc nỏ cho đến khi tìm được một chiếc tay quay lên dây nỏ khác. Hắn không đủ sức khỏe. Địa Ngục, Samson còn chẳng đủ sức nữa là.”</p>
+<p class="para-vi-sub">“Chúng ta sẽ bàn chuyện đó sau một phút nữa. Nhưng hắn không thể lên dây chiếc nỏ cho đến khi tìm được một chiếc tay quay lên dây nỏ khác. Hắn không đủ sức. Ngay cả ta cũng không đủ sức. Khốn kiếp, Samson còn chẳng đủ sức nữa là.”</p>
 
 <p class="para-en">She walked closer to him.</p>
 
@@ -200,11 +202,11 @@
 
 <p class="para-en">“Don’t swear.”</p>
 
-<p class="para-vi-sub">“Đừng thề thốt.”</p>
+<p class="para-vi-sub">“Đừng chửi thề.”</p>
 
 <p class="para-en">“Balls to that. I’ll swear as I please.”</p>
 
-<p class="para-vi-sub">“Mặc kệ chứ. Ta thích thề thế nào thì thề.”</p>
+<p class="para-vi-sub">“Mặc kệ chứ. Ta thích chửi thế nào thì chửi.”</p>
 
 <p class="para-en">“It’s…”</p>
 
@@ -236,7 +238,7 @@
 
 <p class="para-en">The bow would have been useful for hunting if Thomas had any skill with it; he did not. He missed almost every deer, quail, and rabbit he ever shot at with bow or crossbow, and he didn’t like spearing frightened deer that the hounds had cornered. The only thing he liked to hunt was boar, because a boar would turn and fight you until you drove the spear in deep enough. That was something Thomas had a gift for.</p>
 
-<p class="para-vi-sub">Cây cung sẽ rất hữu ích cho việc săn bắn nếu Thomas có chút tài nghệ nào với nó, ngặt nỗi anh lại không có. Thomas bắn trượt hầu như mọi con hươu, chim cút và thỏ từng nhắm tới bằng cung hay nỏ, và anh không thích đâm những con hươu hoảng sợ bị bầy chó săn dồn vào góc. Món duy nhất anh thích săn là heo rừng, bởi vì heo rừng sẽ quay lại chiến đấu với anh cho đến khi anh phóng ngọn giáo ngập sâu vào thân chúng. Đó là thứ duy nhất mà Thomas có năng khiếu.</p>
+<p class="para-vi-sub">Cây cung sẽ rất hữu ích cho việc săn bắn nếu Thomas có chút tài nghệ nào với nó, ngặt nỗi gã lại không có. Thomas bắn trượt hầu như mọi con hươu, chim cút và thỏ từng nhắm tới bằng cung hay nỏ, và gã không thích đâm những con hươu hoảng sợ bị bầy chó săn dồn vào góc. Món duy nhất gã thích săn là heo rừng, bởi vì heo rừng sẽ quay lại chiến đấu với gã cho đến khi gã phóng ngọn giáo ngập sâu vào thân chúng. Đó là thứ duy nhất mà Thomas có năng khiếu.</p>
 
 <p class="para-en">“It’s ignoble to kill from far away.”</p>
 
@@ -248,7 +250,7 @@
 
 <p class="para-en">“Our Lord also said to render unto Caesar what was Caesar’s. My sword belongs to my seigneur. Or did, until the English feathered him at Crécy. Feathered me, too, but I lived. God, in His wisdom, made me a fighting man.”</p>
 
-<p class="para-vi-sub">“Chúa của chúng ta cũng bảo hãy dâng cho Caesar những gì thuộc về Caesar. Thanh kiếm của Thomas thuộc về lãnh chúa. Hoặc từng thuộc về ông ấy, cho đến khi người Anh bắn hạ ông ấy bằng mưa tên tại Crécy[2]. Họ cũng bắn cả Thomas, nhưng anh sống sót. Chúa, với sự khôn ngoan của Ngài, đã biến anh thành một kẻ chiến đấu.”</p>
+<p class="para-vi-sub">“Chúa của chúng ta cũng bảo hãy dâng cho Caesar những gì thuộc về Caesar. Thanh kiếm của ta thuộc về lãnh chúa của ta. Hoặc từng thuộc về ngài, cho đến khi người Anh bắn ngài như nhím tại Crécy[2]. Họ cũng bắn cả ta, nhưng ta sống sót. Chúa, với sự khôn ngoan của Ngài, đã biến ta thành một kẻ chiến đấu.”</p>
 
 <p class="para-en">“Yet you ride with a man who kills from far away. So what were you doing on the road with these men?”</p>
 
@@ -356,15 +358,15 @@
 
 <p class="para-en">“I’ll catch it!”</p>
 
-<p class="para-vi-sub">“Ta sẽ bắt lấy nó!”</p>
+<p class="para-vi-sub">“Ta sẽ bị lây bệnh mất!”</p>
 
 <p class="para-en">“I didn’t. You won’t.”</p>
 
-<p class="para-vi-sub">“Cháu không bắt. Ngài sẽ không bắt được đâu.”</p>
+<p class="para-vi-sub">“Cháu đâu có bị lây. Ngài cũng sẽ không bị lây đâu.”</p>
 
 <p class="para-en">“I will.”</p>
 
-<p class="para-vi-sub">“Ta sẽ bắt được.”</p>
+<p class="para-vi-sub">“Ta sẽ lây mất.”</p>
 
 <p class="para-en">She looked at him now.</p>
 
@@ -372,7 +374,7 @@
 
 <p class="para-en">“Then maybe you’ll go to Heaven if you catch it doing something good.”</p>
 
-<p class="para-vi-sub">“Vậy thì có lẽ ngài sẽ được lên Thiên Đàng nếu ngài bắt được nó khi đang làm việc thiện.”</p>
+<p class="para-vi-sub">“Vậy thì có lẽ ngài sẽ được lên Thiên Đàng nếu ngài chết vì lây bệnh khi đang làm việc thiện.”</p>
 
 <p class="para-en">Thomas went to speak but didn’t.</p>
 
@@ -380,11 +382,11 @@
 
 <p class="para-en">He hung his head and nodded.</p>
 
-<p class="para-vi-sub">Anh cúi đầu và gật nhẹ.</p>
+<p class="para-vi-sub">Gã cúi đầu và gật nhẹ.</p>
 
 <p class="para-en">The work was going to be awful. So he made the man with the drooping eye do it. Thomas stood outside the house with his sword over his shoulder, looking in, while Jacquot broke the legs off the family table and then, using the sheet beneath the dead man, pulled him onto it. He was half hysterical with fear; he had wrapped the tail of his hood around his face and wedged a pomander of lilac and lavender in next to his nose to keep the evil air out.</p>
 
-<p class="para-vi-sub">Công việc này sắp sửa vô cùng kinh khủng, thế nên anh bắt gã có đôi mắt sụp mí phải làm việc đó. Thomas đứng bên ngoài ngôi nhà với thanh kiếm vác trên vai, nhìn vào bên trong, trong khi Jacquot bẻ các chân chiếc bàn rồi dùng tấm vải liệm lót dưới người chết để kéo ông ta lên đó. Jacquot hoảng loạn đến độ nửa điên dại, quấn vạt trùm đầu quanh mặt và nhét một túi thơm thảo mộc gồm hoa đinh hương lẫn hoa oải hương cạnh mũi để ngăn luồng không khí độc hại lọt vào.</p>
+<p class="para-vi-sub">Công việc này sắp sửa vô cùng kinh khủng, thế nên gã bắt gã có đôi mắt sụp mí phải làm việc đó. Thomas đứng bên ngoài ngôi nhà với thanh kiếm vác trên vai, nhìn vào bên trong, trong khi Jacquot bẻ các chân chiếc bàn rồi dùng tấm vải liệm lót dưới người chết để kéo ông ta lên đó. Jacquot hoảng loạn đến độ nửa điên dại, quấn vạt trùm đầu quanh mặt và nhét một túi thơm thảo mộc gồm hoa đinh hương lẫn hoa oải hương cạnh mũi để ngăn luồng không khí độc hại lọt vào.</p>
 
 <p class="para-en">“A lot of good the pomander did them,” Jacquot said, heaving the corpse onto the board. He was barely audible through the cloth and over the flies. “I mean, by Saint Louis and his whoring oak tree. If this goddamned thing worked, he’d be out here dancing a jig with us. Instead he’s reeking to God’s feet, and ready to split for the worms in him, and I’m next. You’ve murdered me, making me do this.”</p>
 
@@ -416,7 +418,7 @@
 
 <p class="para-en">“Who’s got a headache? You weren’t beaten half to death last night. You didn’t shit yourself and then dig a grave and then…”</p>
 
-<p class="para-vi-sub">“Ai mới là kẻ nhức đầu chứ? Đêm qua ngài có bị đánh gần chết đâu, ngài đâu có tè dầm ra quần rồi tự tay đào mộ và rồi…”</p>
+<p class="para-vi-sub">“Ai mới là kẻ nhức đầu chứ? Đêm qua ngài có bị đánh gần chết đâu, ngài đâu có đại tiện ra quần rồi tự tay đào mộ và rồi…”</p>
 
 <p class="para-en">He stopped talking when the little girl approached him. He had the corpse ready to dump into the shallow hole, but she came up to it and put a small blackthorn wood cross in its hand.</p>
 
@@ -500,7 +502,7 @@
 
 <p class="para-en">She narrowed her eyes yet further at him, which made him think her papa had a slow hand for hitting.</p>
 
-<p class="para-vi-sub">Cô bé lại càng nheo mắt nhìn Thomas nhiều hơn, điều đó khiến gã nghĩ rằng cha con bé là một kẻ ra đòn không mấy nhanh nhẹn.</p>
+<p class="para-vi-sub">Cô bé lại càng nheo mắt nhìn Thomas nhiều hơn, điều đó khiến gã nghĩ rằng cha con bé ít khi mạnh tay đòn roi với con.</p>
 
 <p class="para-en">“Don’t pull a face at me. Hand me that sack you brought out.”</p>
 
@@ -776,7 +778,7 @@
 
 <p class="para-en">“A witch. Jesus Christ bleeding, I’m about to go on the road with a small, weird witch.”</p>
 
-<p class="para-vi-sub">“Đúng là đồ phù thủy. Chúa Jesus đổ máu thật rồi, ta sắp phải lên đường cùng một con nhóc phù thủy kỳ quặc nhỏ bé.”</p>
+<p class="para-vi-sub">“Đúng là đồ phù thủy. Chúa Giê-su đổ máu thật rồi, ta sắp phải lên đường cùng một con nhóc phù thủy kỳ quặc nhỏ bé.”</p>
 
 <p class="para-en">She wiped tears from her cheeks with the insides of her wrists. She looked like a wild little peasant brat. Who would ever agree to take her in?</p>
 

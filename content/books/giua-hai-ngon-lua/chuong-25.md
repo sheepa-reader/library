@@ -1,5 +1,7 @@
 *Phần III*
 
+
+
 # CHƯƠNG HAI MƯƠI HAI
 
 “Tôi đã bảo cha đi ngủ cơ mà,” Thomas thì thầm với vị linh mục.
@@ -20,7 +22,7 @@ Họ đứng ở phần đầu của chiếc bè, nhìn mặt trời cam béo tr
 
 Cả hai người đàn ông quay lại nhìn những kẻ đang cầm bánh lái, những người đang đẩy qua đẩy lại bằng đôi tay nâu vạm vỡ để tăng thêm chút tốc độ. Người trẻ hơn trong hai kẻ đó bị cụt một tai.
 
-Một tên trộm.
+*Một tên trộm.*
 
 Gã thuyền trưởng ngồi trên đỉnh cabin, ăn cá trích muối và uống bia từ một cái túi da dê. Gã là một kẻ gầy gò, không đáng tin nhưng cực kỳ thông minh với đôi mắt lác cách biệt rõ rệt nhất mà Thomas từng thấy. Trong lúc thương lượng cái giá cắt cổ cho chuyến vượt sông với những kẻ đi sông này — rõ ràng bọn chúng giống cướp hơn là phu lái bè — thật khó để nhận ra gã thuyền trưởng đang đặt ánh mắt ở đâu. Gã chắc chắn đã tận dụng lợi thế này trong kinh doanh cũng như chiến tranh, mặc dù gã rõ ràng không bằng một nửa chiến binh như gã phó thuyền của mình.
 
@@ -70,7 +72,7 @@ Gã thuyền trưởng chuyển sự chú ý đến nơi vị tu sĩ đang nổi
 
 “Việc biết tên của vạn vật rất quan trọng,” hắn nói, như thể đang tự nói với chính mình.
 
-Thomas bừng tỉnh khi những ngón tay của Delphine véo mũi anh. Anh gạt phắt tay cô bé đi và với lấy chuôi kiếm, nhưng em đặt một ngón tay lên môi rồi ra hiệu chỉ hướng. Lúc đó trời vừa hừng sáng. Dòng sông trông giống như tấm gương phản chiếu chính nó từ đêm hôm trước, vẫn là ánh sáng hồng cam ấy trên bầu trời và in bóng xuống mặt nước, chỉ là bây giờ quả cầu đỏ rực của mặt trời đang nằm ở phía bên trái họ.
+Thomas bừng tỉnh khi những ngón tay của Delphine véo mũi gã. Gã gạt phắt tay cô bé đi và với lấy chuôi kiếm, nhưng em đặt một ngón tay lên môi rồi ra hiệu chỉ hướng. Lúc đó trời vừa hừng sáng. Dòng sông trông giống như tấm gương phản chiếu chính nó từ đêm hôm trước, vẫn là ánh sáng hồng cam ấy trên bầu trời và in bóng xuống mặt nước, chỉ là bây giờ quả cầu đỏ rực của mặt trời đang nằm ở phía bên trái họ.
 
 Những người đàn ông trên sông đang vũ trang.
 
@@ -78,9 +80,9 @@ Thomas đá vào cha Matthieu, khiến vị linh mục ngồi bật dậy ngay l
 
 Chiếc bè đang tiến sát lại gần một con tàu lớn hơn, một chiếc xà lồng, chìm thấp xuống mặt nước với khoang chở đầy đá khai thác từ các mỏ gần Tournus. Nửa tá những gã vạm vỡ đứng nhìn chiếc bè đến gần; với Thomas thì rõ mồn một là bọn chúng không biết nên vũ trang để khơi mào một trận chiến hay cứ để người ta cập mạn lên tàu. Sự chần chừ của bọn chúng đã thay chúng đưa ra quyết định.
 
-Tên thuyền trưởng lúc này bước đến chỗ Thomas, bao vây lấy anh bằng mùi hành nồng nặc phát ra từ chiếc áo sơ mi màu vàng mới được nhuộm của hắn, rồi nói, “Ngài sẽ giúp chúng ta chứ. Ta ngờ rằng mọi chuyện sẽ chẳng đi đến xô xát đâu, nhưng cứ đứng sẵn gươm trong tay như thể ngài là một người của chúng ta đi.”
+Tên thuyền trưởng lúc này bước đến chỗ Thomas, bao vây lấy gã bằng mùi hành nồng nặc phát ra từ chiếc áo sơ mi màu vàng mới được nhuộm của hắn, rồi nói, “Ngài sẽ giúp chúng ta chứ. Ta ngờ rằng mọi chuyện sẽ chẳng đi đến xô xát đâu, nhưng cứ đứng sẵn gươm trong tay như thể ngài là một người của chúng ta đi.”
 
-Thomas đứng dậy, trao cho những người đồng hành một cái nhìn trấn an. Anh không tin là lũ người trên xà lồng có gan đánh nhau. Dù vậy, anh vẫn đổi chiếc mũ rơm lấy mũ trùm xích và mũ sắt của mình.
+Thomas đứng dậy, trao cho những người đồng hành một cái nhìn trấn an. Gã không tin là lũ người trên xà lồng có gan đánh nhau. Dù vậy, gã vẫn đổi chiếc mũ rơm lấy mũ trùm xích và mũ sắt của mình.
 
 “Chúng mày có biết tụi tao là ai không?” tên thuyền trưởng hét lên.
 
@@ -98,7 +100,7 @@ Tên thủy thủ xà lồng không nói gì.
 
 Nói đoạn, hắn vớ lấy một cây sào có móc ở mũi tàu rồi kéo chiếc bè áp sát vào chiếc xà lồng. Hai người chèo thuyền lúc này đang cầm nỏ, còn tên thuyền trưởng, gã tay to và Thomas đều bước lên con tàu bên cạnh. Bọn đàn ông đành chịu cảnh con thuyền của mình bị cướp sạch bách, mất sạch toàn bộ thức ăn, một thùng rượu vang và một chiếc hộp đựng tiền nhỏ mà sau đó thủy thủ đoàn sẽ bàn tán với vẻ trầm trồ thán phục, mặc dù số tiền đó ít hơn một chút so với số mà Thomas và vị linh mục mang theo cộng lại.
 
-Suốt thời gian đó, Thomas vẫn đứng trong tư thế sẵn sàng, dù anh cảm thấy vô cùng xấu hổ khi phải quay lại cái nghề nghiệp cũ kỹ của mình đến mức anh không thèm đáp lại cái nhìn đầy thù hận của một trong những gã thủy thủ trẻ tuổi trên xà lồng, kẻ có vẻ như đang tự kích động bản thân để làm chuyện dại dột.
+Suốt thời gian đó, Thomas vẫn đứng trong tư thế sẵn sàng, dù anh cảm thấy vô cùng xấu hổ khi phải quay lại cái nghề nghiệp cũ kỹ của mình đến mức gã không thèm đáp lại cái nhìn đầy thù hận của một trong những gã thủy thủ trẻ tuổi trên xà lồng, kẻ có vẻ như đang tự kích động bản thân để làm chuyện dại dột.
 
 Thay vào đó, gã đàn ông lực lưỡng mang giáp với vết sẹo trên má và chiếc mũi gãy nhìn đứa trẻ với ánh mắt ôn hòa rồi nói, “Đừng.”
 
@@ -108,7 +110,7 @@ Thay vào đó, gã đàn ông lực lưỡng mang giáp với vết sẹo trên
 
 Tên thuyền trưởng bè, tay cầm cây giáo dài, nói, “Nhưng tụi bay còn chưa bán đá cơ mà! Đây mới chỉ bằng một nửa số lượng cần thiết. Tụi bay sẽ phải thanh toán với con thuyền tiếp theo đấy. Nhưng, như một ân huệ cá nhân, ta sẽ cho phép tụi bay giữ lại hàng hóa của mình.”
 
-“Ngươi chắc chứ, Thuyền trưởng?” một trong những người chèo thuyền lên tiếng, cười khúc khích như một kẻ bắt nạt. “Đó toàn là đá hoa cương cực kỳ đẹp đấy. Ta có thể xây một cây cầu Địa Ngục bằng loại đá hoa cương như thế đấy.”
+“Ngươi chắc chứ, Thuyền trưởng?” một trong những người chèo thuyền lên tiếng, cười khúc khích như một kẻ bắt nạt. “Đó toàn là đá hoa cương cực kỳ đẹp đấy. Ta có thể xây một cây cầu tuyệt hảo bằng loại đá hoa cương như thế đấy.”
 
 “Không, Thierry. Công bằng là công bằng. Hãy để họ giữ lại đi.”
 
@@ -120,7 +122,7 @@ Tên thuyền trưởng liền đánh rơi cái vẻ mặt ngoắt đuôi như c
 
 Nói xong, tên hải tặc lé mắt dùng cây giáo đẩy ra, để mặc chiếc xà lồng chở đá hoa cương trôi dạt trên dòng nước.
 
-Chiếc bè xuôi theo dòng sông mà không gặp phải biến cố nào trong những ngày tiếp theo. Ban ngày, Delphine ngủ trên chiếc túi du lịch của Thomas và canh chừng cho anh cùng cha Matthieu khi thời gian ngủ của họ chồng chéo lên nhau, cứ thế đi thẳng đến Lyon, nơi con sông Saône hòa mình vào dòng sông Rhône được làm mát bởi sông băng rồi mang luôn tên của dòng sông đó. Đây là thị trấn lớn nhất trên sông cho đến tận Avignon, và cả thuyền trưởng lẫn hai người chèo thuyền đều sẵn sàng đánh cược với bệnh dịch để nếm trải những thú vui còn sót lại nơi đây. Gã tay to ở lại trên bè.
+Chiếc bè xuôi theo dòng sông mà không gặp phải biến cố nào trong những ngày tiếp theo. Ban ngày, Delphine ngủ trên chiếc túi du lịch của Thomas và canh chừng cho gã cùng cha Matthieu khi thời gian ngủ của họ chồng chéo lên nhau, cứ thế đi thẳng đến Lyon, nơi con sông Saône hòa mình vào dòng sông Rhône được làm mát bởi sông băng rồi mang luôn tên của dòng sông đó. Đây là thị trấn lớn nhất trên sông cho đến tận Avignon, và cả thuyền trưởng lẫn hai người chèo thuyền đều sẵn sàng đánh cược với bệnh dịch để nếm trải những thú vui còn sót lại nơi đây. Gã tay to ở lại trên bè.
 
 “Ngươi có chơi xúc xắc không?” tên hải tặc hỏi Thomas.
 
@@ -142,7 +144,7 @@ Gã đàn ông chỉ tay vào vết sẹo lõm trên má Thomas.
 
 Thomas gật đầu.
 
-“Ta có ở đó,” gã tay to nói. “Những tay nỏ người Pháp hòa lẫn vào đám quân Salamis. Ta cũng có một vết sẹo như thế,” hắn nói, lại chỉ vào vết sẹo, “nhưng ta sẽ không cho ngươi thấy nó ở đâu đâu.”
+“Ta có ở đó,” gã tay to nói. “Những tay nỏ người Pháp hòa lẫn vào đám lính Ý ăn xúc xích salami. Ta cũng có một vết sẹo như thế,” hắn nói, lại chỉ vào vết sẹo, “nhưng ta sẽ không cho ngươi thấy nó ở đâu đâu.”
 
 Thomas bật cười. Họ nhìn nhau trong chốc lát rồi quay mặt đi. Thomas chợt nhận ra rằng gã tay to đã không nhắc đến trận Crécy khi những người khác còn ở trên bờ bởi vì hắn không muốn chần chừ quá lâu trên chiến trường đó. Gã vỗ vào lưng Thomas. Chẳng còn gì khác để nói về chuyện đó nữa.
 
@@ -188,7 +190,7 @@ Trên cao Mẹ cũng cất lời hát theo.
 
 Lần đầu tiên, Thomas cho phép bản thân hy vọng rằng họ có thể đến được Avignon, và rằng bất cứ thứ gì cô bé đến để làm đều có thể được hoàn thành.
 
-Đám lái bè đã đột kích thêm hai chiếc thuyền trong ba ngày tiếp theo: một chiếc thuyền đánh cá do hai thiếu niên hoảng sợ điều khiển, cả hai đều bị cụt ngón tay, cùng người cha chỉ có một tay, kẻ đã ngoan ngoãn giao nộp chiến lợi phẩm là những con cá mập nước ngọt vô cùng kinh ngạc mà không gặp rắc rối nào. Chiếc còn lại là một chiếc thuyền buồm đáy nông cố gắng tẩu thoát. Gã tay to quay tời trong khi tay chèo trẻ tuổi và viên thuyền trưởng liên tiếp bắn những mũi tên nỏ vào con thuyền; một kẻ đội mũ trùm đầu hai màu trúng một mũi tên ở hông, và hắn tru rỉ thảm thiết trong khi hai kẻ kia tranh giành chỗ ẩn nấp hạn hẹp do một chiếc rương gỗ ở đuôi tàu tạo ra, một kẻ bị sượt da đầu đến mức máu chảy đầm đìa, dù vết thương không nguy hiểm. Chẳng kẻ nào màng đến bánh lái, và chiếc thuyền nhỏ lanh lẹ đã mắc cạn ở một khúc uốn của con sông ngay lúc khoảng cách trở nên quá xa để có thể ngắm bắn thực sự chính xác.
+Đám lái bè đã đột kích thêm hai chiếc thuyền trong ba ngày tiếp theo: một chiếc thuyền đánh cá do hai thiếu niên hoảng sợ điều khiển, cả hai đều bị cụt ngón tay, cùng người cha chỉ có một tay, kẻ đã ngoan ngoãn giao nộp chiến lợi phẩm là mẻ cá chó nhiều đến kinh ngạc mà không gặp rắc rối nào. Chiếc còn lại là một chiếc thuyền buồm đáy nông cố gắng tẩu thoát. Gã tay to quay tời trong khi tay chèo trẻ tuổi và viên thuyền trưởng liên tiếp bắn những mũi tên nỏ vào con thuyền; một kẻ đội mũ trùm đầu hai màu trúng một mũi tên ở hông, và hắn tru rỉ thảm thiết trong khi hai kẻ kia tranh giành chỗ ẩn nấp hạn hẹp do một chiếc rương gỗ ở đuôi tàu tạo ra, một kẻ bị sượt da đầu đến mức máu chảy đầm đìa, dù vết thương không nguy hiểm. Chẳng kẻ nào màng đến bánh lái, và chiếc thuyền nhỏ lanh lẹ đã mắc cạn ở một khúc uốn của con sông ngay lúc khoảng cách trở nên quá xa để có thể ngắm bắn thực sự chính xác.
 
 Gã tay to và tay chèo trẻ tuổi lục soát chiếc thuyền, gã thứ hai liền quăng kẻ bị thương ở hông xuống vùng nước nông để chấm dứt tiếng tru tréo của hắn; hắn xoay xở lết lên bờ và khập khiễng bỏ đi bằng những bước co giật lớn, dài sải khiến viên thuyền trưởng cười khúc khích như con gái từ vị trí giám sát ngồi khoanh chân trên nóc cabin. Hắn còn cười lớn hơn nữa khi kẻ đó ngã gục xuống một ruộng bí ngô mục nát.
 
@@ -218,7 +220,7 @@ Viên thuyền trưởng quay đầu về phía Thomas.
 
 Thomas kéo Delphine ra phía sau lưng mình.
 
-“Hài lòng đến mức ta muốn ị đây,” anh nói, vừa đút thanh kiếm vào bao.
+“Hài lòng đến mức ta muốn ị đây,” gã nói, vừa đút thanh kiếm vào bao.
 
 Gã tay to quay trở lại bè. Kẻ không bị thương đang chăm sóc vết thương trên đầu bạn mình.
 
@@ -232,7 +234,7 @@ Viên thuyền trưởng thấy vị linh mục khờ khạo đang buồn ngủ 
 
 Guillaume và tay chèo lớn tuổi không muốn dính líu gì đến chuyện này; tay chèo thì không phiền lòng với chuyện cướp biển nhưng cảm thấy việc hãm hại những hành khách trả tiền là một hành vi bội tín.
 
-Về phần Guillaume, hắn cảm thấy trung thành sâu sắc hơn với Thomas, người từng đối đầu với người Anh tại Crécy-en-Ponthieu, thay vì gã thuyền trưởng này, kẻ mà sự kiêu ngạo và điên rồ đang tồi tệ đi từng ngày. Hắn nói rằng việc cướp bóc những vị khách, vốn là những người đồng hành tốt bụng và hữu ích, đi ngược lại lương tâm của mình.
+Về phần Guillaume, hắn cảm thấy trung thành sâu sắc hơn với Thomas, người từng đối đầu với người Gã tại Crécy-en-Ponthieu, thay vì gã thuyền trưởng này, kẻ mà sự kiêu ngạo và điên rồ đang tồi tệ đi từng ngày. Hắn nói rằng việc cướp bóc những vị khách, vốn là những người đồng hành tốt bụng và hữu ích, đi ngược lại lương tâm của mình.
 
 Thuyền trưởng đã nói rằng, “Hội đoàn biết rõ người của mình và không trung thành với bất kỳ ai khác. Hội đoàn cũng thấy phù hợp để bổ nhiệm ta làm thuyền trưởng chiếc bè này, và là chủ nhân của các ngươi, thậm chí định đoạt cả tính mạng các ngươi. Chúng ta tiễn họ khỏi thế giới tồi tệ này và gánh lấy tội lỗi từ sự giàu có của họ. Đó là mệnh lệnh của ta.”
 
@@ -276,7 +278,7 @@ Tay chèo trẻ tuổi, cũng đang choáng váng, lắc đầu lấy lại tỉ
 
 “Bỏ kiếm xuống nếu không tao rạch cổ nó!” tay chèo nói.
 
-“Đừng giết họ, làm ơn!” Delphine hét lên, cứ như thể bản thân không phải là người đang đứng kề cận cái chết nhất. Hai tay cô bé đặt lên cánh tay đang cầm dao của gã đàn ông, nhưng chúng chẳng có chút tác dụng nào khác gì móng vuốt của một con mèo.
+“Đừng giết họ, *làm ơn*!” Delphine hét lên, cứ như thể bản thân không phải là người đang đứng kề cận cái chết nhất. Hai tay cô bé đặt lên cánh tay đang cầm dao của gã đàn ông, nhưng chúng chẳng có chút tác dụng nào khác gì móng vuốt của một con mèo.
 
 Rồi cô bé nhắm nghiền mắt lại vì cảm thấy bắp tay của tay chèo đang căng cứng và biết rằng hắn chuẩn bị cắt cổ mình.
 
@@ -284,7 +286,7 @@ Ngoại trừ việc hắn đã không làm thế.
 
 Guillaume vạm vỡ, chớp chớp đôi mắt dính đầy máu, đã bò tới và giờ đang giữ chặt hai tay tên chèo thuyền từ bên ngoài, kéo chúng ra xa với sức mạnh chậm rãi và không thể cưỡng lại như một con sao biển đang cạy vỏ một con nghêu, bám chặt hết sức có thể với hy vọng đôi tay trơn tuột vì máu vẫn giữ được độ bám; nếu sảy tay, con dao của gã kia suýt chút nữa đã cắt đứt cổ cô bé.
 
-“Đừng mà!” Delphine lại hét lên, hướng về phía Thomas, người đang lao về phía tên thuyền trưởng, né những cú vung giáo theo chiều ngang nhưng không thể áp sát vì gã di chuyển vòng tròn quá nhanh.
+*“Đừng mà!”* Delphine lại hét lên, hướng về phía Thomas, người đang lao về phía tên thuyền trưởng, né những cú vung giáo theo chiều ngang nhưng không thể áp sát vì gã di chuyển vòng tròn quá nhanh.
 
 Guillaume lúc này đã giữ hai tay tên chèo thuyền dang rộng, và cha Matthieu đập thẳng cái bát gỗ vào mặt hắn mạnh đến mức làm nó vỡ vụn; tên chèo thuyền đánh rơi con dao. Guillaume buông tay hắn ra, rồi hất ngã hắn xuống mạn thuyền, ngất lịm đi ngay trên mạn bè với một cánh tay buông thõng trong làn nước lạnh.
 
@@ -314,7 +316,7 @@ Delphine thét lên, “Khônggggg!” rồi chỉ thốt lên, “Không,” v�
 
 Tên thuyền trưởng ngã ngửa ra sau, đầu ngả hẳn ra và phần cổ họng bị rách toác chảy máu xuống dòng sông. Thomas đứng nhìn cảnh đó một lát rồi lau sạch thanh kiếm.
 
-“Cháu đã bảo chú đừng làm thế rồi mà,” Delphine nói, nhưng nét mặt lại tố cáo sự nhẹ nhõm khi kẻ gây tổn thương đã biến mất.
+“Con đã bảo chú đừng làm thế rồi mà,” Delphine nói, nhưng nét mặt lại tố cáo sự nhẹ nhõm khi kẻ gây tổn thương đã biến mất.
 
 “Chúng ta sẽ phải trả giá cho việc này,” cô bé nói.
 
@@ -322,7 +324,7 @@ Tên thuyền trưởng ngã ngửa ra sau, đầu ngả hẳn ra và phần c�
 
 “Cháu thì chưa,” em nói, và nhìn chằm chằm xuống mặt nước. Thomas đẩy cái xác mềm oặt của tên thuyền trưởng khỏi chiếc bè, và nó chìm nghỉm như thể bị ai đó kéo xuống.
 
-Đúng là một lũ khốn!
+*Một bàn tay chết tiệt!*
 
 Chiếc bè trôi dạt sang một bên rồi chìm vào bóng tối.
 

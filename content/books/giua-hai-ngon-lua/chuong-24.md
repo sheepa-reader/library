@@ -1,5 +1,7 @@
 *Phần III*
 
+
+
 # CHƯƠNG HAI MƯƠI MỘT
 
 Dù tránh xa thành Beaune một khoảng cách an toàn, họ vẫn chứng kiến dấu vết của đám quái vật mà Delphine từng thấy trong mơ ở những cánh đồng ngay phía nam thị trấn. Một cái cây đứng trơ trọi giữa đồng bị vặt trụi sạch lá, cành cây lúc lỉu treo đầy người và súc vật, tất cả đều cứng đờ như cá trích phơi khô. Một đốm lửa nhỏ nhấp nháy dưới gốc cây. Chúng đang được xông khói. Một đống quần áo nằm ngay gần đó, bên cạnh là một chồng củi dự trữ để đắp vào lò. Một cái hố lớn vừa được đào sâu hoắm bên sườn một gò đất nhỏ không xa cái cây. Bóng tối bên trong cái hố ấy đen đặc đến kỳ lạ, như muốn đẩy lùi cả ánh ban ngày. Nó đủ rộng để một kẻ đi cà kheo bước vào mà không phải cúi đầu. Ngay cửa hố là la liệt những bàn chân bị vứt bỏ. Dù đó là thứ gì đi nữa, nó hình như không ưa bàn chân. Một vật gì đó chuyển động trong bóng tối của cái hố, rồi họ nghe thấy một thứ âm thanh lơ lửng giữa tiếng rên rỉ lục bục và tiếng vo ve của côn trùng. Con la tự động cất bước chạy nhanh hơn mà không cần người đánh xe phải giục giã.
@@ -14,13 +16,13 @@ Thomas hỏi ông: “Ông đã tận mắt thấy chúng chưa?”
 
 Đêm đó quán trọ còn một vị khách khác: một thương gia trẻ người Tuscany đang trên đường đi bộ trở về nhà từ Paris. Tiếng Pháp của anh ta tệ hại hết chỗ nói, nhưng cha Matthieu đã chắp nối từ những mảnh tiếng Pháp pha tiếng Ý lủng củng của anh rằng vợ anh đã gửi được một bức thư cho anh, báo tin rằng nàng vẫn còn sống. Anh lôi bức thư ra khóc nức nở, rồi xin cha Matthieu hãy hôn lên đó và áp tràng hạt vào để ban phước. Cha Matthieu đã làm vậy.
 
-Những mẩu tin tức quê nhà mà anh truyền đạt phảng phất chút khiếu hài hước đen tối đặc trưng của người Florence. Những hố chôn tập thể với từng lớp thây người, vôi bột và đất cát đã truyền cảm hứng cho những người Tuscany bớt phần cung kính thốt lên rằng những kẻ chết đã đi ăn mì lasagna.
+Những mẩu tin tức quê nhà mà anh truyền đạt phảng phất chút khiếu hài hước đen tối đặc trưng của người Florence. Những hố chôn tập thể với từng lớp thây người, vôi bột và đất cát đã truyền cảm hứng cho những người Tuscany bớt phần cung kính thốt lên rằng những kẻ chết đã “vào nồi lasagna”.
 
 Rinaldo Carbonelli có đôi lông mày rậm, sắc nét che trên đôi mắt hình hạt hạnh nhân, và Delphine chợt thấy ước gì mình chính là người vợ đã gửi lá thư ấy, được sống ở Ý cùng một người đàn ông tuấn tú đang rảo bước quay về bên nàng. Cô bé thấy mình cứ đờ đẫn ngắm nhìn đôi bàn tay của anh khi anh cất lời, tự hỏi cảm giác khi những ngón tay ấy chạm vào mái tóc mình sẽ ra sao. Trong sự ngây thơ của tuổi trẻ, em tưởng tượng anh đang vuốt ve mái tóc mình tựa như cưng nựng một chú mèo con. Cô bé biết sau đó vẫn còn nhiều điều nữa, nhưng em tự kìm mình lại, để tâm trí trượt đến sát vách đá dựng đứng rồi dừng lại trước khi kịp nhìn xuống vực sâu. Chỉ cần thế thôi cũng đủ khiến cô bé vô cùng ao ước được chàng trai người Ý ấy vuốt ve mái tóc.
 
 Ánh nhìn của em quá đỗi đắm đuối khiến chàng thương gia trẻ người Tuscany nhận ra. Anh mỉm cười, hất cằm và nháy mắt đầy biểu cảm về phía những người khác để ra hiệu.
 
-Anh nói: “Ragazza,” như thể điều đó đã giải thích tất cả, khiến Thomas phải bật cười khúc khích.
+Anh nói: *“Ragazza,”* như thể điều đó đã giải thích tất cả, khiến Thomas phải bật cười khúc khích.
 
 Cha Matthieu cất lời: “Anh có thể đi cùng chúng tôi. Ít nhất là đến tận Avignon.” Chàng trai người Ý hiểu ý, từ từ gật đầu ngẫm nghĩ.
 
@@ -54,7 +56,7 @@ Họ di chuyển lặng lẽ nhất có thể giữa lớp lá khô, lần theo 
 
 Đây sẽ là một nơi thích hợp.
 
-Hai người cúi mình ở hướng xuôi chiều gió, chiếc mũ rơm của Thomas phủ đầy cành cây, cả hai khuôn mặt đều bôi nhọ luốc bùn; Thomas không mang cung nên cầm kiếm qua vai, thừa biết nhiệm vụ hạn hẹp của anh chỉ bao gồm việc bảo vệ Rinaldo và, nếu họ gặp may, thì kéo chiến lợi phẩm về.
+Hai người cúi mình ở phía đầu gió, chiếc mũ rơm của Thomas phủ đầy cành cây, cả hai khuôn mặt đều bôi nhọ luốc bùn; Thomas không mang cung nên cầm kiếm qua vai, thừa biết nhiệm vụ hạn hẹp của anh chỉ bao gồm việc bảo vệ Rinaldo và, nếu họ gặp may, thì kéo chiến lợi phẩm về.
 
 Họ suýt chút nữa đã bỏ cuộc sau khi đã dò dẫm suốt hai tiếng đồng hồ hoặc hơn thế, nỗi sợ bị bắt gặp lúc trời tối khi ở quá gần Beaune và Chagny cuối cùng đã lấn át cái đói, thì họ nhìn thấy con hươu đực. Nó bước vào khu rừng phía trước với dáng đi chậm rãi đầy vương giả, bộ lông có màu nâu đỏ hệt như thảm lá dưới chân nó. Cỗ gạc của nó thật tráng lệ, một chiến lợi phẩm mà Thomas rất ao ước được đặt trên lò sưởi của mình ở Picardy, dù anh thừa nhận bản thân không bao giờ có thể hạ được một con mồi như thế, yếu ớt với cây cung là vậy. Rinaldo hít một hơi thật sâu và kéo đuôi tên ra đến nửa má; anh sẽ kéo căng hết cỡ và buông tay trong cùng một chuyển động ngay khi con hươu quay mạn sườn hoặc quay lưng về phía họ. Dù vậy, anh đã chẳng có cơ hội đó.
 
@@ -62,13 +64,13 @@ Con hươu nghe thấy tiếng động gì đó đang chuyển động trong b�
 
 Tiếng động lại vang lên, tiếng lá xào xạc, lần này lớn hơn. Con hươu bỏ đi, không phải bằng một cú chạy thục mạng, mà đủ nhanh để người Ý không kịp điều chỉnh cả chuyển động của nó lẫn những thân cây non mà nó khuất sau đó. Rinaldo nhăn mặt với cái miệng hé mở, hơi thở bốc khói nghi ngút giữa hai hàm răng nghiến chặt, vẫn dõi theo con hươu đực phòng khi nó quay đầu, nhưng có vẻ điều đó khó mà xảy ra.
 
-Rinaldo cảm thấy bàn tay của Thomas đặt lên vai mình và miễn cưỡng quay đầu rời khỏi con hươu đỏ đang khuất dần. Thomas đang nhìn anh như muốn nói, Anh có tin nổi chuyện này không?
+Rinaldo cảm thấy bàn tay của Thomas đặt lên vai mình và miễn cưỡng quay đầu rời khỏi con hươu đỏ đang khuất dần. Thomas đang nhìn anh như muốn nói, *Anh có tin nổi chuyện này không?*
 
 Trong thời buổi nạn đói hoành hành, khi luật săn trộm bị lãng quên và con người đã vét cạn gần như toàn bộ thú rừng trong các khu rừng, thì một con mồi chiến lợi phẩm tráng lệ lại được cứu thoát nhờ một con thú thứ hai.
 
 Một con lợn rừng đang hếch mõm hít hà trong bụi rậm, vẫn chưa hề hay biết gì về sự hiện diện của những kẻ thợ săn.
 
-“Porca troia,” Rinaldo thì thầm, giương cung lần nữa rồi thả tay.
+*“Porca troia,”* Rinaldo thì thầm, giương cung lần nữa rồi thả tay.
 
 Mũi tên của anh cắm phập vào má con lợn rừng, khiến nó rít lên và quẫy đạp tứ phía bằng cái mõm có ngà. Rinaldo rút mũi tên thứ hai, và đó là lúc đôi mắt đen láy nhỏ xíu của con vật khóa chặt lấy anh, xác định anh chính là cội nguồn nỗi đau của nó.
 

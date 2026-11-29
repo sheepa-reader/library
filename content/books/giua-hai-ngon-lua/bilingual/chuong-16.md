@@ -1,5 +1,7 @@
 *Phần II*
 
+
+
 # CHƯƠNG MƯỜI BỐN
 
 <p class="para-en">Two months before the plague came to St. Martin-le-Preux, Père Matthieu Hanicotte was in love. His hands shook as he put on his chasuble and prepared the candles and the incense, and when he preached his sermon, his left armpit ran cold with sweat, even though the mornings were still cool that May. It seemed curious to him that only the left armpit was affected; perhaps, he thought, because the heart was supposed to sit just a little to the left. And his sin, as of this morning, was still only in his heart.</p>
@@ -36,7 +38,7 @@
 
 <p class="para-en">The Great Death was coming.</p>
 
-<p class="para-vi-sub">Năm 1348 đang đến gần.</p>
+<p class="para-vi-sub">Đại Diệt Vong đang đến gần.</p>
 
 <p class="para-en">It had already begun devouring Avignon, where it was said the pope heard audiences between two fires to burn off pestilential air, and nibbling at Paris, where the first afflicted households were trying to hide their sick so they would not be shunned by their neighbors.</p>
 
@@ -84,7 +86,7 @@
 
 <p class="para-en">“You’re a clever man,” the younger Hébert said, and looked at Père Matthieu just long enough for him to notice the boy had a sort of black freckle in the hazel of his eye. His left eye.</p>
 
-<p class="para-vi-sub">“Cha là một người khôn ngoan,” cậu thanh niên họ Hébert nói, và nhìn Père Matthieu đủ lâu để ông nhận ra cậu có một vết tàn nhang đen ở phần tròng mắt màu hạt dẻ. Mắt trái của cậu.</p>
+<p class="para-vi-sub">“Cha là một người khôn ngoan,” cậu thanh niên họ Hébert nói, và nhìn Cha Matthieu đủ lâu để ông nhận ra cậu có một vết tàn nhang đen ở phần tròng mắt màu hạt dẻ. Mắt trái của cậu.</p>
 
 <p class="para-en">“There are greater virtues,” the priest said, wishing Michel would clasp hands with him before he turned and left. He did not. Rather, he hurried on his pretty red legs to walk beside Mélisande Arnaut, a plump girl whose pretty face, just the color of cream, turned the heads of even those who liked their women lean.</p>
 
@@ -136,7 +138,7 @@
 
 <p class="para-en">It was near one of these willows that a bright swath of moonlight dragged itself over a set of cast-aside clothes. Père Matthieu could not resist peeking at the river, where he was sure he would spy a bather. He was not disappointed. In fact, there were two of them, and much closer than the clothes.</p>
 
-<p class="para-vi-sub">Chính gần một trong những cây liễu đó, một dải ánh trăng rực rỡ quét qua đống quần áo bị vứt bừa bãi. Père Matthieu không thể kìm lại sự tò mò bèn liếc nhìn xuống sông, nơi ông đinh ninh rằng mình sẽ bắt gặp một người đang tắm. Ông đã không phải thất vọng. Thực ra, có tới hai người, và họ ở vị trí gần đống quần áo hơn rất nhiều.</p>
+<p class="para-vi-sub">Chính gần một trong những cây liễu đó, một dải ánh trăng rực rỡ quét qua đống quần áo bị vứt bừa bãi. Cha Matthieu không thể kìm lại sự tò mò bèn liếc nhìn xuống sông, nơi ông đinh ninh rằng mình sẽ bắt gặp một người đang tắm. Ông đã không phải thất vọng. Thực ra, có tới hai người, và họ ở vị trí gần đống quần áo hơn rất nhiều.</p>
 
 <p class="para-en">Seeing him, a girl inexpertly stifled a squeal, then thrashed out of the water, covering her breasts and running for her homespun dress. She was plump and pale. God help him, it was Mélisande.</p>
 
@@ -204,7 +206,7 @@
 
 <p class="para-en">The Great Death got close in June, and the bridge leading to Paris was burned on the seigneur’s command. Little groups of armed farmers hid in the woods and frightened off those coming overland from the other side; they soon found that the days off from farm labor were to their liking. They also found that, with no wives to nag them, they could drink all the beer and cider they cared to. They fashioned masks of river reeds and clay, raven’s feathers, and the teeth of foxes to make themselves terrifying, and also to remind them not to look anyone in the eyes—it was widely believed that the plague leapt from one man to another by means of a deadly beam from the eyes. They called themselves the Brotherhood of St. Martin’s Arse. They drank themselves into such a state of belligerence that even groups of strangers who agreed to turn around found themselves cudgeled so they would remember not to try again.</p>
 
-<p class="para-vi-sub">Năm 1348 tiến đến sát nút vào tháng Sáu, và cây cầu dẫn đến Paris đã bị thiêu rụi theo lệnh của lãnh chúa. Những nhóm nông dân có vũ trang nhỏ lẻ trốn trong rừng và dọa nạt những ai đi đường bộ từ phía bên kia tới; họ sớm nhận ra rằng những ngày nghỉ lao động đồng áng rất hợp ý mình. Họ cũng nhận ra rằng, không có vợ lải nhải bên tai, họ có thể uống thỏa thích bia và rượu táo tùy ý muốn. Họ tự chế những chiếc mặt nạ bằng sậy ven sông và đất sét, lông quạ, cùng răng cáo để khiến bản thân trông thật đáng sợ, đồng thời để nhắc nhở mình không được nhìn thẳng vào mắt bất kỳ ai vì người ta truyền tai nhau rằng bệnh dịch có thể nhảy từ người này sang người khác qua một tia sáng chí mạng từ đôi mắt. Họ tự gọi mình là Hội Huynh Đệ Mông Thánh Martin. Họ uống say sưa đến mức sinh sự hung hăng, đến nỗi ngay cả những nhóm người lạ mặt đồng ý quay đầu bỏ đi cũng bị gậy gộc nện cho nhừ tử để họ nhớ đời mà không dám quay lại lần nữa.</p>
+<p class="para-vi-sub">Đại Diệt Vong tiến đến sát nút vào tháng Sáu, và cây cầu dẫn đến Paris đã bị thiêu rụi theo lệnh của lãnh chúa. Những nhóm nông dân có vũ trang nhỏ lẻ trốn trong rừng và dọa nạt những ai đi đường bộ từ phía bên kia tới; họ sớm nhận ra rằng những ngày nghỉ lao động đồng áng rất hợp ý mình. Họ cũng nhận ra rằng, không có vợ lải nhải bên tai, họ có thể uống thỏa thích bia và rượu táo tùy ý muốn. Họ tự chế những chiếc mặt nạ bằng sậy ven sông và đất sét, lông quạ, cùng răng cáo để khiến bản thân trông thật đáng sợ, đồng thời để nhắc nhở mình không được nhìn thẳng vào mắt bất kỳ ai vì người ta truyền tai nhau rằng bệnh dịch có thể nhảy từ người này sang người khác qua một tia sáng chí mạng từ đôi mắt. Họ tự gọi mình là Hội Huynh Đệ Mông Thánh Martin. Họ uống say sưa đến mức sinh sự hung hăng, đến nỗi ngay cả những nhóm người lạ mặt đồng ý quay đầu bỏ đi cũng bị gậy gộc nện cho nhừ tử để họ nhớ đời mà không dám quay lại lần nữa.</p>
 
 <p class="para-en">It was not long before they carried their antics back with them into town; Élise Planchette, the widow who ran the alehouse, soon learned to hate the hooting and boasts that announced the brotherhood’s return from patrol. Shutting the door was no good—they would keep at her until she opened it, then expect their drinks for free for their solemn work guarding the town from pestilence. Nearly every day they could be seen at the widow’s tables, dicing and carousing with their masks tipped back; those who watched by day came in the evening. Those who watched in the evening came by day. Their farms suffered as their wives and fathers took up the manuring and the weeding and the harrowing, but the men of the brotherhood had grown so fond of their newfound status as militiamen that there was no reasoning with them. The reeve could not make them work. The priest could not turn them away from their folly. Their number did shrink as some men, like Sanson Bertier, dropped out; but it grew again as bullies saw a way out of work.</p>
 

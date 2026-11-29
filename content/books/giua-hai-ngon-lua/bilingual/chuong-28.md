@@ -1,5 +1,7 @@
 *Phần III*
 
+
+
 # CHƯƠNG HAI MƯƠI LĂM
 
 <p class="para-en">Delphine traced her fingers on the sleeping knight’s face.</p>
@@ -12,7 +14,7 @@
 
 <p class="para-en">She touched him lightly enough that she knew he would not stir; he slept like a soldier, always set to spring awake at a strange sound, but he seemed to know it was her hand upon his face, and that she was no threat to him.</p>
 
-<p class="para-vi-sub">Cô bé chạm vào anh nhẹ đến mức biết chắc anh sẽ chẳng màng tỉnh giấc; anh ngủ hệt như một người lính, luôn trong tư thế sẵn sàng bật dậy trước bất kỳ âm thanh lạ nào, nhưng dường như anh biết đó là bàn tay đang chạm lên mặt mình, và rằng em chẳng hề mang lại mối đe dọa nào cho anh.</p>
+<p class="para-vi-sub">Cô bé chạm vào gã nhẹ đến mức biết chắc gã sẽ chẳng màng tỉnh giấc; gã ngủ hệt như một người lính, luôn trong tư thế sẵn sàng bật dậy trước bất kỳ âm thanh lạ nào, nhưng dường như gã biết đó là bàn tay đang chạm lên mặt mình, và rằng em chẳng hề mang lại mối đe dọa nào cho gã.</p>
 
 <p class="para-en">But I am.</p>
 
@@ -24,7 +26,7 @@
 
 <p class="para-en">Thomas had told her flatly that he intended to steal the first horse they saw, but they saw horses only when troops of men, sometimes soldiers, sometimes laborers, headed south and past them. It had not seemed plausible that any of these groups would turn their horses over to one man, no matter how big and dangerous he looked, so Thomas stole nothing.</p>
 
-<p class="para-vi-sub">Thomas đã nói thẳng với cô bé rằng anh định cướp con ngựa đầu tiên họ nhìn thấy, nhưng họ chỉ thấy ngựa khi những đoàn người — đôi khi là binh lính, đôi khi là phu phen lao động — kéo nhau đi về hướng nam vượt qua họ. Chẳng có vẻ gì là hợp lý khi một trong số những nhóm người đó sẽ nhường ngựa cho một kẻ độc hành, cho dù trông gã có cao lớn và nguy hiểm đến đâu đi nữa, thế nên Thomas chẳng cướp bóc gì cả.</p>
+<p class="para-vi-sub">Thomas đã nói thẳng với cô bé rằng gã định cướp con ngựa đầu tiên họ nhìn thấy, nhưng họ chỉ thấy ngựa khi những đoàn người — đôi khi là binh lính, đôi khi là phu phen lao động — kéo nhau đi về hướng nam vượt qua họ. Chẳng có vẻ gì là hợp lý khi một trong số những nhóm người đó sẽ nhường ngựa cho một kẻ độc hành, cho dù trông gã có cao lớn và nguy hiểm đến đâu đi nữa, thế nên Thomas chẳng cướp bóc gì cả.</p>
 
 <p class="para-en">It wasn’t going to work like this.</p>
 
@@ -60,7 +62,7 @@
 
 <p class="para-en">Her father would not bring this knight any farther to kill or, worse, get killed himself. And what was she becoming now, to think it better if Thomas killed another than that any harm should come to him? That was the way everyone thought, protecting the beloved at the cost of the stranger.</p>
 
-<p class="para-vi-sub">Cha em sẽ không bao giờ kéo vị kỵ sĩ này đi xa hơn nữa để rồi phải giết chóc hay tệ hơn là chính anh phải bỏ mạng. Và giờ đây em đang trở thành thứ gì thế này, khi lại nghĩ rằng thà để Thomas giết thêm một kẻ khác còn hơn là để bất kỳ tai họa nào giáng xuống đầu anh? Đó là cách suy nghĩ của tất cả mọi kẻ trên đời, luôn bảo vệ người mình thương yêu bằng cái giá của một kẻ xa lạ.</p>
+<p class="para-vi-sub">Cha em sẽ không bao giờ kéo vị kỵ sĩ này đi xa hơn nữa để rồi phải giết chóc hay tệ hơn là chính gã phải bỏ mạng. Và giờ đây em đang trở thành thứ gì thế này, khi lại nghĩ rằng thà để Thomas giết thêm một kẻ khác còn hơn là để bất kỳ tai họa nào giáng xuống đầu gã? Đó là cách suy nghĩ của tất cả mọi kẻ trên đời, luôn bảo vệ người mình thương yêu bằng cái giá của một kẻ xa lạ.</p>
 
 <p class="para-en">She would go on alone.</p>
 
@@ -68,11 +70,11 @@
 
 <p class="para-en">Her fingers lingered just below his nostrils, and the feel of his living breath pleased and thrilled her.</p>
 
-<p class="para-vi-sub">Những ngón tay của em hãy còn lưu lại ngay dưới mũi anh, và cảm giác về hơi thở sự sống từ anh khiến cô bé vừa thỏa mãn vừa run rẩy.</p>
+<p class="para-vi-sub">Những ngón tay của em hãy còn lưu lại ngay dưới mũi gã, và cảm giác về hơi thở sự sống từ gã khiến cô bé vừa thỏa mãn vừa run rẩy.</p>
 
 <p class="para-en">If God wanted her in Avignon, He would have to get her there safely without using Thomas and then casting him away when he was no longer needed.</p>
 
-<p class="para-vi-sub">Nếu Chúa muốn em đến Avignon, Ngài sẽ phải đưa em đến đó an toàn mà không cần lợi dụng Thomas rồi vứt bỏ anh khi anh không còn giá trị.</p>
+<p class="para-vi-sub">Nếu Chúa muốn em đến Avignon, Ngài sẽ phải đưa em đến đó an toàn mà không cần lợi dụng Thomas rồi vứt bỏ gã khi gã không còn giá trị.</p>
 
 <p class="para-en">Am I tempting God or doing His will?</p>
 
@@ -116,7 +118,7 @@
 
 <p class="para-en">She turned now and looked for Thomas, conflicted about whether she hoped to see him. She knew he would be following her—there was no mystery about where she was going—but she was sure she had a long head start. Her heart sank just a little to see that the road behind her was empty.</p>
 
-<p class="para-vi-sub">Delphine quay đầu nhìn lại phía sau để tìm kiếm Thomas, lòng đầy mâu thuẫn không biết mình có hy vọng nhìn thấy anh hay không. Cô bé biết anh chắc chắn sẽ bám theo mình, chẳng có gì bí ẩn về việc cô bé đang đi đâu, nhưng em tin chắc mình đã có một khoảng cách xuất phát khá xa. Trái tim cô bé bỗng chùng xuống một chút khi nhận ra con đường phía sau hãy còn trống hoác.</p>
+<p class="para-vi-sub">Delphine quay đầu nhìn lại phía sau để tìm kiếm Thomas, lòng đầy mâu thuẫn không biết mình có hy vọng nhìn thấy gã hay không. Cô bé biết gã chắc chắn sẽ bám theo mình, chẳng có gì bí ẩn về việc cô bé đang đi đâu, nhưng em tin chắc mình đã có một khoảng cách xuất phát khá xa. Trái tim cô bé bỗng chùng xuống một chút khi nhận ra con đường phía sau hãy còn trống hoác.</p>
 
 <p class="para-en">She wanted to play her bird flute, but it had fallen out of her pouch in the river. Her mother’s comb had not, and she put it to her lips now, blowing through its teeth, but unable to get anything like music out of it.</p>
 
@@ -536,7 +538,7 @@
 
 <p class="para-en">“Something…something to do with the Mother Superior?”</p>
 
-<p class="para-vi-sub">“Thứ gì đó… liên quan đến mụ Bề trên ạ?”</p>
+<p class="para-vi-sub">“Thứ gì đó… liên quan đến Mẹ Bề trên ạ?”</p>
 
 <p class="para-en">“Of course! She used this to build something very special before she left this place. Her lord told her to. Her new lord.”</p>
 
@@ -668,7 +670,7 @@
 
 <p class="para-en">In the morning, she saw her blanket at the bottom of the tree. A profanity of sorts lay atop it, but a very sad one, made from a broom, three cross-sticks, and the missing arms from the nuns in the garden. A skull crowned with reddish-gray hair sat atop the broom. She dragged the blanket over to the garden, then took the thing apart, using the saw she found in the chapel to cut the twine that bound it together. She put the human remains in the garden and said an Ave Maria over them. She used the broom to sweep the chapel out and then leaned it against the chapel door.</p>
 
-<p class="para-vi-sub">Vào buổi sáng, Delphine nhìn thấy chiếc chăn của mình nằm ở gốc cây. Một sự phỉ báng kỳ quái nằm vắt vẻo trên đó, nhưng lại là một thứ vô cùng thảm hại, được kết từ một cây chổi, ba thanh gỗ bắt chéo, và đôi tay bị mất tích của thi thể các nữ tu trong khu vườn. Một chiếc hộp sọ đội mái tóc màu xám đỏ nằm chễm chệ trên đỉnh cây chổi. Cô bé kéo chiếc chăn về phía khu vườn, rồi tháo rời thứ đó ra, dùng chiếc cưa tìm thấy trong nhà nguyện để cắt đứt sợi dây thừng buộc chúng lại với nhau. Delphine đặt những phần di cốt con người vào khu vườn và đọc một lời cầu nguyện Ave Maria cho họ. Em dùng chổi quét sạch nhà nguyện rồi dựng nó vào cửa nhà nguyện.</p>
+<p class="para-vi-sub">Vào buổi sáng, Delphine nhìn thấy chiếc chăn của mình nằm ở gốc cây. Một sự phỉ báng kỳ quái nằm vắt vẻo trên đó, nhưng lại là một thứ vô cùng thảm hại, được kết từ một cây chổi, ba thanh gỗ bắt chéo, và những cánh tay bị chặt mất của các nữ tu trong khu vườn. Một chiếc hộp sọ đội mái tóc màu xám đỏ nằm chễm chệ trên đỉnh cây chổi. Cô bé kéo chiếc chăn về phía khu vườn, rồi tháo rời thứ đó ra, dùng chiếc cưa tìm thấy trong nhà nguyện để cắt đứt sợi dây thừng buộc chúng lại với nhau. Delphine đặt những phần di cốt con người vào khu vườn và đọc một lời cầu nguyện Ave Maria cho họ. Em dùng chổi quét sạch nhà nguyện rồi dựng nó vào cửa nhà nguyện.</p>
 
 <p class="para-en">Delphine shook out her blanket and put it around her shoulders, walking down the road that led to Orange and then to the city of the pope.</p>
 

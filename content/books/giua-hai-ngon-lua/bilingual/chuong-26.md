@@ -1,5 +1,7 @@
 *Phần III*
 
+
+
 # CHƯƠNG HAI MƯƠI BA
 
 <p class="para-en">At first it was not easy for the knight and priest to control the raft, but the soldier told them what to do until he was strong enough to take an oar himself. On the second day after the fight, he and Thomas were bending their bodies into the effort of wagging the oars of the raft behind it, pushing it forward just that little bit faster than the current, telling stories and sharing jokes.</p>
@@ -40,7 +42,7 @@
 
 <p class="para-en">But it was that bad, and Thomas remembered it well; for nearly five years, when he was first a page and then a squire, the crops drowned in the rain and murrains killed the beasts; a hanged man had disappeared from the gibbet, and everyone knew the farmers on the edge of town had eaten him. Only the kindness of Thomas’s seigneur had kept his family from taking such desperate measures.</p>
 
-<p class="para-vi-sub">Nhưng sự thật tệ đến thế, và Thomas nhớ rất rõ; trong gần năm năm, khi Thomas mới làm thiếu sinh rồi đến khi làm cận vệ, hoa màu úng nước trong những trận mưa phùn và dịch bệnh giết sạch gia súc; một tên tử tù đã biến mất khỏi giá treo cổ, và ai nấy đều biết những người nông dân ở rìa thị trấn đã ăn thịt hắn. Chỉ nhờ lòng tốt của lãnh chúa nhà Thomas nên gia đình anh mới không phải làm những việc liều lĩnh ấy.</p>
+<p class="para-vi-sub">Nhưng sự thật tệ đến thế, và Thomas nhớ rất rõ; trong gần năm năm, khi Thomas mới làm thiếu sinh rồi đến khi làm cận vệ, hoa màu úng nước trong những trận mưa phùn và dịch bệnh giết sạch gia súc; một tên tử tù đã biến mất khỏi giá treo cổ, và ai nấy đều biết những người nông dân ở rìa thị trấn đã ăn thịt hắn. Chỉ nhờ lòng tốt của lãnh chúa nhà Thomas nên gia đình gã mới không phải làm những việc liều lĩnh ấy.</p>
 
 <p class="para-en">Père Matthieu drew closer, waiting for his chance to join the conversation. The girl ate a salted fish and stared at the water.</p>
 
@@ -132,7 +134,7 @@
 
 <p class="para-en">“Undoubtedly,” Père Matthieu said, with some enthusiasm, glad the men had moved from martial stories about camp and training (though never Crécy) to something he knew how to talk about. “Man is born into sin. All because of Adam.”</p>
 
-<p class="para-vi-sub">“Chắc chắn rồi,” cha Matthieu đáp với vẻ đầy hứng khởi, mừng vì cuối cùng họ đã chuyển chủ đề từ những câu chuyện quân ngũ về doanh trại và thao trường sang một lĩnh vực mà ông biết cách bàn luận. “Con người sinh ra đã vướng vào tội lỗi. Tất cả là tại Adam.”</p>
+<p class="para-vi-sub">“Chắc chắn rồi,” cha Matthieu đáp với vẻ đầy hứng khởi, mừng vì cuối cùng họ đã chuyển chủ đề từ những câu chuyện quân ngũ về doanh trại và thao trường (dù chẳng bao giờ nhắc tới trận Crécy) sang một lĩnh vực mà ông biết cách bàn luận. “Con người sinh ra đã vướng vào tội lỗi. Tất cả là tại Adam.”</p>
 
 <p class="para-en">Guillaume said, “Mostly Eve, my priest told us.”</p>
 
@@ -216,7 +218,7 @@
 
 <p class="para-en">“Are men who swear foul oaths during a conversation about God fit to point out sin in someone else?” said the girl. And she ate her fish right down to the tail, looking more than a little proud of herself.</p>
 
-<p class="para-vi-sub">“Những kẻ thốt ra những lời thề thốt tục tĩu trong một cuộc bàn luận về Chúa thì có đủ tư cách chỉ trích tội lỗi của người khác không?” Delphine nói. Và cô bé ăn liền một mạch con cá sạch trơn đến tận cái đuôi, trông vô cùng đắc ý với bản thân.</p>
+<p class="para-vi-sub">“Những kẻ thốt ra những lời chửi thề tục tĩu trong một cuộc bàn luận về Chúa thì có đủ tư cách chỉ trích tội lỗi của người khác không?” Delphine nói. Và cô bé ăn liền một mạch con cá sạch trơn đến tận cái đuôi, trông vô cùng đắc ý với bản thân.</p>
 
 <p class="para-en">At the end of the third day after the fight, just at dusk, they came to a dam in the river. At first it seemed to be something men had made with logs, but as they grew closer, it became clear that the obstruction was composed mostly of dead cows, sheep, and the bodies of men and women. Dead fish, heaps of them, also glittered in the last of the sunlight.</p>
 
@@ -276,7 +278,7 @@
 
 <p class="para-en">The raft lurched against the dam of bodies, none of which had heads attached. Thomas looked at the nearer shore and removed his helm and chain hood. Guillaume, seeing his intention, began to help him off with his surcoat, but it was too late.</p>
 
-<p class="para-vi-sub">Chiếc bè va mạnh vào con đập bằng những xác chết; không thây ma nào trong số đó còn đầu. Thomas nhìn về phía bờ gần hơn, tháo mũ giáp và mũ trùm bằng xích ra. Guillaume, khi nhận ra ý định của anh, bắt đầu giúp anh cởi chiếc áo khoác ngoài, nhưng đã quá muộn.</p>
+<p class="para-vi-sub">Chiếc bè va mạnh vào con đập bằng những xác chết; không thây ma nào trong số đó còn đầu. Thomas nhìn về phía bờ gần hơn, tháo mũ giáp và mũ trùm bằng xích ra. Guillaume, khi nhận ra ý định của gã, bắt đầu giúp gã cởi chiếc áo khoác ngoài, nhưng đã quá muộn.</p>
 
 <p class="para-en">One of the things flopped onto the raft.</p>
 
@@ -284,7 +286,7 @@
 
 <p class="para-en">The head in the middle of this one was decomposed, but not so much they could not tell its filmy eyes were set too far apart and looking in different directions. It pulsed and slithered forward, its frill of tentacles waving in the air now. Thomas lashed at it with his sword, but it parted around his blade and did not suffer. The girl tried to touch it with her spear, but it twitched away from her, one of its frills brushing her wrist in riposte.</p>
 
-<p class="para-vi-sub">Cái đầu ở chính giữa sinh vật này đã phân hủy, nhưng chưa đến mức họ không nhận ra đôi mắt mờ đục của nó mọc quá xa nhau và đang nhìn về các hướng khác nhau. Nó co thắt rồi trườn về phía trước, phần ria xúc tu giờ đây đang ngoe nguẩy trong không khí. Thomas vung kiếm chém tới tấp vào nó, nhưng lưỡi kiếm của anh chỉ lướt qua các kẽ trống mà không gây tổn hại gì. Delphine cố gắng chạm vào nó bằng Mũi giáo Thánh, nhưng nó lùi phắt lại né tránh, một chiếc ria của nó quét qua cổ tay cô bé như một đòn phản công.</p>
+<p class="para-vi-sub">Cái đầu ở chính giữa sinh vật này đã phân hủy, nhưng chưa đến mức họ không nhận ra đôi mắt mờ đục của nó mọc quá xa nhau và đang nhìn về các hướng khác nhau. Nó co thắt rồi trườn về phía trước, phần ria xúc tu giờ đây đang ngoe nguẩy trong không khí. Thomas vung kiếm chém tới tấp vào nó, nhưng lưỡi kiếm của gã chỉ lướt qua các kẽ trống mà không gây tổn hại gì. Delphine cố gắng chạm vào nó bằng Mũi giáo Thánh, nhưng nó lùi phắt lại né tránh, một chiếc ria của nó quét qua cổ tay cô bé như một đòn phản công.</p>
 
 <p class="para-en">It stung her.</p>
 
@@ -300,11 +302,11 @@
 
 <p class="para-en">Yellowish tentacles, presumably from a much larger cousin of theirs, began to rise up from below and wrap themselves around the raft, causing a corner of it to dip underwater. Desperate, Thomas writhed out of his surcoat, but the chain hauberk was still on him, threatening to pull him down like so many bricks if he went over.</p>
 
-<p class="para-vi-sub">Những chiếc xúc tu màu vàng úa, có lẽ thuộc về một họ hàng lớn hơn nhiều của chúng, bắt đầu vươn lên từ bên dưới và quấn lấy chiếc bè, khiến một góc bè ngập chìm xuống nước. Trong cơn tuyệt vọng, Thomas giãy giụa cởi chiếc áo khoác ngoài, nhưng tấm áo giáp xích vẫn còn trên người, đe dọa kéo chìm anh xuống chẳng khác nào những viên gạch nếu anh ngã xuống nước.</p>
+<p class="para-vi-sub">Những chiếc xúc tu màu vàng úa, có lẽ thuộc về một họ hàng lớn hơn nhiều của chúng, bắt đầu vươn lên từ bên dưới và quấn lấy chiếc bè, khiến một góc bè ngập chìm xuống nước. Trong cơn tuyệt vọng, Thomas giãy giụa cởi chiếc áo khoác ngoài, nhưng tấm áo giáp xích vẫn còn trên người, đe dọa kéo chìm gã xuống chẳng khác nào những viên gạch nếu gã ngã xuống nước.</p>
 
 <p class="para-en">He had no time.</p>
 
-<p class="para-vi-sub">Anh không còn thời gian nữa.</p>
+<p class="para-vi-sub">Gã không còn thời gian nữa.</p>
 
 <p class="para-en">The tendrils yanked harder, pulling the raft at a sharper angle, causing some of their cargo to slide forward. A case of weapons slid into the water; now the wrapped salt cases were moving, too.</p>
 
@@ -328,11 +330,11 @@
 
 <p class="para-en">I AM CAROLUS THAT WAS A GIFT FROM CAROLUS CAROLUS AND WHAT IS YOUR NAME YOU’LL TELL ME WHEN I TAKE YOUR HEAD UNDER WITH ME TO THE BEAUTIFUL THE LIGHTLESS BOTTOM OF THE SEA WHERE THE DROWNED WILL MARRY US</p>
 
-<p class="para-vi-sub">TA LÀ CAROLUS KẺ ĐÃ NHẬN MÓN QUÀ TỪ CAROLUS CAROLUS VÀ TÊN CỦA NGƯƠI LÀ GÌ NGƯƠI SẼ NÓI CHO TA BIẾT KHI TA ĐƯA CÁI ĐẦU CỦA NGƯƠI CÙNG TA XUỐNG ĐÁY BIỂN XINH ĐẸP KHÔNG CÓ ÁNH SÁNG NƠI NHỮNG KẺ CHẾT ĐUỐI SẼ KẾT HÔN VỚI CHÚNG TA</p>
+<p class="para-vi-sub">TA LÀ CAROLUS ĐÓ LÀ MÓN QUÀ TỪ CAROLUS CAROLUS VÀ TÊN CỦA NGƯƠI LÀ GÌ NGƯƠI SẼ NÓI CHO TA BIẾT KHI TA ĐƯA CÁI ĐẦU CỦA NGƯƠI CÙNG TA XUỐNG ĐÁY BIỂN XINH ĐẸP KHÔNG CÓ ÁNH SÁNG NƠI NHỮNG KẺ CHẾT ĐUỐI SẼ KẾT HÔN VỚI CHÚNG TA</p>
 
 <p class="para-en">Guillaume grabbed an axe and hacked at the jaundiced ropes hauling the raft under, but some of these lashed about and stung him, too. Thomas sidestepped the second of the jellied things, which were not graceful out of water, and saw what the priest was doing. He stepped over and cut the twine. The priest opened a sack and flung it now, hoping he was right about its properties.</p>
 
-<p class="para-vi-sub">Guillaume chộp lấy một chiếc rìu và bổ vào những sợi dây thừng màu vàng nhạt đang kéo chìm chiếc bè, nhưng một vài sợi trong số đó quật lại và chích cả gã. Thomas lẩn tránh sinh vật dạng thạch thứ hai, vốn chẳng hề uyển chuyển khi lên cạn, và nhìn thấy việc vị linh mục đang làm. Anh bước tới và cắt đứt sợi dây thừng. Cha Matthieu mở một chiếc túi và vung tay ném bột muối ra, hy vọng rằng phỏng đoán của mình về đặc tính của nó là chính xác.</p>
+<p class="para-vi-sub">Guillaume chộp lấy một chiếc rìu và bổ vào những sợi dây thừng màu vàng nhạt đang kéo chìm chiếc bè, nhưng một vài sợi trong số đó quật lại và chích cả gã. Thomas lẩn tránh sinh vật dạng thạch thứ hai, vốn chẳng hề uyển chuyển khi lên cạn, và nhìn thấy việc vị linh mục đang làm. Gã bước tới và cắt đứt sợi dây thừng. Cha Matthieu mở một chiếc túi và vung tay ném bột muối ra, hy vọng rằng phỏng đoán của mình về đặc tính của nó là chính xác.</p>
 
 <p class="para-en">The properties of salt.</p>
 
@@ -348,7 +350,7 @@
 
 <p class="para-en">Thomas sheathed his sword and opened two sacks, grabbing one in each fist; he hurled these at the monster that was hurting Delphine and it, too, hissed and died its second death, leaving the captain’s head openmouthed in a rictus of betrayal and pain.</p>
 
-<p class="para-vi-sub">Thomas tra gươm vào vỏ rồi vớ lấy hai cái túi, mỗi tay nắm một chiếc; anh ném thẳng chúng vào con quái vật đang làm hại Delphine, và nó cũng rít lên rồi chết cái chết thứ hai, để lộ cái đầu mở há hốc của tên thuyền trưởng trong một nét mặt nhăn nhó đầy vẻ phản bội và đau đớn.</p>
+<p class="para-vi-sub">Thomas tra gươm vào vỏ rồi vớ lấy hai cái túi, mỗi tay nắm một chiếc; gã ném thẳng chúng vào con quái vật đang làm hại Delphine, và nó cũng rít lên rồi chết cái chết thứ hai, để lộ cái đầu mở há hốc của tên thuyền trưởng trong một nét mặt nhăn nhó đầy vẻ phản bội và đau đớn.</p>
 
 <p class="para-en">The sun was long gone now, and the gloaming was upon them.</p>
 
@@ -372,7 +374,7 @@
 
 <p class="para-en">At the same time, Guillaume put himself under Thomas and hoisted him to help keep his head above water.</p>
 
-<p class="para-vi-sub">Cùng lúc đó, Guillaume luồn người xuống dưới Thomas và xốc anh lên để giúp giữ đầu anh nổi trên mặt nước.</p>
+<p class="para-vi-sub">Cùng lúc đó, Guillaume luồn người xuống dưới Thomas và xốc gã lên để giúp giữ đầu gã nổi trên mặt nước.</p>
 
 <p class="para-en">They got ten yards before the things realized where they were.</p>
 
@@ -388,7 +390,7 @@
 
 <p class="para-en">Thomas lived because his armor and surcoat protected him from the worst of the stings. Delphine lived because the priest used his body to shield her.</p>
 
-<p class="para-vi-sub">Thomas sống sót vì bộ giáp và áo choàng đã bảo vệ anh khỏi những vết chích hiểm nghèo nhất. Delphine sống sót vì cha Matthieu đã dùng thân mình để che chở cho cô bé.</p>
+<p class="para-vi-sub">Thomas sống sót vì bộ giáp và áo choàng đã bảo vệ gã khỏi những vết chích hiểm nghèo nhất. Delphine sống sót vì cha Matthieu đã dùng thân mình để che chở cho cô bé.</p>
 
 <p class="para-en">Guillaume was taken.</p>
 
@@ -440,7 +442,7 @@
 
 <p class="para-en">They were almost in Provence.</p>
 
-<p class="para-vi-sub">Họ suýt chút nữa đã đặt chân đến Provence.</p>
+<p class="para-vi-sub">Họ đã gần tới xứ Provence rồi.</p>
 
 <p class="para-en">When the men and the girl were clear of the water, the tentacles from the thing in the island whipped around furiously, making a small rain fall around it, and, from below, a ghastly moaning came from the submerged and captive mouths of the dead.</p>
 

@@ -1,5 +1,7 @@
 *Phần I*
 
+
+
 # CHƯƠNG MỘT
 
 <p class="para-en">The soldiers found the donkey on Friday. It was lame and its ribs were easy to count; it was too weak to run from them or even to bray at them, but it didn’t seem to have the disease. It was just old.</p>
@@ -8,11 +10,11 @@
 
 <p class="para-en">It looked at them hopefully from beneath a willow tree, swishing its tail against the flies. The fat one, and nobody knew how he stayed fat, took his war hammer up, meaning to brain it, but Thomas stopped him. He pointed at the barn. It would be smarter to walk it to the barn first, where they could shelter against the coming rain. Godefroy nodded his agreement.</p>
 
-<p class="para-vi-sub">Nó nhìn chúng đầy hy vọng từ dưới gốc cây liễu, quật đuôi xua đám ruồi. Godefroy, chẳng ai hiểu sao hắn vẫn giữ được thân hình béo tốt ấy, cầm lấy cây búa chiến định đập chết nó, nhưng Thomas đã ngăn gã lại. Thomas chỉ tay về phía cái kho. Khôn ngoan hơn cả là dắt nó vào kho trước, nơi bọn họ có thể tránh cơn mưa sắp tới. Godefroy gật đầu đồng ý.</p>
+<p class="para-vi-sub">Nó nhìn chúng đầy hy vọng từ dưới gốc cây liễu, quật đuôi xua đám ruồi. Tên mập, chẳng ai hiểu sao hắn vẫn giữ được thân hình béo tốt ấy, cầm lấy cây búa chiến định đập vỡ sọ nó, nhưng Thomas đã ngăn hắn lại. Thomas chỉ tay về phía cái kho. Khôn ngoan hơn cả là dắt nó vào kho trước, nơi bọn họ có thể tránh cơn mưa sắp tới. Godefroy gật đầu đồng ý.</p>
 
 <p class="para-en">The four men had been on the road in their rags and rusty armor without a good meal for many weeks, living on spoiled food from houses, watercress and cattail tops from ditches, worms, bugs, acorns, and even a rotten cat. They had all eaten so much grass that they had green piss. The disease was ruthless here; it had killed so many farmers that there was no bread even in this fertile valley. There were not enough hands to swing scythes, nor enough women willing to gather for the threshing, nor any miller to grind, nor bakers to stoke the ovens. The sickness, which they called the Great Death, passed mysteriously but surely from one to the other as easily as men might clasp hands, or a child might call a friend’s name, or two women might share a glance. Now none looked at their neighbors, nor spoke to them. It had fallen so heavily upon this part of Normandy that the dead could not be buried; they were piled outside in their dirty long shirts and they stank in the August sun and the flies swarmed around them. They lay in weed-choked fields of rye and oats where they had fled in delirium. They lay pitifully in the shadow of the town church where they had crawled hoping that last gesture would lessen their time in purgatory, stuck like glued birds to the limestone where they had tried to cool their fevered heads. Some fouled in houses because they were the last and there was no one to put them out. Those with means had fled, but many times it dogged them even into the hills and swamps and manors and killed them there.</p>
 
-<p class="para-vi-sub">Bốn người đàn ông đã lê bước trên đường trong những bộ quần áo rách rưới và áo giáp gỉ sét suốt nhiều tuần liền mà không có nổi một bữa ăn đàng hoàng, sống qua ngày bằng thức ăn ôi thiu nhặt từ các ngôi nhà, rau dền nước và ngọn búp bồ công anh dưới mương, giun, côn trùng, hạt sồi, thậm chí cả một con mèo thối. Tất cả bọn họ đã ăn quá nhiều cỏ đến mức nước tiểu có màu xanh lá. Căn bệnh ở đây thật tàn nhẫn; nó cướp đi sinh mạng của biết bao nông dân đến mức chẳng còn lấy một mẩu bánh mì ngay cả ở vùng thung lũng màu mỡ này. Không còn đủ nhân lực để vung liềm, chẳng đủ phụ nữ chịu tụ tập để tuốt lúa, cũng chẳng có thợ xay để nghiền bột hay thợ làm bánh để nhóm lò. Căn bệnh mà họ gọi là Đại Diệt Vong lây lan bí ẩn nhưng chắc chắn từ người này sang người khác, dễ dàng như cái bắt tay của những người đàn ông, hay tiếng một đứa trẻ gọi tên bạn, hoặc ánh mắt giao thoa giữa hai người phụ nữ. Giờ đây, không ai dám nhìn hay nói chuyện với hàng xóm của mình nữa. Nó giáng xuống phần đất này của Normandy nặng nề đến mức những kẻ chết chẳng thể chôn cất; họ bị chất đống bên ngoài trong những chiếc áo dài bẩn thỉu, bốc mùi nồng nặc dưới cái nắng tháng Tám và ruồi nhặng bu đen kín xung quanh. Họ nằm ngổn ngang trong những cánh đồng lúa mạch đen và lúa yến mạch cỏ dại mọc đầy, nơi họ đã chạy trốn trong cơn mê sảng. Họ nằm thảm hại dưới bóng mát của nhà thờ thị trấn, nơi họ lê lết tới với hy vọng cử chỉ cuối cùng ấy sẽ làm giảm bớt thời gian trong luyện ngục, dính chặt như những con chim bị bám keo vào bức tường đá vôi khi họ cố làm dịu cái đầu đang hầm hập sốt. Vài kẻ phóng uế ngay trong nhà bởi họ là những người cuối cùng còn sống và chẳng có ai mang họ ra ngoài. Những kẻ có điều kiện đã tháo chạy, nhưng nhiều lần cơn dịch vẫn bám đuổi họ tận lên đồi núi, đầm lầy lẫn điền trang rồi tước đi mạng sống của họ ở đó.</p>
+<p class="para-vi-sub">Bốn người đàn ông đã lê bước trên đường trong những bộ quần áo rách rưới và áo giáp gỉ sét suốt nhiều tuần liền mà không có nổi một bữa ăn đàng hoàng, sống qua ngày bằng thức ăn ôi thiu nhặt từ các ngôi nhà, rau cải xoong và ngọn cỏ nến dưới mương, giun, côn trùng, hạt sồi, thậm chí cả một con mèo thối. Tất cả bọn họ đã ăn quá nhiều cỏ đến mức nước tiểu có màu xanh lá. Căn bệnh ở đây thật tàn nhẫn; nó cướp đi sinh mạng của biết bao nông dân đến mức chẳng còn lấy một mẩu bánh mì ngay cả ở vùng thung lũng màu mỡ này. Không còn đủ nhân lực để vung liềm, chẳng đủ phụ nữ chịu tụ tập để tuốt lúa, cũng chẳng có thợ xay để nghiền bột hay thợ làm bánh để nhóm lò. Căn bệnh mà họ gọi là Đại Diệt Vong[1] lây lan bí ẩn nhưng chắc chắn từ người này sang người khác, dễ dàng như cái bắt tay của những người đàn ông, hay tiếng một đứa trẻ gọi tên bạn, hoặc ánh mắt giao thoa giữa hai người phụ nữ. Giờ đây, không ai dám nhìn hay nói chuyện với hàng xóm của mình nữa. Nó giáng xuống phần đất này của Normandy nặng nề đến mức những kẻ chết chẳng thể chôn cất; họ bị chất đống bên ngoài trong những chiếc áo dài bẩn thỉu, bốc mùi nồng nặc dưới cái nắng tháng Tám và ruồi nhặng bu đen kín xung quanh. Họ nằm ngổn ngang trong những cánh đồng lúa mạch đen và lúa yến mạch cỏ dại mọc đầy, nơi họ đã chạy trốn trong cơn mê sảng. Họ nằm thảm hại dưới bóng mát của nhà thờ thị trấn, nơi họ lê lết tới với hy vọng cử chỉ cuối cùng ấy sẽ làm giảm bớt thời gian trong luyện ngục, dính chặt như những con chim bị bám keo vào bức tường đá vôi khi họ cố làm dịu cái đầu đang hầm hập sốt. Vài kẻ phóng uế ngay trong nhà bởi họ là những người cuối cùng còn sống và chẳng có ai mang họ ra ngoài. Những kẻ có điều kiện đã tháo chạy, nhưng nhiều lần cơn dịch vẫn bám đuổi họ tận lên đồi núi, đầm lầy lẫn điền trang rồi tước đi mạng sống của họ ở đó.</p>
 
 <p class="para-en">The soldiers made a fire in the barn just near a small creek and a still house. The wood was damp and smoked unpleasantly, besooting the unchimneyed barn, but soon they were carving meat from the donkey’s haunches, running sticks through it, eating it almost raw because they couldn’t wait for the fire to do its work, licking their bloody fingers, nodding at each other because their mouths were too full for them to say how good it was.</p>
 
@@ -56,7 +58,7 @@
 
 <p class="para-en">“No. She was tied up in the woods to hide her, but she must have gotten loose. Her name is Parsnip,” she said.</p>
 
-<p class="para-vi-sub">“Không ạ. Con bé bị trói trong rừng để giấu đi, nhưng chắc nó đã xổng chuồng. Tên nó là Củ Cải,” cô bé nói.</p>
+<p class="para-vi-sub">“Không ạ. Nó bị trói trong rừng để giấu đi, nhưng chắc nó đã xổng chuồng. Tên nó là Củ Cải,” cô bé nói.</p>
 
 <p class="para-en">“Well,” Thomas said, “that’s lucky for us. We’re not supposed to eat meat on Friday, but parsnip is perfectly permissible.”</p>
 
@@ -100,7 +102,7 @@
 
 <p class="para-en">She thought about turning and running to her tree, but an angel had shown her these men, and pointed to the barn. She knew it was an angel because his (her?) pretty auburn hair didn’t seem to get wet in the rain, and because he (she?) looked like something between a man and a woman, but more beautiful than either; it just pointed and said, Go and see. When angels spoke to her, and she had seen perhaps three, they spoke the same Norman French she spoke, and she found that odd. Shouldn’t they sound like foreigners?</p>
 
-<p class="para-vi-sub">Cô thoáng nghĩ đến việc quay đầu chạy thục mạng về phía cái cây của mình, nhưng vị thiên thần hộ mệnh của cô đã dẫn dắt đám người này đến đây và chỉ tay về phía cái kho. Cô bé biết đó là một vị thiên thần bởi mái tóc hung đẹp đẽ của người chẳng hề dính lấy một giọt mưa, và bởi người trông vừa giống đàn ông lại vừa giống đàn bà, nhưng còn xinh đẹp hơn cả hai giới ấy; người chỉ ngón tay về phía này và bảo: Hãy đến mà xem. Khi vị thiên thần hộ mệnh của cô cất lời với cô, và cô đã từng thấy có lẽ là ba vị, họ đều nói cùng một thứ tiếng Pháp vùng Normandy giống như cô, và điều đó khiến cô lấy làm lạ. Lẽ nào giọng họ không nên giống như người xứ khác hay sao?</p>
+<p class="para-vi-sub">Cô thoáng nghĩ đến việc quay đầu chạy thục mạng về phía cái cây của mình, nhưng một thiên thần đã chỉ cho cháu thấy đám người này và chỉ tay về phía cái kho. Cô bé biết đó là một vị thiên thần bởi mái tóc hung đẹp đẽ của người chẳng hề dính lấy một giọt mưa, và bởi người trông vừa giống đàn ông lại vừa giống đàn bà, nhưng còn xinh đẹp hơn cả hai giới ấy; người chỉ ngón tay về phía này và bảo: Hãy đến mà xem. Khi các thiên thần cất lời với cháu, và cháu đã từng thấy có lẽ là ba vị, họ đều nói cùng một thứ tiếng Pháp vùng Normandy giống như cô, và điều đó khiến cô lấy làm lạ. Lẽ nào giọng họ không nên giống như người xứ khác hay sao?</p>
 
 <p class="para-en">She put her faith in the angel even though it was gone now. It was that angel whom she saw most often, and she liked to think it was hers.</p>
 
@@ -128,7 +130,7 @@
 
 <p class="para-en">“I can’t lift him.”</p>
 
-<p class="para-vi-sub">“Tôi không nhấc nổi ổng lên.”</p>
+<p class="para-vi-sub">“Cháu không nhấc nổi cha lên.”</p>
 
 <p class="para-en">“Well, I won’t lift him. I didn’t live this long to catch it by hauling around dead serfs.”</p>
 
@@ -208,7 +210,7 @@
 
 <p class="para-en">The fat one was the only one who laughed, but it was hollow. None of them liked this about their leader, his taste for the very green fruit. She had the fine bones and small build of a child, but her gaze was more than a girl’s; she was probably just on the eve of her first bleeding. If she lived, she would be tall next summer.</p>
 
-<p class="para-vi-sub">Tên mập là kẻ duy nhất bật cười, nhưng nụ cười đó thật nhạt nhẽo vô hồn. Chẳng ai trong bọn chúng thích thú gì thói này của thủ lĩnh mình, thứ khẩu vị nhắm vào loại trái cây còn quá non xanh. Cô bé có cấu trúc xương thanh mảnh và vóc dáng nhỏ nhắn như một đứa trẻ, nhưng ánh mắt cô lại già dặn hơn tuổi của một thiếu nữ; có lẽ cô chỉ vừa chạm ngưỡng trăng tròn đầu tiên trong đời. Nếu còn sống sót, cô sẽ trở thành một thiếu nữ cao ráo vào mùa hè tới.</p>
+<p class="para-vi-sub">Tên mập là kẻ duy nhất bật cười, nhưng nụ cười đó thật nhạt nhẽo vô hồn. Chẳng ai trong bọn chúng thích thú gì thói này của thủ lĩnh mình, thứ khẩu vị nhắm vào loại trái cây còn quá non xanh. Cô bé có cấu trúc xương thanh mảnh và vóc dáng nhỏ nhắn như một đứa trẻ, nhưng ánh mắt cô lại già dặn hơn tuổi của một thiếu nữ; có lẽ cô chỉ vừa chạm ngưỡng kỳ kinh nguyệt đầu tiên trong đời. Nếu còn sống sót, cô sẽ trở thành một thiếu nữ cao ráo vào mùa hè tới.</p>
 
 <p class="para-en">“Christ crucified, Godefroy, let her alone,” Thomas said.</p>
 
@@ -280,7 +282,7 @@
 
 <p class="para-en">“Surely not all of them,” said Thomas, trying one last time. “And if one whore in France still has a warm chatte, Godefroy will smell it out.”</p>
 
-<p class="para-vi-sub">“Chắc chắn không phải tất cả đâu,” Thomas nói, cố gắng thêm một lần cuối. “Và nếu nước Pháp vẫn còn mười cành hoa phấn nào giữ được cái chatte ấm áp, Godefroy kiểu gì cũng ngửi thấy mùi cho xem.”</p>
+<p class="para-vi-sub">“Chắc chắn không phải tất cả đâu,” Thomas nói, cố gắng thêm một lần cuối. “Và nếu nước Pháp vẫn còn một ả điếm nào còn giữ được cái chatte ấm áp, Godefroy kiểu gì cũng ngửi thấy mùi cho xem.”</p>
 
 <p class="para-en">“You make me laugh, Thomas,” Godefroy said, not laughing. “But I need to fuck something. Go get that girl.”</p>
 
@@ -444,7 +446,7 @@
 
 <p class="para-en">“No, he’s not.”</p>
 
-<p class="para-vi-sub">“Không, ổng chưa chết.”</p>
+<p class="para-vi-sub">“Không, cha cháu chưa chết.”</p>
 
 <p class="para-en">“Enough games. Come down or I knock you down with stones.”</p>
 

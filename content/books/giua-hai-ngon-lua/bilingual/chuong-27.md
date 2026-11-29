@@ -1,14 +1,16 @@
 *Phần III*
 
+
+
 # CHƯƠNG HAI MƯƠI TƯ
 
 <p class="para-en">Thomas took the girl from Père Matthieu, hoisting her over his shoulder in the same way that Jacquot had so long ago on that rainy afternoon in Normandy. The knight pulled the priest along by the arm for as far as the cleric could walk, which was not far; he was struggling to breathe, and his face had swollen so badly his eyes had shut. He looked dead already. He collapsed in a field not far from a house where the light of a hearth fire danced behind closed shutters.</p>
 
-<p class="para-vi-sub">Thomas bế Delphine khỏi tay cha Matthieu, vác cô bé lên vai hệt như cách Jacquot từng làm từ rất lâu trước đó vào buổi chiều mưa ở vùng Normandy. Ngã rẽ nhọc nhằn, người hiệp sĩ kéo cánh tay vị linh mục đi chừng nào mà ông còn có thể tự bước đi, vốn chẳng được bao xa; ông đang chật vật thở và khuôn mặt đã sưng tấy đến mức đôi mắt khép tịt lại. Trông ông chẳng khác nào một tử thi. Cha Matthieu ngã quỵ xuống một cánh đồng cách không xa một ngôi nhà có ánh lửa lò sưởi hắt qua những ô cửa chớp đang khép kín.</p>
+<p class="para-vi-sub">Thomas bế Delphine khỏi tay cha Matthieu, vác cô bé lên vai hệt như cách Jacquot từng làm từ rất lâu trước đó vào buổi chiều mưa ở vùng Normandy. Người hiệp sĩ kéo cánh tay vị linh mục đi chừng nào mà ông còn có thể tự bước đi, vốn chẳng được bao xa; ông đang chật vật thở và khuôn mặt đã sưng tấy đến mức đôi mắt khép tịt lại. Trông ông chẳng khác nào một tử thi. Cha Matthieu ngã quỵ xuống một cánh đồng cách không xa một ngôi nhà có ánh lửa lò sưởi hắt qua những ô cửa chớp đang khép kín.</p>
 
 <p class="para-en">Thomas, dripping and cold in his armor, laid the girl down next to the priest. He knew they would both need warmth—he must go to the house, and he must hurry—but the priest sounded as if he were choking even now. Thomas stripped down to his shirt and breeches and propped Père Matthieu’s head up as best he could with the soaked gambeson he wore beneath his chain mail, and that seemed to help.</p>
 
-<p class="para-vi-sub">Thomas, ướt sũng và lạnh cóng trong bộ áo giáp, đặt Delphine nằm xuống cạnh vị linh mục. Anh thầm thừa nhận rằng cả hai bọn họ đều cần được sưởi ấm và anh phải đến ngôi nhà kia, phải thật nhanh chóng; nhưng tiếng thở của cha Matthieu lúc này nghe như thể ông đang nghẹn thở vậy. Thomas cởi bỏ giáp chỉ còn mặc áo sơ mi cùng quần dài rồi đỡ đầu cha Matthieu lên hết mức có thể bằng chiếc áo giáp vải đệm sũng nước mà anh mặc bên dưới lớp áo xích, và điều đó dường như đã giúp ích phần nào.</p>
+<p class="para-vi-sub">Thomas, ướt sũng và lạnh cóng trong bộ áo giáp, đặt Delphine nằm xuống cạnh vị linh mục. Gã thầm thừa nhận rằng cả hai bọn họ đều cần được sưởi ấm và gã phải đến ngôi nhà kia, phải thật nhanh chóng; nhưng tiếng thở của cha Matthieu lúc này nghe như thể ông đang nghẹn thở vậy. Thomas cởi bỏ giáp chỉ còn mặc áo sơ mi cùng quần dài rồi đỡ đầu cha Matthieu lên hết mức có thể bằng chiếc áo giáp vải đệm sũng nước mà gã mặc bên dưới lớp áo xích, và điều đó dường như đã giúp ích phần nào.</p>
 
 <p class="para-en">The priest pawed the air blindly with one shaking hand, and Thomas squeezed it.</p>
 
@@ -16,11 +18,11 @@
 
 <p class="para-en">“Don’t die, bugger,” he said, now picking up the girl and sloshing through the high grass and wildflowers toward the cottage.</p>
 
-<p class="para-vi-sub">“Đừng có chết đấy, đồ khốn,” anh nói, rồi nhấc bổng cô bé lên và lội qua bãi cỏ cao cùng những loài hoa dại để hướng về phía ngôi nhà nhỏ.</p>
+<p class="para-vi-sub">“Đừng có chết đấy, đồ khốn,” gã nói, rồi nhấc bổng cô bé lên và lội qua bãi cỏ cao cùng những loài hoa dại để hướng về phía ngôi nhà nhỏ.</p>
 
 <p class="para-en">Dogs barked at him from inside, and he heard a goat bleat as well. A shadow blocked the firelit gaps in the shutters as someone inside peeked at him. He held the girl out as if she were his bond of peace.</p>
 
-<p class="para-vi-sub">Những con chó sủa vang từ bên trong, và anh cũng nghe thấy tiếng dê kêu be be. Một cái bóng che khuất những khoảng trống hắt ánh lửa qua khe cửa chớp khi ai đó bên trong đang liếc nhìn ra ngoài. Anh chìa cô bé ra như thể Delphine là tín vật hòa bình của mình.</p>
+<p class="para-vi-sub">Những con chó sủa vang từ bên trong, và gã cũng nghe thấy tiếng dê kêu be be. Một cái bóng che khuất những khoảng trống hắt ánh lửa qua khe cửa chớp khi ai đó bên trong đang liếc nhìn ra ngoài. Gã chìa cô bé ra như thể Delphine là tín vật hòa bình của mình.</p>
 
 <p class="para-en">“I am unarmed. I need help.”</p>
 
@@ -116,7 +118,7 @@
 
 <p class="para-en">Thomas went to push it away, but Delphine pointed at the priest’s mouth, which bore a hint of a smile, so Thomas acceded. He wondered how long the man had left—he had thrown up violently and now he couldn’t stop shaking; worse, he fought for every breath.</p>
 
-<p class="para-vi-sub">Thomas định đưa tay đẩy nó ra, nhưng Delphine ra hiệu chỉ vào miệng vị linh mục, nơi đang thoáng hiện lên một nụ cười nhạt, thế là Thomas đành chiều ý con bé. Anh tự hỏi ông lão còn sống được bao lâu nữa: ông đã nôn mửa dữ dội và giờ thì cơn run rẩy chẳng tài nào dừng lại được; tệ hơn nữa, ông phải chật vật tranh đấu cho từng nhịp thở.</p>
+<p class="para-vi-sub">Thomas định đưa tay đẩy nó ra, nhưng Delphine ra hiệu chỉ vào miệng vị linh mục, nơi đang thoáng hiện lên một nụ cười nhạt, thế là Thomas đành chiều ý con bé. Gã tự hỏi ông lão còn sống được bao lâu nữa: ông đã nôn mửa dữ dội và giờ thì cơn run rẩy chẳng tài nào dừng lại được; tệ hơn nữa, ông phải chật vật tranh đấu cho từng nhịp thở.</p>
 
 <p class="para-en">But he did not cry out.</p>
 
@@ -212,15 +214,15 @@
 
 <p class="para-en">It was a song Thomas dimly remembered from his wedding feast, when his wife’s eyes looked so kindly upon him; he had thrown a handful of sweetened nuts into his mouth, and his new, heavy ring had hit his tooth, making him swear, making her laugh. The whole table had laughed.</p>
 
-<p class="para-vi-sub">Đó là một giai điệu mà Thomas mang theo những ký ức mờ nhạt từ bữa tiệc cưới của mình, khi ánh mắt người vợ nhìn gã đầy trìu mến; gã đã bốc một nắm các loại hạt tẩm đường bỏ vào miệng, và chiếc nhẫn nặng nề mới tinh đã va vào răng khiến gã phải thề thốt, làm nàng bật cười. Cả bàn tiệc đã cười vang.</p>
+<p class="para-vi-sub">Đó là một giai điệu mà Thomas mang theo những ký ức mờ nhạt từ bữa tiệc cưới của mình, khi ánh mắt người vợ nhìn gã đầy trìu mến; gã đã bốc một nắm các loại hạt tẩm đường bỏ vào miệng, và chiếc nhẫn nặng nề mới tinh đã va vào răng khiến gã phải chửi thề, làm nàng bật cười. Cả bàn tiệc đã cười vang.</p>
 
 <p class="para-en">From that day forward, three taps of her ring on anything meant, Do you remember our wedding day? and three taps on his part meant, God, yes.</p>
 
-<p class="para-vi-sub">Kể từ ngày đó trở đi, ba tiếng gõ nhẫn của nàng lên bất cứ vật gì có nghĩa là, Anh có nhớ ngày cưới của chúng ta không? và ba tiếng gõ đáp lại từ phía Thomas có nghĩa là, Thiên Chúa ơi, có chứ.</p>
+<p class="para-vi-sub">Kể từ ngày đó trở đi, ba tiếng gõ nhẫn của nàng lên bất cứ vật gì có nghĩa là, Gã có nhớ ngày cưới của chúng ta không? và ba tiếng gõ đáp lại từ phía Thomas có nghĩa là, Thiên Chúa ơi, có chứ.</p>
 
 <p class="para-en">He recalled it all quite sharply: the smell of bergamot in her hair, the whiteness of her neck, her eyes pear-green, how sweet the marriage bed had been. How, even after years of amorous tusslings with camp women and kitchen girls, he had stood nervously while the old women took the ribbons off his verge, looking at this beauty whose pale, lovely belly was his to put children in and whose mouth was his to kiss for as long as she lived.</p>
 
-<p class="para-vi-sub">Thomas nhớ lại tất cả vô cùng rõ nét: mùi hương cam bergamot vương trên mái tóc nàng, chiếc cổ trắng ngần, đôi mắt sắc xanh như màu quả lê, và chiếc giường tân hôn ngọt ngào làm sao. Cả việc, ngay cả sau nhiều năm bôn ba ân ái với những phụ nữ theo quân ngũ và đám nữ tỳ trong bếp, gã vẫn đứng đầy hồi hộp khi các bà lão tháo những dải ruy băng trên chiếc quần chẽn của gã, ngắm nhìn người đẹp có chiếc bụng nhạt màu, đáng yêu ấy để gã sinh ra những đứa trẻ và có đôi môi để gã hôn suốt phần đời còn lại của nàng.</p>
+<p class="para-vi-sub">Thomas nhớ lại tất cả vô cùng rõ nét: mùi hương cam bergamot vương trên mái tóc nàng, chiếc cổ trắng ngần, đôi mắt sắc xanh như màu quả lê, và chiếc giường tân hôn ngọt ngào làm sao. Cả việc, ngay cả sau nhiều năm bôn ba ân ái với những phụ nữ theo quân ngũ và đám nữ tỳ trong bếp, gã vẫn đứng đầy hồi hộp khi các bà lão tháo những dải ruy băng trên của quý của gã, ngắm nhìn người đẹp có chiếc bụng nhạt màu, đáng yêu ấy để gã sinh ra những đứa trẻ và có đôi môi để gã hôn suốt phần đời còn lại của nàng.</p>
 
 <p class="para-en">Or, as it turned out, until he left for war.</p>
 
@@ -228,7 +230,7 @@
 
 <p class="para-en">The old man knew this song, too; it was the one he had learned in Valence his seventeenth year, in the music teacher’s studio above a candle shop, where those gorgeous sounds had married themselves to the smell of tallow such that even fifty years later he could not smell candles in church without being transported. It was this song, more than any other, that made him want to travel with his lute; it was this one he played to seduce the chestnut-haired girl whose pregnancy anchored him on this little patch of land forever.</p>
 
-<p class="para-vi-sub">Người đàn ông cũng biết bài hát này; đó là giai điệu ông đã học được ở Valence vào năm mười bảy tuổi, trong phòng thu của thầy dạy nhạc nằm phía trên một tiệm bán nến, nơi những âm thanh tuyệt mỹ ấy quyện hòa vào mùi mỡ nến đến mức dẫu năm mươi năm sau, ông vẫn không thể ngửi thấy mùi nến trong nhà thờ mà không bị đưa về quá khứ. Chính bài hát này, hơn bất cứ thứ gì khác, đã khiến ông muốn mang theo cây đàn luýt trên mọi nẻo đường; chính khúc ca này ông đã chơi để quyến rũ cô gái tóc nâu hạt dẻ, người mà cái thai đã neo giữ ông lại trên mảnh đất nhỏ bé này mãi mãi.</p>
+<p class="para-vi-sub">Người đàn ông cũng biết bài hát này; đó là giai điệu ông đã học được ở Valence vào năm mười bảy tuổi, trong phòng dạy nhạc của thầy nằm phía trên một tiệm bán nến, nơi những âm thanh tuyệt mỹ ấy quyện hòa vào mùi mỡ nến đến mức dẫu năm mươi năm sau, ông vẫn không thể ngửi thấy mùi nến trong nhà thờ mà không bị đưa về quá khứ. Chính bài hát này, hơn bất cứ thứ gì khác, đã khiến ông muốn mang theo cây đàn luýt trên mọi nẻo đường; chính khúc ca này ông đã chơi để quyến rũ cô gái tóc nâu hạt dẻ, người mà cái thai đã neo giữ ông lại trên mảnh đất nhỏ bé này mãi mãi.</p>
 
 <p class="para-en">The priest also remembered the song. He had heard it just before he went to take orders, when the bishop’s personal musician came to the lord’s castle and hushed the room with it, making it seem possible to Matthieu that a greater world lay beyond the disappointment of his father and the vanity of his brother; a world where God’s love was unfiltered by priests or texts and could be had freely by looking up at the sky. Or hearing a man sing. It was a promise of joy he would not feel again until the May before the Great Death came, a joy made even brighter by how swiftly it was seized back again, how much it cost him.</p>
 
@@ -312,7 +314,7 @@
 
 <p class="para-en">“My brother…tell him…”</p>
 
-<p class="para-vi-sub">“Anh trai tôi… bảo anh ấy…”</p>
+<p class="para-vi-sub">“Em trai tôi… bảo chú ấy…”</p>
 
 <p class="para-en">“Tell him what?”</p>
 
@@ -376,7 +378,7 @@
 
 <p class="para-en">Later that night, while the old man and Thomas stole a few hours’ sleep, Delphine went to Matthieu’s cold body. She put her finger below his nose and felt nothing. She sensed herself on the verge of some great blasphemy but felt so angered at the sweet priest’s death that she didn’t care if she made God angry now.</p>
 
-<p class="para-vi-sub">Đêm hôm sau, trong lúc cụ già và Thomas tranh thủ chợp mắt vài tiếng, Delphine tiến lại gần thi thể lạnh ngắt của cha Matthieu. Em đưa ngón tay đặt dưới mũi ông và chẳng cảm nhận được gì. Cô bé cảm thấy bản thân đang đứng bên bờ vực của một tội ác báng bổ tột cùng, nhưng nỗi phẫn nộ trước cái chết của vị linh mục nhân hậu lớn đến mức em chẳng màng việc làm Chúa nổi giận ngay lúc này nữa.</p>
+<p class="para-vi-sub">Khuya đêm hôm đó, trong lúc cụ già và Thomas tranh thủ chợp mắt vài tiếng, Delphine tiến lại gần thi thể lạnh ngắt của cha Matthieu. Em đưa ngón tay đặt dưới mũi ông và chẳng cảm nhận được gì. Cô bé cảm thấy bản thân đang đứng bên bờ vực của một tội ác báng bổ tột cùng, nhưng nỗi phẫn nộ trước cái chết của vị linh mục nhân hậu lớn đến mức em chẳng màng việc làm Chúa nổi giận ngay lúc này nữa.</p>
 
 <p class="para-en">It would serve Him right.</p>
 

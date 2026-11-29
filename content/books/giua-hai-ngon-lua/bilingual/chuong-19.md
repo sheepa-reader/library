@@ -1,5 +1,7 @@
 *Phần II*
 
+
+
 # CHƯƠNG MƯỜI BẢY
 
 <p class="para-en">The soldiers passed them near the town of Nemours, just as deep, cold woods gave way to overgrown and deserted farms. They had just broken camp, and their hunger gnawed at them. They had begun to discuss the possibility of eating their mule. Rather, Thomas had started discussing it, provoking fierce resistance from Delphine and causing the priest to say, “I would rather starve than walk.”</p>
@@ -36,7 +38,7 @@
 
 <p class="para-en">“I know that man,” the knight said, wheeling his horse around to get another look at Thomas. Thomas recognized him, too, though he could not retrieve his name or title; his surcoat bore a red chevron bisecting a silver griffin rampant on a field of blue.</p>
 
-<p class="para-vi-sub">“Ta biết kẻ đó,” tên hiệp sĩ nói, quay ngựa lại để nhìn Thomas rõ hơn. Thomas cũng nhận ra hắn, dù anh không thể nhớ nổi tên hay tước hiệu của hắn; áo giáp khoác ngoài của hắn có hình chữ V màu đỏ cắt đôi một con sư tử có cánh bằng bạc trên nền xanh.</p>
+<p class="para-vi-sub">“Ta biết kẻ đó,” tên hiệp sĩ nói, quay ngựa lại để nhìn Thomas rõ hơn. Thomas cũng nhận ra hắn, dù gã không thể nhớ nổi tên hay tước hiệu của hắn; áo giáp khoác ngoài của hắn có hình chữ V màu đỏ cắt đôi một con sư tử có cánh bằng bạc trên nền xanh.</p>
 
 <p class="para-en">“That man fought at Crécy, and bravely, too.”</p>
 
@@ -64,7 +66,7 @@
 
 <p class="para-en">The man stared at him for a moment while he decided whether Thomas’s comment was a joke or an insult. He decided it was a joke.</p>
 
-<p class="para-vi-sub">Gã đàn ông trừng mắt nhìn Thomas một lúc trong khi hắn cân nhắc xem lời của anh là một lời nói đùa hay một sự sỉ nhục. Cuối cùng hắn quyết định đó chỉ là một lời nói đùa.</p>
+<p class="para-vi-sub">Gã đàn ông trừng mắt nhìn Thomas một lúc trong khi hắn cân nhắc xem lời của gã là một lời nói đùa hay một sự sỉ nhục. Cuối cùng hắn quyết định đó chỉ là một lời nói đùa.</p>
 
 <p class="para-en">“Ha!” he barked. “What are you doing in that cart, man?”</p>
 
@@ -84,7 +86,7 @@
 
 <p class="para-en">Thomas chafed, but Delphine put her hand on his before he could rest it on the hilt of his sword.</p>
 
-<p class="para-vi-sub">Thomas phát bực, nhưng Delphine đã đặt tay lên tay anh trước khi anh kịp đặt tay lên chuôi kiếm.</p>
+<p class="para-vi-sub">Thomas phát bực, nhưng Delphine đã đặt tay lên tay gã trước khi gã kịp đặt tay lên chuôi kiếm.</p>
 
 <p class="para-en">“What is a brigand in these days? Which of you does not charge tolls on travelers? And woe to those who do not pay their due, eh? Besot me, I’ll not have you insult a man who rode up that hill while you dandled dolls in Évry.”</p>
 
@@ -100,7 +102,7 @@
 
 <p class="para-en">Delphine’s hand gripped Thomas’s harder, but he pulled away from her.</p>
 
-<p class="para-vi-sub">Bàn tay của Delphine siết chặt tay Thomas hơn, nhưng anh đã gạt tay cô bé ra.</p>
+<p class="para-vi-sub">Bàn tay của Delphine siết chặt tay Thomas hơn, nhưng gã đã gạt tay cô bé ra.</p>
 
 <p class="para-en">“Where are you bound?”</p>
 
@@ -196,11 +198,11 @@
 
 <p class="para-en">Thomas’s hand drifted for the handle again, and again Delphine steered it away, saying under her breath, “It’s what they want. These are only shades, but your anger is feeding them. Get rid of it.”</p>
 
-<p class="para-vi-sub">Bàn tay Thomas lại lướt tìm cán kiếm, và một lần nữa Delphine lại gạt tay anh ra, thì thầm trong miệng: “Đó là điều chúng muốn. Bọn chúng chỉ là những cái bóng, nhưng sự giận dữ của chú đang tiếp thêm sức mạnh cho chúng đấy. Hãy vứt bỏ nó đi.”</p>
+<p class="para-vi-sub">Bàn tay Thomas lại lướt tìm cán kiếm, và một lần nữa Delphine lại gạt tay gã ra, thì thầm trong miệng: “Đó là điều chúng muốn. Bọn chúng chỉ là những cái bóng, nhưng sự giận dữ của chú đang tiếp thêm sức mạnh cho chúng đấy. Hãy vứt bỏ nó đi.”</p>
 
 <p class="para-en">“Ha,” Thomas said. Then he imagined the knight’s nose was the tail of a horse. He pictured it lifting and a pile of road apples falling out of the knight’s mouth. His defiant “Ha” turned into an actual laugh, and he let himself laugh freely.</p>
 
-<p class="para-vi-sub">“Ha,” Thomas thốt lên. Sau đó, anh tưởng tượng mũi của tên hiệp sĩ chính là cái đuôi của một con ngựa. Anh hình dung nó đang nhấc lên và một đống phân ngựa rơi ra từ miệng tên hiệp sĩ. Tiếng cười thách thức “Ha” của anh biến thành một tiếng cười thực sự, và anh thả lỏng để mặc mình cười sảng khoái.</p>
+<p class="para-vi-sub">“Ha,” Thomas thốt lên. Sau đó, gã tưởng tượng mũi của tên hiệp sĩ chính là cái đuôi của một con ngựa. Gã hình dung nó đang nhấc lên và một đống phân ngựa rơi ra từ miệng tên hiệp sĩ. Tiếng cười thách thức “Ha” của gã biến thành một tiếng cười thực sự, và gã thả lỏng để mặc mình cười sảng khoái.</p>
 
 <p class="para-en">The knight’s face reddened.</p>
 
@@ -256,7 +258,7 @@
 
 <p class="para-en">“Wait till one of you starves,” he advised. “Then eat that one. That’s how we’re managing. We call it Gigot de Nemours. But no one comes in, and by God no one goes out.”</p>
 
-<p class="para-vi-sub">“Hãy đợi cho đến khi một trong số các người chết đói,” hắn khuyên. “Rồi ăn kẻ đó. Chúng tôi vẫn đang xoay xở như thế đấy. Bọn tôi gọi đó là Món đùi người Nemours. Nhưng không một ai được bước vào, và thề có Chúa là không một ai được bước ra.”</p>
+<p class="para-vi-sub">“Hãy đợi cho đến khi một trong số các người chết đói,” hắn khuyên. “Rồi ăn kẻ đó. Chúng tôi vẫn đang xoay xở như thế đấy. Bọn tôi gọi đó là Gigot de Nemours (Món đùi Nemours). Nhưng không một ai được bước vào, và thề có Chúa là không một ai được bước ra.”</p>
 
 <p class="para-en">On the other side of the town, near the banks of the Loing, they came across an encampment of twenty or so men and women hauling in nets and working little patches of field. It was unusual to see such industry now. Something was cooking in a large stew pot, and it smelled like hot, greasy heaven. The priest pulled the cart up to the rough-hewn new-wood fence.</p>
 
@@ -332,11 +334,11 @@
 
 <p class="para-en">“What can you do?”</p>
 
-<p class="para-vi-sub">“Các người làm được những gì?” “Thomas giết người. Tôi đọc được tiếng Latinh. Cô bé này hay đặt câu hỏi, và cũng đọc được tiếng Latinh.”</p>
+<p class="para-vi-sub">“Các người làm được những gì?”</p>
 
 <p class="para-en">“He kills people. I read Latin. The little girl asks questions. And also reads Latin.”</p>
 
-<p class="para-vi-sub">“Được rồi. Gã to con sẽ phụ giúp dựng hàng rào. Cả vị linh mục nữa. Còn cô bé thì vá lưới. Các người làm việc nửa ngày và tối nay chúng tôi sẽ cho các người ăn. Nhưng sau đó ngày mai các người phải lên đường. Chúng tôi không muốn bắt đầu quý mến các người để rồi các người lại lăn ra chết trên tay chúng tôi đâu.”</p>
+<p class="para-vi-sub">“Thomas giết người. Tôi đọc được tiếng Latinh. Cô bé này hay đặt câu hỏi, và cũng đọc được tiếng Latinh.” “Được rồi. Gã to con sẽ phụ giúp dựng hàng rào. Cả vị linh mục nữa. Còn cô bé thì vá lưới. Các người làm việc nửa ngày và tối nay chúng tôi sẽ cho các người ăn. Nhưng sau đó ngày mai các người phải lên đường. Chúng tôi không muốn bắt đầu quý mến các người để rồi các người lại lăn ra chết trên tay chúng tôi đâu.”</p>
 
 <p class="para-en">“All right. The big one helps build the fence. You, too. And the girl mends nets. You give us a half day of work and we’ll feed you tonight. But then you’re on your way tomorrow. We don’t want to start liking you and have you up and die on us.”</p>
 

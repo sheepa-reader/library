@@ -1,5 +1,7 @@
 *Phần IV*
 
+
+
 # CHƯƠNG BA MƯƠI MỐT
 
 Tiểu đồng của d’Évreux tái mặt đi đến mức vị công tước nhà Valois ngồi bên phải gã phải hỏi xem chàng trai trẻ có cảm thấy trong người ổn không.
@@ -10,7 +12,7 @@ Vị đại nhân ném tới một câu: “Hãy ăn một miếng thịt bò th
 
 D’Évreux đáp: “Chúng tôi thật không xứng đáng với lòng tốt nhường ấy, thưa đại nhân,” đồng thời nhận ngay một cú vỗ mạnh đến điếng người vào bả vai từ vị lãnh chúa lớn tuổi trước khi cả hai cùng ngước lên nhìn bữa tiệc đang được dọn ra từ khu vực chuẩn bị món ăn.
 
-Có cảm giác như mọi sinh vật biết bay, biết bơi hoặc biết đi đều đã hội tụ trên những chiếc bàn dài ở Đại sảnh Grand Tinel. Những con thiên nga với cổ quấn xoắn vào nhau như đang đắm chìm trong tình yêu lơ lửng giữa vô số gà lôi và chim cút, với những chiếc cánh bằng lông thiên nga, chim bồ câu và chim công dựng đứng lên phía trên; những hạm đội này lướt qua một “vùng nước” xanh lam làm bằng vỏ cua, tôm và mọi loại cá có thể tưởng tượng được, cứ mỗi hai thước lại lặp lại một lần để bất kỳ thực khách nào cũng có thể với tới món ăn ưa thích của mình. Tuy nhiên, trước khi thực khách dùng bữa, vị quản gia đã đi dọc theo hai dãy bàn dài, nghiêng trên mỗi đĩa ăn một nhành san hô nhỏ kỳ lạ được treo đầy răng cá mập và sừng kỳ lân biển; người ta đồn rằng những chiếc mặt dây chuyền này sẽ rung lên khi có sự hiện diện của độc dược. Chúng chẳng hề rung lên chút nào. Giáo hoàng rung một chiếc chuông nhỏ ra hiệu bắt đầu bữa ăn, và tiếng trò chuyện trong phòng liền lắng xuống nhường chỗ cho âm thanh ăn uống vang lên.
+Có cảm giác như mọi sinh vật biết bay, biết bơi hoặc biết đi đều đã hội tụ trên những chiếc bàn dài ở Đại sảnh Grand Tinel. Những con thiên nga với cổ quấn xoắn vào nhau như đang đắm chìm trong tình yêu lơ lửng giữa vô số gà lôi và chim cút, với những chiếc cánh bằng lông thiên nga, chim bồ câu và chim công dựng đứng lên phía trên; những hạm đội này lướt qua một “vùng nước” xanh lam bày đầy cua và tôm và mọi loại cá có thể tưởng tượng được, cứ mỗi hai thước lại lặp lại một lần để bất kỳ thực khách nào cũng có thể với tới món ăn ưa thích của mình. Tuy nhiên, trước khi thực khách dùng bữa, vị quản gia đã đi dọc theo hai dãy bàn dài, nghiêng trên mỗi đĩa ăn một nhành san hô nhỏ kỳ lạ được treo đầy răng cá mập và sừng kỳ lân biển; người ta đồn rằng những chiếc mặt dây chuyền này sẽ rung lên khi có sự hiện diện của độc dược. Chúng chẳng hề rung lên chút nào. Giáo hoàng rung một chiếc chuông nhỏ ra hiệu bắt đầu bữa ăn, và tiếng trò chuyện trong phòng liền lắng xuống nhường chỗ cho âm thanh ăn uống vang lên.
 
 Đối với Thomas, cảnh tượng này gợi lên hình ảnh không mấy xa lạ về bữa tiệc trong lâu đài quỷ quái xứ Normandy. Dù vậy, gã vẫn ăn, và ăn rất ngon miệng. Một cậu bé phục vụ rót đầy cốc rượu cho gã, và Thomas cảm nhận được bàn tay Delphine đang đặt trên cổ tay mình. Gã nhìn cô bé, với mái tóc bị cắt ngắn, khoác trên mình bộ trang phục của vị tiểu đồng xứ Navarre đã khuất, cùng bầu ngực mới nhú được băng bó thật chặt bên dưới lớp áo. Đôi mắt xám của cô bé xoáy sâu vào gã rồi khẽ lắc đầu.
 
@@ -38,9 +40,9 @@ Rồi gã quên mất và uống.
 
 Rượu rất ngon.
 
-Thomas vừa kịp lau một giọt rượu trên khóe môi thì thấy một nghệ sĩ chơi đàn vi-ô-lông, người được giới thiệu là giỏi nhất xứ Aragon, sải bước ra giữa sảnh đường ngay khi vừa dứt tiếng chỉnh dây. Hắn bắt đầu chơi, lấp đầy căn phòng bằng những giai điệu buồn bã, kỳ lạ cùng các nốt biến tấu phức tạp. Thomas quen thuộc với khúc nhạc đó, cũng như quen thuộc với chính con người kia. Đó chính xác là khúc nhạc từ lâu đài trong đêm hội võ nghệ. Giống như trong bữa tiệc dạo trước, người đàn ông ấy đi từ vị khách này sang vị khách khác, và Thomas cảm thấy dạ dày mình lạnh toát trước viễn cảnh bị nhận ra.
+Thomas vừa kịp lau một giọt rượu trên khóe môi thì thấy một nghệ sĩ chơi đàn vĩ cầm cổ, người được giới thiệu là giỏi nhất xứ Aragon, sải bước ra giữa sảnh đường ngay khi vừa dứt tiếng chỉnh dây. Hắn bắt đầu chơi, lấp đầy căn phòng bằng những giai điệu buồn bã, kỳ lạ cùng các nốt biến tấu phức tạp. Thomas quen thuộc với khúc nhạc đó, cũng như quen thuộc với chính con người kia. Đó chính xác là khúc nhạc từ lâu đài trong đêm hội võ nghệ. Giống như trong bữa tiệc dạo trước, người đàn ông ấy đi từ vị khách này sang vị khách khác, và Thomas cảm thấy dạ dày mình lạnh toát trước viễn cảnh bị nhận ra.
 
-Người nhạc sĩ thực sự đã nhìn thẳng vào mặt Thomas, nhưng thời gian còn ngắn hơn cả lúc hắn nhìn vị công tước nhà Valois; hẳn hắn chỉ nhìn thấy khuôn mặt kiêu kỳ, trẻ trung của d’Évreux mà thôi. Khi người đó bước qua, với phần hông uyển chuyển theo nhịp điệu phát ra từ cây đàn vi-ô-lông, Thomas mới thở phào nhẹ nhõm và cạn sạch cốc rượu của mình.
+Người nhạc sĩ thực sự đã nhìn thẳng vào mặt Thomas, nhưng thời gian còn ngắn hơn cả lúc hắn nhìn vị công tước nhà Valois; hẳn hắn chỉ nhìn thấy khuôn mặt kiêu kỳ, trẻ trung của d’Évreux mà thôi. Khi người đó bước qua, với phần hông uyển chuyển theo nhịp điệu phát ra từ cây đàn vĩ cầm cổ, Thomas mới thở phào nhẹ nhõm và cạn sạch cốc rượu của mình.
 
 Delphine dẫm mạnh lên chân Thomas khiến gã trừng mắt nhìn cô bé.
 
@@ -64,7 +66,7 @@ Vị quản gia lại lên tiếng.
 
 “Hãy để những ai trong số quý vị có dòng máu tĩnh lặng hơn tìm kiếm những món quà từ các cành cây; hãy để những ai có tính khí cuồng nhiệt hơn tận hưởng cuộc săn…”
 
-Nghe vậy, gã chơi đàn vi-ô-lông quay lại và tấu một khúc hành khúc, gọi ra một hàng gồm hai mươi phụ nữ hoàn toàn khỏa thân, ngoại trừ những chiếc mặt nạ đầu hươu nguy nga gắn sừng bằng vàng. Thân hình họ thật hoàn hảo, uyển chuyển và săn chắc, không một ai trông dưới mười bảy hay trên hai mươi lăm tuổi. Tất cả họ đều tạo dáng dưới và giữa những tán cây, người tựa vào thân cây, người chống cả tay lẫn chân xuống đất, người treo ngược từ một cành cây xuống.
+Nghe vậy, gã chơi đàn vĩ cầm cổ quay lại và tấu một khúc hành khúc, gọi ra một hàng gồm hai mươi phụ nữ hoàn toàn khỏa thân, ngoại trừ những chiếc mặt nạ đầu hươu nguy nga gắn sừng bằng vàng. Thân hình họ thật hoàn hảo, uyển chuyển và săn chắc, không một ai trông dưới mười bảy hay trên hai mươi lăm tuổi. Tất cả họ đều tạo dáng dưới và giữa những tán cây, người tựa vào thân cây, người chống cả tay lẫn chân xuống đất, người treo ngược từ một cành cây xuống.
 
 Thomas trân trân nhìn cảnh tượng đó, một nụ cười nhạt từ từ hiện lên trên khuôn mặt gã.
 
@@ -80,7 +82,7 @@ Thomas bước theo ngài ta trước khi Delphine kịp nói thêm lời nào.
 
 Gã bước ra căn phòng mập mờ ánh sáng, vừa sợ hãi lại vừa phấn khích.
 
-Thomas bước vào khu lùm cây, hòa mình vào những vị hồng y áo đỏ và các lãnh chúa lộng lẫy; một bàn tay đeo găng trắng ngắt lấy một quả lê bằng vàng nạm ngọc lục bảo từ trên cây. Một hiệp sĩ trẻ tuổi vuốt ve bờ mông của một “con hươu” đang oằn mình uốn éo, rồi dẫn ả ta đến một chiếc ghế bành tương đối kín đáo. Phần thân dưới khỏa thân của một cô gái lúc này cọ xát vào hông Thomas, và ả quay chiếc mặt nạ hươu về phía gã; căn phòng tối mờ đến mức gã chẳng thể thấy gì ngoài một màu đen tuyền ở những lỗ khoét cho đôi mắt.
+Thomas bước vào khu lùm cây, hòa mình vào những vị hồng y áo đỏ và các lãnh chúa lộng lẫy; một bàn tay đeo găng trắng ngắt lấy một quả lê bằng vàng nạm ngọc lục bảo từ trên cây. Một hiệp sĩ trẻ tuổi vuốt ve bờ mông của một “con hươu” đang oằn mình uốn éo, rồi ả dẫn gã đến một chiếc ghế bành tương đối kín đáo. Phần thân dưới khỏa thân của một cô gái lúc này cọ xát vào hông Thomas, và ả quay chiếc mặt nạ hươu về phía gã; căn phòng tối mờ đến mức gã chẳng thể thấy gì ngoài một màu đen tuyền ở những lỗ khoét cho đôi mắt.
 
 Một làn hương nước hoa nồng nặc xộc vào mũi Thomas, những mùi hương phương Đông mà gã không thể gọi tên như bạch đậu khấu, gỗ đàn hương và hoắc hương, nhưng chúng lại mang đến cho gã sự dễ chịu và kích thích.
 
@@ -110,13 +112,13 @@ Cô bé đáp: “Ghê tởm.”
 
 “Chính nhóc mới ghê tởm ấy. Nhóc chẳng biết gì sất.”
 
-“Cháu biết nhiều hơn chú.”
+“Con biết nhiều hơn chú.”
 
 “Như cái gì nào?”
 
 Cô bé đứng dậy và phủi tay, cố gắng bước đi giống như một thiếu niên.
 
-“Cứ cho là ‘nhiều hơn chú’ đi. Dù sao thì, cháu nghi ngờ nhiều hơn là cháu biết.”
+“Cứ cho là ‘nhiều hơn chú’ đi. Dù sao thì, con nghi ngờ nhiều hơn là con biết.”
 
 Nói xong, cô bé nhìn xuống, kéo ánh mắt của Thomas hướng xuống phần đùi của gã, nơi có thứ gì đó đang chuyển động.
 

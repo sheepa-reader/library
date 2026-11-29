@@ -1,5 +1,7 @@
 *Phần II*
 
+
+
 # CHƯƠNG MƯỜI LĂM
 
 <p class="para-en">“So I damned half my village. My weakness made them hate me, so they stayed away from Mass. They were cut off from the sacraments.”</p>
@@ -196,7 +198,7 @@
 
 <p class="para-en">and it rained itself upward somehow through the planks of the loft above them.</p>
 
-<p class="para-vi-sub">và cơn mưa ấy bằng cách nào đó lại hắt ngược lên trên qua các khe ván của gác xép phía trên họ.</p>
+<p class="para-vi-sub">và và thứ đó tự tan thành màn mưa hắt ngược lên trên qua các khe ván của gác xép phía trên họ.</p>
 
 <p class="para-en">It had left smears on his white thighs.</p>
 

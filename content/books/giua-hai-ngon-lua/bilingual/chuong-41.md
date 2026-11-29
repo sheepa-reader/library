@@ -1,5 +1,7 @@
 *Phần IV*
 
+
+
 # CHƯƠNG BA MƯƠI BẢY
 
 <p class="para-en">Robert Hanicotte spent the night before his elevation in a state of bliss only mildly tempered by the memory of the things he had seen in the vineyard. He ate the game fowl and sausages and even drank the wine, sweet from its late harvest, and with just a hint of something</p>
@@ -24,7 +26,7 @@
 
 <p class="para-en">goodness came from her she was benevolent like Matthieu her priest you betrayed one of your brother’s flock</p>
 
-<p class="para-vi-sub">sự lương thiện tỏa ra từ cô bé con bé nhân hậu giống hệt Matthieu linh mục của ngươi ngươi đã phản bội một con chiên trong đoàn tu sĩ của huynh trưởng mình</p>
+<p class="para-vi-sub">sự lương thiện tỏa ra từ cô bé con bé nhân hậu giống hệt Matthieu linh mục của con bé, ngươi đã phản bội một con chiên trong đoàn tu sĩ của huynh trưởng mình</p>
 
 <p class="para-en">I don’t know if she was good or evil I can’t know that</p>
 
@@ -40,7 +42,7 @@
 
 <p class="para-en">He left the pallet he had set up in the study—he would not bed next to the belly-sleeper again—and walked down the spiral stairs to the garden. He had fought with the cardinal after the departure of their guests, making it clear to him that further indecency between them would be unbecoming to his new office. The old man wanted to throw him out on his ear, and would have but for his fear to displease Pope Clement, who had taken precipitate steps in Robert’s favor.</p>
 
-<p class="para-vi-sub">Anh rời khỏi chiếc nệm rơm đã trải sẵn trong phòng làm việc, anh sẽ không bao giờ ngủ chung giường với kẻ có tật ngủ ngáy nũng nịu ấy nữa, rồi bước xuống chiếc cầu thang xoắn ốc đi ra khu vườn. Anh đã cãi nhau với vị hồng y sau khi khách ra về, làm cho lão ta hiểu rõ rằng những hành vi suy đồi tiếp theo giữa hai người sẽ không phù hợp với chức vụ mới của anh. Lão già muốn tống cổ Robert ra đường, và suýt nữa đã làm vậy nếu không vì sợ làm phật ý Đức Giáo Hoàng Clement, kẻ đã có những bước đi vội vã nhằm nâng đỡ anh.</p>
+<p class="para-vi-sub">Anh rời khỏi chiếc nệm rơm đã trải sẵn trong phòng làm việc, anh sẽ không bao giờ ngủ chung giường với kẻ có tật nằm sấp ngủ ấy nữa, rồi bước xuống chiếc cầu thang xoắn ốc đi ra khu vườn. Anh đã cãi nhau với vị hồng y sau khi khách ra về, làm cho lão ta hiểu rõ rằng những hành vi suy đồi tiếp theo giữa hai người sẽ không phù hợp với chức vụ mới của anh. Lão già muốn tống cổ Robert ra đường, và suýt nữa đã làm vậy nếu không vì sợ làm phật ý Đức Giáo Hoàng Clement, kẻ đã có những bước đi vội vã nhằm nâng đỡ anh.</p>
 
 <p class="para-en">The Holy Father loves me</p>
 
@@ -92,11 +94,11 @@
 
 <p class="para-en">“Père Robert,” the boy whispered, agitated.</p>
 
-<p class="para-vi-sub">“Robert,” cậu bé thì thầm, vẻ mặt đầy bấn loạn.</p>
+<p class="para-vi-sub">“Cha Robert,” cậu bé thì thầm, vẻ mặt đầy bấn loạn.</p>
 
 <p class="para-en">While Robert had not held up the wafer in more than ten years, Père was the best title the boy could hang on his master’s concubine.</p>
 
-<p class="para-vi-sub">Dù Robert đã không còn dâng bánh thánh trong hơn mười năm qua, cậu bé vẫn quen gọi thẳng tên anh một cách dè dặt như thế.</p>
+<p class="para-vi-sub">Dù Robert đã không còn dâng bánh thánh trong hơn mười năm qua, “Cha” vẫn là danh xưng trang trọng nhất mà cậu bé có thể gán cho tình nhân của chủ mình.</p>
 
 <p class="para-en">“Yes?”</p>
 
@@ -284,7 +286,7 @@
 
 <p class="para-en">The cardinal came to him near first light, asking if he’d had a bad dream. Yes, he most certainly had. The cardinal pulled him gently into his bedroom and he allowed it.</p>
 
-<p class="para-vi-sub">Vị hồng y tìm đến anh vào lúc gần rạng sáng, hỏi xem anh có gặp ác ma hay không. Có chứ, Robert chắc chắn là đã gặp. Vị hồng y dịu dàng kéo anh vào phòng ngủ của ngài và Robert đã thuận theo.</p>
+<p class="para-vi-sub">Vị hồng y tìm đến anh vào lúc gần rạng sáng, hỏi xem anh có gặp ác mộng hay không. Có chứ, Robert chắc chắn là đã gặp. Vị hồng y dịu dàng kéo anh vào phòng ngủ của ngài và Robert đã thuận theo.</p>
 
 <p class="para-en">He allowed everything.</p>
 

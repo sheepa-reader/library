@@ -1,10 +1,12 @@
 *Phần V*
 
+
+
 # CHƯƠNG BA MƯƠI CHÍN
 
 <p class="para-en">Jacquot squinted his eyes, waiting for the smoke from the pope’s twin braziers to drift in another direction. His post as papal guard would not allow him to rest his loaded crossbow, nor could he wipe his tearing eyes. Neither could he fetch the untouched quail that mocked him from the plate of the new bugger cardinal just in front of him, despite its tempting crust of herbs and his desperately rumbling stomach.</p>
 
-<p class="para-vi-sub">Jacquot nheo mắt chờ làn khói từ hai chậu đồng đôi của Đức Giáo Hoàng trôi dạt sang hướng khác. Vị trí cận vệ giáo hoàng không cho phép gã hạ chiếc nỏ đang lên dây, cũng chẳng thể đưa tay dụi đôi mắt đang rớm lệ. Gã cũng không với tới được đĩa chim cút bốc khói hấp dẫn ngay trước mặt vị hồng y ái nam ái nữ vừa nhậm chức, dẫu lớp vỏ thảo mộc thơm phức trên mình con chim đang trêu ngươi chiếc bụng đói cồn cào của gã.</p>
+<p class="para-vi-sub">Jacquot nheo mắt chờ làn khói từ hai chậu đồng đôi của Đức Giáo Hoàng trôi dạt sang hướng khác. Vị trí cận vệ giáo hoàng không cho phép gã hạ chiếc nỏ đang lên dây, cũng chẳng thể đưa tay dụi đôi mắt đang rớm lệ. Gã cũng không với tới được đĩa chim cút bốc khói hấp dẫn ngay trước mặt vị hồng y kê gian vừa nhậm chức, dẫu lớp vỏ thảo mộc thơm phức trên mình con chim đang trêu ngươi chiếc bụng đói cồn cào của gã.</p>
 
 <p class="para-en">Fuck off, smoke.</p>
 
@@ -20,7 +22,7 @@
 
 <p class="para-en">He had not worn the crossed-key insignia of the guard for very long; it was less than two weeks since he rode into Avignon with the troop of Breton archers that had pulled him from his Norman tree, all of them slavering for Jerusalem gold and the absolution that going on crusade would bring. Yet his ability to quarrel a crabapple off a stump at thirty yards had so impressed the quartermaster that the captain of the guard had sent for him.</p>
 
-<p class="para-vi-sub">Gã gia nhập hàng ngũ cận vệ mang huy hiệu chìa khóa chéo chưa được bao lâu; mới chỉ chưa đầy hai tuần kể từ khi gã cưỡi ngựa tiến vào Avignon cùng đoàn cung thủ xứ Breton, những kẻ đã lôi gã ra khỏi cái xó xỉnh ở Normandy với đôi mắt thèm thuồng vàng ròng Jerusalem và ơn xá tội mà cuộc thập tự chinh mang lại. Thế nhưng, tài nã bay quả táo gai trên gốc cây từ khoảng cách ba mươi thước của gã đã làm vị quản kho ấn tượng đến mức đội trưởng cận vệ phải cho người gọi gã tới.</p>
+<p class="para-vi-sub">Gã gia nhập hàng ngũ cận vệ mang huy hiệu chìa khóa chéo chưa được bao lâu; mới chỉ chưa đầy hai tuần kể từ khi gã cưỡi ngựa tiến vào Avignon cùng đoàn cung thủ xứ Breton, những kẻ đã lôi gã xuống khỏi cái cây ở Normandy với đôi mắt thèm thuồng vàng ròng Jerusalem và ơn xá tội mà cuộc thập tự chinh mang lại. Thế nhưng, tài nã bay quả táo gai trên gốc cây từ khoảng cách ba mươi thước của gã đã làm vị quản kho ấn tượng đến mức đội trưởng cận vệ phải cho người gọi gã tới.</p>
 
 <p class="para-en">Now this.</p>
 
@@ -40,7 +42,7 @@
 
 <p class="para-en">A second pope had entered the courtyard; Jacquot’s watery eyes were unsure, but this pope seemed a perfect twin to the one who sat before him, save for his white robes and miter. A troop of soldiers in cross-key tabards, the captain of the guard among them, marched at this white pope’s side. His right hand held a crosier and a peasant girl held his left.</p>
 
-<p class="para-vi-sub">Một vị giáo hoàng thứ hai vừa bước vào sân; đôi mắt nhòe lệ của Jacquot không dám chắc, nhưng vị giáo hoàng này trông giống hệt như đúc vị đang ngồi trên ngai phía trước, ngoại trừ bộ chiến bào và mũ tế đều thuần một màu trắng muốt. Một đội binh lính mang áo giáp thêu huy hiệu chìa khóa chéo, đi đầu là đội trưởng cận vệ, đang bước đều bên cạnh vị giáo hoàng áo trắng. Tay phải ngài chống gậy mục tử, và Delphine đang nắm lấy tay trái ngài.</p>
+<p class="para-vi-sub">Một vị giáo hoàng thứ hai vừa bước vào sân; đôi mắt nhòe lệ của Jacquot không dám chắc, nhưng vị giáo hoàng này trông giống hệt như đúc vị đang ngồi trên ngai phía trước, ngoại trừ bộ trường bào và mũ tế đều thuần một màu trắng muốt. Một đội binh lính mang áo giáp thêu huy hiệu chìa khóa chéo, đi đầu là đội trưởng cận vệ, đang bước đều bên cạnh vị giáo hoàng áo trắng. Tay phải ngài chống gậy mục tử, và Delphine đang nắm lấy tay trái ngài.</p>
 
 <p class="para-en">The seated pope, wearing ruby-littered robes of burnt orange and a miter with three crowns of gold, looked right at his geminus but remained seated. The guards around the nearer pope, like him, were all new recruits culled from those who had drifted south, and none of them had the first idea what to make of this.</p>
 
@@ -72,7 +74,7 @@
 
 <p class="para-en">“Tell them what lord you mean,” said the little girl. Her voice seemed familiar to Jacquot. He wanted to wipe his eyes again to get a better look at her, but now the knight who had lately accompanied the pope and all but taken over the duties of the captain of the guard, a harsh seigneur with a leonine face and black teeth, growled, “Crossbows ready.”</p>
 
-<p class="para-vi-sub">“Hỏi xem ý hắn nhắc đến vị chúa nào đi,” Delphine cất lời. Giọng nói ấy nghe quen quen với Jacquot. Gã lại muốn dụi mắt lần nữa để nhìn cho rõ mặt cô bé, nhưng lúc này, Thomas, viên hiệp sĩ vừa mới tháp tùng Đức Giáo Hoàng và thâu tóm toàn bộ quyền lực của đội trưởng cận vệ, một gã lãnh chúa dữ tợn với khuôn mặt trông như sư tử và hàm răng đen sì, đang gầm lên: “Lên nỏ!”</p>
+<p class="para-vi-sub">“Hãy nói cho họ biết ngươi đang nhắc đến vị chúa nào đi,” cô bé cất lời. Giọng nói ấy nghe quen quen với Jacquot. Gã lại muốn dụi mắt lần nữa để nhìn cho rõ mặt cô bé, nhưng lúc này, viên hiệp sĩ dạo gần đây hay tháp tùng Đức Giáo Hoàng và gần như thâu tóm toàn bộ quyền lực của đội trưởng cận vệ, một gã lãnh chúa dữ tợn với khuôn mặt trông như sư tử và hàm răng đen sì, đang gầm lên: “Lên nỏ!”</p>
 
 <p class="para-en">Jacquot raised his weapon.</p>
 
@@ -92,19 +94,19 @@
 
 <p class="para-en">He must slide it from its sheath and leap the first table in one motion.</p>
 
-<p class="para-vi-sub">Anh phải rút phăng nó khỏi vỏ và phóng qua chiếc bàn đầu tiên chỉ trong một nhịp.</p>
+<p class="para-vi-sub">Gã phải rút phăng nó khỏi vỏ và phóng qua chiếc bàn đầu tiên chỉ trong một nhịp.</p>
 
 <p class="para-en">He must be upon the higher table before they saw him.</p>
 
-<p class="para-vi-sub">Anh phải áp sát chiếc bàn cao hơn trước khi chúng kịp nhận ra.</p>
+<p class="para-vi-sub">Gã phải áp sát chiếc bàn cao hơn trước khi chúng kịp nhận ra.</p>
 
 <p class="para-en">He must kill the false pope before they could react.</p>
 
-<p class="para-vi-sub">Anh phải thủ tiêu tên giáo hoàng giả mạo trước khi chúng kịp phản ứng.</p>
+<p class="para-vi-sub">Gã phải thủ tiêu tên giáo hoàng giả mạo trước khi chúng kịp phản ứng.</p>
 
 <p class="para-en">He must surprise them.</p>
 
-<p class="para-vi-sub">Anh phải đánh cho chúng bất ngờ.</p>
+<p class="para-vi-sub">Gã phải đánh cho chúng bất ngờ.</p>
 
 <p class="para-en">At least two at the upper table were devils.</p>
 
@@ -112,11 +114,11 @@
 
 <p class="para-en">Now, he thought.</p>
 
-<p class="para-vi-sub">Ngay lúc này, anh thầm nghĩ.</p>
+<p class="para-vi-sub">Ngay lúc này, gã thầm nghĩ.</p>
 
 <p class="para-en">The sword leapt from its sheath and he leapt upon the first table, kicking a plate of dark bread aside.</p>
 
-<p class="para-vi-sub">Lưỡi kiếm văng ra khỏi vỏ và anh lao phắt lên chiếc bàn đầu tiên, đá văng đĩa bánh mì đen sang một bên.</p>
+<p class="para-vi-sub">Lưỡi kiếm văng ra khỏi vỏ và gã lao phắt lên chiếc bàn đầu tiên, đá văng đĩa bánh mì đen sang một bên.</p>
 
 <p class="para-en">The lion-faced knight turned, faster than Thomas had hoped, his axe already out. Recognition flashed in his little black eyes; he did not alert the others—he wanted to handle this himself.</p>
 
@@ -128,7 +130,7 @@
 
 <p class="para-en">The devil-knight leapt upon the cardinal’s table, just where Thomas had planned to jump. It squatted and slashed with its axe, but Thomas ducked and turned so it bit through his habit and glanced off his backplate, continuing his turn so the point of his sword wheeled around and into the lion-knight’s face. It continued through the back of the head. The stabbed knight screamed, but it was also a roar.</p>
 
-<p class="para-vi-sub">Gã hiệp sĩ quỷ lao thẳng lên chiếc bàn của vị hồng y, đúng ngay vị trí mà Thomas đã tính toán để nhảy lên. Nó chồm hổm vung rìu chém tới, nhưng Thomas cúi rạp người rồi xoay mình né trọn đòn tấn công khiến lưỡi rìu chỉ kịp xé rách lớp áo tu sĩ rồi sượt qua tấm giáp lưng của anh. Anh tiếp tục đà xoay người, bẻ quặt mũi kiếm đâm thẳng vào mặt gã hiệp sĩ sư tử. Lưỡi kiếm ngập sâu xuyên qua tận gáy. Viên hiệp sĩ bị đâm thủng họng thét lên, nhưng âm thanh ấy nghe chẳng khác nào tiếng gầm thét của thú dữ.</p>
+<p class="para-vi-sub">Gã hiệp sĩ quỷ lao thẳng lên chiếc bàn của vị hồng y, đúng ngay vị trí mà Thomas đã tính toán để nhảy lên. Nó chồm hổm vung rìu chém tới, nhưng Thomas cúi rạp người rồi xoay mình né trọn đòn tấn công khiến lưỡi rìu chỉ kịp xé rách lớp áo tu sĩ rồi sượt qua tấm giáp lưng của gã. Gã tiếp tục đà xoay người, bẻ quặt mũi kiếm đâm thẳng vào mặt gã hiệp sĩ sư tử. Lưỡi kiếm ngập sâu xuyên qua tận gáy. Viên hiệp sĩ bị đâm thủng họng thét lên, nhưng âm thanh ấy nghe chẳng khác nào tiếng gầm thét của thú dữ.</p>
 
 <p class="para-en">Thomas yanked out his sword.</p>
 
@@ -148,7 +150,7 @@
 
 <p class="para-en">Screams from the courtyard behind him.</p>
 
-<p class="para-vi-sub">Những tiếng thét vang lên từ khoảng sân phía sau anh.</p>
+<p class="para-vi-sub">Những tiếng thét vang lên từ khoảng sân phía sau gã.</p>
 
 <p class="para-en">Cardinals struggled to stand up, but some were too paralyzed with fear to move and weighed the shared benches down.</p>
 
@@ -172,15 +174,15 @@
 
 <p class="para-en">It struck Thomas in the chest, and he staggered back, stunned.</p>
 
-<p class="para-vi-sub">Nó găm thẳng vào ngực Thomas, khiến anh lảo đảo lùi lại, choáng váng.</p>
+<p class="para-vi-sub">Nó găm thẳng vào ngực Thomas, khiến gã lảo đảo lùi lại, choáng váng.</p>
 
 <p class="para-en">His cowl fell away.</p>
 
-<p class="para-vi-sub">Tấm áo trùm đầu của anh tuột ra.</p>
+<p class="para-vi-sub">Tấm áo trùm đầu của gã tuột ra.</p>
 
 <p class="para-en">Another bolt flew from farther down the table; this one clipped his neck, but got no cords.</p>
 
-<p class="para-vi-sub">Một mũi tên khác bay từ phía cuối bàn tới; mũi này sượt qua cổ anh nhưng không trúng động mạch.</p>
+<p class="para-vi-sub">Một mũi tên khác bay từ phía cuối bàn tới; mũi này sượt qua cổ gã nhưng không trúng động mạch.</p>
 
 <p class="para-en">The first one, though.</p>
 
@@ -188,7 +190,7 @@
 
 <p class="para-en">He looked down at the goose-feather fletching where the quarrel stood from the dimple in the comte’s armor, the dimple Thomas’s final axe-blow had made in their fight by the stream. It would have clanked off otherwise, for such was the art of the Milanese at curving and hammering their armor.</p>
 
-<p class="para-vi-sub">Anh cúi xuống nhìn phần lông ngỗng làm đuôi tên đang cắm phập vào vết lõm trên bộ giáp của vị bá tước, chính là vết lõm mà cú vung rìu cuối cùng của Thomas đã tạo ra trong trận chiến bên bờ suối. Nếu không có nó, mũi tên đã văng ra ngoài, bởi đó là sự tinh xảo của những thợ rèn Milan trong việc gò và uốn cong áo giáp.</p>
+<p class="para-vi-sub">Gã cúi xuống nhìn phần lông ngỗng làm đuôi tên đang cắm phập vào vết lõm trên bộ giáp của vị bá tước, chính là vết lõm mà cú vung rìu cuối cùng của Thomas đã tạo ra trong trận chiến bên bờ suối. Nếu không có nó, mũi tên đã văng ra ngoài, bởi đó là sự tinh xảo của những thợ rèn Milan trong việc gò và uốn cong áo giáp.</p>
 
 <p class="para-en">Dead dead I’m dead now</p>
 
@@ -224,11 +226,11 @@
 
 <p class="para-en">Thomas did not fall, though he expected to.</p>
 
-<p class="para-vi-sub">Thomas không ngã, dù anh ngỡ rằng mình sẽ gục.</p>
+<p class="para-vi-sub">Thomas không ngã, dù gã ngỡ rằng mình sẽ gục.</p>
 
 <p class="para-en">Through the bone the point tickling the heart I feel it</p>
 
-<p class="para-vi-sub">Xuyên qua xương mũi nhọn đang mơn trớn trái tim cô cảm nhận được nó</p>
+<p class="para-vi-sub">Xuyên qua xương mũi nhọn đang mơn trớn trái tim ta cảm nhận được nó</p>
 
 <p class="para-en">Panic in the courtyard.</p>
 
@@ -244,7 +246,7 @@
 
 <p class="para-en">I can’t I can’t I can’t</p>
 
-<p class="para-vi-sub">Cô không thể cô không thể cô không thể</p>
+<p class="para-vi-sub">Ta không thể ta không thể ta không thể</p>
 
 <p class="para-en">Thomas gathered strength in his mighty thighs and leapt up on the cardinals’ table. Cardinal Cyriac grew larger. Blood on his face like a dog at the stag. Growing new eyes. Growing bird’s legs beneath his robes.</p>
 
@@ -256,11 +258,11 @@
 
 <p class="para-en">The thing that had been Cardinal Cyriac reached for him with one of its hands, snagging the sleeve of his left hand.</p>
 
-<p class="para-vi-sub">Thứ từng là Hồng y Cyriac vươn một trong những bàn tay ra tóm lấy tay áo bên trái của anh.</p>
+<p class="para-vi-sub">Thứ từng là Hồng y Cyriac vươn một trong những bàn tay ra tóm lấy tay áo bên trái của gã.</p>
 
 <p class="para-en">He turned and lopped the hand from it.</p>
 
-<p class="para-vi-sub">Anh quay người, chém đứt phăng bàn tay đó.</p>
+<p class="para-vi-sub">Gã quay người, chém đứt phăng bàn tay đó.</p>
 
 <p class="para-en">It screamed in rage.</p>
 
@@ -288,15 +290,15 @@
 
 <p class="para-en">Something awful behind him, the smell of sour milk and burning.</p>
 
-<p class="para-vi-sub">Một thứ kinh hoàng phía sau anh, mùi sữa chua và khói cháy.</p>
+<p class="para-vi-sub">Một thứ kinh hoàng phía sau gã, mùi sữa chua và khói cháy.</p>
 
 <p class="para-en">If he stopped, if he slowed, it would break his neck from behind.</p>
 
-<p class="para-vi-sub">Nếu anh dừng lại, nếu anh chậm lại, nó sẽ vặn gãy cổ anh từ phía sau.</p>
+<p class="para-vi-sub">Nếu gã dừng lại, nếu gã chậm lại, nó sẽ vặn gãy cổ gã từ phía sau.</p>
 
 <p class="para-en">The smoke from the braziers in his eyes.</p>
 
-<p class="para-vi-sub">Khói từ các chậu than xộc thẳng vào mắt anh.</p>
+<p class="para-vi-sub">Khói từ các chậu than xộc thẳng vào mắt gã.</p>
 
 <p class="para-en">ARE YOU SURE?</p>
 
@@ -312,7 +314,7 @@
 
 <p class="para-en">His sword fell and struck the pope’s miter, cleaving the three crowns, and cleaving the head.</p>
 
-<p class="para-vi-sub">Thanh kiếm của anh vung xuống, giáng thẳng vào chiếc mũ tế của giáo hoàng, chẻ đôi ba lớp vương miện và chẻ đôi cả cái đầu.</p>
+<p class="para-vi-sub">Thanh kiếm của gã vung xuống, giáng thẳng vào chiếc mũ tế của giáo hoàng, chẻ đôi ba lớp vương miện và chẻ đôi cả cái đầu.</p>
 
 <p class="para-en">The crowd screamed in outrage.</p>
 
@@ -360,11 +362,11 @@
 
 <p class="para-en">He pulled the spear out of its sheath.</p>
 
-<p class="para-vi-sub">Anh rút Mũi giáo Thánh ra khỏi vỏ.</p>
+<p class="para-vi-sub">Gã rút Mũi giáo Thánh ra khỏi vỏ.</p>
 
 <p class="para-en">The thing that had been the pope slapped him now with the arm that was still a man’s arm.</p>
 
-<p class="para-vi-sub">Thứ từng là giáo hoàng giờ đây vung cánh tay vẫn còn giữ hình dáng con người để tát anh.</p>
+<p class="para-vi-sub">Thứ từng là giáo hoàng giờ đây vung cánh tay vẫn còn giữ hình dáng con người để tát gã.</p>
 
 <p class="para-en">Not in the face.</p>
 
@@ -388,15 +390,15 @@
 
 <p class="para-en">Intomyheart!!! but i can still do this ican still</p>
 
-<p class="para-vi-sub">Xuyên vào tim cô! nhưng cô vẫn làm được cô vẫn có thể</p>
+<p class="para-vi-sub">Xuyên vào tim ta! nhưng ta vẫn làm được ta vẫn có thể</p>
 
 <p class="para-en">He blew out of his nose, bloody now.</p>
 
-<p class="para-vi-sub">Anh phì ra một búng máu đọng từ mũi.</p>
+<p class="para-vi-sub">Gã phì ra một búng máu đọng từ mũi.</p>
 
 <p class="para-en">This is what i’m for i do this i drive it home i’m strong</p>
 
-<p class="para-vi-sub">Đây là sứ mệnh của cô cô làm việc này cô đâm thấu đích cô rất khỏe</p>
+<p class="para-vi-sub">Đây là sứ mệnh của ta ta làm việc này ta đâm thấu đích ta rất khỏe</p>
 
 <p class="para-en">strong please</p>
 
@@ -404,7 +406,7 @@
 
 <p class="para-en">He hammered down the spear in his fist with all his might, his hips in it.</p>
 
-<p class="para-vi-sub">Anh dồn hết sức lực từ hông, nện Mũi giáo Thánh trong tay xuống với toàn bộ uy lực.</p>
+<p class="para-vi-sub">Gã dồn hết sức lực từ hông, nện Mũi giáo Thánh trong tay xuống với toàn bộ uy lực.</p>
 
 <p class="para-en">It moved so fast.</p>
 
@@ -416,11 +418,11 @@
 
 <p class="para-en">He missed.</p>
 
-<p class="para-vi-sub">Anh đã đâm trượt.</p>
+<p class="para-vi-sub">Gã đã đâm trượt.</p>
 
 <p class="para-en">Then something irresistible grabbed his arm.</p>
 
-<p class="para-vi-sub">Rồi một sức mạnh không thể cản phá chộp lấy cánh tay anh.</p>
+<p class="para-vi-sub">Rồi một sức mạnh không thể cản phá chộp lấy cánh tay gã.</p>
 
 <p class="para-en">Jerked it behind him, the pain dazzling.</p>
 
@@ -432,11 +434,11 @@
 
 <p class="para-en">His arm off still gripping the spearhead.</p>
 
-<p class="para-vi-sub">Cánh tay anh lìa khỏi thân mình vẫn đang nắm chặt lấy Mũi giáo Thánh.</p>
+<p class="para-vi-sub">Cánh tay gã lìa khỏi thân mình vẫn đang nắm chặt lấy Mũi giáo Thánh.</p>
 
 <p class="para-en">He looked around and saw it.</p>
 
-<p class="para-vi-sub">Anh đảo mắt nhìn xung quanh và thấy nó.</p>
+<p class="para-vi-sub">Gã đảo mắt nhìn xung quanh và thấy nó.</p>
 
 <p class="para-en">The other devil had it.</p>
 
@@ -480,7 +482,7 @@
 
 <p class="para-en">Delphine saw Thomas run for the false pope and her hands went to her mouth. She wanted to run toward him, help him, save him, but she knew she would never reach him. Could not stand against them. She kept her place near Pope Clement, holding his hand to strengthen him. He was shaking, but he did not run.</p>
 
-<p class="para-vi-sub">Delphine chứng kiến Thomas lao về phía kẻ mạo danh giáo hoàng và đưa tay che miệng. Cô bé muốn chạy đến bên anh, giúp đỡ anh, cứu lấy anh, nhưng cô bé thừa biết mình sẽ chẳng bao giờ đến kịp. Cô bé không thể chống lại chúng. Cô bé vẫn đứng yên gần Giáo hoàng Clement, nắm chặt tay ngài để truyền cho ngài thêm sức mạnh. Ngài đang run rẩy, nhưng ngài không bỏ chạy.</p>
+<p class="para-vi-sub">Delphine chứng kiến Thomas lao về phía kẻ mạo danh giáo hoàng và đưa tay che miệng. Cô bé muốn chạy đến bên gã, giúp đỡ gã, cứu lấy gã, nhưng cô bé thừa biết mình sẽ chẳng bao giờ đến kịp. Cô bé không thể chống lại chúng. Cô bé vẫn đứng yên gần Giáo hoàng Clement, nắm chặt tay ngài để truyền cho ngài thêm sức mạnh. Ngài đang run rẩy, nhưng ngài không bỏ chạy.</p>
 
 <p class="para-en">Delphine screamed with hope and joy when she saw her Thomas cleave the wicked one’s head,</p>
 
@@ -488,11 +490,11 @@
 
 <p class="para-en">So strong he’s so strong</p>
 
-<p class="para-vi-sub">Anh khỏe làm sao, khỏe làm sao</p>
+<p class="para-vi-sub">Gã khỏe làm sao, khỏe làm sao</p>
 
 <p class="para-en">but the nature of her scream changed as the thing in the orange robes changed. She screamed Thomas’s name over and over again and fell to her knees watching his arm ripped from him, watching him fall on the table like a pile of laundry, then roll onto the flagstones.</p>
 
-<p class="para-vi-sub">nhưng bản chất tiếng thét của cô bé đã thay đổi khi sinh vật trong bộ áo choàng cam biến đổi. Cô bé thét gọi tên Thomas hết lần này đến lần khác, quỵ sụp xuống đầu gối khi chứng kiến cánh tay anh bị xé đứt phăng, chứng kiến anh ngã nhào xuống bàn như một đống quần áo cũ, rồi lăn lóc xuống nền đá phiến.</p>
+<p class="para-vi-sub">nhưng bản chất tiếng thét của cô bé đã thay đổi khi sinh vật trong bộ áo choàng cam biến đổi. Cô bé thét gọi tên Thomas hết lần này đến lần khác, quỵ sụp xuống đầu gối khi chứng kiến cánh tay gã bị xé đứt phăng, chứng kiến gã ngã nhào xuống bàn như một đống quần áo cũ, rồi lăn lóc xuống nền đá phiến.</p>
 
 <p class="para-en">Dead.</p>
 
@@ -620,7 +622,7 @@
 
 <p class="para-en">You know what I am.</p>
 
-<p class="para-vi-sub">Ngươi biết tao là gì mà.</p>
+<p class="para-vi-sub">Ngươi biết Ta là ai mà.</p>
 
 <p class="para-en">OH.</p>
 

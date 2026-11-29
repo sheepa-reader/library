@@ -1,10 +1,12 @@
 *Phần V*
 
+
+
 # CHƯƠNG BỐN MƯƠI MỐT
 
 <p class="para-en">Thomas went to his knees. The world swam with black. He knew he was dying, that unmooring feeling came again, and still he tried to see where the girl was, if she was safe. He could not see past the devils, their wings fanned out behind them, though he knew they were killing. Making more like him. Dead men. Ruined bodies. His vision failed him and a curtain of blackness fell; he felt the bricks of the courtyard flat beneath him now, his face on them. Cold. He smelled the stink of the wicked angels, brutal and nauseating. He listened for his heartbeat but heard only silence in his chest. His arm was off, that he remembered, but he could not feel any of his limbs. He had the impression that his stomach emptied itself through his mouth, but he was not breathing, so he had no fear of choking. Then he felt his bowels and bladder voiding. Then he ejaculated, barely feeling it, his body’s final, muted pleasure. Images and words came to him in an urgent jumble, inside his head but louder than the sound of shrill madness that rose up outside, a sound that he had heard before, but now it was distant, receding, unimportant.</p>
 
-<p class="para-vi-sub">Thomas quỵ xuống. Thế giới chìm trong một màu đen ngòm. Gã biết mình sắp chết, cảm giác trôi dạt ấy lại ùa về, và gã vẫn cố nhìn xem cô bé ở đâu, liệu con bé có an toàn không. Gã không thể nhìn qua lũ ác quỷ với đôi cánh xòe rộng đằng sau, dù gã biết chúng đang tàn sát. Tạo ra nhiều kẻ giống như gã hơn. Những xác chết. Những thể xác tàn tạ. Tầm nhìn của gã vụt tắt và một bức màn đen sập xuống; gã cảm thấy những viên gạch ở sân chầu phẳng lì bên dưới mình lúc này, gương mặt áp lên đó. Lạnh lẽo. Gã ngửi thấy mùi hôi thối của những thiên thần sa ngã, tàn bạo và buồn nôn. Gã lắng nghe nhịp đập trái tim mình nhưng chỉ nghe thấy sự im lặng trong lồng ngực. Cánh tay của gã đã đứt lìa, điều đó gã còn nhớ, nhưng gã chẳng thể cảm nhận được bất kỳ thớ bắp thịt nào nữa. Gã có cảm giác dạ dày mình đang trống rỗng trào qua đường miệng, nhưng gã không thở, thế nên gã chẳng sợ bị nghẹn. Rồi gã cảm thấy ruột gan và bàng quang của mình đang trút sạch. Sau đó gã xuất tinh, hầu như chẳng cảm nhận được gì, đó là khoái cảm cuối cùng và mờ nhạt của cơ thể gã. Những hình ảnh và lời nói hiện lên trong đầu gã dồn dập, bên trong tâm trí gã nhưng còn lớn hơn cả tiếng rít điên cuồng vang lên bên ngoài, một âm thanh mà gã đã từng nghe trước đây, nhưng giờ thì nó xa xăm, lùi xa dần và chẳng còn quan trọng nữa.</p>
+<p class="para-vi-sub">Thomas quỵ xuống. Thế giới chìm trong một màu đen ngòm. Gã biết mình sắp chết, cảm giác trôi dạt ấy lại ùa về, và gã vẫn cố nhìn xem cô bé ở đâu, liệu con bé có an toàn không. Gã không thể nhìn qua lũ ác quỷ với đôi cánh xòe rộng đằng sau, dù gã biết chúng đang tàn sát. Tạo ra nhiều kẻ giống như gã hơn. Những xác chết. Những thể xác tàn tạ. Tầm nhìn của gã vụt tắt và một bức màn đen sập xuống; gã cảm thấy những viên gạch ở sân chầu phẳng lì bên dưới mình lúc này, gương mặt áp lên đó. Lạnh lẽo. Gã ngửi thấy mùi hôi thối của những thiên thần sa ngã, tàn bạo và buồn nôn. Gã lắng nghe nhịp đập trái tim mình nhưng chỉ nghe thấy sự im lặng trong lồng ngực. Cánh tay của gã đã đứt lìa, điều đó gã còn nhớ, nhưng gã chẳng thể cảm nhận được bất kỳ tứ chi nào của mình nữa. Gã có cảm giác dạ dày mình đang trống rỗng trào qua đường miệng, nhưng gã không thở, thế nên gã chẳng sợ bị nghẹn. Rồi gã cảm thấy ruột gan và bàng quang của mình đang trút sạch. Sau đó gã xuất tinh, hầu như chẳng cảm nhận được gì, đó là khoái cảm cuối cùng và mờ nhạt của cơ thể gã. Những hình ảnh và lời nói hiện lên trong đầu gã dồn dập, bên trong tâm trí gã nhưng còn lớn hơn cả tiếng rít điên cuồng vang lên bên ngoài, một âm thanh mà gã đã từng nghe trước đây, nhưng giờ thì nó xa xăm, lùi xa dần và chẳng còn quan trọng nữa.</p>
 
 <p class="para-en">That’s how the poor bastards sing</p>
 
@@ -136,7 +138,7 @@
 
 <p class="para-en">His son.</p>
 
-<p class="para-vi-sub">Con trai anh.</p>
+<p class="para-vi-sub">Con trai gã.</p>
 
 <p class="para-en">He was his very young son, as he looked the last time Thomas had seen him.</p>
 

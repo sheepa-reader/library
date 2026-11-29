@@ -1,5 +1,7 @@
 *Phần IV*
 
+
+
 # CHƯƠNG BA MƯƠI BA
 
 <p class="para-en">Robert Hanicotte held the bright little flower in his hand, noting its fragility; he had seen this variety before, of course, jabs of them clustered in vivid yellow in this garden or that, but he had never had a mind for herbs and flowers. He struggled to remember its name.</p>
@@ -116,7 +118,7 @@
 
 <p class="para-en">“It would serve the Cruel One’s purpose; I am turning mighty wheels against Him. Surely He trembles at the thought that we might seize from Him the city of Christ and David. Surely He dreads the check He will suffer when we remove from us His agents, the Jews.”</p>
 
-<p class="para-vi-sub">“Điều đó hoàn toàn phù hợp với mục đích của Kẻ Độc Ác; ta đang vận hành những bánh xe vĩ đại chống lại hắn. Chắc chắn hắn đang run rẩy khi nghĩ đến viễn cảnh chúng ta chiếm lại thành phố của Chúa tể và David. Chắc chắn hắn đang khiếp sợ sự kìm hãm mà hắn phải gánh chịu khi chúng ta quét sạch những kẻ đại diện cho hắn, chính là người Do Thái.”</p>
+<p class="para-vi-sub">“Điều đó hoàn toàn phù hợp với mục đích của Kẻ Độc Ác; ta đang vận hành những bánh xe vĩ đại chống lại hắn. Chắc chắn hắn đang run rẩy khi nghĩ đến viễn cảnh chúng ta chiếm lại thành phố của Đức Kitô và Vua David. Chắc chắn hắn đang khiếp sợ sự kìm hãm mà hắn phải gánh chịu khi chúng ta quét sạch những kẻ đại diện cho hắn, chính là người Do Thái.”</p>
 
 <p class="para-en">“I believe,” Robert said, nodding, “I believe the little girl in the dream is pretending to be the page to Chrétien de Navarre, the Comte d’Évreux.”</p>
 
@@ -132,7 +134,7 @@
 
 <p class="para-en">Robert watched the white silk glove rise again, the weak sun flashing in the sapphires of the pope’s rings as he laid his hand upon his former cubicular’s shoulder. He was struck again by the majesty of this man, with his robes the color of aubergine, the pure white zucchetto on his head; he felt the warmth of the man even through the silk glove, even through his own vestments. His father had seemed mighty to him, but he only laid hands on Matthieu and Robert to strike them or yank them out of his way.</p>
 
-<p class="para-vi-sub">Robert nhìn chiếc găng tay lụa trắng lại giơ lên, ánh nắng nhạt lóe lên trên những viên ngọc saphia gắn ở nhẫn của Đức Giáo Hoàng khi ngài đặt tay lên vai cựu thị vệ phòng ngủ của mình. Anh lại một lần nữa bị choáng ngợp bởi uy quyền của con người này, trong tấm áo chùng màu tím thẫm cùng chiếc mũ đội đầu zucchetto trắng tinh; anh cảm nhận được hơi ấm tỏa ra từ người ngài xuyên qua lớp găng lụa, thậm chí xuyên qua cả y phục của chính anh. Người cha quá cố từng rất vĩ đại trong mắt anh, nhưng ông ta chỉ chạm vào Matthieu và Robert để đánh đập hoặc giật phăng chúng đi cho khuất mắt.</p>
+<p class="para-vi-sub">Robert nhìn chiếc găng tay lụa trắng lại giơ lên, ánh nắng nhạt lóe lên trên những viên ngọc saphia gắn ở nhẫn của Đức Giáo Hoàng khi ngài đặt tay lên vai cựu nội thị hầu phòng của mình. Anh lại một lần nữa bị choáng ngợp bởi uy quyền của con người này, trong tấm áo chùng màu tím thẫm cùng chiếc mũ đội đầu zucchetto trắng tinh; anh cảm nhận được hơi ấm tỏa ra từ người ngài xuyên qua lớp găng lụa, thậm chí xuyên qua cả y phục của chính anh. Người cha quá cố từng rất vĩ đại trong mắt anh, nhưng ông ta chỉ chạm vào Matthieu và Robert để đánh đập hoặc giật phăng chúng đi cho khuất mắt.</p>
 
 <p class="para-en">He wanted to cry at how deeply accepted he felt.</p>
 
@@ -184,7 +186,7 @@
 
 <p class="para-en">He looked back at the black-maned lion, which yawned, curling its tongue lazily. When it noticed him looking at it, it did a very curious thing.</p>
 
-<p class="para-vi-sub">Ông quay lại nhìn con sư tử bờm đen. Nó ngáp dài, lười biếng cuộn lưỡi lại. Khi nhận ra ông đang nhìn mình, nó liền làm một hành động cực kỳ kỳ quái.</p>
+<p class="para-vi-sub">Ông quay lại nhìn con sư tử bờm đen. Nó ngáp dài, lười biếng cuộn lưỡi lại. Khi nhận ra ông đang nhìn mình, nó liền làm một hành động cực kỳ quái đản.</p>
 
 <p class="para-en">It stared directly at him, its mouth standing open, and moved its tongue over its teeth as if counting them.</p>
 

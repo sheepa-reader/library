@@ -1,26 +1,28 @@
 *Phần V*
 
+
+
 # CHƯƠNG BỐN MƯƠI
 
 <p class="para-en">Robert Hanicotte shook his head.</p>
 
-<p class="para-vi-sub">Robert Hanicotte lắc đầu.Tâm trí anh đang dần suy sụp.</p>
+<p class="para-vi-sub">Robert Hanicotte lắc đầu.</p>
 
 <p class="para-en">His mind was going.</p>
 
-<p class="para-vi-sub">Những chiếc găng tay lụa của anh vấy đầy máu.</p>
+<p class="para-vi-sub">Tâm trí anh đang dần suy sụp.</p>
 
 <p class="para-en">His silk gloves were spattered with blood.</p>
 
-<p class="para-vi-sub">Anh bò dưới những chiếc bàn và chạy về phía cổng, nhưng rồi lại bị đẩy ngược trở lại khi những kẻ từng cố gắng thoát ra ngoài lúc này đang tràn ngược vào trong.</p>
+<p class="para-vi-sub">Những chiếc găng tay lụa của anh vấy đầy máu.</p>
 
 <p class="para-en">He crawled under the tables and ran for the gates, but he found himself pushed back as those who had tried to get out the gates now flooded back in.</p>
 
-<p class="para-vi-sub">Một thứ quái thai ghê tởm đang đuổi theo họ.</p>
+<p class="para-vi-sub">Anh bò dưới những chiếc bàn và chạy về phía cổng, nhưng rồi lại bị đẩy ngược trở lại khi những kẻ từng cố gắng thoát ra ngoài lúc này đang tràn ngược vào trong.</p>
 
 <p class="para-en">An abomination chasing them.</p>
 
-<p class="para-vi-sub">Một sự ghê tởm đang đuổi theo họ.</p>
+<p class="para-vi-sub">Một thứ quái thai ghê tởm đang đuổi theo họ.</p>
 
 <p class="para-en">So that’s what was in the Jewish quarter.</p>
 
@@ -28,7 +30,7 @@
 
 <p class="para-en">A surge of corpses squeezed into the courtyard, not separately; they moved as one thing. Once inside, it re-formed itself. Four legs, or three, at its pleasure, composed entirely of stacked corpses. It moved around the courtyard gathering up fleeing people with its horrid mouth. It was fast. Human ribs as teeth. A light in the middle of it its sentience. When the bodies that formed the ends of its legs wore out, it left them behind and newer ones moved down, upside down, their arms clutching at whatever it wanted clutched at, their backs and chests taking its weight, unmindful of their broken necks. It fed found bodies into itself, or killed living ones. All manner of dead seethed in its frame; Jews and Christians, soldiers and midwives, the clothed and the nude; even a woman with a stag’s head turned in the top of a limb, waiting her turn to be moved to the end to clutch at others and bear weight.</p>
 
-<p class="para-vi-sub">Một làn sóng xác chết chen chúc tràn vào khoảng sân, không phải rời rạc mà di chuyển như một thể thống nhất. Khi đã ở bên trong, nó tự tái định hình. Bốn chân, hoặc ba chân, tùy ý nó muốn, được cấu thành hoàn toàn từ những thây ma chồng chất lên nhau. Nó di chuyển quanh khoảng sân, thu gom những kẻ đang hoảng loạn trốn chạy bằng cái miệng kinh hợm của mình. Nó rất nhanh. Răng của nó là những chiếc xương sườn của con người. Ở giữa nó là một luồng ánh sáng biểu thị ý thức. Khi những cái xác tạo nên phần tận cùng của đôi chân bị mòn rã, nó bỏ chúng lại phía sau và những cái xác mới hơn tiến xuống, lộn ngược đầu, đôi tay bấu víu vào bất cứ thứ gì nó muốn bấu víu, lưng và ngực gánh chịu sức nặng của nó, hoàn toàn không bận tâm đến những chiếc cổ đã gãy. Nó nhét những cái xác tìm thấy vào cơ thể mình, hoặc giết chết những kẻ còn sống. Đủ loại xác chết cuồn cuộn trong bộ khung của nó; người Do Thái và tín đồ Thiên Chúa giáo, binh lính và bà mụ, kẻ mặc quần áo và người khỏa thân; thậm chí cả một người phụ nữ với cái đầu hươu đực mọc ngược ở phần trên của một chi, đang chờ đến lượt mình được chuyển xuống dưới cùng để bấu víu vào kẻ khác và gánh chịu sức nặng.</p>
+<p class="para-vi-sub">Một làn sóng xác chết chen chúc tràn vào khoảng sân, không phải rời rạc mà di chuyển như một thể thống nhất. Khi đã ở bên trong, nó tự tái định hình. Bốn chân, hoặc ba chân, tùy ý nó muốn, được cấu thành hoàn toàn từ những thây ma chồng chất lên nhau. Nó di chuyển quanh khoảng sân, thu gom những kẻ đang hoảng loạn trốn chạy bằng cái miệng kinh hợm của mình. Nó rất nhanh. Răng của nó là những chiếc xương sườn của con người. Ở giữa nó là một luồng ánh sáng biểu thị ý thức. Khi những cái xác tạo nên phần tận cùng của đôi chân bị mòn rã, nó bỏ chúng lại phía sau và những cái xác mới hơn tiến xuống, lộn ngược đầu, đôi tay bấu víu vào bất cứ thứ gì nó muốn bấu víu, lưng và ngực gánh chịu sức nặng của nó, hoàn toàn không bận tâm đến những chiếc cổ đã gãy. Nó nhét những cái xác tìm thấy vào cơ thể mình, hoặc giết chết những kẻ còn sống. Đủ loại xác chết cuồn cuộn trong bộ khung của nó; người Do Thái và tín đồ Thiên Chúa giáo, binh lính và bà mụ, kẻ mặc quần áo và người khỏa thân; thậm chí cả một người phụ nữ với cái đầu hươu đực đang xoay chuyển ở phần gốc một chi thể, đang chờ đến lượt mình được chuyển xuống dưới cùng để bấu víu vào kẻ khác và gánh chịu sức nặng.</p>
 
 <p class="para-en">Robert’s screaming turned into laughter.</p>
 
@@ -168,7 +170,7 @@
 
 <p class="para-en">Muscled and without need of muscle, ancient and exuberantly youthful, full again of the heat of stars and the patience of pushing mountains.</p>
 
-<p class="para-vi-sub">Cơ bắp cuồn cuộn nhưng chẳng cần đến cơ bắp, vừa cổ kính vừa tràn trề sức sống thanh xuân, lại một lần nữa đẫm trong sức nóng của các vì sao và sự nhẫn nại của những ngọn núi sừng sững.</p>
+<p class="para-vi-sub">Cơ bắp cuồn cuộn nhưng chẳng cần đến cơ bắp, vừa cổ kính vừa tràn trề sức sống thanh xuân, lại một lần nữa đẫm trong sức nóng của các vì sao và sự nhẫn nại của kẻ đẩy dời những ngọn núi.</p>
 
 <p class="para-en">It shone its warm, moonish light all over the courtyard.</p>
 

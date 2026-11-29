@@ -1,5 +1,7 @@
 *Phần I*
 
+
+
 # CHƯƠNG BẢY
 
 <p class="para-en">In the morning, the girl told the priest that the three of them were going to the shrine of the Virgin of the White Rock, ten miles north. She was granting miracles to some, and she would rid Thomas of the plague.</p>
@@ -44,7 +46,7 @@
 
 <p class="para-en">The dead man’s cart was in good repair, and the three of them were soon upon the road to Rochelle-la-Blanche, a hill village where granite was quarried. The priest drove the fine cart, while Thomas lay feverish in the back of it. The girl held a cross over him with one hand and lay her other hand upon his burning chest. The priest was certain she was a saint. He had no other way to explain his discovery in the orchard.</p>
 
-<p class="para-vi-sub">Cỗ xe của người chết vẫn còn rất tốt, và ba người họ chẳng mấy chốc đã lên đường đến Rochelle-la-Blanche, một ngôi làng trên đồi nơi người ta khai thác đá hoa cương. Vị linh mục đánh cỗ xe đẹp đẽ, trong khi Thomas nằm sốt cao mê man ở phía sau xe. Cô bé một tay cầm cây thánh giá che chở cho anh và đặt bàn tay kia lên lồng ngực đang nóng như lửa của anh. Vị linh mục chắc mẩm rằng cô bé là một vị thánh. Ông không còn cách nào khác để giải thích cho phát hiện của mình ở trong vườn hạnh đào.</p>
+<p class="para-vi-sub">Cỗ xe của người chết vẫn còn rất tốt, và ba người họ chẳng mấy chốc đã lên đường đến Rochelle-la-Blanche, một ngôi làng trên đồi nơi người ta khai thác đá hoa cương. Vị linh mục đánh cỗ xe đẹp đẽ, trong khi Thomas nằm sốt cao mê man ở phía sau xe. Cô bé một tay cầm cây thánh giá che chở cho gã và đặt bàn tay kia lên lồng ngực đang nóng như lửa của gã. Vị linh mục chắc mẩm rằng cô bé là một vị thánh. Ông không còn cách nào khác để giải thích cho phát hiện của mình ở trong vườn hạnh đào.</p>
 
 <p class="para-en">The cart’s owner had broken his neck trying to stand on the wheel of the cart and beat the last almonds from a high branch. The body was still warm when the priest found him. A chill had gone through Matthieu Hanicotte, and for a moment he had wondered if the girl was diabolic in nature. He thought not. Then he had a moment to wonder whether God had slain this man to provide them a cart, or if He had merely directed Matthieu to the scene of this sad event, already foreordained. What was the difference? Everything served God’s will, and here, at last, after months of senseless deaths and unending tears, was a tragedy that bore some fruit. The priest had blessed the man, then cried and thanked God for at last revealing His face to him. For all those thanks, however, the mule was stubborn, and it had taken the priest nearly half an hour to get it moving.</p>
 
@@ -88,7 +90,7 @@
 
 <p class="para-en">Père Matthieu felt a shock of ice in his heart, and he nearly froze with fear. The knight could have made the mob think twice, but he was dying. Then an idea came to Matthieu and he leapt to his feet, standing tall in the cart, and, though his knees shook, he kept his voice firm.</p>
 
-<p class="para-vi-sub">Cha Matthieu cảm thấy một luồng băng giá nhói lên trong tim, và ông gần như chết cứng vì sợ hãi. Vị hiệp sĩ có thể khiến đám đông phải suy nghĩ lại, nhưng anh đang hấp hối. Lúc đó một ý chợt lóe lên trong đầu cha Matthieu và ông bật dậy, đứng thẳng người trên cỗ xe, và mặc dù đôi đầu gối run lẩy bẩy, ông vẫn giữ giọng nói thật kiên quyết.</p>
+<p class="para-vi-sub">Cha Matthieu cảm thấy một luồng băng giá nhói lên trong tim, và ông gần như chết cứng vì sợ hãi. Vị hiệp sĩ có thể khiến đám đông phải suy nghĩ lại, nhưng gã đang hấp hối. Lúc đó một ý chợt lóe lên trong đầu cha Matthieu và ông bật dậy, đứng thẳng người trên cỗ xe, và mặc dù đôi đầu gối run lẩy bẩy, ông vẫn giữ giọng nói thật kiên quyết.</p>
 
 <p class="para-en">“He who wants the plague, come and take this mule. For plague is upon this man you see here. He who wants his soul in Hell, come and take this mule unlawfully from one of God’s priests, and stop us on our pilgrimage.”</p>
 
@@ -120,7 +122,7 @@
 
 <p class="para-en">“In your hearts!” Père Matthieu said quickly, suddenly scared this mob might decide she was a witch. “For the devil is in any heart that moves a man to hurt his neighbor. Yet will he leave you in peace if you will put your weapons down and turn from your sin. This is your last chance.”</p>
 
-<p class="para-vi-sub">“Trong lòng các ngươi!” cha Matthieu nói nhanh, bất chợt sợ rằng đám đông này có thể quyết định cô bé là phù thủy. “Vì quỷ dữ ngự trị trong bất kỳ trái tim nào xui khiến một người làm tổn thương đồng loại của mình. Dù vậy, Người sẽ để các ngươi được yên nếu các ngươi hạ vũ khí và quay đầu khỏi tội lỗi. Đây là cơ hội cuối cùng của các ngươi.”</p>
+<p class="para-vi-sub">“Trong lòng các ngươi!” cha Matthieu nói nhanh, bất chợt sợ rằng đám đông này có thể quyết định cô bé là phù thủy. “Vì quỷ dữ ngự trị trong bất kỳ trái tim nào xui khiến một người làm tổn thương đồng loại của mình. Dù vậy, hắn sẽ để các ngươi được yên nếu các ngươi hạ vũ khí và quay đầu khỏi tội lỗi. Đây là cơ hội cuối cùng của các ngươi.”</p>
 
 <p class="para-en">“You’re not from here,” the club-wielding priest said viciously and suddenly, as if the words weren’t his, and began toward the cart. The girl’s gaze stopped him.</p>
 
@@ -168,11 +170,11 @@
 
 <p class="para-en">They took the dare. The two groups bludgeoned, stabbed, cut, and gouged each other while dust flew and screams rang out. When, at last, the people of Chanson were nearly overcome, the woman with the fork dropped it and picked up a fallen hammer, jumping up into the cart with the Virgin.</p>
 
-<p class="para-vi-sub">Họ đã nhận lời thách thức đó. Hai nhóm đánh đâm, chém và móc mắt lẫn nhau trong lúc bụi tung mù mịt và tiếng thét vang lên khắp nơi. Khi cuối cùng, những người dân Chanson gần như bị khuất phục, người phụ nữ lãnh đạo trại Saint Lazarus buông vũ khí xuống và nhặt một cây búa rơi trên mặt đất, nhảy phốc lên xe đẩy cùng bức tượng Đức Mẹ.</p>
+<p class="para-vi-sub">Họ đã nhận lời thách thức đó. Hai nhóm đánh đâm, chém và móc mắt lẫn nhau trong lúc bụi tung mù mịt và tiếng thét vang lên khắp nơi. Khi cuối cùng, những người dân Chanson gần như bị khuất phục, người đàn bà cầm chĩa ba buông chĩa xuống và nhặt một cây búa rơi trên mặt đất, nhảy phốc lên xe đẩy cùng bức tượng Đức Mẹ.</p>
 
 <p class="para-en">“If we won’t have her, you won’t either! Fuck her,” she said, and smashed the Virgin’s arm from her body.</p>
 
-<p class="para-vi-sub">“Nếu chúng ta không có được Người, các người cũng đừng hòng có! Mặc kệ Người luôn đi,” người phụ nữ nói, và đập gãy rời cánh tay của Đức Mẹ khỏi thân mình.</p>
+<p class="para-vi-sub">“Nếu chúng ta không có được Người, các người cũng đừng hòng có! Mẹ kiếp Người luôn đi,” người phụ nữ nói, và đập gãy rời cánh tay của Đức Mẹ khỏi thân mình.</p>
 
 <p class="para-en">Back in Père Matthieu’s cart, the girl screamed.</p>
 
@@ -184,7 +186,7 @@
 
 <p class="para-en">“Fuck her! Fuck her!” the woman screamed, wide-eyed.</p>
 
-<p class="para-vi-sub">“Mặc kệ Người! Mặc kệ Người!” người phụ nữ thét lên với đôi mắt trợn trừng.</p>
+<p class="para-vi-sub">“Mẹ kiếp Người! Mẹ kiếp Người!” người phụ nữ thét lên với đôi mắt trợn trừng.</p>
 
 <p class="para-en">The hammer fell again and the Virgin’s nose was busted.</p>
 
@@ -248,11 +250,11 @@
 
 <p class="para-en">He turned his eyes to look at the angel, and saw that it was only the girl. Her very gray eyes were on him, waiting to see if he would speak.</p>
 
-<p class="para-vi-sub">Anh quay đầu nhìn vị thiên thần, và nhận ra đó chỉ là cô bé. Đôi mắt xám đậm của con bé đang nhìn anh, chờ xem anh có nói gì không.</p>
+<p class="para-vi-sub">Gã quay đầu nhìn vị thiên thần, và nhận ra đó chỉ là cô bé. Đôi mắt xám nhạt của con bé đang nhìn gã, chờ xem gã có nói gì không.</p>
 
 <p class="para-en">“I died,” he said.</p>
 
-<p class="para-vi-sub">“Ta đã chết,” anh nói.</p>
+<p class="para-vi-sub">“Ta đã chết,” gã nói.</p>
 
 <p class="para-en">“Almost.”</p>
 
@@ -272,7 +274,7 @@
 
 <p class="para-en">“I stink,” he said.</p>
 
-<p class="para-vi-sub">“Ta hôi thối quá,” anh nói.</p>
+<p class="para-vi-sub">“Ta hôi thối quá,” gã nói.</p>
 
 <p class="para-en">The priest, who was near the hearth, said, “Not like you did. What’s stinking now is just the bedstraw. Some of your sickness went into that, I think. One thing you never get used to is the way the sick ones smell. As if we needed any further proof this curse fell from the heavens to show us how corrupt we are.” He went back to stirring the pot on the fire.</p>
 
@@ -304,7 +306,7 @@
 
 <p class="para-en">The girl changed the water in Thomas’s cloth and rubbed his temples again. It was so cool and so good. He closed his eyes and breathed a long, contented sigh. This was the best he had felt since…since something awful happened. What? Something in a river.</p>
 
-<p class="para-vi-sub">Cô bé thay miếng vải đắp trên trán Thomas và xoa nhẹ thái dương anh lần nữa. Cảm giác thật mát lạnh và dễ chịu làm sao. Anh nhắm nghiền mắt và thở dài một hơi thật dài đầy mãn nguyện. Đây là lúc anh cảm thấy khỏe khoắn nhất kể từ… kể từ khi chuyện tồi tệ nào đó xảy ra. Chuyện gì vậy chứ? Một thứ gì đó dưới dòng sông.</p>
+<p class="para-vi-sub">Cô bé thay miếng vải đắp trên trán Thomas và xoa nhẹ thái dương gã lần nữa. Cảm giác thật mát lạnh và dễ chịu làm sao. Gã nhắm nghiền mắt và thở dài một hơi thật dài đầy mãn nguyện. Đây là lúc anh cảm thấy khỏe khoắn nhất kể từ… kể từ khi chuyện tồi tệ nào đó xảy ra. Chuyện gì vậy chứ? Một thứ gì đó dưới dòng sông.</p>
 
 <p class="para-en">“What I can’t stop thinking about,” the priest went on, “is wine. I never thought it would just run out. I thought men would always make wine, as bees make honey and cows make milk. That I would one day find nobody, not one person, with a skin or cask or pitcher of wine to sell, had never occurred to me.”</p>
 
@@ -328,11 +330,11 @@
 
 <p class="para-en">Thomas got better slowly, but more quickly than any of those few the priest had seen survive the plague. He took walks in the priest’s yard, slurped bad soup, cracked the few stray almonds left in the cart, and savored the last of the girl’s honey.</p>
 
-<p class="para-vi-sub">Thomas khỏe lại từ từ, nhưng nhanh hơn bất kỳ ai trong số ít ỏi những người mà vị linh mục từng chứng kiến sống sót qua trận dịch hạch. Anh đi dạo trong sân nhà linh mục, húp món súp dở tệ, đập vỡ vài hạt hạnh nhân sót lại trong xe kéo, và tận hưởng giọt mật ong cuối cùng của cô bé.</p>
+<p class="para-vi-sub">Thomas khỏe lại từ từ, nhưng nhanh hơn bất kỳ ai trong số ít ỏi những người mà vị linh mục từng chứng kiến sống sót qua trận dịch hạch. Gã đi dạo trong sân nhà linh mục, húp món súp dở tệ, đập vỡ vài hạt hạnh nhân sót lại trong xe kéo, và tận hưởng giọt mật ong cuối cùng của cô bé.</p>
 
 <p class="para-en">By the end of August she was asking if he felt well enough to travel.</p>
 
-<p class="para-vi-sub">Đến cuối tháng Tám, cô bé hỏi xem anh đã thấy đủ khỏe để lên đường chưa.</p>
+<p class="para-vi-sub">Đến cuối tháng Tám, cô bé hỏi xem gã đã thấy đủ khỏe để lên đường chưa.</p>
 
 <p class="para-en">“Let me guess. Paris, then Avignon.”</p>
 
@@ -344,7 +346,7 @@
 
 <p class="para-en">“For mysterious reasons that will come to you later.”</p>
 
-<p class="para-vi-sub">“Vì những lý do bí ẩn mà rồi ta sẽ hiểu ra sau.”</p>
+<p class="para-vi-sub">“Vì những lý do bí ẩn mà rồi nhóc sẽ hiểu ra sau.”</p>
 
 <p class="para-en">“Yes.”</p>
 
@@ -356,7 +358,7 @@
 
 <p class="para-en">“I don’t know.”</p>
 
-<p class="para-vi-sub">“Con không biết.”</p>
+<p class="para-vi-sub">“Cháu không biết.”</p>
 
 <p class="para-en">“Because the pope lives there.”</p>
 
@@ -412,11 +414,11 @@
 
 <p class="para-en">On the third of September, against the wishes of his wife, the seigneur of St. Martin-le-Preux at last gave in to the yapping of his herald and seneschal, who claimed the priest was harboring a coarse man who had insulted the lord’s honor and broken his bell, as well as having provoked the foulness in the river to kill numerous peasants, on one of whom it seemed to have choked and burst itself.</p>
 
-<p class="para-vi-sub">Vào ngày mùng ba tháng Chín, bất chấp sự can ngăn của người vợ, lãnh chúa vùng St. Martin-le-Preux cuối cùng đã phải nhượng bộ trước những lời ca cẩm không ngớt của tên hiệu lệnh và quản gia. Bọn chúng khăng khăng rằng cha Matthieu đang dung túng cho một kẻ thô lỗ từng xúc phạm danh dự lãnh chúa và đập phá chuông của ngài, đồng thời gây ra thứ ô uế dưới sông khiến vô số nông dân thiệt mạng, mà dường như có một kẻ đã bị thứ đó làm nghẹn họng đến mức bùng nổ tung ra.</p>
+<p class="para-vi-sub">Vào ngày mùng ba tháng Chín, bất chấp sự can ngăn của người vợ, lãnh chúa vùng St. Martin-le-Preux cuối cùng đã phải nhượng bộ trước những lời ca cẩm không ngớt của tên hiệu lệnh và quản gia. Bọn chúng khăng khăng rằng cha Matthieu đang dung túng cho một kẻ thô lỗ từng xúc phạm danh dự lãnh chúa và đập phá chuông của ngài, đồng thời chọc giận thứ ô uế dưới sông khiến vô số nông dân thiệt mạng, trước khi chính con quái vật ấy bị mắc nghẹn một người trong số đó đến mức tự vỡ xác mà chết.</p>
 
 <p class="para-en">The lord reluctantly sent his last three men-at-arms down to search the priest’s house, but they found that the priest had left. Knowing the priest’s brother to be a servant in the house of His Holiness in Avignon, the men searched the house for treasures Père Matthieu might have left behind. One of them poked in the dirt of the yard with his pole-arm. One went through his trunk, his pot, and his few tools.</p>
 
-<p class="para-vi-sub">Vị lãnh chúa miễn cưỡng phái ba cận vệ cuối cùng của mình đến lục soát nhà vị linh mục, nhưng họ phát hiện ra cha Matthieu đã rời đi. Vốn biết anh trai của vị linh mục là một người hầu trong phủ của Đức Giáo Hoàng tại Avignon, đám người liền lục lọi khắp nhà để tìm kiếm những báu vật mà cha Matthieu có thể đã bỏ lại. Một tên dùng thương chọc phá lớp đất ngoài sân. Một tên khác lục tung rương, cái nồi và vài món dụng cụ ít ỏi của ông.</p>
+<p class="para-vi-sub">Vị lãnh chúa miễn cưỡng phái ba cận vệ cuối cùng của mình đến lục soát nhà vị linh mục, nhưng họ phát hiện ra cha Matthieu đã rời đi. Vốn biết em trai của vị linh mục là một người hầu trong phủ của Đức Giáo Hoàng tại Avignon, đám người liền lục lọi khắp nhà để tìm kiếm những báu vật mà cha Matthieu có thể đã bỏ lại. Một tên dùng thương chọc phá lớp đất ngoài sân. Một tên khác lục tung rương, cái nồi và vài món dụng cụ ít ỏi của ông.</p>
 
 <p class="para-en">The other turned up the straw of the bed.</p>
 

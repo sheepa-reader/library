@@ -1,5 +1,7 @@
 *Phần IV*
 
+
+
 # CHƯƠNG BA MƯƠI MỐT
 
 <p class="para-en">The page of the Comte d’Évreux had turned so pale that the Valois Duc sitting to their right asked if the young man was well.</p>
@@ -20,7 +22,7 @@
 
 <p class="para-en">It seemed that every creature that flew, swam, or walked had found its way to the trestle tables in the Grand Tinel. Swans with their necks twisted together as if in love floated amid armadas of game hens and quail, sails of swan, dove and peacock feathers jutting above them; these fleets cut through blue-plated “waters” of crabs and prawns and every imaginable fish, repeated every two yards so that each diner might reach his preferred dish. Before the diners ate, however, the steward walked both lengths of trestles, inclining over each plate a strange little coral tree hung with shark’s teeth and the horns of narwhal; the pendants were said to shiver in the presence of poison. They did not shiver. The pope rang a small bell calling for the meal to start, and conversation died in the room as the sounds of eating rose up.</p>
 
-<p class="para-vi-sub">Có cảm giác như mọi sinh vật biết bay, biết bơi hoặc biết đi đều đã hội tụ trên những chiếc bàn dài ở Đại sảnh Grand Tinel. Những con thiên nga với cổ quấn xoắn vào nhau như đang đắm chìm trong tình yêu lơ lửng giữa vô số gà lôi và chim cút, với những chiếc cánh bằng lông thiên nga, chim bồ câu và chim công dựng đứng lên phía trên; những hạm đội này lướt qua một “vùng nước” xanh lam làm bằng vỏ cua, tôm và mọi loại cá có thể tưởng tượng được, cứ mỗi hai thước lại lặp lại một lần để bất kỳ thực khách nào cũng có thể với tới món ăn ưa thích của mình. Tuy nhiên, trước khi thực khách dùng bữa, vị quản gia đã đi dọc theo hai dãy bàn dài, nghiêng trên mỗi đĩa ăn một nhành san hô nhỏ kỳ lạ được treo đầy răng cá mập và sừng kỳ lân biển; người ta đồn rằng những chiếc mặt dây chuyền này sẽ rung lên khi có sự hiện diện của độc dược. Chúng chẳng hề rung lên chút nào. Giáo hoàng rung một chiếc chuông nhỏ ra hiệu bắt đầu bữa ăn, và tiếng trò chuyện trong phòng liền lắng xuống nhường chỗ cho âm thanh ăn uống vang lên.</p>
+<p class="para-vi-sub">Có cảm giác như mọi sinh vật biết bay, biết bơi hoặc biết đi đều đã hội tụ trên những chiếc bàn dài ở Đại sảnh Grand Tinel. Những con thiên nga với cổ quấn xoắn vào nhau như đang đắm chìm trong tình yêu lơ lửng giữa vô số gà lôi và chim cút, với những chiếc cánh bằng lông thiên nga, chim bồ câu và chim công dựng đứng lên phía trên; những hạm đội này lướt qua một “vùng nước” xanh lam bày đầy cua và tôm và mọi loại cá có thể tưởng tượng được, cứ mỗi hai thước lại lặp lại một lần để bất kỳ thực khách nào cũng có thể với tới món ăn ưa thích của mình. Tuy nhiên, trước khi thực khách dùng bữa, vị quản gia đã đi dọc theo hai dãy bàn dài, nghiêng trên mỗi đĩa ăn một nhành san hô nhỏ kỳ lạ được treo đầy răng cá mập và sừng kỳ lân biển; người ta đồn rằng những chiếc mặt dây chuyền này sẽ rung lên khi có sự hiện diện của độc dược. Chúng chẳng hề rung lên chút nào. Giáo hoàng rung một chiếc chuông nhỏ ra hiệu bắt đầu bữa ăn, và tiếng trò chuyện trong phòng liền lắng xuống nhường chỗ cho âm thanh ăn uống vang lên.</p>
 
 <p class="para-en">For Thomas, this had more than a whiff of the feast in the devilish Norman castle about it. He ate, though, and ate well. A serving boy filled his wine goblet, and he felt Delphine’s hand on his wrist. He looked at her, with her shorn hair, wearing the livery of the dead Navarrese page, her nascent breasts bound tight beneath it. Her gray eyes speared him. She shook her head.</p>
 
@@ -76,11 +78,11 @@
 
 <p class="para-en">He heeled a drop from his lip just in time to see a viol player, who was introduced as the best in Aragon, stride into the middle of the hall, just at the end of tuning. He began, filling the room with his sad, exotic rhythms and complicated changes. Thomas knew the music, as well as the man. It was the very same one from the castle of the night tourney. As he had at that feast, the man went from guest to guest, and Thomas felt his insides go cold at the prospect of being recognized.</p>
 
-<p class="para-vi-sub">Thomas vừa kịp lau một giọt rượu trên khóe môi thì thấy một nghệ sĩ chơi đàn vi-ô-lông, người được giới thiệu là giỏi nhất xứ Aragon, sải bước ra giữa sảnh đường ngay khi vừa dứt tiếng chỉnh dây. Hắn bắt đầu chơi, lấp đầy căn phòng bằng những giai điệu buồn bã, kỳ lạ cùng các nốt biến tấu phức tạp. Thomas quen thuộc với khúc nhạc đó, cũng như quen thuộc với chính con người kia. Đó chính xác là khúc nhạc từ lâu đài trong đêm hội võ nghệ. Giống như trong bữa tiệc dạo trước, người đàn ông ấy đi từ vị khách này sang vị khách khác, và Thomas cảm thấy dạ dày mình lạnh toát trước viễn cảnh bị nhận ra.</p>
+<p class="para-vi-sub">Thomas vừa kịp lau một giọt rượu trên khóe môi thì thấy một nghệ sĩ chơi đàn vĩ cầm cổ, người được giới thiệu là giỏi nhất xứ Aragon, sải bước ra giữa sảnh đường ngay khi vừa dứt tiếng chỉnh dây. Hắn bắt đầu chơi, lấp đầy căn phòng bằng những giai điệu buồn bã, kỳ lạ cùng các nốt biến tấu phức tạp. Thomas quen thuộc với khúc nhạc đó, cũng như quen thuộc với chính con người kia. Đó chính xác là khúc nhạc từ lâu đài trong đêm hội võ nghệ. Giống như trong bữa tiệc dạo trước, người đàn ông ấy đi từ vị khách này sang vị khách khác, và Thomas cảm thấy dạ dày mình lạnh toát trước viễn cảnh bị nhận ra.</p>
 
 <p class="para-en">The musician did look Thomas directly in the face, but no longer than he had at the Valois Duc; he must have seen only the smug, youthful face of the Comte d’Évreux. When the man passed, his hips rolling with the music he bowed out of the viol, Thomas breathed out in relief and drained his goblet.</p>
 
-<p class="para-vi-sub">Người nhạc sĩ thực sự đã nhìn thẳng vào mặt Thomas, nhưng thời gian còn ngắn hơn cả lúc hắn nhìn vị công tước nhà Valois; hẳn hắn chỉ nhìn thấy khuôn mặt kiêu kỳ, trẻ trung của d’Évreux mà thôi. Khi người đó bước qua, với phần hông uyển chuyển theo nhịp điệu phát ra từ cây đàn vi-ô-lông, Thomas mới thở phào nhẹ nhõm và cạn sạch cốc rượu của mình.</p>
+<p class="para-vi-sub">Người nhạc sĩ thực sự đã nhìn thẳng vào mặt Thomas, nhưng thời gian còn ngắn hơn cả lúc hắn nhìn vị công tước nhà Valois; hẳn hắn chỉ nhìn thấy khuôn mặt kiêu kỳ, trẻ trung của d’Évreux mà thôi. Khi người đó bước qua, với phần hông uyển chuyển theo nhịp điệu phát ra từ cây đàn vĩ cầm cổ, Thomas mới thở phào nhẹ nhõm và cạn sạch cốc rượu của mình.</p>
 
 <p class="para-en">Delphine stepped on his foot and he glared at her.</p>
 
@@ -128,7 +130,7 @@
 
 <p class="para-en">At that, the viol player returned and played a march that summoned forth a line of twenty women, all of them nude save for magnificent stag masks with golden antlers. Their bodies were perfect; lithe and firm, no one of them seemed younger than seventeen or older than twenty-five. They all struck poses beneath and among the trees, some leaning, some on all fours, one hanging upside down from a branch.</p>
 
-<p class="para-vi-sub">Nghe vậy, gã chơi đàn vi-ô-lông quay lại và tấu một khúc hành khúc, gọi ra một hàng gồm hai mươi phụ nữ hoàn toàn khỏa thân, ngoại trừ những chiếc mặt nạ đầu hươu nguy nga gắn sừng bằng vàng. Thân hình họ thật hoàn hảo, uyển chuyển và săn chắc, không một ai trông dưới mười bảy hay trên hai mươi lăm tuổi. Tất cả họ đều tạo dáng dưới và giữa những tán cây, người tựa vào thân cây, người chống cả tay lẫn chân xuống đất, người treo ngược từ một cành cây xuống.</p>
+<p class="para-vi-sub">Nghe vậy, gã chơi đàn vĩ cầm cổ quay lại và tấu một khúc hành khúc, gọi ra một hàng gồm hai mươi phụ nữ hoàn toàn khỏa thân, ngoại trừ những chiếc mặt nạ đầu hươu nguy nga gắn sừng bằng vàng. Thân hình họ thật hoàn hảo, uyển chuyển và săn chắc, không một ai trông dưới mười bảy hay trên hai mươi lăm tuổi. Tất cả họ đều tạo dáng dưới và giữa những tán cây, người tựa vào thân cây, người chống cả tay lẫn chân xuống đất, người treo ngược từ một cành cây xuống.</p>
 
 <p class="para-en">Thomas stared at this spectacle, a slow smile creeping onto his face.</p>
 
@@ -160,7 +162,7 @@
 
 <p class="para-en">He entered the grove, melting in with the red-robed cardinals and resplendent seigneurs; a white-gloved hand plucked a pear of emerald-studded gold from a tree. A younger knight rubbed the backside of a “stag” who wiggled, and then led him off to the near-privacy of a couch. One girl’s nude bottom now rubbed against Thomas’s hip, and she turned her stag mask to him; the hall was so dim he could see nothing but blackness in the holes cut for her eyes.</p>
 
-<p class="para-vi-sub">Thomas bước vào khu lùm cây, hòa mình vào những vị hồng y áo đỏ và các lãnh chúa lộng lẫy; một bàn tay đeo găng trắng ngắt lấy một quả lê bằng vàng nạm ngọc lục bảo từ trên cây. Một hiệp sĩ trẻ tuổi vuốt ve bờ mông của một “con hươu” đang oằn mình uốn éo, rồi dẫn ả ta đến một chiếc ghế bành tương đối kín đáo. Phần thân dưới khỏa thân của một cô gái lúc này cọ xát vào hông Thomas, và ả quay chiếc mặt nạ hươu về phía gã; căn phòng tối mờ đến mức gã chẳng thể thấy gì ngoài một màu đen tuyền ở những lỗ khoét cho đôi mắt.</p>
+<p class="para-vi-sub">Thomas bước vào khu lùm cây, hòa mình vào những vị hồng y áo đỏ và các lãnh chúa lộng lẫy; một bàn tay đeo găng trắng ngắt lấy một quả lê bằng vàng nạm ngọc lục bảo từ trên cây. Một hiệp sĩ trẻ tuổi vuốt ve bờ mông của một “con hươu” đang oằn mình uốn éo, rồi ả dẫn gã đến một chiếc ghế bành tương đối kín đáo. Phần thân dưới khỏa thân của một cô gái lúc này cọ xát vào hông Thomas, và ả quay chiếc mặt nạ hươu về phía gã; căn phòng tối mờ đến mức gã chẳng thể thấy gì ngoài một màu đen tuyền ở những lỗ khoét cho đôi mắt.</p>
 
 <p class="para-en">A wall of strong perfume hit his nose, eastern scents he could not name as cardamom and sandalwood and patchouli, but which pleased and thrilled him.</p>
 
@@ -220,7 +222,7 @@
 
 <p class="para-en">“I know more than you.”</p>
 
-<p class="para-vi-sub">“Cháu biết nhiều hơn chú.”</p>
+<p class="para-vi-sub">“Con biết nhiều hơn chú.”</p>
 
 <p class="para-en">“Like what?”</p>
 
@@ -232,7 +234,7 @@
 
 <p class="para-en">“Let’s just say ‘more than you.’ Anyway, I suspect more than I know.”</p>
 
-<p class="para-vi-sub">“Cứ cho là ‘nhiều hơn chú’ đi. Dù sao thì, cháu nghi ngờ nhiều hơn là cháu biết.”</p>
+<p class="para-vi-sub">“Cứ cho là ‘nhiều hơn chú’ đi. Dù sao thì, con nghi ngờ nhiều hơn là con biết.”</p>
 
 <p class="para-en">So saying, she looked down, pulling Thomas’s gaze down to his thigh, where something moved.</p>
 

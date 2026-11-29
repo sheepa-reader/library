@@ -1,5 +1,7 @@
 *Phần I*
 
+
+
 # CHƯƠNG BỐN
 
 <p class="para-en">They marched together for two days, and on the first day they saw no people and ate only green stems, a parsnip she pulled out of the ground (using the end of her dress wrapped around her hand), a grasshopper she managed to catch, and a very little honey. They were making for Paris, though the girl couldn’t say why. Despite the devil’s horns he had seen the night before, he thought about abandoning her no less than a dozen times, and, to that end, he hardly responded to her attempts to speak to him. She had a pretty voice, and decent manners, and he would easily feel affection for her if he let himself, but he determined not to.</p>
@@ -132,11 +134,11 @@
 
 <p class="para-en">“No town is named Town.”</p>
 
-<p class="para-vi-sub">“Của ta thì có đấy. Làng Thị-Trấn-Bên-Khe-Núi-Chết-Tiệt. Thế cha của mày làm nghề gì nào?” “Ông ấy là luật sư.”</p>
+<p class="para-vi-sub">“Của ta thì có đấy. Làng Thị-Trấn-Bên-Khe-Núi-Chết-Tiệt. Thế cha của mày làm nghề gì nào?”</p>
 
 <p class="para-en">“Mine was. Townville-sur-Cunting-Town. What did your papa do again?”</p>
 
-<p class="para-vi-sub">“Thảo nào. Giờ thì ngậm miệng lại đi.”</p>
+<p class="para-vi-sub">“Ông ấy là luật sư.” “Thảo nào. Giờ thì ngậm miệng lại đi.”</p>
 
 <p class="para-en">“He was a lawyer.”</p>
 
@@ -200,7 +202,7 @@
 
 <p class="para-en">THIS GATE OPENSTO ALL WHO ENTERIN CHRIST’S PEACE</p>
 
-<p class="para-vi-sub">TRONG THÀNH KÍNH BÌNH AN CỦA CHÚA KHI-TÔ</p>
+<p class="para-vi-sub">Cô bé bước theo sau gã với hai tay đan vào nhau như đang cầu nguyện, rồi vượt qua gã và tiến thẳng đến nhà thờ đá nhỏ, phớt lờ tiếng “Này! Chờ đã!” của Thomas. Gã mặc kệ con bé, lắc đầu ngán ngẩm rồi bắt đầu đánh giá khu vực xung quanh.</p>
 
 <p class="para-en">He drew his sword and went in.</p>
 
@@ -248,11 +250,11 @@
 
 <p class="para-en">Fresh dirt mounds out back covered the first brothers who fell, but only four. If they had been buried one to a grave, and if all the beds had been filled, a few were unaccounted for; probably those who had emptied the buttery. Maybe they thought they would go to another abbey. Thomas didn’t envy them trying to travel unarmed with the last cart of food in the valley.</p>
 
-<p class="para-vi-sub">Những nắp mồ đất mới đắp ở phía sau dùng để chôn cất những tu sĩ ngã xuống đầu tiên, nhưng chỉ có bốn ngôi mộ. Nếu họ được chôn mỗi người một huyệt và nếu tất cả những chiếc giường đều có người nằm, thì vẫn có vài người không rõ tung tích; có lẽ là những kẻ đã dọn sạch phòng đựng thức ăn. Biết đâu họ nghĩ rằng mình có thể đến một tu viện khác. Thomas không hề ganh tị với việc họ cố gắng di chuyển mà không có vũ khí cùng cỗ xe lương thực cuối cùng trong thung lũng. Khi cô bé làm lễ xong, Thomas nói: “Không có đồ ăn đâu. Bọn chúng lấy hết kho dự trữ rồi, còn dọn sạch cả ao cá lẫn chuồng bồ câu. Chúng có một cái lò nướng, nhưng đã nguội từ lâu lắm rồi. Khu vườn trồng rau thì bị xới tung lên hết. Tất cả những gì chúng có chỉ là toàn cỏ với hoa chết tiệt.”</p>
+<p class="para-vi-sub">Những nắp mồ đất mới đắp ở phía sau dùng để chôn cất những tu sĩ ngã xuống đầu tiên, nhưng chỉ có bốn ngôi mộ. Nếu họ được chôn mỗi người một huyệt và nếu tất cả những chiếc giường đều có người nằm, thì vẫn có vài người không rõ tung tích; có lẽ là những kẻ đã dọn sạch phòng đựng thức ăn. Biết đâu họ nghĩ rằng mình có thể đến một tu viện khác. Thomas không hề ganh tị với việc họ cố gắng di chuyển mà không có vũ khí cùng cỗ xe lương thực cuối cùng trong thung lũng.</p>
 
 <p class="para-en">When the girl finished her prayers, Thomas said, “No food. They got the stores, and emptied the fishpond and the dovecote. They had an oven, but it’s been cold a long while. The garden where they grew food is all turned up. All they’ve got is damned herbs and flowers.”</p>
 
-<p class="para-vi-sub">Cô bé đi về phía khu vườn thảo mộc và ra hiệu cho Thomas đi theo. Con bé đưa cho gã một chiếc xô lấy từ giếng nước rồi dẫn gã đi quanh vườn, hái đầy hoa cùng rau xanh bằng đôi bàn tay nhỏ nhắn, trắng trẻo của mình thành thạo. Thomas bắt đầu vươn tay tóm lấy mọi thứ, nhưng cô bé đã kịp ngăn gã lại trước khi gã chạm vào một nhánh cây xanh. Con bé nghiêm khắc lắc đầu với gã.</p>
+<p class="para-vi-sub">Khi cô bé làm lễ xong, Thomas nói: “Không có đồ ăn đâu. Bọn chúng lấy hết kho dự trữ rồi, còn dọn sạch cả ao cá lẫn chuồng bồ câu. Chúng có một cái lò nướng, nhưng đã nguội từ lâu lắm rồi. Khu vườn trồng rau thì bị xới tung lên hết. Tất cả những gì chúng có chỉ là toàn cỏ với hoa chết tiệt.” Cô bé đi về phía khu vườn thảo mộc và ra hiệu cho Thomas đi theo. Con bé đưa cho gã một chiếc xô lấy từ giếng nước rồi dẫn gã đi quanh vườn, hái đầy hoa cùng rau xanh bằng đôi bàn tay nhỏ nhắn, trắng trẻo của mình thành thạo. Thomas bắt đầu vươn tay tóm lấy mọi thứ, nhưng cô bé đã kịp ngăn gã lại trước khi gã chạm vào một nhánh cây xanh. Con bé nghiêm khắc lắc đầu với gã.</p>
 
 <p class="para-en">The girl went to the herb garden and motioned for Thomas to follow. She handed him a bucket from the well and walked him through the garden, filling it with flowers and greens she tore expertly with her small, white hands. He started grabbing at everything, but she stopped him before he grabbed one green stem. She shook her head at him urgently.</p>
 
@@ -380,11 +382,11 @@
 
 <p class="para-en">“How do you know all this?”</p>
 
-<p class="para-vi-sub">“Sao mày rành mấy thứ này thế?” Mẹ, cô bé viết, và một nụ cười khẽ nở trên gương mặt đến mức Thomas phải cắn chặt lưỡi để kìm nén cơn khóc nghẹn cho chính người mẹ của mình.</p>
+<p class="para-vi-sub">“Sao mày rành mấy thứ này thế?”</p>
 
 <p class="para-en">Mother, she wrote, and a smile broke so gently on her face that Thomas bit his tongue viciously to keep from weeping for his own.</p>
 
-<p class="para-vi-sub">Họ ngủ ngoài trời ngay trong khu tu viện, gần các bức tượng của Thánh Bernard xứ Clairvaux, Thánh Genevieve xứ Paris, cùng hai vị tổng lãnh thiên thần Michael và Gabriel. Thomas tỉnh dậy giữa đêm và ra ngắm ngôi sao chổi của mình. Nó đã di chuyển đến vùng cổ của chòm sao Thiên Nga, và đầu sao chổi có vẻ ánh lên sắc đỏ, tựa như có một tia máu nhỏ xíu bên trong. Gã dụi mắt rồi quay đi, nhưng khi nhìn lại thì nó vẫn nằm ở đó. Giờ đây gã lại nhận ra thêm một ngôi sao chổi thứ hai nữa, nằm sát bên cạnh và rất mờ ảo.</p>
+<p class="para-vi-sub">Mẹ, cô bé viết, và một nụ cười khẽ nở trên gương mặt đến mức Thomas phải cắn chặt lưỡi để kìm nén cơn khóc nghẹn cho chính người mẹ của mình. Họ ngủ ngoài trời ngay trong khu tu viện, gần các bức tượng của Thánh Bernard xứ Clairvaux, Thánh Genevieve xứ Paris, cùng hai vị tổng lãnh thiên thần Michael và Gabriel. Thomas tỉnh dậy giữa đêm và ra ngắm ngôi sao chổi của mình. Nó đã di chuyển đến vùng cổ của chòm sao Thiên Nga, và đầu sao chổi có vẻ ánh lên sắc đỏ, tựa như có một tia máu nhỏ xíu bên trong. Gã dụi mắt rồi quay đi, nhưng khi nhìn lại thì nó vẫn nằm ở đó. Giờ đây gã lại nhận ra thêm một ngôi sao chổi thứ hai nữa, nằm sát bên cạnh và rất mờ ảo.</p>
 
 <p class="para-en">They slept in the open air of the cloisters, near statues of St. Bernard of Clairvaux, St. Genevieve of Paris, and the Archangels Michael and Gabriel. Thomas woke up in the middle of the night and went to look at his comet. It was across Cygnus’s neck now, and seemed to be reddish at the tip, as if there were a tiny vein of blood in it. He rubbed his eyes and looked away, but when he looked back it was still there. He noticed a second comet now, close to it and very faint.</p>
 
@@ -408,7 +410,7 @@
 
 <p class="para-en">They met travelers the next day: a cloth merchant from Bruges, his family, and two Flemish men-at-arms, with five horses between them. All seemed to be in good health. Thomas would have been glad to meet them two months before, with Godefroy and his band of killers behind him; the horses were young, the cart promised excellent pickings, and Godefroy would not have raped this woman.</p>
 
-<p class="para-vi-sub">Hôm sau, họ gặp những lữ khách: một thương gia buôn vải đến từ thành Bruges, gia đình ông ta, cùng hai binh sĩ người Flem, tính cả thảy có năm con ngựa. Tất cả trông đều khỏe mạnh. Hẳn Thomas đã rất vui mừng khi gặp họ từ hai tháng trước, lúc Godefroy cùng đám sát thủ của hắn còn bám đuổi theo sau; những con ngựa còn trẻ, cỗ xe hứa hẹn những món đồ cướp bóc tuyệt vời, và Godefroy sẽ chẳng đời nào hãm hiếp cô bé.</p>
+<p class="para-vi-sub">Hôm sau, họ gặp những lữ khách: một thương gia buôn vải đến từ thành Bruges, gia đình ông ta, cùng hai binh sĩ người Flem, tính cả thảy có năm con ngựa. Tất cả trông đều khỏe mạnh. Hẳn Thomas đã rất vui mừng khi gặp họ từ hai tháng trước, lúc vẫn còn có Godefroy cùng băng sát thủ của hắn sau lưng; những con ngựa còn trẻ, cỗ xe hứa hẹn những món đồ cướp bóc tuyệt vời, và Godefroy sẽ chẳng thèm đụng tới người đàn bà này.</p>
 
 <p class="para-en">The two parties stayed fifty paces apart and Thomas and the merchant each shouted news about what lay behind him. The news was not good in either direction. Then the man offered to buy food. Thomas said he had none to spare, and would have said the same had the girl’s sack been full of sausages and peas; money wasn’t what it used to be. The merchant looked at the sack. The older of the two Flamands suddenly looked nervous, and Thomas guessed that he was afraid the merchant might order them to search the sack. Neither man wanted to tangle with Thomas. The merchant, who was in fact assessing Thomas, finished this, saluted him, and moved his party on.</p>
 
@@ -536,7 +538,7 @@
 
 <p class="para-en">Thomas smiled broadly, showing teeth in surprisingly good shape for his age. Teeth he would be very glad to stain purple.</p>
 
-<p class="para-vi-sub">Thomas cười lớn, để lộ hàm răng vẫn còn ở trạng thái đáng ngạc nhiên so với tuổi của anh. Những chiếc răng mà anh rất sẵn lòng nhuộm cho nó thành màu tím.</p>
+<p class="para-vi-sub">Thomas cười lớn, để lộ hàm răng vẫn còn ở trạng thái đáng ngạc nhiên so với tuổi của gã. Những chiếc răng mà gã rất sẵn lòng nhuộm cho nó thành màu tím.</p>
 
 <p class="para-en">The people in the town near the river had burned the bridge to try to isolate themselves, but the Death was on both sides and found them anyway. A peddler had paid a farmer to sleep in his barn, against the orders of the seigneur, but the next morning the farmer found him there with his face frozen in pain and fear, and muck from the horrid buboes staining the pits of his shirt. The farmer had seven children, who worked and played in the fields with neighbor children and helped out at the widow’s alehouse. Soon half the families on the east side of town were stricken, along with the widow. The die-off started, as it always did, with those who were good enough to minister to the sick and bury the dead, and with those who gathered at the alehouse, including the militia. When the churchyard was full, families dumped the bodies in the river and the eels fed on them.</p>
 
@@ -548,7 +550,7 @@
 
 <p class="para-en">Nobody knew what was happening until a young boy sprinted back to town and said that his father and uncle had been eaten by a “great black fish or snake” with a “flat mouth” that hid in the murky shallows. It had lashed at them with the end of its tail and pulled the men in, then tore them with spines, and then its great, froggy mouth had opened and clamped down on their heads, swallowing each of them whole in several fast gulps. The boy had stood transfixed until he saw that it was slithering up the bank toward him, and then he had run screaming for the road. The monster would have caught him, but his panicked flight had startled his uncle’s mule, still tied to its cart, causing it to buck and catch the thing’s attention. It wanted the mule more than the boy, so it coiled all around the poor animal and bit its head off, dragging the body, cart and all, back down the bank and into the river.</p>
 
-<p class="para-vi-sub">Không ai biết chuyện gì đang xảy ra cho đến khi một cậu bé chạy thục mạng trở về thị trấn và kể rằng cha và chú của cậu đã bị ăn thịt bởi một Thủy quái sông St. Martin với một cái miệng dẹt ẩn nấp trong vùng nước nông đục ngầu. Nó đã quất phần đuôi vào họ và kéo những người đàn ông xuống, sau đó xé họ bằng những chiếc gai, rồi cái miệng lớn như loài ếch của nó mở ra và ngoạm lấy đầu họ, nuốt chửng từng người một trong vài ngụm nhanh chóng. Cậu bé đứng chết trân cho đến khi thấy nó đang trườn lên bờ về phía mình, và rồi cậu cắm cổ chạy bán sống bán chết ra đường cái. Quái vật đã tóm được cậu, nhưng cuộc trốn chạy hoảng loạn của cậu đã làm con la của chú cậu hoảng sợ, khi đó vẫn đang bị cột vào xe đẩy, khiến nó lồng lên và thu hút sự chú ý của sinh vật đó. Nó muốn con la hơn là cậu bé, vì vậy nó cuộn tròn xung quanh con vật tội nghiệp và cắn đứt đầu nó, kéo cả thi thể lẫn xe đẩy lùi xuống bờ sông.</p>
+<p class="para-vi-sub">Không ai biết chuyện gì đang xảy ra cho đến khi một cậu bé chạy thục mạng trở về thị trấn và kể rằng cha và chú của cậu đã bị ăn thịt bởi một “con cá hay rắn đen khổng lồ” với cái “miệng dẹt” ẩn nấp trong vùng nước nông đục ngầu. Nó đã quất phần đuôi vào họ và kéo những người đàn ông xuống, sau đó xé họ bằng những chiếc gai, rồi cái miệng lớn như loài ếch của nó mở ra và ngoạm lấy đầu họ, nuốt chửng từng người một trong vài ngụm nhanh chóng. Cậu bé đứng chết trân cho đến khi thấy nó đang trườn lên bờ về phía mình, và rồi cậu cắm cổ chạy bán sống bán chết ra đường cái. Lẽ ra con quái vật đã tóm được cậu, nhưng cuộc trốn chạy hoảng loạn của cậu đã làm con la của chú cậu hoảng sợ, khi đó vẫn đang bị cột vào xe đẩy, khiến nó lồng lên và thu hút sự chú ý của sinh vật đó. Nó muốn con la hơn là cậu bé, vì vậy nó cuộn tròn xung quanh con vật tội nghiệp và cắn đứt đầu nó, kéo cả thi thể lẫn xe đẩy lùi xuống bờ sông.</p>
 
 <p class="para-en">“How long was it, boy?” the priest had said.</p>
 
@@ -576,11 +578,11 @@
 
 <p class="para-en">Several of the men in town who were still healthy and still brave enough to leave their houses met up at the alehouse and drank until they had the stomach to go down to the river and look for it. They took their axes and wooden flails, their clubs and scythes, and they swore to Saints Martin and Michael and Denis to cleave the thing in two or die in the attempt. The priest, who drank with them, witnessed these oaths, and agreed to come with them, and to hold over the men his processional crosier with its agonized Christ. All their boozy courage left them when they went to the banks and saw the wreckage of the cart, and the piles of shit the thing had left on the bank, all full of boots and bones and broken tools, and even the shredded cuirass of a man-at-arms. Even with the bridge down, it seemed, some were trying to cross the river. But they were not making it to the far shore.</p>
 
-<p class="para-vi-sub">Một số người đàn ông trong thị trấn vẫn còn khỏe mạnh và đủ dũng cảm để rời khỏi nhà đã tụ tập tại quán rượu và uống cho đến khi họ có đủ dũng khí đi xuống sông để tìm kiếm nó. Họ mang theo rìu và gậy gộc bằng gỗ, gậy tầm vong và lưỡi hái, và họ thề trước các Thánh Martin, Michael và Denis rằng sẽ chẻ đôi sinh vật đó hoặc chết trong lúc cố gắng. Vị linh mục, người uống rượu cùng họ, đã chứng kiến những lời thề này, và đồng ý đi cùng họ, mang theo cây gậy mục vụ có hình Chúa Jesus đang chịu nỗi đau đớn thống khổ để che chở cho những người đàn ông. Tất cả sự dũng cảm nhờ hơi men của họ đều biến mất khi họ ra đến bờ sông và nhìn thấy đống đổ nát của chiếc xe đẩy, cùng những đống phân mà sinh vật đó để lại trên bờ, đầy những chiếc ủng, xương xẩu, dụng cụ bị hỏng, và thậm chí cả bộ giáp ngực rách nát của một tráng sĩ. Ngay cả khi cây cầu đã sập, dường như vẫn có một số kẻ đang cố gắng băng qua sông. Nhưng họ đã không thể sang được bờ bên kia.</p>
+<p class="para-vi-sub">Một số người đàn ông trong thị trấn vẫn còn khỏe mạnh và đủ dũng cảm để rời khỏi nhà đã tụ tập tại quán rượu và uống cho đến khi họ có đủ dũng khí đi xuống sông để tìm kiếm nó. Họ mang theo rìu và gậy gộc bằng gỗ, gậy tầm vong và lưỡi hái, và họ thề trước các Thánh Martin, Michael và Denis rằng sẽ chẻ đôi sinh vật đó hoặc chết trong lúc cố gắng. Vị linh mục, người uống rượu cùng họ, đã chứng kiến những lời thề này, và đồng ý đi cùng họ, mang theo cây gậy mục vụ có hình Chúa Giê-su đang chịu nỗi đau đớn thống khổ để che chở cho những người đàn ông. Tất cả sự dũng cảm nhờ hơi men của họ đều biến mất khi họ ra đến bờ sông và nhìn thấy đống đổ nát của chiếc xe đẩy, cùng những đống phân mà sinh vật đó để lại trên bờ, đầy những chiếc ủng, xương xẩu, dụng cụ bị hỏng, và thậm chí cả bộ giáp ngực rách nát của một tráng sĩ. Ngay cả khi cây cầu đã sập, dường như vẫn có một số kẻ đang cố gắng băng qua sông. Nhưng họ đã không thể sang được bờ bên kia.</p>
 
 <p class="para-en">“This is beyond our power, brethren,” said the priest. “God forgives us the oaths we make in ignorance. Let us return to town before we make the thing stronger on our fat and our blood.”</p>
 
-<p class="para-vi-sub">“Việc này vượt quá sức chúng ta, các anh em,” vị linh mục nói. “Chúa tha thứ cho những lời thề chúng ta lỡ thốt ra trong sự thiếu hiểu biết. Hãy quay lại thị trấn trước khi chúng ta chuốc lấy họa vào thân bởi chính mỡ và máu của mình.”</p>
+<p class="para-vi-sub">“Việc này vượt quá sức chúng ta, các anh em,” vị linh mục nói. “Chúa tha thứ cho những lời thề chúng ta lỡ thốt ra trong sự thiếu hiểu biết. Hãy quay lại thị trấn trước khi chúng ta nuôi nó khỏe thêm bằng chính mỡ và máu của mình.”</p>
 
 <p class="para-en">None of them protested.</p>
 
@@ -612,11 +614,11 @@
 
 <p class="para-en">The priest laughed and went to pat Thomas’s arm in fellowship, but Thomas pulled his mailed arm back with the sound of money being withdrawn from a card game. He waved a cautionary finger but was still laughing. As was the priest.</p>
 
-<p class="para-vi-sub">Vị linh mục cười lớn và định vỗ tay Thomas để bày tỏ tình thân ái, nhưng Thomas rụt cánh tay bọc giáp của mình lại với âm thanh giống như tiếng tiền được rút ra từ một ván bài ngửa. Anh giơ ngón tay ra hiệu cảnh báo nhưng vẫn đang cười. Vị linh mục cũng vậy.</p>
+<p class="para-vi-sub">Vị linh mục cười lớn và định vỗ tay Thomas để bày tỏ tình thân ái, nhưng Thomas rụt cánh tay bọc giáp của mình lại với âm thanh giống như tiếng tiền được rút ra từ một ván bài ngửa. Gã giơ ngón tay ra hiệu cảnh báo nhưng vẫn đang cười. Vị linh mục cũng vậy.</p>
 
 <p class="para-en">The priest noticed the salt stains on the knight’s dark garments and the rust stains on his light ones. Had he had a page and squire? A wife? Or had he been this dirty before the Death came?</p>
 
-<p class="para-vi-sub">Vị linh mục nhận ra những vết muối bám trên y phục tối màu của người hiệp sĩ và những vết rỉ sét trên bộ đồ sáng màu hơn của anh. Liệu anh từng có tiểu đồng và cận vệ không? Hay một người vợ? Hoặc anh đã nhếch nhác thế này từ trước khi Đại Diệt Vong bùng phát?</p>
+<p class="para-vi-sub">Vị linh mục nhận ra những vết muối bám trên y phục tối màu của người hiệp sĩ và những vết rỉ sét trên bộ đồ sáng màu hơn của gã. Liệu gã từng có tiểu đồng và cận vệ không? Hay một người vợ? Hoặc gã đã nhếch nhác thế này từ trước khi Đại Diệt Vong bùng phát?</p>
 
 <p class="para-en">“Who is the girl to you?” asked the priest, gesturing where the girl lay sleeping on a straw pallet. “And don’t say your daughter.”</p>
 
@@ -656,7 +658,7 @@
 
 <p class="para-en">“Other heart.”</p>
 
-<p class="para-vi-sub">“Một trái tim khác.”</p>
+<p class="para-vi-sub">“Trái tim kia của nàng.”</p>
 
 <p class="para-en">The priest tipped the small cask of wine so the last of the pretty, red liquid spattered out of it and into the serving jug.</p>
 
@@ -740,7 +742,7 @@
 
 <p class="para-en">“They know where I live. Some still come for confession; they shout their sins from the path and I shout back their penance from my window. Though even that’s been nearly a week. No more Mass, in any event. And the wine may serve a holier purpose in your belly.”</p>
 
-<p class="para-vi-sub">“Họ biết tôi ở đâu mà. Vài kẻ vẫn đến xưng tội; họ hét tội lỗi của mình từ ngoài lối đi và tôi hét phần hình phạt từ cửa sổ nhà mình. Dù rằng chuyện đó cũng ngưng được gần một tuần nay rồi. Dù thế nào đi nữa thì cũng chẳng còn lễ lạt gì sảng khoái nữa. Và chỗ rượu này có lẽ đang phục vụ một mục đích thiêng liêng hơn trong cái bụng của ngài đấy.”</p>
+<p class="para-vi-sub">“Họ biết tôi ở đâu mà. Vài kẻ vẫn đến xưng tội; họ hét tội lỗi của mình từ ngoài lối đi và tôi hét phần hình phạt từ cửa sổ nhà mình. Dù rằng chuyện đó cũng ngưng được gần một tuần nay rồi. Dù thế nào đi nữa thì cũng chẳng còn Thánh lễ Misa nào nữa. Và chỗ rượu này có lẽ đang phục vụ một mục đích thiêng liêng hơn trong cái bụng của ngài đấy.”</p>
 
 <p class="para-en">“Oh?”</p>
 

@@ -1,5 +1,7 @@
 *Phần II*
 
+
+
 # CHƯƠNG MƯỜI BA
 
 <p class="para-en">The rain started almost as soon as they went out the Port St. Bernard and left Paris behind, the girl thinking of the tale of Lot’s wife, telling herself not to look back at the dying city and then doing it anyway. A column of smoke above Paris bade them farewell, as another column of smoke had once greeted them; this one, however, was in the city, where the fire at the woodcarver’s would burn his whole block, sending the healthy into the streets, consuming the sick and the dead. The drops of cold rain that fell on Delphine’s face were the vanguard of the deluge that would save the Left Bank from burning but flood the marshy land on the Right Bank all the way to the Place de Grèves. Bells tolled in the Latin Quarter; there were enough hands, at least, to pull a rope or two. Delphine tried to picture the people ringing those bells; a lone Dominican monk or a paid ringer for the convent; another priest like Père Matthieu, too scared to minister to his flock but trying to save what was left of his soul by warning them about fire. Or were the dead ringing their own bells? If statues could walk, why not them? She felt more tears coming for Annette, and also for herself; when would she feel a woman’s love again? Had Annette died because Delphine had wanted to stay with her? The words of the wicked statues rang in her head again, and she looked at the men in the front of the cart.</p>
@@ -64,7 +66,7 @@
 
 <p class="para-en">“I don’t. You might be tempted to sing,” Thomas said, inspecting his leg where the thing had hit him with her scepter. He suspected the bone of the shin was chipped; a truly ugly bruise had formed, and the flesh around his ankle was swollen and bruised as well. The damned thing had gotten him right where the horse had broken his leg at Crécy.</p>
 
-<p class="para-vi-sub">“Tôi thì không. Cha lại nổi hứng cất giọng ca hát cho mà xem,” Thomas vừa nói vừa kiểm tra phần chân bị thứ quái quỷ kia dùng vương trượng quật trúng. Anh nghi ngờ xương ống chân đã nứt; một vết thâm tím tệ hại hình thành, vùng thịt xung quanh mắt cá sưng vù đầy bầm dập. Thứ chết tiệt đó đã đánh trúng ngay chỗ con ngựa từng làm gãy chân anh tại Trận Crécy.</p>
+<p class="para-vi-sub">“Tôi thì không. Cha lại nổi hứng cất giọng ca hát cho mà xem,” Thomas vừa nói vừa kiểm tra phần chân bị thứ quái quỷ kia dùng vương trượng quật trúng. Gã nghi ngờ xương ống chân đã nứt; một vết thâm tím tệ hại hình thành, vùng thịt xung quanh mắt cá sưng vù đầy bầm dập. Thứ chết tiệt đó đã đánh trúng ngay chỗ con ngựa từng làm gãy chân gã tại Trận Crécy.</p>
 
 <p class="para-en">“Perhaps the girl will sing,” the priest said.</p>
 
@@ -76,7 +78,7 @@
 
 <p class="para-en">“Oh. A lute. Most certainly a lute. And you, sir knight?”</p>
 
-<p class="para-vi-sub">“Ồ. Đàn lia. Chắc chắn là đàn lia rồi. Thế còn ngài hiệp sĩ thì sao?”</p>
+<p class="para-vi-sub">“Ồ. Đàn lia. Chắc chắn là đàn luýt rồi. Thế còn ngài hiệp sĩ thì sao?”</p>
 
 <p class="para-en">“A lute? That’s court music. That’s for troubadours to make wives spread their legs when their husbands are at war.”</p>
 
@@ -100,7 +102,7 @@
 
 <p class="para-en">“Soldiers’ music. That’s for making husbands leave their wives behind for troubadours.”</p>
 
-<p class="para-vi-sub">“Âm nhạc của lính tráng. Thứ đó dùng để dụ vợ người ta bỏ chồng theo mấy gã ca sĩ giang hồ.”</p>
+<p class="para-vi-sub">“Âm nhạc của lính tráng. Thứ đó dùng để khiến các ông chồng bỏ lại vợ ở nhà cho đám hát rong.”</p>
 
 <p class="para-en">“Ha!”</p>
 
@@ -232,7 +234,7 @@
 
 <p class="para-en">“Yes, I think we have it.”</p>
 
-<p class="para-vi-sub">“Ừ, chú nghĩ chúng ta đã nắm được mạch truyện.”</p>
+<p class="para-vi-sub">“Ừ, cha nghĩ chúng ta đã nắm được chuyện rồi.”</p>
 
 <p class="para-en">“And they want to kill it again, but the king’s wise counselor says not to.”</p>
 
@@ -280,7 +282,7 @@
 
 <p class="para-en">“Ha! There’s your lawyer father. I knew he’d come visit.”</p>
 
-<p class="para-vi-sub">“Ha! Bố của luật sư nhà cháu đây rồi. Chú biết thể nào ông ấy cũng ghé thăm mà.”</p>
+<p class="para-vi-sub">“Ha! Người cha làm luật sư của cháu đây rồi. Chú biết thể nào ông ấy cũng ghé thăm mà.”</p>
 
 <p class="para-en">She sighed sharply in exasperation.</p>
 
@@ -344,7 +346,7 @@
 
 <p class="para-en">Thomas removed his hand and said, “Did it…?” but she cut him off with a “Ssst!” and pointed her finger again. He replaced his hand.</p>
 
-<p class="para-vi-sub">Thomas rụt tay lại và nói, “Nó có…?” nhưng cô bé ngắt lời anh bằng một tiếng “Suỵt!” và lại chỉ ngón tay về phía trước. Anh đành đặt tay lại chỗ cũ.</p>
+<p class="para-vi-sub">Thomas rụt tay lại và nói, “Nó có…?” nhưng cô bé ngắt lời gã bằng một tiếng “Suỵt!” và lại chỉ ngón tay về phía trước. Gã đành đặt tay lại chỗ cũ.</p>
 
 <p class="para-en">“The wise counselor said that the knight was ashamed to change in front of them. So they put the beast in a bedroom with the clothes. He went in on four legs and came out on two.”</p>
 
@@ -404,7 +406,7 @@
 
 <p class="para-en">“Now that’s a cunting story!” he said.</p>
 
-<p class="para-vi-sub">“Thế mới đúng là một câu chuyện khốn kiếp chứ!” anh nói.</p>
+<p class="para-vi-sub">“Thế mới đúng là một câu chuyện khốn kiếp chứ!” gã nói.</p>
 
 <p class="para-en">“Uh…I think we have a visitor,” the priest said, pointing at the barn window, where a pair of eyes peeked at them below a mane of tangled, wet hair knotted with grass.</p>
 
@@ -416,11 +418,11 @@
 
 <p class="para-en">“Go on!” he shouted, reaching for his sword, but the eyes just blinked at him. He got up, and the face disappeared; they saw the naked old man run by the door, looking wildly in at them.</p>
 
-<p class="para-vi-sub">“Biến đi!” anh quát lớn, với tay lấy thanh kiếm, nhưng cặp mắt kia chỉ chớp chớp nhìn anh. Thomas đứng phắt dậy, và khuôn mặt đó biến mất; họ nhìn thấy lão già khỏa thân chạy xẹt qua cửa, ánh mắt đảo điên nhìn trân trân vào trong.</p>
+<p class="para-vi-sub">“Biến đi!” gã quát lớn, với tay lấy thanh kiếm, nhưng cặp mắt kia chỉ chớp chớp nhìn gã. Thomas đứng phắt dậy, và khuôn mặt đó biến mất; họ nhìn thấy lão già khỏa thân chạy xẹt qua cửa, ánh mắt đảo điên nhìn trân trân vào trong.</p>
 
 <p class="para-en">“This is MY BARN!” he said, outraged, and ran into the rain again.</p>
 
-<p class="para-vi-sub">“Đây là NHÀ KHO CỦA TA!” anh phẫn nộ gầm lên, rồi lại lao mình vào màn mưa.</p>
+<p class="para-vi-sub">“Đây là NHÀ KHO CỦA TA!” gã phẫn nộ gầm lên, rồi lại lao mình vào màn mưa.</p>
 
 <p class="para-en">There was no question of Thomas catching him.</p>
 
@@ -432,15 +434,15 @@
 
 <p class="para-en">He woke panting in darkness from a dream about riding his horse through a field of brambles, and tried to remember where he was. When he did, he noticed that the rain had stopped, and he walked outside to look up at the sky. The half-moon flirted with him through gouges in slow-moving clouds that still held water, but he would not be able to look for his comet. He thought it might be out of sight now, having murdered its stellar swan, but he had no doubt that others had come; this had been a promiscuous summer for comets.</p>
 
-<p class="para-vi-sub">Thomas giật mình tỉnh dậy trong bóng tối với tiếng thở hổn hển sau một cơn ác mộng về việc cưỡi ngựa phi qua cánh đồng rậm rạp gai góc, và cố gắng nhớ xem mình đang ở đâu. Khi đã nhớ ra, anh nhận thấy cơn mưa đã ngớt, và anh bước ra ngoài để ngước nhìn bầu trời. Vầng trăng khuyết lấp ló trêu chọc anh qua những kẽ rách của tầng mây di chuyển chậm chạp vẫn còn ngậm nước, nhưng anh sẽ chẳng thể tìm kiếm được ngôi sao chổi của mình nữa. Anh nghĩ có lẽ nó đã khuất tầm nhìn sau khi tước đoạt mạng sống của thiên nga sao trời, nhưng anh không mảy may nghi ngờ rằng những vị khách khác đã kéo đến; đây là một mùa hè bừa bãi của những ngôi sao chổi.</p>
+<p class="para-vi-sub">Thomas giật mình tỉnh dậy trong bóng tối với tiếng thở hổn hển sau một cơn ác mộng về việc cưỡi ngựa phi qua cánh đồng rậm rạp gai góc, và cố gắng nhớ xem mình đang ở đâu. Khi đã nhớ ra, gã nhận thấy cơn mưa đã ngớt, và gã bước ra ngoài để ngước nhìn bầu trời. Vầng trăng khuyết lấp ló trêu chọc gã qua những kẽ rách của tầng mây di chuyển chậm chạp vẫn còn ngậm nước, nhưng gã sẽ chẳng thể tìm kiếm được ngôi sao chổi của mình nữa. Gã nghĩ có lẽ nó đã khuất tầm nhìn sau khi tước đoạt mạng sống của thiên nga sao trời, nhưng gã không mảy may nghi ngờ rằng những vị khách khác đã kéo đến; đây là một mùa hè bừa bãi của những ngôi sao chổi.</p>
 
 <p class="para-en">Only it wasn’t summer anymore. His breath plumed out in front of him. It was nearing mid-September, but it was cold like October.</p>
 
-<p class="para-vi-sub">Chỉ là trời không còn là mùa hè nữa. Hơi thở của anh phả ra thành từng làn khói trắng trước mặt. Thời điểm này đã gần giữa tháng Chín, nhưng trời lạnh giá chẳng khác gì tháng Mười.</p>
+<p class="para-vi-sub">Chỉ là trời không còn là mùa hè nữa. Hơi thở của gã phả ra thành từng làn khói trắng trước mặt. Thời điểm này đã gần giữa tháng Chín, nhưng trời lạnh giá chẳng khác gì tháng Mười.</p>
 
 <p class="para-en">He heard movement behind him, and then a sound of mild displeasure; he turned to see the priest stooping to drink from the bowl he had set out.</p>
 
-<p class="para-vi-sub">Thomas nghe thấy tiếng động phía sau, rồi tiếp theo là một âm thanh tỏ vẻ khó chịu nhẹ; anh quay lại và thấy cha Matthieu đang cúi xuống uống nước từ chiếc bát mà anh đã đặt sẵn.</p>
+<p class="para-vi-sub">Thomas nghe thấy tiếng động phía sau, rồi tiếp theo là một âm thanh tỏ vẻ khó chịu nhẹ; gã quay lại và thấy cha Matthieu đang cúi xuống uống nước từ chiếc bát mà gã đã đặt sẵn.</p>
 
 <p class="para-en">“It’s musty,” he said. “My bowl could do with a scrubbing.”</p>
 
@@ -492,19 +494,19 @@
 
 <p class="para-en">“I dreamed my brother had no legs.”</p>
 
-<p class="para-vi-sub">“Tôi mơ thấy con trai mình bị cụt cả hai chân.”</p>
+<p class="para-vi-sub">“Tôi mơ thấy em trai mình bị cụt cả hai chân.”</p>
 
 <p class="para-en">“The one in Avignon? The catamite?”</p>
 
-<p class="para-vi-sub">“Đứa ở Arpentel ấy hả? Thằng bé lớn lên dưới sự giám hộ của tên cướp đất đó sao?”</p>
+<p class="para-vi-sub">“Cậu em ở Avignon ấy hả? Cậu trai làm nam sủng đó sao?”</p>
 
 <p class="para-en">“I have only one brother. He walked about with crutches, like a stilt man, but drab and sad. I fed him from my hand as if he were a bird, but he was not grateful. He hated me for my legs.”</p>
 
-<p class="para-vi-sub">“Tôi chỉ có duy nhất một đứa con trai. Nó đi lại bằng nạng, trông giống như một gã đi cà kheo, nhưng rầu rĩ và ảm đạm. Tôi đút thức ăn cho nó tận tay cứ như nó là một con chim vậy, nhưng nó chẳng hề biết ơn. Nó căm ghét tôi vì tôi có đôi chân lành lặn.”</p>
+<p class="para-vi-sub">“Tôi chỉ có duy nhất một người em trai. Nó đi lại bằng nạng, trông giống như một gã đi cà kheo, nhưng rầu rĩ và ảm đạm. Tôi đút thức ăn cho nó tận tay cứ như nó là một con chim vậy, nhưng nó chẳng hề biết ơn. Nó căm ghét tôi vì tôi có đôi chân lành lặn.”</p>
 
 <p class="para-en">“That sounds better than the other one. Perhaps you should go back to sleep.”</p>
 
-<p class="para-vi-sub">“Nghe có vẻ hay ho hơn giấc mơ của tôi đấy. Có lẽ ngài nên quay lại ngủ tiếp đi.”</p>
+<p class="para-vi-sub">“Nghe còn dễ chịu hơn giấc mơ kia đấy. Có lẽ cha nên quay lại ngủ tiếp đi.”</p>
 
 <p class="para-en">Now the priest looked at the sky.</p>
 

@@ -1,5 +1,7 @@
 *Phần II*
 
+
+
 # CHƯƠNG MƯỜI CHÍN
 
 Gió nổi lên, lúc thốc ngược về phương bắc, lúc quật mạnh xuống hướng nam cứ như thể có một sinh vật khổng lồ nào đó đang nuốt lấy không khí rồi thổi phì ra. Thomas và vị linh mục nhìn nhau, âm thanh lá cây xào xạc bao trùm lấy họ đặc quánh và bầu trời dường như ánh lên một màu xanh lục nhạt, dẫu mặt trời đã lặn hẳn.
@@ -20,19 +22,19 @@ Hai người đàn ông tưởng chừng nghe thấy tiếng thét, nhưng chẳ
 
 Mặt đất bỗng rung chuyển, tựa như có vật gì đó nặng đến không thể tưởng tượng nổi vừa rơi xuống. Một góc ngôi nhà đá bên tay phải họ đổ sụp xuống, và gió càng thổi mạnh hơn, kéo tốc độ của hai người xuống chậm như đang leo một con dốc đứng. Những cành cây sắc nhọn cùng các mảnh vụn nhỏ khác quất vào người họ, rồi một cành cây từ trên trời rơi xuống, nện trúng đỉnh đầu vị linh mục khiến ông ngã quỵ. Thomas nắm lấy tay ông kéo đứng dậy; họ lê bước tiến về phía đoạn đường cao hơn. Dùng tay che mặt hết sức có thể, họ thấy một cột mây xoáy thứ hai đã nhập vào cột mây đầu tiên, cả hai đang nhổ bật gốc những cây cối trên mặt đất rồi hút ngược lên trời. Tiếng một người đàn ông hét lên từ một trang trại gần đó, và họ hiểu nguyên nhân: hai cột mây đã rời khỏi mặt đất. Phần đáy thuôn nhọn của chúng biến thành những chiếc đuôi, còn phần đỉnh dày hơn dường như hóa thành những đôi cánh. Một trong hai đám mây mọc ra hai chiếc cánh đen khổng lồ, và đám mây kia mọc ra sáu cánh dường như đang cụp vào nhau.
 
-Thiên thần Seraphim hiền từ ngọt ngào lạy Chúa một vị thiên thần sa ngã
+*Thiên thần Seraphim lạy Chúa nhân từ hiền hậu một vị thiên thần sa ngã*
 
 và chỉ trong chớp mắt, cả hai hòa lẫn vào đám mây lớn hơn đang che kín phần lớn bầu trời.
 
 Vị linh mục kiệt sức ngừng chạy và quỵ xuống hai đầu gối.
 
-Chúa ơi Chúa ơi Chúa ơi
+*Chúa ơi Chúa ơi Chúa ơi*
 
 “Ngài ở đâu?” cha Matthieu nói.
 
 “Ở đây!” Thomas nói, nhưng cha Matthieu đang ngước nhìn bầu trời.
 
-“NGÀI Ở ĐÂU?” vị linh mục gào lên, nghiến ken két hàm răng.
+*“NGÀI Ở ĐÂU?”* vị linh mục gào lên, nghiến ken két hàm răng.
 
 Thomas lôi ông đứng dậy, nhưng ông giằng ra, lắc đầu. Cuối cùng vị linh mục gục vào một thân cây rồi vòng tay ôm chặt lấy nó, nhất quyết không chịu di chuyển thêm bước nào.
 
@@ -50,21 +52,21 @@ Tiếng chuông ngừng đổ.
 
 Thomas lúc này dừng bước, chết sững trước cảnh tượng đang diễn ra trên bầu trời.
 
-Và rồi anh nhìn thấy nó.
+Và rồi gã nhìn thấy nó.
 
 Một mảng đen kịt khổng lồ nổi bật giữa bầu trời.
 
 Nó lượn hai vòng rồi khựng lại. Nó chẳng giống chim chóc chút nào, dẫu nó có cánh, hoặc ít ra dùng đôi cánh ấy để giải thích sự hiện diện của mình; không một loài chim nào có thể cứ lơ lửng trên trời hệt như một bức ảnh tĩnh của chính nó. Nó dòm ngó xuống các cánh đồng, khuôn mặt gần giống loài mèo nhưng lại vô cùng quái dị, với bộ hàm đen ngòm trong chiếc miệng phát sáng bệnh hoạn. Nó gầm lên, và tiếng gầm ấy vô cùng quen thuộc: tiếng gầm sư tử mang nét biến dạng lố bịch.
 
-Một thiên sứ thịnh nộ
+*Một thiên sứ thịnh nộ*
 
-Một con sư tử đang xé xác một ông già giữa đấu trường
+*Một con sư tử đang xé xác một ông già giữa đấu trường*
 
 Nó nhìn thấy thứ gì đó thu hút sự chú ý; một chiếc chi đen đúa khổng lồ, lúc thì như cánh tay, lúc lại giống một dạng bàn chân, vươn xuống bất thường rồi tóm lấy một vật.
 
 Một đứa trẻ.
 
-Chúa ơi, không, không, đừng là con bé.
+*Chúa ơi, không, không, đừng là con bé.*
 
 Nhưng đó không phải là con bé.
 
@@ -72,7 +74,7 @@ Nhưng đó không phải là con bé.
 
 Nó đã đến gần hơn, và một thứ mùi hôi thối nồng nặc phả xuống từ bầu trời, vừa chua lét vừa khét lẹt. Nó vẫn dòm xuống các cánh đồng, giật tung mái nhà, hất lật các cỗ xe để soi mói bên dưới.
 
-Một chiếc xe đẩy bị ném văng rơi xuống con đường gần chỗ Thomas, bánh xe văng ra đập trúng vị hiệp sĩ ở vùng trán phía trên mắt, quật ngã anh xuống đất.
+Một chiếc xe đẩy bị ném văng rơi xuống con đường gần chỗ Thomas, bánh xe văng ra đập trúng vị hiệp sĩ ở vùng trán phía trên mắt, quật ngã gã xuống đất.
 
 Nó đang đến gần hơn.
 
@@ -80,11 +82,11 @@ Nó sục sạo khắp con đường, cánh đồng.
 
 Thomas bò vào rãnh nước và kéo cành cây phủ lên người.
 
-Nhưng nó không đang tìm kiếm anh.
+Nhưng nó không đang tìm kiếm gã.
 
 Thứ nó muốn là Delphine.
 
-Père Matthieu bám chặt lấy thân cây và run lẩy bẩy, quá sợ hãi để có thể cử động lần nữa, và cũng đầy phẫn nộ vì Chúa Trời đã bỏ mặc họ giữa những thứ kinh hoàng này. “Con đang ở đâu, con đang ở đâu chứ,” ông lẩm bẩm ngắt quãng, nhưng phải đến khi gió dịu đi, ông mới nghe thấy một giọng nói từ phía trên.
+Cha Matthieu bám chặt lấy thân cây và run lẩy bẩy, quá sợ hãi để có thể cử động lần nữa, và cũng đầy phẫn nộ vì Chúa Trời đã bỏ mặc họ giữa những thứ kinh hoàng này. “Ngài đang ở đâu, Ngài đang ở đâu chứ,” ông lẩm bẩm ngắt quãng, nhưng phải đến khi gió dịu đi, ông mới nghe thấy một giọng nói từ phía trên.
 
 “Ở đây,” tiếng nói vang lên.
 
@@ -118,9 +120,9 @@ Gió lại thổi mạnh lên.
 
 Vị linh mục thầm cầu nguyện, mấp máy môi đọc những câu tiếng Latinh không thành tiếng nhưng chẳng màng gì đến ý nghĩa; tâm trí ông hướng về bầu trời phía trên và ông lắng nghe, giống như Delphine, thứ âm thanh kinh hoàng đang giáng xuống từ trên đầu họ. Đang đến gần hơn. Mùi hôi thối dội xuống đậm đặc chẳng kém gì tiếng động, và ông phải cố gắng gồng mình để không nôn thốc nôn tháo, vì sợ rằng nếu đã bắt đầu thì ông sẽ không ngừng lại được cho đến khi rơi khỏi cành cây đang bám lấy. Tiếng động ngày một lớn hơn và cận kề hơn, giáng xuống như những cú đấm nện vào hộp sọ. Ông mím miệng định thét lên, nhưng bàn tay nhỏ nhắn của Delphine đã bịt chặt lấy miệng ông. Ông ngẩng lên nhìn con bé đang nép mình trên chiếc cành nhỏ ngay phía trên cành của ông. Delphine khẽ cử động bàn tay và lắc đầu ra hiệu không. Nước mắt đầm đìa trên má, và miệng con bé cũng mím chặt thành một đường cong cứng đờ, nhưng Delphine không hề phát ra tiếng khóc.
 
-Đừng, ánh mắt con bé đang bảo vậy.
+*Đừng,* ánh mắt con bé đang bảo vậy.
 
-Xin cha đấy.
+*Xin cha đấy.*
 
 Ông nghẹn ứ tiếng kêu trong cổ họng và bám thật chặt lấy cành cây thô ráp đang oằn mình lắc lư dữ dội trong tay và giữa hai đầu gối. Gió thét gào, quất vào mặt và tay ông đầy những mảnh vụn nhỏ li ti. Ông bắt đầu thấy hoa mắt chóng mặt. Nheo mắt lại, ông liếc nhìn lên để chắc chắn rằng cô bé vẫn đang bám trụ.
 
@@ -132,11 +134,11 @@ Cái miệng tròn vo bằng lửa hừng hực hiện ra phía sau những chi�
 
 Tiếng thét điên dại trong đầu ông bỗng cấu thành từ ngữ.
 
-MÀY Ở ĐÂU CON ĐĨ NHỎ BỌN TA SẼ TÌM RA MÀY DÙ CÓ PHẢI CẠY BẬT MỌI MÁI NHÀ TỪ ĐÂY RA ĐẾN BIỂN VÀ NHỔ BỨNG MỌI CÂY CỐI LÊN ĐÚNG THẾ RỒI PHẢI KHÔNG MÀY ĐANG TRÊN MÂY PHẢI KHÔNG CÂY CHỨ GÌ BỌN TA NGỬI THẤY MÙI SỢ HÃI CỦA MÀY HÃY GHI NHỚ CÁI CHẾT SẼ ĐẾN VỚI MÀY NHƯ THẾ NÀO NHƯNG NÓ SẼ CÒN TỆ HƠN NỮA VÀ CÁI CHẾT KHÔNG PHẢI LÀ HẾT ĐÂU PHẢI RỒI! Ở ĐÂY! Bọn tao thấy mày rồi.
+*MÀY Ở ĐÂU CON ĐĨ NHỎ BỌN TA SẼ TÌM RA MÀY DÙ CÓ PHẢI CẠY BẬT MỌI MÁI NHÀ TỪ ĐÂY RA ĐẾN BIỂN VÀ NHỔ BỨNG MỌI CÂY CỐI LÊN ĐÚNG THẾ RỒI PHẢI KHÔNG BỌN TA NGỬI THẤY MÙI SỢ HÃI CỦA MÀY Ở NGAY ĐÂY. HÃY NGHĨ VỀ CÁI CHẾT SẼ ĐẾN VỚI MÀY NHƯ THẾ NÀO NHƯNG NÓ SẼ CÒN TỆ HƠN NỮA VÀ CÁI CHẾT KHÔNG PHẢI LÀ HẾT ĐÂU PHẢI RỒI! Ở ĐÂY!* Bọn tao thấy mày rồi.
 
 Giờ thì một bàn tay trắng bệch
 
-Một bàn tay khốn kiếp!
+*Một bàn tay khốn kiếp!*
 
 to bằng cả một con ngựa con từ trên trời thò xuống ở tận cùng của một cánh tay có quá nhiều khớp xương. Nó giật tung những cành cây khỏi thân cây của họ. Lúc này thì vị linh mục đã thét lên. Delphine cũng vậy. Thêm những bàn tay nữa. Năm ư? Sáu ư?
 
@@ -144,7 +146,7 @@ Bọn chúng giờ đây túm lấy cái cây, giật mạnh và bứng phăng n
 
 Ông nhìn theo cái cây đang lùi dần lên phía trên, khuôn mặt cô bé trắng bệch giữa đám lá lùm xùm, đôi chân kẹp chặt vào cành cây như chiếc khóa.
 
-KHÔNG! ông cố thét lên, nhưng lồng ngực xẹp lép chỉ bật ra được một tiếng khò khè.
+*KHÔNG!* ông cố thét lên, nhưng lồng ngực xẹp lép chỉ bật ra được một tiếng khò khè.
 
 Thứ ở phía trên đầu đang cầm cái cây như một món đồ chơi.
 
@@ -156,7 +158,7 @@ Sáu cánh tay.
 
 Giờ thì nó đang xé toạc cái cây ra.
 
-Sao tụi mày lại cứ phải hành hạ con bé nhỏ bé nhường ấy
+*Sao tụi mày lại cứ phải hành hạ con bé nhỏ bé nhường ấy*
 
 Mười hai con mắt đang rực sáng và một cái miệng tròn bằng lửa.
 
@@ -210,7 +212,7 @@ Gần chỗ vị linh mục.
 
 Hình bóng con bé phóng đại nhanh chóng, lao thẳng về phía ông.
 
-Lạy Chúa, xin thương xót.
+*Lạy Chúa, xin thương xót.*
 
 Ông đã tóm được Delphine, dẫu sức đỡ không được trọn vẹn cho lắm.
 
@@ -222,15 +224,15 @@ Con bé thoang thoảng mùi quả bách xù.
 
 Chẳng hiểu lấy sức từ đâu, cha Matthieu bế thốc con bé lên và cắm cổ chạy.
 
-Thomas nằm trong mương rãnh, phủ đầy cành cây, chật vật níu giữ chút ý thức; chiếc bánh xe từ chiếc xe chở hàng bị lật đã đè bầm dập cơ thể anh.
+Thomas nằm trong mương rãnh, phủ đầy cành cây, chật vật níu giữ chút ý thức; chiếc bánh xe từ chiếc xe chở hàng bị lật đã đè bầm dập cơ thể gã.
 
-Anh phải để mắt tới đứa nhỏ, nhưng đôi mắt cứ dán chặt vào trận chiến không thể rời ra.
+Gã phải để mắt tới đứa nhỏ, nhưng đôi mắt cứ dán chặt vào trận chiến không thể rời ra.
 
 Một vị thiên thần và hai con quỷ.
 
 Ngày tận thế.
 
-Cuộc giao tranh xé toạc bầu trời, lướt qua Auxerre rồi vòng ngược lại phía đồng ruộng. Bỗng một luồng ánh sáng vàng cam rực rỡ và kiều diễm, tựa thứ ánh nắng xuyên qua mây trời trước lúc hoàng hôn, lóe lên soi sáng dòng sông và khu vực phía đông thị trấn. Rồi vạn vật chìm vào bóng tối, ánh sáng chỉ còn lóe lên từng hồi, vẽ nên những khung cảnh hình thành trong chớp mắt rồi lại tan biến vào màn đêm. Khi thì một đám xúc tu đen ngòm quấn lấy nguồn phát sáng; lúc lại một cánh tay tuyệt mỹ phát ra thứ ánh sáng nhợt nhạt vung kiếm chém đứt phăng vài chiếc xúc tu ấy, khiến bầu trời rung chuyển như gợn sóng lăn tăn trong chậu nước. Thomas lờ mờ hiểu rằng những gì mình đang chứng kiến không hoàn toàn là sự thật nguyên bản, mà chỉ là một bản dịch qua lăng kính nhận thức; anh chẳng có cách nào hiểu nổi những gì đang diễn ra trước mắt, thế nên tâm trí tự khắc vẽ nên những hình thù của riêng mình. Lúc này, một sinh vật đen đúa có cánh đang cắn xé sinh vật mang cánh tuyệt đẹp kia bằng cái miệng giống hệt miệng sư tử, hai con mắt lồi lên sùng sục vẻ cuồng loạn và thịnh nộ. Khi thì cõi tối tăm sáu cánh nhào xuống, khói lửa từ chiếc miệng rộng phun thẳng vào thực thể thuần khiết kia, một luồng nhiệt áp đảo dội thẳng vào mục tiêu rồi bị hất ngược trở lại, bùng nở và tung tóe khắp đồng ruộng, thắp lên vô số ngọn lửa nhỏ dọc khắp vùng quê. Mọi thứ lại chìm vào bóng tối cho đến khi ba bóng đen quấn lấy nhau, những kẻ hắc ám dìm thực thể được chiếu rọi xuống mãi, xuống mãi, sâu vào một cánh đồng đại mạch cách con sông không xa. Tiếng thét vừa mang âm hưởng dã thú vừa lạnh lẽo cơ học giội vào tai Thomas, dựng đứng từng chiếc lông tơ trên cơ thể anh.
+Cuộc giao tranh xé toạc bầu trời, lướt qua Auxerre rồi vòng ngược lại phía đồng ruộng. Bỗng một luồng ánh sáng vàng cam rực rỡ và kiều diễm, tựa thứ ánh nắng xuyên qua mây trời trước lúc hoàng hôn, lóe lên soi sáng dòng sông và khu vực phía đông thị trấn. Rồi vạn vật chìm vào bóng tối, ánh sáng chỉ còn lóe lên từng hồi, vẽ nên những khung cảnh hình thành trong chớp mắt rồi lại tan biến vào màn đêm. Khi thì một đám xúc tu đen ngòm quấn lấy nguồn phát sáng; lúc lại một cánh tay tuyệt mỹ phát ra thứ ánh sáng nhợt nhạt vung kiếm chém đứt phăng vài chiếc xúc tu ấy, khiến bầu trời rung chuyển như gợn sóng lăn tăn trong chậu nước. Thomas lờ mờ hiểu rằng những gì mình đang chứng kiến không hoàn toàn là sự thật nguyên bản, mà chỉ là một bản dịch qua lăng kính nhận thức; gã chẳng có cách nào hiểu nổi những gì đang diễn ra trước mắt, thế nên tâm trí tự khắc vẽ nên những hình thù của riêng mình. Lúc này, một sinh vật đen đúa có cánh đang cắn xé sinh vật mang cánh tuyệt đẹp kia bằng cái miệng giống hệt miệng sư tử, hai con mắt lồi lên sùng sục vẻ cuồng loạn và thịnh nộ. Khi thì cõi tối tăm sáu cánh nhào xuống, khói lửa từ chiếc miệng rộng phun thẳng vào thực thể thuần khiết kia, một luồng nhiệt áp đảo dội thẳng vào mục tiêu rồi bị hất ngược trở lại, bùng nở và tung tóe khắp đồng ruộng, thắp lên vô số ngọn lửa nhỏ dọc khắp vùng quê. Mọi thứ lại chìm vào bóng tối cho đến khi ba bóng đen quấn lấy nhau, những kẻ hắc ám dìm thực thể được chiếu rọi xuống mãi, xuống mãi, sâu vào một cánh đồng đại mạch cách con sông không xa. Tiếng thét vừa mang âm hưởng dã thú vừa lạnh lẽo cơ học giội vào tai Thomas, dựng đứng từng chiếc lông tơ trên cơ thể gã.
 
 Sức nặng từ cú rơi của chúng khoét sâu thành một rãnh dài, quật ngã hàng loạt cây cối xung quanh tạo thành một vòng tròn, ngọn cây đều chĩa ra phía ngoài.
 
@@ -238,8 +240,8 @@ Dưới cánh đồng đại mạch, những thực thể khổng lồ to lớn 
 
 Vừa đúng khoảnh khắc đó, mọi loài chim chóc trong rừng rậm và đồng ruộng cùng cất tiếng kêu la trong một thứ âm thanh hỗn độn chát chúa, kể cả những loài vốn chỉ cất tiếng hót ban ngày, tiếng kêu gào lớn và cuồng dại đến mức át cả tiếng gió gào thét.
 
-Thomas nhận ra bản thân đang gào thét, nhưng dẫu có nhận thức được thì anh cũng chẳng thể dừng lại. Một cơn mưa ấm áp bắt đầu rơi, nhưng thứ nước ấy đặc dính hơn nước bình thường, bết bát trên mặt người hiệp sĩ, thậm chí tràn vào cả miệng anh, mang theo vị mặn chát, tanh lòm của máu.
+Thomas nhận ra bản thân đang gào thét, nhưng dẫu có nhận thức được thì gã cũng chẳng thể dừng lại. Một cơn mưa ấm áp bắt đầu rơi, nhưng thứ nước ấy đặc dính hơn nước bình thường, bết bát trên mặt người hiệp sĩ, thậm chí tràn vào cả miệng gã, mang theo vị mặn chát, tanh lòm của máu.
 
-Anh lấy tay che kín mắt, co đầu gối sát cằm, miệng vẫn tru tréo khản đặc ở ranh giới cuối cùng của sự điên loạn.
+Gã lấy tay che kín mắt, co đầu gối sát cằm, miệng vẫn tru tréo khản đặc ở ranh giới cuối cùng của sự điên loạn.
 
-Anh lịm đi trong vô thức và ơn Chúa, không mộng mị điều gì.
+Gã lịm đi trong vô thức và ơn Chúa, không mộng mị điều gì.

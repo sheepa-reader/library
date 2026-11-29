@@ -1,5 +1,7 @@
 *Phần II*
 
+
+
 # CHƯƠNG MƯỜI MỘT
 
 <p class="para-en">“What became of your squire?” said the priest.</p>
@@ -24,7 +26,7 @@
 
 <p class="para-en">Thomas breathed in, as if to exhale some oath, but he had mellowed with the telling of his tale. He suffered the priest to put his hand on his shoulder, then hung his head. Now the woodcarver sat up and put his hand on Thomas as well.</p>
 
-<p class="para-vi-sub">Thomas hít một hơi sâu như muốn thở ra một lời thề thốt, nhưng tâm trạng anh đã dịu lại sau khi kể câu chuyện của mình. Thomas để vị linh mục đặt tay lên vai mình, đoạn cúi gằm đầu xuống. Giờ đây, người thợ khắc gỗ ngồi dậy và cũng đặt tay lên người Thomas.</p>
+<p class="para-vi-sub">Thomas hít một hơi sâu như muốn thở ra một lời chửi thề, nhưng tâm trạng anh đã dịu lại sau khi kể câu chuyện của mình. Thomas để vị linh mục đặt tay lên vai mình, đoạn cúi gằm đầu xuống. Giờ đây, người thợ khắc gỗ ngồi dậy và cũng đặt tay lên người Thomas.</p>
 
 <p class="para-en">Jehan the woodcarver was nearly out of food, so he had to go to market. Normally he would have done this on his own, wearing a yoke with two baskets and wearing a cloth about his face, taking care to stay as far away from others as he could; but today Delphine insisted on coming along. Which meant Thomas would go as well. The priest was half dying for want of wine, and things had gotten so bad in the quarter that Annette didn’t want to be left alone. Neither did the mule, but it wasn’t asked.</p>
 
@@ -108,7 +110,7 @@
 
 <p class="para-en">When the priest, whose stomach was rumbling noisily, asked Jehan where the food sellers were, the woodcarver pointed up ahead, past a group of bickering men. As they approached, they saw a sergent with his baton of office yelling through a handkerchief at a shrugging merchant who sold tortoises and tiny owls and other exotic animals. The officer gestured at a miserable-looking monkey in a cage.</p>
 
-<p class="para-vi-sub">Khi cha Matthieu, vị linh mục đang có cái bụng sôi lên sùng sục ồn ào, hỏi Jehan xem những người bán đồ ăn ở đâu, người thợ mộc chỉ tay về phía trước, vượt qua một nhóm đàn ông đang cãi vã. Khi họ đến gần, họ nhìn thấy một viên cảnh sát đang cầm chiếc gậy công vụ quát tháo qua một chiếc khăn tay vào một thương nhân đang nhún vai, kẻ chuyên bán rùa, cú mèo nhỏ cùng các loài động vật ngoại lai khác. Viên sĩ quan ra hiệu về phía một con khỉ trông vô cùng thảm hại đang bị nhốt trong lồng.</p>
+<p class="para-vi-sub">Khi cha Matthieu, vị linh mục đang có cái bụng sôi lên sùng sục ồn ào, hỏi Jehan xem những người bán đồ ăn ở đâu, người thợ mộc chỉ tay về phía trước, vượt qua một nhóm đàn ông đang cãi vã. Khi họ đến gần, họ nhìn thấy một viên tuần phiên đang cầm chiếc gậy công vụ quát tháo qua một chiếc khăn tay vào một thương nhân đang nhún vai, kẻ chuyên bán rùa, cú mèo nhỏ cùng các loài động vật ngoại lai khác. Viên sĩ quan ra hiệu về phía một con khỉ trông vô cùng thảm hại đang bị nhốt trong lồng.</p>
 
 <p class="para-en">“That beast has it. You have to pitch its cage in the river, or burn it, but either way, get it out of here.”</p>
 
@@ -180,11 +182,11 @@
 
 <p class="para-en">Thomas had just begun stripping off his belt and surcoat when the girl yelled, “Père Matthieu! Please come!” with such urgency that he ran with one hand holding the belt closed and the other on the hilt of his sword.</p>
 
-<p class="para-vi-sub">Thomas vừa mới bắt đầu cởi thắt lưng và áo khoác ngoài của mình thì cô bé bỗng hét lên, “Père Matthieu! Xin hãy đến đây!” với sự khẩn cấp lớn đến mức anh phải vội vã chạy đến, một tay giữ thắt lưng cho khỏi tuột còn tay kia nắm lấy chuôi kiếm.</p>
+<p class="para-vi-sub">Thomas vừa mới bắt đầu cởi thắt lưng và áo khoác ngoài của mình thì cô bé bỗng hét lên, “Cha Matthieu! Xin hãy đến đây!” với sự khẩn cấp lớn đến mức anh phải vội vã chạy đến, một tay giữ thắt lưng cho khỏi tuột còn tay kia nắm lấy chuôi kiếm.</p>
 
 <p class="para-en">The priest and Thomas arrived at the same time to find Delphine standing near a cart belonging to a seller of religious articles, a hunched, pale little man with very black hair who seemed to smile at everything, even the sight of Thomas stomping toward him.</p>
 
-<p class="para-vi-sub">Vị linh mục và Thomas đến nơi cùng một lúc và phát hiện Delphine đang đứng cạnh một chiếc xe đẩy thuộc về Người Do Thái bán thánh tích, một người đàn ông nhỏ con gù lưng, da tái mét với mái tóc đen nhánh, người dường như luôn mỉm cười trước mọi thứ, thậm chí là cả trước ánh nhìn đằng đằng sát khí của Thomas đang sải bước tiến về phía ông.</p>
+<p class="para-vi-sub">Vị linh mục và Thomas đến nơi cùng một lúc và phát hiện Delphine đang đứng cạnh một chiếc xe đẩy thuộc về một người bán đồ thờ tự, một người đàn ông nhỏ con gù lưng, da tái mét với mái tóc đen nhánh, người dường như luôn mỉm cười trước mọi thứ, thậm chí là cả trước ánh nhìn đằng đằng sát khí của Thomas đang sải bước tiến về phía ông.</p>
 
 <p class="para-en">“What in Christ’s name is it?” Thomas said.</p>
 
@@ -292,7 +294,7 @@
 
 <p class="para-en">“What,” Thomas said, “the milk of the Virgin? The cocks of the magi?”</p>
 
-<p class="para-vi-sub">Thomas nói: “Cái gì, sữa của Đức Mẹ Đồng Trinh ư? Hay tinh hoàn của các đạo sĩ phương Đông?”</p>
+<p class="para-vi-sub">Thomas nói: “Cái gì, sữa của Đức Mẹ Đồng Trinh ư? Hay dương vật của các đạo sĩ phương Đông?”</p>
 
 <p class="para-en">“Better.”</p>
 
@@ -340,7 +342,7 @@
 
 <p class="para-en">Delphine spoke up from her wheel now, saying, “Did not Our Lord go humbly in His time? In sandals or on a donkey?”</p>
 
-<p class="para-vi-sub">Delphine lúc này cất tiếng nói từ chỗ bánh xe của cô bé: “Chẳng phải Chúa chúng ta từng sống khiêm nhường trong thời của Ngài đó sao? Đi guốc gỗ đi bùn hay cưỡi lừa đó sao?”</p>
+<p class="para-vi-sub">Delphine lúc này cất tiếng nói từ chỗ bánh xe của cô bé: “Chẳng phải Chúa chúng ta từng sống khiêm nhường trong thời của Ngài đó sao? Đi dép cỏ hay cưỡi lừa đó sao?”</p>
 
 <p class="para-en">“The child is wise,” said the relic seller. “Heavenly treasures and earthly ones are not the same.”</p>
 
@@ -388,7 +390,7 @@
 
 <p class="para-en">A paunchy, middle-aged fellow with a beakish nose and ginger hair took off his straw hat and faced the sergent.</p>
 
-<p class="para-vi-sub">Một gã trung niên bụng phệ với chiếc mũi khoằm và mái tóc màu gừng cởi chiếc mũ rơm ra và đối mặt với viên cảnh sát.</p>
+<p class="para-vi-sub">Một gã trung niên bụng phệ với chiếc mũi khoằm và mái tóc màu gừng cởi chiếc mũ rơm ra và đối mặt với viên tuần phiên.</p>
 
 <p class="para-en">“I am Pierre Auteuil, pardoner, and I am the licensed seller of relics in this quarter. On my oath, I affirm that this man is a known Jew. And by royal decree, there are to be no Jews in the city of Paris.”</p>
 
@@ -420,7 +422,7 @@
 
 <p class="para-en">“What is your name?” said the sergent, not unkindly.</p>
 
-<p class="para-vi-sub">“Tên ngươi là gì?” viên cảnh sát hỏi, giọng không mấy ác ý.</p>
+<p class="para-vi-sub">“Tên ngươi là gì?” viên tuần phiên hỏi, giọng không mấy ác ý.</p>
 
 <p class="para-en">The perhaps-Jew said nothing.</p>
 
@@ -428,7 +430,7 @@
 
 <p class="para-en">“Tell me your name,” said the sergent, beginning to shed his benevolence.</p>
 
-<p class="para-vi-sub">“Nói cho ta biết tên ngươi,” viên cảnh sát nói, bắt đầu mất đi vẻ ôn hòa.</p>
+<p class="para-vi-sub">“Nói cho ta biết tên ngươi,” viên tuần phiên nói, bắt đầu mất đi vẻ ôn hòa.</p>
 
 <p class="para-en">The man said simply, “I am a Christian.”</p>
 
@@ -440,7 +442,7 @@
 
 <p class="para-en">“Christians have names,” said the sergent. “What is yours?”</p>
 
-<p class="para-vi-sub">“Người Kitô giáo đều có tên,” viên cảnh sát nói. “Tên ngươi là gì?”</p>
+<p class="para-vi-sub">“Người Kitô giáo đều có tên,” viên tuần phiên nói. “Tên ngươi là gì?”</p>
 
 <p class="para-en">“Look at his cock,” one said.</p>
 
@@ -460,7 +462,7 @@
 
 <p class="para-en">“I’m a convert,” pleaded the man, and he began to say a Pater Noster but was shoved again to the ground. Now several kicks were aimed at him, but the sergent and his man interposed themselves.</p>
 
-<p class="para-vi-sub">“Tôi là người cải đạo,” người đàn ông van xin, và bắt đầu đọc một bài Kinh Lạy Cha nhưng lại bị đẩy ngã nhào xuống đất. Giờ đây vài cú đá nhắm thẳng vào ông, nhưng viên cảnh sát và thuộc hạ của ông ta đã xông vào ngăn cản.</p>
+<p class="para-vi-sub">“Tôi là người cải đạo,” người đàn ông van xin, và bắt đầu đọc một bài Kinh Lạy Cha nhưng lại bị đẩy ngã nhào xuống đất. Giờ đây vài cú đá nhắm thẳng vào ông, nhưng viên tuần phiên và thuộc hạ của ông ta đã xông vào ngăn cản.</p>
 
 <p class="para-en">“This will be done right, if it’s to be done. We’ll pillory him and I’ll send to the abbot to find out what he wants done with him.”</p>
 
@@ -512,7 +514,7 @@
 
 <p class="para-en">The streets were stiller and emptier than before as they made their way to the market in the twilight; no rats ran now, and not even a dog’s bark competed with the sound of Thomas’s panting. At length he slowed his run to a loping walk; the girl, who had been peeking back at him at intervals, slowed to a walk as well. Even winded and angry, it occurred to him to be glad for the boots that saved him from feeling the filth of the Parisian muck between his toes, as she doubtless was.</p>
 
-<p class="para-vi-sub">Đường phố vắng lặng và tiêu điều hơn trước khi họ rảo bước tới khu chợ trong ánh chiều chạng vạng; giờ đây không còn con chuột nào chạy qua, thậm chí chẳng có lấy một tiếng chó sủa hòa vào tiếng thở hổn hển của Thomas. Cuối cùng, gã giảm tốc độ chạy xuống thành bước sải dài; cô bé, từ nãy vẫn thỉnh thoảng ngoái nhìn lại phía gã, cũng giảm tốc độ thành đi bộ. Dù đang mệt và tức giận, gã vẫn thấy may vì guốc gỗ đi bùn đã giúp gã không phải cảm nhận cái dơ bẩn của bùn nhão Paris giữa các ngón chân, và chắc hẳn cô bé cũng vậy.</p>
+<p class="para-vi-sub">Đường phố vắng lặng và tiêu điều hơn trước khi họ rảo bước tới khu chợ trong ánh chiều chạng vạng; giờ đây không còn con chuột nào chạy qua, thậm chí chẳng có lấy một tiếng chó sủa hòa vào tiếng thở hổn hển của Thomas. Cuối cùng, gã giảm tốc độ chạy xuống thành bước sải dài; cô bé, từ nãy vẫn thỉnh thoảng ngoái nhìn lại phía gã, cũng giảm tốc độ thành đi bộ. Dù đang mệt và tức giận, gã vẫn thấy may vì đôi ủng đã giúp gã không phải cảm nhận cái dơ bẩn của bùn nhão Paris giữa các ngón chân, như cô bé hẳn đang phải chịu.</p>
 
 <p class="para-en">“Where the hell do you think you’re going?”</p>
 
@@ -544,7 +546,7 @@
 
 <p class="para-en">“I should damned well turn around and let you go.”</p>
 
-<p class="para-vi-sub">“Ta thật đáng đời khi quay lại và để cháu đi đấy.”</p>
+<p class="para-vi-sub">“Đáng lẽ ta cứ việc quay đầu bỏ mặc cháu đi một mình cho rồi.”</p>
 
 <p class="para-en">“Maybe you should.”</p>
 
@@ -564,7 +566,7 @@
 
 <p class="para-en">“I know you,” the Jew said as he regarded the small girl before him. The pillories stood deserted in the square, not far from the relic cart, which had been completely picked over. The guard had stayed with it until as near dark as he dared, with no word back from the abbot and no orders from the sergent, and by the time he left for his house, nobody wanted to be burdened with the weight of the cart, which was heavier empty than it should have been full.</p>
 
-<p class="para-vi-sub">“Ta biết cô bé,” người Do Thái nói khi nhìn chằm chằm vào đứa trẻ đứng trước mặt mình. Những chiếc gông cùm nằm hoang phế ở quảng trường, cách chiếc xe đựng thánh tích không xa, thứ đã bị lục lọi sạch bách. Người lính canh đã ở lại canh chừng cho đến tận khi trời tối hẳn như gã dám làm, chẳng có tin tức gì từ vị viện phụ cũng như lệnh lạc nào từ viên cảnh sát trưởng, và đến lúc gã bỏ về nhà, chẳng ai muốn gánh lấy sức nặng của chiếc xe vốn nặng hơn bình thường dù đang trống không.</p>
+<p class="para-vi-sub">“Ta biết cô bé,” người Do Thái nói khi nhìn chằm chằm vào đứa trẻ đứng trước mặt mình. Những chiếc gông cùm nằm hoang phế ở quảng trường, cách chiếc xe đựng thánh tích không xa, thứ đã bị lục lọi sạch bách. Người lính canh đã ở lại canh chừng cho đến tận khi trời tối hẳn như gã dám làm, chẳng có tin tức gì từ vị viện phụ cũng như lệnh lạc nào từ viên tuần phiên trưởng, và đến lúc gã bỏ về nhà, chẳng ai muốn gánh lấy sức nặng của chiếc xe vốn nặng hơn bình thường dù đang trống không.</p>
 
 <p class="para-en">“How do you know me? From today?” she said.</p>
 
@@ -724,7 +726,7 @@
 
 <p class="para-en">“They got the one I showed you. Not this one.”</p>
 
-<p class="para-vi-sub">“Họ lấy chiếc xe ta cho cháu xem thôi. Không phải chiếc này.”</p>
+<p class="para-vi-sub">“Họ lấy mũi giáo ta cho cháu xem thôi. Không phải mũi này.”</p>
 
 <p class="para-en">He pulled a hemp rope from around his neck, dangling at its end a hinged wooden tube that came out of his shirt. It was about the size of a short flute case. He gave it to her. She kissed him.</p>
 

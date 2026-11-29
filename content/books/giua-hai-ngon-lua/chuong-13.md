@@ -1,5 +1,7 @@
 *Phần II*
 
+
+
 # CHƯƠNG MƯỜI MỘT
 
 “Chuyện gì đã xảy ra với người hầu của ngài thế?” vị linh mục hỏi.
@@ -12,7 +14,7 @@
 
 “Nhiều hơn mức tôi có thể sớm quên được.”
 
-Thomas hít một hơi sâu như muốn thở ra một lời thề thốt, nhưng tâm trạng anh đã dịu lại sau khi kể câu chuyện của mình. Thomas để vị linh mục đặt tay lên vai mình, đoạn cúi gằm đầu xuống. Giờ đây, người thợ khắc gỗ ngồi dậy và cũng đặt tay lên người Thomas.
+Thomas hít một hơi sâu như muốn thở ra một lời chửi thề, nhưng tâm trạng anh đã dịu lại sau khi kể câu chuyện của mình. Thomas để vị linh mục đặt tay lên vai mình, đoạn cúi gằm đầu xuống. Giờ đây, người thợ khắc gỗ ngồi dậy và cũng đặt tay lên người Thomas.
 
 Jehan người thợ khắc gỗ gần như cạn sạch lương thực nên buộc phải ra chợ. Bình thường anh sẽ tự mình đi, mang một cái đòn gánh với hai chiếc giỏ và quấn khăn che mặt, cẩn thận tránh xa những người khác nhất có thể; nhưng hôm nay Delphine nằng nặc đòi đi theo. Điều đó có nghĩa là Thomas cũng sẽ đi cùng. Vị linh mục đang thèm rượu đến phát điên, và tình hình trong khu phố đã trở nên tệ đến mức Annette không muốn ở lại một mình. Con la cũng vậy, nhưng chẳng ai hỏi ý kiến nó.
 
@@ -46,7 +48,7 @@ Thỏ, bồ câu, cáo thướt tha gợi tình.
 
 Delphine, người nãy giờ vẫn đi sát nhóm người trong suốt chặng đường qua những con phố chết chóc, giờ đây để mặc bản thân bị kéo đi hết hướng này đến hướng khác, lúc thì tụt lại phía sau nhóm, lúc lại lững thững bước về phía trước vụng về do chưa quen đi guốc gỗ đi bùn. Cô bé có cảm giác rằng bất cứ thứ gì mình đang tìm kiếm ở Paris đều sẽ ở đây, ngay tại khu chợ này, nhưng em yêu vẻ lộng lẫy của khu chợ bằng tình yêu của một đứa trẻ đã phải giữ im lặng quá lâu. Em yêu những sắc màu và nhịp điệu của hoạt động thương mại, nhưng đặc biệt nhất là những thứ âm thanh ồn ào ấy. Âm thanh của những thứ tiếng nước ngoài làm Delphine vô cùng thích thú, nhắc nhở em rằng một thế giới rộng lớn vẫn đang tồn tại vượt ra ngoài chân trời của Normandy và Paris: một thế giới của muôn vàn tỉnh thành cùng vô số thị trấn và làng mạc có lẽ vẫn chưa hoàn toàn chết chóc.
 
-Người nước ngoài không hề thiếu tại khu chợ Mont-Fetard; những người Đức đang còng lưng bên những chồng sắt, phun cả bọt bia qua lớp ria mép khi họ cất tiếng gọi mời. Người Tây Ban Nha hát vang bài Cuero, cuero, cuero de Córdoba bên những tấm da giày tinh xảo đến mức người ta suýt nhìn xuyên qua được ánh sáng. Những người Bohemia gõ nhịp lên những thanh chì và hát những bài ca khó hiểu, chủ yếu để tự giải trí hơn là để thu hút khách hàng.
+Người nước ngoài không hề thiếu tại khu chợ Mont-Fetard; những người Đức đang còng lưng bên những chồng sắt, phun cả bọt bia qua lớp ria mép khi họ cất tiếng gọi mời. Người Tây Ban Nha hát vang bài *Cuero, cuero, cuero de Córdoba* bên những tấm da giày tinh xảo đến mức người ta suýt nhìn xuyên qua được ánh sáng. Những người Bohemia gõ nhịp lên những thanh chì và hát những bài ca khó hiểu, chủ yếu để tự giải trí hơn là để thu hút khách hàng.
 
 Delphine yêu tất cả những điều đó.
 
@@ -54,7 +56,7 @@ Người Florence có quầy hàng lớn nhất và đẹp nhất; họ đã sin
 
 Nhưng thức ăn ở đâu chứ?
 
-Khi cha Matthieu, vị linh mục đang có cái bụng sôi lên sùng sục ồn ào, hỏi Jehan xem những người bán đồ ăn ở đâu, người thợ mộc chỉ tay về phía trước, vượt qua một nhóm đàn ông đang cãi vã. Khi họ đến gần, họ nhìn thấy một viên cảnh sát đang cầm chiếc gậy công vụ quát tháo qua một chiếc khăn tay vào một thương nhân đang nhún vai, kẻ chuyên bán rùa, cú mèo nhỏ cùng các loài động vật ngoại lai khác. Viên sĩ quan ra hiệu về phía một con khỉ trông vô cùng thảm hại đang bị nhốt trong lồng.
+Khi cha Matthieu, vị linh mục đang có cái bụng sôi lên sùng sục ồn ào, hỏi Jehan xem những người bán đồ ăn ở đâu, người thợ mộc chỉ tay về phía trước, vượt qua một nhóm đàn ông đang cãi vã. Khi họ đến gần, họ nhìn thấy một viên tuần phiên đang cầm chiếc gậy công vụ quát tháo qua một chiếc khăn tay vào một thương nhân đang nhún vai, kẻ chuyên bán rùa, cú mèo nhỏ cùng các loài động vật ngoại lai khác. Viên sĩ quan ra hiệu về phía một con khỉ trông vô cùng thảm hại đang bị nhốt trong lồng.
 
 “Con thú đó mắc bệnh rồi. Anh phải ném cái lồng của nó xuống sông, hoặc thiêu hủy nó, nhưng dù cách nào đi nữa, hãy mang nó ra khỏi đây.”
 
@@ -90,9 +92,9 @@ Thomas vui vẻ nhắm nháp một khúc dồi huyết mà gã mua được vớ
 
 “Làm sạch áo giáp cho ngài nhé, thưa lãnh chúa?” một người đàn ông đã quá già so với những bộ trang phục diêm dúa viền đăng ten mà ông ta đang mặc liền cất giọng hát vang khi ông ta quay một cái tay quay làm xoay tròn một chiếc thùng đầy cát và giấm. “Mười phút trong này và áo giáp của ngài sẽ sáng bóng như răng của Chúa.” Ông ta mang phong thái của một thiếu niên hầu cận, có lẽ là người có lãnh chúa đã qua đời. Khi thấy Thomas đã bị thu hút, ông ta nói tiếp, “Hai đồng denier để biến nó trông như mới, thưa ngài. Ngài sẽ chẳng tìm đâu được dịch vụ nào tốt hơn hay rẻ hơn thế này đâu.”
 
-Thomas vừa mới bắt đầu cởi thắt lưng và áo khoác ngoài của mình thì cô bé bỗng hét lên, “Père Matthieu! Xin hãy đến đây!” với sự khẩn cấp lớn đến mức anh phải vội vã chạy đến, một tay giữ thắt lưng cho khỏi tuột còn tay kia nắm lấy chuôi kiếm.
+Thomas vừa mới bắt đầu cởi thắt lưng và áo khoác ngoài của mình thì cô bé bỗng hét lên, “Cha Matthieu! Xin hãy đến đây!” với sự khẩn cấp lớn đến mức anh phải vội vã chạy đến, một tay giữ thắt lưng cho khỏi tuột còn tay kia nắm lấy chuôi kiếm.
 
-Vị linh mục và Thomas đến nơi cùng một lúc và phát hiện Delphine đang đứng cạnh một chiếc xe đẩy thuộc về Người Do Thái bán thánh tích, một người đàn ông nhỏ con gù lưng, da tái mét với mái tóc đen nhánh, người dường như luôn mỉm cười trước mọi thứ, thậm chí là cả trước ánh nhìn đằng đằng sát khí của Thomas đang sải bước tiến về phía ông.
+Vị linh mục và Thomas đến nơi cùng một lúc và phát hiện Delphine đang đứng cạnh một chiếc xe đẩy thuộc về một người bán đồ thờ tự, một người đàn ông nhỏ con gù lưng, da tái mét với mái tóc đen nhánh, người dường như luôn mỉm cười trước mọi thứ, thậm chí là cả trước ánh nhìn đằng đằng sát khí của Thomas đang sải bước tiến về phía ông.
 
 “Cái quái gì thế này?” Thomas lên tiếng.
 
@@ -146,7 +148,7 @@ Thomas lên tiếng: “Giống cái gì?”
 
 “Thứ mà kẻ khác nghĩ rằng họ đang lưu giữ trong các đền thờ thánh, nhưng thực chất lại nằm trong chiếc xe khiêm nhường này. Do tôi gìn giữ. Thứ duy nhất là thật.”
 
-Thomas nói: “Cái gì, sữa của Đức Mẹ Đồng Trinh ư? Hay tinh hoàn của các đạo sĩ phương Đông?”
+Thomas nói: “Cái gì, sữa của Đức Mẹ Đồng Trinh ư? Hay dương vật của các đạo sĩ phương Đông?”
 
 “Còn tuyệt vời hơn thế.”
 
@@ -170,7 +172,7 @@ Người Do Thái gợi ý khi vị linh mục khua tay bất lực để tìm m
 
 “Đại loại thế.”
 
-Delphine lúc này cất tiếng nói từ chỗ bánh xe của cô bé: “Chẳng phải Chúa chúng ta từng sống khiêm nhường trong thời của Ngài đó sao? Đi guốc gỗ đi bùn hay cưỡi lừa đó sao?”
+Delphine lúc này cất tiếng nói từ chỗ bánh xe của cô bé: “Chẳng phải Chúa chúng ta từng sống khiêm nhường trong thời của Ngài đó sao? Đi dép cỏ hay cưỡi lừa đó sao?”
 
 “Đứa trẻ này thật khôn ngoan,” người Do Thái nói. “Kho báu trên Thiên Đàng và kho báu trần gian vốn không giống nhau.”
 
@@ -194,7 +196,7 @@ Thomas không mảy may quan tâm. Gã đẩy vị linh mục sang một bên v�
 
 Người Do Thái đã thu dọn đồ đạc, dẫu có hơi luộm thuộm, và lúc này đang kéo các thanh gỗ của chiếc xe để di chuyển. Ba hoặc bốn người đàn ông bước ra chặn trước mặt ông, một trong số họ cầm chân bàn làm gậy. Ông cố phớt lờ họ và đi qua, nhưng một kẻ đã đặt tay lên mặt ông và đẩy ngã ông xuống. Việc đó chẳng mấy khó khăn.
 
-Một gã trung niên bụng phệ với chiếc mũi khoằm và mái tóc màu gừng cởi chiếc mũ rơm ra và đối mặt với viên cảnh sát.
+Một gã trung niên bụng phệ với chiếc mũi khoằm và mái tóc màu gừng cởi chiếc mũ rơm ra và đối mặt với viên tuần phiên.
 
 “Tôi là Pierre Auteuil, thương nhân buôn ân xá, và tôi là người được cấp phép bán thánh tích ở khu vực này. Tôi xin thề rằng gã này là một kẻ gốc Do Thái chính hiệu. Và theo chiếu chỉ hoàng gia, không được phép có người Do Thái nào ở thành phố Paris.”
 
@@ -210,17 +212,17 @@ Viên cảnh sát, người thấy tiểu thương này vô hại hơn nhiều s
 
 “Phải, hỏi tên ông ta đi,” kẻ khác phụ họa.
 
-“Tên ngươi là gì?” viên cảnh sát hỏi, giọng không mấy ác ý.
+“Tên ngươi là gì?” viên tuần phiên hỏi, giọng không mấy ác ý.
 
 Người Do Thái không nói gì.
 
-“Nói cho ta biết tên ngươi,” viên cảnh sát nói, bắt đầu mất đi vẻ ôn hòa.
+“Nói cho ta biết tên ngươi,” viên tuần phiên nói, bắt đầu mất đi vẻ ôn hòa.
 
 Người đàn ông đáp gọn lỏn: “Tôi là một tín đồ Kitô giáo.”
 
 Lúc này Jehan de Rouen cùng Annette đã tìm thấy Thomas, cha Matthieu và Delphine. Tất cả đứng chết trân trước cảnh tượng đang diễn ra trên phố Mont-Fetard, cùng với rất nhiều người khác, phần lớn đã quên mất sự nguy hiểm của dịch hạch mà xúm lại gần nhau để xem.
 
-“Người Kitô giáo đều có tên,” viên cảnh sát nói. “Tên ngươi là gì?”
+“Người Kitô giáo đều có tên,” viên tuần phiên nói. “Tên ngươi là gì?”
 
 “Cứ vạch hạ bộ của lão ra mà xem,” một kẻ nói.
 
@@ -230,7 +232,7 @@ Lúc này hai tên chen lên phía trước đám đông và tóm lấy tay ngư
 
 “Chúng ta cần bằng chứng nào nữa chứ?” gã buôn ân xá nói.
 
-“Tôi là người cải đạo,” người đàn ông van xin, và bắt đầu đọc một bài Kinh Lạy Cha nhưng lại bị đẩy ngã nhào xuống đất. Giờ đây vài cú đá nhắm thẳng vào ông, nhưng viên cảnh sát và thuộc hạ của ông ta đã xông vào ngăn cản.
+“Tôi là người cải đạo,” người đàn ông van xin, và bắt đầu đọc một bài Kinh Lạy Cha nhưng lại bị đẩy ngã nhào xuống đất. Giờ đây vài cú đá nhắm thẳng vào ông, nhưng viên tuần phiên và thuộc hạ của ông ta đã xông vào ngăn cản.
 
 “Mọi việc phải được xử lý đúng thủ tục. Ta sẽ trói gã vào cột bêu tội và cử người đi hỏi viện phụ xem ngài muốn xử lý gã ra sao.”
 
@@ -256,7 +258,7 @@ Delphine nhìn chằm chằm ra cửa.
 
 Cô bé chạy chân trần, guốc gỗ đi bùn và vớ bị bỏ lại trong phòng Annette, và Thomas chạy đuổi theo sau, hét lớn “Ở yên đấy!” với những người còn lại. Áo giáp của gã đã được cởi ra, chất đống ở góc xưởng, thế nên khi mặc chiếc áo chần bông, gã gần như đủ nhẹ để có thể tóm được con bé trong một cú nước rút. Gần như thế. Mấy ngón tay của gã suýt chạm qua mái tóc đang bồng bềnh của con bé, thứ mà gã định túm lấy một nắm để chặn cô lại, nhưng rồi gã bắt đầu giảm tốc và khoảng cách giữa họ ngày càng nới rộng. Gã gầm gừ và thở hắt ra một tràng những lời nguyền rủa phía sau con bé, khiến cô phải ngoái lại hét lên với gã rằng: “Ngài không nên thề thốt như thế.”
 
-Đường phố vắng lặng và tiêu điều hơn trước khi họ rảo bước tới khu chợ trong ánh chiều chạng vạng; giờ đây không còn con chuột nào chạy qua, thậm chí chẳng có lấy một tiếng chó sủa hòa vào tiếng thở hổn hển của Thomas. Cuối cùng, gã giảm tốc độ chạy xuống thành bước sải dài; cô bé, từ nãy vẫn thỉnh thoảng ngoái nhìn lại phía gã, cũng giảm tốc độ thành đi bộ. Dù đang mệt và tức giận, gã vẫn thấy may vì guốc gỗ đi bùn đã giúp gã không phải cảm nhận cái dơ bẩn của bùn nhão Paris giữa các ngón chân, và chắc hẳn cô bé cũng vậy.
+Đường phố vắng lặng và tiêu điều hơn trước khi họ rảo bước tới khu chợ trong ánh chiều chạng vạng; giờ đây không còn con chuột nào chạy qua, thậm chí chẳng có lấy một tiếng chó sủa hòa vào tiếng thở hổn hển của Thomas. Cuối cùng, gã giảm tốc độ chạy xuống thành bước sải dài; cô bé, từ nãy vẫn thỉnh thoảng ngoái nhìn lại phía gã, cũng giảm tốc độ thành đi bộ. Dù đang mệt và tức giận, gã vẫn thấy may vì đôi ủng đã giúp gã không phải cảm nhận cái dơ bẩn của bùn nhão Paris giữa các ngón chân, như cô bé hẳn đang phải chịu.
 
 “Cháu nghĩ cái quái gì mà đòi đi đến đó?”
 
@@ -272,7 +274,7 @@ Cô bé chạy chân trần, guốc gỗ đi bùn và vớ bị bỏ lại trong
 
 “Ngài nghe rõ cháu nói gì còn gì.”
 
-“Ta thật đáng đời khi quay lại và để cháu đi đấy.”
+“Đáng lẽ ta cứ việc quay đầu bỏ mặc cháu đi một mình cho rồi.”
 
 “Có lẽ ngài nên thế.”
 
@@ -282,7 +284,7 @@ Họ cứ tiếp tục đi cho đến tận phố Mont-Fetard, con bé đi ở p
 
 Thomas hoàn toàn không nhận ra mùi cây bách xù lấn át cả những mùi hôi thối tầm thường dưới rãnh cống.
 
-“Ta biết cô bé,” người Do Thái nói khi nhìn chằm chằm vào đứa trẻ đứng trước mặt mình. Những chiếc gông cùm nằm hoang phế ở quảng trường, cách chiếc xe đựng thánh tích không xa, thứ đã bị lục lọi sạch bách. Người lính canh đã ở lại canh chừng cho đến tận khi trời tối hẳn như gã dám làm, chẳng có tin tức gì từ vị viện phụ cũng như lệnh lạc nào từ viên cảnh sát trưởng, và đến lúc gã bỏ về nhà, chẳng ai muốn gánh lấy sức nặng của chiếc xe vốn nặng hơn bình thường dù đang trống không.
+“Ta biết cô bé,” người Do Thái nói khi nhìn chằm chằm vào đứa trẻ đứng trước mặt mình. Những chiếc gông cùm nằm hoang phế ở quảng trường, cách chiếc xe đựng thánh tích không xa, thứ đã bị lục lọi sạch bách. Người lính canh đã ở lại canh chừng cho đến tận khi trời tối hẳn như gã dám làm, chẳng có tin tức gì từ vị viện phụ cũng như lệnh lạc nào từ viên tuần phiên trưởng, và đến lúc gã bỏ về nhà, chẳng ai muốn gánh lấy sức nặng của chiếc xe vốn nặng hơn bình thường dù đang trống không.
 
 “Sao bác biết cháu? Từ hôm nay à?” cô bé hỏi.
 
@@ -362,7 +364,7 @@ Người Do Thái cất tiếng hỏi, “Cháu muốn tìm gì à?”
 
 “Vâng,” cô bé đáp. “Nhưng họ lấy mất rồi… chiếc xe của bác cơ.”
 
-“Họ lấy chiếc xe ta cho cháu xem thôi. Không phải chiếc này.”
+“Họ lấy mũi giáo ta cho cháu xem thôi. Không phải mũi này.”
 
 Ông kéo một sợi dây gai vòng qua cổ, lôi ra từ trong vạt áo một ống gỗ có bản lề đung đưa ở đầu dây. Nó có kích thước xấp xỉ một chiếc hộp đựng sáo ngắn. Ông đưa nó cho cô bé. Cô bé liền hôn lên má ông.
 

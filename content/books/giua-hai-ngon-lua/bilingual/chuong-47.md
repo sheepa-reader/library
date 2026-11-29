@@ -1,10 +1,12 @@
 *Phần V*
 
+
+
 # CHƯƠNG BỐN MƯƠI HAI
 
 <p class="para-en">He forgot his name. How long he had been there stopped meaning anything. He went from one torment to another, starting with bodily pain and going on to heartbreak; he was skinned and then made to drag his skin behind him, then made to sew this skin back on himself, with the dirt and gravel it had picked up now under it; he was shredded slowly, crammed with thorns and made to eject them, crowded in with naked throngs and scalded, made to fight for cool water or a glimpse of sky, and when they saw that he liked fighting, they made him fight again and again for everything, for years, until even his rage was broken, and he wept and succumbed when confronted; he was murdered and betrayed by those he loved, and then made to murder and betray them, then desecrate them, cannibalize them, regurgitate them. Nothing was left out.</p>
 
-<p class="para-vi-sub">Thomas quên mất tên mình. Việc gã đã ở đó bao lâu chẳng còn mang chút ý nghĩa nào nữa. Gã bị ném từ cực hình này sang cực hình khác, bắt đầu bằng nỗi đau thể xác rồi chuyển thành tan nát cõi lòng; gã bị lột da rồi bắt phải kéo tấm da của chính mình đi phía sau, sau đó lại bị ép phải tự khâu tấm da ấy vào người, với thứ bùn đất và sỏi đá mà nó đã vơ vét nay nằm ngổn ngang bên dưới; gã bị xé tơi ra từng mảnh nhỏ, bị nhồi đầy gai nhọn rồi buộc phải khạc chúng ra, bị nhồi nhét chung với những đám đông trần truồng rồi bị luộc sôi, bị ép phải tranh giành từng ngụm nước mát hay một thoáng nhìn thấy bầu trời, và khi bọn chúng nhận ra Thomas thích đấu tranh, bọn chúng liền bắt gã phải chiến đấu hết lần này đến lần khác vì mọi thứ, suốt nhiều năm trời, cho đến khi ngay cả cơn giận dữ của gã cũng bị bẻ gãy, để rồi gã chỉ biết khóc lóc và khuất phục khi đối mặt; gã bị phản bội và sát hại bởi những kẻ gã yêu thương, rồi lại bị bắt phải sát hại và phản bội họ, rồi báng bổ họ, phanh thây họ, nôn mửa họ ra. Chẳng có gì là không bị bỏ sót.</p>
+<p class="para-vi-sub">Thomas quên mất tên mình. Việc gã đã ở đó bao lâu chẳng còn mang chút ý nghĩa nào nữa. Gã bị ném từ cực hình này sang cực hình khác, bắt đầu bằng nỗi đau thể xác rồi chuyển thành tan nát cõi lòng; gã bị lột da rồi bắt phải kéo tấm da của chính mình đi phía sau, sau đó lại bị ép phải tự khâu tấm da ấy vào người, với thứ bùn đất và sỏi đá mà nó đã vơ vét nay nằm ngổn ngang bên dưới; gã bị xé tơi ra từng mảnh nhỏ, bị nhồi đầy gai nhọn rồi buộc phải khạc chúng ra, bị nhồi nhét chung với những đám đông trần truồng rồi bị luộc sôi, bị ép phải tranh giành từng ngụm nước mát hay một thoáng nhìn thấy bầu trời, và khi bọn chúng nhận ra Thomas thích đấu tranh, bọn chúng liền bắt gã phải chiến đấu hết lần này đến lần khác vì mọi thứ, suốt nhiều năm trời, cho đến khi ngay cả cơn giận dữ của gã cũng bị bẻ gãy, để rồi gã chỉ biết khóc lóc và khuất phục khi đối mặt; gã bị phản bội và sát hại bởi những kẻ gã yêu thương, rồi lại bị bắt phải sát hại và phản bội họ, rồi báng bổ họ, phanh thây họ, nôn mửa họ ra. Chẳng cực hình nào bị bỏ sót.</p>
 
 <p class="para-en">No weakness was overlooked.</p>
 
@@ -16,7 +18,7 @@
 
 <p class="para-en">He was made to live each oath he’d spoken, no matter how ridiculous, lapping Christ’s wounds, drowned with Christ in shit, boiled in Mary’s sour milk, sodomized by the cocks of the Apostles, until he had been stripped of his capacity for laughter, or even the capacity to disbelieve the outrageous. They took his humor from him not because they themselves were humorless—they most certainly were not—but because it so offended them that man had been given this, too.</p>
 
-<p class="para-vi-sub">Gã buộc phải sống lại từng lời thề mà mình từng thốt ra, dù nó có ngớ ngẩn đến đâu, liếm láp những vết thương của Chúa Kitô, chết đuối cùng Chúa Kitô trong đống phân, bị luộc chín trong dòng sữa chua của Đức Mẹ, bị đâm thọc hậu môn bởi dương vật của các Tông đồ, cho đến khi gã bị tước sạch khả năng cười cợt, hay thậm chí cả khả năng hoài nghi trước những điều quái đản nhất. Bọn chúng tước đi sự hài hước của Thomas không phải vì bản thân bọn chúng thiếu vắng sự hài hước, chắc chắn là không, mà bởi vì bọn chúng vô cùng căm phẫn khi con người lại được ban cho cả đặc ân đó.</p>
+<p class="para-vi-sub">Gã buộc phải sống lại từng câu chửi thề mà mình từng buông ra, dù nó có ngớ ngẩn đến đâu, liếm láp những vết thương của Chúa Kitô, chết đuối cùng Chúa Kitô trong đống phân, bị luộc chín trong dòng sữa chua của Đức Mẹ, bị đâm thọc hậu môn bởi dương vật của các Tông đồ, cho đến khi gã bị tước sạch khả năng cười cợt, hay thậm chí cả khả năng hoài nghi trước những điều quái đản nhất. Bọn chúng tước đi sự hài hước của Thomas không phải vì bản thân bọn chúng thiếu vắng sự hài hước, chắc chắn là không, mà bởi vì bọn chúng vô cùng căm phẫn khi con người lại được ban cho cả đặc ân đó.</p>
 
 <p class="para-en">Hell was mutable and hard, banal and shocking, painful and numbing, burning and frozen, but mostly it was real.</p>
 
@@ -200,7 +202,7 @@
 
 <p class="para-en">This was the best illusion of her they had sent, but it was not the first. How many times had they sent her to beckon and then abandon him, how many times had his limbs refused his commands to stop as he choked the life from her or violated her or butchered her like a lamb?</p>
 
-<p class="para-vi-sub">Đây là ảo ảnh hoàn hảo nhất mà bọn chúng từng tạo ra, nhưng không phải lần đầu tiên. Đã bao nhiêu lần chúng sai Delphine đến vẫy gọi rồi lại bỏ rơi anh, đã bao nhiêu lần đôi tay anh khước từ mọi mệnh lệnh phải dừng lại trong lúc anh bóp nghẹt sự sống khỏi cô bé, cưỡng bức cô bé hay xẻ thịt cô bé như một con cừu non?</p>
+<p class="para-vi-sub">Đây là ảo ảnh hoàn hảo nhất mà bọn chúng từng tạo ra, nhưng không phải lần đầu tiên. Đã bao nhiêu lần chúng sai Delphine đến vẫy gọi rồi lại bỏ rơi gã, đã bao nhiêu lần đôi tay gã khước từ mọi mệnh lệnh phải dừng lại trong lúc gã bóp nghẹt sự sống khỏi cô bé, cưỡng bức cô bé hay xẻ thịt cô bé như một con cừu non?</p>
 
 <p class="para-en">He opened his eyes, and still she remained.</p>
 
@@ -268,7 +270,7 @@
 
 <p class="para-en">Lucifer is fallen.</p>
 
-<p class="para-vi-sub">Lucifer đã sa ngã.</p>
+<p class="para-vi-sub">Lucifer đã bại trận.</p>
 
 <p class="para-en">Mammon is Lord here now.</p>
 
@@ -288,11 +290,11 @@
 
 <p class="para-en">Barely perceptibly, but he nodded.</p>
 
-<p class="para-vi-sub">Khẽ khàng đến mức khó nhận ra, nhưng anh đã gật đầu.</p>
+<p class="para-vi-sub">Khẽ khàng đến mức khó nhận ra, nhưng gã đã gật đầu.</p>
 
 <p class="para-en">She blew into his hands to warm them back to life. She kissed his feet. She kissed his forehead.</p>
 
-<p class="para-vi-sub">Delphine hà hơi vào đôi bàn tay Thomas để sưởi ấm sự sống trở lại. Cô bé hôn lên đôi bàn chân anh. Cô bé hôn lên trán anh.</p>
+<p class="para-vi-sub">Delphine hà hơi vào đôi bàn tay Thomas để sưởi ấm sự sống trở lại. Cô bé hôn lên đôi bàn chân gã. Cô bé hôn lên trán gã.</p>
 
 <p class="para-en">She smelled of cedar and of the sea.</p>
 
@@ -340,7 +342,7 @@
 
 <p class="para-en">Night lay behind her head, but true night, with stars in their proper places, and no comets to trouble them. He was in the cart. She looked down at him.</p>
 
-<p class="para-vi-sub">Bóng tối ngự trị phía sau đầu Delphine, nhưng đó là màn đêm đích thực, với những vì sao nằm đúng vị trí của chúng, chẳng có sao chổi nào đến quấy rầy. Thomas đang nằm trên xe bò. Delphine cúi xuống nhìn anh.</p>
+<p class="para-vi-sub">Bóng tối ngự trị phía sau đầu Delphine, nhưng đó là màn đêm đích thực, với những vì sao nằm đúng vị trí của chúng, chẳng có sao chổi nào đến quấy rầy. Thomas đang nằm trên xe bò. Delphine cúi xuống nhìn gã.</p>
 
 <p class="para-en">I want you to answer a question, Thomas.</p>
 
@@ -348,7 +350,7 @@
 
 <p class="para-en">Yes.</p>
 
-<p class="para-vi-sub">Được.</p>
+<p class="para-vi-sub">Thưa vâng.</p>
 
 <p class="para-en">Do you want to remember?</p>
 
@@ -356,7 +358,7 @@
 
 <p class="para-en">His eyes welled with tears and he shook his head, his mouth contorting to sob.</p>
 
-<p class="para-vi-sub">Đôi mắt Thomas ngấn lệ và anh lắc đầu, khuôn mặt méo mó vì sắp nức nở.</p>
+<p class="para-vi-sub">Đôi mắt Thomas ngấn lệ và gã lắc đầu, khuôn mặt méo mó vì sắp nức nở.</p>
 
 <p class="para-en">Not Hell. I mean me. Us.</p>
 
@@ -364,7 +366,7 @@
 
 <p class="para-en">You?</p>
 
-<p class="para-vi-sub">Con bé ư?</p>
+<p class="para-vi-sub">Ngài ư?</p>
 
 <p class="para-en">Her. Delphine.</p>
 
@@ -372,7 +374,7 @@
 
 <p class="para-en">I don’t know. What are you?</p>
 
-<p class="para-vi-sub">Tôi không biết. Ngài là gì?</p>
+<p class="para-vi-sub">Con không biết. Ngài là gì?</p>
 
 <p class="para-en">I was two things together. Then one. Now two again, apart.</p>
 
@@ -380,11 +382,11 @@
 
 <p class="para-en">I don’t understand.</p>
 
-<p class="para-vi-sub">Tôi không hiểu.</p>
+<p class="para-vi-sub">Con không hiểu.</p>
 
 <p class="para-en">You don’t have to. You just have to say yes or no. But it will be harder for you if you remember. Love is always harder. Love means weathering blows for another’s sake and not counting them. Love is loss of self, loss of other, and faith in the death of loss.</p>
 
-<p class="para-vi-sub">Ngươi không cần phải hiểu. Ngươi chỉ cần nói có hoặc không. Nhưng sẽ khó khăn hơn cho ngươi nếu ngươi nhớ lại. Tình yêu luôn luôn khó khăn hơn thế. Tình yêu đồng nghĩa với việc gánh chịu những đòn roi vì người khác mà chẳng màng đếm xỉa. Tình yêu là sự đánh mất bản ngã, đánh mất đối phương, và là niềm tin đối diện với mất mát.</p>
+<p class="para-vi-sub">Ngươi không cần phải hiểu. Ngươi chỉ cần nói có hoặc không. Nhưng sẽ khó khăn hơn cho ngươi nếu ngươi nhớ lại. Tình yêu luôn luôn khó khăn hơn thế. Tình yêu đồng nghĩa với việc gánh chịu những đòn roi vì người khác mà chẳng màng đếm xỉa. Tình yêu là sự đánh mất bản ngã, đánh mất đối phương, và là đức tin vào cái chết của mọi mất mát.</p>
 
 <p class="para-en">Those gray eyes.</p>
 
@@ -400,7 +402,7 @@
 
 <p class="para-en">I say yes.</p>
 
-<p class="para-vi-sub">Tôi đồng ý.</p>
+<p class="para-vi-sub">Con xin vâng.</p>
 
 <p class="para-en">She got in the front of the cart and took up the reins.</p>
 

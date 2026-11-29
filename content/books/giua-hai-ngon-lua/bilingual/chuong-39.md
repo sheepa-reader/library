@@ -1,5 +1,7 @@
 *Phần IV*
 
+
+
 # CHƯƠNG BA MƯƠI LĂM
 
 <p class="para-en">The boy who served the pope’s physician woke from his little bed at the other end of the room and brought a candle over to his master, who whimpered and thrashed in the grips of another nightmare. How many nights in a row had he seen him disturbed by one of these? He knew the physician, Maître de Chauliac, to be a good man, and wondered what devils could trouble one so kind.</p>
@@ -144,7 +146,7 @@
 
 <p class="para-en">The dungeons, which had sat in such a state of disuse for the first years of the aptly named Clement’s reign that old carts and tools were stored here, had recently come to life again. Sournois, formerly a blacksmith, had been singled out specifically by this changed and un-clement Clement to head up the new “nether wing” of the palace, which was where the enemies of God’s peace would be stored and, when necessary, put to the question. The man hanging from his arms with his ruined legs dangling looked to have been asked a question of some gravity indeed—a question whose answer he could not or would not share.</p>
 
-<p class="para-vi-sub">Khu ngục tối từng bị bỏ hoang đến mức trở thành nơi cất trữ xe đẩy và dụng cụ cũ trong những năm đầu của triều đại vị Giáo hoàng mang cái tên Clement mỉa mai ấy, nay đã hồi sinh trở lại. Sournois, trước kia là một thợ rèn, đã được chính vị Clement đầy biến chất và bất nhân này chọn riêng để đứng đầu cái gọi là cánh ngục tối mới của cung điện, nơi giam giữ những kẻ thù chống lại sự bình yên của Chúa và, khi cần thiết, sẽ được đem ra tra khảo. Gã đàn ông đang bị treo thòng lọng bằng đôi tay với đôi chân tơi tả trông như vừa được hỏi một câu hỏi vô cùng nghiêm trọng, một câu hỏi mà d’Évreux không thể hoặc không chịu tiết lộ câu trả lời.</p>
+<p class="para-vi-sub">Khu ngục tối từng bị bỏ hoang đến mức trở thành nơi cất trữ xe đẩy và dụng cụ cũ trong những năm đầu của triều đại vị Giáo hoàng mang cái tên Clement rất hợp với ngài, nay đã hồi sinh trở lại. Sournois, trước kia là một thợ rèn, đã được chính vị Clement đầy biến chất và bất nhân này chọn riêng để đứng đầu cái gọi là cánh ngục tối mới của cung điện, nơi giam giữ những kẻ thù chống lại sự bình yên của Chúa và, khi cần thiết, sẽ được đem ra tra khảo. Gã đàn ông đang bị treo thòng lọng bằng đôi tay với đôi chân tơi tả trông như vừa được hỏi một câu hỏi vô cùng nghiêm trọng, một câu hỏi mà d’Évreux không thể hoặc không chịu tiết lộ câu trả lời.</p>
 
 <p class="para-en">The doctor noted, with some revulsion, that the man had neither nipples nor fingernails, and that his shoulders were out of joint.</p>
 
@@ -236,7 +238,7 @@
 
 <p class="para-en">He did not know who the man was that wheeled him out of the oubliettes and through a door meant for horses and carts, but he sensed that he would have died had he remained. Not of his injuries. Something had been coming for him, and he had just escaped. Had he remained, he would not only have died, he would have died spectacularly.</p>
 
-<p class="para-vi-sub">Thomas không biết kẻ đã đẩy xe đưa anh ra khỏi hầm ngục tối và đi qua một cánh cửa dành cho ngựa với xe là ai, nhưng anh linh cảm rằng mình đã chết nếu cứ ở lại đó. Không phải vì những vết thương. Có cái gì đó đang tìm đến anh, và anh vừa mới trốn thoát được. Nếu ở lại, anh không chỉ chết, mà sẽ chết ngoạn mục.</p>
+<p class="para-vi-sub">Thomas không biết kẻ đã đẩy xe đưa anh ra khỏi hầm ngục tối và đi qua một cánh cửa dành cho ngựa với xe là ai, nhưng anh linh cảm rằng mình đã chết nếu cứ ở lại đó. Không phải vì những vết thương. Có cái gì đó đang tìm đến anh, và anh vừa mới trốn thoát được. Nếu ở lại, anh không chỉ chết, mà sẽ chết thảm khốc.</p>
 
 <p class="para-en">Horribly.</p>
 
@@ -360,7 +362,7 @@
 
 <p class="para-en">A man in rusty armor, carrying a sword by the blade, cruciform.</p>
 
-<p class="para-vi-sub">Một người đàn ông mặc bộ giáp rỉ sét, tay cầm chuôi một thanh gươm dài có hình thánh giá.</p>
+<p class="para-vi-sub">Một người đàn ông mặc bộ giáp rỉ sét, tay nắm lấy lưỡi một thanh gươm dài giơ ngược thành hình thánh giá.</p>
 
 <p class="para-en">A heavily muscled man with a graying beard and a scarred face.</p>
 
@@ -376,11 +378,11 @@
 
 <p class="para-en">Thomas de Givras stepped dripping from the river, eyes closed, a sleepwalker.</p>
 
-<p class="para-vi-sub">Thân xác thật của Thomas bước lên từ dòng sông trong trạng thái nhỏ giọt nước, đôi mắt nhắm nghiền như kẻ mộng du.</p>
+<p class="para-vi-sub">Thomas de Givras ướt sũng bước lên từ dòng sông trong trạng thái nhỏ giọt nước, đôi mắt nhắm nghiền như kẻ mộng du.</p>
 
 <p class="para-en">Delphine got out of the dripping revenant’s way, and he came to the cart. Thomas was afraid. Was he already dead?</p>
 
-<p class="para-vi-sub">Delphine tránh đường cho bóng hình đang rỉ nước ấy, và nó tiến đến chiếc xe kéo. Thomas đang sợ hãi. Phải chăng anh đã chết rồi sao?</p>
+<p class="para-vi-sub">Delphine tránh đường cho bóng hình đang rỉ nước ấy, và nó tiến đến chiếc xe kéo. Thomas đang sợ hãi. Phải chăng gã đã chết rồi sao?</p>
 
 <p class="para-en">He watched himself bend over, getting closer.</p>
 
@@ -396,15 +398,15 @@
 
 <p class="para-en">He was being kissed now by his own mouth, not as lovers kiss, with tongues, but as true lovers kiss, sharing breath.</p>
 
-<p class="para-vi-sub">Lúc này, anh đang được chính cái miệng của mình hôn, không phải kiểu hôn của những kẻ yêu nhau bằng lưỡi, mà là nụ hôn của những người tình thực sự khi họ trao nhau hơi thở.</p>
+<p class="para-vi-sub">Lúc này, gã đang được chính cái miệng của mình hôn, không phải kiểu hôn của những kẻ yêu nhau bằng lưỡi, mà là nụ hôn của những người tình thực sự khi họ trao nhau hơi thở.</p>
 
 <p class="para-en">He breathed out of the comte’s lungs and into his own.</p>
 
-<p class="para-vi-sub">Anh thở ra từ buồng phổi của vị bá tước và hít vào buồng phổi của chính mình.</p>
+<p class="para-vi-sub">Gã thở ra từ buồng phổi của vị bá tước và hít vào buồng phổi của chính mình.</p>
 
 <p class="para-en">The ship of his soul lurched away from his false body.</p>
 
-<p class="para-vi-sub">Con tàu linh hồn của anh tròng trành rời khỏi cái thân xác giả tạo kia.</p>
+<p class="para-vi-sub">Con tàu linh hồn của gã tròng trành rời khỏi cái thân xác giả tạo kia.</p>
 
 <p class="para-en">And into his true one.</p>
 
@@ -412,15 +414,15 @@
 
 <p class="para-en">He opened his eyes.</p>
 
-<p class="para-vi-sub">Anh mở mắt ra.</p>
+<p class="para-vi-sub">Gã mở mắt ra.</p>
 
 <p class="para-en">The body of the comte twitched now, once, then twice, only now it was under him. His mouth, his actual mouth, was on the dead man, and he pulled up. He breathed in, his strong lungs filling with air, his hands clutching, ready to grab weapons or levers or to brace against the pillars of the temple. He was strong again. He ran his hand through his full beard, and tugged on his longish hair.</p>
 
-<p class="para-vi-sub">Thi thể của vị bá tước giờ đây giật nảy lên một cái, rồi hai cái, chỉ có điều lúc này nó đang nằm ở bên dưới anh. Cái miệng của anh, cái miệng thực sự của anh, đang áp lên cái xác chết, và anh ngẩng phắt dậy. Anh hít một hơi thật sâu, bầu không khí tràn ngập vào buồng phổi lực lưỡng, hai bàn tay bấu chặt lại, sẵn sàng vớ lấy vũ khí hay cần gạt hoặc bám víu vào những trụ cột của ngôi đền. Anh đã mạnh mẽ trở lại. Anh luồn tay cào qua bộ râu rậm rạp và giật nhẹ mái tóc dài của mình.</p>
+<p class="para-vi-sub">Thi thể của vị bá tước giờ đây giật nảy lên một cái, rồi hai cái, chỉ có điều lúc này nó đang nằm ở bên dưới gã. Cái miệng của gã, cái miệng thực sự của gã, đang áp lên cái xác chết, và gã ngẩng phắt dậy. Gã hít một hơi thật sâu, bầu không khí tràn ngập vào buồng phổi lực lưỡng, hai bàn tay bấu chặt lại, sẵn sàng vớ lấy vũ khí hay cần gạt hoặc bám víu vào những trụ cột của ngôi đền. Gã đã mạnh mẽ trở lại. Gã luồn tay cào qua bộ râu rậm rạp và giật nhẹ mái tóc dài của mình.</p>
 
 <p class="para-en">He laughed, and Delphine laughed, too, shushing him as he put the doctor’s robes on over his cold, wet armor.</p>
 
-<p class="para-vi-sub">Anh bật cười, và Delphine cũng cười theo, ra hiệu bảo anh giữ im lặng khi anh khoác chiếc áo choàng của thầy thuốc ra ngoài bộ giáp lạnh lẽo còn đang ướt sũng.</p>
+<p class="para-vi-sub">Gã bật cười, và Delphine cũng cười theo, ra hiệu bảo gã giữ im lặng khi gã khoác chiếc áo choàng của thầy thuốc ra ngoài bộ giáp lạnh lẽo còn đang ướt sũng.</p>
 
 <p class="para-en">She now bent and kissed the cheek of the dead man in the cart.</p>
 

@@ -1,10 +1,12 @@
 *Phần V*
 
+
+
 # CHƯƠNG BỐN MƯƠI BA
 
 <p class="para-en">Thomas became aware of his body again, became aware of pain. Breathing was difficult because of the weight jostling on top of him as the cart rolled, some fabric half-covering his nose and mouth. Wet. Everything was wet. The stink of day-old blood and the ejecta of death were everywhere. A dog barked. Two dogs. The cart stopped.</p>
 
-<p class="para-vi-sub">Thomas lại nhận thức được cơ thể mình, nhận thức được nỗi đau. Việc thở rất khó khăn vì sức nặng xô đẩy đè lên người khi chiếc xe bò lăn bánh, một mảnh vải che nửa mũi và miệng anh. Ướt đẫm. Mọi thứ đều ướt đẫm. Mùi hôi thối của máu từ hôm qua và chất thải của cái chết hiện hữu khắp nơi. Một con chó sủa lên. Hai con. Xe bò dừng lại.</p>
+<p class="para-vi-sub">Thomas lại nhận thức được cơ thể mình, nhận thức được nỗi đau. Việc thở rất khó khăn vì sức nặng xô đẩy đè lên người khi chiếc xe bò lăn bánh, một mảnh vải che nửa mũi và miệng gã. Ướt đẫm. Mọi thứ đều ướt đẫm. Mùi hôi thối của máu từ hôm qua và chất thải của cái chết hiện hữu khắp nơi. Một con chó sủa lên. Hai con. Xe bò dừng lại.</p>
 
 <p class="para-en">“Ready?” a man said.</p>
 
@@ -28,15 +30,15 @@
 
 <p class="para-en">Vertigo as the cart was tipped and Thomas tumbled with the others. A dead thumb in his eye. Bewildering daylight. Pain again as he landed on his shoulder and neck on a pile of wet bodies, one of which farted.</p>
 
-<p class="para-vi-sub">Cảm giác chóng mặt ập đến khi chiếc xe bị lật úp và Thomas lăn nhào cùng những người khác. Một ngón tay cái của xác chết chọc vào mắt anh. Ánh ban ngày làm lóa mắt. Lại đau đớn khi anh rơi xuống đống thi thể ẩm ướt bằng vai và cổ, một trong số những thi thể đó xì hơi.</p>
+<p class="para-vi-sub">Cảm giác chóng mặt ập đến khi chiếc xe bị lật úp và Thomas lăn nhào cùng những người khác. Một ngón tay cái của xác chết chọc vào mắt gã. Ánh ban ngày làm lóa mắt. Lại đau đớn khi gã rơi xuống đống thi thể ẩm ướt bằng vai và cổ, một trong số những thi thể đó xì hơi.</p>
 
 <p class="para-en">He grunted loudly.</p>
 
-<p class="para-vi-sub">Anh gầm lên một tiếng lớn.</p>
+<p class="para-vi-sub">Gã gầm lên một tiếng lớn.</p>
 
 <p class="para-en">Provençal again, but beyond him this time.</p>
 
-<p class="para-vi-sub">Lại tiếng Provençal, nhưng lần này thì vượt quá khả năng hiểu của anh.</p>
+<p class="para-vi-sub">Lại tiếng Provençal, nhưng lần này thì vượt quá khả năng hiểu của gã.</p>
 
 <p class="para-en">I thought the big one’s arm was off.</p>
 
@@ -56,15 +58,15 @@
 
 <p class="para-en">Now arms hooked under his and lifted him out of the pit of bodies.</p>
 
-<p class="para-vi-sub">Bây giờ những cánh tay luồn dưới nách Thomas và kéo anh ra khỏi hố thi thể.</p>
+<p class="para-vi-sub">Bây giờ những cánh tay luồn dưới nách Thomas và kéo gã ra khỏi hố thi thể.</p>
 
 <p class="para-en">He was afraid to move his tongue—some dream of an arrow in it—but he did move it at last.</p>
 
-<p class="para-vi-sub">Anh sợ phải cử động lưỡi của mình, vương vấn giấc mơ về một mũi tên cắm vào đó, nhưng cuối cùng anh cũng cử động nó.</p>
+<p class="para-vi-sub">Gã sợ phải cử động lưỡi của mình, vương vấn giấc mơ về một mũi tên cắm vào đó, nhưng cuối cùng gã cũng cử động nó.</p>
 
 <p class="para-en">“Thank you,” he said.</p>
 
-<p class="para-vi-sub">“Cảm ơn,” anh nói.</p>
+<p class="para-vi-sub">“Cảm ơn,” gã nói.</p>
 
 <p class="para-en">“French?”</p>
 
@@ -76,7 +78,7 @@
 
 <p class="para-en">He recognized the boy.</p>
 
-<p class="para-vi-sub">Anh nhận ra đứa thiếu niên này.</p>
+<p class="para-vi-sub">Gã nhận ra đứa thiếu niên này.</p>
 
 <p class="para-en">From Elysium.</p>
 
@@ -84,7 +86,7 @@
 
 <p class="para-en">“Isnard?” he said.</p>
 
-<p class="para-vi-sub">“Isnard đấy à?” anh hỏi.</p>
+<p class="para-vi-sub">“Isnard đấy à?” gã hỏi.</p>
 
 <p class="para-en">“Yes, sir. How do you know me?”</p>
 
@@ -128,7 +130,7 @@
 
 <p class="para-en">“We found you in the ruins of the palace. Along with these. Earthquake.”</p>
 
-<p class="para-vi-sub">“Chúng cháu tìm thấy ngài trong đống đổ nát của cung điện. Cùng với những thứ này. Động đất.”</p>
+<p class="para-vi-sub">“Chúng con tìm thấy ngài trong đống đổ nát của cung điện. Cùng với những thứ này. Động đất.”</p>
 
 <p class="para-en">Earthquake?</p>
 
@@ -184,11 +186,11 @@
 
 <p class="para-en">Villeneuve had fallen into the river; it seemed in places to have melted into the river, the stone having turned liquid and then back to stone. And the Rhône had diverted through Avignon. The city walls on the west side had crumbled, as had half the palace. Thomas looked for the girl, asked about her; nobody knew a thing. He returned to the Franciscan abbey, and the Alsatian told him the girl had not come back, but that his horse was waiting for him.</p>
 
-<p class="para-vi-sub">Villeneuve đã sụp xuống dòng sông; có những nơi dường như nó đã tan chảy vào lòng sông, những hòn đá hóa lỏng rồi sau đó lại đông cứng trở lại thành đá. Và sông Rhône đã đổi dòng chảy xuyên qua Avignon. Những bức tường thành ở phía tây đã đổ nát, giống như một nửa cung điện vậy. Thomas tìm kiếm cô bé, hỏi thăm về cô bé; không một ai biết điều gì cả. Anh quay trở lại tu viện dòng Phanxicô, và người đàn ông gốc Alsace nói với anh rằng cô bé đã không quay lại, nhưng con ngựa của anh thì vẫn đang đợi sẵn.</p>
+<p class="para-vi-sub">Villeneuve đã sụp xuống dòng sông; có những nơi dường như nó đã tan chảy vào lòng sông, những hòn đá hóa lỏng rồi sau đó lại đông cứng trở lại thành đá. Và sông Rhône đã đổi dòng chảy xuyên qua Avignon. Những bức tường thành ở phía tây đã đổ nát, giống như một nửa cung điện vậy. Thomas tìm kiếm cô bé, hỏi thăm về cô bé; không một ai biết điều gì cả. Gã quay trở lại tu viện dòng Phanxicô, và người đàn ông gốc Alsace nói với gã rằng cô bé đã không quay lại, nhưng con ngựa của gã thì vẫn đang đợi sẵn.</p>
 
 <p class="para-en">He took Jibreel into town. It was not easy to persuade a warhorse to pull a cart, but Thomas had a way with horses; he always had. He hitched Jibreel up with a team whose job it was to move the heaviest beams so that he and others might look for the living among the dead. He worked near the palace, hoping to see her walking, hoping not to see her under the litter of tiles and the nonsense of limestone bricks and tapestries. He became increasingly certain he would not.</p>
 
-<p class="para-vi-sub">Thomas đưa Jibreel vào thị trấn. Không dễ dàng gì để thuyết phục một con chiến mã kéo xe, nhưng anh biết cách thu phục loài ngựa; anh vẫn luôn có cách như vậy. Anh cho Jibreel kết hợp với một đội có nhiệm vụ di chuyển những khúc gỗ nặng nhất để Thomas và những người khác có thể tìm kiếm những người sống sót giữa đống người chết. Anh làm việc gần khu vực cung điện, hy vọng được nhìn thấy dáng đi của cô bé, hy vọng không phải nhìn thấy cô bé nằm dưới đống ngói vỡ cùng những mảnh gạch đá vôi và thảm treo tường vô nghĩa. Anh ngày càng trở nên chắc chắn rằng mình sẽ không tìm thấy.</p>
+<p class="para-vi-sub">Thomas đưa Jibreel vào thị trấn. Không dễ dàng gì để thuyết phục một con chiến mã kéo xe, nhưng gã biết cách thu phục loài ngựa; gã vẫn luôn có cách như vậy. Gã cho Jibreel kết hợp với một đội có nhiệm vụ di chuyển những khúc gỗ nặng nhất để Thomas và những người khác có thể tìm kiếm những người sống sót giữa đống người chết. Gã làm việc gần khu vực cung điện, hy vọng được nhìn thấy dáng đi của cô bé, hy vọng không phải nhìn thấy cô bé nằm dưới đống ngói vỡ cùng những mảnh gạch đá vôi và thảm treo tường vô nghĩa. Gã ngày càng trở nên chắc chắn rằng mình sẽ không tìm thấy.</p>
 
 <p class="para-en">Among the dead were three cardinals, one of them Hanicotte, the priest’s brother, newly minted the night before.</p>
 
@@ -208,7 +210,7 @@
 
 <p class="para-en">Cardinal Hanicotte had been crushed near the entrance to the chapel, where many had tried to hide, his robes and fine gloves matted with blood. One of many, alike in death, wedded together under the stone angels and devils that had arched over the door.</p>
 
-<p class="para-vi-sub">Hồng y Hanicotte đã bị đè bẹp gần lối vào nhà nguyện, nơi rất nhiều người đã cố trốn tránh, bộ lễ phục và đôi găng tay tinh xảo của anh bết dính máu. Anh chỉ là một trong số rất nhiều người, giống hệt nhau trong cái chết, gắn kết với nhau dưới những bức tượng thiên thần và ác quỷ bằng đá uốn cong phía trên cánh cửa.</p>
+<p class="para-vi-sub">Hồng y Hanicotte đã bị đè bẹp gần lối vào nhà nguyện, nơi rất nhiều người đã cố trốn tránh, bộ lễ phục và đôi găng tay tinh xảo của gã bết dính máu. Gã chỉ là một trong số rất nhiều người, giống hệt nhau trong cái chết, gắn kết với nhau dưới những bức tượng thiên thần và ác quỷ bằng đá uốn cong phía trên cánh cửa.</p>
 
 <p class="para-en">But Hanicotte was at the center.</p>
 
@@ -216,11 +218,11 @@
 
 <p class="para-en">A stone devil had him by the hair.</p>
 
-<p class="para-vi-sub">Một con quỷ bằng đá túm lấy tóc anh.</p>
+<p class="para-vi-sub">Một con quỷ bằng đá túm lấy tóc gã.</p>
 
 <p class="para-en">A stone saint had him by the hand.</p>
 
-<p class="para-vi-sub">Một vị thánh bằng đá nắm lấy tay anh.</p>
+<p class="para-vi-sub">Một vị thánh bằng đá nắm lấy tay gã.</p>
 
 <p class="para-en">Thomas slept in a field with other workers.</p>
 
@@ -228,27 +230,27 @@
 
 <p class="para-en">He ate food from the pignotte.</p>
 
-<p class="para-vi-sub">Anh ăn thức ăn từ nhà tế bần pignotte.</p>
+<p class="para-vi-sub">Gã ăn thức ăn từ nhà tế bần pignotte.</p>
 
 <p class="para-en">He threw his coat of mail in the river and worked in the simple hose and long shirt of a laborer.</p>
 
-<p class="para-vi-sub">Anh vứt chiếc áo giáp xích của mình xuống sông và làm việc trong bộ quần áo tất liền chân cùng chiếc áo sơ mi dài giản dị của một phu phen.</p>
+<p class="para-vi-sub">Gã vứt chiếc áo giáp xích của mình xuống sông và làm việc trong bộ quần áo tất liền chân cùng chiếc áo sơ mi dài giản dị của một phu phen.</p>
 
 <p class="para-en">He looked everywhere for the girl, asked everyone twice, but nobody had seen her since that night, the events of which had dulled in all men’s memories but his; he asked soldiers he had seen standing near His Holiness in the Courtyard of Honor, just as he confronted his false double. She had been with them then, they remembered her, but no one could say what became of her.</p>
 
-<p class="para-vi-sub">Anh tìm kiếm cô bé ở khắp mọi nơi, hỏi mọi người tới hai lần, nhưng không ai nhìn thấy cô bé kể từ đêm đó, những sự kiện của đêm ấy đã phai mờ trong ký ức của tất cả mọi người ngoại trừ anh; anh hỏi những người lính mà anh từng thấy đứng gần Đức Thánh Cha ở Sân Danh Dự, cũng giống như khi anh đối đầu với kẻ mạo danh giống hệt mình. Khi đó cô bé đã ở cùng với họ, họ nhớ điều đó, nhưng chẳng ai có thể nói rõ chuyện gì đã xảy ra với cô bé.</p>
+<p class="para-vi-sub">Gã tìm kiếm cô bé ở khắp mọi nơi, hỏi mọi người tới hai lần, nhưng không ai nhìn thấy cô bé kể từ đêm đó, những sự kiện của đêm ấy đã phai mờ trong ký ức của tất cả mọi người ngoại trừ gã; gã hỏi những người lính mà gã từng thấy đứng gần Đức Thánh Cha ở Sân Danh Dự, cũng giống như khi gã đối đầu với kẻ mạo danh giống hệt mình. Khi đó cô bé đã ở cùng với họ, họ nhớ điều đó, nhưng chẳng ai có thể nói rõ chuyện gì đã xảy ra với cô bé.</p>
 
 <p class="para-en">He thought about seeking an audience with the pope himself, but his station was so low and the pontiff had so many cares now.</p>
 
-<p class="para-vi-sub">Anh từng nghĩ đến việc xin yết kiến chính Đức Giáo Hoàng, nhưng địa vị của anh quá thấp kém trong khi Đức Giáo Hoàng giờ đây có quá nhiều bận tâm.</p>
+<p class="para-vi-sub">Gã từng nghĩ đến việc xin yết kiến chính Đức Giáo Hoàng, nhưng địa vị của gã quá thấp kém trong khi Đức Giáo Hoàng giờ đây có quá nhiều bận tâm.</p>
 
 <p class="para-en">He saw the Holy Father several times, blessing the dead, his breath steaming in the cold October air. This Clement was not the same man who had lorded over the feast in the Grand Tinel and called forth the dead stags. This pope radiated benevolence, and his smile now began in his heart, not on his face. He gave an address in front of St. Peter’s asking all men to pray for God’s mercy, and for a swift rebuilding. He said he had been in the grips of a long fever and begged their forgiveness for his folly. There would be no crusade in this time of pestilence, when seigneurs were needed in their demesnes. There would be no pogrom against the Jews, and any who harmed a child of Israel would be cut off from the salve of the church. The pope had already commanded de Chauliac, his faithful doctor, to marshal other doctors, Christians and Jews together, who were putting right a forest of broken bones and stitching the howls of countless lacerations into grim consonants.</p>
 
-<p class="para-vi-sub">Thomas thấy Đức Giáo Hoàng vài lần, đang ban phước lành cho những người đã khuất, hơi thở của ngài phả ra làn khói trắng trong không khí tháng Mười lạnh giá. Vị Clement này không còn là kẻ từng chủ trì bữa tiệc lớn ở Đại sảnh Grand Tinel và triệu hồi những con hươu đực đã chết. Vị giáo hoàng này tỏa ra lòng nhân ái, và nụ cười của ngài lúc này xuất phát từ tận đáy lòng chứ không chỉ trên khuôn mặt. Ngài đọc một bài diễn văn trước Vương cung thánh đường Thánh Phêrô, kêu gọi tất cả mọi người cầu xin lòng thương xót của Chúa và cầu cho việc tái thiết được diễn ra nhanh chóng. Ngài nói rằng bản thân từng chìm trong những cơn sốt kéo dài và cầu xin họ tha thứ cho sự dại dột của mình. Sẽ không có cuộc thập tự chinh nào trong thời kỳ dịch hạch này, khi mà các lãnh chúa rất cần thiết tại các điền trang của họ. Sẽ không có cuộc tàn sát nào chống lại người Do Thái, và bất kỳ ai làm tổn thương một đứa trẻ thuộc dòng dõi Israel sẽ bị cắt đứt khỏi nguồn ơn cứu độ của giáo hội. Đức Giáo Hoàng đã ra lệnh cho de Chauliac, vị y sĩ trung thành của ngài, triệu tập các y sĩ khác, cả Kitô hữu lẫn người Do Thái lại với nhau, những người đang nắn lại hàng loạt xương gãy và khâu lại những tiếng gào thét của vô số vết rách thành những đường khâu cứng đờ.</p>
+<p class="para-vi-sub">Thomas thấy Đức Giáo Hoàng vài lần, đang ban phước lành cho những người đã khuất, hơi thở của ngài phả ra làn khói trắng trong không khí tháng Mười lạnh giá. Vị Clement này không còn là kẻ từng chủ trì bữa tiệc lớn ở Đại sảnh Grand Tinel và triệu hồi những con hươu đực đã chết. Vị giáo hoàng này tỏa ra lòng nhân ái, và nụ cười của ngài lúc này xuất phát từ tận đáy lòng chứ không chỉ trên khuôn mặt. Ngài đọc một bài diễn văn trước nhà thờ Thánh Phêrô, kêu gọi tất cả mọi người cầu xin lòng thương xót của Chúa và cầu cho việc tái thiết được diễn ra nhanh chóng. Ngài nói rằng bản thân từng chìm trong những cơn sốt kéo dài và cầu xin họ tha thứ cho sự dại dột của mình. Sẽ không có cuộc thập tự chinh nào trong thời kỳ dịch hạch này, khi mà các lãnh chúa rất cần thiết tại các điền trang của họ. Sẽ không có cuộc tàn sát nào chống lại người Do Thái, và bất kỳ ai làm tổn thương một đứa trẻ thuộc dòng dõi Israel sẽ bị cắt đứt khỏi nguồn ơn cứu độ của giáo hội. Đức Giáo Hoàng đã ra lệnh cho de Chauliac, vị y sĩ trung thành của ngài, triệu tập các y sĩ khác, cả Kitô hữu lẫn người Do Thái lại với nhau, những người đang nắn lại hàng loạt xương gãy và khâu lại những tiếng gào thét của vô số vết rách thành những đường khâu cứng đờ.</p>
 
 <p class="para-en">On Thomas’s last day in Avignon, he found his sword.</p>
 
-<p class="para-vi-sub">Vào ngày cuối cùng của Thomas ở Avignon, anh đã tìm thấy thanh gươm của mình.</p>
+<p class="para-vi-sub">Vào ngày cuối cùng của Thomas ở Avignon, gã đã tìm thấy thanh gươm của mình.</p>
 
 <p class="para-en">It had fallen in a gutter and broken.</p>
 
@@ -256,11 +258,11 @@
 
 <p class="para-en">He looked at the blade, the notches in it, trying to remember where the deepest ones had come from. Blurry images of brigandage and war came to him, but he did not try to sharpen them. He let them fall away. Thomas pressed his lips to the ruined blade, not in fondness for the harm it had done, but for the trace of the girl’s blood that still remained on it. After a long crouch, he left it where it lay; some peddler would find it and sell it for scrap, all of it; blade, quillons, tang, pommel, the wooden handle, and the deerskin wrap.</p>
 
-<p class="para-vi-sub">Thomas nhìn lưỡi gươm với những vết mẻ trên đó, cố gắng nhớ xem những vết sâu nhất bắt nguồn từ đâu. Những hình ảnh mờ ảo về nạn cướp bóc và chiến tranh hiện về trong tâm trí, nhưng anh không cố làm cho chúng rõ hơn. Anh để chúng trôi đi. Thomas áp môi vào lưỡi gươm tàn tạ, không phải vì tiếc nuối những tổn hại mà nó từng gây ra, mà vì vết máu của cô bé vẫn còn vương lại trên đó. Sau một hồi ngồi xổm lâu, anh cứ để nó nằm lại nơi ấy; thế nào cũng có một kẻ lang thang nào đó nhặt được và đem bán nó làm phế liệu, tất cả mọi thứ: từ lưỡi gươm, ngàm bảo vệ, chuôi tang, núm chuôi, phần tay cầm bằng gỗ, cho đến lớp da nai quấn quanh.</p>
+<p class="para-vi-sub">Thomas nhìn lưỡi gươm với những vết mẻ trên đó, cố gắng nhớ xem những vết sâu nhất bắt nguồn từ đâu. Những hình ảnh mờ ảo về nạn cướp bóc và chiến tranh hiện về trong tâm trí, nhưng gã không cố làm cho chúng rõ hơn. Gã để chúng trôi đi. Thomas áp môi vào lưỡi gươm tàn tạ, không phải vì tiếc nuối những tổn hại mà nó từng gây ra, mà vì vết máu của cô bé vẫn còn vương lại trên đó. Sau một hồi ngồi xổm lâu, gã cứ để nó nằm lại nơi ấy; thế nào cũng có một kẻ lang thang nào đó nhặt được và đem bán nó làm phế liệu, tất cả mọi thứ: từ lưỡi gươm, ngàm bảo vệ, chuôi tang, núm chuôi, phần tay cầm bằng gỗ, cho đến lớp da nai quấn quanh.</p>
 
 <p class="para-en">He hoped he would prove so useful.</p>
 
-<p class="para-vi-sub">Anh hy vọng bản thân cũng sẽ trở nên hữu ích như thế.</p>
+<p class="para-vi-sub">Gã hy vọng bản thân cũng sẽ trở nên hữu ích như thế.</p>
 
 <p class="para-en">He wandered north.</p>
 
@@ -268,15 +270,15 @@
 
 <p class="para-en">November came.</p>
 
-<p class="para-vi-sub">Tháng Mười Hai đến.</p>
+<p class="para-vi-sub">Tháng Mười Một đến.</p>
 
 <p class="para-en">The plague left France for England.</p>
 
-<p class="para-vi-sub">Cơn dịch hạch rời nước Pháp để sang nước Anh.</p>
+<p class="para-vi-sub">Cơn dịch hạch rời nước Pháp để sang nước Gã.</p>
 
 <p class="para-en">Thomas sold his labor where he could; he turned down an offer to serve with a seigneur’s guard, saying he had no sword and wanted none. Instead, he sold these men his horse and went to the fields, where working men, so scarce now, could come and go as they pleased, and sell their sweat dearly.</p>
 
-<p class="para-vi-sub">Thomas bán sức lao động ở bất cứ nơi nào có thể; anh từ chối lời đề nghị phục vụ trong đội cận vệ của một lãnh chúa, nói rằng bản thân không có gươm và cũng chẳng muốn có gươm. Thay vào đó, anh bán con ngựa của mình cho những người này và ra đồng làm việc, nơi những người lao động vốn đang rất khan hiếm có thể tự do đến đi tùy ý và kiếm được những đồng thù lao xứng đáng cho giọt mồ hôi của họ.</p>
+<p class="para-vi-sub">Thomas bán sức lao động ở bất cứ nơi nào có thể; gã từ chối lời đề nghị phục vụ trong đội cận vệ của một lãnh chúa, nói rằng bản thân không có gươm và cũng chẳng muốn có gươm. Thay vào đó, gã bán con ngựa của mình cho những người này và ra đồng làm việc, nơi những người lao động vốn đang rất khan hiếm có thể tự do đến đi tùy ý và kiếm được những đồng thù lao xứng đáng cho giọt mồ hôi của họ.</p>
 
 <p class="para-en">Money was lord here now.</p>
 
@@ -284,19 +286,19 @@
 
 <p class="para-en">Most were heading south for climate’s sake, but he would go where the fewest laborers were.</p>
 
-<p class="para-vi-sub">Hầu hết mọi người đều đang hướng về phía nam để tránh rét, nhưng anh sẽ đi đến nơi nào có ít lao động nhất.</p>
+<p class="para-vi-sub">Hầu hết mọi người đều đang hướng về phía nam để tránh rét, nhưng gã sẽ đi đến nơi nào có ít lao động nhất.</p>
 
 <p class="para-en">And, eventually, he would go home.</p>
 
-<p class="para-vi-sub">Và cuối cùng, anh sẽ trở về nhà.</p>
+<p class="para-vi-sub">Và cuối cùng, gã sẽ trở về nhà.</p>
 
 <p class="para-en">He learned farming, making up in strength what he lacked in knowledge. But then he gained knowledge, too. He made friends.</p>
 
-<p class="para-vi-sub">Anh học làm nông, bù đắp sự thiếu hụt về kiến thức bằng sức mạnh thể chất. Nhưng rồi anh cũng tích lũy được cả kiến thức. Anh đã kết bạn.</p>
+<p class="para-vi-sub">Gã học làm nông, bù đắp sự thiếu hụt về kiến thức bằng sức mạnh thể chất. Nhưng rồi gã cũng tích lũy được cả kiến thức. Gã đã kết bạn.</p>
 
 <p class="para-en">Three of these came with him to Normandy.</p>
 
-<p class="para-vi-sub">Ba người trong số họ đã cùng anh đến Normandy.</p>
+<p class="para-vi-sub">Ba người trong số họ đã cùng gã đến Normandy.</p>
 
 <p class="para-en">She saw the four men in their rags and aprons coming down the road, bearing tools and sacks. When the rain came, they went to her barn to shelter. They could be forgiven for thinking her land deserted; the field was wild, and all the farms for miles around were silent. It had fallen on this part of Normandy in the summer, taking first her mother and then her sweet father. That was the last she remembered.</p>
 
@@ -360,7 +362,7 @@
 
 <p class="para-en">“Hello,” she said.</p>
 
-<p class="para-vi-sub">“Cháu chào các chú,” cô bé nói.</p>
+<p class="para-vi-sub">“Con chào các chú,” cô bé nói.</p>
 
 <p class="para-en">“Hello yourself,” said the plumpest of them, amiably.</p>
 
@@ -420,7 +422,7 @@
 
 <p class="para-en">“Thomas. And not a ‘sir.’”</p>
 
-<p class="para-vi-sub">“Thomas. Và đừng gọi ta là ‘quý ông’.”</p>
+<p class="para-vi-sub">“Thomas. Và đừng gọi chú là ‘quý ông’.”</p>
 
 <p class="para-en">“May I ask where you come from?”</p>
 

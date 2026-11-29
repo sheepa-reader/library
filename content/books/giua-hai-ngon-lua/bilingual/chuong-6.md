@@ -1,5 +1,7 @@
 *Phần I*
 
+
+
 # CHƯƠNG NĂM
 
 <p class="para-en">Thomas slept poorly; the wine had given him a burning stomach, and when he slept he dreamed of wading in mucky water, looking for things he had dropped. He gave up at first light, still belching sour wine, and began to put his armor on.</p>
@@ -264,7 +266,7 @@
 
 <p class="para-en">“Then tell them to stop husbanding their hands and come down to the river. Something is killing your people.”</p>
 
-<p class="para-vi-sub">“Vậy thì bảo bọn chúng đừng có keo kiệt sức lực nữa mà hãy ra đây mau. Có thứ đang tàn sát thần dân của các ngươi đấy.”</p>
+<p class="para-vi-sub">“Vậy thì bảo bọn chúng đừng có ngồi đó tự sướng nữa mà hãy xuống sông ngay đi. Có thứ đang tàn sát thần dân của các ngươi đấy.”</p>
 
 <p class="para-en">“It’s called the plague, you idiot,” the herald said, more quietly, and disappeared again. Thomas’s worst insults didn’t bring him back this time. So he grabbed the cord and yanked with all his might, grinning at the sound of the bell coming loose and clanging down stone steps somewhere above them.</p>
 
@@ -308,11 +310,11 @@
 
 <p class="para-en">The small, beardy man dropped his boar spear and ran so fast his hat blew off him.</p>
 
-<p class="para-vi-sub">Người đàn ông nhỏ thó để rơi cả mũi lao La Mã rồi cắm cổ chạy nhanh đến mức chiếc mũ bay tuột khỏi đầu.</p>
+<p class="para-vi-sub">Người đàn ông nhỏ thó để rơi cả cây giáo săn heo rồi cắm cổ chạy nhanh đến mức chiếc mũ bay tuột khỏi đầu.</p>
 
 <p class="para-en">The stout one stood openmouthed, then vomited. But he didn’t run. Rather, he followed Thomas right up to the edge of the water, which flowed gently now and showed no sign of the thing.</p>
 
-<p class="para-vi-sub">Sanson Bertier đứng há hốc mồm, đoạn nôn mửa. Nhưng gã không chạy. Trái lại, gã bám sát Thomas cho đến tận mép nước, nơi giờ đây đang chảy lặng lờ và không còn dấu vết nào của thứ đó.</p>
+<p class="para-vi-sub">Gã nông dân lực lưỡng đứng há hốc mồm, đoạn nôn mửa. Nhưng gã không chạy. Trái lại, gã bám sát Thomas cho đến tận mép nước, nơi giờ đây đang chảy lặng lờ và không còn dấu vết nào của thứ đó.</p>
 
 <p class="para-en">“Please, sir knight. Please protect me in this fray.”</p>
 
@@ -328,11 +330,11 @@
 
 <p class="para-en">He was so heavily armored he dared not go far into the water, but, when his slapping the water with the flat of his blade and his shouts of “Ho! Ho, there! Bring your black ass out of the water and fight me!” failed to rouse it, he ventured first one leg and then the other into the softly flowing murk. The big farmer stood near him, wide-eyed, shocked sober, his arms so tense the end of the billhook quivered.</p>
 
-<p class="para-vi-sub">Thomas mặc giáp quá nặng nên không dám tiến sâu xuống nước, nhưng khi những cú đập phẳng lưỡi kiếm xuống mặt nước cùng tiếng thét “Này! Này bay! Lôi cái thây đen sì của chúng mày dưới nước lên đây mà đấu tay đôi với tao!” không thể dụ được nó trồi lên, gã bèn liều lĩnh bước một chân rồi đến chân kia xuống vùng nước đục ngầu đang chảy êm đềm. Người nông dân to lớn đứng cạnh gã, mắt trợn trừng, tỉnh cả rượu, hai tay căng cứng đến mức đầu mũi lao La Mã cứ run bần bật.</p>
+<p class="para-vi-sub">Thomas mặc giáp quá nặng nên không dám tiến sâu xuống nước, nhưng khi những cú đập phẳng lưỡi kiếm xuống mặt nước cùng tiếng thét “Này! Này bay! Lôi cái thây đen sì của chúng mày dưới nước lên đây mà đấu tay đôi với tao!” không thể dụ được nó trồi lên, gã bèn liều lĩnh bước một chân rồi đến chân kia xuống vùng nước đục ngầu đang chảy êm đềm. Người nông dân to lớn đứng cạnh gã, mắt trợn trừng, tỉnh cả rượu, hai tay căng cứng đến mức đầu con dao phát bờ rào cứ run bần bật.</p>
 
 <p class="para-en">“Hand me that boar spear,” Thomas said. The farmer did as he was told, fetching and handing over the wickedly pointed spear. Thomas put his sword in his left hand and began to use the spear to probe the water in front of him. He jabbed at it viciously, hoping to goad the thing into surfacing. It didn’t.</p>
 
-<p class="para-vi-sub">“Đưa tao mũi lao La Mã đó,” Thomas bảo. Người nông dân lập tức làm theo, với tay lấy và trao thanh lao sắc bén chết người ấy cho gã. Thomas chuyển kiếm sang tay trái rồi dùng mũi lao để dò dẫm dòng nước trước mặt. Gã đâm thọc hung hãn, hy vọng kích động cho thứ đó trồi lên mặt nước. Nhưng nó chẳng thèm động đậy.</p>
+<p class="para-vi-sub">“Đưa tao cây giáo săn heo đó,” Thomas bảo. Người nông dân lập tức làm theo, với tay lấy và trao thanh lao sắc bén chết người ấy cho gã. Thomas chuyển kiếm sang tay trái rồi dùng mũi lao để dò dẫm dòng nước trước mặt. Gã đâm thọc hung hãn, hy vọng kích động cho thứ đó trồi lên mặt nước. Nhưng nó chẳng thèm động đậy.</p>
 
 <p class="para-en">Thomas went a little farther in.</p>
 
@@ -352,7 +354,7 @@
 
 <p class="para-en">“What, you only kill mules and fishermen? You only take the legs off fishwives? Come and get me! Me!” he said, his voice cracking a little. Rain poured into his armor and down his face, making him blink. Relief that the thing didn’t want to fight him blended with shame at that relief, but then relief won out. Perhaps a few more stabs at the base of the pilings and then he could say he’d done his best. He slapped the surface of the river halfheartedly again, then began backing out of the mucky water.</p>
 
-<p class="para-vi-sub">“Sao nào, mày chỉ biết giết lừa với ngư dân thôi à? Mày chỉ dám cướp chân của mấy bà hàng cá thế thôi à? Lại đây mà xơi tao này! Xơi tao đi!” gã nói, giọng có chút lạc đi. Mưa xối xả vào áo giáp và chảy tràn trên mặt, khiến gã phải chớp mắt liên hồi. Sự nhẹ nhõm vì thứ đó không muốn giao chiến với gã hòa lẫn với nỗi hổ thẹn vì chính sự nhẹ nhõm ấy, nhưng rồi cảm giác nhẹ nhõm vẫn chiếm ưu thế. Có lẽ bồi thêm vài nhát đâm vào chân những cột trụ rồi gã có thể tuyên bố mình đã làm hết sức. Gã hời hợt vả thêm một nhát lên mặt sông rồi bắt đầu lùi chân khỏi vùng nước bùn lầy.</p>
+<p class="para-vi-sub">“Sao nào, mày chỉ biết giết la với ngư dân thôi à? Mày chỉ dám cướp chân của mấy bà hàng cá thế thôi à? Lại đây mà xơi tao này! Xơi tao đi!” gã nói, giọng có chút lạc đi. Mưa xối xả vào áo giáp và chảy tràn trên mặt, khiến gã phải chớp mắt liên hồi. Sự nhẹ nhõm vì thứ đó không muốn giao chiến với gã hòa lẫn với nỗi hổ thẹn vì chính sự nhẹ nhõm ấy, nhưng rồi cảm giác nhẹ nhõm vẫn chiếm ưu thế. Có lẽ bồi thêm vài nhát đâm vào chân những cột trụ rồi gã có thể tuyên bố mình đã làm hết sức. Gã hời hợt vả thêm một nhát lên mặt sông rồi bắt đầu lùi chân khỏi vùng nước bùn lầy.</p>
 
 <p class="para-en">And tripped.</p>
 
@@ -372,11 +374,11 @@
 
 <p class="para-en">He saw that the girl was looking for it, too, up to her thighs in dirty water, her little limbs white against the river and darker sky. She bent down fully into the water now, her face submerged as though she were hunting turtles. He tried to yell Get back! at her but could only cough, so he reached into the water, grabbed a fistful of her blond hair, and jerked her up and toward the bank. She had the sword by the blade, getting cut again as she fell and dropped it. He saw where it fell, though, and saw her clambering through the mud and up to the bank. The priest was running to fetch her. Thomas grabbed the sword and wheeled around to the river, sensing he had had his back to it for far too long a fall of seconds.</p>
 
-<p class="para-vi-sub">Gã thấy cô bé cũng đang tìm nó, nước ngập đến đùi, đôi chân nhỏ bé trắng ngợm nổi bật giữa dòng sông và bầu trời sẫm tối. Con bé cúi hẳn người xuống nước, đầu ngập ngụa như đang mò bắt rùa. Gã định thét lên Tránh ra! với con bé nhưng chỉ ho sù sù, thế là gã với tay xuống nước, túm lấy một nắm tóc vàng của nó rồi giật thốc lên hướng bờ sông. Con bé đang nắm lấy lưỡi kiếm, lại bị cắt vào tay khi ngã xuống và buông rơi nó. Dù vậy, gã vẫn nhìn thấy chỗ thanh kiếm rơi và thấy con bé đang lấm lem bùn đất lết lên bờ. Père Matthieu Hanicotte đang chạy đến đỡ lấy nó. Thomas chộp lấy thanh kiếm rồi xoay phắt người lại phía dòng sông, cảm giác như gã đã quay lưng về phía nó quá lâu trong cái khoảng thời gian tính bằng dăm giây ngắn ngủi ấy.</p>
+<p class="para-vi-sub">Gã thấy cô bé cũng đang tìm nó, nước ngập đến đùi, đôi chân nhỏ bé trắng ngợm nổi bật giữa dòng sông và bầu trời sẫm tối. Con bé cúi hẳn người xuống nước, đầu ngập ngụa như đang mò bắt rùa. Gã định thét lên Tránh ra! với con bé nhưng chỉ ho sù sù, thế là gã với tay xuống nước, túm lấy một nắm tóc vàng của nó rồi giật thốc lên hướng bờ sông. Con bé đang nắm lấy lưỡi kiếm, lại bị cắt vào tay khi ngã xuống và buông rơi nó. Dù vậy, gã vẫn nhìn thấy chỗ thanh kiếm rơi và thấy con bé đang lấm lem bùn đất lết lên bờ. Vị linh mục đang chạy đến đỡ lấy con bé. Thomas chộp lấy thanh kiếm rồi xoay phắt người lại phía dòng sông, cảm giác như gã đã quay lưng về phía nó quá lâu trong cái khoảng thời gian tính bằng dăm giây ngắn ngủi ấy.</p>
 
 <p class="para-en">“Watch! Watch!” the priest was yelling over the rain.</p>
 
-<p class="para-vi-sub">“Trông chừng! Trông chừng kìa!” Père Matthieu Hanicotte hét lớn át tiếng mưa.</p>
+<p class="para-vi-sub">“Trông chừng! Trông chừng kìa!” vị linh mục hét lớn át tiếng mưa.</p>
 
 <p class="para-en">He turned to see the thing slithering toward him just under the water, its flat, froggy head as big as two tournament shields, its obscene whiskers trailing behind it, the spear making an S pattern in the water where it was still stuck in the thick of it. It was easily twenty paces long, the water rolling over it hypnotic, almost beautiful.</p>
 
@@ -388,7 +390,7 @@
 
 <p class="para-en">Once it was out of reach, it broke the surface again, rearing up to show its white belly, on which pairs of backward-facing, curved, black spines the size of paring knives were arrayed like teats. It hissed at them and the spines flexed and oozed black fluid all over its belly. It had oily fins on the sides of its neck ending in more spines. Now its tail rose up out of the water, and the farmer crossed himself and whimpered. The tail had a human hand at the end of it. So white it was nearly translucent, bright against the black sky.</p>
 
-<p class="para-vi-sub">Ngay khi vừa tầm với, nó lại ngoi lên mặt nước, chồm hẳn dậy để phơi cái bụng trắng hếu, trên đó chi chít những chiếc gai màu đen, cong ngược hướng và dài bằng những con dao gọt hoa quả, xếp hàng đều đặn như núm vú. Nó rít lên về phía hai người, những chiếc gai co giãn và rỉ ra thứ dịch đen ngòm khắp vùng bụng. Hai bên cổ nó mọc những chiếc vây đẫm dầu kết thúc bằng hàng gai nhọn hoắt. Giờ thì cái đuôi của nó vươn lên khỏi mặt nước, và người nông dân làm dấu thánh rồi rên rỉ. Tận cùng của cái đuôi ấy mọc một bàn tay người. Nó trắng đến mức gần như trong suốt, nổi bật rực rỡ giữa bầu trời đen kịt.</p>
+<p class="para-vi-sub">Ngay khi đã thoát khỏi tầm kiếm, nó lại ngoi lên mặt nước, chồm hẳn dậy để phơi cái bụng trắng hếu, trên đó chi chít những chiếc gai màu đen, cong ngược hướng và dài bằng những con dao gọt hoa quả, xếp hàng đều đặn như núm vú. Nó rít lên về phía hai người, những chiếc gai co giãn và rỉ ra thứ dịch đen ngòm khắp vùng bụng. Hai bên cổ nó mọc những chiếc vây đẫm dầu kết thúc bằng hàng gai nhọn hoắt. Giờ thì cái đuôi của nó vươn lên khỏi mặt nước, và người nông dân làm dấu thánh rồi rên rỉ. Tận cùng của cái đuôi ấy mọc một bàn tay người. Nó trắng đến mức gần như trong suốt, nổi bật rực rỡ giữa bầu trời đen kịt.</p>
 
 <p class="para-en">A fucking hand!</p>
 
@@ -400,7 +402,7 @@
 
 <p class="para-en">The farmer started whimpering an Ave Maria, and it cocked its head, listening, its whiskers whipping excitedly. Thomas banged his fist heavily on the stout man’s shoulder to shut him up, but he only prayed louder. Without warning, a ripple went through the thing and the end of its tail lashed like the end of a whip. The hand released the boar spear and it flew at the farmer as though it had been shot from an arbalest. It would have skewered him right through his praying mouth had not Thomas shoved him. As it was, it laid open his cheek and his temple and he screamed horribly.</p>
 
-<p class="para-vi-sub">Người nông dân bắt đầu lẩm bẩm cầu kinh kính mừng Maria, và con vật nghiêng đầu lắng nghe, những chiếc râu giật giật đầy hào hứng. Thomas nện mạnh nắm đấm vào vai gã đàn ông vạm vỡ để bắt hắn im miệng, nhưng hắn chỉ càng đọc kinh to hơn. Không báo trước, một làn sóng co giật chạy dọc thân con vật và đầu chiếc đuôi quất vụt đi như một chiếc roi da. Bàn tay buông ngọn giáo lớn ra và phóng thẳng về phía người nông dân tựa như được bắn ra từ một cây nỏ lớn. Nó đã xuyên thủng qua cái miệng đang cầu kinh của gã nếu Thomas không kịp xô hắn ra. Dù vậy, ngọn giáo vẫn rạch toác má và thái dương gã, khiến hắn thét lên một tiếng kinh hoàng.</p>
+<p class="para-vi-sub">Người nông dân bắt đầu lẩm bẩm cầu kinh Kính Mừng Maria, và con vật nghiêng đầu lắng nghe, những chiếc râu giật giật đầy hào hứng. Thomas nện mạnh nắm đấm vào vai gã đàn ông vạm vỡ để bắt hắn im miệng, nhưng hắn chỉ càng đọc kinh to hơn. Không báo trước, một làn sóng co giật chạy dọc thân con vật và đầu chiếc đuôi quất vụt đi như một chiếc roi da. Bàn tay buông ngọn giáo lớn ra và phóng thẳng về phía người nông dân tựa như được bắn ra từ một cây nỏ lớn. Nó đã xuyên thủng qua cái miệng đang cầu kinh của gã nếu Thomas không kịp xô hắn ra. Dù vậy, ngọn giáo vẫn rạch toác má và thái dương gã, khiến hắn thét lên một tiếng kinh hoàng.</p>
 
 <p class="para-en">Then the creature did the worst thing Thomas had seen yet; it opened its mouth and exactly imitated the farmer’s scream.</p>
 
@@ -412,7 +414,7 @@
 
 <p class="para-en">Thomas had never been so afraid. I can’t I can’t I can’t, he thought, even as he drove his legs forward through the muck to meet it. Thomas swung hard at its head, but he only hit it a glancing blow as it lunged past him and grabbed the screaming farmer, cutting off his screams as it took the man’s head and shoulders into its mouth with a violent, wet slapping sound. It contracted the muscles in its neck now and lifted the heavy farmer out of the water, pointing his kicking feet at the sky and trying to swallow him in repeated gulps, BAMF, BAMF, BAMF, like a pelican taking a big fish.</p>
 
-<p class="para-vi-sub">Thomas chưa bao giờ sợ hãi đến thế. Gã thầm nghĩ bản thân không thể chống đỡ nổi nữa, ngay cả khi đang lê đôi chân lao qua lớp bùn lầy để đối đầu với nó. Thomas vung kiếm chém mạnh vào đầu nó, nhưng chỉ đánh trúng một nhát sượt khi nó lao qua người gã và tóm lấy gã nông dân đang la hét, bóp nghẹt tiếng gào của hắn khi nó ngoạm trọn đầu và vai gã đàn ông vào trong khoang miệng với một tiếng vỗ nước nhão nhoét, bạo liệt. Giờ thì nó siết chặt các thớ cơ ở cổ và nhấc bổng gã nông dân nặng nề lên khỏi mặt nước, chĩa đôi chân đang giãy giụa lên bầu trời và nuốt chửng hắn qua từng đợt ực liên hồi, ỤC, ỤC, ỤC, giống như một con bồ nông đang nuốt một con cá lớn.</p>
+<p class="para-vi-sub">Thomas chưa bao giờ sợ hãi đến thế. Ta không thể, ta không thể, ta không thể, gã thầm nghĩ, ngay cả khi đang lê đôi chân lao qua lớp bùn lầy để đối đầu với nó. Thomas vung kiếm chém mạnh vào đầu nó, nhưng chỉ đánh trúng một nhát sượt khi nó lao qua người gã và tóm lấy gã nông dân đang la hét, bóp nghẹt tiếng gào của hắn khi nó ngoạm trọn đầu và vai gã đàn ông vào trong khoang miệng với một tiếng vỗ nước nhão nhoét, bạo liệt. Giờ thì nó siết chặt các thớ cơ ở cổ và nhấc bổng gã nông dân nặng nề lên khỏi mặt nước, chĩa đôi chân đang giãy giụa lên bầu trời và nuốt chửng hắn qua từng đợt ực liên hồi, ỤC, ỤC, ỤC, giống như một con bồ nông đang nuốt một con cá lớn.</p>
 
 <p class="para-en">Thomas saw the end of the farmer’s billhook sticking out of the water. He sheathed his sword so not to lose it, then sloshed over to grab the pole arm. The thing was having trouble getting the farmer down. Thomas slashed at it with all his considerable strength, gouging tears in it that would have gutted an ox. One of these, driven high, opened a hole near the lump the thing was trying to swallow, and Thomas was treated to the sight of the farmer’s white face turning as he went farther into its gullet. It could no longer ignore the strong man tearing at it, though, so it turned its blind face toward him, the other man’s feet sticking out of its mouth. It lashed its whiskers at Thomas to find him, then slithered the tail-hand up around his leg. It dropped its head and neck into the water now and slithered more of its coils around the nuisance who had been chopping at it. It foamed the water with its spasms as it continued trying to swallow its meal, but now its back half was free to fight.</p>
 
@@ -444,7 +446,7 @@
 
 <p class="para-en">Thomas fought to keep his head above water, praying the priest would haul him out. But he was alone and dying, with his armor heavy on him in the river. He would have to save himself. He heard it thrashing, and then the thrashing stopped. He thought it was dead but didn’t think he had the strength both to turn and look at it and to keep from falling into the water. He hauled himself to the shallow part and nearly collapsed, but he knew he would still drown if he did. So, with his leg going numb from the thing’s spine in his groin, and the river and black sky seeming to spin around him as if he were a bead in a toy top, he crawled through the mud on his three good limbs until his face was far enough out of the water that he knew he would not breathe any in.</p>
 
-<p class="para-vi-sub">Thomas vùng vẫy để giữ đầu nổi trên mặt nước, thầm cầu mong vị linh mục sẽ lôi gã lên bờ. Nhưng gã chỉ có một mình và đang cận kề cái chết, với bộ giáp nặng trịch kéo trĩu người dưới lòng sông. Gã buộc phải tự cứu lấy chính mình. Gã nghe thấy tiếng nó quẫy đạp, rồi tiếng quẫy đạp ấy bỗng im bặt. Gã nghĩ rằng con quái vật đã chết nhưng không tin là mình còn đủ sức để vừa quay đầu nhìn lại nó, vừa ngăn bản thân chìm nghỉm xuống dòng nước. Gã lê lết bò về phía vùng nước nông và suýt ngã quỵ, nhưng gã thừa biết nếu làm thế thì mình vẫn sẽ chết đuối. Thế là, với cái chân đang tê dại vì vết gai cắm vào háng, cùng dòng sông và bầu trời đen kịt đang quay cuồng quanh gã cứ như thể gã chỉ là một con quay đồ chơi, Thomas lê lườn qua lớp bùn bằng ba chiếc chi còn dùng được cho đến khi khuôn mặt đã nhô lên khỏi mặt nước đủ xa để gã biết chắc mình sẽ không nuốt phải một ngụm nước nào nữa.</p>
+<p class="para-vi-sub">Thomas vùng vẫy để giữ đầu nổi trên mặt nước, thầm cầu mong vị linh mục sẽ lôi gã lên bờ. Nhưng gã chỉ có một mình và đang cận kề cái chết, với bộ giáp nặng trịch kéo trĩu người dưới lòng sông. Gã buộc phải tự cứu lấy chính mình. Gã nghe thấy tiếng nó quẫy đạp, rồi tiếng quẫy đạp ấy bỗng im bặt. Gã nghĩ rằng con quái vật đã chết nhưng không tin là mình còn đủ sức để vừa quay đầu nhìn lại nó, vừa ngăn bản thân chìm nghỉm xuống dòng nước. Gã lê lết bò về phía vùng nước nông và suýt ngã quỵ, nhưng gã thừa biết nếu làm thế thì mình vẫn sẽ chết đuối. Thế là, với cái chân đang tê dại vì vết gai cắm vào háng, cùng dòng sông và bầu trời đen kịt đang quay cuồng quanh gã cứ như thể gã chỉ là một con quay đồ chơi, Thomas lê trườn qua lớp bùn bằng ba chiếc chi còn dùng được cho đến khi khuôn mặt đã nhô lên khỏi mặt nước đủ xa để gã biết chắc mình sẽ không nuốt phải một ngụm nước nào nữa.</p>
 
 <p class="para-en">His legs were still in the water. If it wasn’t dead, it would drag him under. But he didn’t care now.</p>
 

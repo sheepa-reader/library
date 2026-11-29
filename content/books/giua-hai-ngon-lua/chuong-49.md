@@ -4,7 +4,7 @@ Vị tu sĩ già rảo bước trên con đường dẫn lên cổng tháp. Ngư
 
 “Khu bếp ở hướng kia.” Gã chỉ tay, nhưng vị tu sĩ không thèm ngẩng lên nhìn hướng đi. Ông chỉ gật đầu với gã rồi cất tiếng cảm ơn, nhọc nhằn vòng qua phía tây của tòa pháo đài, nơi một cậu bé trong bộ y phục sang trọng đang khua thanh kiếm gỗ về phía ông. Vị tu sĩ giả vờ sợ hãi trước cậu bé, khiến thằng bé khúc khích cười rồi phi nước đại lao tới, dồn dập tấn công.
 
-“Chúng ta không được tấn công người của Chúa,” một nhà quý tộc trẻ tuổi lên tiếng. Lãnh chúa của tòa thành, một vị tiểu lãnh chúa. Một gã đàn ông vạm vỡ, ngực nở nang, diện mạo đáng sợ, vậy mà lại đi đôi giày mũi dài thời thượng poulaines vốn đã trở thành trò cười cho những hiệp sĩ lớn tuổi và là đề tài bàn tán thường trực trong các bài giảng đạo. Có lẽ hắn đang chờ đợi một lời khiển trách từ vị tu sĩ; ánh mắt xanh biếc của hắn đầy cảnh giác và khinh miệt. Hoặc có lẽ hắn sợ kẻ hành khất này mang theo thứ gì đó nặng nề hơn một chiếc bát khất thực; dịch hạch đã quay trở lại, dù không còn dữ dội như trước. Chỉ có những khối u bẹn, chứ không còn những cơn ho ra máu. Các ngôi làng phải dâng nộp một phần mười dân số, chứ không phải hai phần ba, nhưng cái phần mười mà căn bệnh chọn lấy lại đặc biệt cay đắng. Một số nơi đã bắt đầu gọi đây là đợt dịch của trẻ em. Thợ mộc trên khắp nước Pháp đã trở nên thành thạo việc đóng những cỗ quan tài nhỏ.
+“Chúng ta không được tấn công người của Chúa,” một nhà quý tộc trẻ tuổi lên tiếng. Lãnh chúa của tòa thành, một vị tiểu lãnh chúa. Một gã đàn ông vạm vỡ, ngực nở nang, diện mạo đáng sợ, vậy mà lại đi đôi giày mũi dài thời thượng *poulaines* vốn đã trở thành trò cười cho những hiệp sĩ lớn tuổi và là đề tài bàn tán thường trực trong các bài giảng đạo. Có lẽ hắn đang chờ đợi một lời khiển trách từ vị tu sĩ; ánh mắt xanh biếc của hắn đầy cảnh giác và khinh miệt. Hoặc có lẽ hắn sợ kẻ hành khất này mang theo thứ gì đó nặng nề hơn một chiếc bát khất thực; dịch hạch đã quay trở lại, dù không còn dữ dội như trước. Chỉ có những khối u bẹn, chứ không còn những cơn ho ra máu. Các ngôi làng phải dâng nộp một phần mười dân số, chứ không phải hai phần ba, nhưng cái phần mười mà căn bệnh chọn lấy lại đặc biệt cay đắng. Một số nơi đã bắt đầu gọi đây là đợt dịch của trẻ em. Thợ mộc trên khắp nước Pháp đã trở nên thành thạo việc đóng những cỗ quan tài nhỏ.
 
 “Cửa ở đằng kia. Marie sẽ múc đầy bát cho ông. Cầu nguyện thì được, nhưng ngắn gọn thôi. Và đừng chạm vào bất cứ thứ gì.”
 
@@ -60,7 +60,7 @@ Vị tu sĩ bước vào phòng một mình. Cánh mũi ông phập phồng khi 
 
 Bấy giờ ông mới nhìn bà.
 
-“Bà muốn gặp tôi có việc gì?”
+“Bà muốn gặp tôi có việc gì, thưa phu nhân?”
 
 Bà nghiêng đầu khi nghe giọng nói của ông.
 
@@ -118,7 +118,7 @@ Bà cất lời lần nữa.
 
 Ông lão cựa quậy.
 
-Giờ đây đôi tay ông lại thèm thuồng một thứ gì đó.
+Giờ đây đôi tay ông lại bứt rứt muốn nắm lấy một thứ gì đó.
 
 “Một đứa con gái. Con bé vẫn sống. Chúng tôi từng là tá điền, làm lụng bất cứ nơi nào có việc. Tôi dự tính sẽ đi theo chân Thánh Phanxicô sau khi gả chồng cho nó, nhưng rồi chính con bé cũng hiến mình cho Chúa. Hai cha con tôi cùng khấn dòng trong một tháng.”
 
@@ -140,7 +140,7 @@ Im lặng.
 
 “Đó là vấn đề về đức tin. Khi tôi cầu nguyện cho đứa nhỏ, tôi có nên cầu cho nó được may mắn không?”
 
-“Ta là một người phụ nữ cẩn trọng. Ta sẽ cầu cho nó gặp may. Còn ông, vị cha xứ tốt bụng ạ, hãy cầu xin lòng nhân từ của Chúa. Giữa hai chúng ta, biết đâu đứa bé sẽ sống.”
+“Ta là một người phụ nữ cẩn trọng. Ta sẽ cầu cho nó gặp may. Còn ông, vị tu sĩ tốt bụng ạ, hãy cầu xin lòng nhân từ của Chúa. Giữa hai chúng ta, biết đâu đứa bé sẽ sống.”
 
 “Chúng ta cùng chung một mục đích, dẫu phương tiện có khác nhau.”
 

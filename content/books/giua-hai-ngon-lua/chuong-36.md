@@ -1,8 +1,10 @@
 *Phần IV*
 
+
+
 # CHƯƠNG BA MƯƠI HAI
 
-Đó là một con giòi.
+“Cậu đang làm cái quái gì ở đây thế?” Robert Hanicotte hỏi.
 
 Robert Hanicotte vừa đến thăm Guêpe trong đêm và suýt ngã ngửa khi nhìn thấy Delphine mặc chiếc áo dài dơ bẩn đang ôm đầu gối ngồi co ro ở góc trong cùng chuồng ngựa của con tuấn mã Ả Rập.
 
@@ -14,7 +16,7 @@ Robert Hanicotte lẩm bẩm: “Biết đâu tao sẽ làm thế thật,” nh�
 
 Cô bé trông tựa như một con chim sẻ kỳ dị: đôi chân dài với bàn chân to quá khổ cùng mái tóc ngắn cũn cỡn. Một đứa trẻ nhà quê, nhưng không phải người vùng này. Delphine đang nói chuyện với anh bằng thứ tiếng Pháp xứ Normandy của chính anh.
 
-Và con ngựa có vẻ quý Delphine. Thề có Chúa, dường như nó thực sự thích cô bé.
+Và con ngựa có vẻ quý Delphine. Thề có Chúa, dường như nó thực sự *thích* cô bé.
 
 Lời nói của cô bé vô cùng minh mẫn, thế nhưng đôi mắt trĩu nặng lại trông như đang ngái ngủ.
 
@@ -24,7 +26,7 @@ Lời nói của cô bé vô cùng minh mẫn, thế nhưng đôi mắt trĩu n�
 
 Delphine tiếp lời: “Anh nghe rõ rồi đấy, hỡi Robert-của-những-bụi-cây.”
 
-Đó là biệt danh mà Père Matthieu Hanicotte đặt cho anh mỗi khi anh trốn việc nhà để chui rúc vào những bụi cây sau nhà. Père Matthieu Hanicotte, người anh hơn anh tám tuổi, kẻ đã làm mọi cách để gạt đi cơn thịnh nộ của người cha thượng võ nhắm vào đứa em trai mềm mỏng và có phần yểu điệu hơn.
+Đó là biệt danh mà Cha Matthieu Hanicotte đặt cho anh mỗi khi anh trốn việc nhà để chui rúc vào những bụi cây sau nhà. Cha Matthieu Hanicotte, người anh hơn anh tám tuổi, kẻ đã làm mọi cách để gạt đi cơn thịnh nộ của người cha thượng võ nhắm vào đứa em trai mềm mỏng và có phần yểu điệu hơn.
 
 Delphine vừa gọi đúng cái tên thời thơ ấu của anh.
 
@@ -40,7 +42,7 @@ Delphine bảo rằng: “Lắp yên cho con ngựa đó đi.”
 
 Robert Hanicotte há hốc mồm nhưng chẳng thốt lên được lời nào.
 
-“Père Matthieu cũng từng há cái miệng ra y hệt thế mỗi khi muốn nói gì nhưng lại chẳng tìm nổi từ ngữ. Giờ thì lắp yên cho con ong bắp cày của anh đi. Tôi có cái này muốn cho anh xem.”
+“Cha Matthieu cũng từng há cái miệng ra y hệt thế mỗi khi muốn nói gì nhưng lại chẳng tìm nổi từ ngữ. Giờ thì lắp yên cho con ong bắp cày của anh đi. Tôi có cái này muốn cho anh xem.”
 
 “Tôi… đức hồng y sẽ không thích điều đó đâu.”
 
@@ -66,33 +68,35 @@ Robert Hanicotte lại há hốc mồm.
 
 “Rồi anh sẽ thấy.”
 
-Delphine ngồi phía trước người đàn ông tuấn tú và thơm phức mùi nước hoa khi anh điều khiển con ngựa phi nước đại qua những con đường dốc đứng ở Villeneuve, nằm ngay bên kia con sông đối diện với Avignon. Chính tại thành phố này, tách biệt khỏi sự xô bồ của những khu nhà thợ mỏ, khu ổ chuột của người Do Thái, các sạp hàng ở chợ và rác rưởi, Hồng y Cyriac đã xây dựng dinh cơ bằng đá đồ sộ có lợp ngói, kèm theo khu vườn và đài phun nước. Hầu hết các hồng y đều sinh sống ở đây. Nơi này là một thành phố của dây thường xuân, những bức tường đá ấm áp và hàng cây phong. Delphine nhắm nghiền đôi mắt lại để vẻ đẹp của Villeneuve không làm cô phân tâm, bởi việc lay chuyển người đàn ông này sẽ vô cùng khó khăn, cô cần phải trở thành một chiếc bình thanh sạch để…
+Delphine ngồi phía trước người đàn ông tuấn tú và thơm phức mùi nước hoa khi anh điều khiển con ngựa phi nước đại qua những con đường dốc đứng ở Villeneuve, nằm ngay bên kia con sông đối diện với Avignon. Chính tại thành phố này, tách biệt khỏi sự xô bồ của những khu nhà thợ thuyền, khu ổ chuột của người Do Thái, các sạp hàng ở chợ và rác rưởi, Hồng y Cyriac đã xây dựng dinh cơ bằng đá đồ sộ có lợp ngói, kèm theo khu vườn và đài phun nước. Hầu hết các hồng y đều sinh sống ở đây. Nơi này là một thành phố của dây thường xuân, những bức tường đá ấm áp và hàng cây phong. Delphine nhắm nghiền đôi mắt lại để vẻ đẹp của Villeneuve không làm cô phân tâm, bởi việc lay chuyển người đàn ông này sẽ vô cùng khó khăn, cô cần phải trở thành một chiếc bình thanh sạch để…
 
-Để làm gì?
+*Để làm gì?*
 
-Để dâng lên Chúa
+*Cho Thiên Chúa*
 
-Chúa đã quay mặt đi rồi
+*Chúa đã quay mặt đi rồi*
 
-Vậy thì dâng lên các thiên thần của Ngài
+*Vậy thì cho các thiên thần của Ngài*
 
 Thế nhưng Robert đã đồng ý đi cùng Delphine, và cô chưa từng nghĩ anh sẽ dễ dàng nhận lời như vậy. Rất có thể anh vẫn sẽ làm điều mà cô muốn.
 
-Điều mà các ngài ấy muốn ở anh
+*Điều mà các ngài ấy muốn ở anh*
 
-Ta cũng sợ họ lắm chứ, gần như sợ cả những người anh em hắc ám của họ vậy; họ cứ quay cuồng chống đối lẫn nhau thì con người có xá gì trong mắt họ cơ chứ?
+*Ta cũng sợ họ lắm chứ, gần như sợ cả những người anh em hắc ám của họ vậy; họ cứ quay cuồng chống đối lẫn nhau thì con người có xá gì trong mắt họ cơ chứ?*
 
-Chẳng mấy chốc nữa ta sẽ chết
+*Chẳng mấy chốc nữa ta sẽ chết*
 
 Delphine lắc đầu để xua đi mối hoài nghi trong lòng.
 
-Vẫn còn vô vàn, vô vàn thứ tồi tệ hơn cái chết
+*Vẫn còn vô vàn, vô vàn thứ tồi tệ hơn cái chết*
 
-Và ta sắp sửa phải chứng kiến chúng rồi
+*Và ta sắp sửa phải chứng kiến chúng rồi*
 
-Con ngựa vấp phải những hòn đá dăm khiến mắt cô bừng mở ngay dưới bóng tòa tháp khổng lồ do Philippe the Fair cho xây dựng nhằm uy hiếp thành phố của các giáo hoàng cách đó chừng bốn mươi năm; Villeneuve thuộc địa phận nước Pháp chứ không phải Provence, trong khi Avignon vừa được chính giáo hoàng mua đứt, biến ngài thành một vị quân vương trần thế. Ngọn tháp ấy được dựng lên bởi một vị vua hách dịch nhằm chèn ép một đời giáo hoàng yếu đuối; giờ đây cả hai đều đã chết và Pháp với Avignon đã chung chăn gối cùng nhau, dường như là mãi mãi. Những ô cửa chớp để phóng tên của ngọn tháp tối thui, khác hẳn với rất nhiều ô cửa sổ phía sau lưng cô; giấc ngủ chẳng hề dễ dàng gì đối với thành phố của các hồng y, nơi những kẻ có quyền lực thừa sức mua nến để thắp suốt đêm chống lại những cơn ác mộng. Người dân Villeneuve hoàn toàn không hay biết những cơn ác mộng ấy đang đến gần nhường nào để chuẩn bị giáng thế vào cõi đời này.
+Con ngựa vấp phải những hòn đá dăm khiến mắt cô bừng mở ngay dưới bóng tòa tháp khổng lồ do Philippe Đẹp trai cho xây dựng nhằm uy hiếp thành phố của các giáo hoàng cách đó chừng bốn mươi năm; Villeneuve thuộc địa phận nước Pháp chứ không phải Provence, trong khi Avignon vừa được chính giáo hoàng mua đứt, biến ngài thành một vị quân vương trần thế. Ngọn tháp ấy được dựng lên bởi một vị vua hách dịch nhằm chèn ép một đời giáo hoàng yếu đuối; giờ đây cả hai đều đã chết và Pháp với Avignon đã chung chăn gối cùng nhau, dường như là mãi mãi. Những ô cửa chớp để phóng tên của ngọn tháp tối thui, khác hẳn với rất nhiều ô cửa sổ phía sau lưng cô; giấc ngủ chẳng hề dễ dàng gì đối với thành phố của các hồng y, nơi những kẻ có quyền lực thừa sức mua nến để thắp suốt đêm chống lại những cơn ác mộng. Người dân Villeneuve hoàn toàn không hay biết những cơn ác mộng ấy đang đến gần nhường nào để chuẩn bị giáng thế vào cõi đời này.
 
 Họ cưỡi ngựa vượt qua cây cầu rực ánh đuốc để tiến vào Avignon, rồi rẽ qua cổng phía bắc hướng về Sorgues và Châteauneuf.
+
+---
 
 Delphine từng đi con đường này cùng Thomas sau khi anh biến đổi; cô đã tận mắt chiêm ngưỡng những bức tường thành tráng lệ cùng các tòa tháp vuông vức vĩ đại của Châteauneuf dưới ánh ban ngày. Cô từng nhìn thấy những vườn nho sản xuất ra mẻ rượu vang cuối cùng ở Provence nằm yên lìm và chưa từng nghĩ có ngày mình sẽ quay lại đây vào ban đêm. Không giống như Sorgues đã lụi tàn và rộng mở hoang hoác, chẳng còn hoạt động nào duy trì ngoại trừ xưởng đúc tiền của giáo hoàng, Châteauneuf vẫn tràn đầy sức sống, đủ sức sống để đóng chặt Cổng Avignon vào ban đêm y như cách họ vẫn làm từ trước khi đại dịch bùng phát. Dù vậy, mục đích của Delphine không phải ở trong thành phố.
 
@@ -154,7 +158,7 @@ Bọn chúng đang thu hẹp khoảng cách.
 
 Guêpe lồng lên và chồm hai chân trước dậy khi ngửi thấy mùi của chúng, hoặc có lẽ do tiếng động chúng tạo ra khi ào ạt rẽ lá lao đến và va vào nhau, khiến sợi dây thừng buộc nó có nguy cơ tuột ra, nếu nó bỏ chạy mà không có họ, Robert và Delphine sẽ
 
-bị treo ngược như lợn cắt tiết để máu chảy cạn vào các thùng rượu
+*bị treo ngược như lợn cắt tiết để máu chảy cạn vào các thùng rượu*
 
 bị tóm gọn.
 
@@ -222,9 +226,9 @@ Gã gật đầu.
 
 Thomas khẽ cười trước câu nói ấy.
 
-“Nghe thật nực cười khi nghe con thốt ra những lời đó. Một đứa trẻ mồ côi đến từ Normandy và một tên trộm đến từ Picardy lại đi cứu giáo hoàng. Lại còn là một vị giáo hoàng ăn chơi trác táng.”
+“Nghe thật nực cười khi nghe con thốt ra những lời đó. Một đứa trẻ mồ côi đến từ Normandy và một tên trộm đến từ Picardy lại đi cứu giáo hoàng. Lại còn là một vị *giáo hoàng* ăn chơi trác táng.”
 
-“Ngài biết rõ là khi ngài thề thốt, con sẽ bảo xin đừng thề rồi sau đó ngài sẽ nhịn một thời gian mà. Sao ngài không chịu bỏ thói quen thề thốt ngay từ đầu cho rồi? Nhưng chắc là con đang đòi hỏi quá sức khi bảo một con ngựa đừng hí vang. Dù sao thì, ngài đâu phải là tên trộm. Và chừng nào còn ở bên ngài, con cũng chẳng phải đứa trẻ mồ côi.”
+“Chú biết rõ là hễ chú chửi thề, con sẽ bảo đừng chửi rồi sau đó chú sẽ nhịn được một lúc mà. Sao chú không bỏ hẳn thói chửi thề ngay từ đầu cho rồi? Nhưng chắc là con đang đòi hỏi quá sức khi bảo một con ngựa đừng hí vang. Dù sao thì, ngài đâu phải là tên trộm. Và chừng nào còn ở bên ngài, con cũng chẳng phải đứa trẻ mồ côi.”
 
 Thomas hậm hực gầm gừ trong cổ họng.
 
@@ -254,7 +258,7 @@ Bàn tay Thomas giật bắn lên, nhưng gã vẫn không sao đưa tay lên l�
 
 “Thiếu nữ nào?”
 
-“Những người hầu gái trong Đại sảnh Grand Tinel. Họ đã được chuẩn bị sẵn trước lò sưởi lớn trong phòng chứa đồ dressoir, khuất tầm mắt mọi người. Xác họ được tẩm nước hoa rồi bơm đầy dầu ô-liu ấm cùng mật ong, sau đó được áp sát vào lò sưởi để làm ấm phần hông. Người ta nhét đồng thau nóng vào miệng và tay họ để làm ấm những bộ phận đó. Nhờ vậy sẽ chẳng ai nhận ra rằng… họ đã chết. Các hiệp sĩ và hồng y đã ân ái với người chết.”
+“Những “con hươu” trong Đại sảnh Grand Tinel. Họ đã được chuẩn bị sẵn trước lò sưởi lớn trong phòng chứa đồ *dressoir*, khuất tầm mắt mọi người. Xác họ được tẩm nước hoa rồi bơm đầy dầu ô-liu ấm cùng mật ong, sau đó được áp sát vào lò sưởi để làm ấm phần hông. Người ta nhét đồng thau nóng vào miệng và tay họ để làm ấm những bộ phận đó. Nhờ vậy sẽ chẳng ai nhận ra rằng… họ đã chết. Các hiệp sĩ và hồng y đã ân ái với người chết.”
 
 Lúc này Thomas quay người lại, bóng dáng cao lớn che khuất ánh trăng, nhưng không thể ngăn được ngọn gió mát lạnh lùa qua khung cửa sổ.
 

@@ -1,10 +1,12 @@
 *Phần I*
 
+
+
 # CHƯƠNG TÁM
 
 <p class="para-en">The castle was deceptive in its proximity; it floated on its pale green hill for the last half of the day, seeming as distant as a celestial body, and then at dusk it was upon them, with its proud white walls and turrets. The banners of the seigneur flew from the square keep, and men walked at ease atop the gatehouse, where the drawbridge was down in welcome. Perhaps the plague had spared this place.</p>
 
-<p class="para-vi-sub">Lâu đài trông có vẻ gần nhưng thực chất lại ở rất xa; nó sừng sững trên ngọn đồi xanh nhạt suốt nửa ngày trời, thoạt nhìn xa xôi tựa một tinh thể trên bầu trời, thế rồi khi chiều tà buông xuống, nó bỗng hiện ra ngay trước mặt với những bức tường trắng kiêu hãnh và các tháp canh sừng sững. Cờ hiệu của lãnh chúa tung bay trên tòa tháp chính, và những người lính đang thong thả rảo bước trên đỉnh nhà cổng, nơi chiếc cầu treo được hạ xuống để chào đón khách. Có lẽ dịch bệnh đã bỏ qua nơi này.</p>
+<p class="para-vi-sub">Lâu đài trông có vẻ gần nhưng thực chất lại ở rất xa; nó sừng sững trên ngọn đồi xanh nhạt suốt nửa ngày trời, thoạt nhìn xa xôi tựa một thiên thể trên bầu trời, thế rồi khi chiều tà buông xuống, nó bỗng hiện ra ngay trước mặt với những bức tường trắng kiêu hãnh và các tháp canh sừng sững. Cờ hiệu của lãnh chúa tung bay trên tòa tháp chính, và những người lính đang thong thả rảo bước trên đỉnh nhà cổng, nơi chiếc cầu treo được hạ xuống để chào đón khách. Có lẽ dịch bệnh đã bỏ qua nơi này.</p>
 
 <p class="para-en">“Let’s stop here and see if we can get a meal,” Thomas said.</p>
 
@@ -40,7 +42,7 @@
 
 <p class="para-en">The girl shook her head obstinately, but Thomas stopped the cart and looked for a long while at the strong castle, imagining where an attacker would place siege engines and try to dig tunnels if he came up against this toothy stone beast. The hill was steep, the ground was tough-boned, and the walls were well built and hung with wooden hoardings from which defenders could work all sorts of evil against attackers. The English would have the Devil’s own time trying to get in there, if they came.</p>
 
-<p class="para-vi-sub">Cô bé ngoan cố lắc đầu, nhưng Thomas dừng chiếc xe lại rồi đăm đăm nhìn lâu đài kiên cố, thầm tưởng tượng xem kẻ địch sẽ đặt các cỗ máy công thành ở đâu và đào những đường hầm thế nào nếu gã tấn công con quái vật bằng đá tua tủa răng cưa này. Ngọn đồi thì dốc, nền đất thì rắn chắc, còn những bức tường được xây dựng vô cùng kiên cố và treo đầy những tấm chắn gỗ phòng thủ, từ đó quân giữ thành có thể giáng mọi thứ thủ đoạn độc ác xuống đầu kẻ địch. Bọn Anh sẽ phải khốn khổ khốn nạn nếu dám bén mảng đến đây tìm đường đột nhập.</p>
+<p class="para-vi-sub">Cô bé ngoan cố lắc đầu, nhưng Thomas dừng chiếc xe lại rồi đăm đăm nhìn lâu đài kiên cố, thầm tưởng tượng xem kẻ địch sẽ đặt các cỗ máy công thành ở đâu và đào những đường hầm thế nào nếu gã tấn công con quái vật bằng đá tua tủa răng cưa này. Ngọn đồi thì dốc, nền đất thì rắn chắc, còn những bức tường được xây dựng vô cùng kiên cố và treo đầy những tấm chắn gỗ phòng thủ, từ đó quân giữ thành có thể giáng mọi thứ thủ đoạn độc ác xuống đầu kẻ địch. Bọn Gã sẽ phải khốn khổ khốn nạn nếu dám bén mảng đến đây tìm đường đột nhập.</p>
 
 <p class="para-en">“Let’s goooo,” the girl whined, sounding less like a witch or a saint and more like a brat who needed the back of a hand.</p>
 
@@ -296,19 +298,19 @@
 
 <p class="para-en">The boy showed up just before the feast and shook them both awake from where they snored on the bed. They followed him to the Great Hall, which rang with the sounds of music and cheerful speech as they approached. Thomas felt ten years younger than he was, up on the balls of his feet with anticipation. The tangy, earthy smells of cooked meat and pastries brought water to their mouths as they rounded the archway and saw the hall.</p>
 
-<p class="para-vi-sub">Cậu thiếu niên xuất hiện ngay trước bữa tiệc, lay Thomas và Père Matthieu tỉnh giấc khỏi những tiếng ngáy vang dội trên giường. Họ đi theo cậu ta đến Đại sảnh, nơi vang vọng những thanh âm âm nhạc cùng tiếng nói cười rôm rả khi họ đến gần. Thomas cảm thấy mình trẻ lại chục tuổi, bước đi trên đầu mũi chân đầy háo hức. Mùi thơm nồng, đậm chất đất của thịt nướng và bánh ngọt khiến nước bọt ứa ra trong miệng khi họ vòng qua vòm cửa và nhìn thấy phòng đại tiệc.</p>
+<p class="para-vi-sub">Cậu thiếu niên xuất hiện ngay trước bữa tiệc, lay Thomas và Cha Matthieu tỉnh giấc khỏi những tiếng ngáy vang dội trên giường. Họ đi theo cậu ta đến Đại sảnh, nơi vang vọng những thanh âm âm nhạc cùng tiếng nói cười rôm rả khi họ đến gần. Thomas cảm thấy mình trẻ lại chục tuổi, bước đi trên đầu mũi chân đầy háo hức. Mùi thơm nồng, đậm chất đất của thịt nướng và bánh ngọt khiến nước bọt ứa ra trong miệng khi họ vòng qua vòm cửa và nhìn thấy phòng đại tiệc.</p>
 
 <p class="para-en">“Thank you, my God, my merciful God, that the world is still sane and happy here at least,” whispered the priest, as he caught sight of wine going from a jar with a mouth like a lion into a lady’s goblet. The herald strode over to them and embraced Thomas before announcing them both.</p>
 
-<p class="para-vi-sub">“Lạy Chúa, lạy Chúa nhân từ của con, tạ ơn Ngài vì ít nhất thế giới vẫn còn tỉnh táo và hạnh phúc ở nơi này,” Père Matthieu thì thầm khi nhìn thấy rượu từ một chiếc bình có miệng hình đầu sư tử được rót vào chiếc cốc của một phu nhân. Viên sứ giả sải bước tới chỗ họ, ôm lấy Thomas trước khi xướng tên cả hai người.</p>
+<p class="para-vi-sub">“Lạy Chúa, lạy Chúa nhân từ của con, tạ ơn Ngài vì ít nhất thế giới vẫn còn tỉnh táo và hạnh phúc ở nơi này,” Cha Matthieu thì thầm khi nhìn thấy rượu từ một chiếc bình có miệng hình đầu sư tử được rót vào chiếc cốc của một phu nhân. Viên sứ giả sải bước tới chỗ họ, ôm lấy Thomas trước khi xướng tên cả hai người.</p>
 
 <p class="para-en">“Sire, I present Sir Thomas of Picardy, and Père Matthieu of St. Martin-le-Preux. Sir Thomas has agreed to try his skill at arms tonight for our amusement and his greater glory.”</p>
 
-<p class="para-vi-sub">“Thưa đức ông, tôi xin trân trọng giới thiệu Sir Thomas xứ Picardy, và Père Matthieu xứ St. Martin-le-Preux. Sir Thomas đã đồng ý thử tài kiếm thuật tối nay để giải trí cho chúng ta và mang lại vinh quang lớn hơn cho ngài ấy.”</p>
+<p class="para-vi-sub">“Thưa đức ông, tôi xin trân trọng giới thiệu Ngài Thomas xứ Picardy, và Cha Matthieu xứ St. Martin-le-Preux. Ngài Thomas đã đồng ý thử tài kiếm thuật tối nay để giải trí cho chúng ta và mang lại vinh quang lớn hơn cho ngài ấy.”</p>
 
 <p class="para-en">The lord of the castle, a stunted but ferocious leonine man with little black eyes, looked up from his conversation with a Germanic-looking knight and grinned a black-toothed grin at Thomas and the priest. A plump, black-haired young woman with a high forehead sat next to him, seeming half-asleep and indifferent to everything.</p>
 
-<p class="para-vi-sub">Chúa tể của lâu đài, một người đàn ông thấp lùn nhưng dữ dội như sư tử với đôi mắt đen láy nhỏ xíu, ngẩng lên khỏi cuộc trò chuyện với một hiệp sĩ trông có vẻ người gốc German, nhe hàm răng đen xì cười với Thomas cùng Père Matthieu. Ngồi cạnh hắn là một phụ nữ trẻ mập mạp, tóc đen với phần trán dô cao, trông có vẻ nửa tỉnh nửa mê và thờ ơ với mọi thứ.</p>
+<p class="para-vi-sub">Chúa tể của lâu đài, một người đàn ông thấp lùn nhưng dữ dội như sư tử với đôi mắt đen láy nhỏ xíu, ngẩng lên khỏi cuộc trò chuyện với một hiệp sĩ trông có vẻ người gốc German, nhe hàm răng đen xì cười với Thomas cùng Cha Matthieu. Ngồi cạnh hắn là một phụ nữ trẻ mập mạp, tóc đen với phần trán dô cao, trông có vẻ nửa tỉnh nửa mê và thờ ơ với mọi thứ.</p>
 
 <p class="para-en">“Any man who has hardened himself with the practice of arms is welcome here. Next, any woman at all. After that, certain musicians and priests,” he said, following his jest with a roar of laughter that others around him quickly mimicked. “You are the fourth man. Now we can have our little sport tomorrow. I hear you ride a mule.”</p>
 
@@ -320,7 +322,7 @@
 
 <p class="para-en">“That wouldn’t stop a proper horse! Well, then, you shall have one of mine. Have you an armorer?”</p>
 
-<p class="para-vi-sub">“Điều đó không thể cản bước một hiệp sĩ chân chính! Chà, vậy thì ngươi sẽ lấy một con trong chuồng của ta. Ngươi có thợ rèn giáp không?”</p>
+<p class="para-vi-sub">“Điều đó không thể cản bước một con ngựa chiến thực thụ! Chà, vậy thì ngươi sẽ lấy một con trong chuồng của ta. Ngươi có thợ rèn giáp không?”</p>
 
 <p class="para-en">“I have only my armor, my sword, and this priest.”</p>
 
@@ -340,11 +342,11 @@
 
 <p class="para-en">Everyone laughed, except Thomas and the priest.</p>
 
-<p class="para-vi-sub">Tất cả mọi người đều cười lớn, ngoại trừ Thomas và Père Matthieu.</p>
+<p class="para-vi-sub">Tất cả mọi người đều cười lớn, ngoại trừ Thomas và Cha Matthieu.</p>
 
 <p class="para-en">The lord noted this, said, “How dull,” pointed at them, and flicked his hand. Little Simon sat them at one of the far arms of the great U-shaped table. The hurdy-gurdy played loudly, and conversation resumed. Kitchen women brought a basin around from person to person so hands might be washed, and then the herald announced, “Sir Théobald de Barentin and his squire, François.” Simon placed them at the other arm of the U, across from Thomas and the priest.</p>
 
-<p class="para-vi-sub">Gã lãnh chúa nhận thấy điều đó, bèn cất tiếng, “Thật tẻ nhạt,” đoạn chỉ tay về phía họ rồi búng tay một cái. Bé Simon liền xếp họ ngồi ở một trong hai nhánh xa nhất của chiếc bàn hình chữ U khổng lồ. Tiếng đàn vĩ cầm bánh xe lại vang lên rộn rã, những cuộc trò chuyện tiếp diễn. Các phụ bếp bưng một chậu nước đi vòng quanh từ người này sang người khác để rửa tay, rồi vị quản gia xướng lớn, “Théobald de Barentin và cận vệ của ngài, François.” Simon xếp họ ngồi ở nhánh bên kia của chữ U, đối diện với Thomas và Père Matthieu.</p>
+<p class="para-vi-sub">Gã lãnh chúa nhận thấy điều đó, bèn cất tiếng, “Thật tẻ nhạt,” đoạn chỉ tay về phía họ rồi búng tay một cái. Bé Simon liền xếp họ ngồi ở một trong hai nhánh xa nhất của chiếc bàn hình chữ U khổng lồ. Tiếng đàn vĩ cầm bánh xe lại vang lên rộn rã, những cuộc trò chuyện tiếp diễn. Các phụ bếp bưng một chậu nước đi vòng quanh từ người này sang người khác để rửa tay, rồi vị quản gia xướng lớn, “Théobald de Barentin và cận vệ của ngài, François.” Simon xếp họ ngồi ở nhánh bên kia của chữ U, đối diện với Thomas và Cha Matthieu.</p>
 
 <p class="para-en">This Théobald looked familiar; he was a little younger than Thomas, with sandy hair, a small patch of beard on his chin, and clever bug-eyes made for mockery. The squire was a dandy. Théobald saw Thomas looking at him, winked quickly, then whispered something to the squire. The squire snickered.</p>
 
@@ -484,7 +486,7 @@
 
 <p class="para-en">“Very well,” the seigneur said, in a mildly conciliatory tone, “the priest need not speak Latin for us. But he shall have no brains until he does. And no wine until he has brains.”</p>
 
-<p class="para-vi-sub">“Được thôi,” tên lãnh chúa nói với giọng ôn hòa hơn một chút, “vị linh mục không cần phải nói tiếng Latinh cho chúng ta nghe. Nhưng lão sẽ chẳng có chút khôn ngoan nào cho đến khi chịu nói. Và cũng đừng hòng có một giọt rượu nào nếu chưa khôn ra.”</p>
+<p class="para-vi-sub">“Được thôi,” tên lãnh chúa nói với giọng ôn hòa hơn một chút, “vị linh mục không cần phải nói tiếng Latinh cho chúng ta nghe. Nhưng lão sẽ chẳng được miếng óc nào cho đến khi chịu nói. Và cũng đừng hòng có một giọt rượu nào nếu chưa ăn óc.”</p>
 
 <p class="para-en">So saying, he turned his back and walked the spoon back toward the Three Kings.</p>
 
@@ -552,7 +554,7 @@
 
 <p class="para-en">“Jesus Christ, you are a bugger,” Thomas laughed, though there was no laughter in his eyes.</p>
 
-<p class="para-vi-sub">“Lạy Chúa Jesus, cha đúng là một linh mục đồng tính,” Thomas cười lớn, dẫu trong ánh mắt gã chẳng hề có chút vui vẻ nào.</p>
+<p class="para-vi-sub">“Lạy Chúa Giê-su, cha đúng là một linh mục đồng tính,” Thomas cười lớn, dẫu trong ánh mắt gã chẳng hề có chút vui vẻ nào.</p>
 
 <p class="para-en">“No! Just. The music. I am enraptured with it. I have never heard its equal,” the priest said. A fat drop of sweat fell from his nose. “Or, almost never.”</p>
 
@@ -560,7 +562,7 @@
 
 <p class="para-en">Thomas noticed the bored gaze of the woman who sat beside the seigneur upon him now. The fire from the hearth and many torches made her headpiece twinkle hypnotically. She was beautiful, more so than he had noticed before. He raised his goblet slightly in salute to her, which she answered by dipping her thumb into a monkey’s head and putting that thumb into her mouth. Thomas saw her tongue flicker for just a moment and knew that the wound he got in St. Martin-le-Preux was completely healed.</p>
 
-<p class="para-vi-sub">Lúc này, Thomas nhận ra ánh mắt chán chường của người phụ nữ ngồi cạnh tên lãnh chúa đang hướng về phía mình. Ánh lửa từ lò sưởi và những ngọn đuốc khiến chiếc mũ đội đầu của cô ta lấp lánh đầy vẻ thôi miên. Cô ta rất đẹp, đẹp hơn nhiều so với những gì gã để ý ban đầu. Gã nâng khẽ chiếc vóc để chào cô ta, và để đáp lại, cô ta nhúng ngón cái vào đầu một con khỉ rồi đưa ngón tay đó vào miệng. Thomas thấy lưỡi cô ta khẽ lướt qua trong khoảnh khắc và biết chắc rằng vết thương gã hứng chịu tại St. Martin-le-Preux đã hoàn toàn lành lặn.</p>
+<p class="para-vi-sub">Lúc này, Thomas nhận ra ánh mắt chán chường của người phụ nữ ngồi cạnh tên lãnh chúa đang hướng về phía mình. Ánh lửa từ lò sưởi và những ngọn đuốc khiến chiếc mũ đội đầu của cô ta lấp lánh đầy vẻ thôi miên. Cô ta rất đẹp, đẹp hơn nhiều so với những gì gã để ý ban đầu. Gã nâng khẽ chiếc cốc để chào cô ta, và để đáp lại, cô ta nhúng ngón cái vào đầu một con khỉ rồi đưa ngón tay đó vào miệng. Thomas thấy lưỡi cô ta khẽ lướt qua trong khoảnh khắc và biết chắc rằng vết thương gã hứng chịu tại St. Martin-le-Preux đã hoàn toàn lành lặn.</p>
 
 <p class="para-en">“I think the lord’s daughter likes you,” said the man next to Thomas.</p>
 
@@ -624,7 +626,7 @@
 
 <p class="para-en">“Yes, you know. The very tall, handsome one who gave you several stillbirths, then went off to die in Picardy.”</p>
 
-<p class="para-vi-sub">“Ừ, cô biết đấy. Gã cao lớn, đẹp trai, kẻ đã khiến cô sinh non mấy bận rồi bỏ đi chết ở xứ Picardy ấy.”</p>
+<p class="para-vi-sub">“Ừ, cô biết đấy. Gã cao lớn, đẹp trai, kẻ đã khiến cô thai chết lưu mấy bận rồi bỏ đi chết ở xứ Picardy ấy.”</p>
 
 <p class="para-en">“Ah. Him. His name was…”</p>
 
@@ -656,7 +658,7 @@
 
 <p class="para-en">He banged his fist on the table. Nobody noticed, so he banged his wooden goblet on the table, splashing wine all over himself and the priest. The laughter died off to a trickle.</p>
 
-<p class="para-vi-sub">Gã đập mạnh một đấm xuống bàn. Chẳng ai để ý đến điều đó, thế là gã đập chiếc vóc bằng gỗ của mình xuống mặt bàn, làm rượu văng tung tóe lên người gã và vị linh mục. Tiếng cười lớn thưa dần rồi tắt hẳn.</p>
+<p class="para-vi-sub">Gã đập mạnh một đấm xuống bàn. Chẳng ai để ý đến điều đó, thế là gã đập chiếc cốc bằng gỗ của mình xuống mặt bàn, làm rượu văng tung tóe lên người gã và vị linh mục. Tiếng cười lớn thưa dần rồi tắt hẳn.</p>
 
 <p class="para-en">“You go too far!” he shouted at his fellow celebrants. “You injure the memory of a worthy man.” He was swaying.</p>
 
@@ -676,7 +678,7 @@
 
 <p class="para-en">At this he belched even more forcefully than Euphémie had.</p>
 
-<p class="para-vi-sub">Nói đến đây, gã ta còn nấc cụt một cú mạnh bạo hơn cả tiếng ợ của Euphémie lúc nãy.</p>
+<p class="para-vi-sub">Nói đến đây, gã ta còn ợ một cú mạnh bạo hơn cả tiếng ợ của Euphémie lúc nãy.</p>
 
 <p class="para-en">Everyone laughed.</p>
 
@@ -840,7 +842,7 @@
 
 <p class="para-en">The figure shifted again, pulling the blanket half off itself, revealing the very pale, moley back of the lord’s daughter. Something growled from the lower half of the bed. He looked up to see a tiny dog curled between his mistress’s feet, growling a warning at him. He growled back at it, then reclined. The room smelled like hot cunt and red wine vomit. He checked over his side of the bed and confirmed his suspicion that he had been the source of the latter.</p>
 
-<p class="para-vi-sub">Hình bóng ấy lại cựa quậy, kéo tung một nửa chiếc chăn ra, để lộ tấm lưng trắng bệch lấm tấm nốt ruồi của cô con gái lãnh chúa. Có tiếng gầm gừ phát ra từ nửa cuối chiếc giường. Gã ngước lên và nhìn thấy một con chó nhỏ xíu đang cuộn tròn giữa đôi chân của tình nhân, nhe răng gầm gừ cảnh cáo gã. Gã gầm gừ đáp trả nó, rồi ngả người nằm xuống. Căn phòng nồng nặc mùi da thịt đàn bà ẩm nóng và bãi nôn rượu vang đỏ. Gã liếc nhìn sang phía bên kia giường và xác nhận nghi ngờ của mình rằng gã chính là tác giả của thứ mùi sau.</p>
+<p class="para-vi-sub">Hình bóng ấy lại cựa quậy, kéo tung một nửa chiếc chăn ra, để lộ tấm lưng trắng bệch lấm tấm nốt ruồi của cô con gái lãnh chúa. Có tiếng gầm gừ phát ra từ nửa cuối chiếc giường. Gã ngước lên và nhìn thấy một con chó nhỏ xíu đang cuộn tròn giữa đôi chân của cô chủ nó, nhe răng gầm gừ cảnh cáo gã. Gã gầm gừ đáp trả nó, rồi ngả người nằm xuống. Căn phòng nồng nặc mùi da thịt đàn bà ẩm nóng và bãi nôn rượu vang đỏ. Gã liếc nhìn sang phía bên kia giường và xác nhận nghi ngờ của mình rằng gã chính là tác giả của thứ mùi sau.</p>
 
 <p class="para-en">Fragments of the night’s events came to him in watery flashes:</p>
 
@@ -920,7 +922,7 @@
 
 <p class="para-en">“Don’t just gawk at us. And don’t get too attached to it. Sir Théobald will smash it all into junk, like as not, and you with it. He fights with a mace, and he’s quick as a fish from a dead man’s skull.”</p>
 
-<p class="para-vi-sub">“Đừng có đứng trố mắt ra nhìn bọn tao thế chứ. Và đừng có gắn bó quá với nó đấy. Sir Théobald thế nào cũng đập nát bét nó ra thành đống sắt vụn thôi, và cả mày nữa đấy. Lão ta chiến đấu bằng một cây chùy, và lão nhanh như một con cá trốn trong hộp sọ của kẻ chết.”</p>
+<p class="para-vi-sub">“Đừng có đứng trố mắt ra nhìn bọn tao thế chứ. Và đừng có gắn bó quá với nó đấy. Ngài Théobald thế nào cũng đập nát bét nó ra thành đống sắt vụn thôi, và cả mày nữa đấy. Lão ta chiến đấu bằng một cây chùy, và lão nhanh như một con cá trốn trong hộp sọ của kẻ chết.”</p>
 
 <p class="para-en">Thomas nodded at them and let them begin.</p>
 
@@ -944,7 +946,7 @@
 
 <p class="para-en">“That’s what we say, Sir Thomas,” the older armorer said. “And if it won’t let you fuck it, cut its throat. Hey, Jacmel, pass us down his sword. He’ll want that cleaned, too.”</p>
 
-<p class="para-vi-sub">“Bọn tao cũng nghĩ thế, Sir Thomas,” gã thợ giáp lớn tuổi nói. “Và nếu ả không chịu cho mày đụng vào, thì hãy cắt cổ ả đi. Này Jacmel, ném cho tao thanh kiếm của hắn xem nào. Hắn chắc cũng muốn được lau sạch cả nó nữa đấy.”</p>
+<p class="para-vi-sub">“Bọn tao cũng nghĩ thế, Ngài Thomas,” gã thợ giáp lớn tuổi nói. “Và nếu ả không chịu cho mày đụng vào, thì hãy cắt cổ ả đi. Này Jacmel, ném cho tao thanh kiếm của hắn xem nào. Hắn chắc cũng muốn được lau sạch cả nó nữa đấy.”</p>
 
 <p class="para-en">The other man handed him the sword, and the armorer only half unsheathed it before he sheathed it again and put it down on his arming table.</p>
 
@@ -980,7 +982,7 @@
 
 <p class="para-en">He went out of the tent and saw the mottled charger he was meant to ride. A gray-haired, long-headed squire in an ill-fitting jerkin and loose hose held the reins, and the man was so drunk he could barely stand. A second look at the ridiculous squire showed him to be Matthieu Hanicotte, the priest.</p>
 
-<p class="para-vi-sub">Thomas bước ra khỏi lều và nhìn thấy con chiến mã đốm mà gã phải cưỡi. Một tên cận vệ tóc hoa râm, mặt dài lê thê mặc chiếc áo chẽn chật ních và quần bó lỏng lẻo đang cầm dây cương, gã say khướt đến mức đứng còn chẳng vững. Nhìn kỹ lại tên cận vệ nực cười ấy, Thomas nhận ra đó chính là Père Matthieu, vị linh mục.</p>
+<p class="para-vi-sub">Thomas bước ra khỏi lều và nhìn thấy con chiến mã đốm mà gã phải cưỡi. Một tên cận vệ tóc hoa râm, mặt dài lê thê mặc chiếc áo chẽn chật ních và quần bó lỏng lẻo đang cầm dây cương, gã say khướt đến mức đứng còn chẳng vững. Nhìn kỹ lại tên cận vệ nực cười ấy, Thomas nhận ra đó chính là Cha Matthieu, vị linh mục.</p>
 
 <p class="para-en">The sound of something punching through armor came from the tournament field, and the crowd loosed an impressed HOOOOOOAAAAA!</p>
 
@@ -988,7 +990,7 @@
 
 <p class="para-en">Thomas’s borrowed horse turned to look at him, and Matthieu motioned toward the saddle. Thomas mounted.</p>
 
-<p class="para-vi-sub">Con ngựa đi mượn của Thomas quay đầu nhìn gã, và Père Matthieu ra hiệu về phía yên ngựa. Thomas leo lên yên.</p>
+<p class="para-vi-sub">Con ngựa đi mượn của Thomas quay đầu nhìn gã, và Cha Matthieu ra hiệu về phía yên ngựa. Thomas leo lên yên.</p>
 
 <p class="para-en">“Are you yourself, or a devil?” Thomas asked, putting on his tournament helmet.</p>
 
@@ -996,7 +998,7 @@
 
 <p class="para-en">“I don’t know,” he slurred, “but I’m fairly sure there’s a devil out there.”</p>
 
-<p class="para-vi-sub">“Ta không biết,” Père Matthieu ngọng nghịu nói, “nhưng ta khá chắc là ngoài kia có một con quỷ đấy.”</p>
+<p class="para-vi-sub">“Ta không biết,” Cha Matthieu ngọng nghịu nói, “nhưng ta khá chắc là ngoài kia có một con quỷ đấy.”</p>
 
 <p class="para-en">A horrible shriek came from the field then. The crowd went, “HO-ooooooooo,” the way a crowd will when something awful has happened to a man. The squire-priest grabbed a lance from where it leaned against a rail and handed it to Thomas, taking up two spares as well. Thomas looked down the shaft at the point; it was a war point, sharp and deadly, not the blunted quartet of knobs one used in tourneys.</p>
 
@@ -1008,11 +1010,11 @@
 
 <p class="para-en">“I wish that were all we risked here,” Matthieu said.</p>
 
-<p class="para-vi-sub">“Ta ước gì đó là tất cả những gì chúng ta đang mạo hiểm ở đây,” Père Matthieu nói.</p>
+<p class="para-vi-sub">“Ta ước gì đó là tất cả những gì chúng ta đang mạo hiểm ở đây,” Cha Matthieu nói.</p>
 
 <p class="para-en">He turned the horse and brought it onto the trampled sod of the list.</p>
 
-<p class="para-vi-sub">Père Matthieu quay đầu con ngựa và thúc nó tiến vào bãi cỏ đã bị giày xéo của đấu trường.</p>
+<p class="para-vi-sub">Thomas quay đầu con ngựa và thúc nó tiến vào bãi cỏ đã bị giày xéo của đấu trường.</p>
 
 <p class="para-en">“Oh, for Christ’s sake,” he said under his breath.</p>
 
@@ -1104,11 +1106,11 @@
 
 <p class="para-en">“Forgive me, Sir Thomas,” the seigneur said. “I didn’t know my horse was a fucking coward.”</p>
 
-<p class="para-vi-sub">“Thứ lỗi cho ta, Sir Thomas,” vị lãnh chúa nói. “Ta không biết con ngựa của mình lại là một kẻ hèn nhát khốn nạn đến thế.”</p>
+<p class="para-vi-sub">“Thứ lỗi cho ta, Ngài Thomas,” vị lãnh chúa nói. “Ta không biết con ngựa của mình lại là một kẻ hèn nhát khốn nạn đến thế.”</p>
 
 <p class="para-en">Thomas crabbed his way to his feet. Why wasn’t his squire helping him up? He removed his borrowed helmet and looked back down the list. He saw Matthieu now, lolling against a rail, his head tipped back. The viol player from before was pouring wine down his throat, his free hand rubbing the older man’s crotch.</p>
 
-<p class="para-vi-sub">Thomas lết người đứng dậy bằng cả tay lẫn chân. Sao tên cận vệ của gã lại không ra đỡ cơ chứ? Gã tháo chiếc mũ giáp mượn tạm ra và nhìn ngược về phía bãi đấu. Gã thấy Père Matthieu lúc này đang ngả người ra lan can, đầu ngửa về phía sau. Tên chơi đàn vĩ cầm hồi nãy đang rót rượu vào cổ họng vị linh mục, tay kia thì xoa bóp đũng quần của ông già.</p>
+<p class="para-vi-sub">Thomas lết người đứng dậy bằng cả tay lẫn chân. Sao tên cận vệ của gã lại không ra đỡ cơ chứ? Gã tháo chiếc mũ giáp mượn tạm ra và nhìn ngược về phía bãi đấu. Gã thấy Cha Matthieu lúc này đang ngả người ra lan can, đầu ngửa về phía sau. Tên chơi đàn vĩ cầm hồi nãy đang rót rượu vào cổ họng vị linh mục, tay kia thì xoa bóp đũng quần của ông già.</p>
 
 <p class="para-en">The lord barked, “On foot!” and now Thomas turned and saw the other knight stomping toward him, swinging a flanged mace, his helmet also off.</p>
 
@@ -1200,7 +1202,7 @@
 
 <p class="para-en">He fell into the sea when an English ship rammed into the ship he was on. He was the best fighter in Normandy, but he was not stabbed or shot with arrows. He just slipped on the wet deck and fell into the water, where his armor pulled him under. Thomas’s lord had told his men before they met the English at Crécy, to remind them that no death was inglorious when suffered in the field.</p>
 
-<p class="para-vi-sub">Hắn ngã xuống biển khi một chiến thuyền Anh đâm sầm vào con tàu hắn đang đứng. Hắn là chiến thủ cự phách nhất xứ Normandy, nhưng hắn không hề bị đâm hay trúng tên. Hắn chỉ trượt chân trên boong tàu ướt sũng rồi rơi xuống nước, nơi bộ giáp nặng nề kéo chìm hắn xuống đáy. Lãnh chúa của Thomas từng dặn dò binh lính trước khi đối đầu với quân Anh ở Crécy, để nhắc nhở họ rằng không có cái chết nào là nhục nhã khi ngã xuống trên chiến trường.</p>
+<p class="para-vi-sub">Hắn ngã xuống biển khi một chiến thuyền Gã đâm sầm vào con tàu hắn đang đứng. Hắn là chiến thủ cự phách nhất xứ Normandy, nhưng hắn không hề bị đâm hay trúng tên. Hắn chỉ trượt chân trên boong tàu ướt sũng rồi rơi xuống nước, nơi bộ giáp nặng nề kéo chìm hắn xuống đáy. Lãnh chúa của Thomas từng dặn dò binh lính trước khi đối đầu với quân Gã ở Crécy, để nhắc nhở họ rằng không có cái chết nào là nhục nhã khi ngã xuống trên chiến trường.</p>
 
 <p class="para-en">Light was coming into the sky.</p>
 
@@ -1224,7 +1226,7 @@
 
 <p class="para-en">Théobald lashed madly with his mace now, and Thomas blocked or avoided all but one blow, which he stepped into at the last instant to avoid taking the head of the mace; instead he caught the shaft across his jaw, which broke.</p>
 
-<p class="para-vi-sub">Théobald điên cuồng vung chùy chiến, và Thomas đỡ hoặc né được tất cả trừ một đòn duy nhất mà anh đành lao người vào phút chót để tránh lãnh trọn đầu chùy; thay vào đó, anh dính trọn cán chùy đập ngang vào hàm, làm nó gãy vụn.</p>
+<p class="para-vi-sub">Théobald điên cuồng vung chùy chiến, và Thomas đỡ hoặc né được tất cả trừ một đòn duy nhất mà gã đành lao người vào phút chót để tránh lãnh trọn đầu chùy; thay vào đó, gã dính trọn cán chùy đập ngang vào hàm, làm nó gãy vụn.</p>
 
 <p class="para-en">“Hurry,” screamed the mob, which had begun running off the stands toward the combatants.</p>
 
@@ -1236,7 +1238,7 @@
 
 <p class="para-en">The crowd of finely dressed corpses moved closer. One of the monkey-things tugged the armor off his foot and bit it.</p>
 
-<p class="para-vi-sub">Đám đông những thây ma ăn vận lộng lẫy tiến lại gần hơn. Một trong những sinh vật hình khỉ giật chiếc giáp ở chân anh ra rồi ngoạm lấy.</p>
+<p class="para-vi-sub">Đám đông những thây ma ăn vận lộng lẫy tiến lại gần hơn. Một trong những sinh vật hình khỉ giật chiếc giáp ở chân gã ra rồi ngoạm lấy.</p>
 
 <p class="para-en">Thomas held his sword up.</p>
 
@@ -1256,7 +1258,7 @@
 
 <p class="para-en">Thomas was lying in a cow field, holding up his sword, dressed in his rusty armor. Neither his arm nor his rib nor his jaw were broken. A rusted plow stood where the lion-devil had been, one of its spars hanging at the angle of the axe it had just been holding. A dead sheep lay in exactly the position the corpse of Sir Théobald had assumed when he collapsed. A small Norman tower, long abandoned and crumbling, stood where the mighty castle had been when they first saw it at dusk. The priest, lying facedown in his robes, was breathing heavily in sleep.</p>
 
-<p class="para-vi-sub">Thomas đang nằm ngửa trên một bãi cỏ chăn bò, tay giơ cao thanh gươm, mình khoác bộ giáp rỉ sét. Cả cánh tay, xương sườn lẫn quai hàm của anh đều không hề bị gãy. Một chiếc cày rỉ sét đứng sừng sững ở nơi con quỷ sư tử từng đứng, một tay càng của nó chĩa ra theo góc độ của chiếc rìu mà Théobald vừa cầm. Một con cừu chết nằm đúng tư thế mà cái xác của ngài Théobald đã ngã xuống khi gục ngã. Một ngọn tháp Norman nhỏ bé, bị bỏ hoang từ lâu và đang đổ nát, đứng ngay chỗ tòa lâu đài nguy nga từng hiện ra khi họ trông thấy nó vào lúc chạng vạng. Vị linh mục đang nằm úp mặt trong bộ tu phục, thở hồng hộc trong giấc ngủ.</p>
+<p class="para-vi-sub">Thomas đang nằm ngửa trên một bãi cỏ chăn bò, tay giơ cao thanh gươm, mình khoác bộ giáp rỉ sét. Cả cánh tay, xương sườn lẫn quai hàm của gã đều không hề bị gãy. Một chiếc cày rỉ sét đứng sừng sững ở nơi con quỷ sư tử từng đứng, một tay càng của nó chĩa ra theo góc độ của chiếc rìu mà con quỷ sư tử vừa cầm. Một con cừu chết nằm đúng tư thế mà cái xác của ngài Théobald đã ngã xuống khi gục ngã. Một ngọn tháp Norman nhỏ bé, bị bỏ hoang từ lâu và đang đổ nát, đứng ngay chỗ tòa lâu đài nguy nga từng hiện ra khi họ trông thấy nó vào lúc chạng vạng. Vị linh mục đang nằm úp mặt trong bộ tu phục, thở hồng hộc trong giấc ngủ.</p>
 
 <p class="para-en">“A whoring dream,” he said.</p>
 

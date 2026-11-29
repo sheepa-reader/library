@@ -1,5 +1,7 @@
 *Phần I*
 
+
+
 # CHƯƠNG HAI
 
 Thomas và cô bé ngủ trong một cái kho lúa trên những đống cỏ khô mục nát khác nhau, còn Jacquot bị trói trong chuồng lừa cũ. Gã không gây rắc rối vào buổi tối vì gã biết mình đã suýt chết đến nhường nào, nhưng gần sáng gã quên mất và đánh thức Thomas dậy.
@@ -28,7 +30,7 @@ Rồi gã lại không im lặng nữa.
 
 “Sao ngài có thể ngủ được khi lũ chim chóc cứ kêu râm ran thế? Lại thêm hai kẻ đang nằm chết kìa. Ít ra ngài cũng phải vuốt mắt cho họ chứ?”
 
-“Không. Bọn họ sẽ muốn nhìn thấy Chúa Jesus đang đến.”
+“Không. Bọn họ sẽ muốn nhìn thấy Chúa Giê-su đang đến.”
 
 “Ít ra con gà trống cũng chết rồi. Có một chuyện đáng mừng đấy chứ. Ngài sẽ để lại cho tôi thanh kiếm và cái nỏ chứ?”
 
@@ -46,15 +48,15 @@ Thomas đứng dậy.
 
 “Quá muộn rồi.”
 
-Anh bước tới chỗ Jacquot và đấm gã bằng nắm đấm bọc sắt cho đến khi gã bất tỉnh và đại tiện ra quần.
+Gã bước tới chỗ Jacquot và đấm gã bằng nắm đấm bọc sắt cho đến khi gã bất tỉnh và đại tiện ra quần.
 
-Mùi hôi thối làm Thomas khó chịu, thế nên anh bước ra cửa kho lúa và hít thở bầu không khí buổi sáng vừa mát mẻ lại vừa trong lành. Vài ngôi sao nhỏ đang lấp lánh trên bầu trời quang đãng vừa bắt đầu hửng sáng ở phương Đông. Trời quá sáng để nhìn thấy sao chổi, và anh cảm thấy nhẹ nhõm vì điều đó. Anh chẳng muốn phải bận tâm thêm điều gì nữa vào lúc này.
+Mùi hôi thối làm Thomas khó chịu, thế nên gã bước ra cửa kho lúa và hít thở bầu không khí buổi sáng vừa mát mẻ lại vừa trong lành. Vài ngôi sao nhỏ đang lấp lánh trên bầu trời quang đãng vừa bắt đầu hửng sáng ở phương Đông. Trời quá sáng để nhìn thấy sao chổi, và anh cảm thấy nhẹ nhõm vì điều đó. Gã chẳng muốn phải bận tâm thêm điều gì nữa vào lúc này.
 
-Cô bé đang phát ra những âm thanh trong giấc ngủ, thoạt đầu chỉ là những tiếng ú ớ, nhưng rồi con bé nói, “Cha ơi… Cha ơi… Bọn chúng nhìn cha qua bức tranh kìa. Mấy đứa trẻ… là lũ quỷ. Tránh xa nó ra đi.” Thomas liền đánh thức con bé dậy, bàn tay khổng lồ của anh ôm trọn lấy vai nó khi anh lay người nó.
+Cô bé đang phát ra những âm thanh trong giấc ngủ, thoạt đầu chỉ là những tiếng ú ớ, nhưng rồi con bé nói, “Cha ơi… Cha ơi… Bọn chúng nhìn cha qua bức tranh kìa. Mấy đứa trẻ… là lũ quỷ. Tránh xa nó ra đi.” Thomas liền đánh thức con bé dậy, bàn tay khổng lồ của gã ôm trọn lấy vai nó khi gã lay người nó.
 
-Thoạt đầu con bé ngước nhìn anh đầy cảnh giác, rồi nó nhớ ra anh là người đã bảo vệ mình. Sau đó nó nhớ lại nhiều hơn và trông có vẻ sắp khóc.
+Thoạt đầu con bé ngước nhìn gã đầy cảnh giác, rồi nó nhớ ra gã là người đã bảo vệ mình. Sau đó nó nhớ lại nhiều hơn và trông có vẻ sắp khóc.
 
-“Không nước mắt,” anh nói. “Và không nhắc gì đến quỷ sứ.”
+“Không nước mắt,” gã nói. “Và không nhắc gì đến quỷ sứ.”
 
 “Cháu sẽ cố gắng không khóc,” con bé nói. “Nhưng cháu không chắc mình kìm được.”
 
@@ -72,15 +74,15 @@ Con bé đứng dậy, phủi rơm bám trên mái tóc rối bù.
 
 “Vâng,” con bé nói. “Cháu nghĩ điều đó đúng.”
 
-Thomas bước đến chỗ bàn tay bị đứt lìa của gã béo vẫn đang nắm chặt cây búa chiến. Anh cố tháo những ngón tay đã cứng đờ ra, rồi bỏ cuộc và túm lấy phần cán búa phía trên chúng, mang nó đến chỗ cây nỏ của Jacquot đang nằm. Con bé tưởng anh sẽ đập nát cái nỏ, nhưng thay vào đó anh lại đập nát phần tay quay lên dây nỏ nằm bên cạnh, đánh tơi nó thành một đống phế liệu.
+Thomas bước đến chỗ bàn tay bị đứt lìa của gã béo vẫn đang nắm chặt cây búa chiến. Gã cố tháo những ngón tay đã cứng đờ ra, rồi bỏ cuộc và túm lấy phần cán búa phía trên chúng, mang nó đến chỗ cây nỏ của Jacquot đang nằm. Con bé tưởng gã sẽ đập nát cái nỏ, nhưng thay vào đó gã lại đập nát phần tay quay lên dây nỏ nằm bên cạnh, đánh tơi nó thành một đống phế liệu.
 
-“Sao lại không đập nỏ?” cô bé hỏi. Anh nhìn con bé đang đứng với đôi tay và đôi chân mảnh dẻ và nghĩ thật kỳ lạ khi trẻ con lại nhỏ bé đến thế, và rằng chúng coi điều đó là bình thường. Anh không thể nhớ nổi hồi nhỏ mình trông ra sao. Trông anh như thế nào trong mắt con bé, khi đứng sừng sững cao hơn nó và cầm cây búa chết chóc ấy? Cảm giác thế nào khi biết rằng sống hay chết đều nằm ở sự bất chợt của những kẻ khổng lồ xung quanh mình?
+“Sao lại không đập nỏ?” cô bé hỏi. Gã nhìn con bé đang đứng với đôi tay và đôi chân mảnh dẻ và nghĩ thật kỳ lạ khi trẻ con lại nhỏ bé đến thế, và rằng chúng coi điều đó là bình thường. Gã không thể nhớ nổi hồi nhỏ mình trông ra sao. Trông gã như thế nào trong mắt con bé, khi đứng sừng sững cao hơn nó và cầm cây búa chết chóc ấy? Cảm giác thế nào khi biết rằng sống hay chết đều nằm ở sự bất chợt của những kẻ khổng lồ xung quanh mình?
 
 “Sao lại không đập nỏ?” con bé hỏi lại, giọng lớn hơn một chút.
 
 “Nó quá đẹp. Người Ý đã chế tạo ra nó và nó có thể bắn thủng áo giáp xích như xuyên qua vỏ trứng vậy.”
 
-Đúng là một vật phẩm tuyệt đẹp, phần tay cầm bằng gỗ anh đào đánh bóng được khảm những mảnh ngà voi chạm khắc mô tả Bữa Tiệc Ly.
+Đúng là một vật phẩm tuyệt đẹp, phần tay cầm bằng gỗ gã đào đánh bóng được khảm những mảnh ngà voi chạm khắc mô tả Bữa Tiệc Ly.
 
 “Hắn ta sẽ dùng nó để giết ngài.”
 
@@ -96,13 +98,13 @@ Thomas bước đến chỗ bàn tay bị đứt lìa của gã béo vẫn đang
 
 “Cháu đi thật mà.”
 
-“Chúng ta sẽ bàn chuyện đó sau một phút nữa. Nhưng hắn không thể lên dây chiếc nỏ cho đến khi tìm được một chiếc tay quay lên dây nỏ khác. Hắn không đủ sức khỏe. Địa Ngục, Samson còn chẳng đủ sức nữa là.”
+“Chúng ta sẽ bàn chuyện đó sau một phút nữa. Nhưng hắn không thể lên dây chiếc nỏ cho đến khi tìm được một chiếc tay quay lên dây nỏ khác. Hắn không đủ sức. Ngay cả ta cũng không đủ sức. Khốn kiếp, Samson còn chẳng đủ sức nữa là.”
 
 Con bé bước đến gần Thomas hơn.
 
-“Đừng thề thốt.”
+“Đừng chửi thề.”
 
-“Mặc kệ chứ. Ta thích thề thế nào thì thề.”
+“Mặc kệ chứ. Ta thích chửi thế nào thì chửi.”
 
 “Thật là…”
 
@@ -118,13 +120,13 @@ Con bé bước đến gần Thomas hơn.
 
 “Sao ngài không mang theo cây nỏ?”
 
-Cây cung sẽ rất hữu ích cho việc săn bắn nếu Thomas có chút tài nghệ nào với nó, ngặt nỗi anh lại không có. Thomas bắn trượt hầu như mọi con hươu, chim cút và thỏ từng nhắm tới bằng cung hay nỏ, và anh không thích đâm những con hươu hoảng sợ bị bầy chó săn dồn vào góc. Món duy nhất anh thích săn là heo rừng, bởi vì heo rừng sẽ quay lại chiến đấu với anh cho đến khi anh phóng ngọn giáo ngập sâu vào thân chúng. Đó là thứ duy nhất mà Thomas có năng khiếu.
+Cây cung sẽ rất hữu ích cho việc săn bắn nếu Thomas có chút tài nghệ nào với nó, ngặt nỗi gã lại không có. Thomas bắn trượt hầu như mọi con hươu, chim cút và thỏ từng nhắm tới bằng cung hay nỏ, và gã không thích đâm những con hươu hoảng sợ bị bầy chó săn dồn vào góc. Món duy nhất gã thích săn là heo rừng, bởi vì heo rừng sẽ quay lại chiến đấu với gã cho đến khi gã phóng ngọn giáo ngập sâu vào thân chúng. Đó là thứ duy nhất mà Thomas có năng khiếu.
 
 “Thật là hèn hạ khi giết chóc từ khoảng cách xa.”
 
 “Chúa của chúng ta đã dạy rằng tuyệt đối không được giết người. Vậy thì có gì khác biệt?”
 
-“Chúa của chúng ta cũng bảo hãy dâng cho Caesar những gì thuộc về Caesar. Thanh kiếm của Thomas thuộc về lãnh chúa. Hoặc từng thuộc về ông ấy, cho đến khi người Anh bắn hạ ông ấy bằng mưa tên tại Crécy[2]. Họ cũng bắn cả Thomas, nhưng anh sống sót. Chúa, với sự khôn ngoan của Ngài, đã biến anh thành một kẻ chiến đấu.”
+“Chúa của chúng ta cũng bảo hãy dâng cho Caesar những gì thuộc về Caesar. Thanh kiếm của ta thuộc về lãnh chúa của ta. Hoặc từng thuộc về ngài, cho đến khi người Anh bắn ngài như nhím tại Crécy[2]. Họ cũng bắn cả ta, nhưng ta sống sót. Chúa, với sự khôn ngoan của Ngài, đã biến ta thành một kẻ chiến đấu.”
 
 “Thế mà ngài lại đi cùng một kẻ giết người từ khoảng cách xa. Vậy ngài làm gì trên con đường này cùng với những kẻ đó?”
 
@@ -178,21 +180,21 @@ Con bé dùng ngón chân cái và ngón kế bên để nhấc cọng rơm lên
 
 “Vầng trăng nhỏ của ông ấy. Đó là cách ông ấy gọi cháu.”
 
-“Ta sẽ bắt lấy nó!”
+“Ta sẽ bị lây bệnh mất!”
 
-“Cháu không bắt. Ngài sẽ không bắt được đâu.”
+“Cháu đâu có bị lây. Ngài cũng sẽ không bị lây đâu.”
 
-“Ta sẽ bắt được.”
+“Ta sẽ lây mất.”
 
 Bây giờ cô bé mới ngước nhìn Thomas.
 
-“Vậy thì có lẽ ngài sẽ được lên Thiên Đàng nếu ngài bắt được nó khi đang làm việc thiện.”
+“Vậy thì có lẽ ngài sẽ được lên Thiên Đàng nếu ngài chết vì lây bệnh khi đang làm việc thiện.”
 
 Thomas định nói gì đó nhưng lại thôi.
 
-Anh cúi đầu và gật nhẹ.
+Gã cúi đầu và gật nhẹ.
 
-Công việc này sắp sửa vô cùng kinh khủng, thế nên anh bắt gã có đôi mắt sụp mí phải làm việc đó. Thomas đứng bên ngoài ngôi nhà với thanh kiếm vác trên vai, nhìn vào bên trong, trong khi Jacquot bẻ các chân chiếc bàn rồi dùng tấm vải liệm lót dưới người chết để kéo ông ta lên đó. Jacquot hoảng loạn đến độ nửa điên dại, quấn vạt trùm đầu quanh mặt và nhét một túi thơm thảo mộc gồm hoa đinh hương lẫn hoa oải hương cạnh mũi để ngăn luồng không khí độc hại lọt vào.
+Công việc này sắp sửa vô cùng kinh khủng, thế nên gã bắt gã có đôi mắt sụp mí phải làm việc đó. Thomas đứng bên ngoài ngôi nhà với thanh kiếm vác trên vai, nhìn vào bên trong, trong khi Jacquot bẻ các chân chiếc bàn rồi dùng tấm vải liệm lót dưới người chết để kéo ông ta lên đó. Jacquot hoảng loạn đến độ nửa điên dại, quấn vạt trùm đầu quanh mặt và nhét một túi thơm thảo mộc gồm hoa đinh hương lẫn hoa oải hương cạnh mũi để ngăn luồng không khí độc hại lọt vào.
 
 “Túi thơm thảo mộc có ích gì cho bọn họ đâu chứ,” Jacquot vừa lầm bầm vừa khuân cái xác lên tấm ván. Giọng hắn gần như không thể nghe rõ qua lớp vải và tiếng vo ve của ruồi nhặng. “Ý tôi là, nhân danh Thánh Louis cùng cái cây sồi đĩ thõa của ngài, nếu cái quái quỷ này có tác dụng thì ông ta đã ở ngoài này nhảy múa tung tăng cùng chúng ta rồi. Thay vào đó, ông ta đang thối rữa đến tận gót chân của Chúa, sắp sửa bị bầy giòi ăn nát cả người, còn tôi là kẻ tiếp theo. Ngài đã giết tôi khi bắt tôi làm việc này đấy.”
 
@@ -202,13 +204,13 @@ Jacquot càu nhàu khi kéo gánh nặng của mình qua ngưỡng cửa.
 
 “Thế nên chúng ta lãng phí nửa ngày để chôn cất một kẻ xa lạ và bỏ mặc những người bạn của mình như lũ súc vật sao?”
 
-“Bạn bè của chúng ta đích thị là lũ súc vật rồi. Chúng ta đang làm điều này vì con bé. Giờ thì câm miệng lại đi.”
+“Bạn bè của chúng ta *đích thị* là lũ súc vật rồi. Chúng ta đang làm điều này vì con bé. Giờ thì câm miệng lại đi.”
 
 “Ngài định làm gì nào? Lại đấm tôi nữa à? Vậy lúc đó ai sẽ lăn lão già này xuống huyệt của lão? Chính ngài chứ ai.”
 
 “Mày đang làm tao phát nhức cả đầu đấy.”
 
-“Ai mới là kẻ nhức đầu chứ? Đêm qua ngài có bị đánh gần chết đâu, ngài đâu có tè dầm ra quần rồi tự tay đào mộ và rồi…”
+“Ai mới là kẻ nhức đầu chứ? Đêm qua ngài có bị đánh gần chết đâu, ngài đâu có đại tiện ra quần rồi tự tay đào mộ và rồi…”
 
 Jacquot ngừng nói khi cô bé đến gần. Hắn đã chuẩn bị sẵn cái xác để quăng xuống huyệt nông, nhưng cô bé lại tiến đến và đặt một cây thánh giá nhỏ bằng gỗ mận gai vào tay cái xác.
 
@@ -250,7 +252,7 @@ Trong lúc Jacquot vừa đổ mồ hôi, vừa cằn nhằn rồi dần dần l
 
 Cô bé nheo mắt trước những lời thô tục của Thomas, nhưng gã đưa ngón tay lại gần mặt con bé hơn và bảo, “Và ta sẽ chửi thề tùy thích. Nhân danh Đức Mẹ, nhân danh dòng sữa chua của Người, nhân danh bộ lông của những con lợn chết, bất cứ thứ gì quỷ quái mà miệng ta thốt ra. Mày càng phàn nàn về điều đó, ta lại càng chửi bới tệ hơn.”
 
-Cô bé lại càng nheo mắt nhìn Thomas nhiều hơn, điều đó khiến gã nghĩ rằng cha con bé là một kẻ ra đòn không mấy nhanh nhẹn.
+Cô bé lại càng nheo mắt nhìn Thomas nhiều hơn, điều đó khiến gã nghĩ rằng cha con bé ít khi mạnh tay đòn roi với con.
 
 “Đừng có làm mặt quạu với ta. Đưa cái túi mày mang theo đây.”
 
@@ -388,7 +390,7 @@ Cô bé vẫn tiếp tục nức nở.
 
 “Không. Nhưng có một kẻ đang ở gần ngài. Lúc nào cũng có kẻ ở gần ngài. Bọn chúng muốn ngài.”
 
-“Đúng là đồ phù thủy. Chúa Jesus đổ máu thật rồi, ta sắp phải lên đường cùng một con nhóc phù thủy kỳ quặc nhỏ bé.”
+“Đúng là đồ phù thủy. Chúa Giê-su đổ máu thật rồi, ta sắp phải lên đường cùng một con nhóc phù thủy kỳ quặc nhỏ bé.”
 
 Cô bé dùng phần trong của cổ tay lau những giọt nước mắt trên má. Trông con bé chẳng khác nào một đứa trẻ nhà quê hoang dã nhỏ bé. Liệu có ai thèm đồng ý nhận nuôi con bé đây?
 

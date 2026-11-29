@@ -1,5 +1,7 @@
 *Phần III*
 
+
+
 # CHƯƠNG HAI MƯƠI TÁM
 
 <p class="para-en">He trotted after the horsemen until the weight of his hauberk and the warmth of the day slowed him to a fast walk. He knew where they were going, of course. And he had no idea what he would do if he caught up with them, whether in Avignon or on the road. He would prefer the road.</p>
@@ -172,7 +174,7 @@
 
 <p class="para-en">He knew what the young man was thinking: How could he be shut of this nastiness and come out looking honorable? Thomas had been respected. Everyone knew that his excommunication was unjust and that his lands had been stolen. Every man who served a king or a seigneur looked at Thomas’s betrayal and wondered when an accident of loyalty and war would leave him vulnerable to a powerful opportunist like Chrétien.</p>
 
-<p class="para-vi-sub">Thomas thừa biết tên trẻ tuổi đó đang nghĩ gì: Làm thế nào để rũ bỏ sự dơ bẩn này mà vẫn giữ được vẻ ngoài cao quý? Thomas từng là một người được kính trọng. Ai nấy đều biết rằng lệnh Sự Rút phép Thông công của Thomas là bất công và đất đai của gã đã bị cướp đoạt. Mọi kẻ phục vụ một vị vua hoặc một lãnh chúa đều nhìn vào sự phản bội đối với Thomas và tự hỏi khi nào một tai nạn của lòng trung thành và chiến tranh sẽ khiến họ trở nên dễ bị tổn thương trước một kẻ cơ hội hùng mạnh như d’Évreux.</p>
+<p class="para-vi-sub">Thomas thừa biết tên trẻ tuổi đó đang nghĩ gì: Làm thế nào để rũ bỏ sự dơ bẩn này mà vẫn giữ được vẻ ngoài cao quý? Thomas từng là một người được kính trọng. Ai nấy đều biết rằng án rút phép thông công của Thomas là bất công và đất đai của gã đã bị cướp đoạt. Mọi kẻ phục vụ một vị vua hoặc một lãnh chúa đều nhìn vào sự phản bội đối với Thomas và tự hỏi khi nào một tai nạn của lòng trung thành và chiến tranh sẽ khiến họ trở nên dễ bị tổn thương trước một kẻ cơ hội hùng mạnh như d’Évreux.</p>
 
 <p class="para-en">His hands and more were up your wife’s gown she loved it she loved a pretty young man in her bed and he is pretty not a scarred old bullock like you have you seen your ridiculous beard you look like a whoring prophet</p>
 
@@ -256,7 +258,7 @@
 
 <p class="para-en">“This man is excommunicate,” he declared, “and cut off from honor, and the rights and privileges that come with it…” He felt the gazes on him now, and they were not kind. They weren’t going to let him dismiss this man now that they knew who he was. If Chrétien opened the gates of Jerusalem with one hand and burned down Acre with the other, these men would remember his cowardice here, by this stream, and they would speak of it. His father had been cousin to the king; his blood was royal on his mother’s side, too. He would be king of Navarre when she died. Death was promiscuous now; it was not impossible that the crown of France might fall to him, him, if he had enough support. If he was not thought a coward.</p>
 
-<p class="para-vi-sub">“Tên này đã bị Sự Rút phép Thông công,” hắn lớn tiếng tuyên bố, “và bị tước đoạt danh dự cùng những quyền lợi, đặc ân đi kèm…” Hắn cảm nhận được những ánh mắt đang đổ dồn vào mình lúc này, và chúng chẳng mấy thiện cảm. Bọn họ sẽ không để hắn phớt lờ gã này một khi đã biết gã là ai. Dù Chrétien có mở được cổng Jerusalem bằng một tay và thiêu trụi Acre bằng tay kia, những kẻ này vẫn sẽ ghi nhớ sự hèn nhát của hắn tại đây, bên con suối này, và họ sẽ bàn tán về nó. Cha hắn là họ hàng của nhà vua; dòng máu hoàng gia cũng chảy trong huyết quản bên phía mẹ hắn. Hắn sẽ là vua xứ Navarre khi bà qua đời. Cái chết giờ đây thật bừa bãi; không loại trừ khả năng vương miện nước Pháp có thể thuộc về hắn, chính là hắn, nếu hắn có đủ sự hậu thuận. Nếu người ta không coi hắn là kẻ hèn nhát.</p>
+<p class="para-vi-sub">“Tên này đã bị rút phép thông công,” hắn lớn tiếng tuyên bố, “và bị tước đoạt danh dự cùng những quyền lợi, đặc ân đi kèm…” Hắn cảm nhận được những ánh mắt đang đổ dồn vào mình lúc này, và chúng chẳng mấy thiện cảm. Bọn họ sẽ không để hắn phớt lờ gã này một khi đã biết gã là ai. Dù Chrétien có mở được cổng Jerusalem bằng một tay và thiêu trụi Acre bằng tay kia, những kẻ này vẫn sẽ ghi nhớ sự hèn nhát của hắn tại đây, bên con suối này, và họ sẽ bàn tán về nó. Cha hắn là họ hàng của nhà vua; dòng máu hoàng gia cũng chảy trong huyết quản bên phía mẹ hắn. Hắn sẽ là vua xứ Navarre khi bà qua đời. Cái chết giờ đây thật bừa bãi; không loại trừ khả năng vương miện nước Pháp có thể thuộc về hắn, chính là hắn, nếu hắn có đủ sự hậu thuận. Nếu người ta không coi hắn là kẻ hèn nhát.</p>
 
 <p class="para-en">He would have to fight.</p>
 
@@ -296,7 +298,7 @@
 
 <p class="para-en">Thomas in his bad hauberk, bareheaded, his legs unarmored as his cuisses and greaves had sunk in the Rhône.</p>
 
-<p class="para-vi-sub">Thomas mặc chiếc áo giáp xích tồi tàn, đầu trần, đôi chân để trần vì giáp đùi và giáp ống chân của anh đã chìm nghỉm dưới sông Rhône.</p>
+<p class="para-vi-sub">Thomas mặc chiếc áo giáp xích tồi tàn, đầu trần, đôi chân để trần vì giáp đùi và giáp ống chân của gã đã chìm nghỉm dưới sông Rhône.</p>
 
 <p class="para-en">The comte in his thigh and shin armor, his arms likewise covered in steel, fine riveted mail under all of it, and under his breastplate, which gleamed in the weak sun—he had removed his surcoat so it would not be torn should the man’s notched and snagged war sword cross it.</p>
 
@@ -340,11 +342,11 @@
 
 <p class="para-en">He knew the man would speak again.</p>
 
-<p class="para-vi-sub">Anh thừa biết gã này sẽ còn nói tiếp.</p>
+<p class="para-vi-sub">Gã thừa biết gã này sẽ còn nói tiếp.</p>
 
 <p class="para-en">“Then prepare yourself for the justice you—” he started, but Thomas launched himself at just the moment he knew the other man would have to inhale. He was stronger than the comte, much stronger, and lighter, too, since he had little armor. The comte defended himself, his training overriding his fear enough to keep from being killed, though only just. His breastplate deflected a thrust, aimed at the armpit, that would have broken his ribs through chain mail. He panted and gave ground, setting himself again.</p>
 
-<p class="para-vi-sub">“Ngươi hãy chuẩn bị đón nhận công lý mà…” hắn vừa mở lời, nhưng Thomas liền lao đến ngay khoảnh khắc anh biết đối phương buộc phải hít một hơi vào ngực. Thomas mạnh hơn gã bá tước rất nhiều, mạnh hơn hẳn, lại còn nhẹ hơn vì mặc rất ít giáp. Gã bá tước tự vệ, sự huấn luyện đã lấn át nỗi sợ đủ để không bị kết liễu ngay lập tức, dù chỉ trong đường tơ kẽ tóc. Tấm giáp ngực của hắn đỡ được một cú đâm nhắm vào nách, thứ vốn có thể bẻ gãy xương sườn xuyên qua lớp áo xích. Hắn thở hồng hộc và lùi lại, lấy lại tư thế thủ.</p>
+<p class="para-vi-sub">“Ngươi hãy chuẩn bị đón nhận công lý mà…” hắn vừa mở lời, nhưng Thomas liền lao đến ngay khoảnh khắc gã biết đối phương buộc phải hít một hơi vào ngực. Thomas mạnh hơn gã bá tước rất nhiều, mạnh hơn hẳn, lại còn nhẹ hơn vì mặc rất ít giáp. Gã bá tước tự vệ, sự huấn luyện đã lấn át nỗi sợ đủ để không bị kết liễu ngay lập tức, dù chỉ trong đường tơ kẽ tóc. Tấm giáp ngực của hắn đỡ được một cú đâm nhắm vào nách, thứ vốn có thể bẻ gãy xương sườn xuyên qua lớp áo xích. Hắn thở hồng hộc và lùi lại, lấy lại tư thế thủ.</p>
 
 <p class="para-en">“Anything else to say?” Thomas asked, but this time the younger man kept quiet. He licked out at Thomas with the point of his sword, and his reach was so long it might have caught a slower man, but Thomas batted it down, struck the young man a vicious upswing against his helm, and then knocked his sword down again. The comte managed to hold on to it, using it to block the blow that came at his legs. And so it went. Thomas worked at exhausting his better-armored foe, battering down his sword six times, causing the other knight, whose sword was getting very heavy, to panic and flail. Thomas ducked one fatigued upswing and this time planted his sword deftly in the comte’s armpit; the chain kept it from killing him, but he tore muscle, and the comte cried out.</p>
 
@@ -404,7 +406,7 @@
 
 <p class="para-en">When Thomas beat down the exhausted knight’s sword again, the man with the axe stepped too close for Thomas’s taste; he spun just in time to raise his sword at the man, who had indeed shifted his axe in preparation for a swing. The man shrugged as if to suggest he had no such intention, but it was obvious to everyone watching that he had been about to strike. Now Thomas’s former squire took that man by the shoulders and threw him down. The ignorant knight, seeing this, pushed Sir André away from the downed axe-man and drew his sword. André drew his in answer.</p>
 
-<p class="para-vi-sub">Khi Thomas một lần nữa đánh gạt thanh kiếm của tên hiệp sĩ đã kiệt sức, gã cầm rìu bước lại quá gần theo ý muốn của Thomas; anh xoay người đúng lúc để giơ kiếm đe dọa kẻ đó, người thực sự đã dịch chuyển chiếc rìu để chuẩn bị vung lên. Gã đàn ông nhún vai như thể ra hiệu rằng hắn không hề có ý định đó, nhưng ai theo dõi cũng thấy rõ ràng là hắn vừa định ra tay. Ngay lập tức, cựu cận vệ của Thomas túm lấy vai gã đó và quật ngã xuống đất. Tên hiệp sĩ vô lại chứng kiến cảnh này liền xô ngã Sir André khỏi gã cầm rìu vừa bị quật ngã và rút gươm ra. André cũng rút gươm đáp trả.</p>
+<p class="para-vi-sub">Khi Thomas một lần nữa đánh gạt thanh kiếm của tên hiệp sĩ đã kiệt sức, gã cầm rìu bước lại quá gần theo ý muốn của Thomas; gã xoay người đúng lúc để giơ kiếm đe dọa kẻ đó, người thực sự đã dịch chuyển chiếc rìu để chuẩn bị vung lên. Gã đàn ông nhún vai như thể ra hiệu rằng hắn không hề có ý định đó, nhưng ai theo dõi cũng thấy rõ ràng là hắn vừa định ra tay. Ngay lập tức, cựu cận vệ của Thomas túm lấy vai gã đó và quật ngã xuống đất. Tên hiệp sĩ vô lại chứng kiến cảnh này liền xô ngã Sir André khỏi gã cầm rìu vừa bị quật ngã và rút gươm ra. André cũng rút gươm đáp trả.</p>
 
 <p class="para-en">“Stop it!” the Spaniard barked, deeply ashamed, knowing that his lack of honor in defending his dead friend’s cowardly son was to blame for the disgrace this was becoming.</p>
 
@@ -412,7 +414,7 @@
 
 <p class="para-en">Before the axe-man could get up, Thomas had a moment of inspiration about how to deal both with him and with the problem of the comte’s armor. He kicked the downed soldier in the face, throwing his own sword out of reach and taking the heavier axe from the stunned man. He now rushed at the Comte d’Évreux, who, blinded by sweat and confused by all the motion, parried high, protecting his head, using his mailed palm to reinforce the blade near the point. He was right that the stroke would be heavy. He was wrong about where it would land. Thomas caught him squarely in the breastplate, his hips sunk into the blow; but the armor was Milanese, and, though it dimpled with a loud clang under the war axe, saved the outmatched comte’s life again. He fell backward onto his ass.</p>
 
-<p class="para-vi-sub">Trước khi kẻ cầm rìu kịp đứng dậy, Thomas chợt lóe lên một ý tưởng về cách giải quyết cả hắn lẫn vấn đề về bộ giáp của vị bá tước. Anh đá thẳng vào mặt tên lính đang nằm ngửa, vứt thanh kiếm của chính mình ra xa tầm với và chộp lấy chiếc rìu nặng hơn từ tên đang choáng váng. Thomas lập tức lao về phía d’Évreux, người đang bị mồ hôi làm lòa mắt và bối rối bởi mọi chuyển động xung quanh, vội vã đỡ cao để bảo vệ đầu, dùng lòng bàn tay có giáp xích để gia cố phần lưỡi kiếm gần mũi. Anh đã đoán đúng rằng cú đánh sẽ rất nặng, nhưng lại đoán sai vị trí nó sẽ giáng xuống. Thomas đánh trúng thẳng vào tấm giáp ngực của hắn, hông chồm theo đòn đánh; nhưng bộ giáp là hàng chế tạo theo lối Milan, và dù nó lõm xuống với một tiếng leng keng lớn dưới nhát rìu chiến, nó lại một lần nữa cứu mạng vị bá tước kém cỏi. Hắn ngã ngửa mông xuống đất.</p>
+<p class="para-vi-sub">Trước khi kẻ cầm rìu kịp đứng dậy, Thomas chợt lóe lên một ý tưởng về cách giải quyết cả hắn lẫn vấn đề về bộ giáp của vị bá tước. Gã đá thẳng vào mặt tên lính đang nằm ngửa, vứt thanh kiếm của chính mình ra xa tầm với và chộp lấy chiếc rìu nặng hơn từ tên đang choáng váng. Thomas lập tức lao về phía d’Évreux, người đang bị mồ hôi làm lòa mắt và bối rối bởi mọi chuyển động xung quanh, vội vã đỡ cao để bảo vệ đầu, dùng lòng bàn tay có giáp xích để gia cố phần lưỡi kiếm gần mũi. Gã đã đoán đúng rằng cú đánh sẽ rất nặng, nhưng lại đoán sai vị trí nó sẽ giáng xuống. Thomas đánh trúng thẳng vào tấm giáp ngực của hắn, hông chồm theo đòn đánh; nhưng bộ giáp là hàng chế tạo theo lối Milan, và dù nó lõm xuống với một tiếng leng keng lớn dưới nhát rìu chiến, nó lại một lần nữa cứu mạng vị bá tước kém cỏi. Hắn ngã ngửa mông xuống đất.</p>
 
 <p class="para-en">Thomas had no intention of giving the comte the time he would need to stand in that armor.</p>
 
@@ -420,11 +422,11 @@
 
 <p class="para-en">He circled now; it was only a matter of seconds before he would see the correct angle for the killing blow.</p>
 
-<p class="para-vi-sub">Anh bây giờ lượn vòng quanh; chỉ còn vài giây nữa là anh sẽ tìm thấy góc độ chính xác cho một đòn kết liễu.</p>
+<p class="para-vi-sub">Gã bây giờ lượn vòng quanh; chỉ còn vài giây nữa là gã sẽ tìm thấy góc độ chính xác cho một đòn kết liễu.</p>
 
 <p class="para-en">Chrétien, Comte d’Évreux, dug in with his heels to swivel on his ass, keeping his sword high to parry. The sword seemed to weigh as much as a small tree. The bearded cuckold had put the sun behind him and was about to kill him. With a whoring axe, as if he were a whoring capon. He tried to remember a prayer but couldn’t think of one.</p>
 
-<p class="para-vi-sub">Chrétien, Comte d’Évreux, cắm chặt gót giày để xoay người trên mông, giữ thanh gươm cao để đỡ đòn. Thanh kiếm nặng cứ như thể một thân cây nhỏ. Gã bá tước d’Évreux đã lợi dụng ánh mặt trời chiếu từ phía sau lưng Thomas và sắp sửa kết liễu anh bằng một nhát rìu, cứ như thể anh chỉ là một con gà thiến vậy. Thomas cố nhớ một lời cầu nguyện nhưng chẳng tài nào nghĩ ra nổi câu nào.</p>
+<p class="para-vi-sub">Chrétien, Comte d’Évreux, cắm chặt gót giày để xoay người trên mông, giữ thanh gươm cao để đỡ đòn. Thanh kiếm nặng cứ như thể một thân cây nhỏ. Gã chồng mọc sừng râu xồm kia đã quay lưng về phía mặt trời và sắp sửa kết liễu hắn bằng một nhát rìu chết tiệt, cứ như thể hắn chỉ là một con gà thiến vậy. D’Évreux cố nhớ lấy một lời cầu nguyện nhưng chẳng tài nào nghĩ ra nổi câu nào.</p>
 
 <p class="para-en">The ignorant knight’s squire, who had stayed out of it until this moment, now saw his chance to earn the comte’s favor at no great risk to himself; he walked up behind Thomas and clubbed him in the head with the iron-capped back end of his poleaxe.</p>
 
@@ -464,11 +466,11 @@
 
 <p class="para-en">The last sounds he heard were the brutish grunts and drawls of English as the routiers came out of the trees to finish their work.</p>
 
-<p class="para-vi-sub">Những âm thanh cuối cùng Thomas nghe thấy là tiếng hừ hừ thô lỗ và giọng kéo dài của người Anh khi lũ lính đánh thuê xông ra từ hàng cây để hoàn tất công việc.</p>
+<p class="para-vi-sub">Những âm thanh cuối cùng Thomas nghe thấy là tiếng hừ hừ thô lỗ và giọng kéo dài của người Gã khi lũ lính đánh thuê xông ra từ hàng cây để hoàn tất công việc.</p>
 
 <p class="para-en">Janus Blount, the leader of the English and Gascon brigands, led his men down through the stand of trees that sloped to the clearing. He had counted twenty horses before it started, and fifteen still stood near the stream, waiting to be led or mounted by men now dead.</p>
 
-<p class="para-vi-sub">Janus Blount, thủ lĩnh của đám cướp người Anh và Gascony, dẫn đàn em vượt qua hàng cây dốc thoải hướng xuống khoảng đất trống. Lão đã đếm được hai mươi con ngựa trước khi trận chiến bắt đầu, và mười lăm con vẫn đang đứng gần dòng suối, chờ được dắt đi hoặc cưỡi bởi những kẻ giờ đã nằm xuống.</p>
+<p class="para-vi-sub">Janus Blount, thủ lĩnh của đám cướp người Gã và Gascony, dẫn đàn em vượt qua hàng cây dốc thoải hướng xuống khoảng đất trống. Lão đã đếm được hai mươi con ngựa trước khi trận chiến bắt đầu, và mười lăm con vẫn đang đứng gần dòng suối, chờ được dắt đi hoặc cưỡi bởi những kẻ giờ đã nằm xuống.</p>
 
 <p class="para-en">“Shite,” he called, “Who shot the page?”</p>
 
@@ -480,7 +482,7 @@
 
 <p class="para-en">“Christ!” he roared. “Did you see what I just had to do because of one of you blind pricks? And I’ll do the same to any man that looses on a woman or a child again, understand? You look first. This doesn’t fucking go, you hear?” The thirty Englishmen, many of whom had served under him when he was a centenar under King Edward, all said, “Aye, sir.” His Gascon second in command repeated the order in French, and the dozen Gascons nodded, too.</p>
 
-<p class="para-vi-sub">“Chúa ơi!” lão gầm lên. “Chúng mày có thấy tao vừa phải làm gì chỉ vì một thằng mù dở nào trong lũ chúng mày không? Và tao sẽ làm điều tương tự với bất kỳ kẻ nào còn dám ra tay với phụ nữ hay trẻ em một lần nữa, hiểu chưa? Phải nhìn cho kỹ vào. Trò này đéo được phép làm thế, nghe rõ chưa?” Ba mươi tên lính Anh, nhiều kẻ từng phục vụ dưới quyền lão khi lão làm đội trưởng dưới thời Vua Edward, đồng thanh đáp: “Vâng, thưa ngài.” Tên phó tướng người Gascony của lão lặp lại mệnh lệnh bằng tiếng Pháp, và chục tên lính Gascony cũng gật đầu.</p>
+<p class="para-vi-sub">“Chúa ơi!” lão gầm lên. “Chúng mày có thấy tao vừa phải làm gì chỉ vì một thằng mù dở nào trong lũ chúng mày không? Và tao sẽ làm điều tương tự với bất kỳ kẻ nào còn dám ra tay với phụ nữ hay trẻ em một lần nữa, hiểu chưa? Phải nhìn cho kỹ vào. Trò này đéo được phép làm thế, nghe rõ chưa?” Ba mươi tên lính Gã, nhiều kẻ từng phục vụ dưới quyền lão khi lão làm đội trưởng dưới thời Vua Edward, đồng thanh đáp: “Vâng, thưa ngài.” Tên phó tướng người Gascony của lão lặp lại mệnh lệnh bằng tiếng Pháp, và chục tên lính Gascony cũng gật đầu.</p>
 
 <p class="para-en">He walked to the body of a very rich knight, a big, young fellow in exquisite armor that had nonetheless failed to stop the arrow that went through his aventail under the chin. He sorted through the pouch on the fellow’s belt and took the coins out, tossing aside a piece of rolled parchment bound with a cloth-of-gold ribbon.</p>
 
@@ -612,7 +614,7 @@
 
 <p class="para-en">“That’s something. I’ll teach you.”</p>
 
-<p class="para-vi-sub">“Thế cũng được khối việc rồi. Chú sẽ dạy cháu.”</p>
+<p class="para-vi-sub">“Thế cũng được khối việc rồi. Chú sẽ dạy con.”</p>
 
 <p class="para-en">He sat up against his tree, rubbing the back of his head and looking at her. He remembered being thumped now. Why didn’t his head hurt?</p>
 
@@ -644,7 +646,7 @@
 
 <p class="para-en">“You know what we’ve come to do now, don’t you?”</p>
 
-<p class="para-vi-sub">“Cháu biết giờ chúng ta phải làm gì rồi chứ?”</p>
+<p class="para-vi-sub">“Con biết giờ chúng ta phải làm gì rồi chứ?”</p>
 
 <p class="para-en">“Yes. Mostly.”</p>
 
@@ -656,7 +658,7 @@
 
 <p class="para-en">“Why should you? I don’t like it.”</p>
 
-<p class="para-vi-sub">“Sao chú lại thích được chứ? Cháu cũng chẳng thích chút nào.”</p>
+<p class="para-vi-sub">“Sao chú lại thích được chứ? Con cũng chẳng thích chút nào.”</p>
 
 <p class="para-en">“Oh shit,” he said.</p>
 
@@ -684,7 +686,7 @@
 
 <p class="para-en">“I know what’s different about you.”</p>
 
-<p class="para-vi-sub">“Chú biết điểm gì khác biệt ở cháu rồi.”</p>
+<p class="para-vi-sub">“Chú biết điểm gì khác biệt ở con rồi.”</p>
 
 <p class="para-en">“What?”</p>
 
@@ -708,11 +710,11 @@
 
 <p class="para-en">“I think you spout vulgarity all the time because you’re afraid to see the big part of yourself that’s good.”</p>
 
-<p class="para-vi-sub">“Cháu nghĩ chú toàn nói những lời thô tục là vì chú sợ phải nhìn nhận phần cao cả trong con người mình.”</p>
+<p class="para-vi-sub">“Con nghĩ chú toàn nói những lời thô tục là vì chú sợ phải nhìn nhận phần cao cả trong con người mình.”</p>
 
 <p class="para-en">“And I think you’re changing the subject. We have to hide those.”</p>
 
-<p class="para-vi-sub">“Còn chú nghĩ cháu đang đánh trống lảng. Chúng ta phải giấu những thứ đó đi.”</p>
+<p class="para-vi-sub">“Còn chú nghĩ con đang đánh trống lảng. Chúng ta phải giấu những thứ đó đi.”</p>
 
 <p class="para-en">“I will,” she said.</p>
 
@@ -872,7 +874,7 @@
 
 <p class="para-en">“Put them somewhere, I don’t know. I’m not your wife.”</p>
 
-<p class="para-vi-sub">“Cất chúng đi đâu đó, cháu biết thế nào được. Cháu đâu phải vợ chú.”</p>
+<p class="para-vi-sub">“Cất chúng đi đâu đó, con biết thế nào được. Con đâu phải vợ chú.”</p>
 
 <p class="para-en">He tossed them down.</p>
 
@@ -900,15 +902,15 @@
 
 <p class="para-en">“We all fall short of perfection. You. Me. Père Matthieu. We all disappoint someone. Can we forgive only those who sinned against others?”</p>
 
-<p class="para-vi-sub">“Tất cả chúng ta đều thiếu sự hoàn hảo. Chú. Cháu. Cha Matthieu. Ai trong chúng ta cũng từng làm ai đó thất vọng. Lẽ nào chúng ta chỉ có thể tha thứ cho những kẻ từng phạm tội với người khác mà thôi sao?”</p>
+<p class="para-vi-sub">“Tất cả chúng ta đều thiếu sự hoàn hảo. Chú. Con. Cha Matthieu. Ai trong chúng ta cũng từng làm ai đó thất vọng. Lẽ nào chúng ta chỉ có thể tha thứ cho những kẻ từng phạm tội với người khác mà thôi sao?”</p>
 
 <p class="para-en">He closed his eyes and saw the priest’s swollen, stung face, smiling weakly at the thought of his brother.</p>
 
-<p class="para-vi-sub">Thomas nhắm nghiền mắt lại và hình dung ra khuôn mặt sưng húp vì bị côn trùng đốt của vị linh mục, đang mỉm cười yếu ớt khi nghĩ về người anh trai của ông.</p>
+<p class="para-vi-sub">Thomas nhắm nghiền mắt lại và hình dung ra khuôn mặt sưng húp vì bị nọc độc sông Rhône chích của vị linh mục, đang mỉm cười yếu ớt khi nghĩ về người em trai của ông.</p>
 
 <p class="para-en">If you see Robert, tell him</p>
 
-<p class="para-vi-sub">Nếu gặp Robert, hãy nhắn với anh ấy</p>
+<p class="para-vi-sub">Nếu gặp Robert, hãy nhắn với gã ấy</p>
 
 <p class="para-en">Tell him</p>
 
@@ -920,4 +922,4 @@
 
 <p class="para-en">Do you forgive her?</p>
 
-<p class="para-vi-sub">Thomas có tha thứ cho cô bé không?</p>
+<p class="para-vi-sub">Ngươi có tha thứ cho nàng không?</p>

@@ -1,8 +1,10 @@
 *Phần I*
 
+
+
 # CHƯƠNG TÁM
 
-Lâu đài trông có vẻ gần nhưng thực chất lại ở rất xa; nó sừng sững trên ngọn đồi xanh nhạt suốt nửa ngày trời, thoạt nhìn xa xôi tựa một tinh thể trên bầu trời, thế rồi khi chiều tà buông xuống, nó bỗng hiện ra ngay trước mặt với những bức tường trắng kiêu hãnh và các tháp canh sừng sững. Cờ hiệu của lãnh chúa tung bay trên tòa tháp chính, và những người lính đang thong thả rảo bước trên đỉnh nhà cổng, nơi chiếc cầu treo được hạ xuống để chào đón khách. Có lẽ dịch bệnh đã bỏ qua nơi này.
+Lâu đài trông có vẻ gần nhưng thực chất lại ở rất xa; nó sừng sững trên ngọn đồi xanh nhạt suốt nửa ngày trời, thoạt nhìn xa xôi tựa một thiên thể trên bầu trời, thế rồi khi chiều tà buông xuống, nó bỗng hiện ra ngay trước mặt với những bức tường trắng kiêu hãnh và các tháp canh sừng sững. Cờ hiệu của lãnh chúa tung bay trên tòa tháp chính, và những người lính đang thong thả rảo bước trên đỉnh nhà cổng, nơi chiếc cầu treo được hạ xuống để chào đón khách. Có lẽ dịch bệnh đã bỏ qua nơi này.
 
 Thomas nói: “Chúng ta hãy dừng chân ở đây và xem có kiếm được chút thức ăn nào không.”
 
@@ -20,7 +22,7 @@ Thomas đáp: “Phải, lúc nào cũng vậy.”
 
 Vị linh mục lên tiếng: “Tôi thấy việc nạp lại năng lượng chẳng có gì là sai trái cả, miễn là họ chịu chia sẻ với chúng ta. Tôi còn giữ một ít tiền.”
 
-Cô bé ngoan cố lắc đầu, nhưng Thomas dừng chiếc xe lại rồi đăm đăm nhìn lâu đài kiên cố, thầm tưởng tượng xem kẻ địch sẽ đặt các cỗ máy công thành ở đâu và đào những đường hầm thế nào nếu gã tấn công con quái vật bằng đá tua tủa răng cưa này. Ngọn đồi thì dốc, nền đất thì rắn chắc, còn những bức tường được xây dựng vô cùng kiên cố và treo đầy những tấm chắn gỗ phòng thủ, từ đó quân giữ thành có thể giáng mọi thứ thủ đoạn độc ác xuống đầu kẻ địch. Bọn Anh sẽ phải khốn khổ khốn nạn nếu dám bén mảng đến đây tìm đường đột nhập.
+Cô bé ngoan cố lắc đầu, nhưng Thomas dừng chiếc xe lại rồi đăm đăm nhìn lâu đài kiên cố, thầm tưởng tượng xem kẻ địch sẽ đặt các cỗ máy công thành ở đâu và đào những đường hầm thế nào nếu gã tấn công con quái vật bằng đá tua tủa răng cưa này. Ngọn đồi thì dốc, nền đất thì rắn chắc, còn những bức tường được xây dựng vô cùng kiên cố và treo đầy những tấm chắn gỗ phòng thủ, từ đó quân giữ thành có thể giáng mọi thứ thủ đoạn độc ác xuống đầu kẻ địch. Bọn Gã sẽ phải khốn khổ khốn nạn nếu dám bén mảng đến đây tìm đường đột nhập.
 
 Cô bé lải nhải: “Đi đi.” Nghe chẳng giống một ả phù thủy hay một vị thánh chút nào mà hệt như một đứa trẻ hư hỏng đang cần ăn đòn.
 
@@ -148,19 +150,19 @@ Cha Matthieu bò lên giường nằm cạnh Thomas một tiếng đồng hồ s
 
 “Tôi đã thử. Tôi bị hoa mắt trong bao nhiêu hành lang đó và chẳng thể tìm ra nổi.”
 
-Cậu thiếu niên xuất hiện ngay trước bữa tiệc, lay Thomas và Père Matthieu tỉnh giấc khỏi những tiếng ngáy vang dội trên giường. Họ đi theo cậu ta đến Đại sảnh, nơi vang vọng những thanh âm âm nhạc cùng tiếng nói cười rôm rả khi họ đến gần. Thomas cảm thấy mình trẻ lại chục tuổi, bước đi trên đầu mũi chân đầy háo hức. Mùi thơm nồng, đậm chất đất của thịt nướng và bánh ngọt khiến nước bọt ứa ra trong miệng khi họ vòng qua vòm cửa và nhìn thấy phòng đại tiệc.
+Cậu thiếu niên xuất hiện ngay trước bữa tiệc, lay Thomas và Cha Matthieu tỉnh giấc khỏi những tiếng ngáy vang dội trên giường. Họ đi theo cậu ta đến Đại sảnh, nơi vang vọng những thanh âm âm nhạc cùng tiếng nói cười rôm rả khi họ đến gần. Thomas cảm thấy mình trẻ lại chục tuổi, bước đi trên đầu mũi chân đầy háo hức. Mùi thơm nồng, đậm chất đất của thịt nướng và bánh ngọt khiến nước bọt ứa ra trong miệng khi họ vòng qua vòm cửa và nhìn thấy phòng đại tiệc.
 
-“Lạy Chúa, lạy Chúa nhân từ của con, tạ ơn Ngài vì ít nhất thế giới vẫn còn tỉnh táo và hạnh phúc ở nơi này,” Père Matthieu thì thầm khi nhìn thấy rượu từ một chiếc bình có miệng hình đầu sư tử được rót vào chiếc cốc của một phu nhân. Viên sứ giả sải bước tới chỗ họ, ôm lấy Thomas trước khi xướng tên cả hai người.
+“Lạy Chúa, lạy Chúa nhân từ của con, tạ ơn Ngài vì ít nhất thế giới vẫn còn tỉnh táo và hạnh phúc ở nơi này,” Cha Matthieu thì thầm khi nhìn thấy rượu từ một chiếc bình có miệng hình đầu sư tử được rót vào chiếc cốc của một phu nhân. Viên sứ giả sải bước tới chỗ họ, ôm lấy Thomas trước khi xướng tên cả hai người.
 
-“Thưa đức ông, tôi xin trân trọng giới thiệu Sir Thomas xứ Picardy, và Père Matthieu xứ St. Martin-le-Preux. Sir Thomas đã đồng ý thử tài kiếm thuật tối nay để giải trí cho chúng ta và mang lại vinh quang lớn hơn cho ngài ấy.”
+“Thưa đức ông, tôi xin trân trọng giới thiệu Ngài Thomas xứ Picardy, và Cha Matthieu xứ St. Martin-le-Preux. Ngài Thomas đã đồng ý thử tài kiếm thuật tối nay để giải trí cho chúng ta và mang lại vinh quang lớn hơn cho ngài ấy.”
 
-Chúa tể của lâu đài, một người đàn ông thấp lùn nhưng dữ dội như sư tử với đôi mắt đen láy nhỏ xíu, ngẩng lên khỏi cuộc trò chuyện với một hiệp sĩ trông có vẻ người gốc German, nhe hàm răng đen xì cười với Thomas cùng Père Matthieu. Ngồi cạnh hắn là một phụ nữ trẻ mập mạp, tóc đen với phần trán dô cao, trông có vẻ nửa tỉnh nửa mê và thờ ơ với mọi thứ.
+Chúa tể của lâu đài, một người đàn ông thấp lùn nhưng dữ dội như sư tử với đôi mắt đen láy nhỏ xíu, ngẩng lên khỏi cuộc trò chuyện với một hiệp sĩ trông có vẻ người gốc German, nhe hàm răng đen xì cười với Thomas cùng Cha Matthieu. Ngồi cạnh hắn là một phụ nữ trẻ mập mạp, tóc đen với phần trán dô cao, trông có vẻ nửa tỉnh nửa mê và thờ ơ với mọi thứ.
 
 “Bất kỳ kẻ nào tôi luyện bản thân qua binh nghiệp đều được chào đón ở đây. Tiếp theo là bất kỳ người phụ nữ nào cũng được. Sau đó mới đến một số nhạc công và linh mục nhất định,” hắn nói, nối tiếp lời trêu chọc bằng một tràng cười lớn mà những kẻ xung quanh nhanh chóng hùa theo. “Ngươi là kẻ thứ tư. Giờ thì ngày mai chúng ta có thể mở cuộc thi đấu nhỏ được rồi. Ta nghe nói ngươi cưỡi lừa à?”
 
 Thomas nổi đóa trước câu nói đó nhưng điềm tĩnh đáp: “Ngựa của tôi đã chết.”
 
-“Điều đó không thể cản bước một hiệp sĩ chân chính! Chà, vậy thì ngươi sẽ lấy một con trong chuồng của ta. Ngươi có thợ rèn giáp không?”
+“Điều đó không thể cản bước một con ngựa chiến thực thụ! Chà, vậy thì ngươi sẽ lấy một con trong chuồng của ta. Ngươi có thợ rèn giáp không?”
 
 “Tôi chỉ có bộ giáp trên người, thanh kiếm và vị linh mục này.”
 
@@ -170,9 +172,9 @@ Thomas nổi đóa trước câu nói đó nhưng điềm tĩnh đáp: “Ngựa
 
 “Ta bảo ngươi dừng đàn lúc nào hả? Việc của ngươi là chặn dịch bệnh ở ngoài kia, chứ không phải đứng đó cười hùa vào những trò đùa của chúng ta cứ như thể chúng dành cho ngươi nghe vậy. Quay cái thứ khốn kiếp đó đi. Và làm cho ra giai điệu vào. Không thì ta bẻ gãy tay ngươi đấy. Có gì thảm hại hơn một tay chơi đàn vĩ cầm bị gãy tay cơ chứ? Chắc chỉ có một người Do Thái hắt xì khi nhìn thấy vàng mà thôi.”
 
-Tất cả mọi người đều cười lớn, ngoại trừ Thomas và Père Matthieu.
+Tất cả mọi người đều cười lớn, ngoại trừ Thomas và Cha Matthieu.
 
-Gã lãnh chúa nhận thấy điều đó, bèn cất tiếng, “Thật tẻ nhạt,” đoạn chỉ tay về phía họ rồi búng tay một cái. Bé Simon liền xếp họ ngồi ở một trong hai nhánh xa nhất của chiếc bàn hình chữ U khổng lồ. Tiếng đàn vĩ cầm bánh xe lại vang lên rộn rã, những cuộc trò chuyện tiếp diễn. Các phụ bếp bưng một chậu nước đi vòng quanh từ người này sang người khác để rửa tay, rồi vị quản gia xướng lớn, “Théobald de Barentin và cận vệ của ngài, François.” Simon xếp họ ngồi ở nhánh bên kia của chữ U, đối diện với Thomas và Père Matthieu.
+Gã lãnh chúa nhận thấy điều đó, bèn cất tiếng, “Thật tẻ nhạt,” đoạn chỉ tay về phía họ rồi búng tay một cái. Bé Simon liền xếp họ ngồi ở một trong hai nhánh xa nhất của chiếc bàn hình chữ U khổng lồ. Tiếng đàn vĩ cầm bánh xe lại vang lên rộn rã, những cuộc trò chuyện tiếp diễn. Các phụ bếp bưng một chậu nước đi vòng quanh từ người này sang người khác để rửa tay, rồi vị quản gia xướng lớn, “Théobald de Barentin và cận vệ của ngài, François.” Simon xếp họ ngồi ở nhánh bên kia của chữ U, đối diện với Thomas và Cha Matthieu.
 
 Théobald này trông có vẻ quen quen; hắn trẻ hơn Thomas một chút, tóc màu cát, cằm lún phún một chùm râu nhỏ, đôi mắt lồi láo liên sinh ra để chế nhạo người khác. Cận vệ của hắn là một kẻ chưng diện điệu đà. Théobald thấy Thomas đang nhìn mình liền nháy mắt một cái thật nhanh, đoạn thì thầm gì đó với tên cận vệ. Hắn ta khúc khích cười.
 
@@ -218,13 +220,13 @@ Vị linh mục trông có vẻ sửng sốt.
 
 “Không, bằng tiếng Flem khốn kiếp ấy. Latinh, Latinh chứ! Còn hỏi cái gì khác được một linh mục đồng tính cơ chứ?”
 
-“À thì. Hoc est cerebrum meum. Nhưng câu đó nghe khó chịu và gần giống với…”
+“À thì. *Hoc est cerebrum meum.* Nhưng câu đó nghe khó chịu và gần giống với…”
 
 “Một con khỉ cũng có thể nói tiếng Latinh, đúng chứ?”
 
 “Nếu một con khỉ mà nói được, thì tôi đoán là vậy.”
 
-Gã lãnh chúa lại húp thêm một thìa từ cái đầu khỉ, rồi cất giọng nhái lại bằng thứ âm thanh eo éo giống khỉ nhất có thể: “Hoc est cerebrum meum.” Bây giờ hắn nhúng chiếc thìa trở lại vào đầu con khỉ và cầm nguyên một thìa óc khỉ tiến thẳng đến trước môi vị linh mục. “Nói đi,” hắn ra lệnh.
+Gã lãnh chúa lại húp thêm một thìa từ cái đầu khỉ, rồi cất giọng nhái lại bằng thứ âm thanh eo éo giống khỉ nhất có thể: *“Hoc est cerebrum meum.”* Bây giờ hắn nhúng chiếc thìa trở lại vào đầu con khỉ và cầm nguyên một thìa óc khỉ tiến thẳng đến trước môi vị linh mục. “Nói đi,” hắn ra lệnh.
 
 “Tôi không muốn nói đâu,” vị linh mục vừa nói vừa co rúm người lại đầy khó chịu.
 
@@ -236,19 +238,19 @@ Tên quý tộc ép chiếc thìa sát vào môi dưới của vị linh mục.
 
 “Tôi… tôi… xin ngài tha thứ, nhưng không.”
 
-“Thưa ngài,” Thomas nói, dịch chiếc ghế lùi lại một chút. Ở phía bên kia sảnh tiệc, Théobald de Barentin cũng dịch ghế lùi lại.
+“Thưa *ngài*,” Thomas nói, dịch chiếc ghế lùi lại một chút. Ở phía bên kia sảnh tiệc, Théobald de Barentin cũng dịch ghế lùi lại.
 
 Cả đại sảnh chìm vào tĩnh lặng.
 
 Tên lãnh chúa ném cho Thomas một cái nhìn khiến gã bất chợt mường tượng ra cảnh một con sư tử đang vồ chết một cụ già trên bãi cát dưới tiếng hò reo của đám đông giễu cợt. Hình ảnh ấy biến mất nhanh như khi nó xuất hiện.
 
-“Được thôi,” tên lãnh chúa nói với giọng ôn hòa hơn một chút, “vị linh mục không cần phải nói tiếng Latinh cho chúng ta nghe. Nhưng lão sẽ chẳng có chút khôn ngoan nào cho đến khi chịu nói. Và cũng đừng hòng có một giọt rượu nào nếu chưa khôn ra.”
+“Được thôi,” tên lãnh chúa nói với giọng ôn hòa hơn một chút, “vị linh mục không cần phải nói tiếng Latinh cho chúng ta nghe. Nhưng lão sẽ chẳng được miếng óc nào cho đến khi chịu nói. Và cũng đừng hòng có một giọt rượu nào nếu chưa ăn óc.”
 
 Nói đoạn, hắn quay lưng đi và mang chiếc thìa quay trở lại chỗ Món Ba Vị Vua.
 
 Vị linh mục hắng giọng.
 
-“Hoc… Hoc est cerebrum meum,” cha Matthieu nhỏ giọng nói.
+*“Hoc… Hoc est cerebrum meum,”* cha Matthieu nhỏ giọng nói.
 
 Lúc này, gã lãnh chúa xoay ngoắt người lại, miệng mỉm cười nhẹ nhàng, rồi đưa chiếc thìa đến tận miệng vị linh mục. Ông há miệng, đón lấy thìa thịt mằn mặn vương mùi tỏi.
 
@@ -276,11 +278,11 @@ Gã đàn ông ngồi cạnh Thomas cười lớn đến mức suýt sặc sau c
 
 Gã chơi đàn vĩ cầm, dù tái mét vì kiệt sức, lại có tay nghề rất cao. Gã mang nét mặt của người Moor và uốn éo phần hông theo những nhịp điệu kỳ lạ đầy gợi tình trong lúc miết cây vĩ qua những dây đàn ngọt ngào như mật. Thomas bắt đầu say, còn vị linh mục thì thậm chí còn say hơn. Gã nhận ra cha Matthieu đang thẫn thờ ngắm nhìn người nhạc công.
 
-“Lạy Chúa Jesus, cha đúng là một linh mục đồng tính,” Thomas cười lớn, dẫu trong ánh mắt gã chẳng hề có chút vui vẻ nào.
+“Lạy Chúa Giê-su, cha đúng là một linh mục đồng tính,” Thomas cười lớn, dẫu trong ánh mắt gã chẳng hề có chút vui vẻ nào.
 
 “Không! Chỉ là… tiếng đàn. Tôi bị mê hoặc bởi nó. Tôi chưa từng nghe thấy thứ âm thanh nào sánh được với nó,” vị linh mục nói, một giọt mồ hôi béo ngậy lăn từ sống mũi ông xuống. “Hoặc, hầu như là chưa từng.”
 
-Lúc này, Thomas nhận ra ánh mắt chán chường của người phụ nữ ngồi cạnh tên lãnh chúa đang hướng về phía mình. Ánh lửa từ lò sưởi và những ngọn đuốc khiến chiếc mũ đội đầu của cô ta lấp lánh đầy vẻ thôi miên. Cô ta rất đẹp, đẹp hơn nhiều so với những gì gã để ý ban đầu. Gã nâng khẽ chiếc vóc để chào cô ta, và để đáp lại, cô ta nhúng ngón cái vào đầu một con khỉ rồi đưa ngón tay đó vào miệng. Thomas thấy lưỡi cô ta khẽ lướt qua trong khoảnh khắc và biết chắc rằng vết thương gã hứng chịu tại St. Martin-le-Preux đã hoàn toàn lành lặn.
+Lúc này, Thomas nhận ra ánh mắt chán chường của người phụ nữ ngồi cạnh tên lãnh chúa đang hướng về phía mình. Ánh lửa từ lò sưởi và những ngọn đuốc khiến chiếc mũ đội đầu của cô ta lấp lánh đầy vẻ thôi miên. Cô ta rất đẹp, đẹp hơn nhiều so với những gì gã để ý ban đầu. Gã nâng khẽ chiếc cốc để chào cô ta, và để đáp lại, cô ta nhúng ngón cái vào đầu một con khỉ rồi đưa ngón tay đó vào miệng. Thomas thấy lưỡi cô ta khẽ lướt qua trong khoảnh khắc và biết chắc rằng vết thương gã hứng chịu tại St. Martin-le-Preux đã hoàn toàn lành lặn.
 
 “Ta nghĩ con gái của lãnh chúa thích ngươi đấy,” gã đàn ông ngồi cạnh Thomas lên tiếng.
 
@@ -312,7 +314,7 @@ Người phụ nữ chậm rãi quay đầu lại nhìn gã đàn ông. Đôi m�
 
 “Chồng tôi á?”
 
-“Ừ, cô biết đấy. Gã cao lớn, đẹp trai, kẻ đã khiến cô sinh non mấy bận rồi bỏ đi chết ở xứ Picardy ấy.”
+“Ừ, cô biết đấy. Gã cao lớn, đẹp trai, kẻ đã khiến cô thai chết lưu mấy bận rồi bỏ đi chết ở xứ Picardy ấy.”
 
 “À. Hắn ta á. Tên hắn là…”
 
@@ -328,7 +330,7 @@ Cô ta há miệng ra và phát ra một tiếng ợ thật to, đậm chất đ
 
 Thomas cảm thấy chướng mắt vì men rượu.
 
-Gã đập mạnh một đấm xuống bàn. Chẳng ai để ý đến điều đó, thế là gã đập chiếc vóc bằng gỗ của mình xuống mặt bàn, làm rượu văng tung tóe lên người gã và vị linh mục. Tiếng cười lớn thưa dần rồi tắt hẳn.
+Gã đập mạnh một đấm xuống bàn. Chẳng ai để ý đến điều đó, thế là gã đập chiếc cốc bằng gỗ của mình xuống mặt bàn, làm rượu văng tung tóe lên người gã và vị linh mục. Tiếng cười lớn thưa dần rồi tắt hẳn.
 
 “Các ngươi đi quá giới hạn rồi đấy!” gã hét lên với những kẻ đang hân hoan dự tiệc xung quanh. “Các ngươi đang xúc phạm ký ức về một người đàn ông đáng kính.” Gã loạng choạng đứng không vững.
 
@@ -338,7 +340,7 @@ Người lính ngập chìm trong men rượu chẳng thể đáp lời, thậm 
 
 Gã đàn ông ngồi cạnh Thomas liền nói: “Xin ngài hãy lượng thứ cho y, thưa lãnh chúa. Y cũng từng tham gia trận thua đầy nguyền rủa ở Crécy, và tôi nghĩ trái tim y đã tan nát ở đó rồi. Có lẽ y quen biết người đàn ông mà chúng ta vừa nhắc tới. Này ngài hiệp sĩ,” gã ta vừa nói vừa quay sang phía Thomas, “trong lúc ngài phục vụ dưới trướng vị vua cao quý của chúng ta, ngài có vinh hạnh được quen biết một vị hiệp sĩ cao lớn, đẹp trai tên là…”
 
-Nói đến đây, gã ta còn nấc cụt một cú mạnh bạo hơn cả tiếng ợ của Euphémie lúc nãy.
+Nói đến đây, gã ta còn ợ một cú mạnh bạo hơn cả tiếng ợ của Euphémie lúc nãy.
 
 Tất cả mọi người đều cười ồ lên.
 
@@ -359,6 +361,8 @@ Gã cứ dò dẫm dọc theo bức tường thẳng tắp suốt khoảng một
 Đúng lúc đó, ngọn nến bên trái tấm thảm lóe lên, dòng sáp nóng tràn ra khỏi chân đèn, nhỏ xuống sàn nhà đầy khiêu gợi.
 
 “Lại thêm một đống nhơ nhớp.”
+
+---
 
 Gã sực nhớ ra mình phải tìm chuồng ngựa để đánh một giấc ở đó, nên lại lầm lũi bước tiếp. Chẳng mấy chốc, gã đụng phải một vòm cửa rộng, sáng sủa mà gã hy vọng sẽ dẫn ra ngoài trời. Ngược lại, gã bước vào Đại Sảnh một lần nữa qua đúng cánh cửa mà gã vừa bị ném ra hồi nãy. Mọi người đều đổ dồn mắt nhìn gã, vô cùng thích thú nhưng im phăng phắc, cứ như thể họ đang chờ để chơi trò hù gã giật mình. Gã dò dẫm tìm về chỗ ngồi của mình, kéo ghế ra rồi ngồi xuống cạnh vị linh mục đang bất tỉnh. Gã gục đầu lên tay rồi chìm vào giấc ngủ.
 
@@ -408,7 +412,7 @@ Thomas cảm thấy mặt mình nóng bừng lên, gã kìm nén bản năng mu�
 
 Théobald cúi đầu chào.
 
-“Hô-hô!” vị lãnh chúa cất tiếng. “Thế thì ta đố bảo đời nào lại bỏ lỡ buổi đấu thương ban đêm cho đặng. Chẳng bỏ lỡ một con mẹ gì sất.”
+“Hô-hô!” vị lãnh chúa cất tiếng. “Thế thì ta đố bảo đời nào lại bỏ lỡ buổi đấu thương ban đêm cho đặng. Chẳng bỏ lỡ một con mẹ *gì* sất.”
 
 Lão cười toe toét để lộ hàm răng đen sì.
 
@@ -420,7 +424,7 @@ Thomas thấy mình đang nằm trên giường, nhưng gã chẳng tài nào nh
 
 “Cha Matthieu,” gã thì thào.
 
-Hình bóng ấy lại cựa quậy, kéo tung một nửa chiếc chăn ra, để lộ tấm lưng trắng bệch lấm tấm nốt ruồi của cô con gái lãnh chúa. Có tiếng gầm gừ phát ra từ nửa cuối chiếc giường. Gã ngước lên và nhìn thấy một con chó nhỏ xíu đang cuộn tròn giữa đôi chân của tình nhân, nhe răng gầm gừ cảnh cáo gã. Gã gầm gừ đáp trả nó, rồi ngả người nằm xuống. Căn phòng nồng nặc mùi da thịt đàn bà ẩm nóng và bãi nôn rượu vang đỏ. Gã liếc nhìn sang phía bên kia giường và xác nhận nghi ngờ của mình rằng gã chính là tác giả của thứ mùi sau.
+Hình bóng ấy lại cựa quậy, kéo tung một nửa chiếc chăn ra, để lộ tấm lưng trắng bệch lấm tấm nốt ruồi của cô con gái lãnh chúa. Có tiếng gầm gừ phát ra từ nửa cuối chiếc giường. Gã ngước lên và nhìn thấy một con chó nhỏ xíu đang cuộn tròn giữa đôi chân của cô chủ nó, nhe răng gầm gừ cảnh cáo gã. Gã gầm gừ đáp trả nó, rồi ngả người nằm xuống. Căn phòng nồng nặc mùi da thịt đàn bà ẩm nóng và bãi nôn rượu vang đỏ. Gã liếc nhìn sang phía bên kia giường và xác nhận nghi ngờ của mình rằng gã chính là tác giả của thứ mùi sau.
 
 Những mảnh ký ức chắp vá về sự kiện đêm qua hiện về trong tâm trí gã tựa những gợn sóng mờ ảo:
 
@@ -438,7 +442,7 @@ Gã xách thanh kiếm rồi bỏ đi.
 
 Chẳng mấy chốc gã lại lạc vào mê cung của những hành lang đá, nơi những ngọn nến nhỏ giọt sáp và đuốc cháy xèo xèo. Cuối cùng gã cũng cảm nhận được luồng không khí mát lạnh và bước ra khoảng sân tối bên ngoài; ở đó, những con người vẫn xúng xính trang phục dạ tiệc từ bữa tiệc đang di chuyển trong bóng tối, và vài kẻ lúc này cũng vừa bước ra từ cánh cửa mà gã vừa rời khỏi. Người đàn bà nằm chung giường với gã là một trong số đó, chiếc mũ trùm đầu lại được đội ngay ngắn trên vầng trán cao, con chó nhỏ ác ôn nằm gọn trong vòng tay, bộ đầm xanh lá lấp lánh ánh nhìn.
 
-Làm sao mà cô ta thay đồ nhanh thế nhỉ?
+*Làm sao mà cô ta thay đồ nhanh thế nhỉ?*
 
 Cô ta phớt lờ gã khi lướt qua, rồi ngoảnh đầu lại nói: “Anh lo mà tìm lấy bộ giáp của mình đi. Và tôi hy vọng anh cưỡi ngựa giỏi hơn cái khoản giường chiếu. Théobald vượt trội hơn anh về khoản đó nhiều đấy.” Mọi người xung quanh đều nghe thấy và cười rộ lên.
 
@@ -450,7 +454,7 @@ Gã cảm thấy tay áo mình bị kéo nhẹ và nhìn thấy thằng bé Simo
 
 “Thợ giáp muốn gặp ngài.”
 
-Chạy đi! Biến khỏi nơi này ngay!
+*Chạy đi! Biến khỏi nơi này ngay!*
 
 Thợ giáp.
 
@@ -460,7 +464,7 @@ Trong cơn mê sảng, gã đi theo thằng bé đến một cái lều sáng r�
 
 Há hốc mồm ra, Thomas nhìn sững.
 
-“Đừng có đứng trố mắt ra nhìn bọn tao thế chứ. Và đừng có gắn bó quá với nó đấy. Sir Théobald thế nào cũng đập nát bét nó ra thành đống sắt vụn thôi, và cả mày nữa đấy. Lão ta chiến đấu bằng một cây chùy, và lão nhanh như một con cá trốn trong hộp sọ của kẻ chết.”
+“Đừng có đứng trố mắt ra nhìn bọn tao thế chứ. Và đừng có gắn bó quá với nó đấy. Ngài Théobald thế nào cũng đập nát bét nó ra thành đống sắt vụn thôi, và cả mày nữa đấy. Lão ta chiến đấu bằng một cây chùy, và lão nhanh như một con cá trốn trong hộp sọ của kẻ chết.”
 
 Thomas gật đầu với bọn chúng và để chúng bắt đầu mặc giáp.
 
@@ -472,7 +476,7 @@ Phải, đây chính là Địa Ngục. Và nếu tất cả những gì còn l�
 
 “Mẹ kiếp,” gã nói. “Đúng là mẹ kiếp.”
 
-“Bọn tao cũng nghĩ thế, Sir Thomas,” gã thợ giáp lớn tuổi nói. “Và nếu ả không chịu cho mày đụng vào, thì hãy cắt cổ ả đi. Này Jacmel, ném cho tao thanh kiếm của hắn xem nào. Hắn chắc cũng muốn được lau sạch cả nó nữa đấy.”
+“Bọn tao cũng nghĩ thế, Ngài Thomas,” gã thợ giáp lớn tuổi nói. “Và nếu ả không chịu cho mày đụng vào, thì hãy cắt cổ ả đi. Này Jacmel, ném cho tao thanh kiếm của hắn xem nào. Hắn chắc cũng muốn được lau sạch cả nó nữa đấy.”
 
 Gã đàn ông kia đưa thanh kiếm cho hắn, và thợ giáp chỉ rút ra được một nửa rồi lại đút vỏ vào ngay, đặt phịch nó lên chiếc bàn chỉnh giáp của mình.
 
@@ -490,23 +494,23 @@ Gã đàn ông kia đưa thanh kiếm cho hắn, và thợ giáp chỉ rút ra �
 
 Ngay lúc đó, tiếng kèn vang lên và vị sứ giả cất tiếng công bố, mặc dù Thomas chẳng thể nghe nổi hắn đang nói gì. Sau đó đám đông gầm lên vang dội. Trận đấu thương đã bắt đầu.
 
-Thomas bước ra khỏi lều và nhìn thấy con chiến mã đốm mà gã phải cưỡi. Một tên cận vệ tóc hoa râm, mặt dài lê thê mặc chiếc áo chẽn chật ních và quần bó lỏng lẻo đang cầm dây cương, gã say khướt đến mức đứng còn chẳng vững. Nhìn kỹ lại tên cận vệ nực cười ấy, Thomas nhận ra đó chính là Père Matthieu, vị linh mục.
+Thomas bước ra khỏi lều và nhìn thấy con chiến mã đốm mà gã phải cưỡi. Một tên cận vệ tóc hoa râm, mặt dài lê thê mặc chiếc áo chẽn chật ních và quần bó lỏng lẻo đang cầm dây cương, gã say khướt đến mức đứng còn chẳng vững. Nhìn kỹ lại tên cận vệ nực cười ấy, Thomas nhận ra đó chính là Cha Matthieu, vị linh mục.
 
-Âm thanh của thứ gì đó đâm xuyên qua áo giáp vang lên từ bãi đấu, và đám đông thốt lên một tiếng HOOOOOOAAAAA! đầy kinh ngạc.
+Âm thanh của thứ gì đó đâm xuyên qua áo giáp vang lên từ bãi đấu, và đám đông thốt lên một tiếng *HOOOOOOAAAAA!* đầy kinh ngạc.
 
-Con ngựa đi mượn của Thomas quay đầu nhìn gã, và Père Matthieu ra hiệu về phía yên ngựa. Thomas leo lên yên.
+Con ngựa đi mượn của Thomas quay đầu nhìn gã, và Cha Matthieu ra hiệu về phía yên ngựa. Thomas leo lên yên.
 
 “Ngươi là chính mình, hay là một con quỷ?” Thomas hỏi, vừa đội chiếc mũ giáp đấu trường lên đầu.
 
-“Ta không biết,” Père Matthieu ngọng nghịu nói, “nhưng ta khá chắc là ngoài kia có một con quỷ đấy.”
+“Ta không biết,” Cha Matthieu ngọng nghịu nói, “nhưng ta khá chắc là ngoài kia có một con quỷ đấy.”
 
-Một tiếng thét kinh hoàng bỗng vang lên từ bãi đấu. Đám đông phát ra tiếng “HO-ooooooooo”, đúng cái cách mà đám đông hay làm khi điều gì đó khủng khiếp vừa giáng xuống một con người. Tên cận vệ kiêm linh mục chộp lấy một cây giáo dựa vào hàng rào đưa cho Thomas, tiện thể cầm theo cả hai cây giáo dự phòng. Thomas nhìn dọc theo thân cán xuống mũi giáo; đó là một mũi giáo chiến, sắc bén và chết chóc, chứ không phải bốn cục u tày dùng trong các trận đấu thương thông thường.
+Một tiếng thét kinh hoàng bỗng vang lên từ bãi đấu. Đám đông phát ra tiếng “*HO-ooooooooo*”, đúng cái cách mà đám đông hay làm khi điều gì đó khủng khiếp vừa giáng xuống một con người. Tên cận vệ kiêm linh mục chộp lấy một cây giáo dựa vào hàng rào đưa cho Thomas, tiện thể cầm theo cả hai cây giáo dự phòng. Thomas nhìn dọc theo thân cán xuống mũi giáo; đó là một mũi giáo chiến, sắc bén và chết chóc, chứ không phải bốn cục u tày dùng trong các trận đấu thương thông thường.
 
 “Được thôi,” Thomas nói. “Đi chết nào, thưa cha.”
 
-“Ta ước gì đó là tất cả những gì chúng ta đang mạo hiểm ở đây,” Père Matthieu nói.
+“Ta ước gì đó là tất cả những gì chúng ta đang mạo hiểm ở đây,” Cha Matthieu nói.
 
-Père Matthieu quay đầu con ngựa và thúc nó tiến vào bãi cỏ đã bị giày xéo của đấu trường.
+Thomas quay đầu con ngựa và thúc nó tiến vào bãi cỏ đã bị giày xéo của đấu trường.
 
 “Ồ, lạy Chúa,” Thomas lẩm bẩm trong miệng.
 
@@ -518,7 +522,7 @@ Có hai kỵ sĩ đang ở trên bãi đấu, và một kẻ thứ ba đang đ�
 
 Ngay sau đó, một con khỉ từ dưới khán đài chạy ra, loài khỉ y hệt ba con đã bị quay chín trong bữa tối, bắt đầu nhặt nhạnh trên lớp cát và ăn những thứ vừa văng ra từ đầu người đàn ông. Khi đã vét sạch những gì tìm thấy trên cát, nó thoăn thoắt leo lên người con ngựa rồi trèo lên bộ giáp của cái xác gã người Pháp lai Đức cụt nửa đầu, bắt đầu ăn trực tiếp từ phần hộp sọ trống hoác còn lại của hắn.
 
-“Hoooooooooo!” đám đông hò reo.
+*“Hoooooooooo!”* đám đông hò reo.
 
 Giờ thì con khỉ dùng chân đá vào bộ giáp của tên hiệp sĩ đã chết mà nó đang ngồi vắt vẻo lên trên, khiến thi thể tên hiệp sĩ giật nảy lên và thúc con ngựa bước đi lững thững rời khỏi bãi đấu để ăn cỏ. Xác tên hiệp sĩ trượt nặng nề khỏi yên ngựa, và con khỉ lại lủi thủi chạy tót về dưới gầm khán đài.
 
@@ -528,7 +532,7 @@ Lãnh chúa, vẫn đang lượn vòng trên lưng con Grisâtre, giơ cây rìu
 
 Thomas kìm nén một cái rùng mình.
 
-Ta không thể, không thể, không thể nào làm được, Thomas thầm nghĩ, rồi thúc ngựa phóng lên để chiếm lấy vị trí ở phần sân của mình.
+*Ta không thể, không thể, không thể nào làm được,* Thomas thầm nghĩ, rồi thúc ngựa phóng lên để chiếm lấy vị trí ở phần sân của mình.
 
 “Giáo hay kiếm?” Thomas gầm lên với lãnh chúa.
 
@@ -550,11 +554,11 @@ Cả hai người đều giữ được giáo, liền quay đầu ngựa lại v
 
 Thế nhưng lần này, Thomas cảm thấy con ngựa của mình đang chậm dần bên dưới. Gã chửi thề và thúc cựa giày, thế nhưng Belâtre vẫn cứ ì ra, ngay cả khi gã hiệp sĩ kia hiện ra ngày càng lớn hơn và nguy hiểm hơn qua khe hở trên mũ giáp của Thomas. Con ngựa dừng hẳn lại.
 
-“Đồ con đĩ!” Thomas nói với con ngựa của mình ngay lúc mũi giáo của Théobald hạ xuống và đâm sầm vào ngực Belâtre. Con ngựa hí lên, chồm đứng bằng hai chân sau rồi hất văng Thomas xuống. Gã rơi mạnh xuống đất bằng lưng, một luồng đau đớn chạy dọc từ thắt lưng xuống tận gót chân. Gã ngồi dậy và thấy con ngựa đang hấp hối đổ vật sang một bên, bốn chân giãy giụa giữa không trung. Nó vừa chạm đất thì có ít nhất hai chục bóng đen từ dưới khán đài lao ra túm lấy nó. Lũ khỉ. Chỉ có điều lần này Thomas không chắc chúng có phải là khỉ hay không. Dù chúng là gì đi nữa, chúng cũng kéo con ngựa đi, vừa lôi đi vừa moi ruột nó.
+“Đồ con *đĩ*!” Thomas nói với con ngựa của mình ngay lúc mũi giáo của Théobald hạ xuống và đâm sầm vào ngực Belâtre. Con ngựa hí lên, chồm đứng bằng hai chân sau rồi hất văng Thomas xuống. Gã rơi mạnh xuống đất bằng lưng, một luồng đau đớn chạy dọc từ thắt lưng xuống tận gót chân. Gã ngồi dậy và thấy con ngựa đang hấp hối đổ vật sang một bên, bốn chân giãy giụa giữa không trung. Nó vừa chạm đất thì có ít nhất hai chục bóng đen từ dưới khán đài lao ra túm lấy nó. Lũ khỉ. Chỉ có điều lần này Thomas không chắc chúng có phải là khỉ hay không. Dù chúng là gì đi nữa, chúng cũng kéo con ngựa đi, vừa lôi đi vừa moi ruột nó.
 
-“Thứ lỗi cho ta, Sir Thomas,” vị lãnh chúa nói. “Ta không biết con ngựa của mình lại là một kẻ hèn nhát khốn nạn đến thế.”
+“Thứ lỗi cho ta, Ngài Thomas,” vị lãnh chúa nói. “Ta không biết con ngựa của mình lại là một kẻ hèn nhát khốn nạn đến thế.”
 
-Thomas lết người đứng dậy bằng cả tay lẫn chân. Sao tên cận vệ của gã lại không ra đỡ cơ chứ? Gã tháo chiếc mũ giáp mượn tạm ra và nhìn ngược về phía bãi đấu. Gã thấy Père Matthieu lúc này đang ngả người ra lan can, đầu ngửa về phía sau. Tên chơi đàn vĩ cầm hồi nãy đang rót rượu vào cổ họng vị linh mục, tay kia thì xoa bóp đũng quần của ông già.
+Thomas lết người đứng dậy bằng cả tay lẫn chân. Sao tên cận vệ của gã lại không ra đỡ cơ chứ? Gã tháo chiếc mũ giáp mượn tạm ra và nhìn ngược về phía bãi đấu. Gã thấy Cha Matthieu lúc này đang ngả người ra lan can, đầu ngửa về phía sau. Tên chơi đàn vĩ cầm hồi nãy đang rót rượu vào cổ họng vị linh mục, tay kia thì xoa bóp đũng quần của ông già.
 
 Lãnh chúa thét lớn, “Xuống đấu giáp lá cà!” và lúc này Thomas quay đầu lại thì thấy gã hiệp sĩ kia đang dậm chân bước tới, tay vung chiếc chùy có gờ, mũ giáp cũng đã tháo ra.
 
@@ -562,7 +566,7 @@ Lãnh chúa thét lớn, “Xuống đấu giáp lá cà!” và lúc này Thoma
 
 Gã lao về phía Théobald trước, vừa chạy vừa đâm thốc mũi kiếm vào mặt đối phương. Gã hiệp sĩ xoay người né sang một bên, vung chiếc chùy giáng thẳng vào lưng Thomas, làm gãy một chiếc xương sườn. Thomas thuận đà lao về phía trước để tránh bị bồi thêm đòn thứ hai. Tên thợ giáp nói không sai. Théobald rất nhanh.
 
-Nhanh như một con cá trồi ra từ hộp sọ của kẻ chết.
+*Nhanh như một con cá trồi ra từ hộp sọ của kẻ chết.*
 
 Gã nghe tiếng giáp xột xoạt đằng sau và cảm nhận được chiếc chùy vừa sượt qua cách đầu gã chưa đầy nửa gang tay.
 
@@ -570,7 +574,7 @@ Nhưng Thomas cũng có mánh khóe của riêng mình; gã trụ chân lại r�
 
 Tấm lưng của gã đang đau nhói như muốn gãy làm đôi.
 
-Có phải nước vừa rỉ ra từ bộ giáp của Théobald không?
+*Có phải nước vừa rỉ ra từ bộ giáp của Théobald không?*
 
 Thomas không có thời gian để rút kiếm lại tung một đòn vung đúng nghĩa, thế nên gã chém ngang tầm ngực, nhắm vào phần tay trong của Théobald để đánh văng chiếc chùy; gã gạt được cánh tay cầm chùy lệch sang một bên, nhưng kẻ thù vẫn giữ chặt được vũ khí, thuận đà vung vòng qua đầu rồi đánh ngược bạt tai vào tay Thomas, khiến cánh tay gã tê dại.
 
@@ -578,7 +582,7 @@ Nước biển tràn vào mắt gã. Théobald rõ ràng đang rỉ ra nước m
 
 Lúc này Thomas mới nhìn thấy bàn tay đang lộ ra trắng bệch đến nhường nào. Trắng đến mức gần như trong suốt.
 
-Một bàn tay khốn kiếp!
+*Một bàn tay khốn kiếp!*
 
 Gã vung lưỡi kiếm một lần nữa và chém trúng mang tai Théobald. Nước biển, chứ không phải máu, phun xối xả ra từ vết thương. Nó bốc mùi hôi thối. Théobald trông có vẻ thích thú. Gã há miệng ra và một tiếng thét vang lên, nhưng đó không phải tiếng thét của gã. Đó là tiếng thét của tên nông dân béo mập đã chết dưới sông. Đó là tiếng thét mà con quái vật dưới sông từng bắt chước.
 
@@ -596,29 +600,29 @@ Théobald nhe răng cười với Thomas, và những con giun biển nhỏ li t
 
 Và hắn hôi thối, hôi thối nồng nặc.
 
-Théobald de Barentin, Théobald…
+*Théobald de Barentin, Théobald…*
 
-Đã tử trận tại Sluys[8].
+*Đã tử trận tại Sluys[8].*
 
-Hắn ngã xuống biển khi một chiến thuyền Anh đâm sầm vào con tàu hắn đang đứng. Hắn là chiến thủ cự phách nhất xứ Normandy, nhưng hắn không hề bị đâm hay trúng tên. Hắn chỉ trượt chân trên boong tàu ướt sũng rồi rơi xuống nước, nơi bộ giáp nặng nề kéo chìm hắn xuống đáy. Lãnh chúa của Thomas từng dặn dò binh lính trước khi đối đầu với quân Anh ở Crécy, để nhắc nhở họ rằng không có cái chết nào là nhục nhã khi ngã xuống trên chiến trường.
+*Hắn ngã xuống biển khi một chiến thuyền Gã đâm sầm vào con tàu hắn đang đứng. Hắn là chiến thủ cự phách nhất xứ Normandy, nhưng hắn không hề bị đâm hay trúng tên. Hắn chỉ trượt chân trên boong tàu ướt sũng rồi rơi xuống nước, nơi bộ giáp nặng nề kéo chìm hắn xuống đáy. Lãnh chúa của Thomas từng dặn dò binh lính trước khi đối đầu với quân Gã ở Crécy, để nhắc nhở họ rằng không có cái chết nào là nhục nhã khi ngã xuống trên chiến trường.*
 
 Ánh sáng đang rọi lên bầu trời.
 
 “Mau lên!” một phụ nữ từ khán đài hét lên, và tiếng thét đó được hưởng ứng bởi những khán giả khác, tất cả lúc này đều bắt đầu phân hủy. Vài kẻ gào lên “Giết nó đi!” hoặc “Mặt trời kìa!” Lãnh chúa của lâu đài cũng thét lên “MAU LÊN!”, rồi cố thét thêm lần nữa, nhưng từ đó biến thành tiếng gầm của một con sư tử. Thomas liếc nhìn hắn và thấy rằng thân hình hắn đang cao lớn dần, vươn căng vượt ra ngoài bộ giáp, khiến da thịt lộ ra giữa các mảnh giáp. Đầu hắn giờ đây là đầu sư tử, nhưng cục mịch và thối rữa, tròng trành khó coi trên đống thịt và giáp trụ kỳ dị mà hắn đã biến thành.
 
-Một con quỷ.
+*Một con quỷ.*
 
-Một con quỷ đến từ Địa Ngục và triều đình của những kẻ bị nguyền rủa.
+*Một con quỷ đến từ Địa Ngục và triều đình của những kẻ bị nguyền rủa.*
 
 Thứ từng là lãnh chúa bắt đầu lê những bước giật cục tiến về phía bọn họ.
 
-Théobald điên cuồng vung chùy chiến, và Thomas đỡ hoặc né được tất cả trừ một đòn duy nhất mà anh đành lao người vào phút chót để tránh lãnh trọn đầu chùy; thay vào đó, anh dính trọn cán chùy đập ngang vào hàm, làm nó gãy vụn.
+Théobald điên cuồng vung chùy chiến, và Thomas đỡ hoặc né được tất cả trừ một đòn duy nhất mà gã đành lao người vào phút chót để tránh lãnh trọn đầu chùy; thay vào đó, gã dính trọn cán chùy đập ngang vào hàm, làm nó gãy vụn.
 
 “Mau lên,” đám đông la hét, lũ lượt từ trên khán đài chạy túa xuống hướng về phía hai kẻ giao chiến.
 
 Thomas thọc mạnh thanh gươm vào khuôn mặt của kẻ từng là Théobald de Barentin, và nó rung lên bần bật rồi khựng lại không động đậy. Thomas rút phắt gươm ra nhưng ngã khuỵu sang một bên. Con quỷ sư tử gầm lên, đứng sừng sững trên người Thomas.
 
-Đám đông những thây ma ăn vận lộng lẫy tiến lại gần hơn. Một trong những sinh vật hình khỉ giật chiếc giáp ở chân anh ra rồi ngoạm lấy.
+Đám đông những thây ma ăn vận lộng lẫy tiến lại gần hơn. Một trong những sinh vật hình khỉ giật chiếc giáp ở chân gã ra rồi ngoạm lấy.
 
 Thomas giơ cao thanh gươm.
 
@@ -628,7 +632,7 @@ Và tất cả đã biến mất.
 
 Mọi thứ.
 
-Thomas đang nằm ngửa trên một bãi cỏ chăn bò, tay giơ cao thanh gươm, mình khoác bộ giáp rỉ sét. Cả cánh tay, xương sườn lẫn quai hàm của anh đều không hề bị gãy. Một chiếc cày rỉ sét đứng sừng sững ở nơi con quỷ sư tử từng đứng, một tay càng của nó chĩa ra theo góc độ của chiếc rìu mà Théobald vừa cầm. Một con cừu chết nằm đúng tư thế mà cái xác của ngài Théobald đã ngã xuống khi gục ngã. Một ngọn tháp Norman nhỏ bé, bị bỏ hoang từ lâu và đang đổ nát, đứng ngay chỗ tòa lâu đài nguy nga từng hiện ra khi họ trông thấy nó vào lúc chạng vạng. Vị linh mục đang nằm úp mặt trong bộ tu phục, thở hồng hộc trong giấc ngủ.
+Thomas đang nằm ngửa trên một bãi cỏ chăn bò, tay giơ cao thanh gươm, mình khoác bộ giáp rỉ sét. Cả cánh tay, xương sườn lẫn quai hàm của gã đều không hề bị gãy. Một chiếc cày rỉ sét đứng sừng sững ở nơi con quỷ sư tử từng đứng, một tay càng của nó chĩa ra theo góc độ của chiếc rìu mà con quỷ sư tử vừa cầm. Một con cừu chết nằm đúng tư thế mà cái xác của ngài Théobald đã ngã xuống khi gục ngã. Một ngọn tháp Norman nhỏ bé, bị bỏ hoang từ lâu và đang đổ nát, đứng ngay chỗ tòa lâu đài nguy nga từng hiện ra khi họ trông thấy nó vào lúc chạng vạng. Vị linh mục đang nằm úp mặt trong bộ tu phục, thở hồng hộc trong giấc ngủ.
 
 “Đúng là một giấc mơ đĩ thõa,” gã lẩm bẩm.
 

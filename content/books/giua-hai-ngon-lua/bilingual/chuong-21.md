@@ -1,5 +1,7 @@
 *Phần II*
 
+
+
 # CHƯƠNG MƯỜI CHÍN
 
 <p class="para-en">The wind picked up, now rushing north, then turning hard south as though something massive were sucking air in and blowing it out again. Thomas and the priest looked at one another, the sound of the rustling leaves thick around them and the sky seeming to glow faintly green, though the sun was well down.</p>
@@ -40,7 +42,7 @@
 
 <p class="para-en">Seraph good sweet Lord a fallen seraph</p>
 
-<p class="para-vi-sub">Thiên thần Seraphim hiền từ ngọt ngào lạy Chúa một vị thiên thần sa ngã</p>
+<p class="para-vi-sub">Thiên thần Seraphim lạy Chúa nhân từ hiền hậu một vị thiên thần sa ngã</p>
 
 <p class="para-en">and, just like that, both of them bled themselves up into the larger cloud that now covered most of the sky.</p>
 
@@ -100,7 +102,7 @@
 
 <p class="para-en">And then he saw it.</p>
 
-<p class="para-vi-sub">Và rồi anh nhìn thấy nó.</p>
+<p class="para-vi-sub">Và rồi gã nhìn thấy nó.</p>
 
 <p class="para-en">A great blackness against the sky.</p>
 
@@ -144,7 +146,7 @@
 
 <p class="para-en">A flung cart hit the road near Thomas, its wheel flying off and striking the knight above the eye, knocking him to all fours.</p>
 
-<p class="para-vi-sub">Một chiếc xe đẩy bị ném văng rơi xuống con đường gần chỗ Thomas, bánh xe văng ra đập trúng vị hiệp sĩ ở vùng trán phía trên mắt, quật ngã anh xuống đất.</p>
+<p class="para-vi-sub">Một chiếc xe đẩy bị ném văng rơi xuống con đường gần chỗ Thomas, bánh xe văng ra đập trúng vị hiệp sĩ ở vùng trán phía trên mắt, quật ngã gã xuống đất.</p>
 
 <p class="para-en">It was coming closer.</p>
 
@@ -160,7 +162,7 @@
 
 <p class="para-en">But it was not looking for him.</p>
 
-<p class="para-vi-sub">Nhưng nó không đang tìm kiếm anh.</p>
+<p class="para-vi-sub">Nhưng nó không đang tìm kiếm gã.</p>
 
 <p class="para-en">It wanted Delphine.</p>
 
@@ -168,7 +170,7 @@
 
 <p class="para-en">Pére Matthieu hugged his tree and shuddered, too afraid to move again, and too angry that God had abandoned them to these horrors. “Where are you, where are you,” he said at intervals, but it was not until the wind calmed down that he heard a voice above.</p>
 
-<p class="para-vi-sub">Père Matthieu bám chặt lấy thân cây và run lẩy bẩy, quá sợ hãi để có thể cử động lần nữa, và cũng đầy phẫn nộ vì Chúa Trời đã bỏ mặc họ giữa những thứ kinh hoàng này. “Con đang ở đâu, con đang ở đâu chứ,” ông lẩm bẩm ngắt quãng, nhưng phải đến khi gió dịu đi, ông mới nghe thấy một giọng nói từ phía trên.</p>
+<p class="para-vi-sub">Cha Matthieu bám chặt lấy thân cây và run lẩy bẩy, quá sợ hãi để có thể cử động lần nữa, và cũng đầy phẫn nộ vì Chúa Trời đã bỏ mặc họ giữa những thứ kinh hoàng này. “Ngài đang ở đâu, Ngài đang ở đâu chứ,” ông lẩm bẩm ngắt quãng, nhưng phải đến khi gió dịu đi, ông mới nghe thấy một giọng nói từ phía trên.</p>
 
 <p class="para-en">“Here,” it said.</p>
 
@@ -264,7 +266,7 @@
 
 <p class="para-en">WHERE ARE YOU LITTLE WHORE WE’LL FIND YOU IF WE HAVE TO PRY UP EVERY ROOF FROM HERE TO THE SEA AND YANK UP EVERY TREE THAT’S IT ISN’T IT YOU’RE IN A TREE WE SMELL YOUR FEAR CLOSE YOUR THOUGHTS OF HOW YOUR DEATH WILL BE BUT IT WILL BE WORSE AND DEATH ISN’T THE END OF IT YES! HERE! We see you.</p>
 
-<p class="para-vi-sub">MÀY Ở ĐÂU CON ĐĨ NHỎ BỌN TA SẼ TÌM RA MÀY DÙ CÓ PHẢI CẠY BẬT MỌI MÁI NHÀ TỪ ĐÂY RA ĐẾN BIỂN VÀ NHỔ BỨNG MỌI CÂY CỐI LÊN ĐÚNG THẾ RỒI PHẢI KHÔNG MÀY ĐANG TRÊN MÂY PHẢI KHÔNG CÂY CHỨ GÌ BỌN TA NGỬI THẤY MÙI SỢ HÃI CỦA MÀY HÃY GHI NHỚ CÁI CHẾT SẼ ĐẾN VỚI MÀY NHƯ THẾ NÀO NHƯNG NÓ SẼ CÒN TỆ HƠN NỮA VÀ CÁI CHẾT KHÔNG PHẢI LÀ HẾT ĐÂU PHẢI RỒI! Ở ĐÂY! Bọn tao thấy mày rồi.</p>
+<p class="para-vi-sub">MÀY Ở ĐÂU CON ĐĨ NHỎ BỌN TA SẼ TÌM RA MÀY DÙ CÓ PHẢI CẠY BẬT MỌI MÁI NHÀ TỪ ĐÂY RA ĐẾN BIỂN VÀ NHỔ BỨNG MỌI CÂY CỐI LÊN ĐÚNG THẾ RỒI PHẢI KHÔNG BỌN TA NGỬI THẤY MÙI SỢ HÃI CỦA MÀY Ở NGAY ĐÂY. HÃY NGHĨ VỀ CÁI CHẾT SẼ ĐẾN VỚI MÀY NHƯ THẾ NÀO NHƯNG NÓ SẼ CÒN TỆ HƠN NỮA VÀ CÁI CHẾT KHÔNG PHẢI LÀ HẾT ĐÂU PHẢI RỒI! Ở ĐÂY! Bọn tao thấy mày rồi.</p>
 
 <p class="para-en">Now a white hand</p>
 
@@ -444,11 +446,11 @@
 
 <p class="para-en">Thomas lay in his gully, covered in sticks, struggling to stay conscious—the wheel from the dropped cart had hurt him.</p>
 
-<p class="para-vi-sub">Thomas nằm trong mương rãnh, phủ đầy cành cây, chật vật níu giữ chút ý thức; chiếc bánh xe từ chiếc xe chở hàng bị lật đã đè bầm dập cơ thể anh.</p>
+<p class="para-vi-sub">Thomas nằm trong mương rãnh, phủ đầy cành cây, chật vật níu giữ chút ý thức; chiếc bánh xe từ chiếc xe chở hàng bị lật đã đè bầm dập cơ thể gã.</p>
 
 <p class="para-en">He had to watch for the girl, but he could not tear his eyes from the fight.</p>
 
-<p class="para-vi-sub">Anh phải để mắt tới đứa nhỏ, nhưng đôi mắt cứ dán chặt vào trận chiến không thể rời ra.</p>
+<p class="para-vi-sub">Gã phải để mắt tới đứa nhỏ, nhưng đôi mắt cứ dán chặt vào trận chiến không thể rời ra.</p>
 
 <p class="para-en">An angel and two devils.</p>
 
@@ -460,7 +462,7 @@
 
 <p class="para-en">The battle pitched through the sky, careening over Auxerre, then back over the fields. Now a light, golden-orange and lovely, just the sort the sun casts through clouds before it sinks, broke and lit up the river and the eastern part of town. Then everything went black, and the light shone only in flashes, painting scenes that formed in instants and dissolved into darkness again. Now a mass of black tentacles roped around the source of the light; now a beautiful arm glowing with pale light flashed down with a sword, cutting some of these, and causing the firmament to shudder like a ripple going through a pan of water. Thomas knew somehow that what he was seeing was not precisely true, but a translation; he had no way to understand what he was seeing, so his mind painted its own pictures. Now one black, winged thing tore at the beautiful winged thing with a mouth like a lion’s mouth, over which its two eyes blazed with insanity and rage. Now the six-winged darkness wheeled down, and fire from its round mouth spouted against the beautiful one, in a huge gout that impacted against its target and was deflected, flowering and raining down all over the fields, lighting up the countryside here and there in a multitude of small fires. Everything went black again until the three figures locked together, the black ones driving the illuminated one down and down, into a field of barley not far from the river. A screaming sound that was at once animalistic and mechanical shocked Thomas’s ears and raised all the small hairs on his body.</p>
 
-<p class="para-vi-sub">Cuộc giao tranh xé toạc bầu trời, lướt qua Auxerre rồi vòng ngược lại phía đồng ruộng. Bỗng một luồng ánh sáng vàng cam rực rỡ và kiều diễm, tựa thứ ánh nắng xuyên qua mây trời trước lúc hoàng hôn, lóe lên soi sáng dòng sông và khu vực phía đông thị trấn. Rồi vạn vật chìm vào bóng tối, ánh sáng chỉ còn lóe lên từng hồi, vẽ nên những khung cảnh hình thành trong chớp mắt rồi lại tan biến vào màn đêm. Khi thì một đám xúc tu đen ngòm quấn lấy nguồn phát sáng; lúc lại một cánh tay tuyệt mỹ phát ra thứ ánh sáng nhợt nhạt vung kiếm chém đứt phăng vài chiếc xúc tu ấy, khiến bầu trời rung chuyển như gợn sóng lăn tăn trong chậu nước. Thomas lờ mờ hiểu rằng những gì mình đang chứng kiến không hoàn toàn là sự thật nguyên bản, mà chỉ là một bản dịch qua lăng kính nhận thức; anh chẳng có cách nào hiểu nổi những gì đang diễn ra trước mắt, thế nên tâm trí tự khắc vẽ nên những hình thù của riêng mình. Lúc này, một sinh vật đen đúa có cánh đang cắn xé sinh vật mang cánh tuyệt đẹp kia bằng cái miệng giống hệt miệng sư tử, hai con mắt lồi lên sùng sục vẻ cuồng loạn và thịnh nộ. Khi thì cõi tối tăm sáu cánh nhào xuống, khói lửa từ chiếc miệng rộng phun thẳng vào thực thể thuần khiết kia, một luồng nhiệt áp đảo dội thẳng vào mục tiêu rồi bị hất ngược trở lại, bùng nở và tung tóe khắp đồng ruộng, thắp lên vô số ngọn lửa nhỏ dọc khắp vùng quê. Mọi thứ lại chìm vào bóng tối cho đến khi ba bóng đen quấn lấy nhau, những kẻ hắc ám dìm thực thể được chiếu rọi xuống mãi, xuống mãi, sâu vào một cánh đồng đại mạch cách con sông không xa. Tiếng thét vừa mang âm hưởng dã thú vừa lạnh lẽo cơ học giội vào tai Thomas, dựng đứng từng chiếc lông tơ trên cơ thể anh.</p>
+<p class="para-vi-sub">Cuộc giao tranh xé toạc bầu trời, lướt qua Auxerre rồi vòng ngược lại phía đồng ruộng. Bỗng một luồng ánh sáng vàng cam rực rỡ và kiều diễm, tựa thứ ánh nắng xuyên qua mây trời trước lúc hoàng hôn, lóe lên soi sáng dòng sông và khu vực phía đông thị trấn. Rồi vạn vật chìm vào bóng tối, ánh sáng chỉ còn lóe lên từng hồi, vẽ nên những khung cảnh hình thành trong chớp mắt rồi lại tan biến vào màn đêm. Khi thì một đám xúc tu đen ngòm quấn lấy nguồn phát sáng; lúc lại một cánh tay tuyệt mỹ phát ra thứ ánh sáng nhợt nhạt vung kiếm chém đứt phăng vài chiếc xúc tu ấy, khiến bầu trời rung chuyển như gợn sóng lăn tăn trong chậu nước. Thomas lờ mờ hiểu rằng những gì mình đang chứng kiến không hoàn toàn là sự thật nguyên bản, mà chỉ là một bản dịch qua lăng kính nhận thức; gã chẳng có cách nào hiểu nổi những gì đang diễn ra trước mắt, thế nên tâm trí tự khắc vẽ nên những hình thù của riêng mình. Lúc này, một sinh vật đen đúa có cánh đang cắn xé sinh vật mang cánh tuyệt đẹp kia bằng cái miệng giống hệt miệng sư tử, hai con mắt lồi lên sùng sục vẻ cuồng loạn và thịnh nộ. Khi thì cõi tối tăm sáu cánh nhào xuống, khói lửa từ chiếc miệng rộng phun thẳng vào thực thể thuần khiết kia, một luồng nhiệt áp đảo dội thẳng vào mục tiêu rồi bị hất ngược trở lại, bùng nở và tung tóe khắp đồng ruộng, thắp lên vô số ngọn lửa nhỏ dọc khắp vùng quê. Mọi thứ lại chìm vào bóng tối cho đến khi ba bóng đen quấn lấy nhau, những kẻ hắc ám dìm thực thể được chiếu rọi xuống mãi, xuống mãi, sâu vào một cánh đồng đại mạch cách con sông không xa. Tiếng thét vừa mang âm hưởng dã thú vừa lạnh lẽo cơ học giội vào tai Thomas, dựng đứng từng chiếc lông tơ trên cơ thể gã.</p>
 
 <p class="para-en">The shock of their fall dug a deep trench, knocked trees down in a circle, their tops pointed away.</p>
 
@@ -476,12 +478,12 @@
 
 <p class="para-en">Thomas realized that he was shouting, but, even realizing it, he couldn’t stop. A warm rain began to fall, but what fell was thicker than water, smearing on the knight’s face, even into his mouth, affronting it with the coppery, salty taste of blood.</p>
 
-<p class="para-vi-sub">Thomas nhận ra bản thân đang gào thét, nhưng dẫu có nhận thức được thì anh cũng chẳng thể dừng lại. Một cơn mưa ấm áp bắt đầu rơi, nhưng thứ nước ấy đặc dính hơn nước bình thường, bết bát trên mặt người hiệp sĩ, thậm chí tràn vào cả miệng anh, mang theo vị mặn chát, tanh lòm của máu.</p>
+<p class="para-vi-sub">Thomas nhận ra bản thân đang gào thét, nhưng dẫu có nhận thức được thì gã cũng chẳng thể dừng lại. Một cơn mưa ấm áp bắt đầu rơi, nhưng thứ nước ấy đặc dính hơn nước bình thường, bết bát trên mặt người hiệp sĩ, thậm chí tràn vào cả miệng gã, mang theo vị mặn chát, tanh lòm của máu.</p>
 
 <p class="para-en">He covered his eyes with his hands and curled his knees up to his chin, still shouting hoarsely, at the edge of his sanity.</p>
 
-<p class="para-vi-sub">Anh lấy tay che kín mắt, co đầu gối sát cằm, miệng vẫn tru tréo khản đặc ở ranh giới cuối cùng của sự điên loạn.</p>
+<p class="para-vi-sub">Gã lấy tay che kín mắt, co đầu gối sát cằm, miệng vẫn tru tréo khản đặc ở ranh giới cuối cùng của sự điên loạn.</p>
 
 <p class="para-en">He passed from consciousness and, mercifully, dreamed nothing.</p>
 
-<p class="para-vi-sub">Anh lịm đi trong vô thức và ơn Chúa, không mộng mị điều gì.</p>
+<p class="para-vi-sub">Gã lịm đi trong vô thức và ơn Chúa, không mộng mị điều gì.</p>

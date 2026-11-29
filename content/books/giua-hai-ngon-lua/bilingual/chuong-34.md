@@ -1,5 +1,7 @@
 *Phần IV*
 
+
+
 # CHƯƠNG BA MƯƠI
 
 <p class="para-en">Robert Hanicotte stood in the stables, breaking up a leaf of hay for one of the cardinal’s six black Arabian stallions. This one bore the name Guêpe because he was small and wasp-waisted, mean like a wasp; not as fast as the others at a straight run, but capable of breathtaking turns and giddy leaps. He was not the cardinal’s favorite, but Robert loved him more than perhaps anything in this city. He would never let the old man know, though, or permission to ride him would be used as leverage.</p>
@@ -60,7 +62,7 @@
 
 <p class="para-en">What was the name of his brother’s sad little town? St. Martin-something? It was a bother, but it would be worth it. He could see Matthieu’s hands turning the tap, Matthieu’s eyes lighting up when he saw the color of the vintage coming out of the spout, Matthieu’s sad, grateful smile exaggerating the lines around those eyes. It made him feel warm enough to face going upstairs. One more goblet of something strong and he would crawl in beside the belly-sleeper, moving as lightly as a mosquito on the skin in hopes he would not wake him and be handled.</p>
 
-<p class="para-vi-sub">Thị trấn nhỏ buồn tẻ của anh trai anh tên là gì ấy nhỉ? St. Martin-le-Preux chăng? Đúng là phiền phức, nhưng cũng đáng công. Anh có thể tưởng tượng ra bàn tay Matthieu đang vặn vòi, đôi mắt Matthieu sáng lên khi nhìn thấy màu sắc dòng rượu vang tuôn ra từ vòi, nụ cười buồn bã và đầy biết ơn của Matthieu làm hằn rõ thêm những nếp nhăn quanh khóe mắt. Điều đó khiến anh cảm thấy đủ ấm áp để đối mặt với việc bước lên lầu. Thêm một chén rượu mạnh nữa là anh sẽ luồn vào nằm cạnh kẻ thích ngủ sấp, di chuyển nhẹ nhàng như một con muỗi đậu trên da với hy vọng sẽ không đánh thức lão dậy để rồi phải chịu đựng những cái chạm mó.</p>
+<p class="para-vi-sub">Thị trấn nhỏ buồn tẻ của anh trai anh tên là gì ấy nhỉ? St. Martin-gì-đó nhỉ? Đúng là phiền phức, nhưng cũng đáng công. Anh có thể tưởng tượng ra bàn tay Matthieu đang vặn vòi, đôi mắt Matthieu sáng lên khi nhìn thấy màu sắc dòng rượu vang tuôn ra từ vòi, nụ cười buồn bã và đầy biết ơn của Matthieu làm hằn rõ thêm những nếp nhăn quanh khóe mắt. Điều đó khiến anh cảm thấy đủ ấm áp để đối mặt với việc bước lên lầu. Thêm một chén rượu mạnh nữa là anh sẽ luồn vào nằm cạnh kẻ thích ngủ sấp, di chuyển nhẹ nhàng như một con muỗi đậu trên da với hy vọng sẽ không đánh thức lão dậy để rồi phải chịu đựng những cái chạm mó.</p>
 
 <p class="para-en">The marketplace off the rue de La Vielle Fusterie was nearly deserted. It was still too early. The military men who had been filling the city stayed up late doing what soldiers do in towns where they are not known, and they had set Avignon’s hours back even further; he had passed two squires heading back across the Pont St. Bénézet who looked as though they had not yet gone to sleep. Now that the monks had all died, nobody rose before Terce anymore, and most waited for midday.</p>
 
@@ -132,7 +134,7 @@
 
 <p class="para-en">“Yes, Your Eminence.”</p>
 
-<p class="para-vi-sub">“Thưa Điện Hạ, vâng ạ.”</p>
+<p class="para-vi-sub">“Thưa Đức Hồng Y, vâng ạ.”</p>
 
 <p class="para-en">“Have you eaten anything?”</p>
 
@@ -140,7 +142,7 @@
 
 <p class="para-en">“No, Your Eminence.”</p>
 
-<p class="para-vi-sub">“Thưa Điện Hạ, chưa ạ.”</p>
+<p class="para-vi-sub">“Thưa Đức Hồng Y, chưa ạ.”</p>
 
 <p class="para-en">“Well, get some figs or something in you. It won’t do for you to seem greedy at table. Vincent, bring some figs.”</p>
 
@@ -184,7 +186,7 @@
 
 <p class="para-en">“No, Pierre.”</p>
 
-<p class="para-vi-sub">“Không ạ, thưa Đức Ông.”</p>
+<p class="para-vi-sub">“Không, Pierre.”</p>
 
 <p class="para-en">The older man pinched the younger man’s cheek just a little harder than was friendly.</p>
 
@@ -196,7 +198,7 @@
 
 <p class="para-en">“No. Your Eminence.”</p>
 
-<p class="para-vi-sub">“Không ạ. Thưa Đức Ông.”</p>
+<p class="para-vi-sub">“Không ạ. Thưa Đức Hồng Y.”</p>
 
 <p class="para-en">Robert Hanicotte entered the Grand Tinel for what must have been the thirtieth time in his life, but the great, barrel-vaulted room never failed to take his breath away. So many torches burned on their iron sconces and so many candles of the best wax glowed on the trestle tables that it was possible to make out faces even at the far end of the hall, where the pope would soon occupy his throne, near which a quartet of servants stood, and over which a canopy of crushed velvet the color of a shadow on wine hung, tasseled with braids of cloth-of-gold. He craned his head up to look at the false night above him; a cloth of gloaming blue covered the barrel ceiling, studded with gold stars only man would have measured out so uniformly. The steward showed him to his bench, next to the cardinal; eighteen of them were here, like vicious jabs of red in the mostly blue room. He took his seat facing the door he had just entered and watched the other guests file in.</p>
 
@@ -212,7 +214,7 @@
 
 <p class="para-en">“Your Eminence, may I ask who it is that just entered, seated very close to the Holy Father?”</p>
 
-<p class="para-vi-sub">“Thưa Đức Ông, con có thể hỏi người vừa bước vào, ngồi rất gần Đức Thánh Cha là ai không ạ?”</p>
+<p class="para-vi-sub">“Thưa Đức Hồng Y, con có thể hỏi người vừa bước vào, ngồi rất gần Đức Thánh Cha là ai không ạ?”</p>
 
 <p class="para-en">The cardinal smiled his weary smile.</p>
 

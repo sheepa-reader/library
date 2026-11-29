@@ -1,5 +1,7 @@
 *Phần III*
 
+
+
 # CHƯƠNG HAI MƯƠI MỘT
 
 <p class="para-en">Despite the wide berth they gave the city of Beaune, they did see evidence of Delphine’s monsters in the farmlands just south of the town; a tree in the middle of a field had all the leaves stripped from it, and now its branches hung with people and animals, all still as herrings. A fire twinkled at the base of the tree. They were being smoked. A heap of clothes lay nearby, as well as a separate pile of logs to feed the fire. A large, recently dug hole gaped in the side of a hillock not far from the tree; the darkness of this hole was preternatural, seeming to push back against the daylight. It was big enough for a man on stilts to have entered without ducking. At the entrance to the hole was a scattering of feet. Whatever it was, it didn’t like feet. Something moved in the darkness of the hole, and then they heard a sound that was somewhere between a rattling groan and an insect’s buzz. The mule sped up his trot with no encouragement from his driver.</p>
@@ -28,7 +30,7 @@
 
 <p class="para-en">His translation of news from home gave them a taste of Florentine dark humor; the mass graves, with their layers of bodies, lime, and dirt, had inspired less reverential Tuscans to say the dead had “gone to the lasagna.”</p>
 
-<p class="para-vi-sub">Những mẩu tin tức quê nhà mà anh truyền đạt phảng phất chút khiếu hài hước đen tối đặc trưng của người Florence. Những hố chôn tập thể với từng lớp thây người, vôi bột và đất cát đã truyền cảm hứng cho những người Tuscany bớt phần cung kính thốt lên rằng những kẻ chết đã đi ăn mì lasagna.</p>
+<p class="para-vi-sub">Những mẩu tin tức quê nhà mà anh truyền đạt phảng phất chút khiếu hài hước đen tối đặc trưng của người Florence. Những hố chôn tập thể với từng lớp thây người, vôi bột và đất cát đã truyền cảm hứng cho những người Tuscany bớt phần cung kính thốt lên rằng những kẻ chết đã “vào nồi lasagna”.</p>
 
 <p class="para-en">Rinaldo Carbonelli had thick, well-shaped eyebrows over his almond eyes, and Delphine found herself wishing she were the wife who had sent him his letter, alive in Italy with a handsome man walking home to her. She found herself looking at his hands as he spoke, and wondering what those hands would feel like touching her hair; in her innocence, she imagined him petting her hair as if she were a kitten; she knew there was more after that, but she contented herself with letting her thoughts run to the edge of that cliff without looking over. Suffice it to say that she would have very much liked for the Italian to pet her hair.</p>
 
@@ -108,7 +110,7 @@
 
 <p class="para-en">The men crouched upwind, Thomas’s straw hat covered in branches, both of their faces darkened with mud; Thomas, having no bow, held his sword over his shoulders, knowing that his limited role encompassed only protecting Rinaldo, and, if they were lucky, hauling back their prize.</p>
 
-<p class="para-vi-sub">Hai người cúi mình ở hướng xuôi chiều gió, chiếc mũ rơm của Thomas phủ đầy cành cây, cả hai khuôn mặt đều bôi nhọ luốc bùn; Thomas không mang cung nên cầm kiếm qua vai, thừa biết nhiệm vụ hạn hẹp của anh chỉ bao gồm việc bảo vệ Rinaldo và, nếu họ gặp may, thì kéo chiến lợi phẩm về.</p>
+<p class="para-vi-sub">Hai người cúi mình ở phía đầu gió, chiếc mũ rơm của Thomas phủ đầy cành cây, cả hai khuôn mặt đều bôi nhọ luốc bùn; Thomas không mang cung nên cầm kiếm qua vai, thừa biết nhiệm vụ hạn hẹp của anh chỉ bao gồm việc bảo vệ Rinaldo và, nếu họ gặp may, thì kéo chiến lợi phẩm về.</p>
 
 <p class="para-en">They were just about to give up, having been out for two hours or more, their fear of being caught at night too close to Beaune and Chagny finally overcoming their hunger, when they saw the stag. It entered the woods before them at a kingly, slow walk, its coat the same reddish brown as the carpet of leaves below it. Its antlers were magnificent, a trophy Thomas would have loved to set on his hearth in Picardy, though he knew he could never take such a prize, as feeble as he was with the bow. Rinaldo drew his breath in and drew the fletching of the arrow halfway to his cheek; he would pull it all the way and release in the same motion as soon as the deer turned its side or back to them. He never got the chance, though.</p>
 

@@ -122,7 +122,7 @@
 
 <p class="para-en">“You wanted to speak with me, my lady?”</p>
 
-<p class="para-vi-sub">“Bà muốn gặp tôi có việc gì?”</p>
+<p class="para-vi-sub">“Bà muốn gặp tôi có việc gì, thưa phu nhân?”</p>
 
 <p class="para-en">She tilted her head at the sound of his voice.</p>
 
@@ -238,7 +238,7 @@
 
 <p class="para-en">Now his hands wanted something.</p>
 
-<p class="para-vi-sub">Giờ đây đôi tay ông lại thèm thuồng một thứ gì đó.</p>
+<p class="para-vi-sub">Giờ đây đôi tay ông lại bứt rứt muốn nắm lấy một thứ gì đó.</p>
 
 <p class="para-en">“A daughter. She lives. We were farmers, and worked where we could. I planned to follow Saint Francis after I saw her wed, but she, too, wed the church. We took orders the same month.”</p>
 
@@ -282,7 +282,7 @@
 
 <p class="para-en">“I am a careful woman. I will pray for luck. You, good Father, pray for God’s benevolence. Between the two of us, perhaps the boy will live.”</p>
 
-<p class="para-vi-sub">“Ta là một người phụ nữ cẩn trọng. Ta sẽ cầu cho nó gặp may. Còn ông, vị cha xứ tốt bụng ạ, hãy cầu xin lòng nhân từ của Chúa. Giữa hai chúng ta, biết đâu đứa bé sẽ sống.”</p>
+<p class="para-vi-sub">“Ta là một người phụ nữ cẩn trọng. Ta sẽ cầu cho nó gặp may. Còn ông, vị tu sĩ tốt bụng ạ, hãy cầu xin lòng nhân từ của Chúa. Giữa hai chúng ta, biết đâu đứa bé sẽ sống.”</p>
 
 <p class="para-en">“We are at common purpose, if our means differ.”</p>
 

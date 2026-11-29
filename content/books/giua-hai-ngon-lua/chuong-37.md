@@ -1,5 +1,7 @@
 *Phần IV*
 
+
+
 # CHƯƠNG BA MƯƠI BA
 
 Robert Hanicotte cầm đóa hoa nhỏ rực rỡ trong tay, thầm nhận ra sự mỏng manh của nó; anh từng thấy loài này rồi, tất nhiên, từng chùm hoa vàng rực mọc chen chúc trong khu vườn này hay khu vườn khác, nhưng anh chưa bao giờ bận tâm đến thảo mộc và hoa lá. Anh cố gắng nhớ lại tên của nó.
@@ -14,7 +16,7 @@ Giáo hoàng Clement mỉm cười trước biểu cảm trên khuôn mặt anh,
 
 Không khí trong vườn rất mát mẻ, những bức tường cao may sao đã che chắn nơi này khỏi những cơn gió đang gầm thét qua các con hẻm ở Avignon và quất đầy bụi cát vào mắt người dân.
 
-Ở phía xa, trong khu vực tẻ nhạt hơn của khu vườn giáo hoàng, nơi trồng rau củ, những người phụ nữ đang thu hoạch hành và củ cải để đưa đến pignotte, nơi Đức Giáo Hoàng thể hiện lòng bác ái rộng lượng của mình bằng cách nuôi sống những người nghèo khổ ở Avignon. Công việc giờ đây đã dễ dàng hơn phần nào khi đại dịch đã càn quét bớt một lượng lớn dân số; nó hoành hành không thương tiếc ở các khu nghèo đói, khiến một số con đường hoàn toàn vắng bóng người sống.
+Ở phía xa, trong khu vực tẻ nhạt hơn của khu vườn giáo hoàng, nơi trồng rau củ, những người phụ nữ đang thu hoạch hành và củ cải để đưa đến *pignotte*, nơi Đức Giáo Hoàng thể hiện lòng bác ái rộng lượng của mình bằng cách nuôi sống những người nghèo khổ ở Avignon. Công việc giờ đây đã dễ dàng hơn phần nào khi đại dịch đã càn quét bớt một lượng lớn dân số; nó hoành hành không thương tiếc ở các khu nghèo đói, khiến một số con đường hoàn toàn vắng bóng người sống.
 
 Một tiếng sư tử gầm vang lên.
 
@@ -48,7 +50,7 @@ Có cái gì đó nhột nhột trên tay, anh đưa lên nhìn thì thấy mộ
 
 Đức Thánh Cha cất lời: “Cha rất tiếc phải thốt ra từ này, nhưng ta nghĩ con có thể đoán được.”
 
-Phù thủy.
+*Phù thủy.*
 
 Từ ấy bật ra trong đầu rồi biến mất nhanh chóng y như con ruồi kia vậy.
 
@@ -58,7 +60,7 @@ Từ ấy bật ra trong đầu rồi biến mất nhanh chóng y như con ruồ
 
 “Ngài có nghĩ chúng mang lại điều bất trắc cho ngài không, thưa Cha?”
 
-“Điều đó hoàn toàn phù hợp với mục đích của Kẻ Độc Ác; ta đang vận hành những bánh xe vĩ đại chống lại hắn. Chắc chắn hắn đang run rẩy khi nghĩ đến viễn cảnh chúng ta chiếm lại thành phố của Chúa tể và David. Chắc chắn hắn đang khiếp sợ sự kìm hãm mà hắn phải gánh chịu khi chúng ta quét sạch những kẻ đại diện cho hắn, chính là người Do Thái.”
+“Điều đó hoàn toàn phù hợp với mục đích của Kẻ Độc Ác; ta đang vận hành những bánh xe vĩ đại chống lại hắn. Chắc chắn hắn đang run rẩy khi nghĩ đến viễn cảnh chúng ta chiếm lại thành phố của Đức Kitô và Vua David. Chắc chắn hắn đang khiếp sợ sự kìm hãm mà hắn phải gánh chịu khi chúng ta quét sạch những kẻ đại diện cho hắn, chính là người Do Thái.”
 
 “Con tin rằng,” Robert nói rồi gật đầu, “con tin cô bé trong giấc mơ đang giả làm thiếu niên hầu cận cho Chrétien, Bá tước d’Évreux.”
 
@@ -66,7 +68,7 @@ Từ ấy bật ra trong đầu rồi biến mất nhanh chóng y như con ruồ
 
 Lão nhân bước lại gần hơn.
 
-Robert nhìn chiếc găng tay lụa trắng lại giơ lên, ánh nắng nhạt lóe lên trên những viên ngọc saphia gắn ở nhẫn của Đức Giáo Hoàng khi ngài đặt tay lên vai cựu thị vệ phòng ngủ của mình. Anh lại một lần nữa bị choáng ngợp bởi uy quyền của con người này, trong tấm áo chùng màu tím thẫm cùng chiếc mũ đội đầu zucchetto trắng tinh; anh cảm nhận được hơi ấm tỏa ra từ người ngài xuyên qua lớp găng lụa, thậm chí xuyên qua cả y phục của chính anh. Người cha quá cố từng rất vĩ đại trong mắt anh, nhưng ông ta chỉ chạm vào Matthieu và Robert để đánh đập hoặc giật phăng chúng đi cho khuất mắt.
+Robert nhìn chiếc găng tay lụa trắng lại giơ lên, ánh nắng nhạt lóe lên trên những viên ngọc saphia gắn ở nhẫn của Đức Giáo Hoàng khi ngài đặt tay lên vai cựu nội thị hầu phòng của mình. Anh lại một lần nữa bị choáng ngợp bởi uy quyền của con người này, trong tấm áo chùng màu tím thẫm cùng chiếc mũ đội đầu zucchetto trắng tinh; anh cảm nhận được hơi ấm tỏa ra từ người ngài xuyên qua lớp găng lụa, thậm chí xuyên qua cả y phục của chính anh. Người cha quá cố từng rất vĩ đại trong mắt anh, nhưng ông ta chỉ chạm vào Matthieu và Robert để đánh đập hoặc giật phăng chúng đi cho khuất mắt.
 
 Anh muốn khóc vì cảm thấy được chấp nhận sâu sắc đến nhường nào.
 
@@ -78,7 +80,7 @@ Hơi thở của Robert nghẹn lại trong lồng ngực vì phấn khích và 
 
 Nhận lệnh cáo lui, vị hồng y và chàng thanh niên bước ra khỏi khu vườn, đi ngang qua những chiếc chuồng trong vườn thú của Đức Giáo Hoàng.
 
-Chúng ta sẽ đền đáp gấp mười lần mọi sự tử tế mà ông dành cho cậu ta
+*Chúng ta sẽ đền đáp gấp mười lần mọi sự tử tế mà ông dành cho cậu ta*
 
 Vị hồng y mấp máy môi khi thầm nhắc lại lời của Đức Giáo Hoàng, cố gắng dò xét tầng ý nghĩa thực sự ẩn giấu bên trong. Ông liếc nhìn qua người tình đang đắc ý của mình, kẻ có biểu cảm chưa đến mức dám gọi là một nụ cười, rồi hướng về phía những lồng chuồng trong khu thú hoang của Đức Thánh Cha. Có gì đó không ổn với bầy sư tử. Ông mất một thoáng mới nhận ra đó là điều gì.
 
@@ -88,10 +90,10 @@ Con sư tử bờm đen mới đến ngồi uy nghi trên đôi chân sau, trong
 
 Một luồng khí lạnh chạy dọc sườn trái vị hồng y.
 
-Những chiếc chuồng đó đâu có thông nhau.
+*Những chiếc chuồng đó đâu có thông nhau.*
 
 Ông chớp mắt, chắc chắn rằng thị giác của mình vừa đánh lừa ông.
 
-Ông quay lại nhìn con sư tử bờm đen. Nó ngáp dài, lười biếng cuộn lưỡi lại. Khi nhận ra ông đang nhìn mình, nó liền làm một hành động cực kỳ kỳ quái.
+Ông quay lại nhìn con sư tử bờm đen. Nó ngáp dài, lười biếng cuộn lưỡi lại. Khi nhận ra ông đang nhìn mình, nó liền làm một hành động cực kỳ quái đản.
 
 Nó trừng trừng nhìn thẳng vào ông, miệng há rộng, rồi khẽ đưa lưỡi liếm qua hàng răng như thể đang đếm chúng.

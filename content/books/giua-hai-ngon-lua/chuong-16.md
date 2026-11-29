@@ -1,5 +1,7 @@
 *Phần II*
 
+
+
 # CHƯƠNG MƯỜI BỐN
 
 Hai tháng trước khi bệnh dịch bùng phát tại St. Martin-le-Preux, cha Matthieu Hanicotte đang chìm đắm trong tình yêu. Đôi tay ông run rẩy khi mặc chiếc áo lễ chasuble rồi chuẩn bị nến cùng hương trầm, và lúc ông giảng đạo, vùng nách bên trái của ông đẫm mồ hôi lạnh dù những buổi sáng tháng Năm ấy vẫn còn se lạnh. Ông thấy thật kỳ lạ khi chỉ có mỗi nách trái là đổ mồ hôi, có lẽ, ông thầm nghĩ, là vì trái tim được cho là nằm lệch về phía trái một chút. Và tội lỗi của ông, tính đến sáng hôm nay, vẫn chỉ nằm sâu trong tim.
@@ -18,7 +20,7 @@ Và theo tiêu chuẩn của người nông dân, ông ta là một kẻ giàu c
 
 Michel Hébert, người con trai thứ hai của ông ta, sắp sửa tới Paris để học luật. Ở tuổi hai mươi, Michel lớn tuổi hơn hầu hết các đồng môn; nhưng một khoản hối lộ kha khá đã được chi ra, và một quản quỹ của trường đại học đã gặp cậu thanh niên trẻ rồi tuyên bố rằng vốn tiếng Latinh của Michel đủ khá để có thể làm nên sự nghiệp. Chẳng bao lâu nữa, cha Matthieu thầm nghĩ với nỗi buồn sâu sắc và sự buông xuôi, đôi chân mang vớ đỏ kia sẽ không còn đứng ở lối đi gần khung cửa sổ đó nữa. Ông đã đúng, tất nhiên rồi, nhưng không phải vì cậu sắp đi Paris.
 
-Năm 1348 đang đến gần.
+Đại Diệt Vong đang đến gần.
 
 Nó đã bắt đầu tàn phá Avignon, nơi người ta đồn rằng đức giáo hoàng tiếp kiến giữa hai ngọn lửa để đốt cháy bầu không khí dịch bệnh, và đang gặm nhấm Paris, nơi những hộ gia đình nhiễm bệnh đầu tiên đang cố gắng che giấu người nhà bị bệnh để không bị hàng xóm xa lánh.
 
@@ -42,7 +44,7 @@ Phần còn lại của bài giảng diễn ra suôn sẻ, dẫu có phần nh�
 
 Khi buổi lễ kết thúc và ông tiễn các giáo dân ra về, ông cố tình quay phần thân bên phải về phía những người đến bắt chuyện với mình, đặc biệt là Michel.
 
-“Cha là một người khôn ngoan,” cậu thanh niên họ Hébert nói, và nhìn Père Matthieu đủ lâu để ông nhận ra cậu có một vết tàn nhang đen ở phần tròng mắt màu hạt dẻ. Mắt trái của cậu.
+“Cha là một người khôn ngoan,” cậu thanh niên họ Hébert nói, và nhìn Cha Matthieu đủ lâu để ông nhận ra cậu có một vết tàn nhang đen ở phần tròng mắt màu hạt dẻ. Mắt trái của cậu.
 
 “Còn có những đức hạnh lớn lao hơn thế,” vị linh mục nói, thầm mong Michel sẽ nắm lấy tay ông trước khi cậu quay lưng bỏ đi. Cậu đã không làm vậy. Ngược lại, cậu rảo bước nhanh trên đôi cẳng chân đỏ hây hây của mình để đi cạnh Mélisande Arnaut, một cô gái mũm mĩm có khuôn mặt xinh xắn tựa màu kem, đủ sức làm xiêu lòng cả những kẻ vốn chuộng phụ nữ mình hạc xương mai.
 
@@ -50,15 +52,17 @@ Từ chốn tòa giải tội, ông thừa biết Michel từng tư thông với
 
 Nếu thực sự tồn tại lũ quỷ.
 
-Nếu thằng bé đó là công cụ của Satan, lạy Chúa, xin hãy cho con thấy một dấu hiệu. Hãy để nó quay lại nhìn con.
+*Nếu thằng bé đó là công cụ của Satan, lạy Chúa, xin hãy cho con thấy một dấu hiệu. Hãy để nó quay lại nhìn con.*
 
 Nhưng ông lại khao khát cái liếc nhìn ngoảnh lại ấy đến mức không chịu nổi việc gán cho nó sự tà ác, thế là ông tự làm rối trí chính mình.
 
-Hơn thế nữa, hãy để nó quay lại nhìn con nếu trong người nó không chứa chấp ác quỷ nào cả.
+*Hơn thế nữa, hãy để nó quay lại nhìn con nếu trong người nó không chứa chấp ác quỷ nào cả.*
 
 Cậu thanh niên thực sự đã quay đầu nhìn lại về phía ông. Chỉ một lần duy nhất, và chỉ trong tích tắc, nhưng thế là quá đủ.
 
 Ông sẽ luôn đinh ninh rằng mọi chuyện đã bắt đầu từ ngày hôm đó.
+
+---
 
 Mỗi đêm trôi qua đều trở thành một cuộc chiến đối với Matthieu Hanicotte. Ông đứng trước nguy cơ đánh mất niềm tin, nếu không muốn nói là cả linh hồn mình. Liệu có thực sự tồn tại linh hồn không? Liệu có thực sự ẩn giấu một phiên bản tí hon trần trụi và vô hình của chính ông dưới lớp da thịt này, một linh hồn quý giá đối với Thiên Đàng lẫn Địa Ngục đến mức mỗi nơi đều phải cử sứ giả xuống để tranh giành nó hay sao?
 
@@ -68,7 +72,7 @@ Ban ngày thì khá hơn; dẫu các giáo dân bắt đầu hỏi thăm sức k
 
 Vào một đêm gần cuối tháng Năm, ông đi xuống bờ sông và thả bộ dọc theo dòng nước, tận hưởng bầu không khí dễ chịu mát mẻ và chìm đắm trong vẻ đẹp của bầu trời, nơi vầng trăng đang che mình trong lớp mây mỏng tang di chuyển nhanh chóng. Trăng không tròn, nhưng đủ sáng để soi rọi dòng sông, tung những bóng mây lướt nhanh qua làn nước và những rặng liễu ở khúc sông này.
 
-Chính gần một trong những cây liễu đó, một dải ánh trăng rực rỡ quét qua đống quần áo bị vứt bừa bãi. Père Matthieu không thể kìm lại sự tò mò bèn liếc nhìn xuống sông, nơi ông đinh ninh rằng mình sẽ bắt gặp một người đang tắm. Ông đã không phải thất vọng. Thực ra, có tới hai người, và họ ở vị trí gần đống quần áo hơn rất nhiều.
+Chính gần một trong những cây liễu đó, một dải ánh trăng rực rỡ quét qua đống quần áo bị vứt bừa bãi. Cha Matthieu không thể kìm lại sự tò mò bèn liếc nhìn xuống sông, nơi ông đinh ninh rằng mình sẽ bắt gặp một người đang tắm. Ông đã không phải thất vọng. Thực ra, có tới hai người, và họ ở vị trí gần đống quần áo hơn rất nhiều.
 
 Nhìn thấy ông, một cô gái vụng về nén tiếng kêu chít chít, rồi quẫy đạp bò lên khỏi mặt nước, dùng tay che ngực và chạy thục mạng về phía chiếc váy vải thô của mình. Cô ta mũm mĩm và tái nhợt. Chúa phù hộ ông, đó chính là Mélisande.
 
@@ -94,7 +98,7 @@ Cậu đang nhìn thẳng vào vị linh mục, người vẫn đứng như chô
 
 “Đó chính là cái hay của việc trần truồng dưới sông; cha chẳng là ai cả. Cha muốn là ai cũng được. Đó chỉ là một giấc mơ.”
 
-Ngươi từng dùng chính những lời đó để dụ cô gái xuống dưới này.
+*Ngươi từng dùng chính những lời đó để dụ cô gái xuống dưới này.*
 
 Vị linh mục há miệng rồi lại ngậm lại.
 
@@ -102,7 +106,7 @@ Vị linh mục há miệng rồi lại ngậm lại.
 
 Và ông đã bước vào.
 
-Năm 1348 tiến đến sát nút vào tháng Sáu, và cây cầu dẫn đến Paris đã bị thiêu rụi theo lệnh của lãnh chúa. Những nhóm nông dân có vũ trang nhỏ lẻ trốn trong rừng và dọa nạt những ai đi đường bộ từ phía bên kia tới; họ sớm nhận ra rằng những ngày nghỉ lao động đồng áng rất hợp ý mình. Họ cũng nhận ra rằng, không có vợ lải nhải bên tai, họ có thể uống thỏa thích bia và rượu táo tùy ý muốn. Họ tự chế những chiếc mặt nạ bằng sậy ven sông và đất sét, lông quạ, cùng răng cáo để khiến bản thân trông thật đáng sợ, đồng thời để nhắc nhở mình không được nhìn thẳng vào mắt bất kỳ ai vì người ta truyền tai nhau rằng bệnh dịch có thể nhảy từ người này sang người khác qua một tia sáng chí mạng từ đôi mắt. Họ tự gọi mình là Hội Huynh Đệ Mông Thánh Martin. Họ uống say sưa đến mức sinh sự hung hăng, đến nỗi ngay cả những nhóm người lạ mặt đồng ý quay đầu bỏ đi cũng bị gậy gộc nện cho nhừ tử để họ nhớ đời mà không dám quay lại lần nữa.
+Đại Diệt Vong tiến đến sát nút vào tháng Sáu, và cây cầu dẫn đến Paris đã bị thiêu rụi theo lệnh của lãnh chúa. Những nhóm nông dân có vũ trang nhỏ lẻ trốn trong rừng và dọa nạt những ai đi đường bộ từ phía bên kia tới; họ sớm nhận ra rằng những ngày nghỉ lao động đồng áng rất hợp ý mình. Họ cũng nhận ra rằng, không có vợ lải nhải bên tai, họ có thể uống thỏa thích bia và rượu táo tùy ý muốn. Họ tự chế những chiếc mặt nạ bằng sậy ven sông và đất sét, lông quạ, cùng răng cáo để khiến bản thân trông thật đáng sợ, đồng thời để nhắc nhở mình không được nhìn thẳng vào mắt bất kỳ ai vì người ta truyền tai nhau rằng bệnh dịch có thể nhảy từ người này sang người khác qua một tia sáng chí mạng từ đôi mắt. Họ tự gọi mình là Hội Huynh Đệ Mông Thánh Martin. Họ uống say sưa đến mức sinh sự hung hăng, đến nỗi ngay cả những nhóm người lạ mặt đồng ý quay đầu bỏ đi cũng bị gậy gộc nện cho nhừ tử để họ nhớ đời mà không dám quay lại lần nữa.
 
 Chẳng mấy chốc, họ mang những trò hề đó trở lại thị trấn; Élise Planchette, người phụ nữ góa chồng điều hành quán rượu, chẳng bao lâu sau đã học được cách căm ghét những tiếng hò hét và khoác lác báo hiệu sự trở về sau buổi tuần tra của hội huynh đệ. Đóng cửa cũng chẳng ích gì; họ sẽ làm phiền cho đến khi nào chị mở cửa thì thôi, rồi đòi uống rượu miễn phí vì công sức trang nghiêm bảo vệ thị trấn khỏi dịch bệnh của họ. Hầu như ngày nào người ta cũng thấy họ ngồi bên những chiếc bàn của người góa phụ, chơi súc sắc và chè chén với những chiếc mặt nạ lật ngược lên trán; những kẻ canh gác ban ngày lại đến vào buổi tối. Những kẻ canh gác ban tối lại đến vào ban ngày. Đồng ruộng của họ tiêu điều khi vợ và cha họ phải thay thế việc bón phân, làm cỏ và bừa đất, nhưng những người đàn ông trong hội huynh đệ đã quá say mê địa vị lính dân phòng mới mẻ đến mức chẳng thể dùng lý lẽ để nói chuyện với họ được nữa. Lý trưởng không thể bắt họ làm việc. Linh mục không thể khuyên họ từ bỏ sự ngu ngốc ấy. Số lượng của họ có suy giảm đôi chút khi vài người, như Sanson Bertier, bỏ cuộc; nhưng rồi lại tăng lên khi những kẻ côn đồ nhìn thấy một con đường trốn tránh lao động.
 

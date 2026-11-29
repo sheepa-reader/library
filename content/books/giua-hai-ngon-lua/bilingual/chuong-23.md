@@ -1,5 +1,7 @@
 *Phần III*
 
+
+
 # CHƯƠNG HAI MƯƠI
 
 <p class="para-en">“We have to build a raft.”</p>
@@ -24,7 +26,7 @@
 
 <p class="para-en">Their tour through the ruins of Auxerre had yielded a cask of good wine; it had been the priest who spied it among the timbers and wattle of a fallen wine shop. It had not seemed wrong to him to take it, nor to ask the girl to help him roll it past the fallen buildings, past the dead Penitents (all of them, it seemed—none of those zealots moved among the injured and dazed, though he saw one hand clutching a hooked whip, its owner obscured beneath stones). He had said Mass again for the first time in months, given last rites, issued wafer, issued wine. The remaining Auxerrois had even helped hoist the barrel into his cart; they had seen the angel, too. Even though catastrophe had visited them, the long months of death and suffering at last seemed to mean something: Good was fighting back. They knew the girl was blessed. As the cart pulled away, a woman had touched Delphine’s sleeve with a hand as yellow as an onion’s skin, and its proper color had been restored, though Delphine had been unaware of this.</p>
 
-<p class="para-vi-sub">Chuyến ghé qua những tàn tích của Auxerre đã mang lại một thùng rượu vang hảo hạng; chính cha Matthieu là người đã phát hiện ra nó giữa những khúc gỗ và vách bện của một quán rượu đã sụp đổ. Vị linh mục không thấy có gì sai trái khi lấy nó, hay khi nhờ Delphine giúp lăn nó qua những tòa nhà đổ nát, qua xác của những Tín đồ Hành xác (dường như tất cả bọn chúng đều đã chết, chẳng còn tên cuồng tín nào lê bước giữa những kẻ bị thương và ngơ ngác, mặc dù anh nhìn thấy một bàn tay đang bấu chặt lấy một chiếc roi gắn móc sắt, còn chủ nhân của nó thì bị vùi lấp bên dưới những đống đá). Ông đã dâng lễ Misa lần đầu tiên sau nhiều tháng, thực hiện các nghi thức cuối cùng, phát bánh thánh, phát rượu. Những người dân Auxerre còn sống sót thậm chí còn giúp củng cố chiếc thùng lên xe của vị linh mục; họ cũng đã nhìn thấy vị thiên thần. Mặc dù thảm họa đã giáng xuống đầu họ, nhưng những tháng ngày dài đằng đẵng chìm trong cái chết và đau khổ cuối cùng dường như cũng mang một ý nghĩa nào đó: Cái Thiện đang vùng lên phản kháng. Họ biết Delphine đã được ban phước. Khi chiếc xe lăn bánh rời đi, một người phụ nữ đã chạm vào tay áo của cô bé bằng bàn tay vàng vọt như vỏ hành tây, và sắc da nguyên bản của nó đã được phục hồi, dẫu Delphine hoàn toàn không hề hay biết điều đó.</p>
+<p class="para-vi-sub">Chuyến ghé qua những tàn tích của Auxerre đã mang lại một thùng rượu vang hảo hạng; chính cha Matthieu là người đã phát hiện ra nó giữa những khúc gỗ và vách bện của một quán rượu đã sụp đổ. Vị linh mục không thấy có gì sai trái khi lấy nó, hay khi nhờ Delphine giúp lăn nó qua những tòa nhà đổ nát, qua xác của những Tín đồ Hành xác (dường như tất cả bọn chúng đều đã chết, chẳng còn tên cuồng tín nào lê bước giữa những kẻ bị thương và ngơ ngác, mặc dù anh nhìn thấy một bàn tay đang bấu chặt lấy một chiếc roi gắn móc sắt, còn chủ nhân của nó thì bị vùi lấp bên dưới những đống đá). Ông đã dâng lễ Misa lần đầu tiên sau nhiều tháng, thực hiện các nghi thức cuối cùng, phát bánh thánh, phát rượu. Những người dân Auxerre còn sống sót thậm chí còn giúp khiêng chiếc thùng lên xe của vị linh mục; họ cũng đã nhìn thấy vị thiên thần. Mặc dù thảm họa đã giáng xuống đầu họ, nhưng những tháng ngày dài đằng đẵng chìm trong cái chết và đau khổ cuối cùng dường như cũng mang một ý nghĩa nào đó: Cái Thiện đang vùng lên phản kháng. Họ biết Delphine đã được ban phước. Khi chiếc xe lăn bánh rời đi, một người phụ nữ đã chạm vào tay áo của cô bé bằng bàn tay vàng vọt như vỏ hành tây, và sắc da nguyên bản của nó đã được phục hồi, dẫu Delphine hoàn toàn không hề hay biết điều đó.</p>
 
 <p class="para-en">And now this talk of a raft.</p>
 
@@ -32,7 +34,7 @@
 
 <p class="para-en">“Did you dream this, daughter?” the priest said, belching terribly at the end of it. His teeth were darker than his skin.</p>
 
-<p class="para-vi-sub">“Con mơ thấy điều này à, con gái?” cha Matthieu cất lời, kết thúc câu nói bằng một tiếng nấc cụt kinh khủng. Hàm răng của ông còn sẫm màu hơn cả làn da.</p>
+<p class="para-vi-sub">“Con mơ thấy điều này à, con gái?” cha Matthieu cất lời, kết thúc câu nói bằng một tiếng ợ hơi kinh khủng. Hàm răng của ông còn sẫm màu hơn cả làn da.</p>
 
 <p class="para-en">“No. I thought about it. The devil on the road said we would still be clip-clopping around at Christmas. I thought, too, about the wine. It’s very good wine.”</p>
 
@@ -184,11 +186,11 @@
 
 <p class="para-en">“We won’t be going to Vézelay,” Thomas said, though only the mule, who twitched an ear in his direction, seemed to hear him. “Hope you weren’t counting on finding a nice jenny-ass there, you grass-eating bastard.”</p>
 
-<p class="para-vi-sub">“Chúng ta sẽ không đến Vézelay đâu,” Thomas lẩm bẩm, dù chỉ có con lừa là khẽ giật vành tai về phía anh như thể đang lắng nghe. “Hy vọng mày không trông chờ tìm được một cô lừa cái xinh đẹp ở đó nhé, cái đồ khốn chuyên ăn cỏ.”</p>
+<p class="para-vi-sub">“Chúng ta sẽ không đến Vézelay đâu,” Thomas lẩm bẩm, dù chỉ có con lừa là khẽ giật vành tai về phía anh như thể đang lắng nghe. “Hy vọng mày không trông chờ tìm được một cô la cái xinh đẹp ở đó nhé, cái đồ khốn chuyên ăn cỏ.”</p>
 
 <p class="para-en">The mule made no reply.</p>
 
-<p class="para-vi-sub">Con lừa chẳng thèm đáp lại.</p>
+<p class="para-vi-sub">Con la chẳng thèm đáp lại.</p>
 
 <p class="para-en">“I hope you don’t take this personally, but if we build a raft, you’re not coming aboard. Except in our bellies.”</p>
 
@@ -340,7 +342,7 @@
 
 <p class="para-en">Père Matthieu followed.</p>
 
-<p class="para-vi-sub">Père Matthieu bước theo sau.</p>
+<p class="para-vi-sub">Cha Matthieu bước theo sau.</p>
 
 <p class="para-en">When next the old man stopped, he sat down on the side of a hill, the grass and wildflowers of which rippled in the cold breeze. The priest sat next to him, and they both looked out across the dark countryside. One house on the side of a hill opposite had a fire in the hearth. Everywhere else was dark, save above them, where the stars blazed with a sad, desperate light that seemed to Matthieu Hanicotte like the gaze of a mother watching her child wrestle with a killing fever. A comet with a long greenish tail chased two more near the constellation of the Cart.</p>
 
@@ -372,7 +374,7 @@
 
 <p class="para-en">Père Matthieu rubbed his temples, even though they had long since stopped hurting.</p>
 
-<p class="para-vi-sub">Père Matthieu đưa tay xoa thái dương, dẫu cho chúng đã ngớt đau từ lâu.</p>
+<p class="para-vi-sub">Cha Matthieu đưa tay xoa thái dương, dẫu cho chúng đã ngớt đau từ lâu.</p>
 
 <p class="para-en">“She stopped devils in Auxerre.”</p>
 
@@ -572,7 +574,7 @@
 
 <p class="para-en">“I can’t be born unless you renounce your love of men.”</p>
 
-<p class="para-vi-sub">“Con không thể chào đời trừ phi cha từ bỏ thói ái nam ái nữ của mình.”</p>
+<p class="para-vi-sub">“Con không thể chào đời trừ phi cha từ bỏ thói kê gian với đàn ông của mình.”</p>
 
 <p class="para-en">“No…I suppose not. You’re a very smart child.”</p>
 
@@ -888,7 +890,7 @@
 
 <p class="para-en">She nodded, saying “His abbey was in Clairvaux. But he’s from here. Near here.”</p>
 
-<p class="para-vi-sub">Delphine gật đầu, bảo rằng tu viện của ngài ấy ở Clairvaux, nhưng ngài ấy xuất thân từ ngay vùng này, từ cách đây chưa lâu lắm.</p>
+<p class="para-vi-sub">Delphine gật đầu, bảo rằng tu viện của ngài ấy ở Clairvaux, nhưng ngài ấy xuất thân từ ngay vùng này. Ngay gần đây thôi.</p>
 
 <p class="para-en">She waited for him to ask.</p>
 
@@ -916,7 +918,7 @@
 
 <p class="para-en">“My father said he condemned Abelard. He argued against the Cathars. He founded the order of the Templars and told men God wanted them to kill for him.”</p>
 
-<p class="para-vi-sub">“Thomas bảo ngài ấy từng kết tội Abelard. Ngài ấy phản đối giáo phái Cathar. Ngài ấy thành lập dòng Hiệp sĩ Đền thánh và bảo mọi người rằng Chúa muốn họ tàn sát người khác vì Ngài.”</p>
+<p class="para-vi-sub">“Cha con bảo ngài ấy từng kết tội Abelard. Ngài ấy phản đối giáo phái Cathar. Ngài ấy thành lập dòng Hiệp sĩ Đền thánh và bảo mọi người rằng Chúa muốn họ tàn sát người khác vì Ngài.”</p>
 
 <p class="para-en">The priest’s testicles, which had only just warmed up, went cold again.</p>
 
@@ -992,4 +994,4 @@
 
 <p class="para-en">A rooster crowed, and Delphine went back up the ladder, looking just a little less like a child.</p>
 
-<p class="para-vi-sub">Một tiếng gà gáy vang lên, và Delphine trèo ngược lên phía trước chiếc xe, trông ra dáng một thiếu nữ hơn đôi chút.</p>
+<p class="para-vi-sub">Một tiếng gà gáy vang lên, và Delphine trèo ngược lên chiếc thang, trông ra dáng một thiếu nữ hơn đôi chút.</p>

@@ -1,12 +1,14 @@
 *Phần I*
 
+
+
 # CHƯƠNG MỘT
 
 Lũ lính tìm thấy con lừa vào ngày thứ Sáu. Nó bị thọt chân và những chiếc xương sườn dễ dàng đếm được; nó quá yếu để chạy trốn chúng hay thậm chí để kêu la, nhưng dường như nó không mắc bệnh. Nó chỉ đơn giản là già.
 
-Nó nhìn chúng đầy hy vọng từ dưới gốc cây liễu, quật đuôi xua đám ruồi. Godefroy, chẳng ai hiểu sao hắn vẫn giữ được thân hình béo tốt ấy, cầm lấy cây búa chiến định đập chết nó, nhưng Thomas đã ngăn gã lại. Thomas chỉ tay về phía cái kho. Khôn ngoan hơn cả là dắt nó vào kho trước, nơi bọn họ có thể tránh cơn mưa sắp tới. Godefroy gật đầu đồng ý.
+Nó nhìn chúng đầy hy vọng từ dưới gốc cây liễu, quật đuôi xua đám ruồi. Tên mập, chẳng ai hiểu sao hắn vẫn giữ được thân hình béo tốt ấy, cầm lấy cây búa chiến định đập vỡ sọ nó, nhưng Thomas đã ngăn hắn lại. Thomas chỉ tay về phía cái kho. Khôn ngoan hơn cả là dắt nó vào kho trước, nơi bọn họ có thể tránh cơn mưa sắp tới. Godefroy gật đầu đồng ý.
 
-Bốn người đàn ông đã lê bước trên đường trong những bộ quần áo rách rưới và áo giáp gỉ sét suốt nhiều tuần liền mà không có nổi một bữa ăn đàng hoàng, sống qua ngày bằng thức ăn ôi thiu nhặt từ các ngôi nhà, rau dền nước và ngọn búp bồ công anh dưới mương, giun, côn trùng, hạt sồi, thậm chí cả một con mèo thối. Tất cả bọn họ đã ăn quá nhiều cỏ đến mức nước tiểu có màu xanh lá. Căn bệnh ở đây thật tàn nhẫn; nó cướp đi sinh mạng của biết bao nông dân đến mức chẳng còn lấy một mẩu bánh mì ngay cả ở vùng thung lũng màu mỡ này. Không còn đủ nhân lực để vung liềm, chẳng đủ phụ nữ chịu tụ tập để tuốt lúa, cũng chẳng có thợ xay để nghiền bột hay thợ làm bánh để nhóm lò. Căn bệnh mà họ gọi là Đại Diệt Vong lây lan bí ẩn nhưng chắc chắn từ người này sang người khác, dễ dàng như cái bắt tay của những người đàn ông, hay tiếng một đứa trẻ gọi tên bạn, hoặc ánh mắt giao thoa giữa hai người phụ nữ. Giờ đây, không ai dám nhìn hay nói chuyện với hàng xóm của mình nữa. Nó giáng xuống phần đất này của Normandy nặng nề đến mức những kẻ chết chẳng thể chôn cất; họ bị chất đống bên ngoài trong những chiếc áo dài bẩn thỉu, bốc mùi nồng nặc dưới cái nắng tháng Tám và ruồi nhặng bu đen kín xung quanh. Họ nằm ngổn ngang trong những cánh đồng lúa mạch đen và lúa yến mạch cỏ dại mọc đầy, nơi họ đã chạy trốn trong cơn mê sảng. Họ nằm thảm hại dưới bóng mát của nhà thờ thị trấn, nơi họ lê lết tới với hy vọng cử chỉ cuối cùng ấy sẽ làm giảm bớt thời gian trong luyện ngục, dính chặt như những con chim bị bám keo vào bức tường đá vôi khi họ cố làm dịu cái đầu đang hầm hập sốt. Vài kẻ phóng uế ngay trong nhà bởi họ là những người cuối cùng còn sống và chẳng có ai mang họ ra ngoài. Những kẻ có điều kiện đã tháo chạy, nhưng nhiều lần cơn dịch vẫn bám đuổi họ tận lên đồi núi, đầm lầy lẫn điền trang rồi tước đi mạng sống của họ ở đó.
+Bốn người đàn ông đã lê bước trên đường trong những bộ quần áo rách rưới và áo giáp gỉ sét suốt nhiều tuần liền mà không có nổi một bữa ăn đàng hoàng, sống qua ngày bằng thức ăn ôi thiu nhặt từ các ngôi nhà, rau cải xoong và ngọn cỏ nến dưới mương, giun, côn trùng, hạt sồi, thậm chí cả một con mèo thối. Tất cả bọn họ đã ăn quá nhiều cỏ đến mức nước tiểu có màu xanh lá. Căn bệnh ở đây thật tàn nhẫn; nó cướp đi sinh mạng của biết bao nông dân đến mức chẳng còn lấy một mẩu bánh mì ngay cả ở vùng thung lũng màu mỡ này. Không còn đủ nhân lực để vung liềm, chẳng đủ phụ nữ chịu tụ tập để tuốt lúa, cũng chẳng có thợ xay để nghiền bột hay thợ làm bánh để nhóm lò. Căn bệnh mà họ gọi là Đại Diệt Vong[1] lây lan bí ẩn nhưng chắc chắn từ người này sang người khác, dễ dàng như cái bắt tay của những người đàn ông, hay tiếng một đứa trẻ gọi tên bạn, hoặc ánh mắt giao thoa giữa hai người phụ nữ. Giờ đây, không ai dám nhìn hay nói chuyện với hàng xóm của mình nữa. Nó giáng xuống phần đất này của Normandy nặng nề đến mức những kẻ chết chẳng thể chôn cất; họ bị chất đống bên ngoài trong những chiếc áo dài bẩn thỉu, bốc mùi nồng nặc dưới cái nắng tháng Tám và ruồi nhặng bu đen kín xung quanh. Họ nằm ngổn ngang trong những cánh đồng lúa mạch đen và lúa yến mạch cỏ dại mọc đầy, nơi họ đã chạy trốn trong cơn mê sảng. Họ nằm thảm hại dưới bóng mát của nhà thờ thị trấn, nơi họ lê lết tới với hy vọng cử chỉ cuối cùng ấy sẽ làm giảm bớt thời gian trong luyện ngục, dính chặt như những con chim bị bám keo vào bức tường đá vôi khi họ cố làm dịu cái đầu đang hầm hập sốt. Vài kẻ phóng uế ngay trong nhà bởi họ là những người cuối cùng còn sống và chẳng có ai mang họ ra ngoài. Những kẻ có điều kiện đã tháo chạy, nhưng nhiều lần cơn dịch vẫn bám đuổi họ tận lên đồi núi, đầm lầy lẫn điền trang rồi tước đi mạng sống của họ ở đó.
 
 Lũ lính nhóm một đống lửa trong kho, ngay sát một con suối nhỏ và một căn nhà chưng cất rượu. Gỗ ẩm ướt bốc khói khó chịu, làm muội than bám đen cả cái kho không có ống khói, nhưng chẳng mấy chốc bọn họ đã xẻ thịt từ phần đùi con lừa, xiên que qua rồi ngấu nghiến ăn gần như sống bởi không thể chờ đợi ngọn lửa làm chín, liếm láp những ngón tay dính máu, gật đầu với nhau vì miệng quá đầy không thể thốt lên món này ngon đến nhường nào.
 
@@ -28,13 +30,13 @@ Cô bé đang ở độ tuổi thật oái oăm để gặp những gã này; v�
 
 Câu nói sau nghe có vẻ thân thiện nếu như Godefroy không vỗ vỗ vào thanh xà mục nát mà hắn đang ngồi. Cô bé nên đến ngồi gần hắn nếu muốn có đồ ăn.
 
-“Không ạ. Con bé bị trói trong rừng để giấu đi, nhưng chắc nó đã xổng chuồng. Tên nó là Củ Cải,” cô bé nói.
+“Không ạ. Nó bị trói trong rừng để giấu đi, nhưng chắc nó đã xổng chuồng. Tên nó là Củ Cải,” cô bé nói.
 
 “Chà,” Thomas nói, “thế thì may cho chúng ta quá. Lẽ ra chúng ta không được ăn thịt vào ngày thứ Sáu, nhưng củ cải thì hoàn toàn được phép.”
 
 Những kẻ còn lại bật cười.
 
-“Cái mồm của mày đấy, Thomas,” Godefroy nói, ngân dài âm chữ s ở cuối câu mà người mẹ mang dòng máu nửa Tây Ban Nha của Thomas cứ khăng khăng bắt phát âm cho đúng. “Đúng là sinh ra ở chốn lầu xanh.”
+“Cái mồm của mày đấy, Thomas,” Godefroy nói, ngân dài âm chữ *s* ở cuối câu mà người mẹ mang dòng máu nửa Tây Ban Nha của Thomas cứ khăng khăng bắt phát âm cho đúng. “Đúng là sinh ra ở chốn lầu xanh.”
 
 “Hôm nay là thứ Sáu à?” tên mập nói. Cả Thomas lẫn Jacquot, gã có bên mắt sụp mí, đều gật đầu.
 
@@ -48,9 +50,9 @@ Chỉ có Thomas vẫn tiếp tục ăn. Những kẻ còn lại dán mắt vào
 
 Dạo này chẳng ai muốn người lạ đến gần; cô bé bắt đầu nhận ra có điều gì đó đen tối ẩn chứa trong tâm trí gã đàn ông này.
 
-từ đó là cưỡng hiếp hắn sẽ cưỡng hiếp mình
+*từ đó là cưỡng hiếp hắn sẽ cưỡng hiếp mình*
 
-Cô thoáng nghĩ đến việc quay đầu chạy thục mạng về phía cái cây của mình, nhưng vị thiên thần hộ mệnh của cô đã dẫn dắt đám người này đến đây và chỉ tay về phía cái kho. Cô bé biết đó là một vị thiên thần bởi mái tóc hung đẹp đẽ của người chẳng hề dính lấy một giọt mưa, và bởi người trông vừa giống đàn ông lại vừa giống đàn bà, nhưng còn xinh đẹp hơn cả hai giới ấy; người chỉ ngón tay về phía này và bảo: Hãy đến mà xem. Khi vị thiên thần hộ mệnh của cô cất lời với cô, và cô đã từng thấy có lẽ là ba vị, họ đều nói cùng một thứ tiếng Pháp vùng Normandy giống như cô, và điều đó khiến cô lấy làm lạ. Lẽ nào giọng họ không nên giống như người xứ khác hay sao?
+Cô thoáng nghĩ đến việc quay đầu chạy thục mạng về phía cái cây của mình, nhưng một thiên thần đã chỉ cho cháu thấy đám người này và chỉ tay về phía cái kho. Cô bé biết đó là một vị thiên thần bởi mái tóc hung đẹp đẽ của người chẳng hề dính lấy một giọt mưa, và bởi người trông vừa giống đàn ông lại vừa giống đàn bà, nhưng còn xinh đẹp hơn cả hai giới ấy; người chỉ ngón tay về phía này và bảo: *Hãy đến mà xem*. Khi các thiên thần cất lời với cháu, và cháu đã từng thấy có lẽ là ba vị, họ đều nói cùng một thứ tiếng Pháp vùng Normandy giống như cô, và điều đó khiến cô lấy làm lạ. Lẽ nào giọng họ không nên giống như người xứ khác hay sao?
 
 Cô đặt trọn niềm tin vào vị thiên thần hộ mệnh của mình dẫu cho người lúc này đã biến mất. Đó chính là vị thiên thần mà cô hay nhìn thấy nhất, và cô rất thích nghĩ rằng người là của riêng mình.
 
@@ -64,7 +66,7 @@ Cô không chạy.
 
 “Tao làm sao mà quỷ tha ma bắt biết được? Đây là cái làng khốn khổ thảm hại của mày cơ mà. Chắc là dăm mụ sơ hay mấy lão tu sĩ gì đó. Mà thôi, ai nấy cũng toàn vứt xác ra ngoài đường hết rồi.”
 
-“Tôi không nhấc nổi ổng lên.”
+“Cháu không nhấc nổi cha lên.”
 
 “Ồ, thế thì tao cũng chẳng nhấc đâu. Tao sống đến tầm này không phải để vác mấy cái xác nông dân chết tiệt mà chuốc lấy thứ dịch bệnh đó vào người.”
 
@@ -104,7 +106,7 @@ Godefroy đứng phắt dậy, và Thomas ngừng ăn. Godefroy tiến lại g�
 
 “Ngay ở đó,” hắn nói. “Chẳng lẽ mày không có sao? Chẳng lẽ mày không có sẵn một nhúm vàng ở chỗ đó hay sao?”
 
-Tên mập là kẻ duy nhất bật cười, nhưng nụ cười đó thật nhạt nhẽo vô hồn. Chẳng ai trong bọn chúng thích thú gì thói này của thủ lĩnh mình, thứ khẩu vị nhắm vào loại trái cây còn quá non xanh. Cô bé có cấu trúc xương thanh mảnh và vóc dáng nhỏ nhắn như một đứa trẻ, nhưng ánh mắt cô lại già dặn hơn tuổi của một thiếu nữ; có lẽ cô chỉ vừa chạm ngưỡng trăng tròn đầu tiên trong đời. Nếu còn sống sót, cô sẽ trở thành một thiếu nữ cao ráo vào mùa hè tới.
+Tên mập là kẻ duy nhất bật cười, nhưng nụ cười đó thật nhạt nhẽo vô hồn. Chẳng ai trong bọn chúng thích thú gì thói này của thủ lĩnh mình, thứ khẩu vị nhắm vào loại trái cây còn quá non xanh. Cô bé có cấu trúc xương thanh mảnh và vóc dáng nhỏ nhắn như một đứa trẻ, nhưng ánh mắt cô lại già dặn hơn tuổi của một thiếu nữ; có lẽ cô chỉ vừa chạm ngưỡng kỳ kinh nguyệt đầu tiên trong đời. Nếu còn sống sót, cô sẽ trở thành một thiếu nữ cao ráo vào mùa hè tới.
 
 “Chúa chịu nạn ơi, Godefroy, buông con bé ra đi,” Thomas nói.
 
@@ -140,7 +142,7 @@ Cô bé lẩn nhanh ra cửa.
 
 “Mấy ả điếm chết sạch rồi còn đâu,” Jacquot lên tiếng.
 
-“Chắc chắn không phải tất cả đâu,” Thomas nói, cố gắng thêm một lần cuối. “Và nếu nước Pháp vẫn còn mười cành hoa phấn nào giữ được cái chatte ấm áp, Godefroy kiểu gì cũng ngửi thấy mùi cho xem.”
+“Chắc chắn không phải tất cả đâu,” Thomas nói, cố gắng thêm một lần cuối. “Và nếu nước Pháp vẫn còn một ả điếm nào còn giữ được cái *chatte* ấm áp, Godefroy kiểu gì cũng ngửi thấy mùi cho xem.”
 
 “Mày làm tao buồn cười thật đấy, Thomas,” Godefroy nói, mặt không hề cười. “Nhưng tao đang ngứa ngáy muốn đút thứ gì vào lắm rồi. Đi bắt con bé đó lại cho tao.”
 
@@ -222,7 +224,7 @@ Tán lá rậm rạp sẽ chẳng cho phép việc ném đá diễn ra thuận l
 
 “Ổng chết rồi.”
 
-“Không, ổng chưa chết.”
+“Không, cha cháu chưa chết.”
 
 “Đủ trò mèo rồi đấy. Trèo xuống mau, không thì tao lấy đá ném cho rớt xuống đấy.”
 

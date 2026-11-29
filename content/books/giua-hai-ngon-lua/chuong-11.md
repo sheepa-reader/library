@@ -1,16 +1,18 @@
 *Phần II*
 
+
+
 # CHƯƠNG CHÍN
 
 Paris hiện ra lần đầu bằng một cột khói cuồn cuộn bốc lên trên đỉnh đồi. Họ biết mình đã đến gần, vì họ đã xuôi theo dòng sông từ phía Tây, và cả Thomas lẫn vị linh mục đều tự hỏi liệu toàn bộ thành phố có đang bốc cháy hay không. Khi họ lên đến đỉnh đồi, Thomas cảm thấy hổ thẹn vì sự ngây thơ của mình; thành phố lớn hơn ngọn lửa kia rất nhiều, vốn dĩ ngọn lửa ấy nằm ở bên ngoài tường thành. Một ngọn lửa đủ lớn để thiêu rụi thành phố đó hẳn sẽ sánh ngang với những lò luyện của Địa Ngục, và khói từ nó sẽ làm đen kịt cả phần dưới của những đám mây.
 
-Tất cả những gì đang cháy chỉ là một cánh đồng lúa mì, và ngọn lửa cũng đang dần lụi tàn, tự tắt ngấm dọc theo bờ sông Seine. Vài ngôi nhà đã biến thành những bộ khung đen thui, cùng với hai con bò. Một con bê cất tiếng kêu nghé ọ từ một gò đất, gần như bị che khuất sau bức màn khói trắng bao quanh; ngọn lửa sẽ tha mạng cho con thú này. Tuy nhiên, tám bóng người rách rưới xung quanh nó thì không. Chúng đã bắt đầu thử dò dẫm trên lớp đất còn đang bốc khói xem liệu nó có làm cháy xuyên qua những thứ giẻ rách và giày dép rách nát dưới chân chúng hay không. Chúng đã bắt đầu xách rìu và dao găm lên. Trông chúng chẳng giống nông dân chút nào. Thomas đảo mắt nhìn cánh đồng và thấy một đôi chân nhô ra từ một đám lúa mì chưa bị cháy. Vậy là có án mạng. Thomas bỗng chắc chắn rằng chính những kẻ này đã phóng hỏa. Lẽ ra anh nên chờ đợi và quan sát lâu hơn trước khi đến gần; nhưng giờ thì đã quá muộn. Vài kẻ sát nhân liếc nhìn chiếc xe kéo khi nó đi qua, nhưng chẳng có gì trên xe có thể thu hút sự chú ý của chúng bằng con bê cả. Một trong số chúng nhìn Thomas, và anh đón nhận ánh mắt của tên đó, không phải để đe dọa, mà để cho hắn biết rằng anh sẽ chiến đấu nếu buộc phải làm vậy. Tên cướp nhanh chóng đánh giá rằng bọn chúng có thể cướp chiếc xe, nhưng sẽ phải trả giá đắt. Hắn quay lại nhìn lên gò đất. Giờ đây, Thomas hạ mắt xuống trong nỗi hổ thẹn khi nhớ rằng, nếu mọi chuyện diễn ra theo một hướng khác, rất có thể anh cũng đang đứng trong nhóm người đó, cùng với Godefroy và Jacquot, chờ đợi để xẻ thịt con bê của người đã khuất.
+Tất cả những gì đang cháy chỉ là một cánh đồng lúa mì, và ngọn lửa cũng đang dần lụi tàn, tự tắt ngấm dọc theo bờ sông Seine. Vài ngôi nhà đã biến thành những bộ khung đen thui, cùng với hai con bò. Một con bê cất tiếng kêu nghé ọ từ một gò đất, gần như bị che khuất sau bức màn khói trắng bao quanh; ngọn lửa sẽ tha mạng cho con thú này. Tuy nhiên, tám bóng người rách rưới xung quanh nó thì không. Chúng đã bắt đầu thử dò dẫm trên lớp đất còn đang bốc khói xem liệu nó có làm cháy xuyên qua những thứ giẻ rách và giày dép rách nát dưới chân chúng hay không. Chúng đã bắt đầu xách rìu và dao găm lên. Trông chúng chẳng giống nông dân chút nào. Thomas đảo mắt nhìn cánh đồng và thấy một đôi chân nhô ra từ một đám lúa mì chưa bị cháy. Vậy là có án mạng. Thomas bỗng chắc chắn rằng chính những kẻ này đã phóng hỏa. Lẽ ra gã nên chờ đợi và quan sát lâu hơn trước khi đến gần; nhưng giờ thì đã quá muộn. Vài kẻ sát nhân liếc nhìn chiếc xe kéo khi nó đi qua, nhưng chẳng có gì trên xe có thể thu hút sự chú ý của chúng bằng con bê cả. Một trong số chúng nhìn Thomas, và gã đón nhận ánh mắt của tên đó, không phải để đe dọa, mà để cho hắn biết rằng gã sẽ chiến đấu nếu buộc phải làm vậy. Tên cướp nhanh chóng đánh giá rằng bọn chúng có thể cướp chiếc xe, nhưng sẽ phải trả giá đắt. Hắn quay lại nhìn lên gò đất. Giờ đây, Thomas hạ mắt xuống trong nỗi hổ thẹn khi nhớ rằng, nếu mọi chuyện diễn ra theo một hướng khác, rất có thể gã cũng đang đứng trong nhóm người đó, cùng với Godefroy và Jacquot, chờ đợi để xẻ thịt con bê của người đã khuất.
 
-Ta đã nhìn thấy nó.
+*Cháu đã nhìn thấy nó.*
 
-Cái gì cơ?
+*Cái gì cơ?*
 
-Linh hồn của ngươi.
+*Linh hồn của ngài.*
 
 Thomas nhớ lại mùa đông cuối cùng ở cùng Godefroy, khi băng nhóm của gã là những kẻ cướp đáng sợ nhất ở Thượng Normandy. Vào những tháng thời tiết khá hơn, chúng chỉ hạn chế ở việc cướp bóc thương nhân, đặc biệt là trên các con đường dẫn về phía nam và phía đông hướng tới các hội chợ Champagne, kéo theo những chiếc xe chở đầy thực phẩm và len ở chiều đi, cùng vàng và gia vị ở chiều về. Tuy nhiên, tháng Mười hai đã đến, mang theo những trận mưa và mưa đá trong nắm đấm cùng cái lạnh tê tái đến tận chân. Lương thực trở nên khan hiếm và tiếng tăm của chúng lúc này lại phản tác dụng đối với chúng; những thương nhân nào đi lại vào thời điểm đó đều mang theo vũ khí. Các ngôi làng cắt cử người canh gác và giấu lúa mì trong các hang động, đằng sau những cánh cửa ngầm tinh vi cùng các hố cất giấu trên cánh đồng. Những đồng xu ít ỏi cùng các vật dụng nhỏ nhặt khác của họ đều được ném xuống giếng hoặc giấu trong những chiếc rương chôn dưới lớp rơm rạ. Bản thân họ cũng trốn kỹ, bởi họ thừa biết Godefroy, kẻ mà họ gọi là “con mèo đen”, sẽ không từ bất kỳ thủ đoạn nào, kể cả tra tấn, để khai ra nơi họ giấu những món tài sản nghèo nàn của họ.
 
@@ -20,9 +22,9 @@ Cả gia súc của họ nữa, mà theo suy nghĩ của Godefroy, bao gồm c�
 
 Gần Gisors, ngay trước khi lễ Giáng sinh bắt đầu, bọn cướp dừng chân bên ngoài một ngôi làng mà tất cả bọn chúng sẽ mãi ghi nhớ, dù chẳng bao giờ biết tên nó. Hai tên ở lại trông ngựa; số còn lại chờ cho đến sát hoàng hôn rồi đi bộ hai dặm xuyên qua rừng để đến ngôi nhà nông trại hẻo lánh nhất. Mọi người bên trong có lẽ đều đã chìm vào giấc ngủ; nông dân thường ngủ rất lâu vào mùa đông để tiết kiệm sức lực. Những tên trộm bôi bùn lên mặt và bò bằng bụng cho đến khi đủ gần để Jacquot bắn hạ con chó canh gác. Các ô cửa sổ được che bằng da cừu để giữ lại hơi ấm từ lò sưởi, và những kẻ trộm đang chết cóng khao khát hơi ấm đó chẳng kém gì số thức ăn mà chúng hy vọng tìm thấy.
 
-Thomas chộp lấy tấm da cừu rồi giật mạnh xuống, lách qua cửa sổ vụng về với thanh kiếm đã tuốt trần. Một con bê nằm ở giữa nền đất, cùng một con dê và hai đứa trẻ đang ngủ tựa vào nó. Chúng giật mình tỉnh giấc bởi tiếng bước chân nặng nề của Thomas và trợn mắt nhìn anh; chúng cứ nghĩ rằng một con quỷ từ Địa Ngục đã đến tìm mình, và suy nghĩ ấy cũng chẳng sai lệch là bao. Những kẻ khác cũng lao vào. Một đứa trẻ ré lên và tất cả những người trong nhà đều tỉnh giấc, tất cả nằm chung trong một phòng, sáu người lớn trên chiếc giường nhồi rêu. Một ông lão ở phía cuối giường với tay lấy thứ gì đó dưới nền nhà, nhưng tên sát thủ lùn gần như rụng hết răng tên là Pepin đã vượt qua con bê và lũ trẻ chỉ trong hai bước chân rồi đâm thẳng vào bụng ông lão. Ông thả vật vừa với tay lấy ra và ôm lấy vết thương, thở hổn hển: “Ôi, ôi.”
+Thomas chộp lấy tấm da cừu rồi giật mạnh xuống, lách qua cửa sổ vụng về với thanh kiếm đã tuốt trần. Một con bê nằm ở giữa nền đất, cùng một con dê và hai đứa trẻ đang ngủ tựa vào nó. Chúng giật mình tỉnh giấc bởi tiếng bước chân nặng nề của Thomas và trợn mắt nhìn gã; chúng cứ nghĩ rằng một con quỷ từ Địa Ngục đã đến tìm mình, và suy nghĩ ấy cũng chẳng sai lệch là bao. Những kẻ khác cũng lao vào. Một đứa trẻ ré lên và tất cả những người trong nhà đều tỉnh giấc, tất cả nằm chung trong một phòng, sáu người lớn trên chiếc giường nhồi rêu. Một ông lão ở phía cuối giường với tay lấy thứ gì đó dưới nền nhà, nhưng tên sát thủ lùn gần như rụng hết răng tên là Pepin đã vượt qua con bê và lũ trẻ chỉ trong hai bước chân rồi đâm thẳng vào bụng ông lão. Ông thả vật vừa với tay lấy ra và ôm lấy vết thương, thở hổn hển: “Ôi, ôi.”
 
-Những người đàn ông duy nhất còn lại, có lẽ là một người họ hàng và một người làm thuê, chết trân tại chỗ và không chống trả; họ nhanh chóng bị qua mặt bởi một bà cụ dùng cái vồ lò sưởi phang thẳng vào Thomas. Anh né được và xô ngã bà xuống đất, nơi một tên khác đang ngồi đè lên người bà. Bà la hét và tên này đấm liên tiếp cho đến khi bà im bặt.
+Những người đàn ông duy nhất còn lại, có lẽ là một người họ hàng và một người làm thuê, chết trân tại chỗ và không chống trả; họ nhanh chóng bị qua mặt bởi một bà cụ dùng cái vồ lò sưởi phang thẳng vào Thomas. Gã né được và xô ngã bà xuống đất, nơi một tên khác đang ngồi đè lên người bà. Bà la hét và tên này đấm liên tiếp cho đến khi bà im bặt.
 
 Godefroy nhận thấy một trong số những người trên giường là một cô gái ưa nhìn khoảng mười bốn tuổi. Có lẽ đã lấy chồng rồi. Gã túm chân lôi cô khỏi giường trong khi Pepin vẫn đang lảng vảng quanh những người còn lại với con dao lăm lăm trên tay.
 
@@ -44,15 +46,15 @@ Thông thường, vài tên trong bọn sẽ nhạo báng lại, nhưng những 
 
 Chưa đầy sáu tháng sau, Đại Diệt Vong ập đến, cướp đi sinh mạng của hầu hết bọn trộm cướp.
 
-Và cả những người khác nữa.
+*Và cả những người khác nữa.*
 
-Chẳng còn gì quan trọng trên đời này nữa.
+*Chẳng còn gì quan trọng trên đời này nữa.*
 
-Thomas xua đi những bóng ma quá khứ và dời ánh nhìn về phía Paris. Những bức tường thành mang sắc trắng ngả vàng nhợt nhạt của xương cốt, các pháo đài sừng sững kiêu hãnh, mỗi tháp canh cách nhau chừng một tầm tên bắn uể oải. Anh có thể nhận ra nơi hẳn là điện Louvre, pháo đài của nhà vua, kiên cố và trắng muốt, được tạc từ cùng một loại đá với tường thành. Những ngọn tháp nhà thờ chọc thủng bầu trời, mái nhà của các cửa hiệu và nhà cửa tựa sát vào nhau. Ngay cả khi đã chết, nếu quả thực thành phố này đã chết, Paris vẫn tạo nên một thây ma kiều diễm.
+Thomas xua đi những bóng ma quá khứ và dời ánh nhìn về phía Paris. Những bức tường thành mang sắc trắng ngả vàng nhợt nhạt của xương cốt, các pháo đài sừng sững kiêu hãnh, mỗi tháp canh cách nhau chừng một tầm tên bắn uể oải. Gã có thể nhận ra nơi hẳn là điện Louvre, pháo đài của nhà vua, kiên cố và trắng muốt, được tạc từ cùng một loại đá với tường thành. Những ngọn tháp nhà thờ chọc thủng bầu trời, mái nhà của các cửa hiệu và nhà cửa tựa sát vào nhau. Ngay cả khi đã chết, nếu quả thực thành phố này đã chết, Paris vẫn tạo nên một thây ma kiều diễm.
 
-Thế mà Thomas lại ước gì nó đã cháy trụi. Anh sẽ chào đón bất kỳ cái cớ nào để tiếp tục hành trình, giống như những gì họ từng làm, đi trên những con đường mòn nhỏ hoặc chẳng có đường nào, gặp gỡ rất ít sinh linh còn sống, bới móc tìm đồ ăn thức uống bất cứ khi nào có thể. Họ có thể sống như thế được bao lâu? Đến mùa đông. Nhưng rồi sau đó thì sao?
+Thế mà Thomas lại ước gì nó đã cháy trụi. Gã sẽ chào đón bất kỳ cái cớ nào để tiếp tục hành trình, giống như những gì họ từng làm, đi trên những con đường mòn nhỏ hoặc chẳng có đường nào, gặp gỡ rất ít sinh linh còn sống, bới móc tìm đồ ăn thức uống bất cứ khi nào có thể. Họ có thể sống như thế được bao lâu? Đến mùa đông. Nhưng rồi sau đó thì sao?
 
-“Ta mặc kệ,” Thomas nói, khi chuỗi suy nghĩ ấy đi đến hồi kết, và chẳng ai trong số những kẻ ngồi chung xe gặng hỏi ý anh là gì. Trên thế giới này có quá nhiều thứ không đáng để bận tâm.
+“Ta mặc kệ,” Thomas nói, khi chuỗi suy nghĩ ấy đi đến hồi kết, và chẳng ai trong số những kẻ ngồi chung xe gặng hỏi ý gã là gì. Trên thế giới này có quá nhiều thứ không đáng để bận tâm.
 
 Cổng Port du Louvre là cánh cổng gần nhất, và thật may mắn, là một trong số ít những cánh cổng vẫn còn mở; quan trấn thủ Paris, lấy danh nghĩa nhà vua, người đã bỏ trốn từ lâu, đã đóng phần lớn các cánh cổng khác nhằm ngăn chặn tai ương đang tàn phá thành phố. Những cỗ xe hiếm hoi chở lương thực được phép đi vào; bất kỳ ai muốn rời đi đều được chấp thuận; người lạ có thể vào trong miễn là trông họ có vẻ khỏe mạnh.
 
@@ -78,7 +80,7 @@ Họ sẽ phải băng qua tầm sát thương ấy.
 
 “Bọn tao không bắn linh mục,” một kẻ trong số đó đáp.
 
-“À thì, hắn thì không,” kẻ kia tiếp lời.
+“À thì, *hắn* thì không,” kẻ kia tiếp lời.
 
 “Này, cha xứ! Hãy dang tay vẽ một vòng tròn đi! Một vòng tròn thật lớn vào!”
 
@@ -96,7 +98,7 @@ Bọn chúng đều đang say rượu.
 
 “Lại càng có lý do để phóng một mũi tên vào hắn. Biết đâu hắn lại là một trong đám thiến lợn đã để người Anh bôi nhọ chúng ta tại Crécy.”
 
-“Đừng để Sir Jean nghe thấy mày nói thế.”
+“Đừng để Ngài Jean nghe thấy mày nói thế.”
 
 “Mặc kệ lão, lão đã đi theo nhà vua rồi.”
 
@@ -122,7 +124,7 @@ Một mũi tên xé gió bay sượt qua sau đầu họ rồi cắm phập vào
 
 Vượt qua cung điện và nhà thờ St. Barthélemy, họ rẽ phải vào phố de La Vielle Draperie, rồi lại rẽ phải vào phố La Juiverie, cái tên được đặt theo những người Do Thái giờ đây không còn bóng dáng, bởi họ đã bị trục xuất khỏi thành phố này một lần nữa từ gần ba mươi năm trước. Chẳng mấy chốc, nhìn thấy hai ngọn tháp vuông của nhà thờ Nôtre Dame ở phía bên trái, Thomas ngẩng đầu lên và nhổ một bãi nước bọt về phía nhà thờ lớn, nhìn vòi nước bọt trắng đục vạch thành một đường cong rồi tan ra trong không khí; gã tưởng tượng đó là một hòn đá do máy bắn đá phóng đi và nó sẽ đập thủng một lỗ trên ô cửa sổ tròn lộng lẫy ngay phía trên cửa ra vào, nhưng bãi nước bọt ấy chỉ rơi tõm xuống vũng bùn.
 
-Họ đang tiến đến khu vực phía nam của Île de la Cité, nơi Bệnh viện Hôtel-Dieu tọa lạc gần cây cầu Petit Pont dẫn sang Khu phố La Tinh. Bệnh viện Hôtel-Dieu vốn sẵn lòng cho bất kỳ lữ khách nghèo nào trọ lại một đêm theo phong tục, ngặt nỗi bệnh viện lớn này đang quá tải bởi những người chết vì dịch hạch. Một đống thi thể chất cao như núi nằm bên ngoài đang chờ được mang đi, trong đó có hai thi thể là nữ tu áo trắng, những cô gái trẻ mặc tu phục trắng đã tận tụy chăm sóc người bệnh. Liếc nhìn qua cánh cửa đang mở rộng, người ta có thể thấy một khung cảnh địa ngục tràn ngập tiếng nôn mửa, ho hắng và tiếng khóc nức nở, với vô số những bóng hình tiều tụy mặc áo trắng đang chật vật tìm cách xoa dịu nỗi thống khổ cho một lượng bệnh nhân quá đỗi, quá đỗi đông đúc.
+Họ đang tiến đến khu vực phía nam của Île de la Cité, nơi Bệnh viện Hôtel-Dieu tọa lạc gần cây cầu Petit Pont dẫn sang Khu phố La Tinh. Bệnh viện Hôtel-Dieu vốn sẵn lòng cho bất kỳ lữ khách nghèo nào trọ lại một đêm theo phong tục, ngặt nỗi bệnh viện lớn này đang quá tải bởi những người chết vì dịch hạch. Một đống thi thể chất cao như núi nằm bên ngoài đang chờ được mang đi, trong đó có hai thi thể là nữ tu áo trắng, những cô gái trẻ mặc tu phục trắng đã tận tụy chăm sóc người bệnh. Liếc nhìn qua cánh cửa đang mở rộng, người ta có thể thấy một khung cảnh địa ngục tràn ngập tiếng nôn mửa, ho hắng và tiếng khóc nức nở, với chỉ lác đác vài bóng hình tiều tụy mặc áo trắng đang chật vật tìm cách xoa dịu nỗi thống khổ cho một lượng bệnh nhân quá đỗi, quá đỗi đông đúc.
 
 Cô bé nức nở và vị linh mục ôm lấy em. Bàn tay Thomas giật bắn lên theo phản xạ đã bị kìm nén từ lâu là đưa lên làm dấu thánh, nhưng gã đã không làm thế. Gã nghiến răng và lắc đầu.
 
@@ -136,9 +138,9 @@ Họ lê bánh xe qua khu lò mổ, nơi bùn đất nồng nặc mùi máu cùn
 
 Họ lại lạc lối trong những con hẻm ngoằn ngoèo như mê cung và bắt đầu tuyệt vọng về việc tìm chỗ trọ. Mặt trời đã hạ thấp đến mức chỉ thỉnh thoảng mới lọt được những tia sáng giữa các dãy nhà để rọi thứ ánh sáng vàng vợt, lạnh lẽo xuống lớp bùn. Chính một luồng sáng như thế đang chiếu vào bàn chân của người phụ nữ mang dáng dấp đàn ông. Bà ngồi trước ngưỡng cửa của một ngôi nhà gỗ xiêu vẹo với lớp sơn đang bong tróc. Một tên thanh niên có gương mặt xảo quyệt đứng gần đó, dùng con dao gỉ sét cạo móng tay.
 
-“Trông hai người có vẻ lạc đường,” bà bảo họ.
+“Trông các người có vẻ lạc đường,” bà bảo họ.
 
-Père Matthieu liếc nhìn đôi tất xanh bám đầy mỡ của bà trước, rồi ngước lên mái tóc rối bù, và cuối cùng dừng lại ở khuôn mặt. Bà mang vẻ mặt của một con chó ngao cảnh giác. Bà còn có chùm râu mép trông hợp với một đứa con trai mười ba tuổi hơn.
+Cha Matthieu liếc nhìn đôi tất xanh bám đầy mỡ của bà trước, rồi ngước lên mái tóc rối bù, và cuối cùng dừng lại ở khuôn mặt. Bà mang vẻ mặt của một con chó ngao cảnh giác. Bà còn có chùm râu mép trông hợp với một đứa con trai mười ba tuổi hơn.
 
 “Đúng thế thật,” cha Matthieu đáp.
 
@@ -154,9 +156,9 @@ Cô bé chưa bao giờ cảm thấy cô độc đến thế, hay bối rối đ
 
 Cô bé tưởng như ngửi thấy mùi tỏi bay ra từ ngôi nhà.
 
-“Một cái giường,” vị linh mục nói. “Một cỗ xe ngựa. Bất cứ thứ gì cũng được.”
+“Một cái giường,” vị linh mục nói. “Một cái chuồng ngựa. Bất cứ chỗ nào cũng được.”
 
-“Hai người gặp may đấy,” người phụ nữ nói. “Ta sở hữu vài căn nhà ở khu này; đám người thuê đều chết sạch ở căn nhà tuốt đằng cuối phố kìa, thấy cái vũng nước lớn có cánh cửa màu xanh ở đó không? Nhưng phòng ốc khô ráo và có sẵn hai chiếc giường đàng hoàng. Hai người có bao nhiêu tiền?”
+“Các người gặp may đấy,” người phụ nữ nói. “Ta sở hữu vài căn nhà ở khu này; đám người thuê đều chết sạch ở căn nhà tuốt đằng cuối phố kìa, thấy cái vũng nước lớn có cánh cửa màu xanh ở đó không? Nhưng phòng ốc khô ráo và có sẵn hai chiếc giường đàng hoàng. Các người có bao nhiêu tiền?”
 
 “Bà muốn bao nhiêu?” cha Matthieu hỏi.
 
@@ -182,7 +184,7 @@ Tia nắng cuối cùng tuột khỏi bàn chân người phụ nữ và giờ �
 
 “Ta không ưa hắn.”
 
-Père Matthieu liền nói: “Hắn hơi cộc cằn lúc đầu thôi, nhưng có một trái tim nhân hậu. Một đồng sou rưỡi thì sao?”
+Cha Matthieu liền nói: “Hắn hơi cộc cằn lúc đầu thôi, nhưng có một trái tim nhân hậu. Một đồng sou năm đồng denier thì sao?”
 
 “Ta không phải là kẻ phải kỳ kèo mặc cả. Là ba đồng sou.”
 
@@ -196,7 +198,7 @@ Vị linh mục cầu khẩn nhìn Thomas, người vừa nhún vai rồi quay m
 
 “Ta không đứng lên đâu. Ta chẳng việc gì phải sai vặt hay phục vụ các người.”
 
-“Còn cậu thanh niên tuấn tú này thì sao?” Père Matthieu nói, ra hiệu về phía gã thanh niên xảo quyệt.
+“Còn cậu thanh niên tuấn tú này thì sao?” Cha Matthieu nói, ra hiệu về phía gã thanh niên xảo quyệt.
 
 “Nó bận rồi.”
 
@@ -214,7 +216,7 @@ Vị linh mục bước đến chiếc xe kéo và lấy ra những đồng ti�
 
 “Trông nó giống chìa khóa tráp hơn là chìa khóa cửa bình thường.”
 
-“Ồ,” ả ta bảo, “giờ thì tao lại thành kẻ dối trá chứ không phải đầy tớ của các ngươi nữa sao? Vậy thì trả lại đây rồi muốn xéo đi đâu thì đi. Cứ việc ra đống phân mà ngủ cho tao nhờ.”
+“Ồ,” ả ta bảo, “giờ tao không chỉ là đầy tớ của chúng mày mà còn thành kẻ dối trá nữa sao? Vậy thì trả lại đây rồi muốn xéo đi đâu thì đi. Cứ việc ra đống phân mà ngủ cho tao nhờ.”
 
 “Tôi là linh mục đấy, bà biết chứ.”
 
@@ -254,13 +256,13 @@ Gã đá văng cánh cửa bước vào trong nhà, nơi một phụ nữ trẻ 
 
 Một người đàn ông gầy guộc với cái bụng phình to kỳ dị từ trên lầu bước xuống, lăm lăm thanh gươm trên tay, nhưng rồi anh ta cũng khựng lại chết trân.
 
-Cướp sạch chúng nó đi! Bắt chúng giao hết những gì có trong tay!
+*Cướp sạch chúng nó đi! Bắt chúng giao hết những gì có trong tay!*
 
 Thomas giật mình lắc đầu xua đi giọng nói độc ác ấy.
 
 Người đàn ông trên cầu thang khua kiếm về phía Thomas, nhưng vì quá sợ hãi nên anh ta vẫn giữ khoảng cách an toàn, chẳng dám tiến lên đánh hay chịu đòn.
 
-“Cút ra!” gã cầm dao chặt thịt quát, khuôn mặt tái mét. “Cút ngay!” người mẹ thét lên, vẫn ôm chặt đứa con đang khóc thét. Người phụ nữ đứng cạnh nồi cháo liền hắt cả vá cháo nóng bỏng, đầy váng mỡ vào người gã.
+“Cút ra!” gã cầm dao chặt thịt quát, khuôn mặt tái mét. “Cút *ngay*!” người mẹ thét lên, vẫn ôm chặt đứa con đang khóc thét. Người phụ nữ đứng cạnh nồi cháo liền hắt cả vá cháo nóng bỏng, đầy váng mỡ vào người gã.
 
 Thomas nhận ra trong ánh mắt của người cha trẻ rằng anh ta đang cố lấy hết can đảm để vung một nhát dao thật lực vào người mình, và nếu chuyện đó xảy ra thì máu sẽ đổ. Rất nhiều máu.
 
@@ -286,15 +288,15 @@ Thomas vừa quay lại chiếc xe thì thấy vị linh mục chuẩn bị vứ
 
 “Nó đẹp mà.”
 
-Sự ngây thơ của cô bé khiến Père Matthieu ngượng ngùng vì cơn giận khi nãy lúc bị lừa gạt. Ông đưa nó cho cô bé, và con bé ngước lên mỉm cười với ông.
+Sự ngây thơ của cô bé khiến Cha Matthieu ngượng ngùng vì cơn giận khi nãy lúc bị lừa gạt. Ông đưa nó cho cô bé, và con bé ngước lên mỉm cười với ông.
 
 “Nếu nó làm con cười được, thì xem như nó không hoàn toàn vô giá trị,” ông mỉm cười đáp lại.
 
 “Tao mừng là hai người đang vui sướng ra mặt thế đấy,” Thomas chì chiết.
 
-“Ngài mang bộ mặt đưa đám kìa,” cô bé bảo.
+“Trên người ngài dính thức ăn kìa,” cô bé bảo.
 
-“Tao từng mang những bộ mặt thảm hại hơn thế. Giờ thì sao đây?”
+“Tao từng khoác lên người những thứ tởm hơn thế nhiều. Giờ thì sao đây?”
 
 “Chắc là chúng ta ngủ trên xe thôi,” vị linh mục đáp.
 
@@ -310,25 +312,25 @@ Vị thiên thần vẫn nài nỉ cô bé hát.
 
 Cô bé cất giọng hát.
 
-Này chim cổ đỏ nhỏ xinh, hây-hô
+*Này chim cổ đỏ nhỏ xinh, hây-hô*
 
-Có cất lời ca vì ta, hây-hô?
+*Có cất lời ca vì ta, hây-hô?*
 
-Trong bộ xiêm y Phục Sinh
+*Trong bộ xiêm y Phục Sinh*
 
-Cùng chiếc ngực hồng xinh xinh,
+*Cùng chiếc ngực hồng xinh xinh,*
 
-Có cất lời ca vì ta, hây-hô?
+*Có cất lời ca vì ta, hây-hô?*
 
-Này chim cổ đỏ hát vang, hây-hò
+*Này chim cổ đỏ hát vang, hây-hò*
 
-Có bay về tổ ngập tràn, hây-hò?
+*Có bay về tổ ngập tràn, hây-hò?*
 
-Về mái nhà bằng cành cây
+*Về mái nhà bằng cành cây*
 
-Cùng mấy đứa con thơ ngây,
+*Cùng mấy đứa con thơ ngây,*
 
-Có bay về tổ ngập tràn, hây-hò?
+*Có bay về tổ ngập tràn, hây-hò?*
 
 “Này người ở dưới kia!” một người đàn ông cất giọng từ cửa sổ tầng hai. “Ta biết bài hát đó. Các người là người vùng Normandy à?”
 
@@ -358,11 +360,11 @@ Người đàn ông ngoảnh đầu nhìn ra sau và trao đổi vài lời vớ
 
 “Ta sẽ cho ba người cái ăn, nếu cô bé chịu hát lại bài đó cho ta nghe một lần nữa.”
 
-Jehan de Rouen là một thợ chạm khắc gỗ. Anh bán những bức tượng điêu khắc bằng gỗ hình Chúa Kitô và các vị thánh, nhưng nhiều nhất là Đức Mẹ, ngay tại cửa hàng ở tầng trệt của mình, còn vợ chồng anh sinh sống ở tầng trên. Nhờ việc làm ăn phát đạt, họ không phải chia sẻ ngôi nhà với một gia đình nào khác như hầu hết các thương gia bắt buộc phải làm. Xưởng mộc được giữ gìn ngăn nắp, ngoại trừ những đống phôi bào rải rác đây đó, và vị linh mục cảm thấy áy náy khi dắt cả con la vào bên trong.
+Jehan de Rouen là một thợ chạm khắc gỗ. Gã bán những bức tượng điêu khắc bằng gỗ hình Chúa Kitô và các vị thánh, nhưng nhiều nhất là Đức Mẹ, ngay tại cửa hàng ở tầng trệt của mình, còn vợ chồng gã sinh sống ở tầng trên. Nhờ việc làm ăn phát đạt, họ không phải chia sẻ ngôi nhà với một gia đình nào khác như hầu hết các thương gia bắt buộc phải làm. Xưởng mộc được giữ gìn ngăn nắp, ngoại trừ những đống phôi bào rải rác đây đó, và vị linh mục cảm thấy áy náy khi dắt cả con la vào bên trong.
 
 Jehan một mực nài nỉ.
 
-Trong lúc những vị khách ngồi vào bàn ăn nằm giữa khu bếp và xưởng mộc, Jehan đi lấy một chai rượu mạnh trong vắt, bày ra một cái bát rồi rót vào đó một ít. Anh đưa nó cho cô bé trước.
+Trong lúc những vị khách ngồi vào bàn ăn nằm giữa khu bếp và xưởng mộc, Jehan đi lấy một chai rượu mạnh trong vắt, bày ra một cái bát rồi rót vào đó một ít. Gã đưa nó cho cô bé trước.
 
 “Cháu có nhận ra thứ này không?”
 
@@ -416,7 +418,7 @@ Chai rượu chẳng mấy chốc đã cạn khô, và những tàn lửa trong 
 
 Vị linh mục và Thomas đưa mắt nhìn nhau, cả hai cùng đang nghĩ đến một điều.
 
-Con bé đã về nhà. Đây chính là mái nhà của con bé từ nay về sau.
+*Con bé đã về nhà. Đây chính là mái nhà của con bé từ nay về sau.*
 
 Khi những người đàn ông đã yên vị trên mặt đất nện chặt đầy đất cát, Jehan hạ giọng thì thầm với họ.
 
@@ -446,9 +448,9 @@ Họ cứ thế cười cho đến khi chìm vào giấc ngủ.
 
 Đêm đó không có tiếng gõ cửa nào dành cho họ cả.
 
-Buổi sáng đã đến. Bầu trời mang một màu xám rực rỡ chẳng đe dọa mưa cũng chẳng hứa hẹn chút nắng nào, nhưng điều đó lại thật đáng hoan nghênh sau một đêm mà mấy người đàn ông phải cuộn tròn trên sàn xưởng mộc để lắng nghe tiếng gõ cửa của chúa mới biết là thứ quái quỷ gì. Thomas thức dậy trước, và anh mở hé cửa sổ đủ để cố gắng cọ rửa sạch những vết rỉ sét bám tồi tệ nhất trên bộ áo giáp của mình. Tiếng động làm vị linh mục thức giấc, nhưng người thợ mộc vẫn tiếp tục ngáy khò khò, mùi hương rượu táo xứ Normandy của anh vẫn phảng phất cay nồng trong từng nhịp thở.
+Buổi sáng đã đến. Bầu trời mang một màu xám rực rỡ chẳng đe dọa mưa cũng chẳng hứa hẹn chút nắng nào, nhưng điều đó lại thật đáng hoan nghênh sau một đêm mà mấy người đàn ông phải cuộn tròn trên sàn xưởng mộc để lắng nghe tiếng gõ cửa của chúa mới biết là thứ quái quỷ gì. Thomas thức dậy trước, và gã mở hé cửa sổ đủ để cố gắng cọ rửa sạch những vết rỉ sét bám tồi tệ nhất trên bộ áo giáp của mình. Tiếng động làm vị linh mục thức giấc, nhưng người thợ mộc vẫn tiếp tục ngáy khò khò, mùi hương rượu táo xứ Normandy của gã vẫn phảng phất cay nồng trong từng nhịp thở.
 
-Vị linh mục ngồi sát bên Thomas và thì thầm nhỏ vào tai anh.
+Vị linh mục ngồi sát bên Thomas và thì thầm nhỏ vào tai gã.
 
 “Ngài định làm gì nếu con bé ở lại?”
 
@@ -464,7 +466,7 @@ Vị linh mục ngồi sát bên Thomas và thì thầm nhỏ vào tai anh.
 
 “Tôi thì có rồi. Tôi nghĩ mình vẫn muốn đến Avignon.”
 
-“Gặp linh mục đồng tính của cha à?”
+“Cậu em trai làm nam sủng của cha à?”
 
 Vị linh mục nhăn mặt trước câu nói đó nhưng rồi vẫn gật đầu nhẹ. Sáng nay Thomas có cái gì đó vô cùng cứng cỏi và sắc bén.
 
@@ -496,7 +498,7 @@ Người thợ mộc cựa quậy người giây lát, nhưng rồi lại tiếp
 
 “Ngài… ngài đã bị rút phép thông công thật sao?”
 
-Thomas gật đầu, rồi đứng phắt dậy từ dưới sàn mà không cần dùng đến tay để chống, giống như một gã cận vệ trẻ tuổi khỏe mạnh; cứ như thể sự tức giận đã mang lại cho anh vẻ trẻ trung. Với đôi mày cau lại và ánh mắt đầy vẻ hiếu chiến, trông anh chỉ mới ba mươi chứ không phải bốn mươi tuổi. Trông anh hệt như bức tượng của vị thần chiến tranh Mars. Hoặc Lucifer. Anh với lấy thanh kiếm cùng hòn đá mài rồi lẹ làng ngồi xổm xuống trên đôi gót chân.
+Thomas gật đầu, rồi đứng phắt dậy từ dưới sàn mà không cần dùng đến tay để chống, giống như một gã cận vệ trẻ tuổi khỏe mạnh; cứ như thể sự tức giận đã mang lại cho gã vẻ trẻ trung. Với đôi mày cau lại và ánh mắt đầy vẻ hiếu chiến, trông gã chỉ mới ba mươi chứ không phải bốn mươi tuổi. Trông gã hệt như bức tượng của vị thần chiến tranh Mars. Hoặc Lucifer. Gã với lấy thanh kiếm cùng hòn đá mài rồi lẹ làng ngồi xổm xuống trên đôi gót chân.
 
 “Từ khi nào vậy?” vị linh mục hỏi.
 

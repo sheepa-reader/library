@@ -10,7 +10,7 @@
 
 <p class="para-en">To engender life had been reserved unto the Lord of Hosts, and the numbers of the alchemy of life had been hidden from the angels.</p>
 
-<p class="para-vi-sub">Việc tạo ra sự sống đã được dành riêng cho Chúa Tể Các Đạo Quân, và mật mã của thuật luyện kim sự sống đã bị che giấu khỏi các thiên thần.</p>
+<p class="para-vi-sub">Việc tạo ra sự sống đã được dành riêng cho Chúa các Đạo Binh, và mật mã của thuật luyện kim sự sống đã bị che giấu khỏi các thiên thần.</p>
 
 <p class="para-en">Yet on the eve of the New War, the fallen under Lucifer had set their hands to the task of creation, and tried to bring forth fresh invention; but so far below the Lord were they that they could not quicken any new thing, but only the dead; and they wedded dead flesh together with the souls of the damned and made both live again; and they took the fishes of the sea and river and the creatures of the mountain and woods and corrupted them, made them monstrous in size and quick to do harm; because none of these could propagate, save by killing, the devils set their hands to each one, working in secret until they made an arsenal of unclean flesh against the day they might release their bestiary into the world of men.</p>
 
@@ -22,7 +22,7 @@
 
 <p class="para-en">The vaults of the seas opened in the dark that was blacker than ink, and the devils’ children snaked up into the rivers that veined between the cities of men; and the vaults of the mountains opened, and heinous things walked down the roads that bound the towns to one another; and great was the suffering of the seed of Adam.</p>
 
-<p class="para-vi-sub">Những hầm mộ dưới đáy biển mở ra trong bóng tối đen đặc hơn mực, và lũ con cháu của ác quỷ luồn lách bò ngược lên những dòng sông chằng chịt như gân máu giữa các thành phố loài người; những hầm mộ nơi núi cao mở ra, và những sinh vật ghê tởm bước xuống các con đường nối liền các thị trấn với nhau; và nỗi thống khổ của dòng dõi Adam thật lớn lao biết bao.</p>
+<p class="para-vi-sub">Những hầm ngầm dưới đáy biển mở ra trong bóng tối đen đặc hơn mực, và lũ con cháu của ác quỷ luồn lách bò ngược lên những dòng sông chằng chịt như gân máu giữa các thành phố loài người; những hầm ngầm nơi núi cao mở ra, và những sinh vật ghê tởm bước xuống các con đường nối liền các thị trấn với nhau; và nỗi thống khổ của dòng dõi Adam thật lớn lao biết bao.</p>
 
 <p class="para-en">And the Lord made no answer.</p>
 

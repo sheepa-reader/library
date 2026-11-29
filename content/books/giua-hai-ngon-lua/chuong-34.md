@@ -1,5 +1,7 @@
 *Phần IV*
 
+
+
 # CHƯƠNG BA MƯƠI
 
 Robert Hanicotte đứng trong chuồng ngựa, bẻ nhỏ một nắm cỏ khô cho một trong sáu con tuấn mã Ả Rập lông đen của Đức Hồng Y. Con ngựa này mang tên Guêpe vì nó nhỏ con, thắt đáy lưng ong và hung dữ như một con ong bắp cày; tốc độ chạy thẳng không bằng mấy con khác, nhưng lại có khả năng xoay người ngoạn mục cùng những cú nhảy chóng mặt. Nó không phải là con vật cưng yêu thích nhất của Đức Hồng Y, nhưng Robert yêu nó hơn bất cứ thứ gì ở cái thành phố này. Tuy nhiên, anh sẽ không bao giờ để lão già đó biết điều này, nếu không quyền cưỡi nó sẽ bị lợi dụng làm đòn bẩy.
@@ -18,9 +20,9 @@ Anh lầm bầm trong miệng: “Lão già nhàm chán,” ý chỉ cả ngư�
 
 Anh nghe thấy một thứ âm thanh vọng lên từ những con phố bên dưới, phía ngoài bức tường cao của ngôi nhà, vượt qua cả vườn cây cam chua Tây Ban Nha nhỏ bé mà Đức Hồng Y năm nào cũng cho trồng vào tháng Năm để rồi bị gió mistral thổi chết vào mỗi tháng Chạp.
 
-Tiếng một người phụ nữ khóc lóc, rồi quát lên: “Không! Không! Không,” đấm mạnh một cú xuống tấm ván gỗ để nhấn mạnh từng từ, và một người phụ nữ khác, khóc nhỏ hơn, đang cố gắng dỗ dành cô ta.
+Tiếng một người phụ nữ khóc lóc, rồi quát lên: “Không! Không! *Không*,” đấm mạnh một cú xuống tấm ván gỗ để nhấn mạnh từng từ, và một người phụ nữ khác, khóc nhỏ hơn, đang cố gắng dỗ dành cô ta.
 
-Lại một cái chết vì dịch hạch, cũng chẳng có gì lạ, càng nhức nhối hơn khi căn bệnh thực ra đang nới lỏng bàn tay khỏi thành phố, mỗi tuần chỉ cướp đi vài chục sinh mạng thay vì hàng trăm người. Robert ghét khoảng thời gian này, ít vì sợ cái chết mà chủ yếu vì Đức Hồng Y sợ điều đó; và vì Đức Hồng Y sợ, ngài đã cấm tình nhân của mình bước chân ra đường mà không có ngài đi cùng. Ngài muốn canh chừng mọi cử động của người đàn ông trẻ tuổi, để đảm bảo rằng anh giữ khoảng cách an toàn với những kẻ lạ mặt, rằng anh không đến nhà tắm công cộng, rằng anh không la cà quá lâu ở khu chợ để rồi có nguy cơ mang căn bệnh đó về nhà. Anh đã từng hắt hơi một lần vào vài ngày trước, và lão già đã nhìn anh lạnh lùng đến mức anh tưởng lão sẽ tống cổ mình khỏi nhà nếu anh hắt hơi lần thứ hai.
+Lại một cái chết vì dịch hạch, cũng chẳng có gì lạ, càng nhức nhối hơn khi căn bệnh thực ra đang nới lỏng bàn tay khỏi thành phố, mỗi tuần chỉ cướp đi vài chục sinh mạng thay vì hàng trăm người. Robert ghét khoảng thời gian này, ít vì sợ cái chết mà chủ yếu vì Đức Hồng Y sợ điều đó; và vì Đức Hồng Y sợ, ngài đã cấm tình nhân của mình bước chân ra đường mà không có ngài đi cùng. Ngài muốn canh chừng mọi cử động của người đàn ông trẻ tuổi, để đảm bảo rằng anh giữ khoảng cách an toàn với những kẻ lạ mặt, rằng anh không đến nhà tắm công cộng, rằng anh không la cà quá lâu ở khu chợ để rồi có nguy cơ mang *căn bệnh đó* về nhà. Anh đã từng hắt hơi một lần vào vài ngày trước, và lão già đã nhìn anh lạnh lùng đến mức anh tưởng lão sẽ tống cổ mình khỏi nhà nếu anh hắt hơi lần thứ hai.
 
 Anh đã không làm thế.
 
@@ -30,7 +32,7 @@ Robert nghĩ có lẽ anh sẽ đọc lại bức thư cuối cùng từ ngườ
 
 Anh sẽ xin Đức Hồng Y một thùng nhỏ khác, lần này là từ vườn nho riêng của Đức Giáo Hoàng, để gửi ra miền bắc vào lần tới khi Đức Thánh Cha phái sứ thần đến Rouen. Dạo này có rất nhiều sứ thần đi về phương bắc, quyên tiền bạc, thợ thủ công và quân lính cho cuộc thập tự chinh.
 
-Thị trấn nhỏ buồn tẻ của anh trai anh tên là gì ấy nhỉ? St. Martin-le-Preux chăng? Đúng là phiền phức, nhưng cũng đáng công. Anh có thể tưởng tượng ra bàn tay Matthieu đang vặn vòi, đôi mắt Matthieu sáng lên khi nhìn thấy màu sắc dòng rượu vang tuôn ra từ vòi, nụ cười buồn bã và đầy biết ơn của Matthieu làm hằn rõ thêm những nếp nhăn quanh khóe mắt. Điều đó khiến anh cảm thấy đủ ấm áp để đối mặt với việc bước lên lầu. Thêm một chén rượu mạnh nữa là anh sẽ luồn vào nằm cạnh kẻ thích ngủ sấp, di chuyển nhẹ nhàng như một con muỗi đậu trên da với hy vọng sẽ không đánh thức lão dậy để rồi phải chịu đựng những cái chạm mó.
+Thị trấn nhỏ buồn tẻ của anh trai anh tên là gì ấy nhỉ? St. Martin-gì-đó nhỉ? Đúng là phiền phức, nhưng cũng đáng công. Anh có thể tưởng tượng ra bàn tay Matthieu đang vặn vòi, đôi mắt Matthieu sáng lên khi nhìn thấy màu sắc dòng rượu vang tuôn ra từ vòi, nụ cười buồn bã và đầy biết ơn của Matthieu làm hằn rõ thêm những nếp nhăn quanh khóe mắt. Điều đó khiến anh cảm thấy đủ ấm áp để đối mặt với việc bước lên lầu. Thêm một chén rượu mạnh nữa là anh sẽ luồn vào nằm cạnh kẻ thích ngủ sấp, di chuyển nhẹ nhàng như một con muỗi đậu trên da với hy vọng sẽ không đánh thức lão dậy để rồi phải chịu đựng những cái chạm mó.
 
 Khu chợ nằm tách biệt khỏi con phố rue de La Vielle Fusterie gần như vắng tanh. Trời vẫn còn quá sớm. Những gã lính từng tụ tập đông đúc khắp thành phố vẫn thức khuya để làm những việc binh lính thường làm ở những thị trấn xa lạ, và họ khiến nhịp sinh hoạt của Avignon càng thêm phần lệch pha; Robert đã đi ngang qua hai tên hầu cận đang trên đường quay trở lại qua cây cầu St. Bénézet, trông bọn chúng có vẻ như vẫn chưa được chợp mắt lấy một phút nào. Giờ đây, khi các tu sĩ đều đã chết hết, chẳng còn ai chịu thức dậy trước giờ Terce nữa, và hầu hết mọi người đều phải đợi đến tận giữa trưa.
 
@@ -66,17 +68,17 @@ Và là một người rất được trân quý.
 
 “Ta biết cậu rất cao ngạo về bản thân mình,” Đức Hồng Y cất lời, trong khi Robert dùng lưỡi đếm từng chiếc răng để ngăn bản thân không phải nghe trọn vẹn những lời của ông lão và để khuôn mặt không phản bội lại suy nghĩ của mình. “Nhưng ta không muốn cậu hé răng nói câu nào tối nay trừ khi được hỏi đến, và khi đó câu trả lời phải là ‘Có’ hoặc ‘Không’, tất nhiên là phải kèm theo vài lời cung kính phía sau. Thưa đức cha. Thưa Điện Hạ. Không, con đã đủ bánh mì rồi.”
 
-“Thưa Điện Hạ, vâng ạ.”
+“Thưa Đức Hồng Y, vâng ạ.”
 
 “Cậu đã ăn gì chưa?”
 
-“Thưa Điện Hạ, chưa ạ.”
+“Thưa Đức Hồng Y, chưa ạ.”
 
 “Được rồi, hãy ăn vài quả sung hay thứ gì đó lót dạ đi. Sẽ chẳng hay ho gì nếu để lộ vẻ tham lam trên bàn tiệc đâu. Vincent, mang ít quả sung tới đây.”
 
 Cậu thiếu niên nãy giờ vẫn đứng quan sát mọi chuyện trong lúc chờ phụ giúp Đức Hồng Y cởi y phục liền vui vẻ rời khỏi phòng.
 
-Ba… bốn… năm…
+*Ba… bốn… năm…*
 
 “Hơn nữa, các bàn tiệc tại Đại sảnh Grand Tinel sẽ chật kín các hiệp sĩ, toàn là những nhân vật có địa vị cao trọng. Cậu sẽ không phải ngồi gần ai trong số họ đâu, nhưng hãy cố gắng đừng… chạm mặt họ. Họ sẽ nhận ra bản tính lệch lạc của cậu qua cách nói chuyện và sẽ căm ghét cậu vì điều đó đấy.”
 
@@ -84,7 +86,7 @@ Vị hồng y đã nhại lại giọng điệu của Robert trong thói quen ng
 
 Khuôn mặt của cha anh hiện lên trong đầu, khiến anh suýt nheo mắt lại.
 
-Mười hai… mười ba… mười bốn
+*Mười hai… mười ba… mười bốn*
 
 “Sao con lại bĩu cái môi dưới với ta như thế? Con là lạc đà của Đức Thánh Cha đấy à?”
 
@@ -92,13 +94,13 @@ Mười hai… mười ba… mười bốn
 
 “Không gì cơ?”
 
-“Không ạ, thưa Đức Ông.”
+“Không, Pierre.”
 
 Lão già véo má người đàn ông trẻ mạnh hơn mức thân thiện một chút.
 
 “Không được gọi thế cho đến khi cởi chiếc mũ này ra.”
 
-“Không ạ. Thưa Đức Ông.”
+“Không ạ. Thưa Đức Hồng Y.”
 
 Robert Hanicotte bước vào Đại sảnh Grand Tinel lần thứ ba mươi trong đời, nhưng căn phòng vòm cung lớn ấy chưa bao giờ ngừng làm anh phải nghẹt thở. Quá nhiều ngọn đuốc cháy trên các giá treo bằng sắt và quá nhiều cây nến làm bằng sáp ong thượng hạng tỏa sáng trên những chiếc bàn dài, đến nỗi người ta có thể nhận diện rõ mặt nhau ngay cả ở tận cuối sảnh, nơi vị giáo hoàng sẽ sớm ngự trên ngai vị, bên cạnh là bốn người hầu đứng túc trực, và phía trên là một tấm trướng nhung nén có màu sắc như bóng tối hắt lên ly rượu đang treo lơ lửng, được viền tua rua bằng những dải vải dệt kim tuyến vàng. Anh ngẩng đầu lên để nhìn bầu trời giả tạo phía trên mình; một tấm vải màu chạng vạng phủ kín trần vòm, được đính những ngôi sao vàng mà chỉ con người mới đo đạc đều đặn đến thế. Người quản gia dẫn anh đến chỗ ngồi của mình, cạnh vị hồng y; mười tám vị có mặt ở đây, tựa như những nhát đâm đỏ rực đầy cay nghiệt trong căn phòng ngập sắc xanh. Anh ngồi xuống, quay mặt về phía cánh cửa mà anh vừa bước vào và lặng lẽ quan sát những vị khách khác lục tục kéo vào.
 
@@ -106,7 +108,7 @@ Căn phòng trở nên ồn ào hơn khi các hiệp sĩ và những vị vua ch
 
 Người quản gia dẫn gã đi về phía bên phải, hướng về ngai tòa và bàn dài của giáo hoàng, và họ cứ thế tiến bước. Robert cứ nghĩ họ sẽ dừng lại, nhưng người đàn ông này lại được xếp chỗ chỉ cách vị giáo hoàng có hai chiếc ghế.
 
-“Thưa Đức Ông, con có thể hỏi người vừa bước vào, ngồi rất gần Đức Thánh Cha là ai không ạ?”
+“Thưa Đức Hồng Y, con có thể hỏi người vừa bước vào, ngồi rất gần Đức Thánh Cha là ai không ạ?”
 
 Vị hồng y mỉm cười với nụ cười mệt mỏi.
 
@@ -136,13 +138,13 @@ Giọng nói của Clement tuôn trào vào sảnh Grand Tinel tựa như dòng 
 
 “Vì tụ họp trong đại sảnh này là những con người được Chúa yêu thương bởi lòng bác ái của binh đao; khi con người cầm gươm để mưu cầu lợi ích riêng, họ lại làm tuôn chảy máu của Chúa Cứu Thế một lần nữa; nhưng khi họ cầm vũ khí vì hiền thê của Ngài là Giáo hội, họ đang chữa lành năm vết thương của Ngài, và đây chính là lòng bác ái uyên thâm nhất. Đã quá lâu rồi các vị vua Cơ Đốc giao tranh lẫn nhau, ai nấy đều tìm cách làm giàu cho vương quốc của mình bằng cách làm nghèo đi kẻ khác. Không phải ngẫu nhiên mà Đại Diệt Vong này nối tiếp các cuộc chiến tranh, và chiến tranh lại nối tiếp nạn đói; qua từng bước ngoặt, chúng ta đã càng lúc càng thấy rõ hơn sự phẫn nộ của Người Cha có Con Trai đang bị bỏ mặc, có Thập Tự Giá và Máng Cỏ bị giẫm đạp bởi những kẻ không chịu uống dòng máu mà Ngài ban tặng. Ta đang muốn nói đến người Thổ, những kẻ với tội ác đẫm máu chống lại những người bạn của hòa bình đang bị nguyền rủa ở mọi vùng đất tử tế. Trong tay trái của ta là bức thư từ Edward, vua nước Anh đồng thời là lãnh chúa vùng Aquitaine. Trong tay phải của ta là bức thư từ Phillip, nhờ ân sủng của Chúa mà làm vua nước Pháp. Cả hai bức thư, được thề nguyện trước sự chứng kiến của các giám mục, đều cam kết vương miện Anh và Pháp sẽ hướng tới một nền hòa bình tương hỗ, với một mục tiêu duy nhất: Jerusalem, Thành phố của Chúa. Jerusalem, viên đá linh thiêng nhất trong vương miện trần thế. Ngay lúc này đây, các xưởng đóng tàu ở Marseille đang rộn vang tiếng búa. Hãy để những kẻ tin vào lời dối trá của Mahomet phải run sợ. Chúng ta sẽ lấy lại Jerusalem.”
 
-Nghe vậy, các hiệp sĩ bèn đập cốc vào những chiếc bàn được sơn vẽ trước mặt họ. Một người hô lớn, “Deus vult!” và một người khác hưởng ứng theo, chẳng mấy chốc Đại sảnh Grand Tinel vang dội tiếng “Chúa muốn điều đó!” Khi tiếng vọng tắt dần, vị giáo hoàng lại tiếp tục.
+Nghe vậy, các hiệp sĩ bèn đập cốc vào những chiếc bàn được sơn vẽ trước mặt họ. Một người hô lớn, *“Deus vult!”* và một người khác hưởng ứng theo, chẳng mấy chốc Đại sảnh Grand Tinel vang dội tiếng *“Chúa muốn điều đó!”* Khi tiếng vọng tắt dần, vị giáo hoàng lại tiếp tục.
 
 “Những con tàu đầu tiên sẽ nhổ buồm đến Síp vào Ngày lễ Giáng Sinh.”
 
 Lần nữa họ hoan hô.
 
-“Và,” vị giáo hoàng nói, bước lên phía trước và xòe đôi tay ra, “một vấn đề nữa cũng liên quan đến chúng ta. Những lời trước đây của chúng ta nhằm bảo vệ một khu vực nào đó, nay chúng ta tin rằng, là sai lầm. Rất nhiều người, những người khôn ngoan hơn chúng ta từng nghĩ, đã nói rằng chúng ta không thể đuổi con chuột cống ra khỏi kho thóc trong khi con chuột nhắt lại lẻn vào phòng đựng thức ăn. Ta bảo với số ít các ngươi đang đội vương miện hoặc ngồi gần những chiếc vương miện rằng hãy chuẩn bị cho bản thân và vương quốc của mình trong bí mật; chẳng bao lâu nữa chúng ta sẽ thu hồi sắc lệnh của mình, Sicut Judaeis, vốn bảo vệ dòng dõi người Do Thái, và ban hành một sắc lệnh khác trao cho bất kỳ tín đồ Cơ Đốc nào quyền được ra tay với bất kỳ người Do Thái nào, và được tước đoạt từ họ bất kỳ tài sản nào hắn muốn, kể cả nhà cửa và động sản. Rất nhanh thôi, kể từ ngày lễ thánh Martin xứ Tours, việc sát hại một người Do Thái sẽ không còn là tội lỗi hơn việc săn một con hươu đực. Hãy ghi nhớ từ này, hươu đực. Vì một số người trong các ngươi chẳng mấy chốc sẽ có lý do để yêu mến từ này.”
+“Và,” vị giáo hoàng nói, bước lên phía trước và xòe đôi tay ra, “một vấn đề nữa cũng liên quan đến chúng ta. Những lời trước đây của chúng ta nhằm bảo vệ một khu vực nào đó, nay chúng ta tin rằng, là sai lầm. Rất nhiều người, những người khôn ngoan hơn chúng ta từng nghĩ, đã nói rằng chúng ta không thể đuổi con chuột cống ra khỏi kho thóc trong khi con chuột nhắt lại lẻn vào phòng đựng thức ăn. Ta bảo với số ít các ngươi đang đội vương miện hoặc ngồi gần những chiếc vương miện rằng hãy chuẩn bị cho bản thân và vương quốc của mình trong bí mật; chẳng bao lâu nữa chúng ta sẽ thu hồi sắc lệnh của mình, *Sicut Judaeis*, vốn bảo vệ dòng dõi người Do Thái, và ban hành một sắc lệnh khác trao cho bất kỳ tín đồ Cơ Đốc nào quyền được ra tay với bất kỳ người Do Thái nào, và được tước đoạt từ họ bất kỳ tài sản nào hắn muốn, kể cả nhà cửa và động sản. Rất nhanh thôi, kể từ ngày lễ thánh Martin xứ Tours, việc sát hại một người Do Thái sẽ không còn là tội lỗi hơn việc săn một con hươu đực. Hãy ghi nhớ từ này, *hươu đực*. Vì một số người trong các ngươi chẳng mấy chốc sẽ có lý do để yêu mến từ này.”
 
 “Nhân danh Ngài, và vì mục đích thánh thiện của Ngài, chúng ta hãy nhổ tận gốc cỏ dại, cả ở xa lẫn ở gần, những thứ đã bóp nghẹt khu vườn của Ngài quá lâu rồi.”
 

@@ -1,12 +1,14 @@
 *Phần III*
 
+
+
 # CHƯƠNG HAI MƯƠI TÁM
 
 Thomas chạy theo đám kỵ binh cho đến khi sức nặng của chiếc áo giáp xích và cái nóng ban ngày khiến gã chậm lại thành một bước đi nhanh. Thomas thừa biết họ đang đi đâu. Và gã hoàn toàn không có ý tưởng gì về việc mình sẽ làm nếu bắt kịp họ, dù là ở Avignon hay trên đường đi. Gã thích ở trên đường hơn.
 
-Lẽ ra ta nên lấy một trong những con ngựa chết tiệt đó.
+*Lẽ ra ta nên lấy một trong những con ngựa chết tiệt đó.*
 
-Nhưng rồi ta sẽ lại ở phía trước bọn họ.
+*Nhưng rồi ta sẽ lại ở phía trước bọn họ.*
 
 Đó là lúc Thomas vòng qua một mỏm đá vôi và nhìn thấy con suối. Con đường gồ lên trước mặt gã tạo thành một chiếc cầu nhỏ bắc qua một dòng suối đổ nước vào sông Rhône. Đó là một con suối cổ xưa, nơi mà những người lính có lẽ đã dừng chân suốt bao năm qua để cho ngựa uống nước.
 
@@ -16,11 +18,11 @@ Nhưng làm gì đây?
 
 Một bụi cây rậm rạp và một ngọn đồi nhỏ bao bọc lấy bãi đất trống bên con suối; sẽ rất dễ dàng nếu tiếp cận với một lực lượng lớn và giáng cho những kẻ này một trận phục kích, nhưng một kẻ đơn độc thì làm được gì?
 
-Hãy ngừng nghĩ về những cuộc phục kích và sự lén lút.
+*Hãy ngừng nghĩ về những cuộc phục kích và sự lén lút.*
 
-Ngươi lại là một hiệp sĩ rồi, không phải một tên cướp đâu.
+*Ngươi lại là một hiệp sĩ rồi, không phải một tên cướp đâu.*
 
-Hãy hành xử như một hiệp sĩ.
+*Hãy hành xử như một hiệp sĩ.*
 
 “Ta muốn yết kiến Ngài Chrétien d’Évreux. Đây là một vấn đề danh dự,” Thomas cất giọng chiến trận nói, bước tới chỗ mấy tên lính và trừng trừng nhìn vị bá tước.
 
@@ -34,11 +36,11 @@ Lúc này những kẻ khác đã vây quanh vị bá tước, rút gươm ra v�
 
 Một tên to con giật dây cương cho ngựa tiến lại gần hơn. Hắn ta suýt nữa thì đủ tầm để giáng cho Thomas một nhát rìu. Tay Thomas vô thức đưa về phía chuôi kiếm.
 
-Đừng.
+*Đừng.*
 
 Đó là giọng của Delphine vang lên trong đầu Thomas.
 
-Đừng.
+*Đừng.*
 
 Thomas không rút kiếm.
 
@@ -68,15 +70,15 @@ Thomas liếc mắt sắc lẹm về phía người này.
 
 Tên của con ngựa là gì nhỉ? Thomas mới chỉ cưỡi nó có hai lần.
 
-Jibreel, tiếng Ả Rập có nghĩa là Gabriel.
+*Jibreel, tiếng Ả Rập có nghĩa là Gabriel.*
 
-Dù đây là một con chiến mã, không phải ngựa Ả Rập.
+*Dù đây là một con chiến mã, không phải ngựa Ả Rập.*
 
-Con ngựa chết tiệt của ta.
+*Con ngựa chết tiệt của ta.*
 
-Và người cận vệ của ta.
+*Và người cận vệ của ta.*
 
-André. Ta hy vọng nghi thức phong tước của cậu là ngày tuyệt vời nhất trong đời cậu. Sao cậu có thể phục vụ cái tên khốn này bây giờ chứ?
+*André. Ta hy vọng nghi thức phong tước của cậu là ngày tuyệt vời nhất trong đời cậu. Sao cậu có thể phục vụ cái tên khốn này bây giờ chứ?*
 
 Người cận vệ cũ không hạ mắt xuống, nhưng đôi mắt ấy ngấn lệ vì hổ thẹn.
 
@@ -86,15 +88,15 @@ Tên to con cầm rìu đã len lỏi áp sát Thomas hơn và giờ đang húc 
 
 Thomas dời ánh mắt trở lại vị bá tước.
 
-Thomas thừa biết tên trẻ tuổi đó đang nghĩ gì: Làm thế nào để rũ bỏ sự dơ bẩn này mà vẫn giữ được vẻ ngoài cao quý? Thomas từng là một người được kính trọng. Ai nấy đều biết rằng lệnh Sự Rút phép Thông công của Thomas là bất công và đất đai của gã đã bị cướp đoạt. Mọi kẻ phục vụ một vị vua hoặc một lãnh chúa đều nhìn vào sự phản bội đối với Thomas và tự hỏi khi nào một tai nạn của lòng trung thành và chiến tranh sẽ khiến họ trở nên dễ bị tổn thương trước một kẻ cơ hội hùng mạnh như d’Évreux.
+Thomas thừa biết tên trẻ tuổi đó đang nghĩ gì: Làm thế nào để rũ bỏ sự dơ bẩn này mà vẫn giữ được vẻ ngoài cao quý? Thomas từng là một người được kính trọng. Ai nấy đều biết rằng án rút phép thông công của Thomas là bất công và đất đai của gã đã bị cướp đoạt. Mọi kẻ phục vụ một vị vua hoặc một lãnh chúa đều nhìn vào sự phản bội đối với Thomas và tự hỏi khi nào một tai nạn của lòng trung thành và chiến tranh sẽ khiến họ trở nên dễ bị tổn thương trước một kẻ cơ hội hùng mạnh như d’Évreux.
 
-Hai tay và hơn thế nữa của ngươi đang nằm trong chiếc váy của vợ Thomas ả thích điều đó ả thích một gã trai trẻ đẹp đẽ trên giường và hắn đẹp thật chứ không phải một con bò mộng sẹo lẹo như Thomas đã nhìn thấy bộ râu lố bịch của mình chưa ngươi trông giống như một tên tiên tri đĩ thõa
+*Hai tay và hơn thế nữa của ngươi đang nằm trong chiếc váy của vợ Thomas ả thích điều đó ả thích một gã trai trẻ đẹp đẽ trên giường và hắn đẹp thật chứ không phải một con bò mộng sẹo lẹo như Thomas đã nhìn thấy bộ râu lố bịch của mình chưa ngươi trông giống như một tên tiên tri đĩ thõa*
 
 Thomas chớp mắt liên hồi để kéo bản thân trở về thực tại; đây không phải lúc để tâm trí lang thang.
 
 “Ngươi muốn gì?” d’Évreux cất lời.
 
-Cái đầu lìa cổ của ngươi nằm trên bãi cỏ để Thomas đá xuống con suối kia.
+*Cái đầu lìa cổ của ngươi nằm trên bãi cỏ để Thomas đá xuống con suối kia.*
 
 “Công lý.”
 
@@ -102,7 +104,7 @@ Một con quạ kêu lên trên vòm cây.
 
 “Và ta có thể ban cho ngươi loại công lý nào giữa một cánh đồng ở Provence, ngoài lãnh địa của ta?”
 
-Vài nơi trong số đó là lãnh địa của ta
+*Vài nơi trong số đó là lãnh địa của ta*
 
 Tiếng quạ lại vang lên.
 
@@ -128,7 +130,7 @@ Hắn ước gì mình đang ở cùng họ lúc này.
 
 Giá như con quạ khốn kiếp kia chịu im miệng.
 
-“Tên này đã bị Sự Rút phép Thông công,” hắn lớn tiếng tuyên bố, “và bị tước đoạt danh dự cùng những quyền lợi, đặc ân đi kèm…” Hắn cảm nhận được những ánh mắt đang đổ dồn vào mình lúc này, và chúng chẳng mấy thiện cảm. Bọn họ sẽ không để hắn phớt lờ gã này một khi đã biết gã là ai. Dù Chrétien có mở được cổng Jerusalem bằng một tay và thiêu trụi Acre bằng tay kia, những kẻ này vẫn sẽ ghi nhớ sự hèn nhát của hắn tại đây, bên con suối này, và họ sẽ bàn tán về nó. Cha hắn là họ hàng của nhà vua; dòng máu hoàng gia cũng chảy trong huyết quản bên phía mẹ hắn. Hắn sẽ là vua xứ Navarre khi bà qua đời. Cái chết giờ đây thật bừa bãi; không loại trừ khả năng vương miện nước Pháp có thể thuộc về hắn, chính là hắn, nếu hắn có đủ sự hậu thuận. Nếu người ta không coi hắn là kẻ hèn nhát.
+“Tên này đã bị rút phép thông công,” hắn lớn tiếng tuyên bố, “và bị tước đoạt danh dự cùng những quyền lợi, đặc ân đi kèm…” Hắn cảm nhận được những ánh mắt đang đổ dồn vào mình lúc này, và chúng chẳng mấy thiện cảm. Bọn họ sẽ không để hắn phớt lờ gã này một khi đã biết gã là ai. Dù Chrétien có mở được cổng Jerusalem bằng một tay và thiêu trụi Acre bằng tay kia, những kẻ này vẫn sẽ ghi nhớ sự hèn nhát của hắn tại đây, bên con suối này, và họ sẽ bàn tán về nó. Cha hắn là họ hàng của nhà vua; dòng máu hoàng gia cũng chảy trong huyết quản bên phía mẹ hắn. Hắn sẽ là vua xứ Navarre khi bà qua đời. Cái chết giờ đây thật bừa bãi; không loại trừ khả năng vương miện nước Pháp có thể thuộc về hắn, chính là hắn, nếu hắn có đủ sự hậu thuận. Nếu người ta không coi hắn là kẻ hèn nhát.
 
 Hắn sẽ buộc phải chiến đấu.
 
@@ -148,7 +150,7 @@ Vì Thomas không có ngựa và cũng chẳng thèm mượn con ngựa của ch
 
 Những kẻ đối đầu bước vào vị trí.
 
-Thomas mặc chiếc áo giáp xích tồi tàn, đầu trần, đôi chân để trần vì giáp đùi và giáp ống chân của anh đã chìm nghỉm dưới sông Rhône.
+Thomas mặc chiếc áo giáp xích tồi tàn, đầu trần, đôi chân để trần vì giáp đùi và giáp ống chân của gã đã chìm nghỉm dưới sông Rhône.
 
 Gã bá tước mặc giáp đùi và giáp ống chân, tay cũng được bao bọc trong thép, bên dưới là lớp giáp xích tinh xảo được tán đinh chắc chắn, và dưới tấm giáp ngực đang lóe sáng trong ánh nắng yếu ớt, hắn đã cởi bỏ áo khoác ngoài để nó không bị rách nếu thanh kiếm chiến bị mẻ và sứt của đối phương chạm phải.
 
@@ -170,9 +172,9 @@ Thomas không nói gì, giữ nguyên vị thế, đầu gối chùng xuống v�
 
 Thomas vẫn không nói gì.
 
-Anh thừa biết gã này sẽ còn nói tiếp.
+Gã thừa biết gã này sẽ còn nói tiếp.
 
-“Ngươi hãy chuẩn bị đón nhận công lý mà…” hắn vừa mở lời, nhưng Thomas liền lao đến ngay khoảnh khắc anh biết đối phương buộc phải hít một hơi vào ngực. Thomas mạnh hơn gã bá tước rất nhiều, mạnh hơn hẳn, lại còn nhẹ hơn vì mặc rất ít giáp. Gã bá tước tự vệ, sự huấn luyện đã lấn át nỗi sợ đủ để không bị kết liễu ngay lập tức, dù chỉ trong đường tơ kẽ tóc. Tấm giáp ngực của hắn đỡ được một cú đâm nhắm vào nách, thứ vốn có thể bẻ gãy xương sườn xuyên qua lớp áo xích. Hắn thở hồng hộc và lùi lại, lấy lại tư thế thủ.
+“Ngươi hãy chuẩn bị đón nhận công lý mà…” hắn vừa mở lời, nhưng Thomas liền lao đến ngay khoảnh khắc gã biết đối phương buộc phải hít một hơi vào ngực. Thomas mạnh hơn gã bá tước rất nhiều, mạnh hơn hẳn, lại còn nhẹ hơn vì mặc rất ít giáp. Gã bá tước tự vệ, sự huấn luyện đã lấn át nỗi sợ đủ để không bị kết liễu ngay lập tức, dù chỉ trong đường tơ kẽ tóc. Tấm giáp ngực của hắn đỡ được một cú đâm nhắm vào nách, thứ vốn có thể bẻ gãy xương sườn xuyên qua lớp áo xích. Hắn thở hồng hộc và lùi lại, lấy lại tư thế thủ.
 
 “Còn gì trối trăn nữa không?” Thomas hỏi, nhưng lần này gã trẻ tuổi giữ im lặng. Hắn vung mũi kiếm chém nhanh về phía Thomas, tầm với dài đến mức có thể tóm được một kẻ chậm chạp hơn, nhưng Thomas gạt phăng đi, giáng một đòn hiểm hóc từ dưới lên trúng mũ trụ của gã thanh niên, rồi lại đánh gạt kiếm của hắn xuống một lần nữa. Vị bá tước cố sức giữ lấy thanh gươm, dùng nó để đỡ đòn đánh nhắm vào chân mình. Cứ thế trận đấu tiếp diễn. Thomas tìm cách làm kiệt sức kẻ địch được mặc giáp kín kẽ hơn, đánh gạt thanh kiếm của đối thủ sáu lần liền, khiến tên hiệp sĩ nọ, với thanh kiếm ngày càng trở nên nặng trịch, trở nên hoảng loạn và quờ quạng lung tung. Thomas né một cú vung đã mệt mỏi và lần này khéo léo cắm thẳng mũi kiếm vào nách vị bá tước; lớp áo xích đã ngăn không cho cú đâm tước đoạt mạng sống của hắn, nhưng cơ bắp đã bị rách và vị bá tước thét lên đau đớn.
 
@@ -202,17 +204,17 @@ Tên người Tây Ban Nha bước lùi lại và trước khi hạ gậy chỉ 
 
 Trận đấu bắt đầu.
 
-Khi Thomas một lần nữa đánh gạt thanh kiếm của tên hiệp sĩ đã kiệt sức, gã cầm rìu bước lại quá gần theo ý muốn của Thomas; anh xoay người đúng lúc để giơ kiếm đe dọa kẻ đó, người thực sự đã dịch chuyển chiếc rìu để chuẩn bị vung lên. Gã đàn ông nhún vai như thể ra hiệu rằng hắn không hề có ý định đó, nhưng ai theo dõi cũng thấy rõ ràng là hắn vừa định ra tay. Ngay lập tức, cựu cận vệ của Thomas túm lấy vai gã đó và quật ngã xuống đất. Tên hiệp sĩ vô lại chứng kiến cảnh này liền xô ngã Sir André khỏi gã cầm rìu vừa bị quật ngã và rút gươm ra. André cũng rút gươm đáp trả.
+Khi Thomas một lần nữa đánh gạt thanh kiếm của tên hiệp sĩ đã kiệt sức, gã cầm rìu bước lại quá gần theo ý muốn của Thomas; gã xoay người đúng lúc để giơ kiếm đe dọa kẻ đó, người thực sự đã dịch chuyển chiếc rìu để chuẩn bị vung lên. Gã đàn ông nhún vai như thể ra hiệu rằng hắn không hề có ý định đó, nhưng ai theo dõi cũng thấy rõ ràng là hắn vừa định ra tay. Ngay lập tức, cựu cận vệ của Thomas túm lấy vai gã đó và quật ngã xuống đất. Tên hiệp sĩ vô lại chứng kiến cảnh này liền xô ngã Sir André khỏi gã cầm rìu vừa bị quật ngã và rút gươm ra. André cũng rút gươm đáp trả.
 
 “Dừng lại!” tên người Tây Ban Nha quát lên, vô cùng hổ thẹn khi biết rằng sự thiếu cao thượng của mình trong việc bênh vực đứa con trai hèn nhát của người bạn quá cố chính là nguyên nhân gây ra sự ô nhục này.
 
-Trước khi kẻ cầm rìu kịp đứng dậy, Thomas chợt lóe lên một ý tưởng về cách giải quyết cả hắn lẫn vấn đề về bộ giáp của vị bá tước. Anh đá thẳng vào mặt tên lính đang nằm ngửa, vứt thanh kiếm của chính mình ra xa tầm với và chộp lấy chiếc rìu nặng hơn từ tên đang choáng váng. Thomas lập tức lao về phía d’Évreux, người đang bị mồ hôi làm lòa mắt và bối rối bởi mọi chuyển động xung quanh, vội vã đỡ cao để bảo vệ đầu, dùng lòng bàn tay có giáp xích để gia cố phần lưỡi kiếm gần mũi. Anh đã đoán đúng rằng cú đánh sẽ rất nặng, nhưng lại đoán sai vị trí nó sẽ giáng xuống. Thomas đánh trúng thẳng vào tấm giáp ngực của hắn, hông chồm theo đòn đánh; nhưng bộ giáp là hàng chế tạo theo lối Milan, và dù nó lõm xuống với một tiếng leng keng lớn dưới nhát rìu chiến, nó lại một lần nữa cứu mạng vị bá tước kém cỏi. Hắn ngã ngửa mông xuống đất.
+Trước khi kẻ cầm rìu kịp đứng dậy, Thomas chợt lóe lên một ý tưởng về cách giải quyết cả hắn lẫn vấn đề về bộ giáp của vị bá tước. Gã đá thẳng vào mặt tên lính đang nằm ngửa, vứt thanh kiếm của chính mình ra xa tầm với và chộp lấy chiếc rìu nặng hơn từ tên đang choáng váng. Thomas lập tức lao về phía d’Évreux, người đang bị mồ hôi làm lòa mắt và bối rối bởi mọi chuyển động xung quanh, vội vã đỡ cao để bảo vệ đầu, dùng lòng bàn tay có giáp xích để gia cố phần lưỡi kiếm gần mũi. Gã đã đoán đúng rằng cú đánh sẽ rất nặng, nhưng lại đoán sai vị trí nó sẽ giáng xuống. Thomas đánh trúng thẳng vào tấm giáp ngực của hắn, hông chồm theo đòn đánh; nhưng bộ giáp là hàng chế tạo theo lối Milan, và dù nó lõm xuống với một tiếng leng keng lớn dưới nhát rìu chiến, nó lại một lần nữa cứu mạng vị bá tước kém cỏi. Hắn ngã ngửa mông xuống đất.
 
 Thomas không có ý định cho vị bá tước thời gian để đứng dậy trong bộ giáp đó.
 
-Anh bây giờ lượn vòng quanh; chỉ còn vài giây nữa là anh sẽ tìm thấy góc độ chính xác cho một đòn kết liễu.
+Gã bây giờ lượn vòng quanh; chỉ còn vài giây nữa là gã sẽ tìm thấy góc độ chính xác cho một đòn kết liễu.
 
-Chrétien, Comte d’Évreux, cắm chặt gót giày để xoay người trên mông, giữ thanh gươm cao để đỡ đòn. Thanh kiếm nặng cứ như thể một thân cây nhỏ. Gã bá tước d’Évreux đã lợi dụng ánh mặt trời chiếu từ phía sau lưng Thomas và sắp sửa kết liễu anh bằng một nhát rìu, cứ như thể anh chỉ là một con gà thiến vậy. Thomas cố nhớ một lời cầu nguyện nhưng chẳng tài nào nghĩ ra nổi câu nào.
+Chrétien, Comte d’Évreux, cắm chặt gót giày để xoay người trên mông, giữ thanh gươm cao để đỡ đòn. Thanh kiếm nặng cứ như thể một thân cây nhỏ. Gã chồng mọc sừng râu xồm kia đã quay lưng về phía mặt trời và sắp sửa kết liễu hắn bằng một nhát rìu chết tiệt, cứ như thể hắn chỉ là một con gà thiến vậy. D’Évreux cố nhớ lấy một lời cầu nguyện nhưng chẳng tài nào nghĩ ra nổi câu nào.
 
 Gã hầu cận của tên hiệp sĩ vô lại, kẻ vẫn đứng ngoài cuộc cho đến thời điểm này, giờ đây nhìn thấy cơ hội ghi điểm với vị bá tước mà không gặp rủi ro lớn nào cho bản thân; hắn bước đến sau lưng Thomas và giáng một cú mạnh vào đầu Thomas bằng phần đầu bọc sắt ở phía sau của chiếc búa chiến cán dài.
 
@@ -232,15 +234,15 @@ Một bên mắt ngập tràn máu và cậu gục xuống.
 
 Thomas cũng ngã quỵ khi cơn chóng mặt ập đến, giữa lúc khoảng đất trống vang lên tiếng hú và tiếng rít của những mũi tên cắm phập vào mục tiêu, cùng tiếng la hét của những kẻ trúng tên.
 
-Những âm thanh cuối cùng Thomas nghe thấy là tiếng hừ hừ thô lỗ và giọng kéo dài của người Anh khi lũ lính đánh thuê xông ra từ hàng cây để hoàn tất công việc.
+Những âm thanh cuối cùng Thomas nghe thấy là tiếng hừ hừ thô lỗ và giọng kéo dài của người Gã khi lũ lính đánh thuê xông ra từ hàng cây để hoàn tất công việc.
 
-Janus Blount, thủ lĩnh của đám cướp người Anh và Gascony, dẫn đàn em vượt qua hàng cây dốc thoải hướng xuống khoảng đất trống. Lão đã đếm được hai mươi con ngựa trước khi trận chiến bắt đầu, và mười lăm con vẫn đang đứng gần dòng suối, chờ được dắt đi hoặc cưỡi bởi những kẻ giờ đã nằm xuống.
+Janus Blount, thủ lĩnh của đám cướp người Gã và Gascony, dẫn đàn em vượt qua hàng cây dốc thoải hướng xuống khoảng đất trống. Lão đã đếm được hai mươi con ngựa trước khi trận chiến bắt đầu, và mười lăm con vẫn đang đứng gần dòng suối, chờ được dắt đi hoặc cưỡi bởi những kẻ giờ đã nằm xuống.
 
 “Mẹ kiếp,” lão quát lên, “đứa nào bắn chết đứa hầu rồi?”
 
 Không ai trả lời. Cậu thiếu niên nằm co quắp quanh vết thương trước ngực, vẫn còn thở nhưng đang chết dần. Janus cúi nhìn đứa trẻ đẫm nước mắt đang run lẩy bẩy và nhận ra vết thương của nó đã vô phương cứu chữa. Lão biết có một tu viện với vài tu sĩ vẫn còn sống ở gần đó, nhưng con chim non này đã lún quá sâu để có thể thực hiện chuyến hành trình. Nó sẽ chết trong vài phút nữa, và đó sẽ là những phút dài đằng đẵng. Tên cướp áp lòng bàn tay chai sần lên má mềm mại của cậu thiếu niên và nói: “Xin lỗi nhé, nhóc.” Lão đâm ngập con dao găm tròn dưới xương ức của đứa trẻ, và khi nó cuối cùng nằm bất động, lão dùng ngón cái khép mi mắt nó lại.
 
-“Chúa ơi!” lão gầm lên. “Chúng mày có thấy tao vừa phải làm gì chỉ vì một thằng mù dở nào trong lũ chúng mày không? Và tao sẽ làm điều tương tự với bất kỳ kẻ nào còn dám ra tay với phụ nữ hay trẻ em một lần nữa, hiểu chưa? Phải nhìn cho kỹ vào. Trò này đéo được phép làm thế, nghe rõ chưa?” Ba mươi tên lính Anh, nhiều kẻ từng phục vụ dưới quyền lão khi lão làm đội trưởng dưới thời Vua Edward, đồng thanh đáp: “Vâng, thưa ngài.” Tên phó tướng người Gascony của lão lặp lại mệnh lệnh bằng tiếng Pháp, và chục tên lính Gascony cũng gật đầu.
+“Chúa ơi!” lão gầm lên. “Chúng mày có thấy tao vừa phải làm gì chỉ vì một thằng mù dở nào trong lũ chúng mày không? Và tao sẽ làm điều tương tự với bất kỳ kẻ nào còn dám ra tay với phụ nữ hay trẻ em một lần nữa, hiểu chưa? Phải nhìn cho kỹ vào. Trò này đéo được phép làm thế, nghe rõ chưa?” Ba mươi tên lính Gã, nhiều kẻ từng phục vụ dưới quyền lão khi lão làm đội trưởng dưới thời Vua Edward, đồng thanh đáp: “Vâng, thưa ngài.” Tên phó tướng người Gascony của lão lặp lại mệnh lệnh bằng tiếng Pháp, và chục tên lính Gascony cũng gật đầu.
 
 Lão bước đến cái xác của một hiệp sĩ rất giàu có, một tên trẻ tuổi vạm vỡ trong bộ giáp tinh xảo nhưng rốt cuộc vẫn không ngăn được mũi tên xuyên qua cổ áo giáp dưới cằm. Lão lục lọi chiếc túi trên thắt lưng gã đàn ông và lấy ra số tiền vàng, tiện tay vứt bỏ một cuộn da cừu được buộc bằng dải ruy băng dệt kim tuyến.
 
@@ -248,11 +250,11 @@ Lão bước đến cái xác của một hiệp sĩ rất giàu có, một tên
 
 Bộ râu ấy.
 
-“Attends!” lão nói.
+*“Attends!”* lão nói.
 
 Tên người Gascony nhìn lão, tay vẫn nắm một búi tóc bết mồ hôi và dầu mỡ, thản nhiên với việc giết chóc như thể hắn đang cầm một bông hoa và chuẩn bị được yêu cầu đừng hái nó.
 
-“Je regarde son visage,” Blount nói.
+*“Je regarde son visage,”* Blount nói.
 
 Tên người Gascony kéo ngược đầu gã kia lên cao hơn, tròng mắt đảo ngược lộ rõ tròng trắng.
 
@@ -264,7 +266,7 @@ Blount không tài nào hiểu nổi điều gì đã ngăn cản tay gã ngư�
 
 “Không phải hắn,” lão nói. Sau đó, phòng hờ có kẻ khác bất ngờ sà tới, lão hét lớn và chỉ tay xuống gã đàn ông.
 
-Không phải hắn.
+*Không phải hắn.*
 
 Giờ thì lũ lính đánh thuê đã kết liễu số còn lại, lấy đi tiền bạc cùng những con ngựa rồi hòa mình biến mất vào những tán rừng.
 
@@ -306,7 +308,7 @@ Em gật đầu.
 
 “Cháu chỉ biết cưỡi lừa thôi.”
 
-“Thế cũng được khối việc rồi. Chú sẽ dạy cháu.”
+“Thế cũng được khối việc rồi. Chú sẽ dạy con.”
 
 Gã ngồi dậy tựa lưng vào gốc cây, xoa sau gáy và nhìn cô bé. Gã nhớ ra mình vừa bị đánh ngất. Tại sao đầu gã lại không hề đau nhức?
 
@@ -322,13 +324,13 @@ Gã ăn phần thịt quả rồi nhổ hạt ra, nhăn mặt lại.
 
 “Chúng sẽ ngọt hơn sau đợt sương giá,” cô bé nói.
 
-“Cháu biết giờ chúng ta phải làm gì rồi chứ?”
+“Con biết giờ chúng ta phải làm gì rồi chứ?”
 
 “Vâng. Gần như là thế.”
 
 “Chú sẽ không thích thú gì đâu, đúng không?”
 
-“Sao chú lại thích được chứ? Cháu cũng chẳng thích chút nào.”
+“Sao chú lại thích được chứ? Con cũng chẳng thích chút nào.”
 
 “Ôi mẹ kiếp,” gã lẩm bẩm.
 
@@ -342,7 +344,7 @@ Thomas nhìn cô bé một lúc lâu.
 
 “Sao thế?” em hỏi.
 
-“Chú biết điểm gì khác biệt ở cháu rồi.”
+“Chú biết điểm gì khác biệt ở con rồi.”
 
 “Gì cơ ạ?”
 
@@ -354,9 +356,9 @@ Delphine chậm rãi lắc đầu nhìn gã.
 
 Cô bé ném một quả mận gai, trúng ngay giữa trán gã.
 
-“Cháu nghĩ chú toàn nói những lời thô tục là vì chú sợ phải nhìn nhận phần cao cả trong con người mình.”
+“Con nghĩ chú toàn nói những lời thô tục là vì chú sợ phải nhìn nhận phần cao cả trong con người mình.”
 
-“Còn chú nghĩ cháu đang đánh trống lảng. Chúng ta phải giấu những thứ đó đi.”
+“Còn chú nghĩ con đang đánh trống lảng. Chúng ta phải giấu những thứ đó đi.”
 
 “Cháu sẽ làm thế,” cô bé nói.
 
@@ -436,7 +438,7 @@ Cô bé nhíu mày suy nghĩ.
 
 “Chú phải làm gì với đám đồ này đây?”
 
-“Cất chúng đi đâu đó, cháu biết thế nào được. Cháu đâu phải vợ chú.”
+“Cất chúng đi đâu đó, con biết thế nào được. Con đâu phải vợ chú.”
 
 Thomas vứt phịch chúng xuống đất.
 
@@ -450,14 +452,14 @@ Cô bé nhìn gã với ánh mắt lờ đờ mà Thomas đã bắt đầu thấ
 
 Thomas đứng lặng nhìn cô bé, và em cũng nhìn gã, trong khi màn đêm buông xuống cùng với cơn gió lốc thổi mạnh qua rặng cây.
 
-“Tất cả chúng ta đều thiếu sự hoàn hảo. Chú. Cháu. Cha Matthieu. Ai trong chúng ta cũng từng làm ai đó thất vọng. Lẽ nào chúng ta chỉ có thể tha thứ cho những kẻ từng phạm tội với người khác mà thôi sao?”
+“Tất cả chúng ta đều thiếu sự hoàn hảo. Chú. Con. Cha Matthieu. Ai trong chúng ta cũng từng làm ai đó thất vọng. Lẽ nào chúng ta chỉ có thể tha thứ cho những kẻ từng phạm tội với người khác mà thôi sao?”
 
-Thomas nhắm nghiền mắt lại và hình dung ra khuôn mặt sưng húp vì bị côn trùng đốt của vị linh mục, đang mỉm cười yếu ớt khi nghĩ về người anh trai của ông.
+Thomas nhắm nghiền mắt lại và hình dung ra khuôn mặt sưng húp vì bị nọc độc sông Rhône chích của vị linh mục, đang mỉm cười yếu ớt khi nghĩ về người em trai của ông.
 
-Nếu gặp Robert, hãy nhắn với anh ấy
+*Nếu gặp Robert, hãy nhắn với gã ấy*
 
-Hãy nhắn rằng
+*Hãy nhắn rằng*
 
-Tôi không biết
+*Tôi không biết*
 
-Thomas có tha thứ cho cô bé không?
+*Ngươi có tha thứ cho nàng không?*

@@ -1,10 +1,12 @@
 *Phần I*
 
+
+
 # CHƯƠNG SÁU
 
 Người phụ nữ lảo đảo bước xuống con đường lầy lội, cố nhớ đường ra sông. Bà đã sống ở St. Martin-le-Preux cả đời, nhưng cơn sốt khiến bà lú lẫn và liên tục lạc đường. Trận mưa đá đã đánh thức bà khỏi giấc ngủ có lẽ là cuối cùng của cuộc đời, và khi tỉnh dậy, bà thấy khát dữ dội đến mức chỉ có nước sông mới giải tỏa được. Thêm vào đó, có một con quỷ đang ở trong nhà bà. Không phải là Ác Quỷ đích thực, mà là một con quỷ nhỏ. Một con dê con với chiếc đuôi giật giật trèo lên giường với bà và cố cướp đi hơi thở mỗi khi bà chìm vào giấc ngủ. Nó nhảy vụt đi khi bà tỉnh giấc và ẩn nấp trong bóng tối, chờ bà buồn ngủ trở lại. Lần này bà sẽ lừa được nó; bà biết nó sẽ không đi theo bà ra sông. Bà bước ra ngoài trời mưa đá và chịu đựng những đòn roi từ nó, nhưng rồi cơn mưa đá cũng nhanh chóng tạnh và chuyển thành những giọt mưa lạnh buốt, nhói buốt.
 
-Bà bị lạc đường vô cùng dù biết rằng con sông rất gần, và bà đập tay lên mấy cánh cửa, một vài cánh cửa mà bà nhận ra là của những người quen, nhưng chẳng có ai mở cửa cho bà cả. Bà khóc nức nở bên bức tường của một ngôi nhà và một giọng nói dịu dàng từ bên trong, giọng của em gái bà, cất lên rằng: “Đi đi, Mathilde. Chị vẫn còn hai đứa con và em không được lây bệnh cho chúng nó. Đi đi.” Thế là bà lại tiếp tục bước đi. Các con của bà đã chết vì căn bệnh này, cả người chồng hiền lành, lớn tuổi của bà, cùng với người anh trai của ông ấy, và bà là người cuối cùng còn lại trong ngôi nhà. Bà đã trả tiền cho một cậu thiếu niên để chăm sóc bà khi bà biết mình mắc bệnh, nhưng cậu ta đã bỏ đi chỉ sau một ngày. Tất cả những gì cậu ta làm chỉ là mang cho bà những thứ bà yêu cầu; nhưng cậu ta từ chối dọn chiếc bô đựng chất thải và vẫn đòi khoản tiền công làm ruộng cả tuần cho ngày đầu tiên. Bà đã trả tiền cho cậu ta, nhưng cậu ta thấy bà lấy tiền từ đâu và đã cuỗm đi chiếc tráp đựng tiền trong đêm, để lại cho bà chẳng còn gì cả. Cậu thiếu niên đó từng làm việc cùng chồng bà. Học làm thợ giày. Giờ đây cậu ta đã có tiền của người chủ cũ, nhưng điều đó chẳng giúp ích gì nhiều cho cậu ta ở Địa Ngục; cậu ta đã bắt đầu đổ mồ hôi vì những cơn sốt đầu tiên. Chính sau khi cậu ta bỏ đi thì con dê nhỏ mới xuất hiện.
+Bà bị lạc đường vô cùng dù biết rằng con sông rất gần, và bà đập tay lên mấy cánh cửa, một vài cánh cửa mà bà nhận ra là của những người quen, nhưng chẳng có ai mở cửa cho bà cả. Bà khóc nức nở bên bức tường của một ngôi nhà và một giọng nói dịu dàng từ bên trong, giọng của chị gái bà, cất lên rằng: “Đi đi, Mathilde. Chị vẫn còn hai đứa con và em không được lây bệnh cho chúng nó. Đi đi.” Thế là bà lại tiếp tục bước đi. Các con của bà đã chết vì căn bệnh này, cả người chồng hiền lành, lớn tuổi của bà, cùng với người anh trai của ông ấy, và bà là người cuối cùng còn lại trong ngôi nhà. Bà đã trả tiền cho một cậu thiếu niên để chăm sóc bà khi bà biết mình mắc bệnh, nhưng cậu ta đã bỏ đi chỉ sau một ngày. Tất cả những gì cậu ta làm chỉ là mang cho bà những thứ bà yêu cầu; nhưng cậu ta từ chối dọn chiếc bô đựng chất thải và vẫn đòi khoản tiền công làm ruộng cả tuần cho ngày đầu tiên. Bà đã trả tiền cho cậu ta, nhưng cậu ta thấy bà lấy tiền từ đâu và đã cuỗm đi chiếc tráp đựng tiền trong đêm, để lại cho bà chẳng còn gì cả. Cậu thiếu niên đó từng làm việc cùng chồng bà. Học làm thợ giày. Giờ đây cậu ta đã có tiền của người chủ cũ, nhưng điều đó chẳng giúp ích gì nhiều cho cậu ta ở Địa Ngục; cậu ta đã bắt đầu đổ mồ hôi vì những cơn sốt đầu tiên. Chính sau khi cậu ta bỏ đi thì con dê nhỏ mới xuất hiện.
 
 Người phụ nữ không đội khăn trùm đầu và mái tóc màu cam nhợt nhạt xõa bết bát quanh đôi vai. Đôi mắt bà đỏ hoe và sưng húp. Các khung cửa sổ đóng sầm lại khi bà đi ngang qua, và điều đó bắt đầu làm bà nổi giận. Bà muốn dừng lại và nói chuyện phải quấy với những kẻ phản bội đang bỏ rơi bà, nhưng cổ họng bà đau như có kim đâm, và nếu xảy ra xô xát, bà không muốn bất kỳ ai chạm vào nách trái, nơi đã mọc lên một khối u đau đớn to bằng quả táo gai, phát ra tiếng lục bục vào ban đêm và dường như đang nói chuyện với bà.
 
@@ -32,7 +34,7 @@ Vị linh mục đang cầm chiếc đèn lồng sát gần mũi và miệng mì
 
 Trời đã tối.
 
-Thomas bắt đầu nhớ lại. Những sinh vật trong giấc mơ của gã không hề thân thiện, thế nên gã mất một lát để ngẫm xem vị linh mục này có thế không. Những con ếch. Giờ thì gã đã nhớ. Lũ ếch đã kéo đến, bám lấy gã, hút máu gã, phủ kín mặt và tay gã. Gã đã đứng ngoài thể xác mình mà quan sát khi đám ếch gai góc ăn ngấu nghiến gã. Gã rùng mình, rồi cơn rùng mình cứ thế kéo dài. Những cơn đau ở đầu và vùng hạ bộ nhói lên rõ rệt: một bên nặng nề và âm ỉ, tựa như chiếc ổ khóa cũ gỉ sét đặt trên đỉnh cổ và ôm lấy thái dương; bên kia nóng rực như thể ai đó đã lấy viên than từ lò sưởi rồi nhét vào ngay trên xương mu gã. Mọi thứ trên người gã đều có cảm giác ẩm ướt và dính nhớp. Gã hắt xì.
+Thomas bắt đầu nhớ lại. Những sinh vật trong giấc mơ của gã không hề thân thiện, thế nên gã mất một lát để ngẫm xem vị linh mục này có thế không. Những con ếch. Giờ thì gã đã nhớ. Lũ ếch đã kéo đến, bám lấy gã, rỉa thịt gã, phủ kín mặt và tay gã. Gã đã đứng ngoài thể xác mình mà quan sát khi đám ếch gai góc ăn ngấu nghiến gã. Gã rùng mình, rồi cơn rùng mình cứ thế kéo dài. Những cơn đau ở đầu và vùng hạ bộ nhói lên rõ rệt: một bên nặng nề và âm ỉ, tựa như chiếc ổ khóa cũ gỉ sét đặt trên đỉnh cổ và ôm lấy thái dương; bên kia nóng rực như thể ai đó đã lấy viên than từ lò sưởi rồi nhét vào ngay trên xương mu gã. Mọi thứ trên người gã đều có cảm giác ẩm ướt và dính nhớp. Gã hắt xì.
 
 Gã lại ngước nhìn vị linh mục và thấy nửa khuôn mặt của ông được chiếu sáng rõ bởi chiếc đèn lồng ông cầm sát bên. Ba vết xước nông ngoằn ngoèo vắt ngang má ông.
 
@@ -44,7 +46,7 @@ Gã lại ngước nhìn vị linh mục và thấy nửa khuôn mặt của ôn
 
 “Tôi đã dỗ nó ra chuồng ngựa ngủ tối nay, nhưng nó sẽ quay lại khi tỉnh dậy. Nó đã ngồi trên chiếc ghế đẩu nhỏ cạnh ngài cho đến tận một tiếng trước. Nó rất trung thành đấy.”
 
-Thomas nhìn xuống tấm vải lanh rách rưới đắp trên người và thấy sinh vật dưới sông đã làm gì với cơ thể mình; một lỗ thủng khủng khiếp cách vài inch bên trên gốc dương vật đang rỉ nước vào đám lông phía trên. Toàn bộ vùng da xung quanh đều sưng phồng lên, và một khối sưng khác đang mọc lên gần đó, nơi đùi giáp với háng. Cả vùng đó là một nỗi thống khổ tột cùng.
+Thomas nhìn xuống tấm vải lanh rách rưới đắp trên người và thấy sinh vật dưới sông đã làm gì với cơ thể mình; một lỗ thủng khủng khiếp cách vài tấc bên trên gốc dương vật đang rỉ nước vào đám lông phía trên. Toàn bộ vùng da xung quanh đều sưng phồng lên, và một khối sưng khác đang mọc lên gần đó, nơi đùi giáp với háng. Cả vùng đó là một nỗi thống khổ tột cùng.
 
 “Vậy là tôi đã nhiễm thứ ô uế từ con vật đó, bên cạnh cả bệnh dịch.”
 
@@ -60,7 +62,7 @@ Thomas nhìn xuống tấm vải lanh rách rưới đắp trên người và th
 
 “Không có cái nào cả. Dưới đó đau quá rồi.”
 
-“Ít nhất thì ngài cũng được an toàn trước thói ham ăn tục uống. Ngài có sự cám dỗ nào về việc ăn uống quá độ không?”
+“Ít nhất thì ngài cũng được an toàn trước tội dâm dục. Ngài có sự cám dỗ nào về việc ăn uống quá độ không?”
 
 Thomas lắc đầu.
 
@@ -106,4 +108,4 @@ Thomas vẫn cảm nhận rõ dấu ấn của ngón cái cứng rắn ấy.
 
 Thomas chìm vào giấc ngủ.
 
-Nhưng không quên lẩm bẩm, “Sebastian. Thánh Sebastian, xin hãy cứu con.”
+Nhưng không quên lẩm bẩm, *“Sebastian. Thánh Sebastian, xin hãy cứu con.”*

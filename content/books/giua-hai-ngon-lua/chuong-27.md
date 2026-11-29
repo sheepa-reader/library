@@ -1,16 +1,18 @@
 *Phần III*
 
+
+
 # CHƯƠNG HAI MƯƠI TƯ
 
-Thomas bế Delphine khỏi tay cha Matthieu, vác cô bé lên vai hệt như cách Jacquot từng làm từ rất lâu trước đó vào buổi chiều mưa ở vùng Normandy. Ngã rẽ nhọc nhằn, người hiệp sĩ kéo cánh tay vị linh mục đi chừng nào mà ông còn có thể tự bước đi, vốn chẳng được bao xa; ông đang chật vật thở và khuôn mặt đã sưng tấy đến mức đôi mắt khép tịt lại. Trông ông chẳng khác nào một tử thi. Cha Matthieu ngã quỵ xuống một cánh đồng cách không xa một ngôi nhà có ánh lửa lò sưởi hắt qua những ô cửa chớp đang khép kín.
+Thomas bế Delphine khỏi tay cha Matthieu, vác cô bé lên vai hệt như cách Jacquot từng làm từ rất lâu trước đó vào buổi chiều mưa ở vùng Normandy. Người hiệp sĩ kéo cánh tay vị linh mục đi chừng nào mà ông còn có thể tự bước đi, vốn chẳng được bao xa; ông đang chật vật thở và khuôn mặt đã sưng tấy đến mức đôi mắt khép tịt lại. Trông ông chẳng khác nào một tử thi. Cha Matthieu ngã quỵ xuống một cánh đồng cách không xa một ngôi nhà có ánh lửa lò sưởi hắt qua những ô cửa chớp đang khép kín.
 
-Thomas, ướt sũng và lạnh cóng trong bộ áo giáp, đặt Delphine nằm xuống cạnh vị linh mục. Anh thầm thừa nhận rằng cả hai bọn họ đều cần được sưởi ấm và anh phải đến ngôi nhà kia, phải thật nhanh chóng; nhưng tiếng thở của cha Matthieu lúc này nghe như thể ông đang nghẹn thở vậy. Thomas cởi bỏ giáp chỉ còn mặc áo sơ mi cùng quần dài rồi đỡ đầu cha Matthieu lên hết mức có thể bằng chiếc áo giáp vải đệm sũng nước mà anh mặc bên dưới lớp áo xích, và điều đó dường như đã giúp ích phần nào.
+Thomas, ướt sũng và lạnh cóng trong bộ áo giáp, đặt Delphine nằm xuống cạnh vị linh mục. Gã thầm thừa nhận rằng cả hai bọn họ đều cần được sưởi ấm và gã phải đến ngôi nhà kia, phải thật nhanh chóng; nhưng tiếng thở của cha Matthieu lúc này nghe như thể ông đang nghẹn thở vậy. Thomas cởi bỏ giáp chỉ còn mặc áo sơ mi cùng quần dài rồi đỡ đầu cha Matthieu lên hết mức có thể bằng chiếc áo giáp vải đệm sũng nước mà gã mặc bên dưới lớp áo xích, và điều đó dường như đã giúp ích phần nào.
 
 Vị linh mục khua khoắng bàn tay run rẩy vô định vào không trung, và Thomas siết chặt lấy bàn tay ấy.
 
-“Đừng có chết đấy, đồ khốn,” anh nói, rồi nhấc bổng cô bé lên và lội qua bãi cỏ cao cùng những loài hoa dại để hướng về phía ngôi nhà nhỏ.
+“Đừng có chết đấy, đồ khốn,” gã nói, rồi nhấc bổng cô bé lên và lội qua bãi cỏ cao cùng những loài hoa dại để hướng về phía ngôi nhà nhỏ.
 
-Những con chó sủa vang từ bên trong, và anh cũng nghe thấy tiếng dê kêu be be. Một cái bóng che khuất những khoảng trống hắt ánh lửa qua khe cửa chớp khi ai đó bên trong đang liếc nhìn ra ngoài. Anh chìa cô bé ra như thể Delphine là tín vật hòa bình của mình.
+Những con chó sủa vang từ bên trong, và gã cũng nghe thấy tiếng dê kêu be be. Một cái bóng che khuất những khoảng trống hắt ánh lửa qua khe cửa chớp khi ai đó bên trong đang liếc nhìn ra ngoài. Gã chìa cô bé ra như thể Delphine là tín vật hòa bình của mình.
 
 “Tôi không mang vũ khí. Tôi cần sự giúp đỡ.”
 
@@ -58,7 +60,7 @@ Và được nhìn thấy cha Matthieu trước lúc lâm chung cũng là một 
 
 Con chó cái liếm láp khuôn mặt cha Matthieu.
 
-Thomas định đưa tay đẩy nó ra, nhưng Delphine ra hiệu chỉ vào miệng vị linh mục, nơi đang thoáng hiện lên một nụ cười nhạt, thế là Thomas đành chiều ý con bé. Anh tự hỏi ông lão còn sống được bao lâu nữa: ông đã nôn mửa dữ dội và giờ thì cơn run rẩy chẳng tài nào dừng lại được; tệ hơn nữa, ông phải chật vật tranh đấu cho từng nhịp thở.
+Thomas định đưa tay đẩy nó ra, nhưng Delphine ra hiệu chỉ vào miệng vị linh mục, nơi đang thoáng hiện lên một nụ cười nhạt, thế là Thomas đành chiều ý con bé. Gã tự hỏi ông lão còn sống được bao lâu nữa: ông đã nôn mửa dữ dội và giờ thì cơn run rẩy chẳng tài nào dừng lại được; tệ hơn nữa, ông phải chật vật tranh đấu cho từng nhịp thở.
 
 Nhưng ông không hề kêu ca.
 
@@ -106,15 +108,15 @@ Delphine chơi đàn.
 
 Delphine cất giọng hát.
 
-Đó là một giai điệu mà Thomas mang theo những ký ức mờ nhạt từ bữa tiệc cưới của mình, khi ánh mắt người vợ nhìn gã đầy trìu mến; gã đã bốc một nắm các loại hạt tẩm đường bỏ vào miệng, và chiếc nhẫn nặng nề mới tinh đã va vào răng khiến gã phải thề thốt, làm nàng bật cười. Cả bàn tiệc đã cười vang.
+Đó là một giai điệu mà Thomas mang theo những ký ức mờ nhạt từ bữa tiệc cưới của mình, khi ánh mắt người vợ nhìn gã đầy trìu mến; gã đã bốc một nắm các loại hạt tẩm đường bỏ vào miệng, và chiếc nhẫn nặng nề mới tinh đã va vào răng khiến gã phải chửi thề, làm nàng bật cười. Cả bàn tiệc đã cười vang.
 
-Kể từ ngày đó trở đi, ba tiếng gõ nhẫn của nàng lên bất cứ vật gì có nghĩa là, Anh có nhớ ngày cưới của chúng ta không? và ba tiếng gõ đáp lại từ phía Thomas có nghĩa là, Thiên Chúa ơi, có chứ.
+Kể từ ngày đó trở đi, ba tiếng gõ nhẫn của nàng lên bất cứ vật gì có nghĩa là, *Gã có nhớ ngày cưới của chúng ta không?* và ba tiếng gõ đáp lại từ phía Thomas có nghĩa là, *Thiên Chúa ơi, có chứ*.
 
-Thomas nhớ lại tất cả vô cùng rõ nét: mùi hương cam bergamot vương trên mái tóc nàng, chiếc cổ trắng ngần, đôi mắt sắc xanh như màu quả lê, và chiếc giường tân hôn ngọt ngào làm sao. Cả việc, ngay cả sau nhiều năm bôn ba ân ái với những phụ nữ theo quân ngũ và đám nữ tỳ trong bếp, gã vẫn đứng đầy hồi hộp khi các bà lão tháo những dải ruy băng trên chiếc quần chẽn của gã, ngắm nhìn người đẹp có chiếc bụng nhạt màu, đáng yêu ấy để gã sinh ra những đứa trẻ và có đôi môi để gã hôn suốt phần đời còn lại của nàng.
+Thomas nhớ lại tất cả vô cùng rõ nét: mùi hương cam bergamot vương trên mái tóc nàng, chiếc cổ trắng ngần, đôi mắt sắc xanh như màu quả lê, và chiếc giường tân hôn ngọt ngào làm sao. Cả việc, ngay cả sau nhiều năm bôn ba ân ái với những phụ nữ theo quân ngũ và đám nữ tỳ trong bếp, gã vẫn đứng đầy hồi hộp khi các bà lão tháo những dải ruy băng trên của quý của gã, ngắm nhìn người đẹp có chiếc bụng nhạt màu, đáng yêu ấy để gã sinh ra những đứa trẻ và có đôi môi để gã hôn suốt phần đời còn lại của nàng.
 
 Hoặc, hóa ra là cho đến khi Thomas lên đường ra trận.
 
-Người đàn ông cũng biết bài hát này; đó là giai điệu ông đã học được ở Valence vào năm mười bảy tuổi, trong phòng thu của thầy dạy nhạc nằm phía trên một tiệm bán nến, nơi những âm thanh tuyệt mỹ ấy quyện hòa vào mùi mỡ nến đến mức dẫu năm mươi năm sau, ông vẫn không thể ngửi thấy mùi nến trong nhà thờ mà không bị đưa về quá khứ. Chính bài hát này, hơn bất cứ thứ gì khác, đã khiến ông muốn mang theo cây đàn luýt trên mọi nẻo đường; chính khúc ca này ông đã chơi để quyến rũ cô gái tóc nâu hạt dẻ, người mà cái thai đã neo giữ ông lại trên mảnh đất nhỏ bé này mãi mãi.
+Người đàn ông cũng biết bài hát này; đó là giai điệu ông đã học được ở Valence vào năm mười bảy tuổi, trong phòng dạy nhạc của thầy nằm phía trên một tiệm bán nến, nơi những âm thanh tuyệt mỹ ấy quyện hòa vào mùi mỡ nến đến mức dẫu năm mươi năm sau, ông vẫn không thể ngửi thấy mùi nến trong nhà thờ mà không bị đưa về quá khứ. Chính bài hát này, hơn bất cứ thứ gì khác, đã khiến ông muốn mang theo cây đàn luýt trên mọi nẻo đường; chính khúc ca này ông đã chơi để quyến rũ cô gái tóc nâu hạt dẻ, người mà cái thai đã neo giữ ông lại trên mảnh đất nhỏ bé này mãi mãi.
 
 Vị linh mục cũng nhớ bài hát ấy. Ông đã nghe nó ngay trước khi chịu chức thánh, khi nhạc sĩ riêng của giám mục đến lâu đài của lãnh chúa và làm cả căn phòng chìm trong tĩnh lặng với khúc ca đó, khiến Matthieu cảm thấy có một thế giới rộng lớn hơn đang tồn tại ngoài nỗi thất vọng từ người cha và sự phù phiếm của người anh trai; một thế giới nơi tình yêu của Thiên Chúa không bị lọc qua các linh mục hay sách vở mà có thể được đón nhận trọn vẹn chỉ bằng cách ngước nhìn bầu trời. Hoặc lắng nghe một người hát. Đó là lời hứa về niềm vui mà ông sẽ không bao giờ cảm nhận lại được cho đến tháng Năm trước khi Đại Diệt Vong ập đến, một niềm vui càng rực rỡ hơn bởi nó bị tước đoạt đi quá đỗi nhanh chóng, và ông đã phải trả giá đắt nhường nào.
 
@@ -144,7 +146,7 @@ Gã hy vọng trên Thiên Đàng của ông có rượu.
 
 Liệu một kẻ đoạn tụ có thể lên Thiên Đàng không? Gã nhớ lại cảnh vị linh mục nâng cô bé lên khỏi mặt nước khi những sinh vật gớm ghiếc kia rút cạn sự sống của ông.
 
-Hoc est corpus meum.
+*Hoc est corpus meum.*
 
 Nếu điều đó vẫn chưa đủ, thì chẳng có gì là đủ cả.
 
@@ -156,7 +158,7 @@ Thomas cất giọng khàn đặc của người đang kìm nén nước mắt: 
 
 “Robert là ai?”
 
-“Anh trai tôi… bảo anh ấy…”
+“Em trai tôi… bảo chú ấy…”
 
 “Bảo anh ấy điều gì?”
 
@@ -184,15 +186,15 @@ Delphine ngước nhìn ông, ngạc nhiên vì ông đang hướng ánh mắt v
 
 Cô bé nhìn họ với ánh mắt cùng nụ cười buồn khiến cụ già bối rối, nhưng Thomas đã chứng kiến đủ nhiều từ em để có thể thấu hiểu.
 
-Con bé không biết chơi.
+*Con bé không biết chơi.*
 
-Không phải con bé là người đã chơi đàn.
+*Không phải con bé là người đã chơi đàn.*
 
-Đêm hôm sau, trong lúc cụ già và Thomas tranh thủ chợp mắt vài tiếng, Delphine tiến lại gần thi thể lạnh ngắt của cha Matthieu. Em đưa ngón tay đặt dưới mũi ông và chẳng cảm nhận được gì. Cô bé cảm thấy bản thân đang đứng bên bờ vực của một tội ác báng bổ tột cùng, nhưng nỗi phẫn nộ trước cái chết của vị linh mục nhân hậu lớn đến mức em chẳng màng việc làm Chúa nổi giận ngay lúc này nữa.
+Khuya đêm hôm đó, trong lúc cụ già và Thomas tranh thủ chợp mắt vài tiếng, Delphine tiến lại gần thi thể lạnh ngắt của cha Matthieu. Em đưa ngón tay đặt dưới mũi ông và chẳng cảm nhận được gì. Cô bé cảm thấy bản thân đang đứng bên bờ vực của một tội ác báng bổ tột cùng, nhưng nỗi phẫn nộ trước cái chết của vị linh mục nhân hậu lớn đến mức em chẳng màng việc làm Chúa nổi giận ngay lúc này nữa.
 
 Ngài đáng bị như vậy lắm.
 
-Mình không thể suy nghĩ như thế được.
+*Mình không thể suy nghĩ như thế được.*
 
 Em cầu nguyện.
 
@@ -204,7 +206,7 @@ Chẳng có gì xảy ra cả.
 
 Em cố gắng gợi lại cảm giác con chim sẻ đang đập cánh trong lồng ngực mình; em tưởng rằng mình đã làm được, nhưng lại chẳng chắc chắn. Cô bé cảm thấy bản thân suýt thì làm được việc này, rằng chỉ cần thêm một chút trợ giúp nữa thôi…
 
-Đây có phải là tội lỗi không?
+*Đây có phải là tội lỗi không?*
 
 Delphine lại thổi hơi vào miệng ông một lần nữa.
 
@@ -216,23 +218,23 @@ Cô bé suýt bật cười vì sung sướng.
 
 Và rồi bàn tay ấy buông thõng.
 
-Không!
+*Không!*
 
 Cô bé lại thổi hơi vào miệng ông lần nữa.
 
 Vẫn không có gì.
 
-LÀM ƠN, em thầm nghĩ, cha tốt như vậy con cần cha xin hãy làm ơn con yêu cha!
+*LÀM ƠN,* em thầm nghĩ, *cha tốt như vậy con cần cha xin hãy làm ơn con yêu cha!*
 
 Lúc này cánh chim đập loạn nhịp lại xuất hiện, khác hẳn với nhịp tim đang dồn dập của cô bé.
 
 Và câu trả lời vang lên.
 
-Hãy để ông ấy ở lại với chúng ta đi, Vầng trăng nhỏ bé ạ.
+*Hãy để ông ấy ở lại với chúng ta đi, Vầng trăng nhỏ bé ạ.*
 
-Em chưa đủ mạnh mẽ để làm việc đó đâu.
+*Em chưa đủ mạnh mẽ để làm việc đó đâu.*
 
-Vẫn chưa đến lúc.
+*Vẫn chưa đến lúc.*
 
 Cô bé nguầy nguậy lắc đầu từ chối sự thật ấy.
 

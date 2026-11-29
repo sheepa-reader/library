@@ -1,32 +1,34 @@
 *Phần V*
 
+
+
 # CHƯƠNG BA MƯƠI CHÍN
 
-Jacquot nheo mắt chờ làn khói từ hai chậu đồng đôi của Đức Giáo Hoàng trôi dạt sang hướng khác. Vị trí cận vệ giáo hoàng không cho phép gã hạ chiếc nỏ đang lên dây, cũng chẳng thể đưa tay dụi đôi mắt đang rớm lệ. Gã cũng không với tới được đĩa chim cút bốc khói hấp dẫn ngay trước mặt vị hồng y ái nam ái nữ vừa nhậm chức, dẫu lớp vỏ thảo mộc thơm phức trên mình con chim đang trêu ngươi chiếc bụng đói cồn cào của gã.
+Jacquot nheo mắt chờ làn khói từ hai chậu đồng đôi của Đức Giáo Hoàng trôi dạt sang hướng khác. Vị trí cận vệ giáo hoàng không cho phép gã hạ chiếc nỏ đang lên dây, cũng chẳng thể đưa tay dụi đôi mắt đang rớm lệ. Gã cũng không với tới được đĩa chim cút bốc khói hấp dẫn ngay trước mặt vị hồng y kê gian vừa nhậm chức, dẫu lớp vỏ thảo mộc thơm phức trên mình con chim đang trêu ngươi chiếc bụng đói cồn cào của gã.
 
-Cút đi, đồ khói quỷ quái.
+*Cút đi, đồ khói quỷ quái.*
 
 Làn khói vẫn ì ra ở đó.
 
 Gã gồng mình nén cơn thèm quay phắt đi, sợ rằng sẽ rước lấy sự chú ý không đáng có. Nhiệm vụ của gã là phải đứng im như tượng. Cho đến lúc này, nhiệm vụ đó chẳng khác mẹ gì một cái cột nhà.
 
-Gã gia nhập hàng ngũ cận vệ mang huy hiệu chìa khóa chéo chưa được bao lâu; mới chỉ chưa đầy hai tuần kể từ khi gã cưỡi ngựa tiến vào Avignon cùng đoàn cung thủ xứ Breton, những kẻ đã lôi gã ra khỏi cái xó xỉnh ở Normandy với đôi mắt thèm thuồng vàng ròng Jerusalem và ơn xá tội mà cuộc thập tự chinh mang lại. Thế nhưng, tài nã bay quả táo gai trên gốc cây từ khoảng cách ba mươi thước của gã đã làm vị quản kho ấn tượng đến mức đội trưởng cận vệ phải cho người gọi gã tới.
+Gã gia nhập hàng ngũ cận vệ mang huy hiệu chìa khóa chéo chưa được bao lâu; mới chỉ chưa đầy hai tuần kể từ khi gã cưỡi ngựa tiến vào Avignon cùng đoàn cung thủ xứ Breton, những kẻ đã lôi gã xuống khỏi cái cây ở Normandy với đôi mắt thèm thuồng vàng ròng Jerusalem và ơn xá tội mà cuộc thập tự chinh mang lại. Thế nhưng, tài nã bay quả táo gai trên gốc cây từ khoảng cách ba mươi thước của gã đã làm vị quản kho ấn tượng đến mức đội trưởng cận vệ phải cho người gọi gã tới.
 
 Và giờ thì thành thế này đây.
 
-Khói với chả mây, khốn khiếp thật.
+*Khói với chả mây, khốn khiếp thật.*
 
 Đây đã là lần thứ bốn mươi gã tự hỏi bữa tiệc khốn kiếp này bao giờ mới kết thúc, thì bỗng nghe tiếng thở dốc vang lên từ đám đông. Mấy ngón tay chĩa thẳng về phía cuối sân, và các hồng y cũng quay đầu nhìn ra hướng đó. Thấy vậy, đám cận vệ khác liền ngoái nhìn, thế là Jacquot cũng đành làm theo.
 
 Cảnh tượng đập vào mắt khiến gã ngẩn ngơ.
 
-Một vị giáo hoàng thứ hai vừa bước vào sân; đôi mắt nhòe lệ của Jacquot không dám chắc, nhưng vị giáo hoàng này trông giống hệt như đúc vị đang ngồi trên ngai phía trước, ngoại trừ bộ chiến bào và mũ tế đều thuần một màu trắng muốt. Một đội binh lính mang áo giáp thêu huy hiệu chìa khóa chéo, đi đầu là đội trưởng cận vệ, đang bước đều bên cạnh vị giáo hoàng áo trắng. Tay phải ngài chống gậy mục tử, và Delphine đang nắm lấy tay trái ngài.
+Một vị giáo hoàng thứ hai vừa bước vào sân; đôi mắt nhòe lệ của Jacquot không dám chắc, nhưng vị giáo hoàng này trông giống hệt như đúc vị đang ngồi trên ngai phía trước, ngoại trừ bộ trường bào và mũ tế đều thuần một màu trắng muốt. Một đội binh lính mang áo giáp thêu huy hiệu chìa khóa chéo, đi đầu là đội trưởng cận vệ, đang bước đều bên cạnh vị giáo hoàng áo trắng. Tay phải ngài chống gậy mục tử, và Delphine đang nắm lấy tay trái ngài.
 
 Vị giáo hoàng đang ngồi, khoác chiếc áo choàng màu cam sẫm điểm những hạt hồng ngọc lấp lánh cùng chiếc mũ tế ba tầng vương miện bằng vàng, ngước nhìn thẳng vào kẻ song sinh với mình nhưng vẫn điềm nhiên ngồi yên. Đám cận vệ đứng gần vị giáo hoàng ở ngai thấp, cũng giống như gã, toàn là những tân binh được tuyển mộ từ đám người trôi dạt về phương nam, và chẳng một ai hiểu quái gì đang xảy ra.
 
 Những tên lính đứng gần vị giáo hoàng áo trắng đều dán chặt mắt về phía trước. Bọn chúng đã được chuẩn bị sẵn tinh thần cho những gì sắp mục sở thị. Hầu hết bọn chúng là cựu binh trong cung điện, những kẻ đã bị cách ly khỏi Đức Thánh Cha trong suốt mấy tháng qua, nhưng giờ lại đang tề tựu bên cạnh kẻ mạo danh.
 
-Chúa Trời ơi, sắp có một trận can qua đến nơi rồi và mặc kệ cái làn khói chết tiệt này đi.
+*Chúa Trời ơi, sắp có một trận can qua đến nơi rồi và mặc kệ cái làn khói chết tiệt này đi.*
 
 Gã lùi lại một bước chân để tránh làn khói và dụi vội mắt, đề phòng có lúc phải bóp lẫy.
 
@@ -36,7 +38,7 @@ Ngay lập tức, vị giáo hoàng ở ngai gần đứng phắt dậy, đôi m
 
 “Một con quỷ mặc áo trắng dám lớn tiếng gọi Đức Thánh Cha của các ngươi là quỷ! Xin Chúa phù hộ chúng ta!” hắn gào lên, nhưng vẻ hoảng sợ ấy trông giả tạo làm sao.
 
-“Hỏi xem ý hắn nhắc đến vị chúa nào đi,” Delphine cất lời. Giọng nói ấy nghe quen quen với Jacquot. Gã lại muốn dụi mắt lần nữa để nhìn cho rõ mặt cô bé, nhưng lúc này, Thomas, viên hiệp sĩ vừa mới tháp tùng Đức Giáo Hoàng và thâu tóm toàn bộ quyền lực của đội trưởng cận vệ, một gã lãnh chúa dữ tợn với khuôn mặt trông như sư tử và hàm răng đen sì, đang gầm lên: “Lên nỏ!”
+“Hãy nói cho họ biết ngươi đang nhắc đến vị chúa nào đi,” cô bé cất lời. Giọng nói ấy nghe quen quen với Jacquot. Gã lại muốn dụi mắt lần nữa để nhìn cho rõ mặt cô bé, nhưng lúc này, viên hiệp sĩ dạo gần đây hay tháp tùng Đức Giáo Hoàng và gần như thâu tóm toàn bộ quyền lực của đội trưởng cận vệ, một gã lãnh chúa dữ tợn với khuôn mặt trông như sư tử và hàm răng đen sì, đang gầm lên: “Lên nỏ!”
 
 Jacquot liền nâng vũ khí lên.
 
@@ -46,25 +48,25 @@ Vị hồng y ái nam ái nữ, với những giọt mồ hôi lấm tấm trên
 
 Ẩn mình dưới lớp áo choàng trùm đầu hạ thấp, Thomas nhìn thấy vị giáo hoàng chân thật đã bước vào Sân Danh Dự. Mọi ánh mắt đều đổ dồn về hướng đó. Viên hiệp sĩ trong lốt tu sĩ không hề thở phì phò như con bò mộng trước giờ xung trận, mà lặng lẽ thủ thế thanh gươm, khom người che chắn để giấu nó khỏi đám dân nghèo Avignon đang chen chúc xung quanh.
 
-Anh phải rút phăng nó khỏi vỏ và phóng qua chiếc bàn đầu tiên chỉ trong một nhịp.
+Gã phải rút phăng nó khỏi vỏ và phóng qua chiếc bàn đầu tiên chỉ trong một nhịp.
 
-Anh phải áp sát chiếc bàn cao hơn trước khi chúng kịp nhận ra.
+Gã phải áp sát chiếc bàn cao hơn trước khi chúng kịp nhận ra.
 
-Anh phải thủ tiêu tên giáo hoàng giả mạo trước khi chúng kịp phản ứng.
+Gã phải thủ tiêu tên giáo hoàng giả mạo trước khi chúng kịp phản ứng.
 
-Anh phải đánh cho chúng bất ngờ.
+Gã phải đánh cho chúng bất ngờ.
 
 Ít nhất có hai tên ở chiếc bàn phía trên là ác quỷ.
 
-Ngay lúc này, anh thầm nghĩ.
+*Ngay lúc này,* gã thầm nghĩ.
 
-Lưỡi kiếm văng ra khỏi vỏ và anh lao phắt lên chiếc bàn đầu tiên, đá văng đĩa bánh mì đen sang một bên.
+Lưỡi kiếm văng ra khỏi vỏ và gã lao phắt lên chiếc bàn đầu tiên, đá văng đĩa bánh mì đen sang một bên.
 
 Viên hiệp sĩ mặt sư tử quay phắt lại, nhanh hơn những gì Thomas hằng mong đợi, chiếc rìu chiến đã nằm gọn trong tay. Sự nhận diện lóe lên trong đôi mắt đen láy ti hí của hắn; hắn không thèm hô hào cảnh báo kẻ khác, hắn muốn tự mình giải quyết chuyện này.
 
-ĐỒ KẺ CẮP KHỐN KIẾP MÀY THÈM CHẾT VÀ CÁI CHẾT ĐÂY RỒI
+*ĐỒ KẺ CẮP KHỐN KIẾP MÀY THÈM CHẾT VÀ CÁI CHẾT ĐÂY RỒI*
 
-Gã hiệp sĩ quỷ lao thẳng lên chiếc bàn của vị hồng y, đúng ngay vị trí mà Thomas đã tính toán để nhảy lên. Nó chồm hổm vung rìu chém tới, nhưng Thomas cúi rạp người rồi xoay mình né trọn đòn tấn công khiến lưỡi rìu chỉ kịp xé rách lớp áo tu sĩ rồi sượt qua tấm giáp lưng của anh. Anh tiếp tục đà xoay người, bẻ quặt mũi kiếm đâm thẳng vào mặt gã hiệp sĩ sư tử. Lưỡi kiếm ngập sâu xuyên qua tận gáy. Viên hiệp sĩ bị đâm thủng họng thét lên, nhưng âm thanh ấy nghe chẳng khác nào tiếng gầm thét của thú dữ.
+Gã hiệp sĩ quỷ lao thẳng lên chiếc bàn của vị hồng y, đúng ngay vị trí mà Thomas đã tính toán để nhảy lên. Nó chồm hổm vung rìu chém tới, nhưng Thomas cúi rạp người rồi xoay mình né trọn đòn tấn công khiến lưỡi rìu chỉ kịp xé rách lớp áo tu sĩ rồi sượt qua tấm giáp lưng của gã. Gã tiếp tục đà xoay người, bẻ quặt mũi kiếm đâm thẳng vào mặt gã hiệp sĩ sư tử. Lưỡi kiếm ngập sâu xuyên qua tận gáy. Viên hiệp sĩ bị đâm thủng họng thét lên, nhưng âm thanh ấy nghe chẳng khác nào tiếng gầm thét của thú dữ.
 
 Thomas giật phăng thanh kiếm ra.
 
@@ -74,7 +76,7 @@ Nó lảo đảo lùi lại khỏi chiếc bàn, run rẩy dữ dội giống nh
 
 Nó đang lớn dần lên, làm rách toạc cả áo giáp.
 
-Những tiếng thét vang lên từ khoảng sân phía sau anh.
+Những tiếng thét vang lên từ khoảng sân phía sau gã.
 
 Các hồng y cố gắng đứng dậy, nhưng một số quá khiếp sợ đến mức chẳng thể nhúc nhích, đè nặng lên những chiếc băng ghế chung.
 
@@ -82,21 +84,21 @@ Các hồng y cố gắng đứng dậy, nhưng một số quá khiếp sợ đ�
 
 Lúc này một tên lính nỏ bước lên trước.
 
-Hắn áp má vào vũ khí và bóp cò với một tiếng cộp đanh gọn nhưng uy lực, có thể nghe thấy rõ ngay giữa khung cảnh hỗn loạn của đám đông và bọn quỷ sứ.
+Hắn áp má vào vũ khí và bóp cò với một tiếng *cộp* đanh gọn nhưng uy lực, có thể nghe thấy rõ ngay giữa khung cảnh hỗn loạn của đám đông và bọn quỷ sứ.
 
 Mũi tên bay đi chuẩn xác.
 
-Nó găm thẳng vào ngực Thomas, khiến anh lảo đảo lùi lại, choáng váng.
+Nó găm thẳng vào ngực Thomas, khiến gã lảo đảo lùi lại, choáng váng.
 
-Tấm áo trùm đầu của anh tuột ra.
+Tấm áo trùm đầu của gã tuột ra.
 
-Một mũi tên khác bay từ phía cuối bàn tới; mũi này sượt qua cổ anh nhưng không trúng động mạch.
+Một mũi tên khác bay từ phía cuối bàn tới; mũi này sượt qua cổ gã nhưng không trúng động mạch.
 
 Nhưng mũi tên đầu tiên thì khác.
 
-Anh cúi xuống nhìn phần lông ngỗng làm đuôi tên đang cắm phập vào vết lõm trên bộ giáp của vị bá tước, chính là vết lõm mà cú vung rìu cuối cùng của Thomas đã tạo ra trong trận chiến bên bờ suối. Nếu không có nó, mũi tên đã văng ra ngoài, bởi đó là sự tinh xảo của những thợ rèn Milan trong việc gò và uốn cong áo giáp.
+Gã cúi xuống nhìn phần lông ngỗng làm đuôi tên đang cắm phập vào vết lõm trên bộ giáp của vị bá tước, chính là vết lõm mà cú vung rìu cuối cùng của Thomas đã tạo ra trong trận chiến bên bờ suối. Nếu không có nó, mũi tên đã văng ra ngoài, bởi đó là sự tinh xảo của những thợ rèn Milan trong việc gò và uốn cong áo giáp.
 
-Chết chết mình chết rồi
+*Chết chết mình chết rồi*
 
 “Thomas!” lính nỏ Jacquot cất giọng tuyệt vọng. “Tôi đã giết anh mất rồi!”
 
@@ -112,9 +114,9 @@ Máu dính đầy người vị hồng y trẻ tuổi và cả đôi găng tay l
 
 Jacquot ngã xuống.
 
-Thomas không ngã, dù anh ngỡ rằng mình sẽ gục.
+Thomas không ngã, dù gã ngỡ rằng mình sẽ gục.
 
-Xuyên qua xương mũi nhọn đang mơn trớn trái tim cô cảm nhận được nó
+*Xuyên qua xương mũi nhọn đang mơn trớn trái tim ta cảm nhận được nó*
 
 Sự hoảng loạn bao trùm cả khoảng sân.
 
@@ -122,15 +124,15 @@ Dường như tất cả mọi người đều đồng loạt gào thét.
 
 Con người tháo chạy, lao về phía các cánh cổng.
 
-Cô không thể cô không thể cô không thể
+*Ta không thể ta không thể ta không thể*
 
 Thomas dồn lực vào đôi bắp đùi vạm vỡ rồi nhảy phắt lên bàn của các hồng y. Hồng y Cyriac càng lúc càng phình to. Máu trên mặt ông ta trông như của loài chó hoang rỉa xác hươu. Mọc thêm những con mắt mới. Mọc thêm đôi chân chim bên dưới lớp lễ phục.
 
 Thomas lao qua sinh vật quái dị này để tiến thẳng về phía Đức Giáo Hoàng.
 
-Thứ từng là Hồng y Cyriac vươn một trong những bàn tay ra tóm lấy tay áo bên trái của anh.
+Thứ từng là Hồng y Cyriac vươn một trong những bàn tay ra tóm lấy tay áo bên trái của gã.
 
-Anh quay người, chém đứt phăng bàn tay đó.
+Gã quay người, chém đứt phăng bàn tay đó.
 
 Nó thét lên đầy phẫn nộ.
 
@@ -144,45 +146,45 @@ Vị giáo hoàng mặc áo cam đứng dang rộng hai tay, đầy uy quyền v
 
 Đôi chân Thomas dồn sức guồng chạy.
 
-Một thứ kinh hoàng phía sau anh, mùi sữa chua và khói cháy.
+Một thứ kinh hoàng phía sau gã, mùi sữa chua và khói cháy.
 
-Nếu anh dừng lại, nếu anh chậm lại, nó sẽ vặn gãy cổ anh từ phía sau.
+Nếu gã dừng lại, nếu gã chậm lại, nó sẽ vặn gãy cổ gã từ phía sau.
 
-Khói từ các chậu than xộc thẳng vào mắt anh.
+Khói từ các chậu than xộc thẳng vào mắt gã.
 
-NGƯƠI CÓ CHẮC CHỨ?
+*NGƯƠI CÓ CHẮC CHỨ?*
 
-Có.
+*Có.*
 
-Thật chứ?
+*Thật chứ?*
 
-Thanh kiếm của anh vung xuống, giáng thẳng vào chiếc mũ tế của giáo hoàng, chẻ đôi ba lớp vương miện và chẻ đôi cả cái đầu.
+Thanh kiếm của gã vung xuống, giáng thẳng vào chiếc mũ tế của giáo hoàng, chẻ đôi ba lớp vương miện và chẻ đôi cả cái đầu.
 
 Đám đông thét lên phẫn nộ.
 
 Thanh kiếm ngập sâu tới tận cằm và đôi mắt gã đàn ông lật ngược trắng dã, chết ngắt, vết thương bốc khói. Nhưng đôi tay thì khác. Một trong hai tay (không hẳn là tay mà giống chi của loài ruồi hơn) đã chộp lấy lưỡi kiếm và giật phăng đi. Nó xoay tít trên không trung rồi bay vụt qua những bức tường của khoảng sân. Thomas thoáng thấy nó lóe lên dưới ánh trăng.
 
-Ngươi sẽ không bao giờ cầm kiếm được nữa đâu.
+*Ngươi sẽ không bao giờ cầm kiếm được nữa đâu.*
 
 Một chiếc đầu thứ hai đang mọc ra từ chỗ vết chẻ đầu tiên.
 
-Một tên thiên thần sa ngã độc ác.
+*Một tên thiên thần sa ngã độc ác.*
 
 Đầu của một con ruồi, nhưng mang sắc vàng rực.
 
-Baal-Zebuth.
+*Baal-Zebuth.*
 
-Một kẻ phản nghịch.
+*Một kẻ phản nghịch.*
 
 Một con ruồi hút máu.
 
 Những tiếng thét của sự sợ hãi và kinh hoàng.
 
-Ngọn giáo!
+*Ngọn giáo!*
 
-Anh rút Mũi giáo Thánh ra khỏi vỏ.
+Gã rút Mũi giáo Thánh ra khỏi vỏ.
 
-Thứ từng là giáo hoàng giờ đây vung cánh tay vẫn còn giữ hình dáng con người để tát anh.
+Thứ từng là giáo hoàng giờ đây vung cánh tay vẫn còn giữ hình dáng con người để tát gã.
 
 Không phải vào mặt.
 
@@ -194,65 +196,65 @@ Chiếc đầu bị lột da mỉm cười bằng hai nửa miệng.
 
 Choáng váng.
 
-Xuyên vào tim cô! nhưng cô vẫn làm được cô vẫn có thể
+*Xuyên vào tim ta! nhưng ta vẫn làm được ta vẫn có thể*
 
-Anh phì ra một búng máu đọng từ mũi.
+Gã phì ra một búng máu đọng từ mũi.
 
-Đây là sứ mệnh của cô cô làm việc này cô đâm thấu đích cô rất khỏe
+*Đây là sứ mệnh của ta ta làm việc này ta đâm thấu đích ta rất khỏe*
 
-khỏe xin hãy
+*khỏe xin hãy*
 
-Anh dồn hết sức lực từ hông, nện Mũi giáo Thánh trong tay xuống với toàn bộ uy lực.
+Gã dồn hết sức lực từ hông, nện Mũi giáo Thánh trong tay xuống với toàn bộ uy lực.
 
 Nó di chuyển quá nhanh.
 
 Tựa như nó đang nhòe đi trong không khí.
 
-Anh đã đâm trượt.
+Gã đã đâm trượt.
 
-Rồi một sức mạnh không thể cản phá chộp lấy cánh tay anh.
+Rồi một sức mạnh không thể cản phá chộp lấy cánh tay gã.
 
 Giật quặt nó ra sau, cơn đau chói lóa.
 
 Bứt đứt lìa.
 
-Cánh tay anh lìa khỏi thân mình vẫn đang nắm chặt lấy Mũi giáo Thánh.
+Cánh tay gã lìa khỏi thân mình vẫn đang nắm chặt lấy Mũi giáo Thánh.
 
-Anh đảo mắt nhìn xung quanh và thấy nó.
+Gã đảo mắt nhìn xung quanh và thấy nó.
 
 Con quỷ thứ kia đã đoạt lấy nó.
 
 Con quỷ hình sư tử, vết thương trên người nó hầu như đã lành hẳn.
 
-mình chưa từng có cơ hội nào phải không
+*mình chưa từng có cơ hội nào phải không*
 
-NGƯƠI CÓ BIẾT CHÚNG TA LÀ AI KHÔNG
+*NGƯƠI CÓ BIẾT CHÚNG TA LÀ AI KHÔNG*
 
-CHỈ CÓ MỘT KẺ LÀ CỔ XƯA HƠN
+*CHỈ CÓ MỘT KẺ LÀ CỔ XƯA HƠN*
 
-CHỈ CÓ MỘT KẺ LÀ MẠNH MẼ HƠN
+*CHỈ CÓ MỘT KẺ LÀ MẠNH MẼ HƠN*
 
-VÀ HẮN ĐÃ GIAO NGƯƠI CHO CHÚNG TA
+*VÀ HẮN ĐÃ GIAO NGƯƠI CHO CHÚNG TA*
 
-TA SẼ CHO NGƯƠI THẤY
+*TA SẼ CHO NGƯƠI THẤY*
 
-TIM NGƯƠI CHỈ CÒN MƯỜI HAI NHỊP ĐẬP
+*TIM NGƯƠI CHỈ CÒN MƯỜI HAI NHỊP ĐẬP*
 
-HÃY CỐ SỐNG ĐỦ LÂU ĐỂ CHỨNG KIẾN ĐIỀU NÀY
+*HÃY CỐ SỐNG ĐỦ LÂU ĐỂ CHỨNG KIẾN ĐIỀU NÀY*
 
-Delphine chứng kiến Thomas lao về phía kẻ mạo danh giáo hoàng và đưa tay che miệng. Cô bé muốn chạy đến bên anh, giúp đỡ anh, cứu lấy anh, nhưng cô bé thừa biết mình sẽ chẳng bao giờ đến kịp. Cô bé không thể chống lại chúng. Cô bé vẫn đứng yên gần Giáo hoàng Clement, nắm chặt tay ngài để truyền cho ngài thêm sức mạnh. Ngài đang run rẩy, nhưng ngài không bỏ chạy.
+Delphine chứng kiến Thomas lao về phía kẻ mạo danh giáo hoàng và đưa tay che miệng. Cô bé muốn chạy đến bên gã, giúp đỡ gã, cứu lấy gã, nhưng cô bé thừa biết mình sẽ chẳng bao giờ đến kịp. Cô bé không thể chống lại chúng. Cô bé vẫn đứng yên gần Giáo hoàng Clement, nắm chặt tay ngài để truyền cho ngài thêm sức mạnh. Ngài đang run rẩy, nhưng ngài không bỏ chạy.
 
 Delphine thét lên đầy hy vọng và vui sướng khi nhìn thấy Thomas chém đứt đầu tên ác quỷ,
 
-Anh khỏe làm sao, khỏe làm sao
+*Gã khỏe làm sao, khỏe làm sao*
 
-nhưng bản chất tiếng thét của cô bé đã thay đổi khi sinh vật trong bộ áo choàng cam biến đổi. Cô bé thét gọi tên Thomas hết lần này đến lần khác, quỵ sụp xuống đầu gối khi chứng kiến cánh tay anh bị xé đứt phăng, chứng kiến anh ngã nhào xuống bàn như một đống quần áo cũ, rồi lăn lóc xuống nền đá phiến.
+nhưng bản chất tiếng thét của cô bé đã thay đổi khi sinh vật trong bộ áo choàng cam biến đổi. Cô bé thét gọi tên Thomas hết lần này đến lần khác, quỵ sụp xuống đầu gối khi chứng kiến cánh tay gã bị xé đứt phăng, chứng kiến gã ngã nhào xuống bàn như một đống quần áo cũ, rồi lăn lóc xuống nền đá phiến.
 
 Đã chết.
 
-Cô bé thét lên, “KHÔNG!”
+Cô bé thét lên, *“KHÔNG!”*
 
-Cô bé thét lên, “XIN NGÀI!”
+Cô bé thét lên, *“XIN NGÀI!”*
 
 Chúng đã đến.
 
@@ -302,7 +304,7 @@ Mười hai con mắt ấy đang xoáy sâu vào khuôn mặt cô bé.
 
 Cái hố lửa đang thiêu rụi mái tóc, chiếc váy của cô bé, phồng rộp cả khuôn mặt.
 
-MÀY LÀ THỨ GÌ THẾ RỒI TA SẼ BIẾT NGAY THÔI
+*MÀY LÀ THỨ GÌ THẾ RỒI TA SẼ BIẾT NGAY THÔI*
 
 Lần đầu tiên trong đời, cô bé đã thấu tỏ câu trả lời.
 
@@ -310,17 +312,17 @@ Cô bé mỉm cười.
 
 Cô bé lờ đờ nhìn nó với đôi mắt lim dim, ý thức đã lịm dần.
 
-Ngươi biết tao là gì mà.
+*Ngươi biết Ta là ai mà.*
 
-Ồ.
+*Ồ.*
 
-LÀ THỨ ĐÓ HẢ.
+*LÀ THỨ ĐÓ HẢ.*
 
 Con quỷ mặt sư tử dùng cánh tay của vị hiệp sĩ làm cây xà beng.
 
 Bàn tay ấy vẫn đang nắm chặt Mũi giáo Thánh.
 
-VẬY THÌ NGƯƠI NÊN NHỚ CHO KỸ ĐIỀU NÀY.
+*VẬY THÌ NGƯƠI NÊN NHỚ CHO KỸ ĐIỀU NÀY.*
 
 Nó vung vẩy cánh tay của vị hiệp sĩ, cắm phập Mũi giáo Thánh vào mạn sườn cô bé.
 

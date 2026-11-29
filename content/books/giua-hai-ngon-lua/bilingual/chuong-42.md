@@ -1,5 +1,7 @@
 *Phần IV*
 
+
+
 # CHƯƠNG BA MƯƠI TÁM
 
 <p class="para-en">The large, hooded friar and the short-haired girl packed in with the poor of Avignon, who flowed toward the palace like a second Rhône of cowls and mantles and hats of many colors. If many wore the clothes of the wealthy dead, all of them bore their own hunger; it made them forget their fear of the Great Death, or, at least, to concede no more to it than rags held over faces while they pressed in together toward the pope’s table. They had already tasted the pope’s generosity at the pignotte, but there they got vegetables and bread, and not enough for all; here, in the square outside the hulking palace, beneath the little pointed towers that jabbed up like goats’ horns, the smell of roasted meat maddened them and brought water to their mouths.</p>
@@ -60,7 +62,7 @@
 
 <p class="para-en">“Those are not enough!” the man with the bloodied crown despaired. “You have not seen it!”</p>
 
-<p class="para-vi-sub">“Chừng đó là chưa đủ!” người đàn ông mang vương miện máu tuyệt vọng kêu lên. “Các ngài chưa từng nhìn thấy nó!”</p>
+<p class="para-vi-sub">“Chừng đó là chưa đủ!” người đàn ông với đỉnh đầu bê bết máu tuyệt vọng kêu lên. “Các ngài chưa từng nhìn thấy nó!”</p>
 
 <p class="para-en">Cardinal Cyriac stood and said, “If the Devil is here, soldiers of the church will give chase to him. If these were the hysterics of a deceived people, they will wish for the Devil.”</p>
 
@@ -88,7 +90,7 @@
 
 <p class="para-en">And now, at a nod from the pope’s steward, soldiers near the front uncrossed their pole-arms and let the crowd flow past them at something more than a walk but less than a run. The large friar waited patiently, letting others go before him. He favored his right side, curling around what might have been some stiffness, or some painfully withered limb, which he kept beneath his large habit. The girl he had entered with had slipped away some time ago, and no eye had followed her where she went.</p>
 
-<p class="para-vi-sub">Và bây giờ, theo cái gật đầu từ quản gia của Đức Giáo Hoàng, những người lính ở phía trước đã hạ vũ khí dài xuống để đám đông lướt qua họ với tốc độ nhanh hơn đi bộ một chút nhưng lại chậm hơn chạy. Vị linh mục lớn tuổi kiên nhẫn chờ đợi, nhường cho những người khác đi trước mình. Ông hơi nghiêng người về bên phải, né tránh thứ có thể là một vùng cơ thể bị cứng đơ hoặc một chi bị teo tóp đau đớn, thứ mà ông vẫn giấu kín bên dưới tấm áo trùm rộng thùng thình của mình. Delphine đi cùng ông vào lúc nãy đã biến mất từ lúc nào, và không một ánh mắt nào dõi theo hướng đi của cô bé.</p>
+<p class="para-vi-sub">Và bây giờ, theo cái gật đầu từ quản gia của Đức Giáo Hoàng, những người lính ở phía trước đã hạ vũ khí dài xuống để đám đông lướt qua họ với tốc độ nhanh hơn đi bộ một chút nhưng lại chậm hơn chạy. Vị tu sĩ to lớn kiên nhẫn chờ đợi, nhường cho những người khác đi trước mình. Gã hơi nghiêng người về bên phải, né tránh thứ có thể là một vùng cơ thể bị cứng đơ hoặc một chi bị teo tóp đau đớn, thứ mà ông vẫn giấu kín bên dưới tấm áo trùm rộng thùng thình của mình. Delphine đi cùng ông vào lúc nãy đã biến mất từ lúc nào, và không một ánh mắt nào dõi theo hướng đi của cô bé.</p>
 
 <p class="para-en">Delphine made her way first into the garden, with its smells of night flowers and the calls of strange birds, and she skimmed the wall until she came to a door at the bottom of a tower.</p>
 
@@ -248,7 +250,7 @@
 
 <p class="para-en">God don’t let it come apart in my hand I can’t take it I can’t</p>
 
-<p class="para-vi-sub">Chúa ơi xin đừng để nó rã rời trong tay con con không chịu nổi đâu con không thể nào.</p>
+<p class="para-vi-sub">Chúa ơi xin đừng để nó rã rời trong tay con, con không chịu nổi đâu con không thể nào.</p>
 
 <p class="para-en">It squeezed.</p>
 
@@ -396,7 +398,7 @@
 
 <p class="para-en">That youth’s endless pleasures must end had not occurred to the bathers, and he felt now that they were right. He saw, in the nave of his mind, one of them look at him with the shared, secret wisdom of immortality. Out of the corner of the eye, as befit the sly nature of the secret. He or she drew his or her feet out of the stream and stood on the bed next to Clement. The weight of the painted child was real somehow, somehow pressed down the bed.</p>
 
-<p class="para-vi-sub">Việc tuổi trẻ với những niềm vui vô tận rồi cũng phải chấm dứt đã không hề hiện lên trong đầu những đứa trẻ đang tắm, và giờ đây ngài cảm thấy chúng đã đúng. Ngài nhìn thấy, trong tâm trí mình, một đứa trong số chúng nhìn ngài bằng sự khôn ngoan thầm kín và chung thủy của sự bất tử. Nhìn bằng khóe mắt, đúng với bản chất lén lút của điều bí mật. Đứa trẻ rút bàn chân ra khỏi dòng suối và đứng lên chiếc giường ngay cạnh Clement. Sức nặng của đứa trẻ trong tranh hóa ra lại có thật, sức nặng ấy đè nặng lên chiếc giường.</p>
+<p class="para-vi-sub">Việc tuổi trẻ với những niềm vui vô tận rồi cũng phải chấm dứt đã không hề hiện lên trong đầu những đứa trẻ đang tắm, và giờ đây ngài cảm thấy chúng đã đúng. Ngài nhìn thấy, trong tâm trí mình, một đứa trong số chúng nhìn ngài bằng sự khôn ngoan thầm kín được sẻ chia của sự bất tử. Nhìn bằng khóe mắt, đúng với bản chất lén lút của điều bí mật. Đứa trẻ rút bàn chân ra khỏi dòng suối và đứng lên chiếc giường ngay cạnh Clement. Sức nặng của đứa trẻ trong tranh hóa ra lại có thật, sức nặng ấy đè nặng lên chiếc giường.</p>
 
 <p class="para-en">More tittering.</p>
 

@@ -1,5 +1,7 @@
 *Phần I*
 
+
+
 # CHƯƠNG BA
 
 <p class="para-en">An old tower stared down at them from a hill with its narrow windows; some minor seigneur’s keep inherited from Norman days, not unlike the one Thomas had left behind in Picardy. In better times a horseman might have ridden out from this one and charged them a toll for use of the road, but horse and horseman were likely in the bellies of the crows that cawed down at them from the battlements. The shadow of the tower crept down the hill of burnished grass toward them, and Thomas thought they might have three hours of light left.</p>
@@ -36,7 +38,7 @@
 
 <p class="para-en">It was a small town, but bigger than the one he had found the girl in. Down the hill from the tower, a stone church dominated a collection of shops and a few score houses. Blue jabs of chicory grew wild in a field lying fallow, while all around it untended barley and spelt waved in the warm breeze. The harvest festival of Lammas had come and gone uncelebrated here.</p>
 
-<p class="para-vi-sub">Đây là một thị trấn nhỏ, nhưng lớn hơn nơi mà gã tìm thấy cô bé. Dưới sườn đồi từ phía ngọn tháp, một nhà thờ bằng đá sừng sững tọa lạc giữa cụm cửa hiệu và vài chục ngôi nhà. Hoa diếp xoăn dại trổ những đốm xanh ngắt trên mảnh đất bỏ hoang, trong khi xung quanh là lúa đại mạch và lúa mì spenta mọc hoang phế đung đưa trong làn gió ấm áp. Lễ hội thu hoạch Lammas đã đến rồi đi mà chẳng có bóng dáng cuộc ăn mừng nào ở chốn này.</p>
+<p class="para-vi-sub">Đây là một thị trấn nhỏ, nhưng lớn hơn nơi mà gã tìm thấy cô bé. Dưới sườn đồi từ phía ngọn tháp, một nhà thờ bằng đá sừng sững tọa lạc giữa cụm cửa hiệu và vài chục ngôi nhà. Hoa diếp xoăn dại trổ những đốm xanh ngắt trên mảnh đất bỏ hoang, trong khi xung quanh là lúa đại mạch và lúa mì spelt mọc hoang phế đung đưa trong làn gió ấm áp. Lễ hội thu hoạch Lammas đã đến rồi đi mà chẳng có bóng dáng cuộc ăn mừng nào ở chốn này.</p>
 
 <p class="para-en">He looked back up at the tower. It would be useful to get up that hill and survey the road and the town. The tower was compelling, but risky. The heavy door seemed to be ajar. An invitation? It would be a delightful ambush spot if anybody had the inclination; nine chances in ten said it was empty—it was that tenth time that caused so much grief.</p>
 
@@ -76,7 +78,7 @@
 
 <p class="para-en">WE THIEVES SHALL DOTHE SAME TO YOUIF WE CATCH YOU</p>
 
-<p class="para-vi-sub">LŨ TRỘM CHÚNG TA SẼ LÀMĐIỀU TƯƠNG TỰ VỚI MÀYNẾU TÚM ĐƯỢC MÀY</p>
+<p class="para-vi-sub">LŨ TRỘM CHÚNG TAO SẼ LÀMĐIỀU TƯƠNG TỰ VỚI MÀYNẾU TÚM ĐƯỢC MÀY</p>
 
 <p class="para-en">Jacquot’s crossbow had been hidden in the tree near him, hanging like evil fruit with the little sack of quarrels. He had bitched at them while Thomas bound his limbs with rope the girl got from the house, crying that it was too tight, that he wouldn’t live the night out, or that wild dogs would come and eat him.</p>
 
@@ -144,7 +146,7 @@
 
 <p class="para-en">“She doesn’t have one anymore.”</p>
 
-<p class="para-vi-sub">“Nó không còn quan trọng nữa rồi.”</p>
+<p class="para-vi-sub">“Bà ta chẳng còn tên nữa đâu.”</p>
 
 <p class="para-en">The girl looked as if she were about to cry, then crossed herself and they moved down toward the church.</p>
 
@@ -156,7 +158,7 @@
 
 <p class="para-en">“The priest is Père Raoul. Papa brought me here to see mystery plays in the spring. It was Adam and Eve, and then Lot’s Wife. The players always invite the village priest to take part; Père Raoul played the serpent, and then the wicked man of Sodom, and then the devil. He had a pair of red horns. I think he liked being bad as long as it was for pretend.”</p>
 
-<p class="para-vi-sub">“Cha xứ là Père Raoul. Cha đã đưa cháu đến đây xem các Kịch tôn giáo dân gian vào mùa xuân. Đó là tích Adam và Eva, rồi đến Vợ ông Lot. Mấy người diễn kịch thường mời cha xứ trong làng tham gia; Père Raoul đóng vai con rắn, rồi đến kẻ đồi bại thành Sodom, và sau đó là ác quỷ. Ngài có một cặp sừng đỏ. Cháu nghĩ ngài thích làm kẻ xấu miễn là chỉ là đóng kịch.”</p>
+<p class="para-vi-sub">“Cha xứ là Cha Raoul. Cha đã đưa cháu đến đây xem các vở kịch tôn giáo dân gian vào mùa xuân. Đó là tích Adam và Eva, rồi đến Vợ ông Lot. Mấy người diễn kịch thường mời cha xứ trong làng tham gia; Cha Raoul đóng vai con rắn, rồi đến kẻ đồi bại thành Sodom, và sau đó là ác quỷ. Ngài có một cặp sừng đỏ. Cháu nghĩ ngài thích làm kẻ xấu miễn là chỉ là đóng kịch.”</p>
 
 <p class="para-en">“Do you know where his house is?”</p>
 
@@ -232,7 +234,7 @@
 
 <p class="para-en">He thought further back, to the days after his injury and betrayal, when he first came to Normandy, meaning to damn himself and grow rich. A whore had warned him not to take the road from Normanville to Évreux that particular spring night because she knew men who lay in ambush there. Thomas paid her to take him on that road, which smelled of all spring’s gaudy notes, but honeysuckle most of all, and to introduce him to those men.</p>
 
-<p class="para-vi-sub">Thomas nhớ xa hơn về quá khứ, về những ngày tháng sau khi gã bị phế truất và phản bội, khi gã lần đầu đặt chân đến xứ Normandy với ý định tự đọa đày bản thân và kiếm thật nhiều tiền. Một ả điếm từng cảnh báo gã đừng có đi con đường từ Normanville đến Évreux vào cái đêm mùa xuân định mệnh ấy bởi ả biết có đám cướp đang phục kích ở đó. Thomas đã trả tiền để ả dẫn gã đi con đường nồng nặc mùi hương mùa xuân sặc sỡ, nhưng đậm đặc nhất vẫn là hương kim ngân hoa, và giới thiệu gã với bọn chúng.</p>
+<p class="para-vi-sub">Thomas nhớ xa hơn về quá khứ, về những ngày tháng sau khi gã bị thương và phản bội, khi gã lần đầu đặt chân đến xứ Normandy với ý định tự đọa đày bản thân và kiếm thật nhiều tiền. Một ả điếm từng cảnh báo gã đừng có đi con đường từ Normanville đến Évreux vào cái đêm mùa xuân định mệnh ấy bởi ả biết có đám cướp đang phục kích ở đó. Thomas đã trả tiền để ả dẫn gã đi con đường nồng nặc mùi hương mùa xuân sặc sỡ, nhưng đậm đặc nhất vẫn là hương kim ngân hoa, và giới thiệu gã với bọn chúng.</p>
 
 <p class="para-en">To Godefroy.</p>
 

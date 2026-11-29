@@ -1,5 +1,7 @@
 *Phần IV*
 
+
+
 # CHƯƠNG BA MƯƠI TƯ
 
 <p class="para-en">The lodgings at which the pope had placed the Comte d’Évreux and his page sat practically in the shadow of the hulking palace, quite near St. Peter’s church. The series of slanting and hunch-shouldered workers’ houses that had occupied the place before had been pulled down four years earlier, the lumber carted to the palace and cheerfully burned in its kitchens and beneath its baths—it was as though the palace had eaten them. Pope Clement had continued his predecessor’s policy of building up a stone Avignon to replace the wooden one, and the Elysium House was a fine example of the new extravagance.</p>
@@ -8,7 +10,7 @@
 
 <p class="para-en">Thomas and Delphine had sequestered themselves in their room, having excused themselves from the midday feast that an English duke was putting on in the courtyard. The sounds of revelry had been floating up to them for nearly an hour, and, as the revelers emptied pitcher after pitcher of the pope’s wine down their gullets, more and more often the Valois and English lords who had once faced each other across battlefields now united in good-natured mockery directed at the window of the man they took for the Comte d’Évreux and his Navarrese page. This was precisely what Thomas had feared—though he bore the face and body of the dead man, he did not share his memories, and the world of high-placed men, though embracing all of Europe, was as small and incestuous as a village.</p>
 
-<p class="para-vi-sub">Thomas và Delphine tự giam mình trong căn phòng, cáo từ bữa tiệc trưa do một vị công tước người Anh khoản đãi dưới khoảng sân trong. Tiếng cười nói hân hoan vẳng lên đến tai họ suốt gần một giờ đồng hồ, và khi những kẻ dự tiệc dốc hết vò rượu này đến vò rượu khác của Đức Giáo Hoàng vào cổ họng, các lãnh chúa nhà Valois cùng người Anh, những kẻ từng chĩa vũ khí vào mặt nhau ở hai chiến tuyến, nay lại càng thêm hùa vào trêu chọc hướng về phía ô cửa sổ của người mà họ đinh ninh là Chrétien, Bá tước d’Évreux cùng tiểu đồng người Navarre. Đây chính xác là điều Thomas vẫn luôn sợ hãi; dù mang khuôn mặt và thể xác của kẻ đã khuất, anh lại chẳng hề có lấy một ký ức nào của hắn, và thế giới của những kẻ đứng ở đỉnh cao quyền lực, dù trải dài khắp châu Âu, vẫn nhỏ bé và hẹp hòi chẳng khác nào một ngôi làng.</p>
+<p class="para-vi-sub">Thomas và Delphine tự giam mình trong căn phòng, cáo từ bữa tiệc trưa do một vị công tước người Gã khoản đãi dưới khoảng sân trong. Tiếng cười nói hân hoan vẳng lên đến tai họ suốt gần một giờ đồng hồ, và khi những kẻ dự tiệc dốc hết vò rượu này đến vò rượu khác của Đức Giáo Hoàng vào cổ họng, các lãnh chúa nhà Valois cùng người Gã, những kẻ từng chĩa vũ khí vào mặt nhau ở hai chiến tuyến, nay lại càng thêm hùa vào trêu chọc hướng về phía ô cửa sổ của người mà họ đinh ninh là Chrétien, Bá tước d’Évreux cùng tiểu đồng người Navarre. Đây chính xác là điều Thomas vẫn luôn sợ hãi; dù mang khuôn mặt và thể xác của kẻ đã khuất, gã lại chẳng hề có lấy một ký ức nào của hắn, và thế giới của những kẻ đứng ở đỉnh cao quyền lực, dù trải dài khắp châu Âu, vẫn nhỏ bé và hẹp hòi chẳng khác nào một ngôi làng.</p>
 
 <p class="para-en">He was dangerously near betraying himself as an impostor.</p>
 
@@ -16,7 +18,7 @@
 
 <p class="para-en">“Is my lord of Navarre taken ill?” shouted the young William Montacute, Earl of Salisbury, in the boxy, snub-nosed French of English nobility. “For I should have liked to have a wrestle with him.”</p>
 
-<p class="para-vi-sub">“Lãnh chúa xứ Navarre của chúng ta ngã bệnh rồi sao?” William Montacute trẻ tuổi, Bá tước xứ Salisbury, lớn tiếng gào lên bằng thứ tiếng Pháp thô kệch, ngắn ngủn của giới quý tộc Anh. “Ta cứ tưởng hắn sẽ muốn vật nhau với ta một trận chứ.”</p>
+<p class="para-vi-sub">“Lãnh chúa xứ Navarre của chúng ta ngã bệnh rồi sao?” William Montacute trẻ tuổi, Bá tước xứ Salisbury, lớn tiếng gào lên bằng thứ tiếng Pháp thô kệch, ngắn ngủn của giới quý tộc Gã. “Ta cứ tưởng hắn sẽ muốn vật nhau với ta một trận chứ.”</p>
 
 <p class="para-en">Delphine used the tip of her comb to trace the hem of a woman’s dress on the wall hanging near the window. It was the simple comb of her mother’s, brought from Normandy—she had flung the ivory comb from the stag orchard into the muddy street the instant Thomas had given it to her.</p>
 
@@ -28,7 +30,7 @@
 
 <p class="para-en">“That is too much, my lord,” laughed another Frenchman, though it was hard to hear him over the horsy guffaws of Sir William, who displayed a foreigner’s overappreciation of French wordplay, as well as an Englishman’s amusement at French adultery.</p>
 
-<p class="para-vi-sub">“Thế thì quá quắt thật đấy, thưa ngài,” một vị quý tộc người Pháp khác cười lớn, dù rất khó để nghe rõ tiếng ông ta giữa những tiếng cười hô hố như ngựa hí của ngài William, một kẻ thể hiện rõ sự thán phục thái quá của người ngoại quốc đối với trò chơi chữ tiếng Pháp, cũng như sự hả hê đậm chất Anh quốc trước thói ngoại tình của người Pháp.</p>
+<p class="para-vi-sub">“Thế thì quá quắt thật đấy, thưa ngài,” một vị quý tộc người Pháp khác cười lớn, dù rất khó để nghe rõ tiếng ông ta giữa những tiếng cười hô hố như ngựa hí của ngài William, một kẻ thể hiện rõ sự thán phục thái quá của người ngoại quốc đối với trò chơi chữ tiếng Pháp, cũng như sự hả hê đậm chất Gã quốc trước thói ngoại tình của người Pháp.</p>
 
 <p class="para-en">“I but jest. If our good Chrétien would poke his head out his window, he would see that I am all smiles.”</p>
 
@@ -68,7 +70,7 @@
 
 <p class="para-en">“Give us at least your head, my lord of Navarre, so we may know you are not dead!” shouted up the English duke.</p>
 
-<p class="para-vi-sub">“Xin ngài dẫu sao cũng ló mặt ra đây một cái, hỡi lãnh chúa xứ Navarre, để chúng tôi biết rằng ngài chưa chết!” vị công tước người Anh gọi với lên.</p>
+<p class="para-vi-sub">“Xin ngài dẫu sao cũng ló mặt ra đây một cái, hỡi lãnh chúa xứ Navarre, để chúng tôi biết rằng ngài chưa chết!” vị công tước người Gã gọi với lên.</p>
 
 <p class="para-en">“You’d better,” said Delphine, now tracing a little dog.</p>
 
@@ -76,7 +78,7 @@
 
 <p class="para-en">Thomas smoothed his unfamiliar, closely shorn hair and wiped at his beardless chin before thrusting his head out the window to general applause. He waved a hand at the celebrants.</p>
 
-<p class="para-vi-sub">Thomas vuốt lại mái tóc được cắt tỉa sát da đầu vốn chẳng lấy gì làm quen thuộc, quẹt tay lên chiếc cằm nhẵn nhụi không râu ria trước khi thò đầu ra cửa sổ trong tiếng vỗ tay rào rào của đám đông bên dưới. Anh giơ tay chào những kẻ đang chè chén.</p>
+<p class="para-vi-sub">Thomas vuốt lại mái tóc được cắt tỉa sát da đầu vốn chẳng lấy gì làm quen thuộc, quẹt tay lên chiếc cằm nhẵn nhụi không râu ria trước khi thò đầu ra cửa sổ trong tiếng vỗ tay rào rào của đám đông bên dưới. Gã giơ tay chào những kẻ đang chè chén.</p>
 
 <p class="para-en">“Come down,” one said.</p>
 
@@ -100,7 +102,7 @@
 
 <p class="para-en">“But,” he continued, waving the last comment away, “with temperance and prayer, I should be whole by this evening. If my lord the earl does not throw me to the ground too roughly.”</p>
 
-<p class="para-vi-sub">“Nhưng,” anh tiếp lời, xua tay gạt đi câu bình luận vừa rồi, “với sự điều độ và những lời cầu nguyện, ta sẽ khỏe lại vào tối nay thôi. Miễn là ngài bá tước đây không ném ta xuống đất quá thô bạo.”</p>
+<p class="para-vi-sub">“Nhưng,” gã tiếp lời, xua tay gạt đi câu bình luận vừa rồi, “với sự điều độ và những lời cầu nguyện, ta sẽ khỏe lại vào tối nay thôi. Miễn là ngài bá tước đây không ném ta xuống đất quá thô bạo.”</p>
 
 <p class="para-en">They laughed again.</p>
 
@@ -112,7 +114,7 @@
 
 <p class="para-en">Thomas made as though to vomit, provoking a cheerful “Hoooo” from the table, then withdrew his head and closed the shutter. It was struck by what sounded like a plum.</p>
 
-<p class="para-vi-sub">Thomas làm bộ như sắp nôn mửa, khiến cả bàn tiệc vang lên một tiếng “Hoooo” đầy phấn khích, rồi anh rụt đầu lại và đóng sập chớp cửa. Một vật gì đó nghe như quả mận vừa nện thẳng vào khung cửa.</p>
+<p class="para-vi-sub">Thomas làm bộ như sắp nôn mửa, khiến cả bàn tiệc vang lên một tiếng “Hoooo” đầy phấn khích, rồi gã rụt đầu lại và đóng sập chớp cửa. Một vật gì đó nghe như quả mận vừa nện thẳng vào khung cửa.</p>
 
 <p class="para-en">Delphine raised an eyebrow, impressed.</p>
 
@@ -120,7 +122,7 @@
 
 <p class="para-en">“Now go get us a bowl of that stew,” he said.</p>
 
-<p class="para-vi-sub">“Giờ thì đi lấy cho ta một bát súp đó đi,” anh bảo.</p>
+<p class="para-vi-sub">“Giờ thì đi lấy cho ta một bát súp đó đi,” gã bảo.</p>
 
 <p class="para-en">The soldiers came an hour later.</p>
 
@@ -184,7 +186,7 @@
 
 <p class="para-en">“I’m sick,” Thomas said. “My neck is swollen and my throat hurts.” He sneezed loudly as punctuation.</p>
 
-<p class="para-vi-sub">“Ta đang bệnh,” Thomas nói. “Cổ ta sưng tấy và đau rát.” Anh hắt hơi một cái thật to để làm bằng chứng.</p>
+<p class="para-vi-sub">“Ta đang bệnh,” Thomas nói. “Cổ ta sưng tấy và đau rát.” Gã hắt hơi một cái thật to để làm bằng chứng.</p>
 
 <p class="para-en">“Amazing how many people we knock for feel the plague coming on. Open the door or I’ll break it down. And you won’t like your trip to the palace if I do.”</p>
 
@@ -192,11 +194,11 @@
 
 <p class="para-en">Thomas took up his sword and Delphine shook her head at him, wide eyed.</p>
 
-<p class="para-vi-sub">Thomas cầm lấy thanh kiếm còn Delphine trừng mắt lắc đầu nhìn anh.</p>
+<p class="para-vi-sub">Thomas cầm lấy thanh kiếm còn Delphine trừng mắt lắc đầu nhìn gã.</p>
 
 <p class="para-en">“What, then?” he whispered.</p>
 
-<p class="para-vi-sub">Vậy phải làm sao? anh thì thầm.</p>
+<p class="para-vi-sub">Vậy phải làm sao? gã thì thầm.</p>
 
 <p class="para-en">“I don’t know, but not that!”</p>
 
@@ -224,7 +226,7 @@
 
 <p class="para-en">The window now gave on the bank of the river, outside the city walls, and it was as if the window had lowered; the drop from the ledge would be easy, not five feet.</p>
 
-<p class="para-vi-sub">Khung cửa sổ giờ đây mở ra hướng bờ sông, nằm ngoài bức tường thành, và có cảm giác như cửa sổ đã được hạ thấp xuống; khoảng cách từ bệ cửa nhảy xuống vô cùng dễ dàng, chưa đầy năm thước.</p>
+<p class="para-vi-sub">Khung cửa sổ giờ đây mở ra hướng bờ sông, nằm ngoài bức tường thành, và có cảm giác như cửa sổ đã được hạ thấp xuống; khoảng cách từ bệ cửa nhảy xuống vô cùng dễ dàng, chưa đầy năm bộ (khoảng mét rưỡi).</p>
 
 <p class="para-en">An axe hit the door.</p>
 
@@ -236,11 +238,11 @@
 
 <p class="para-en">Thomas would fight to defend her, but maybe not if she left.</p>
 
-<p class="para-vi-sub">Thomas sẽ chiến đấu để bảo vệ cô bé, nhưng có lẽ anh sẽ không làm thế nếu cô bé bỏ đi.</p>
+<p class="para-vi-sub">Thomas sẽ chiến đấu để bảo vệ cô bé, nhưng có lẽ gã sẽ không làm thế nếu cô bé bỏ đi.</p>
 
 <p class="para-en">He was to let them take him.</p>
 
-<p class="para-vi-sub">Anh phải để bọn chúng bắt giữ.</p>
+<p class="para-vi-sub">Gã phải để bọn chúng bắt giữ.</p>
 
 <p class="para-en">“Let them take you,” she heard herself say.</p>
 
@@ -248,7 +250,7 @@
 
 <p class="para-en">Let them take me, Peter.</p>
 
-<p class="para-vi-sub">Hãy để bọn chúng bắt con đi, Peter.</p>
+<p class="para-vi-sub">Hãy để bọn chúng bắt Ta đi, Phêrô.</p>
 
 <p class="para-en">Come on, Delphine.</p>
 
@@ -272,15 +274,15 @@
 
 <p class="para-en">Another one.</p>
 
-<p class="para-vi-sub">Lại một mùi hương nữa.</p>
+<p class="para-vi-sub">Lại một vị nữa.</p>
 
 <p class="para-en">Stronger than mine.</p>
 
-<p class="para-vi-sub">Nồng nàn hơn của con bé.</p>
+<p class="para-vi-sub">Mạnh mẽ hơn thiên thần của ta.</p>
 
 <p class="para-en">It would protect her.</p>
 
-<p class="para-vi-sub">Nó sẽ bảo vệ con bé.</p>
+<p class="para-vi-sub">Ngài sẽ bảo vệ cô bé.</p>
 
 <p class="para-en">WHAT ABOUT THOMAS?</p>
 
@@ -304,7 +306,7 @@
 
 <p class="para-en">It had been dark in the room, and the bright daylight dazzled him.</p>
 
-<p class="para-vi-sub">Căn phòng vốn dĩ tối tăm, ánh ban ngày chói lọi khiến anh lóa cả mắt.</p>
+<p class="para-vi-sub">Căn phòng vốn dĩ tối tăm, ánh ban ngày chói lọi khiến gã lóa cả mắt.</p>
 
 <p class="para-en">An axe hit the door.</p>
 
@@ -328,11 +330,11 @@
 
 <p class="para-en">She turned her face from him.</p>
 
-<p class="para-vi-sub">Cô bé quay mặt đi khỏi anh rồi lộn người lao qua cửa sổ, nhưng anh chưa từng nghe thấy tiếng cô bé chạm đất.</p>
+<p class="para-vi-sub">Cô bé quay mặt đi khỏi gã rồi lộn người lao qua cửa sổ, nhưng gã chưa từng nghe thấy tiếng cô bé chạm đất.</p>
 
 <p class="para-en">She rolled out the window then, but he never heard her hit the ground.</p>
 
-<p class="para-vi-sub">Rồi cô lộn người lao qua cửa sổ, nhưng anh chưa từng nghe thấy tiếng cô chạm đất.</p>
+<p class="para-vi-sub">Gã cứ ngỡ mình nghe thấy tiếng vỗ cánh.</p>
 
 <p class="para-en">He thought he heard wings.</p>
 
@@ -340,7 +342,7 @@
 
 <p class="para-en">Thomas launched himself into the man who came through the door, thinking to bowl him down, hoping to find a smaller man behind him. He hit the big soldier, but not hard enough.</p>
 
-<p class="para-vi-sub">Thomas lao thẳng vào gã vừa phá cửa xông vào, định bụng húc ngã hắn, với hy vọng sẽ tóm được một tên nhỏ con hơn ở phía sau. Anh lao vào tên lính to lớn, nhưng lực va chạm vẫn chưa đủ mạnh.</p>
+<p class="para-vi-sub">Thomas lao thẳng vào gã vừa phá cửa xông vào, định bụng húc ngã hắn, với hy vọng sẽ tóm được một tên nhỏ con hơn ở phía sau. Gã lao vào tên lính to lớn, nhưng lực va chạm vẫn chưa đủ mạnh.</p>
 
 <p class="para-en">I thought I had him</p>
 
@@ -364,7 +366,7 @@
 
 <p class="para-en">He looked for his sword, but could not find it.</p>
 
-<p class="para-vi-sub">Anh quơ tay tìm kiếm thanh kiếm của mình, nhưng chẳng thấy đâu.</p>
+<p class="para-vi-sub">Gã quơ tay tìm kiếm thanh kiếm của mình, nhưng chẳng thấy đâu.</p>
 
 <p class="para-en">GOD</p>
 
@@ -380,8 +382,8 @@
 
 <p class="para-en">He was taken in a cart.</p>
 
-<p class="para-vi-sub">Anh được chở đi bằng một chiếc xe kéo.</p>
+<p class="para-vi-sub">Gã được chở đi bằng một chiếc xe kéo.</p>
 
 <p class="para-en">After they broke his legs.</p>
 
-<p class="para-vi-sub">Sau khi bọn chúng đã bẻ gãy đôi chân anh.</p>
+<p class="para-vi-sub">Sau khi bọn chúng đã bẻ gãy đôi chân gã.</p>

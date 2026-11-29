@@ -1,5 +1,7 @@
 *Phần III*
 
+
+
 # CHƯƠNG HAI MƯƠI HAI
 
 <p class="para-en">“I told you to go to sleep,” Thomas whispered to the priest.</p>
@@ -140,7 +142,7 @@
 
 <p class="para-en">Thomas woke to the girl’s fingers pinching his nose. He slapped her hand away and reached for the hilt of his sword, but she held a finger to her lips, then pointed. It was just dawn. The river seemed a mirror of itself from the night before, just the same rose-orange light in the sky and reflected on the water, only now the red ball of the sun was on their left.</p>
 
-<p class="para-vi-sub">Thomas bừng tỉnh khi những ngón tay của Delphine véo mũi anh. Anh gạt phắt tay cô bé đi và với lấy chuôi kiếm, nhưng em đặt một ngón tay lên môi rồi ra hiệu chỉ hướng. Lúc đó trời vừa hừng sáng. Dòng sông trông giống như tấm gương phản chiếu chính nó từ đêm hôm trước, vẫn là ánh sáng hồng cam ấy trên bầu trời và in bóng xuống mặt nước, chỉ là bây giờ quả cầu đỏ rực của mặt trời đang nằm ở phía bên trái họ.</p>
+<p class="para-vi-sub">Thomas bừng tỉnh khi những ngón tay của Delphine véo mũi gã. Gã gạt phắt tay cô bé đi và với lấy chuôi kiếm, nhưng em đặt một ngón tay lên môi rồi ra hiệu chỉ hướng. Lúc đó trời vừa hừng sáng. Dòng sông trông giống như tấm gương phản chiếu chính nó từ đêm hôm trước, vẫn là ánh sáng hồng cam ấy trên bầu trời và in bóng xuống mặt nước, chỉ là bây giờ quả cầu đỏ rực của mặt trời đang nằm ở phía bên trái họ.</p>
 
 <p class="para-en">The river men were arming themselves.</p>
 
@@ -156,11 +158,11 @@
 
 <p class="para-en">The captain came over to Thomas now, assaulting him with the oniony smell of his recently dyed yellow shirt, saying, “You’ll help us. I doubt it will come to blows, but stand with your sword ready as if you’re one of us.”</p>
 
-<p class="para-vi-sub">Tên thuyền trưởng lúc này bước đến chỗ Thomas, bao vây lấy anh bằng mùi hành nồng nặc phát ra từ chiếc áo sơ mi màu vàng mới được nhuộm của hắn, rồi nói, “Ngài sẽ giúp chúng ta chứ. Ta ngờ rằng mọi chuyện sẽ chẳng đi đến xô xát đâu, nhưng cứ đứng sẵn gươm trong tay như thể ngài là một người của chúng ta đi.”</p>
+<p class="para-vi-sub">Tên thuyền trưởng lúc này bước đến chỗ Thomas, bao vây lấy gã bằng mùi hành nồng nặc phát ra từ chiếc áo sơ mi màu vàng mới được nhuộm của hắn, rồi nói, “Ngài sẽ giúp chúng ta chứ. Ta ngờ rằng mọi chuyện sẽ chẳng đi đến xô xát đâu, nhưng cứ đứng sẵn gươm trong tay như thể ngài là một người của chúng ta đi.”</p>
 
 <p class="para-en">Thomas stood, giving his friends a reassuring look. He didn’t believe the bargemen had the stomach for a fight. Still, he traded his straw hat for his chain hood and helmet.</p>
 
-<p class="para-vi-sub">Thomas đứng dậy, trao cho những người đồng hành một cái nhìn trấn an. Anh không tin là lũ người trên xà lồng có gan đánh nhau. Dù vậy, anh vẫn đổi chiếc mũ rơm lấy mũ trùm xích và mũ sắt của mình.</p>
+<p class="para-vi-sub">Thomas đứng dậy, trao cho những người đồng hành một cái nhìn trấn an. Gã không tin là lũ người trên xà lồng có gan đánh nhau. Dù vậy, gã vẫn đổi chiếc mũ rơm lấy mũ trùm xích và mũ sắt của mình.</p>
 
 <p class="para-en">“You know who we are?” the captain shouted.</p>
 
@@ -196,7 +198,7 @@
 
 <p class="para-en">All the while, Thomas stood at the ready, though he was embarrassed enough to be back at his old vocation that he didn’t return the hateful glare of one of the young bargemen, who seemed to be working himself up to act foolishly.</p>
 
-<p class="para-vi-sub">Suốt thời gian đó, Thomas vẫn đứng trong tư thế sẵn sàng, dù anh cảm thấy vô cùng xấu hổ khi phải quay lại cái nghề nghiệp cũ kỹ của mình đến mức anh không thèm đáp lại cái nhìn đầy thù hận của một trong những gã thủy thủ trẻ tuổi trên xà lồng, kẻ có vẻ như đang tự kích động bản thân để làm chuyện dại dột.</p>
+<p class="para-vi-sub">Suốt thời gian đó, Thomas vẫn đứng trong tư thế sẵn sàng, dù anh cảm thấy vô cùng xấu hổ khi phải quay lại cái nghề nghiệp cũ kỹ của mình đến mức gã không thèm đáp lại cái nhìn đầy thù hận của một trong những gã thủy thủ trẻ tuổi trên xà lồng, kẻ có vẻ như đang tự kích động bản thân để làm chuyện dại dột.</p>
 
 <p class="para-en">Instead, the massive armored man with the scarred cheek and broken nose looked mildly at the boy and said, “Don’t.”</p>
 
@@ -216,7 +218,7 @@
 
 <p class="para-en">“You sure, Captain?” one of the oarsmen said, chuckling a bully’s chuckle. “That’s some really nice granite. I could build a hell of a bridge with granite like that.”</p>
 
-<p class="para-vi-sub">“Ngươi chắc chứ, Thuyền trưởng?” một trong những người chèo thuyền lên tiếng, cười khúc khích như một kẻ bắt nạt. “Đó toàn là đá hoa cương cực kỳ đẹp đấy. Ta có thể xây một cây cầu Địa Ngục bằng loại đá hoa cương như thế đấy.”</p>
+<p class="para-vi-sub">“Ngươi chắc chứ, Thuyền trưởng?” một trong những người chèo thuyền lên tiếng, cười khúc khích như một kẻ bắt nạt. “Đó toàn là đá hoa cương cực kỳ đẹp đấy. Ta có thể xây một cây cầu tuyệt hảo bằng loại đá hoa cương như thế đấy.”</p>
 
 <p class="para-en">“No, Thierry. Fair is fair. Let them keep it.”</p>
 
@@ -240,7 +242,7 @@
 
 <p class="para-en">The raft moved down the river without incident over the next days. The girl slept on the knight’s satchel by day and watched over Thomas and the priest when their sleeping hours overlapped, all the way to Lyon, where the Saône married the glacier-cooled Rhône and took its name. This was the biggest town on the river until Avignon, and the captain and both oarsmen were willing to take their chances with the plague to sample her remaining pleasures. Big-arms stayed on the raft.</p>
 
-<p class="para-vi-sub">Chiếc bè xuôi theo dòng sông mà không gặp phải biến cố nào trong những ngày tiếp theo. Ban ngày, Delphine ngủ trên chiếc túi du lịch của Thomas và canh chừng cho anh cùng cha Matthieu khi thời gian ngủ của họ chồng chéo lên nhau, cứ thế đi thẳng đến Lyon, nơi con sông Saône hòa mình vào dòng sông Rhône được làm mát bởi sông băng rồi mang luôn tên của dòng sông đó. Đây là thị trấn lớn nhất trên sông cho đến tận Avignon, và cả thuyền trưởng lẫn hai người chèo thuyền đều sẵn sàng đánh cược với bệnh dịch để nếm trải những thú vui còn sót lại nơi đây. Gã tay to ở lại trên bè.</p>
+<p class="para-vi-sub">Chiếc bè xuôi theo dòng sông mà không gặp phải biến cố nào trong những ngày tiếp theo. Ban ngày, Delphine ngủ trên chiếc túi du lịch của Thomas và canh chừng cho gã cùng cha Matthieu khi thời gian ngủ của họ chồng chéo lên nhau, cứ thế đi thẳng đến Lyon, nơi con sông Saône hòa mình vào dòng sông Rhône được làm mát bởi sông băng rồi mang luôn tên của dòng sông đó. Đây là thị trấn lớn nhất trên sông cho đến tận Avignon, và cả thuyền trưởng lẫn hai người chèo thuyền đều sẵn sàng đánh cược với bệnh dịch để nếm trải những thú vui còn sót lại nơi đây. Gã tay to ở lại trên bè.</p>
 
 <p class="para-en">“You roll dice?” the pirate asked Thomas.</p>
 
@@ -284,7 +286,7 @@
 
 <p class="para-en">“I was there,” big-arms said. “French crossbowmen mixed in with the Salamis. I’ve got one of those, too,” he said, pointing at the scar again, “but I won’t show you where.”</p>
 
-<p class="para-vi-sub">“Ta có ở đó,” gã tay to nói. “Những tay nỏ người Pháp hòa lẫn vào đám quân Salamis. Ta cũng có một vết sẹo như thế,” hắn nói, lại chỉ vào vết sẹo, “nhưng ta sẽ không cho ngươi thấy nó ở đâu đâu.”</p>
+<p class="para-vi-sub">“Ta có ở đó,” gã tay to nói. “Những tay nỏ người Pháp hòa lẫn vào đám lính Ý ăn xúc xích salami. Ta cũng có một vết sẹo như thế,” hắn nói, lại chỉ vào vết sẹo, “nhưng ta sẽ không cho ngươi thấy nó ở đâu đâu.”</p>
 
 <p class="para-en">Thomas laughed. They looked at each other for two heartbeats, then looked away. It occurred to Thomas that big-arms hadn’t brought up Crécy while the others were ashore because he hadn’t wanted to linger on that field too long. The man slapped Thomas on the back. There was nothing else to say about it.</p>
 
@@ -376,7 +378,7 @@
 
 <p class="para-en">The raftsmen boarded two more vessels in the next three days: one a fishing boat manned by two frightened teenagers, both missing fingers, and their one-handed father, who surrendered their astonishing catch of pike without incident. The other was a shallow-hulled sailing boat that tried to run. Big-arms cranked the windlass while the younger oarsman and the captain shot bolt after bolt into the ship; a man with a parti-colored cowl took a quarrel in the hip, and he howled lamentably while the other two fought over the limited shelter provided by a wooden chest aft, one getting his scalp grazed so he bled awfully, though the wound was not serious. Neither bothered about the rudder, and the quick little boat ran aground at a bend in the river just as the distance was getting too great for real accuracy.</p>
 
-<p class="para-vi-sub">Đám lái bè đã đột kích thêm hai chiếc thuyền trong ba ngày tiếp theo: một chiếc thuyền đánh cá do hai thiếu niên hoảng sợ điều khiển, cả hai đều bị cụt ngón tay, cùng người cha chỉ có một tay, kẻ đã ngoan ngoãn giao nộp chiến lợi phẩm là những con cá mập nước ngọt vô cùng kinh ngạc mà không gặp rắc rối nào. Chiếc còn lại là một chiếc thuyền buồm đáy nông cố gắng tẩu thoát. Gã tay to quay tời trong khi tay chèo trẻ tuổi và viên thuyền trưởng liên tiếp bắn những mũi tên nỏ vào con thuyền; một kẻ đội mũ trùm đầu hai màu trúng một mũi tên ở hông, và hắn tru rỉ thảm thiết trong khi hai kẻ kia tranh giành chỗ ẩn nấp hạn hẹp do một chiếc rương gỗ ở đuôi tàu tạo ra, một kẻ bị sượt da đầu đến mức máu chảy đầm đìa, dù vết thương không nguy hiểm. Chẳng kẻ nào màng đến bánh lái, và chiếc thuyền nhỏ lanh lẹ đã mắc cạn ở một khúc uốn của con sông ngay lúc khoảng cách trở nên quá xa để có thể ngắm bắn thực sự chính xác.</p>
+<p class="para-vi-sub">Đám lái bè đã đột kích thêm hai chiếc thuyền trong ba ngày tiếp theo: một chiếc thuyền đánh cá do hai thiếu niên hoảng sợ điều khiển, cả hai đều bị cụt ngón tay, cùng người cha chỉ có một tay, kẻ đã ngoan ngoãn giao nộp chiến lợi phẩm là mẻ cá chó nhiều đến kinh ngạc mà không gặp rắc rối nào. Chiếc còn lại là một chiếc thuyền buồm đáy nông cố gắng tẩu thoát. Gã tay to quay tời trong khi tay chèo trẻ tuổi và viên thuyền trưởng liên tiếp bắn những mũi tên nỏ vào con thuyền; một kẻ đội mũ trùm đầu hai màu trúng một mũi tên ở hông, và hắn tru rỉ thảm thiết trong khi hai kẻ kia tranh giành chỗ ẩn nấp hạn hẹp do một chiếc rương gỗ ở đuôi tàu tạo ra, một kẻ bị sượt da đầu đến mức máu chảy đầm đìa, dù vết thương không nguy hiểm. Chẳng kẻ nào màng đến bánh lái, và chiếc thuyền nhỏ lanh lẹ đã mắc cạn ở một khúc uốn của con sông ngay lúc khoảng cách trở nên quá xa để có thể ngắm bắn thực sự chính xác.</p>
 
 <p class="para-en">Big-arms and the younger oarsman searched the boat, the latter pitching the man with the hip wound into the shallows to stop his caterwauling; he managed to scramble onto the bank and limp away in great, loping spasms that made the captain laugh girlishly from where he sat his supervisory post cross-legged atop the cabin. He laughed harder yet when the man collapsed in a field of rotten squash.</p>
 
@@ -436,7 +438,7 @@
 
 <p class="para-en">“So happy I could shit,” he said, sheathing his sword.</p>
 
-<p class="para-vi-sub">“Hài lòng đến mức ta muốn ị đây,” anh nói, vừa đút thanh kiếm vào bao.</p>
+<p class="para-vi-sub">“Hài lòng đến mức ta muốn ị đây,” gã nói, vừa đút thanh kiếm vào bao.</p>
 
 <p class="para-en">Big-arms got back on the raft. The uninjured man tended his friend’s scalp.</p>
 
@@ -464,7 +466,7 @@
 
 <p class="para-en">Guillaume, for his part, felt a deeper loyalty to the knight who had also faced the English at Crécy-en-Ponthieu than he now did to this captain, whose arrogance and madness were worsening by the day. He said it went against his conscience to rob their guests, who had been good and useful companions.</p>
 
-<p class="para-vi-sub">Về phần Guillaume, hắn cảm thấy trung thành sâu sắc hơn với Thomas, người từng đối đầu với người Anh tại Crécy-en-Ponthieu, thay vì gã thuyền trưởng này, kẻ mà sự kiêu ngạo và điên rồ đang tồi tệ đi từng ngày. Hắn nói rằng việc cướp bóc những vị khách, vốn là những người đồng hành tốt bụng và hữu ích, đi ngược lại lương tâm của mình.</p>
+<p class="para-vi-sub">Về phần Guillaume, hắn cảm thấy trung thành sâu sắc hơn với Thomas, người từng đối đầu với người Gã tại Crécy-en-Ponthieu, thay vì gã thuyền trưởng này, kẻ mà sự kiêu ngạo và điên rồ đang tồi tệ đi từng ngày. Hắn nói rằng việc cướp bóc những vị khách, vốn là những người đồng hành tốt bụng và hữu ích, đi ngược lại lương tâm của mình.</p>
 
 <p class="para-en">The captain had said, “The guild knows its own, and has no loyalty to any other. It also saw fit to make me captain of this raft, and master of you, even unto your life. We send them from this wicked world, and take upon ourselves the guilt of their wealth. That is my command.”</p>
 
@@ -628,7 +630,7 @@
 
 <p class="para-en">“I told you not to,” the girl said, but her face betrayed her relief that the hurtful man was gone.</p>
 
-<p class="para-vi-sub">“Cháu đã bảo chú đừng làm thế rồi mà,” Delphine nói, nhưng nét mặt lại tố cáo sự nhẹ nhõm khi kẻ gây tổn thương đã biến mất.</p>
+<p class="para-vi-sub">“Con đã bảo chú đừng làm thế rồi mà,” Delphine nói, nhưng nét mặt lại tố cáo sự nhẹ nhõm khi kẻ gây tổn thương đã biến mất.</p>
 
 <p class="para-en">“We’re going to pay for that,” she said.</p>
 
@@ -644,7 +646,7 @@
 
 <p class="para-en">A fucking hand!</p>
 
-<p class="para-vi-sub">Đúng là một lũ khốn!</p>
+<p class="para-vi-sub">Một bàn tay chết tiệt!</p>
 
 <p class="para-en">The raft drifted sideways and into the darkness.</p>
 

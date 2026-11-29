@@ -1,14 +1,16 @@
 *Phần II*
 
+
+
 # CHƯƠNG MƯỜI HAI
 
 <p class="para-en">When they got to the door of the woodcarver’s house, Thomas had the good sense not to knock; he said, “Priest!” and then the girl said, “Annette! It’s me.” The bolt slid back and the door opened, the woodcarver motioning them in. The married couple and the priest were all pale with fear.</p>
 
-<p class="para-vi-sub">Khi đến cửa nhà người thợ khắc gỗ, Thomas rất khôn ngoan khi không gõ cửa; anh gọi, “Cha ơi!” rồi Delphine nói, “Annette đây! Con đây.” Then cửa được trượt ra và cánh cửa mở hé, Jehan de Rouen ra hiệu cho họ bước vào. Vợ chồng chủ nhà và Père Matthieu Hanicotte đều tái mặt vì sợ hãi. Jehan thì thầm vào tai Thomas: “Chúng đến rồi. Ở ngay trong khu phố.”</p>
+<p class="para-vi-sub">Khi đến cửa nhà người thợ khắc gỗ, Thomas rất khôn ngoan khi không gõ cửa; gã gọi, “Cha ơi!” rồi Delphine nói, “Annette ơi! Cháu đây.” Then cửa được trượt ra và cánh cửa mở hé, Jehan de Rouen ra hiệu cho họ bước vào. Vợ chồng chủ nhà và Cha Matthieu Hanicotte đều tái mặt vì sợ hãi.</p>
 
 <p class="para-en">Jehan whispered into Thomas’s ear, “They’re here. In the quarter.”</p>
 
-<p class="para-vi-sub">“Tôi biết,” Thomas nói.</p>
+<p class="para-vi-sub">Jehan thì thầm vào tai Thomas: “Chúng đến rồi. Ở ngay trong khu phố.” “Tôi biết,” Thomas nói.</p>
 
 <p class="para-en">“I know,” Thomas said.</p>
 
@@ -16,15 +18,15 @@
 
 <p class="para-en">“They’re close.”</p>
 
-<p class="para-vi-sub">Hai vợ chồng đăm đăm nhìn những ô cửa sổ cài then và những cánh cửa chốt kín, lắng nghe tiếng gõ cửa đang rõ ràng tiến lại gần hơn. Thomas cầm chiếc áo giáp xích lên và bắt đầu luồn người mặc vào. Anh cũng đeo cả găng tay giáp xích. Annette đọc một lời kinh Kính Mừng, chồng chị và vị linh mục liền đọc theo, dẫu Père Matthieu vẫn đang dõi theo Delphine.</p>
+<p class="para-vi-sub">Hai vợ chồng đăm đăm nhìn những ô cửa sổ cài then và những cánh cửa chốt kín, lắng nghe tiếng gõ cửa đang rõ ràng tiến lại gần hơn. Thomas cầm chiếc áo giáp xích lên và bắt đầu luồn người mặc vào. Gã cũng đeo cả găng tay giáp xích. Annette đọc một lời kinh Kính Mừng, chồng chị và vị linh mục liền đọc theo, dẫu Cha Matthieu vẫn đang dõi theo Delphine.</p>
 
 <p class="para-en">The husband and wife stared at the shuttered windows and bolted doors, listening to the sounds of knocking, which were unmistakably drawing nearer. Thomas picked up his chain mail hauberk and began slithering into it. He put on his mail gloves as well. Annette said an Ave Maria, which her husband and the priest joined in, though the priest was watching the girl.</p>
 
-<p class="para-vi-sub">Delphine cúi sát ngọn bấc trong vũng mỡ bò nay đã trở thành một nghĩa địa nhão nhoét của loài bướm đêm; những con bướm đậu trên mái tóc cô bé và bay lượn xung quanh khi cô bé mở chiếc ống mà Người Do Thái bán thánh tích đã trao cho mình. Bản lề của nó rất nhỏ và tinh xảo, nhưng đôi bàn tay nhỏ bé của cô bé sinh ra là để mở những thứ như vậy. Bên trong ống được lót một lớp da màu nâu, trên đó phần thân bằng sắt rỗ màu bùn đất hầu như chẳng thể nhìn thấy rõ. Delphine cầm nó lên trong tay. Nó không giống như những gì cô bé mong đợi; không có lưỡi sắc hay hình tam giác như ngọn giáo săn lợn; trái lại, nó là một thanh kim loại mỏng thuôn nhẹ dần về phía đầu nhọn, giống một cái que cời lửa hơn là một ngọn giáo thực thụ. Cô bé thử đầu nhọn bằng ngón tay cái và thấy nó vẫn đủ sắc bén khiến cô bé phải há hốc miệng vì nghẹn thở. Liệu mảnh kim loại này có thực sự từng bị đâm xuyên qua một trong những chiếc xương sườn của Ngài hay không? Dường như thật bất khả thi khi bất cứ thứ gì hay bất kỳ ai còn trên cõi đời này thực sự từng chạm vào Ngài. Nhưng nó đúng là như vậy. Chính là nó. Delphine hôn lên đầu ngọn giáo và niêm phong nó trở lại trong vỏ đựng. Từ mũi lao La Mã xuất hiện trong đầu cô bé, và cô bé tự hỏi liệu mình đã đọc được nó từ những cuốn sách của cha mình, hay nó đơn giản đến với cô bé như rất nhiều từ ngữ dạo gần đây. “Đó là gì vậy?” Père Matthieu cất lời.</p>
+<p class="para-vi-sub">Delphine cúi sát ngọn bấc trong vũng mỡ bò nay đã trở thành một nghĩa địa nhão nhoét của loài bướm đêm; những con bướm đậu trên mái tóc cô bé và bay lượn xung quanh khi cô bé mở chiếc ống mà Người Do Thái bán thánh tích đã trao cho mình. Bản lề của nó rất nhỏ và tinh xảo, nhưng đôi bàn tay nhỏ bé của cô bé sinh ra là để mở những thứ như vậy. Bên trong ống được lót một lớp da màu nâu, trên đó phần thân bằng sắt rỗ màu bùn đất hầu như chẳng thể nhìn thấy rõ. Delphine cầm nó lên trong tay. Nó không giống như những gì cô bé mong đợi; không có lưỡi sắc hay hình tam giác như ngọn giáo săn lợn; trái lại, nó là một thanh kim loại mỏng thuôn nhẹ dần về phía đầu nhọn, giống một cái que cời lửa hơn là một ngọn giáo thực thụ. Cô bé thử đầu nhọn bằng ngón tay cái và thấy nó vẫn đủ sắc bén khiến cô bé phải há hốc miệng vì nghẹn thở. Liệu mảnh kim loại này có thực sự từng bị đâm xuyên qua một trong những chiếc xương sườn của Ngài hay không? Dường như thật bất khả thi khi bất cứ thứ gì hay bất kỳ ai còn trên cõi đời này thực sự từng chạm vào Ngài. Nhưng nó đúng là như vậy. Chính là nó. Delphine hôn lên đầu ngọn giáo và niêm phong nó trở lại trong vỏ đựng. Từ pilum xuất hiện trong đầu cô bé, và cô bé tự hỏi liệu mình đã đọc được nó từ những cuốn sách của cha mình, hay nó đơn giản đến với cô bé như rất nhiều từ ngữ dạo gần đây.</p>
 
 <p class="para-en">Delphine inclined near the wick in tallow, which was now a soupy graveyard for moths; moths lighted in her hair and flitted about her as she opened the tube the Jew had given her. Its hinges were tiny and delicate, but her small hands were made to open such things. The inside of the tube was cushioned with brown leather, upon which the mud-colored shaft of pitted iron was hardly visible. She took it in her hand. It was not what she expected; not leaf-bladed or triangular like a boar spear; rather, it was a thin rod that flared gently to a point at the end; more of a fire poker than a proper spear. She tested the point with her thumb and found it still sharp enough to make her gasp in a hitch of air. Had this piece of metal really been driven under one of His ribs? It seemed impossible that anything or anyone still in the world had actually touched Him. But it had. This was it. She kissed the spearhead and sealed it back in its case. The word pilum occurred to her, and she wondered if she had read it in her father’s books, or if it simply came to her as so many words had lately.</p>
 
-<p class="para-vi-sub">“Cha biết nó là gì mà.”</p>
+<p class="para-vi-sub">“Đó là gì vậy?” Cha Matthieu cất lời. “Cha biết nó là gì mà.”</p>
 
 <p class="para-en">“What is that?” Père Matthieu said.</p>
 
@@ -40,11 +42,11 @@
 
 <p class="para-en">They stood around the table or sat against the wall.</p>
 
-<p class="para-vi-sub">Lúc này có vật gì đó đang cào vào khung cửa sổ đóng kín. “Xin Chúa hãy thương xót, xin các thiên thần, xin đừng bỏ lại con một mình,”</p>
+<p class="para-vi-sub">Lúc này có vật gì đó đang cào vào khung cửa sổ đóng kín.</p>
 
 <p class="para-en">Near dawn, something heavy brushed against the front of the building. Delphine held her breath, then nearly peed herself when the mule brayed next to her.</p>
 
-<p class="para-vi-sub">Delphine cầu nguyện.</p>
+<p class="para-vi-sub">Cha Matthieu đứng trước mặt cô bé và đặt tay lên ngực cô bé. Delphine chộp lấy ngón tay út của ông, và cảm thấy ông đang run rẩy. Thomas và Jehan đã di chuyển đến gần cửa, Thomas cầm thanh kiếm giấu phía sau sẵn sàng tung đòn, còn Jehan thì cầm một chiếc vồ. “Lùi lại,” Jehan thì thầm với vợ, nhưng Annette vẫn giữ nguyên vị trí ngay phía sau gã.</p>
 
 <p class="para-en">Now something scratched at the shuttered window.</p>
 
@@ -52,11 +54,11 @@
 
 <p class="para-en">“Please God, please angels, do not leave me alone,” she prayed.</p>
 
-<p class="para-vi-sub">Thứ ở bên ngoài đang gõ nhẹ lên khung cửa sổ. Delphine nắm chặt ngón tay Père Matthieu đến mức suýt làm ông đau nếu như ông không quá hoảng loạn để mà cảm nhận được điều đó. Tiếng gõ vang lên lần nữa, dồn dập hơn. Tất cả mọi người trừ Thomas và Delphine đều làm dấu thánh.</p>
+<p class="para-vi-sub">Thứ ở bên ngoài đang gõ nhẹ lên khung cửa sổ. Delphine nắm chặt ngón tay Cha Matthieu đến mức suýt làm ông đau nếu như ông không quá hoảng loạn để mà cảm nhận được điều đó. Tiếng gõ vang lên lần nữa, dồn dập hơn. Tất cả mọi người trừ Thomas và Delphine đều làm dấu thánh.</p>
 
 <p class="para-en">The priest stood in front of her and put his hand on her chest. She grabbed his little finger, and felt that he was shaking. Thomas and Jehan had moved near the door, the knight with his sword behind him, ready to strike, the woodcarver holding a mallet. “Get back,” Jehan whispered to his wife, but she kept her place just behind him.</p>
 
-<p class="para-vi-sub">“Xin Thánh Michael hãy đến, xin Thánh Sebastian hãy đến, xin đừng bỏ mặc chúng con một mình,”</p>
+<p class="para-vi-sub">nhưng cô bé cảm thấy mình đã bị bỏ rơi; họ sắp bị giết chết bởi một thứ ác độc nào đó, và Chúa không muốn hoặc không thể can thiệp.</p>
 
 <p class="para-en">Whatever was outside tapped at the window. Delphine grabbed the priest’s finger so hard she would have hurt him if he had not been too agitated to feel it. It tapped again, more urgently. Everyone but Thomas and the girl made the sign of the cross.</p>
 
@@ -64,7 +66,7 @@
 
 <p class="para-en">“Come Saint Michael, come Saint Sebastian, do not leave us alone,” Delphine whispered, but she felt abandoned; they were going to be killed now by some wicked thing, and God would not or could not interfere.</p>
 
-<p class="para-vi-sub">Thứ bên ngoài bước hai bước nặng nề rồi nện mạnh lên cửa. Thật mạnh. Delphine rít lên một tiếng nhỏ. Jehan đặt bàn tay rảnh rỗi lên miệng Annette để ngăn vợ không rên rỉ, nhưng rồi chính anh cũng phát ra tiếng rên rỉ. Delphine nghe thấy tiếng thở ra hít vào của Thomas như tiếng bễ thổi trong lò rèn, chuẩn bị cho trận chiến; cô bé biết rằng dù có bao nhiêu khuyết điểm đi nữa, Thomas vẫn sẽ chết trước khi để bất kỳ tổn hại nào giáng xuống người cô bé. Delphine cảm thấy an toàn hơn.</p>
+<p class="para-vi-sub">Thứ bên ngoài bước hai bước nặng nề rồi nện mạnh lên cửa. Thật mạnh. Delphine rít lên một tiếng nhỏ. Jehan đặt bàn tay rảnh rỗi lên miệng Annette để ngăn vợ không rên rỉ, nhưng rồi chính gã cũng phát ra tiếng rên rỉ. Delphine nghe thấy tiếng thở ra hít vào của Thomas như tiếng bễ thổi trong lò rèn, chuẩn bị cho trận chiến; cô bé biết rằng dù có bao nhiêu khuyết điểm đi nữa, Thomas vẫn sẽ chết trước khi để bất kỳ tổn hại nào giáng xuống người cô bé. Delphine cảm thấy an toàn hơn.</p>
 
 <p class="para-en">The thing outside took two heavy steps and now banged on the door. Hard. Delphine squealed. Jehan put his free hand over his wife’s mouth to stop her from whimpering, but then he whimpered. Delphine heard Thomas breathing in and out like a bellows, preparing to fight; she knew that for all his faults, he would die before he let harm come to her. She felt safer.</p>
 
@@ -72,7 +74,7 @@
 
 <p class="para-en">Then it banged again so hard that a flake of daub fell off the wall and the building shook, rocking the several long-headed wooden saints and Virgins in the workshop. The mule brayed madly and shuffled from side to side, restless for room to move or kick. It knocked over its water bucket, and Delphine felt the water between her toes.</p>
 
-<p class="para-vi-sub">Tiếng nện vẫn tiếp tục, ngày một nhanh hơn. Thật là phát điên. Thomas bắt đầu với tay ra cửa, sẵn sàng kết liễu mọi chuyện, nhưng Jehan đẩy tay anh xuống và lắc đầu, đôi mắt trợn tròn vì sợ hãi và cảnh báo.</p>
+<p class="para-vi-sub">Tiếng nện vẫn tiếp tục, ngày một nhanh hơn. Thật là phát điên. Thomas bắt đầu với tay ra cửa, sẵn sàng kết liễu mọi chuyện, nhưng Jehan đẩy tay gã xuống và lắc đầu, đôi mắt trợn tròn vì sợ hãi và cảnh báo.</p>
 
 <p class="para-en">The banging continued, faster and faster. It was maddening. Thomas began to reach for the door, ready to have done with it, but Jehan pushed his arm down and shook his head, wide-eyed with fear and warning.</p>
 
@@ -164,11 +166,11 @@
 
 <p class="para-en">The door had opened on a six-foot statue of the Holy Virgin with a high crown, holding a scepter in one hand. But where the Holy Infant should have been cradled in the other, her stone hand held the ankle of an infant who dangled upside down with the purplish skin of a plague victim. He had been dead for some time. Flies buzzed around him. His milky eyes saw nothing. And yet he opened his swollen mouth and cried again.</p>
 
-<p class="para-vi-sub">“Hãy cứu con tôi,” bức tượng cất lời, cái miệng chuyển động giật cục. Nó cúi chiếc vương miện xuống và bước vào phòng với tiếng cối xay đá nghiến ken két, khiến tất cả mọi người lùi lại vì kinh hãi. Giờ thì bức tượng văng đứa trẻ về phía Thomas mạnh đến mức hất văng anh ngã ngửa ra sau. Delphine trợn tròn mắt nhìn nó; khi di chuyển, trông nó cứ như một bức tượng được nhìn thấy qua những khoảnh khắc chớp nhoáng; nó di chuyển rất nhanh nhưng giật cục. Thật là phi lý.</p>
+<p class="para-vi-sub">“Hãy cứu con tôi,” bức tượng cất lời, cái miệng chuyển động giật cục. Nó cúi chiếc vương miện xuống và bước vào phòng với tiếng cối xay đá nghiến ken két, khiến tất cả mọi người lùi lại vì kinh hãi. Giờ thì bức tượng văng đứa trẻ về phía Thomas mạnh đến mức hất văng gã ngã ngửa ra sau. Delphine trợn tròn mắt nhìn nó; khi di chuyển, trông nó cứ như một bức tượng được nhìn thấy qua những khoảnh khắc chớp nhoáng; nó di chuyển rất nhanh nhưng giật cục. Thật là phi lý.</p>
 
 <p class="para-en">“Help my baby,” the statue said, its mouth moving jerkily. It ducked its crown and stepped into the room with the sound of a millstone grinding, and everyone recoiled from it. Now it flung the infant at Thomas so hard it knocked him backward. Delphine gaped at it; when it moved, it somehow seemed like a statue seen in glimpses; it moved fast, but choppily. It was impossible.</p>
 
-<p class="para-vi-sub">Cuộc chiến thật khủng khiếp. Thật khó để nhìn rõ trong không gian gần như tối đen của xưởng làm việc chỉ có ánh nến. Delphine lắc đầu, cố gắng tỉnh lại khỏi thứ không thể nào xảy ra này; Đức Mẹ báng bổ đang túm lấy cánh tay Annette. Cánh tay gãy vụn. Nó cắn đứt thứ gì đó trên mặt Annette và nhổ vào Jehan. Nó đập nát hộp sọ của Jehan bằng cây quyền trượng.</p>
+<p class="para-vi-sub">Cuộc chiến thật khủng khiếp. Thật khó để nhìn rõ trong không gian gần như tối đen của xưởng làm việc chỉ có ánh nến. Delphine lắc đầu, cố gắng tỉnh lại khỏi thứ không thể nào xảy ra này; Đức Mẹ báng bổ đang túm lấy cánh tay Annette. Cánh tay gãy vụn. Nó cắn đứt thứ gì đó trên mặt Annette và nhổ vào Jehan. Nó đập nát hộp sọ của Annette bằng cây quyền trượng.</p>
 
 <p class="para-en">The fight was awful. It was hard to see in the near-darkness of the candlelit workshop. Delphine shook her head, trying to wake up from what couldn’t be happening; the unholy Virgin had Annette by the arm. The arm broke. It bit something off her face and spat it at Jehan. It stove her head in with its scepter.</p>
 
@@ -180,7 +182,7 @@
 
 <p class="para-en">“No!” Delphine tried to scream, but it came out like a kitten’s mew.</p>
 
-<p class="para-vi-sub">Vị linh mục lại kéo Delphine nấp sau lưng mình, miệng đọc Kinh Lạy Cha, nhưng con bé nhìn qua vạt áo của ông; Thomas đã lật ngược thanh kiếm, cầm gần mũi kiếm, dùng làm gậy nện vào bức tượng sống, tạo ra những tia lửa và làm mẻ nó, nhưng anh không thể chặn đứng nó lại được. Giờ thì nó muốn nhắm vào người thợ mộc. Chiếc vồ gỗ của Jehan làm mẻ một góc vương miện, nhưng rồi bức tượng hạ thấp đầu xuống như một con bò tót và húc anh vào tường, hết lần này đến lần khác, làm rung chuyển cả tòa nhà bởi lực va đập.</p>
+<p class="para-vi-sub">Vị linh mục lại kéo Delphine nấp sau lưng mình, miệng đọc Kinh Lạy Cha, nhưng con bé nhìn qua vạt áo của ông; Thomas đã lật ngược thanh kiếm, cầm gần mũi kiếm, dùng làm gậy nện vào bức tượng sống, tạo ra những tia lửa và làm mẻ nó, nhưng gã không thể chặn đứng nó lại được. Giờ thì nó muốn nhắm vào người thợ mộc. Chiếc vồ gỗ của Jehan làm mẻ một góc vương miện, nhưng rồi bức tượng hạ thấp đầu xuống như một con bò tót và húc gã vào tường, hết lần này đến lần khác, làm rung chuyển cả tòa nhà bởi lực va đập.</p>
 
 <p class="para-en">The priest pulled Delphine behind him again, saying a Pater Noster, but she looked around his robes; Thomas had flipped his sword, holding it near the point, bludgeoning the living statue, making sparks and chipping it, but he could not stop it. It wanted the woodcarver now. Jehan’s mallet knocked a point off the crown, but then it lowered its head like a bull and gored him against the wall, again and again, shaking the building with the force of it.</p>
 
@@ -188,7 +190,7 @@
 
 <p class="para-en">A trio of wooden Marys seemed to look on helplessly as a stone version of themselves killed their maker.</p>
 
-<p class="para-vi-sub">Giờ thì Tượng đá gõ cửa ban đêm đang lao về phía hiệp sĩ. Thomas dồn hết sức vào một cú vạt thấp, chém gãy một chân của nó, nhưng nó lập tức quỳ sụp bằng cả bốn chi, cắn xé và húc vào anh, làm đổ nhào các bức tượng gỗ, tàn phá mọi thứ xung quanh. Nó vung quyền trượng đánh mạnh vào chân anh, suýt làm anh ngã quỵ. Anh gầm lên vì đau đớn, rồi vung kiếm chém xuống gãy đôi cây quyền trượng.</p>
+<p class="para-vi-sub">Giờ thì Tượng đá gõ cửa ban đêm đang lao về phía hiệp sĩ. Thomas dồn hết sức vào một cú vạt thấp, chém gãy một chân của nó, nhưng nó lập tức quỳ sụp bằng cả bốn chi, cắn xé và húc vào gã, làm đổ nhào các bức tượng gỗ, tàn phá mọi thứ xung quanh. Nó vung quyền trượng đánh mạnh vào chân gã, suýt làm gã ngã quỵ. Gã gầm lên vì đau đớn, rồi vung kiếm chém xuống gãy đôi cây quyền trượng.</p>
 
 <p class="para-en">Now it was coming for the knight. Thomas, putting his back into a low swing, broke a foot off it, but it dropped to all fours and bit and gored at him, toppling wooden statues, wrecking everything around it. It swept out with the scepter, hitting his leg hard, almost spilling him. He grunted in pain, then lashed down and broke the scepter.</p>
 
@@ -200,7 +202,7 @@
 
 <p class="para-en">Delphine ran to the table where the flute-shaped case held the spearhead, and she grabbed it just before the panicked mule kicked the table over, almost on top of her. She opened the case. The priest said her name; she handed him the spear and he understood.</p>
 
-<p class="para-vi-sub">Thomas đã chém văng những mảng lớn khỏi con quái vật gớm ghiếc ấy, nhưng nó vẫn tiếp tục đeo bám anh.</p>
+<p class="para-vi-sub">Thomas đã chém văng những mảng lớn khỏi con quái vật gớm ghiếc ấy, nhưng nó vẫn tiếp tục đeo bám gã.</p>
 
 <p class="para-en">Thomas had broken great pieces off the abomination, but still it kept after him.</p>
 
@@ -220,11 +222,11 @@
 
 <p class="para-en">The priest stepped forward again.</p>
 
-<p class="para-vi-sub">Vị linh mục lại bước lên một bước. Thomas dồn hết sinh lực vung kiếm trúng ngay chính giữa mặt nó bằng phần chuôi kiếm và ngấn kiếm nặng nề, đánh bay chiếc mũi đá của nó.</p>
+<p class="para-vi-sub">Vị linh mục lại bước lên một bước.</p>
 
 <p class="para-en">Thomas swung for all he was worth and caught it square in the face with his sword’s heavy hilt and quillons, breaking the nose from it.</p>
 
-<p class="para-vi-sub">Vị linh mục dùng mũi lao La Mã chọc vào nó, và nó lùi lũi bò giật lùi ra cửa.</p>
+<p class="para-vi-sub">Thomas dồn hết sinh lực vung kiếm trúng ngay chính giữa mặt nó bằng phần chuôi kiếm và ngấn kiếm nặng nề, đánh bay chiếc mũi đá của nó. Vị linh mục dùng mũi lao La Mã chọc vào nó, và nó lùi lũi bò giật lùi ra cửa.</p>
 
 <p class="para-en">The priest poked at it with the spear, and it scuttled backward out the door.</p>
 
@@ -236,15 +238,15 @@
 
 <p class="para-en">She shuddered.</p>
 
-<p class="para-vi-sub">“Ngươi đã không cứu đứa bé,” nó nói, rồi bước giật lùi vào màn đêm. Họ có rất ít thời gian để thương tiếc cho những chủ nhà. Cha Matthieu hét lên, “Cháy!” khi ông nhận thấy một bức tường của ngôi nhà đang bốc khói, và những ngọn lửa liếm láp lan từ đống dăm bào gần bàn làm việc của Jehan. Một cây nến đã rơi trúng chỗ đó khi con la hất đổ bàn, bén lửa không chỉ vào bức tường mà còn cả chiếc tạp dề treo ở góc bàn làm việc. Vị linh mục cố gắng dập tắt chiếc tạp dề, rồi cố quất nó vào tường, nhưng chỉ làm cho ngọn lửa bùng lên dữ dội hơn. Ném chiếc tạp dề xuống, ông nắm lấy dây cương của con la và giao nó cho Thomas, người đang chật vật dắt con vật hoảng sợ ra ngoài đường. Cha Matthieu bây giờ nhặt cả mũi lao La Mã lẫn chiếc hộp đựng trên sàn nhà, rồi tiến về phía Delphine. Ông phải gỡ những ngón tay đang siết chặt vào mảng tóc của Annette để khóc nức nở của cô bé ra, nhưng rồi cô bé cũng để cho ông bế lên. Ông đưa cô bé qua nhà bếp và ra phía sau, đặt lên xe kéo, đưa cho cô bé chiếc hộp đựng thánh tích, rồi tháo chốt cánh cửa dẫn từ khu vườn sân nhỏ ra đường phố; Thomas đã dắt con vật vòng ra và giờ vị linh mục đang cột nó vào xe. Thomas chạy thót trở lại vào nhà để lấy nốt số đồ đạc của mình và linh mục, rồi phi nước đại lên gác lấy chiếc túi của Delphine trong khi cô bé hét lên, “Bỏ lại đi! Mau lên!”</p>
+<p class="para-vi-sub">“Ngươi đã không cứu đứa bé,” nó nói, rồi bước giật lùi vào màn đêm.</p>
 
 <p class="para-en">“You didn’t help the baby,” it said, and walked backward into the night.</p>
 
-<p class="para-vi-sub">Làn khói đen đặc nghẹn thở lùa lên qua các khe ván sàn phòng ngủ, nhưng anh đã tìm thấy chiếc túi của Delphine, tập tễnh bước xuống cầu thang, lướt qua những bức tượng gỗ giờ đang âm ỉ cháy và đi qua nhà bếp. Ho sặc sụa, nước mắt trào ra còn khuôn mặt thì bám đầy nhọ nồi, Thomas gắng sức nhấc bản thân và hành trang của họ lên xe.</p>
+<p class="para-vi-sub">Họ có rất ít thời gian để thương tiếc cho những chủ nhà. Cha Matthieu hét lên, “Cháy!” khi ông nhận thấy một bức tường của ngôi nhà đang bốc khói, và những ngọn lửa liếm láp lan từ đống dăm bào gần bàn làm việc của Jehan. Một cây nến đã rơi trúng chỗ đó khi con la hất đổ bàn, bén lửa không chỉ vào bức tường mà còn cả chiếc tạp dề treo ở góc bàn làm việc. Vị linh mục cố gắng dập tắt chiếc tạp dề, rồi cố quất nó vào tường, nhưng chỉ làm cho ngọn lửa bùng lên dữ dội hơn. Ném chiếc tạp dề xuống, ông nắm lấy dây cương của con la và giao nó cho Thomas, người đang chật vật dắt con vật hoảng sợ ra ngoài đường. Cha Matthieu bây giờ nhặt cả mũi lao La Mã lẫn chiếc hộp đựng trên sàn nhà, rồi tiến về phía Delphine. Ông phải gỡ những ngón tay đang siết chặt vào mảng tóc của Annette để khóc nức nở của cô bé ra, nhưng rồi cô bé cũng để cho ông bế lên. Ông đưa cô bé qua nhà bếp và ra phía sau, đặt lên xe kéo, đưa cho cô bé chiếc hộp đựng thánh tích, rồi tháo chốt cánh cửa dẫn từ khu vườn sân nhỏ ra đường phố; Thomas đã dắt con vật vòng ra và giờ vị linh mục đang cột nó vào xe. Thomas chạy thót trở lại vào nhà để lấy nốt số đồ đạc của mình và linh mục, rồi phi nước đại lên gác lấy chiếc túi của Delphine trong khi cô bé hét lên, “Bỏ lại đi! Mau lên!” Làn khói đen đặc nghẹn thở lùa lên qua các khe ván sàn phòng ngủ, nhưng gã đã tìm thấy chiếc túi của Delphine, tập tễnh bước xuống cầu thang, lướt qua những bức tượng gỗ giờ đang âm ỉ cháy và đi qua nhà bếp. Ho sặc sụa, nước mắt trào ra còn khuôn mặt thì bám đầy nhọ nồi, Thomas gắng sức nhấc bản thân và hành trang của họ lên xe.</p>
 
 <p class="para-en">They had little time to mourn their hosts. The priest yelled, “Fire!” as he noticed one wall of the house smoking, and licking flames spreading from a pile of wood shavings near Jehan’s work desk. One of the candles had landed there when the mule kicked the table over, catching not only the wall but an apron hanging from the corner of the desk. The priest tried to swat out the apron, then tried to swat it against the walls, but only succeeded in stirring the flames to greater activity. Throwing down the apron, he took the mule by its halter and handed it to Thomas, who, with difficulty, led the terrified animal out into the street. The priest now gathered up both the spearhead and its case from the floor, and then he went to Delphine. He had to unmake her fists from where she held strands of Annette’s hair to cry into, but then she allowed herself to be picked up. He took her through the kitchen and out back, put her into the cart, gave her the reliquary, and then unbolted the door that led from the tiny courtyard garden into the street; Thomas had led the beast around and now the priest hitched it up. Thomas ducked back into the house for the rest of his and the priest’s things, then loped up the stairs for Delphine’s sack as she yelled, “Leave it! Hurry!”</p>
 
-<p class="para-vi-sub">Anh dùng bàn tay đeo găng sắt vỗ tắt phần gấu tà áo choàng vải lanh của vị linh mục đang cháy rực ánh cam và quăn lại, ngay bên bờ vực bùng lên thành ngọn lửa.</p>
+<p class="para-vi-sub">Gã dùng bàn tay đeo găng sắt vỗ tắt phần gấu tà áo choàng vải lanh của vị linh mục đang cháy rực ánh cam và quăn lại, ngay bên bờ vực bùng lên thành ngọn lửa.</p>
 
 <p class="para-en">Choking black smoke sifted up through the planks of the bedroom floor, but he found her sack and limped down the stairs, past the now-smoldering wooden figures, and through the kitchen. Coughing savagely, his eyes tearing and his face besooted, the knight lifted himself and their goods into the cart.</p>
 
@@ -252,7 +254,7 @@
 
 <p class="para-en">He patted out with his mailed hand the edge of the priest’s linen robes where they glowed orange and curled, just on the verge of breaking out in flames.</p>
 
-<p class="para-vi-sub">Họ thận trọng quan sát xung quanh trong suốt chặng đường, đề phòng một nỗi kinh hoàng mới nào đó lao vào họ từ bóng tối của một con hẻm. Thomas ho từng hồi, cha Matthieu vụng về vỗ lưng anh. Delphine ôm chặt mũi lao La Mã, tự đánh lạc hướng bản thân bằng cách vừa hát vừa khóc:</p>
+<p class="para-vi-sub">Họ thận trọng quan sát xung quanh trong suốt chặng đường, đề phòng một nỗi kinh hoàng mới nào đó lao vào họ từ bóng tối của một con hẻm. Thomas ho từng hồi, cha Matthieu vụng về vỗ lưng gã. Delphine ôm chặt mũi lao La Mã, tự đánh lạc hướng bản thân bằng cách vừa hát vừa khóc:</p>
 
 <p class="para-en">Barely noticing this, Père Matthieu reined the mule, yelling, “Fire! Wake up!” several times for the benefit of any neighbors who might be left alive. They pulled away from the woodcarver’s doomed house and rode into the last of the night, dazed and stinking of smoke.</p>
 
@@ -324,7 +326,7 @@
 
 <p class="para-en">The priest urged the mule forward, but it took its steps slowly, as though it reserved the right to stop the moment it felt inclined to.</p>
 
-<p class="para-vi-sub">Bên cạnh bức tượng Đức Mẹ rùng rợn, những bức tượng các vị thánh, vua chúa và tông đồ khác vẫn đứng trên bệ của mình, có màu sáng hơn lớp màng xanh đen phủ kín các bức tường, tay chân và khuôn mặt của chúng cũng lác đác dính đầy những vệt máu. Dù rất khó nhìn trong ánh sáng mờ ảo của buổi bình minh, nhưng những giọt máu trông vẫn đỏ tươi và mới mẻ; chúng vừa mới trở về sau cuộc săn mồi. Phải chăng một thiên thần bị cụt cánh vừa mới cựa mình? Phải chăng một bức tượng đầu quỷ gargoile vừa liếm bàn chân trước như loài chó? Một vài bức tượng đang cầm những hình thù nhỏ bé mà khi chiếc xe tiến lại gần, Thomas, cha Matthieu và Delphine đều cảm thấy kinh hoàng khi nhận ra đó là những đứa trẻ đã chết. Thánh tông đồ Phaolô với cái miệng đẫm máu tay cầm cuốn sách bằng đá, còn tay kia túm lấy đầu một đứa bé trai rũ rượi giơ cao lên không trung như thể vị thánh đang được phục vụ chuyện chăn gối, đôi tay của cậu bé đã biến mất hoàn toàn, đôi chân tái nhợt lủng lẳng nhẹ nhàng hệt như một kẻ tử tù bị treo cổ.</p>
+<p class="para-vi-sub">Bên cạnh bức tượng Đức Mẹ rùng rợn, những bức tượng các vị thánh, vua chúa và tông đồ khác vẫn đứng trên bệ của mình, có màu sáng hơn lớp màng xanh đen phủ kín các bức tường, tay chân và khuôn mặt của chúng cũng lác đác dính đầy những vệt máu. Dù rất khó nhìn trong ánh sáng mờ ảo của buổi bình minh, nhưng những giọt máu trông vẫn đỏ tươi và mới mẻ; chúng vừa mới trở về sau cuộc săn mồi. Phải chăng một thiên thần bị cụt cánh vừa mới cựa mình? Phải chăng một bức tượng đầu quỷ gargoyle vừa liếm bàn chân trước như loài chó? Một vài bức tượng đang cầm những hình thù nhỏ bé mà khi chiếc xe tiến lại gần, Thomas, cha Matthieu và Delphine đều cảm thấy kinh hoàng khi nhận ra đó là những đứa trẻ đã chết. Thánh tông đồ Phaolô với cái miệng đẫm máu tay cầm cuốn sách bằng đá, còn tay kia túm lấy đầu một đứa bé trai rũ rượi giơ cao lên không trung như thể vị thánh đang được phục vụ chuyện chăn gối, đôi tay của cậu bé đã biến mất hoàn toàn, đôi chân tái nhợt lủng lẳng nhẹ nhàng hệt như một kẻ tử tù bị treo cổ.</p>
 
 <p class="para-en">The church was ghastly; if it had once belonged to Heaven, it did not now, and the air around it swarmed with flies. The mule swished his tail or jerked the skin of his flanks constantly against the many flies that landed on him. Flies crawled maddeningly in the priest’s arm hair or landed near Thomas’s mouth.</p>
 
@@ -332,7 +334,7 @@
 
 <p class="para-en">They drew closer, hugging as tightly as they could to the shops on the other side of the narrow street, but still coming uncomfortably close to the spoiled église.</p>
 
-<p class="para-vi-sub">MÀY CÓ THÍCH THẰNG KHỐN NÀY KHÔNG HỠI LINH MỤC BỌN TA ĐÃ LÀM ĐIỀU NÀY VÌ MÀY ĐẤY ĐỒ BẠN BIẾN CHẤT ĐỒ KÊ GIAN SÓDÔM NÁT RƯỢU MÀY NGHĨ MÀY ĐANG LỪA AI HẢ MÀY CÓ MUỐN TRÈO LÊN ĐÂY VỚI TA VÀ KÉO MẤY CÁI TÀ ÁO ĐÓ LÊN HOC EST ENIM VERGUM MEUM</p>
+<p class="para-vi-sub">MÀY CÓ THÍCH THẰNG KHỐN NÀY KHÔNG HỠI LINH MỤC BỌN TA ĐÃ LÀM ĐIỀU NÀY VÌ MÀY ĐẤY ĐỒ BỆNH HOẠN ĐỒ KÊ GIAN SÓDÔM NÁT RƯỢU MÀY NGHĨ MÀY ĐANG LỪA AI HẢ MÀY CÓ MUỐN TRÈO LÊN ĐÂY VỚI TA VÀ KÉO MẤY CÁI TÀ ÁO ĐÓ LÊN HOC EST ENIM VERGUM MEUM</p>
 
 <p class="para-en">Besides the gruesome Virgin, other statues of saints, kings, and apostles stood on their pedestals, lighter in color than the greenish-black growth quilting the walls, their limbs and faces also spattered here and there with blood. Although it was hard to see in the gray of first light, the blood looked bright and fresh; they had only just returned from their hunt. Did an angel with a missing wing just shift itself? Did a gargoyle lick its forepaw as a dog might? Several of them held small forms that, as the cart drew closer, the knight, the priest, and the girl were sickened to recognize as dead children. A blood-mouthed St. Paul the apostle held his stone book in one hand and, with the other, dangled a limp boy-child aloft by the head as if the saint were being fellated, the boy’s arms gone entirely, his pale legs swinging gently like a hanged man’s.</p>
 
