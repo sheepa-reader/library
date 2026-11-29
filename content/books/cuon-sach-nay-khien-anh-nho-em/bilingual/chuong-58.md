@@ -228,7 +228,7 @@
 
 <p class="para-en">“No! I mean, not if you didn’t…We’re just two friends being tourists together. Right?”</p>
 
-<p class="para-vi-sub">“Không! Ý tôi là, không phải thế nếu cô không… Chúng ta chỉ là hai người bạn cùng nhau đi du lịch như khách tham quan thôi mà. Đúng chứ?”</p>
+<p class="para-vi-sub">“Không! Ý anh là, không phải thế nếu em không… Chúng ta chỉ là hai người bạn cùng nhau đi du lịch như khách tham quan thôi mà. Đúng chứ?”</p>
 
 <p class="para-en">“Right…”</p>
 

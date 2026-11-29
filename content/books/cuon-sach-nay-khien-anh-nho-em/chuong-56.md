@@ -152,4 +152,3 @@ Blue kéo quàng lấy vai anh, ôm chặt một bên. “Alf, cậu có thể k
 
 Alfie đành chịu thua trước cái ôm ấy, cảm nhận hơi ấm và tình cảm của họ đang ngấm dần vào người. Rồi anh tựa người lách ra, hắng giọng và luồn tay vuốt lại mái tóc rối bù.
 
-“Thôi nào, đống sách này tự chúng có chịu nhảy ra khỏi thùng đâu.”

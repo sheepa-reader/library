@@ -4,7 +4,7 @@ Cuốn sách mở đầu bằng câu: “Đúng cuốn sách, vào đúng tay ng
 
 Vào đầu tiểu thuyết, Matilda Nightingale đã đánh mất tình yêu dành cho việc đọc sách. Bạn đã bao giờ trải qua giai đoạn trong đời mà bản thân cảm thấy khó có thể đọc nổi một chữ nào chưa? Cuốn sách nào đã giúp bạn quay trở lại với việc đọc? Có cuốn sách nào bạn muốn giới thiệu cho một người bạn đang trải qua cơn tụt dốc đọc sách không?
 
-Cuốn sách này làm Alfie nhớ đến bạn là một lời ca ngợi dành cho các hiệu sách và những người làm nghề bán sách. Bạn có một hiệu sách yêu thích nào không? Bạn có nghĩ các hiệu sách đóng vai trò quan trọng không? Nếu có, tại sao lại như vậy? Bạn nghĩ các hiệu sách hiện đang phải đối mặt với những thử thách gì? Và bạn có muốn quản lý hoặc làm việc trong một hiệu sách giống như Alfie Lane không?
+Cuốn sách này khiến anh nhớ em là một lời ca ngợi dành cho các hiệu sách và những người làm nghề bán sách. Bạn có một hiệu sách yêu thích nào không? Bạn có nghĩ các hiệu sách đóng vai trò quan trọng không? Nếu có, tại sao lại như vậy? Bạn nghĩ các hiệu sách hiện đang phải đối mặt với những thử thách gì? Và bạn có muốn quản lý hoặc làm việc trong một hiệu sách giống như Alfie Lane không?
 
 Cuốn sách được chia theo các tháng trong năm. Bạn có yêu thích tháng nào nhất không?
 

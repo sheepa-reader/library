@@ -106,7 +106,7 @@ Fairooz: Chúng ta nên làm áo phông đồng phục thôi
 
 Pierre: Hoặc huy hiệu. Có in hình đầu lâu ấy.
 
-John: Cho Amirah tham gia với! Vừa về đến nhà an toàn rồi. Hình như tôi hơi ngà ngà say thì phải! Dù sao thì cũng là một buổi tối thật mê hoặc.
+John: Cho tôi tham gia với! Vừa về đến nhà an toàn rồi. Hình như tôi hơi ngà ngà say thì phải! Dù sao thì cũng là một buổi tối thật mê hoặc.
 
 Cécile: Đồng ý luôn! Cảm ơn mọi người vì đã đến nhé.
 
@@ -116,7 +116,7 @@ Rất vui vì được gặp tất cả mọi người. Thực ra tớ sẽ ở 
 
 John: Sacré bleu! Lại một “lính mới” ở Paris! Cháu rất được chào đón đến uống trà tại căn hộ nhỏ của tôi ở quận 7 nhé. Sẽ là một niềm vinh hạnh lớn khi được dẫn cháu tham quan thư viện mà chồng tôi và tôi đã dành cả đời để sưu tầm đấy.
 
-Cécile: Đồng ý đi! John cứ khiêm tốn thế thôi, nhà của anh ấy rộng rãi kinh khủng và thư viện thì nằm ngay đối diện tháp Eiffel. Magnifique! Và tớ rất thích dẫn cậu ghé thăm vài hiệu sách yêu thích của tớ ở Paris. Cậu nhất định phải tới Hiệu sách Librairie Jousseaume trong Galerie Vivienne, đó là nơi duyên dáng nhất trên đời đấy.
+Cécile: Đồng ý đi! John cứ khiêm tốn thế thôi, nhà của bác ấy rộng rãi kinh khủng và thư viện thì nằm ngay đối diện tháp Eiffel. Magnifique! Và tớ rất thích dẫn cậu ghé thăm vài hiệu sách yêu thích của tớ ở Paris. Cậu nhất định phải tới Hiệu sách Librairie Jousseaume trong Galerie Vivienne, đó là nơi duyên dáng nhất trên đời đấy.
 
 Pierre: Tôi gợi ý cậu nên đi dạo dọc kênh Saint-Martin. Très jolie vào thời điểm này trong năm đấy.
 

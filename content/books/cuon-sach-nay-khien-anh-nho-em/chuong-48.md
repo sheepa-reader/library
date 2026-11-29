@@ -46,7 +46,7 @@ Cảm ơn em, chắc anh đang rất cần nó đấy.
 
 <hr class="scene-break"/>
 
-Alfie đờ đẫn nhìn màn hình máy tính của mình. Tiệm sách đã đóng cửa tối muộn, và bên ngoài, anh có thể thấy mọi người đang đi dạo dưới ánh nắng, có lẽ đang hướng tới quán pub hoặc công viên. Nhưng anh vẫn ngồi bên bàn làm việc, một chiếc máy tính xách tay đặt một bên, một cốc cà phê mới pha cùng một bức thư đặt bên kia. Bức thư đã đến vào sáng nay. Kể từ lúc đó, anh đã phải rất vất vả mới kìm nén được cảm xúc của mình, vì không muốn làm Blue hay Prudence phải lo lắng.
+Alfie đờ đẫn nhìn màn hình máy tính của mình. Tiệm sách đã đóng cửa tối muộn, và bên ngoài, anh có thể thấy mọi người đang đi dạo dưới ánh nắng, có lẽ đang hướng tới quán pub hoặc công viên. Nhưng anh vẫn ngồi bên bàn làm việc, một chiếc máy tính bỏ túi đặt một bên, một cốc cà phê mới pha cùng một bức thư đặt bên kia. Bức thư đã đến vào sáng nay. Kể từ lúc đó, anh đã phải rất vất vả mới kìm nén được cảm xúc của mình, vì không muốn làm Blue hay Prudence phải lo lắng.
 
 Georgette đang rừ rừ dưới chân Alfie, và anh liền bế bổng con mèo lên, thầm biết ơn hơi ấm từ nó khi anh cầm lại bức thư và đọc lại một lần nữa.
 

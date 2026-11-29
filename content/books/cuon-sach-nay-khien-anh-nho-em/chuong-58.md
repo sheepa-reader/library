@@ -114,7 +114,7 @@ Những ký ức khác từ vài tháng qua lại lướt qua tâm trí cô. Alf
 
 Alfie luồn tay vào mái tóc rối bù, khiến những lọn tóc dựng ngược cả lên.
 
-“Không! Ý tôi là, không phải thế nếu cô không… Chúng ta chỉ là hai người bạn cùng nhau đi du lịch như khách tham quan thôi mà. Đúng chứ?”
+“Không! Ý anh là, không phải thế nếu em không… Chúng ta chỉ là hai người bạn cùng nhau đi du lịch như khách tham quan thôi mà. Đúng chứ?”
 
 “Đúng thế…”
 

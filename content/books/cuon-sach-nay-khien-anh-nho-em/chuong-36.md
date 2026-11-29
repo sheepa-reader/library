@@ -4,7 +4,7 @@
 
 Tháng 5 năm 2018, Tilly được thăng chức
 
-Khi cô vặn nút bần, hương thơm vương vấn của rượu prosecco phảng phất đưa cô trở về ký ức ngày Joe đi làm về với một chai rượu và một bó hoa mẫu đơn khổng lồ, sau khi cô gọi điện thông báo rằng Sade vừa thăng chức cho cô từ trợ lý biên tập lên Biên tập viên Cấp cao. Đêm hôm ấy, họ dự định ăn đồ thừa trong tủ lạnh, nhưng anh khăng khăng tự tay nấu món cô thích nhất: bít-tết kèm khoai tây đút lò và bánh táo nhà làm.
+Khi cô vặn nút bần, hương thơm vương vấn của rượu prosecco phảng phất đưa cô trở về ký ức ngày Joe đi làm về với một chai rượu và một bó hoa mẫu đơn khổng lồ, sau khi cô gọi điện thông báo rằng Sade vừa thăng chức cho cô từ trợ lý biên tập lên biên tập viên tập sự. Đêm hôm ấy, họ dự định ăn đồ thừa trong tủ lạnh, nhưng anh khăng khăng tự tay nấu món cô thích nhất: bít-tết kèm khoai tây đút lò và bánh táo nhà làm.
 
 “Anh biết em làm được mà,” anh nói, siết chặt cô vào lòng. “Kể từ lần đầu tiên gặp em, lúc em cố nài nỉ anh mua nửa hiệu sách dù anh chỉ bước vào đó để tránh mưa. Lúc ấy anh đã biết, nếu có ai nhận ra em nâng niu công việc của mình nhường nào, chắc chắn em sẽ tiến xa. Anh tự hào về em lắm.”
 

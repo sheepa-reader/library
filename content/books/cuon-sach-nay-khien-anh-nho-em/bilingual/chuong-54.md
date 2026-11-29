@@ -174,7 +174,7 @@
 
 <p class="para-en">“We’re supposed to be running the half-marathon together in a few weeks,” Tilly continues, oblivious to the pain between Alfie’s temples, “but I don’t even know if she’s still been training. It’s not been as fun running on my own. And I keep thinking about her. When I was in Scotland, I kept wanting to send photos to her. She would have loved it all in spite of the rain. She’s always been the adventurous one. Maybe that’s why she was so keen to hook me up with some random guy online. Maybe she’s just sick of me being so sad and boring.”</p>
 
-<p class="para-vi-sub">“Lẽ ra hai chị em phải cùng nhau chạy bán marathon sau vài tuần nữa,” Tilly nói tiếp, hoàn toàn phớt lờ cơn đau ở thái dương Alfie, “nhưng em còn chẳng biết con bé có còn tập luyện nữa không. Chạy một mình chẳng vui chút nào cả. Và em cứ nghĩ hoài về nó. Hồi ở Scotland, lúc nào em cũng muốn gửi ảnh cho con bé. Chắc chắn nó sẽ thích tất cả mọi thứ ở đó cho dù trời mưa. Con bé luôn là người thích phiêu lưu mạo hiểm. Có lẽ vì thế nên nó mới nhiệt tình mai mối em với một gã ngẫu nhiên nào đó trên mạng đến vậy. Biết đâu nó chỉ chán ngấy cảnh em cứ mãi buồn bã và tẻ nhạt rồi thì sao.”</p>
+<p class="para-vi-sub">“Lẽ ra hai chị em phải cùng nhau chạy bán marathon sau vài tuần nữa,” Tilly nói tiếp, hoàn toàn không hề hay biết cơn đau ở thái dương Alfie, “nhưng em còn chẳng biết con bé có còn tập luyện nữa không. Chạy một mình chẳng vui chút nào cả. Và em cứ nghĩ hoài về nó. Hồi ở Scotland, lúc nào em cũng muốn gửi ảnh cho con bé. Chắc chắn nó sẽ thích tất cả mọi thứ ở đó cho dù trời mưa. Con bé luôn là người thích phiêu lưu mạo hiểm. Có lẽ vì thế nên nó mới nhiệt tình mai mối em với một gã ngẫu nhiên nào đó trên mạng đến vậy. Biết đâu nó chỉ chán ngấy cảnh em cứ mãi buồn bã và tẻ nhạt rồi thì sao.”</p>
 
 <p class="para-en">Alfie’s stomach clenches at Tilly’s words and her expression as she stares out of the window.</p>
 
@@ -232,7 +232,7 @@
 
 <p class="para-en">“Oh god, did I snore?”</p>
 
-<p class="para-vi-sub">“Ôi trời ơi, em ngủ gục hả?”</p>
+<p class="para-vi-sub">“Ôi trời ơi, em có ngáy không?”</p>
 
 <p class="para-en">Tilly stretches, rolling her shoulders. The car has stopped, and she realizes they are parked outside her flat.</p>
 
@@ -248,7 +248,7 @@
 
 <p class="para-en">Watching Alfie climb out of the car is like witnessing a baby giraffe take its first steps. He ducks his head, just about avoiding hitting the roof, then peels himself out, stretching his long limbs. He reaches for her bags in the car’s boot.</p>
 
-<p class="para-vi-sub">Nhìn Alfie chui ra khỏi xe giống như chứng kiến một chú hươu cao cổ tập đi những bước đầu tiên vậy. Anh cúi đầu xuống, suýt thì tránh được việc va vào mui xe, rồi lách người bước ra, vươn duỗi đôi chân dài. Anh với lấy mấy chiếc túi của cô ở cốp xe.</p>
+<p class="para-vi-sub">Nhìn Alfie chui ra khỏi xe giống như chứng kiến một chú hươu cao cổ tập đi những bước đầu tiên vậy. Anh cúi đầu xuống, vừa kịp tránh không va vào mui xe, rồi lách người bước ra, vươn duỗi đôi chân dài. Anh với lấy mấy chiếc túi của cô ở cốp xe.</p>
 
 <p class="para-en">“I can take those…”</p>
 

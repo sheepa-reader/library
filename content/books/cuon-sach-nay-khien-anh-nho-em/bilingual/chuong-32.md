@@ -252,7 +252,7 @@
 
 <p class="para-en">“At Thanksgiving dinner, of all moments.”</p>
 
-<p class="para-vi-sub">“Vào bữa tối Lễ Tạ ơn, giữa lúc dầu sôi lửa bỏng nhất mới oái oăm chứ.”</p>
+<p class="para-vi-sub">“Vào bữa tối Lễ Tạ ơn, trong tất cả mọi lúc lại chọn đúng lúc đó mới oái oăm chứ.”</p>
 
 <p class="para-en">Memories from that meal come rushing back to her: the smell of turkey and cranberries; how handsome Joe looked in his shirt and chinos, because his mother always liked them to dress up for celebration dinners; and Ellen saying across the table, Are you sure you’ve really thought this through?</p>
 

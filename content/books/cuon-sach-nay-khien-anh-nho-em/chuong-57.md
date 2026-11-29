@@ -4,7 +4,7 @@
 
 “Quả là một phòng khách đơn giản và nhã nhặn làm sao,” Alfie nói khi hướng dẫn viên du lịch Cung điện Buckingham dẫn họ cùng nhóm khách bước vào Phòng Khách Trắng, căn phòng rực rỡ với đèn chùm pha lê, nội thất chạm trổ cầu kỳ và sắc vàng lấp lánh. Mọi bề mặt đều tỏa sáng rực rỡ. Nơi đây có một tấm thảm đỏ hoa văn tinh xảo, những bức tượng cẩm thạch và một cây đại dương cầm mạ vàng rực rỡ được chạm trổ công phu với hình các tiểu thần tình yêu và muông thú. Hướng dẫn viên bắt đầu giải thích nguồn gốc của đồ đạc trong phòng, cả nhóm xúm lại lắng nghe trong khi Tilly và Alfie nán lại ở phía sau.
 
-Tilly diện bộ đồ điệu đà cho dịp đặc biệt: chiếc áo khoác vải tweed khoác ngoài đầm liền họa tiết hoa nhí đỏ, quần tất kem, giày Converse xanh và đôi hoa tai làm từ những chiếc ấm trà nhà búp bê mà cô tìm thấy ở một cửa hàng từ thiện rồi tự tay chế tác thành trang phục. Alfie mặc chiếc áo len dày dặn quen thuộc, lần này là màu nâu gỉ sắt, phối cùng quần jeans xanh chàm vừa vặn trông như mới tinh. Tilly cứ muốn khen trông anh thật bảnh bao nhưng lại kìm lại, nghĩ rằng làm thế có lẽ sẽ khiến anh ngượng chín mặt.
+Tilly diện bộ đồ điệu đà cho dịp đặc biệt: chiếc áo khoác vải tweed khoác ngoài đầm liền họa tiết hoa nhí đỏ, quần tất kem, giày Converse xanh và đôi hoa tai làm từ những chiếc ấm trà nhà búp bê mà cô tìm thấy ở một cửa hàng từ thiện rồi tự tay chế tác thành trang sức. Alfie mặc chiếc áo len dày dặn quen thuộc, lần này là màu nâu gỉ sắt, phối cùng quần jeans xanh chàm vừa vặn trông như mới tinh. Tilly cứ muốn khen trông anh thật bảnh bao nhưng lại kìm lại, nghĩ rằng làm thế có lẽ sẽ khiến anh ngượng chín mặt.
 
 “Đúng vậy, em thấy họ theo đuổi phong cách tối giản và trầm lắng ở đây mà,” cô thì thầm.
 
@@ -74,7 +74,7 @@ Trong vài tiếng đồng hồ, anh thậm chí đã suýt quên bẵng đi đi
 
 Alfie gật đầu.
 
-Họ đã đến tòa nhà hình khối quen thuộc của Tháp Oxo, và anh rẽ khỏi lối đi, hướng thẳng ra một bến tàu nhô ra giữa lòng sông. Tilly bước theo cho đến khi cả hai đứng sóng vai nhau ở tận cùng đầu mút của cầu tàu, Tilly khẽ ôm chặt lấy chiếc áo khoác, mái tóc bay phần phật như dải lụa trong gió. Phía dưới họ, dòng người đang cào tìm vỏ sò trên bãi đá, và những chiếc thuyền xập xình xuôi ngược trên sông.
+Họ đã đến tòa nhà bằng gạch quen thuộc của Tháp Oxo, và anh rẽ khỏi lối đi, hướng thẳng ra một bến tàu nhô ra giữa lòng sông. Tilly bước theo cho đến khi cả hai đứng sóng vai nhau ở tận cùng đầu mút của cầu tàu, Tilly khẽ ôm chặt lấy chiếc áo khoác, mái tóc bay phần phật như dải lụa trong gió. Phía dưới họ, dòng người đang cào tìm vỏ sò trên bãi đá, và những chiếc thuyền xập xình xuôi ngược trên sông.
 
 “Rồi chuyện gì đã xảy ra?” Tilly hỏi.
 

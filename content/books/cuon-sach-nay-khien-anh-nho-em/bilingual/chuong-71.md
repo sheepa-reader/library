@@ -68,7 +68,7 @@
 
 <p class="para-en">Tash reaches out to rub their mum’s arm. “Mum, you did everything you could. You were grieving too—you’d just lost your husband. But I feel it, too, like I wasn’t there for you enough, Alfie…”</p>
 
-<p class="para-vi-sub">Tash với tay xoa bóp cánh tay mẹ. “Mẹ ơi, mẹ đã làm tất cả những gì có thể rồi. Mẹ cũng đang đau buồn mà, mẹ vừa mới mất đi người chồng cơ mà. Nhưng em cũng thấy thế, cứ như thể chị đã không ở bên cạnh em đủ nhiều, Alfie à…”</p>
+<p class="para-vi-sub">Tash với tay xoa bóp cánh tay mẹ. “Mẹ ơi, mẹ đã làm tất cả những gì có thể rồi. Mẹ cũng đang đau buồn mà, mẹ vừa mới mất đi người chồng cơ mà. Nhưng con cũng thấy thế, cứ như thể con đã không ở bên cạnh anh đủ nhiều, Alfie à…”</p>
 
 <p class="para-en">“Don’t be silly, Tash. You were about to have a baby. And, Mum, you know I didn’t mind taking over the shop. I wanted to.”</p>
 

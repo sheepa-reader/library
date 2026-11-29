@@ -208,7 +208,7 @@
 
 <p class="para-en">John: Count me in! Just home safely. I think I may be a little tipsy! An enchanting evening, nonetheless.</p>
 
-<p class="para-vi-sub">John: Cho Amirah tham gia với! Vừa về đến nhà an toàn rồi. Hình như tôi hơi ngà ngà say thì phải! Dù sao thì cũng là một buổi tối thật mê hoặc.</p>
+<p class="para-vi-sub">John: Cho tôi tham gia với! Vừa về đến nhà an toàn rồi. Hình như tôi hơi ngà ngà say thì phải! Dù sao thì cũng là một buổi tối thật mê hoặc.</p>
 
 <p class="para-en">Cécile: Agreed! Thank you all for coming.</p>
 
@@ -228,7 +228,7 @@
 
 <p class="para-en">Cécile: Say yes! John is being modest, his place is ENORMOUS and his library is directly opposite the tour Eiffel. Magnifique! And I’d love to show you some of my favorite bookshops in Paris. You must see Librairie Jousseaume in the Galerie Vivienne—it’s the most charming place.</p>
 
-<p class="para-vi-sub">Cécile: Đồng ý đi! John cứ khiêm tốn thế thôi, nhà của anh ấy rộng rãi kinh khủng và thư viện thì nằm ngay đối diện tháp Eiffel. Magnifique! Và tớ rất thích dẫn cậu ghé thăm vài hiệu sách yêu thích của tớ ở Paris. Cậu nhất định phải tới Hiệu sách Librairie Jousseaume trong Galerie Vivienne, đó là nơi duyên dáng nhất trên đời đấy.</p>
+<p class="para-vi-sub">Cécile: Đồng ý đi! John cứ khiêm tốn thế thôi, nhà của bác ấy rộng rãi kinh khủng và thư viện thì nằm ngay đối diện tháp Eiffel. Magnifique! Và tớ rất thích dẫn cậu ghé thăm vài hiệu sách yêu thích của tớ ở Paris. Cậu nhất định phải tới Hiệu sách Librairie Jousseaume trong Galerie Vivienne, đó là nơi duyên dáng nhất trên đời đấy.</p>
 
 <p class="para-en">Pierre: I’d recommend a walk along the Canal Saint-Martin. It’s trés jolie at this time of year.</p>
 

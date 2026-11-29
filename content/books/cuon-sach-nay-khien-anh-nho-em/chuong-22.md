@@ -4,7 +4,7 @@
 
 **Hiệu sách Book Lane gợi ý:**
 
-**Paris, Alfie yêu em**
+**Paris, je t’aime**
 
 Hiệu sách nhỏ ở Paris , Nina George
 

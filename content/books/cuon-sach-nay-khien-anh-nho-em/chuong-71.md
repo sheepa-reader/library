@@ -34,7 +34,7 @@ Lúc ấy Alfie ngước lên, ánh mắt sắc lẹm. Anh bắt gặp mẹ và 
 
 “À, mẹ vẫn luôn cảm thấy dằn vặt vì cách mẹ xoay sở mọi chuyện sau khi bố con qua đời. Lúc đó mẹ quá suy sụp nên đã để gánh nặng đè nặng lên vai con.”
 
-Tash với tay xoa bóp cánh tay mẹ. “Mẹ ơi, mẹ đã làm tất cả những gì có thể rồi. Mẹ cũng đang đau buồn mà, mẹ vừa mới mất đi người chồng cơ mà. Nhưng em cũng thấy thế, cứ như thể chị đã không ở bên cạnh em đủ nhiều, Alfie à…”
+Tash với tay xoa bóp cánh tay mẹ. “Mẹ ơi, mẹ đã làm tất cả những gì có thể rồi. Mẹ cũng đang đau buồn mà, mẹ vừa mới mất đi người chồng cơ mà. Nhưng con cũng thấy thế, cứ như thể con đã không ở bên cạnh anh đủ nhiều, Alfie à…”
 
 “Đừng ngốc thế, Tash. Lúc đó em chuẩn bị sinh em bé cơ mà. Còn mẹ, mẹ biết con không hề phiền lòng khi tiếp quản cửa hàng mà. Con tự nguyện cơ mà.”
 

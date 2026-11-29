@@ -8,7 +8,7 @@ Anh mở khóa cửa, và cô đây rồi, vẫn chiếc khăn quàng cổ bảy
 
 “Tôi đến sớm quá phải không?” cô cất lời hơi hụt hơi một chút, liếc nhìn chiếc đồng hồ dây da màu xanh lá trên cổ tay. “Tôi cứ hy vọng sẽ lấy được cuốn sách tiếp theo trên đường đến chỗ làm. Nhưng nếu anh chưa mở cửa, tôi có thể quay lại sau hoặc ngày mai...”
 
-“Đừng lo, tôi vừa mới mở cửa thôi,” anh nói.
+“Đừng lo, tôi vừa mới mở cửa thôi,” anh nói dối.
 
 Cô bước theo anh vào trong, còn anh tiến thẳng đến kệ sách chờ khách đến lấy. Khi anh quay người lại, cô đang đứng cạnh khu sách phi hư cấu, rút một cuốn sách ra khỏi kệ rồi đặt nó ra vị trí dễ thấy hơn với phần bìa hướng ra ngoài.
 

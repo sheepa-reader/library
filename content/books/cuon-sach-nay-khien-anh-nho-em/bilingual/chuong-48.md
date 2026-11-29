@@ -88,7 +88,7 @@
 
 <p class="para-en">Alfie stares at his computer screen. The bookshop is closed for the evening, and outside he can see people walking in the sunshine, perhaps heading to the pub or the park. But he sits at his desk, a calculator to one side and a fresh mug of coffee and a letter on the other. The letter arrived this morning. Since then he’s had to work hard to control his emotions, not wanting to worry Blue or Prudence.</p>
 
-<p class="para-vi-sub">Alfie đờ đẫn nhìn màn hình máy tính của mình. Tiệm sách đã đóng cửa tối muộn, và bên ngoài, anh có thể thấy mọi người đang đi dạo dưới ánh nắng, có lẽ đang hướng tới quán pub hoặc công viên. Nhưng anh vẫn ngồi bên bàn làm việc, một chiếc máy tính xách tay đặt một bên, một cốc cà phê mới pha cùng một bức thư đặt bên kia. Bức thư đã đến vào sáng nay. Kể từ lúc đó, anh đã phải rất vất vả mới kìm nén được cảm xúc của mình, vì không muốn làm Blue hay Prudence phải lo lắng.</p>
+<p class="para-vi-sub">Alfie đờ đẫn nhìn màn hình máy tính của mình. Tiệm sách đã đóng cửa tối muộn, và bên ngoài, anh có thể thấy mọi người đang đi dạo dưới ánh nắng, có lẽ đang hướng tới quán pub hoặc công viên. Nhưng anh vẫn ngồi bên bàn làm việc, một chiếc máy tính bỏ túi đặt một bên, một cốc cà phê mới pha cùng một bức thư đặt bên kia. Bức thư đã đến vào sáng nay. Kể từ lúc đó, anh đã phải rất vất vả mới kìm nén được cảm xúc của mình, vì không muốn làm Blue hay Prudence phải lo lắng.</p>
 
 <p class="para-en">Georgette purrs at his feet, and he scoops her up, grateful for the warmth of her as he picks the letter up again and reads it.</p>
 

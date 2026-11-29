@@ -16,7 +16,7 @@
 
 <p class="para-en">“Don’t worry, I was just opening up,” he lies.</p>
 
-<p class="para-vi-sub">“Đừng lo, tôi vừa mới mở cửa thôi,” anh nói.</p>
+<p class="para-vi-sub">“Đừng lo, tôi vừa mới mở cửa thôi,” anh nói dối.</p>
 
 <p class="para-en">She follows him inside, and he heads immediately for the collection shelf. When he turns around, she is standing by the nonfiction section pulling a book out from the shelf and moving it to a more prominent position, cover facing out.</p>
 

@@ -152,7 +152,7 @@
 
 <p class="para-en">“Kiss me, Alfie.” Her voice is lower and raspier than he’s ever heard, and it does something to him, making him forget everything else but the feel of her soft hair between his fingers as he places a hand at the back of her neck and dips his mouth down to meet hers. She tastes like lipstick and pink cocktails. Inside, the wedding band sings a song about fireworks as Alfie feels them explode in his chest.</p>
 
-<p class="para-vi-sub">“Hôn em đi, Alfie.” Giọng Tilly trầm và khàn hơn bất cứ lần nào Alfie từng nghe, và điều đó tác động mạnh mẽ đến anh, khiến anh quên sạch mọi thứ trên đời ngoài cảm giác mái tóc mềm mại của cô lùa qua những ngón tay khi anh đặt một bàn tay lên gáy cô rồi cúi xuống chạm môi vào môi cô. Tilly mang hương vị của son môi và những ly cocktail màu hồng. Sâu thẳm bên trong, muôn vàn tiếng chuông ngân lên hòa cùng những chùm pháo hoa rực rỡ bùng nổ trong lồng ngực Alfie.</p>
+<p class="para-vi-sub">“Hôn em đi, Alfie.” Giọng Tilly trầm và khàn hơn bất cứ lần nào Alfie từng nghe, và điều đó tác động mạnh mẽ đến anh, khiến anh quên sạch mọi thứ trên đời ngoài cảm giác mái tóc mềm mại của cô lùa qua những ngón tay khi anh đặt một bàn tay lên gáy cô rồi cúi xuống chạm môi vào môi cô. Tilly mang hương vị của son môi và những ly cocktail màu hồng. Bên trong, ban nhạc đám cưới hát một bài hát về pháo hoa khi Alfie cảm thấy pháo hoa đang bùng nổ trong lồng ngực mình.</p>
 
 <hr class="scene-break"/>
 
@@ -202,7 +202,7 @@
 
 <p class="para-en">“Not sure I can manage that, but how about two mojitos?”</p>
 
-<p class="para-vi-sub">“Không chắc là anh chịu nổi khoản đó đâu, nhưng hai ly mojitos thì sao nhỉ?”</p>
+<p class="para-vi-sub">“Không chắc là em lo được vụ đó đâu, nhưng hai ly mojitos thì sao nhỉ?”</p>
 
 <p class="para-en">“I can go,” he says, moving as if to leave, but she lifts a hand to his chest.</p>
 
@@ -290,7 +290,7 @@
 
 <p class="para-en">“Hey, Tils. Alfie said to say he’s sorry but he had to go. I think the cocktails might not have agreed with him…I might have had one too many myself…”</p>
 
-<p class="para-vi-sub">“Ê, Tils. Alfie nhờ nhắn là anh ấy xin lỗi vì có việc phải đi trước. Em nghĩ mấy ly cocktail hình như không hợp với dạ dày của anh ấy cho lắm… mà bản thân em đây cũng hơi quá chén rồi đấy…”</p>
+<p class="para-vi-sub">“Ê, Tils. Alfie nhờ nhắn là anh ấy xin lỗi vì có việc phải đi trước. Anh nghĩ mấy ly cocktail hình như không hợp với dạ dày của cậu ấy cho lắm… mà bản thân anh đây cũng hơi quá chén rồi đấy…”</p>
 
 <p class="para-en">She places the drinks down on a table, smoothing her hair from where it is still tangled from Alfie’s hands. She recalls the sound of his throaty groans and the feeling of his hand cupping her face. But he must have regretted the kiss. And maybe he is right. Maybe it’s for the best. Where could it have led, really?</p>
 

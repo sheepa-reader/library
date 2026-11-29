@@ -4,7 +4,7 @@
 
 Vào buổi sáng ngày giỗ đầu của Joe, Tilly bừng tỉnh giấc vào lúc bình minh sau một cơn ác mộng. Trong giấc mơ ấy, cô và Joe đã cãi nhau.
 
-Em chưa bao giờ hiểu... Anh đã dừng lại dù chỉ một khoảnh khắc để nghĩ xem anh muốn gì chưa...
+Em chưa bao giờ hiểu... Anh đã dừng lại dù chỉ một khoảnh khắc để nghĩ xem em muốn gì chưa...
 
 Mồ hôi bết vào tóc Tilly. Ngôi nhà chìm trong tĩnh lặng, căn phòng ngủ vẫn tối mờ. Cô lập tức nhận ra hai điều: cô sẽ chẳng thể chợp mắt lại được nữa, và cô cần phải ra khỏi nhà. Ngay bây giờ. Có lẽ cô sẽ có thể thở được khi ở ngoài trời.
 

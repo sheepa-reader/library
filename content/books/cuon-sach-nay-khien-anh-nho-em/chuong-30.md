@@ -16,7 +16,7 @@ Qua vai vị khách, Alfie có thể thấy Prudence đang đưa cuốn sách th
 
 “Lựa chọn tuyệt vời,” Alfie đáp lời, nhận thấy Tilly đang nhìn về phía mình, cuốn sách mới nhất của cô kẹp dưới cánh tay. Anh hy vọng cô có thể ở lại lâu hơn một chút để chính mình được nghe kể về những chuyến phiêu lưu và thậm chí có cơ hội thấy cô mở cuốn sách của tháng này, nhưng trước khi anh kịp nói chuyện với cô, cô đã vẫy tay chào và rời đi, để lại phảng phất hương thơm của táo và vani.
 
-“Cậu có nghe tin Quán rượu Fred's Café sắp đóng cửa không thế?” vị khách hàng cất lời khi thanh toán tiền sách.
+“Cậu có nghe tin Quán cà phê Fred's Café sắp đóng cửa không thế?” vị khách hàng cất lời khi thanh toán tiền sách.
 
 “Ồ không, tệ thật đấy,” Prudence lên tiếng từ khu vực thiếu nhi, nơi bà đang sắp xếp lại những cuốn sách tranh sau khi một đứa trẻ tập đi quyết định lôi từng cuốn một khỏi kệ. Prudence từng đề nghị chuyển những cuốn sách thiếu nhi lên một chiếc kệ cao hơn, nhưng Alfie nghĩ điều đó làm mất đi ý nghĩa vốn có. Những khách hàng nhỏ tuổi nhất của anh có thể gây ra chút bừa bộn, nhưng anh muốn chúng lớn lên với suy nghĩ sách là những thứ có thể chạm vào, có thể chơi đùa và tận hưởng.
 
@@ -42,7 +42,7 @@ Ngay khi họ rời đi, Prudence liền thở dài ngao ngán.
 
 “Chuyện đó hầu như không bao giờ xảy ra đâu,” Alfie nói dối, nuốt khan một cái.
 
-Sự thật là khi nhìn thấy tấm biển Đóng Cửa trên ô cửa sổ của Quán rượu Fred's Café, anh cũng đã vô cùng dao động. Anh nhớ khoảnh khắc người cha đưa mình đến đó khi còn nhỏ. Quán cà phê ấy là một phần của Primrose Hill, giống như bốt điện thoại màu đỏ ở cuối con phố và những ngôi nhà sơn màu pastel. Giống như Hiệu sách Book Lane.
+Sự thật là khi nhìn thấy tấm biển Đóng Cửa trên ô cửa sổ của Quán cà phê Fred's Café, anh cũng đã vô cùng dao động. Anh nhớ khoảnh khắc người cha đưa mình đến đó khi còn nhỏ. Quán cà phê ấy là một phần của Primrose Hill, giống như bốt điện thoại màu đỏ ở cuối con phố và những ngôi nhà sơn màu pastel. Giống như Hiệu sách Book Lane.
 
 Bàn tay anh lướt qua những cuộn ruy băng được cất phía sau bàn làm việc. Anh chọn một màu vàng rực rỡ, tự hỏi liệu người thân của vị khách này có trân trọng nó hay đây chỉ là một sự hoài phí thời gian. Và tiền bạc. Nhưng tiệm sách vẫn luôn gói các đơn hàng bằng ruy băng kể từ khi anh còn nhớ được. Đó chỉ là một trong những điều nhỏ nhoi mà anh chưa từng muốn buông bỏ, quyết tâm giữ cho tiệm sách mãi như nguyên bản từ trước đến nay.
 

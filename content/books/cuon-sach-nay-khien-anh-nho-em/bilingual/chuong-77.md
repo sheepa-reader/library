@@ -10,7 +10,7 @@
 
 <p class="para-en">This Book Made Me Think of You is a celebration of bookshops and booksellers. Do you have a favorite bookshop? Do you think bookshops are important? If so, why? What challenges do you think bookshops currently face? And do you think you would like to run or work in a bookshop like Alfie?</p>
 
-<p class="para-vi-sub">Cuốn sách này làm Alfie nhớ đến bạn là một lời ca ngợi dành cho các hiệu sách và những người làm nghề bán sách. Bạn có một hiệu sách yêu thích nào không? Bạn có nghĩ các hiệu sách đóng vai trò quan trọng không? Nếu có, tại sao lại như vậy? Bạn nghĩ các hiệu sách hiện đang phải đối mặt với những thử thách gì? Và bạn có muốn quản lý hoặc làm việc trong một hiệu sách giống như Alfie Lane không?</p>
+<p class="para-vi-sub">Cuốn sách này khiến anh nhớ em là một lời ca ngợi dành cho các hiệu sách và những người làm nghề bán sách. Bạn có một hiệu sách yêu thích nào không? Bạn có nghĩ các hiệu sách đóng vai trò quan trọng không? Nếu có, tại sao lại như vậy? Bạn nghĩ các hiệu sách hiện đang phải đối mặt với những thử thách gì? Và bạn có muốn quản lý hoặc làm việc trong một hiệu sách giống như Alfie Lane không?</p>
 
 <p class="para-en">The book is split into the months of the year. Did you have a favorite month?</p>
 

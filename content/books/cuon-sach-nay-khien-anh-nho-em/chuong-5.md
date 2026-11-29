@@ -48,7 +48,7 @@ Vị nha sĩ tuôn ra một loạt các chứng bệnh nghe thản nhiên như t
 
 “Nhưng răng miệng của cô thì có vẻ ổn đấy,” bà nói thêm với giọng bâng quơ, rồi rút tay ra khỏi miệng Tilly.
 
-“Vậy thì nhẹ nhõm quá.” Tilly nhấc chân khỏi ghế, đôi bốt da màu nâu với phần dây buộc đỏ chạm xuống sàn nhà bóng loáng. Cô vén mái tóc đỏ dài ra sau tai và khoác vội chiếc áo khoác vải tuýt đính những chiếc cúc màu mè lệch tông, tự nghĩ thật kỳ lạ khi người phụ nữ này vừa đứng gần đến mức Tilly nhận ra đôi môi nứt nẻ và ngửi thấy mùi nước hoa thoang hương hoa tử đinh hương của bà ấy, thế mà có lẽ họ sẽ chẳng còn gặp lại nhau trong ít nhất một năm nữa. Thậm chí cô còn chẳng biết tên riêng của bác sĩ Jafari.
+“Vậy thì nhẹ nhõm quá.” Tilly nhấc chân khỏi ghế, đôi bốt da màu nâu với phần dây buộc đỏ chạm xuống sàn nhà bóng loáng. Cô vén mái tóc đỏ dài ra sau tai và khoác vội chiếc áo khoác vải tuýt đính những chiếc cúc màu mè lệch tông, tự nghĩ thật kỳ lạ khi người phụ nữ này vừa đứng gần đến mức Tilly nhận ra đôi môi nứt nẻ và ngửi thấy mùi nước hoa thoang thoảng hương hoa violet của bà ấy, thế mà có lẽ họ sẽ chẳng còn gặp lại nhau trong ít nhất một năm nữa. Thậm chí cô còn chẳng biết tên riêng của bác sĩ Jafari.
 
 “Xin lỗi cô,” bác sĩ Jafari nói, “hình như điện thoại của cô đang reo.”
 

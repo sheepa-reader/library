@@ -120,11 +120,11 @@ Chúc mừng sinh nhật em! Chắc giờ này em đã biết về món quà anh
 
 Ước gì anh có thể làm bánh kếp cho em và trực tiếp chúc mừng sinh nhật em, nhưng anh hy vọng món quà này sẽ là điều tuyệt vời thay thế ở thời điểm hiện tại.
 
-Anh biết em đã ngừng đọc sách từ khi anh nhận chẩn đoán bệnh. Em bảo với anh rằng em không thể nào tập trung đọc được nữa và anh hiểu điều đó, nhưng nó vẫn khiến anh vô cùng buồn lòng. Chừng nào anh còn biết đến em (và từ rất lâu trước đó nữa), em vẫn luôn là một người đọc sách. Đó chính là con người em. Em cần những cuốn sách, cô chuột thư viện của anh ạ. Và anh đoán rằng bây giờ hơn lúc nào hết, em lại càng cần chúng biết bao.
+Anh biết em đã ngừng đọc sách từ khi anh nhận chẩn đoán bệnh. Em bảo với anh rằng em không thể nào tập trung đọc được nữa và anh hiểu điều đó, nhưng nó vẫn khiến anh vô cùng buồn lòng. Từ lúc anh quen em đến nay (và từ rất lâu trước đó nữa), em vẫn luôn là một người đọc sách. Đó chính là con người em. Em cần những cuốn sách, cô chuột thư viện của anh ạ. Và anh đoán rằng bây giờ hơn lúc nào hết, em lại càng cần chúng biết bao.
 
 Anh nhớ có lần mình từng hỏi tại sao em lại yêu sách đến vậy và em đã trả lời rằng sách có thể thay đổi cuộc đời. Anh quyết tâm rằng những cuốn sách này sẽ thay đổi cuộc đời em.
 
-Anh đã chọn mở đầu bằng một cuốn sách luôn khiến anh nghĩ về em. Cuốn sách đầu tiên của em sao có thể là cuốn nào khác ngoài cuốn này chứ? Anh hy vọng việc đọc cuốn sách mang chính tên mình sẽ gợi nhắc em nhớ về cách thức và lý do vì sao em lại trở thành một người đọc sách. Và rằng cô bé Matilda của Roald Dahl có thể khiến nụ cười nở lại trên môi em.
+Anh đã chọn mở đầu bằng một cuốn sách luôn khiến anh nghĩ về em. Cuốn sách đầu tiên của em sao có thể là cuốn nào khác ngoài cuốn này chứ? Anh hy vọng việc đọc cuốn sách mang chính tên mình sẽ gợi nhắc em nhớ về cách thức và lý do vì sao em lại trở thành một người đọc sách. Và rằng cô bé Matilda của Roald Dahl có thể khiến cô bé Matilda của anh mỉm cười trở lại.
 
 Anh yêu em.
 

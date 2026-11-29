@@ -12,7 +12,7 @@
 
 <p class="para-en">“When I heard ‘pasta,’ I thought of you,” Harper said on the phone. “The place looks incredible. It’s a villa in the middle of nowhere. Wouldn’t it be fun to go away together again? It will mean being away over Joe’s anniversary though. But I thought we could mark it in some way there? And I’ll be there to support you.”</p>
 
-<p class="para-vi-sub">“Nghe đến chữ ‘mì ống’ là em nghĩ ngay đến chị,” Harper nói qua điện thoại. “Khung cảnh ở đó trông tuyệt lắm. Một căn biệt thự giữa chốn thâm sơn cùng cốc. Chẳng phải sẽ rất vui nếu hai chị em mình lại được đi du lịch cùng nhau sao? Dù sao thì chuyến đi cũng trùng vào ngày giỗ của Joe. Nhưng em nghĩ tụi mình có thể làm gì đó để tưởng nhớ anh ấy ở trển? Và em sẽ ở đó để đồng hành cùng chị.”</p>
+<p class="para-vi-sub">“Nghe đến chữ ‘mì ống’ là em nghĩ ngay đến chị,” Harper nói qua điện thoại. “Khung cảnh ở đó trông tuyệt lắm. Một căn biệt thự giữa chốn thâm sơn cùng cốc. Chẳng phải sẽ rất vui nếu hai chị em mình lại được đi du lịch cùng nhau sao? Dù sao thì chuyến đi cũng trùng vào ngày giỗ của Joe. Nhưng em nghĩ tụi mình có thể làm gì đó để tưởng nhớ anh ấy ở đó? Và em sẽ ở đó để đồng hành cùng chị.”</p>
 
 <p class="para-en">Ever since turning down the invitation to join Joe’s family, Tilly has been uncertain about how to commemorate the day. She knew her parents would offer to come and visit or invite her to Hay for the weekend, but she isn’t sure she could face their worry and well-meaning but sometimes smothering care. She had been leaning toward spending the day alone, but as soon as Harper suggested the trip, she realized that her sister was whom Tilly wanted with her on what she knew would be a painful day.</p>
 
@@ -162,7 +162,7 @@
 
 <p class="para-en">Her sister’s voice is tight with tension, completely different from the carefree voice she has used all day. Through the wall Tilly hears a defeated sigh that sounds very much not like Harper.</p>
 
-<p class="para-vi-sub">Giọng em gái cô căng cứng đầy vẻ áp lực, hoàn toàn khác với giọng điệu vô tư lự mà cô vẫn dùng suốt cả ngày. Vách tường cách âm truyền sang tiếng thở dài đầy bất lực nghe chẳng giống Harper chút nào.</p>
+<p class="para-vi-sub">Giọng em gái cô căng cứng đầy vẻ áp lực, hoàn toàn khác với giọng điệu vô tư lự mà cô vẫn dùng suốt cả ngày. Xuyên qua bức tường truyền sang tiếng thở dài đầy bất lực nghe chẳng giống Harper chút nào.</p>
 
 <p class="para-en">“Now isn’t the right time…”</p>
 

@@ -80,7 +80,7 @@
 
 <p class="para-en">“There are,” Alfie replies with a laugh. He strokes the book’s page and says, “I always thought it was either-or. Either take over the bookshop or see the world, but maybe…maybe I can have both.”</p>
 
-<p class="para-vi-sub">Alfie bật cười đáp: “Đúng vậy.” Anh vuốt ve trang sách rồi nói: “Anh vẫn luôn nghĩ đó là câu hỏi một mất một còn. Hoặc là tiếp quản hiệu sách, hoặc là đi ngắm nhìn thế giới, nhưng có lẽ… có lẽ anh có thể có được cả hai.”</p>
+<p class="para-vi-sub">Alfie bật cười đáp: “Đúng vậy.” Anh vuốt ve trang sách rồi nói: “Anh vẫn luôn nghĩ đó là chuyện chỉ được chọn một trong hai. Hoặc là tiếp quản hiệu sách, hoặc là đi ngắm nhìn thế giới, nhưng có lẽ… có lẽ anh có thể có được cả hai.”</p>
 
 <p class="para-en">“You’ve got some pretty great staff,” says Tilly with a smile. “I think they can handle taking on more responsibility. Maybe they’d even enjoy it.”</p>
 

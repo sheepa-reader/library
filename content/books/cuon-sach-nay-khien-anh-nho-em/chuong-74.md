@@ -40,7 +40,7 @@ Alfie nghẹn ngào đáp: “Nó tuyệt vời quá, cảm ơn em. Và em nói 
 
 Tilly nói khi anh dừng lại ở loạt ảnh chụp những đỉnh núi: “Ngoài kia có rất nhiều hòn núi tuyệt đẹp đấy.”
 
-Alfie bật cười đáp: “Đúng vậy.” Anh vuốt ve trang sách rồi nói: “Anh vẫn luôn nghĩ đó là câu hỏi một mất một còn. Hoặc là tiếp quản hiệu sách, hoặc là đi ngắm nhìn thế giới, nhưng có lẽ… có lẽ anh có thể có được cả hai.”
+Alfie bật cười đáp: “Đúng vậy.” Anh vuốt ve trang sách rồi nói: “Anh vẫn luôn nghĩ đó là chuyện chỉ được chọn một trong hai. Hoặc là tiếp quản hiệu sách, hoặc là đi ngắm nhìn thế giới, nhưng có lẽ… có lẽ anh có thể có được cả hai.”
 
 Tilly mỉm cười bảo: “Anh đang có những nhân viên vô cùng tuyệt vời cơ mà. Em tin họ có thể gánh vác thêm trách nhiệm. Biết đâu họ còn thấy thích thú nữa ấy chứ.”
 

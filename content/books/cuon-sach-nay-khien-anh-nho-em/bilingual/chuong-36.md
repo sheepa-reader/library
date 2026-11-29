@@ -8,7 +8,7 @@
 
 <p class="para-en">As she handles the cork, she gets a waft of the lingering smell of prosecco and a memory of Joe coming home from work with a bottle and an enormous bunch of peonies after she’d called to tell him Sade had promoted her from editorial assistant to junior editor. They’d been planning on eating leftovers for dinner that night, but he insisted on cooking her favorite meal instead: steak with dauphinoise potatoes followed by homemade apple pie.</p>
 
-<p class="para-vi-sub">Khi cô vặn nút bần, hương thơm vương vấn của rượu prosecco phảng phất đưa cô trở về ký ức ngày Joe đi làm về với một chai rượu và một bó hoa mẫu đơn khổng lồ, sau khi cô gọi điện thông báo rằng Sade vừa thăng chức cho cô từ trợ lý biên tập lên Biên tập viên Cấp cao. Đêm hôm ấy, họ dự định ăn đồ thừa trong tủ lạnh, nhưng anh khăng khăng tự tay nấu món cô thích nhất: bít-tết kèm khoai tây đút lò và bánh táo nhà làm.</p>
+<p class="para-vi-sub">Khi cô vặn nút bần, hương thơm vương vấn của rượu prosecco phảng phất đưa cô trở về ký ức ngày Joe đi làm về với một chai rượu và một bó hoa mẫu đơn khổng lồ, sau khi cô gọi điện thông báo rằng Sade vừa thăng chức cho cô từ trợ lý biên tập lên biên tập viên tập sự. Đêm hôm ấy, họ dự định ăn đồ thừa trong tủ lạnh, nhưng anh khăng khăng tự tay nấu món cô thích nhất: bít-tết kèm khoai tây đút lò và bánh táo nhà làm.</p>
 
 <p class="para-en">“I knew you could do it,” he’d told her, holding her tightly. “Ever since the first time I met you and you tried to persuade me to buy half the bookshop when I’d only stepped in there to get out of the rain. I knew then that if anyone could see how much you cared about what you do, then you were bound to go far. I’m so proud of you.”</p>
 

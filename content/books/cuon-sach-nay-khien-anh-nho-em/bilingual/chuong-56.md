@@ -302,4 +302,3 @@
 
 <p class="para-en">He gives in to the hugs, the feel of their warmth and love seeping into him. Then he wriggles away, clearing his throat and running a hand through his messy hair.</p>
 
-<p class="para-vi-sub">“Thôi nào, đống sách này tự chúng có chịu nhảy ra khỏi thùng đâu.”</p>

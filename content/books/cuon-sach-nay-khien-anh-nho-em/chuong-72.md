@@ -88,6 +88,6 @@ Tilly nhìn Alfie đầy ngập ngừng. Khi ánh mắt họ chạm nhau, điề
 
 “Không,” Tilly đáp. “Nhưng điều đó không có nghĩa là tiệm sách này không quan trọng với em. Và em nghĩ mình chẳng phải là người duy nhất cảm thấy như vậy. Anh cần phải nhìn nhận điều đó, Alfie. Em biết anh cảm thấy việc tiệm sách đóng cửa giống như một dạng thất bại. Rằng chính anh là kẻ thất bại.” Alfie khẽ nhăn mặt trước sự thấu hiểu đến mức sắc sảo trong lời nói của cô.
 
-“Nhưng anh không phải thế,” cô quả quyết nói. “Anh đã tạo ra những ảnh hưởng sâu sắc, Alfie Lane ạ, dường như anh không phải lúc nào cũng nhận ra điều đó. Nhưng hy vọng là ngày hôm nay, anh sẽ thấy được.”
+“Nhưng anh không phải thế,” cô quả quyết nói. “Anh đã tạo ra những ảnh hưởng sâu sắc, Alfie Lane ạ, ngay cả khi anh không phải lúc nào cũng nhận ra điều đó. Nhưng hy vọng là ngày hôm nay, anh sẽ thấy được.”
 
 Alfie chẳng biết phải đáp lại thế nào. Thế là thay vào đó, anh mở tung cánh cửa, để những vị khách bước vào tiệm thêm một lần cuối cùng.

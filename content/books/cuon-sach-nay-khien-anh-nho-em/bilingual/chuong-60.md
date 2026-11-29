@@ -100,7 +100,7 @@
 
 <p class="para-en">“It’s no good. I don’t think I can run.”</p>
 
-<p class="para-vi-sub">“Không ổn rồi. Em nghĩ chị không thể chạy được nữa đâu.”</p>
+<p class="para-vi-sub">“Không ổn rồi. Em không nghĩ mình có thể chạy được nữa đâu.”</p>
 
 <p class="para-en">“No one said we had to run. We’re not far off now, we can walk the last bit. You’ll still be finishing a half-marathon.”</p>
 
@@ -128,7 +128,7 @@
 
 <p class="para-en">“No, you’re right. I’m never doing this again. Only a lunatic would run this far unless they were being chased by a bear.”</p>
 
-<p class="para-vi-sub">“Thôi, chị nói đúng đấy. Em chẳng bao giờ dại dột thế này nữa đâu. Trừ khi bị gấu đuổi, chứ chẳng có kẻ điên nào lại đi bộ xa thế này làm gì.”</p>
+<p class="para-vi-sub">“Thôi, chị nói đúng đấy. Em chẳng bao giờ dại dột thế này nữa đâu. Trừ khi bị gấu đuổi, chứ chẳng có kẻ điên nào lại chạy xa thế này làm gì.”</p>
 
 <p class="para-en">The roar of the spectators grows louder as they drag themselves toward the finish. They are both silent for a moment, their faces lined with the effort of keeping moving.</p>
 

@@ -8,7 +8,7 @@
 
 <p class="para-en">Paris, je t’aime</p>
 
-<p class="para-vi-sub">Paris, Alfie yêu em</p>
+<p class="para-vi-sub">Paris, je t’aime</p>
 
 <p class="para-en">The Little Paris Bookshop , Nina George</p>
 

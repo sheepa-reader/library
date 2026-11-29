@@ -74,7 +74,7 @@ Chủ tiệm xe đạp đứng nhìn theo hai người, Rachel xuất phát trư
 
 <hr class="scene-break"/>
 
-Chỉ vài phút sau khi đặt chân đến Đảo Jura, họ đã chạm mặt một đàn hươu đỏ đang ung dung gặm cỏ bên vệ đường. Những khoảng đồng hoang trải dài ngút ngàn về một phía, còn phía bên kia là biển cả, với bờ đá chỗ gồ ghề, chỗ cát mịn yên bình. Thỉnh thoảng, họ lướt qua vài chiếc thuyền đánh cá, dăm chiếc Land Rover đơn độc và rất nhiều những chú hươu. Ngôi làng duy nhất trên đảo có một khách sạn, hai nhà máy chưng cất và một cửa hàng tạp hóa cộng đồng; khi họ đạp xe ngang qua, nơi này trông hệt như khung cảnh in trên nắp một hộp bánh quy bơ.
+Chỉ vài phút sau khi đặt chân đến Đảo Jura, họ đã chạm mặt một đàn hươu đỏ đang ung dung gặm cỏ bên vệ đường. Những khoảng đồng hoang trải dài ngút ngàn về một phía, còn phía bên kia là biển cả, với bờ đá chỗ gồ ghề, chỗ cát mịn yên bình. Thỉnh thoảng, họ lướt qua vài chiếc thuyền đánh cá, dăm chiếc Land Rover đơn độc và rất nhiều những chú hươu. Ngôi làng duy nhất trên đảo có một khách sạn, hai nhà máy chưng cất và một cửa hàng tạp hóa cộng đồng; khi họ đạp xe ngang qua, nơi này trông hệt như khung cảnh in trên nắp một hộp bánh quy bơ. Họ dừng chân ở khách sạn để ăn một bát khoai tây chiên trong khu vườn nhìn ra mặt nước và đi vệ sinh trước khi tiếp tục hành trình về phía bắc tới vùng hoang sơ hơn của hòn đảo. Họ dừng chân ở khách sạn để ăn một bát khoai tây chiên trong khu vườn nhìn ra mặt nước và đi vệ sinh trước khi tiếp tục hành trình về phía bắc tới vùng hoang sơ hơn của hòn đảo.
 
 Khi Tilly bước từ nhà vệ sinh trở lại khu vườn, cô bắt gặp Rachel đang cặm cụi viết vào một cuốn sổ tay nhỏ.
 

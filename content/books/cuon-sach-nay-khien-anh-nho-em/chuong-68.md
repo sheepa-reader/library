@@ -76,7 +76,7 @@ Alfie khẽ nhướn một bên mày đầy vẻ dò hỏi, đôi mắt ánh lê
 
 “Em chắc chứ?” anh nén giọng hỏi, nghẹn ngào.
 
-“Hôn em đi, Alfie.” Giọng Tilly trầm và khàn hơn bất cứ lần nào Alfie từng nghe, và điều đó tác động mạnh mẽ đến anh, khiến anh quên sạch mọi thứ trên đời ngoài cảm giác mái tóc mềm mại của cô lùa qua những ngón tay khi anh đặt một bàn tay lên gáy cô rồi cúi xuống chạm môi vào môi cô. Tilly mang hương vị của son môi và những ly cocktail màu hồng. Sâu thẳm bên trong, muôn vàn tiếng chuông ngân lên hòa cùng những chùm pháo hoa rực rỡ bùng nổ trong lồng ngực Alfie.
+“Hôn em đi, Alfie.” Giọng Tilly trầm và khàn hơn bất cứ lần nào Alfie từng nghe, và điều đó tác động mạnh mẽ đến anh, khiến anh quên sạch mọi thứ trên đời ngoài cảm giác mái tóc mềm mại của cô lùa qua những ngón tay khi anh đặt một bàn tay lên gáy cô rồi cúi xuống chạm môi vào môi cô. Tilly mang hương vị của son môi và những ly cocktail màu hồng. Bên trong, ban nhạc đám cưới hát một bài hát về pháo hoa khi Alfie cảm thấy pháo hoa đang bùng nổ trong lồng ngực mình.
 
 <hr class="scene-break"/>
 
@@ -102,7 +102,7 @@ Vòng tay Alfie vẫn ôm trọn lấy Tilly, chiếc váy của cô thì nhàu 
 
 “Anh nghĩ mình cần một vòi hoa sen lạnh mới đúng,” Alfie hạ thấp giọng, khiến bụng Tilly được dịp thắt lại.
 
-“Không chắc là anh chịu nổi khoản đó đâu, nhưng hai ly mojitos thì sao nhỉ?”
+“Không chắc là em lo được vụ đó đâu, nhưng hai ly mojitos thì sao nhỉ?”
 
 “Anh đi lấy nhé,” anh nói, làm động tác như muốn rời đi, nhưng cô giơ tay chạm lên ngực anh.
 
@@ -148,7 +148,7 @@ Một tràng cười vang lên từ phía đầu bên kia ban công, khiến Raj
 
 Khi Tilly quay lại cùng đồ uống, Alfie đã rời đi từ lúc nào. Cô đảo mắt tìm kiếm anh khắp ban công, nhưng chỉ thấy mỗi Raj. Anh giơ tay chào cô.
 
-“Ê, Tils. Alfie nhờ nhắn là anh ấy xin lỗi vì có việc phải đi trước. Em nghĩ mấy ly cocktail hình như không hợp với dạ dày của anh ấy cho lắm… mà bản thân em đây cũng hơi quá chén rồi đấy…”
+“Ê, Tils. Alfie nhờ nhắn là anh ấy xin lỗi vì có việc phải đi trước. Anh nghĩ mấy ly cocktail hình như không hợp với dạ dày của cậu ấy cho lắm… mà bản thân anh đây cũng hơi quá chén rồi đấy…”
 
 Cô đặt khay đồ uống xuống bàn, đưa tay vuốt lại mái tóc vẫn còn vương chút rối bời từ đôi bàn tay của Alfie. Cô chợt nhớ lại tiếng rên trầm khàn của anh và cảm giác lòng bàn tay anh đang ôm trọn lấy gò má mình. Nhưng chắc hẳn anh đã hối hận vì nụ hôn đó rồi. Và có lẽ anh đã đúng. Có lẽ thế lại hay hơn. Rốt cuộc thì chuyện đó có thể dẫn đi đến đâu chứ?
 

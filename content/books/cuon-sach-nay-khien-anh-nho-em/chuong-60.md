@@ -50,7 +50,7 @@ Không nói thêm lời nào, Harper vòng tay Tilly qua vai mình, tay kia ôm 
 
 Cả hai bước đi cùng nhau, cổ chân Tilly vẫn nhói buốt nhưng đỡ hơn đôi chút khi không phải dồn toàn bộ trọng lượng cơ thể lên đó.
 
-“Không ổn rồi. Em nghĩ chị không thể chạy được nữa đâu.”
+“Không ổn rồi. Em không nghĩ mình có thể chạy được nữa đâu.”
 
 “Có ai bắt chúng ta phải chạy đâu. Sắp tới đích lắm rồi, đoạn cuối này mình đi bộ cũng được. Chị vẫn được tính là hoàn thành một cuộc đua bán marathon cơ mà.”
 
@@ -64,7 +64,7 @@ Họ cùng nhau bước đi. Rồi bước tiếp bước nữa. Khi họ hòa v
 
 “Lần tới cơ á?”
 
-“Thôi, chị nói đúng đấy. Em chẳng bao giờ dại dột thế này nữa đâu. Trừ khi bị gấu đuổi, chứ chẳng có kẻ điên nào lại đi bộ xa thế này làm gì.”
+“Thôi, chị nói đúng đấy. Em chẳng bao giờ dại dột thế này nữa đâu. Trừ khi bị gấu đuổi, chứ chẳng có kẻ điên nào lại chạy xa thế này làm gì.”
 
 Tiếng hò reo của khán giả mỗi lúc một lớn hơn khi họ lê lết tiến về phía vạch đích. Cả hai im lặng trong chốc lát, trên gương mặt hằn lên vẻ mệt mỏi vì phải cố gắng nhấc chân bước tiếp.
 

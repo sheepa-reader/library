@@ -128,7 +128,7 @@ Khi nhớ lại ngày hôm ấy, khóe mắt Tilly bỗng cay xè, làm mờ đi
 
 “Mẹ chồng cô đã làm gì cơ?” Alfie bất giác thốt lên. Âm thanh ấy kéo Tilly trở về thực tại, về ánh nắng lấp loáng trên mặt nước, những tán cây xào xạc phía trên và sự hiện diện của Alfie bên cạnh, gương mặt anh thoáng nét bàng hoàng.
 
-“Vào bữa tối Lễ Tạ ơn, giữa lúc dầu sôi lửa bỏng nhất mới oái oăm chứ.”
+“Vào bữa tối Lễ Tạ ơn, trong tất cả mọi lúc lại chọn đúng lúc đó mới oái oăm chứ.”
 
 Những ký ức về bữa ăn đó ùa về trong tâm trí cô: mùi thơm của gà tây và quả nam việt quất; Joe trông bảnh bao thế nào trong chiếc áo sơ mi và quần chinos, bởi mẹ anh luôn thích họ ăn mặc chỉn chu trong những bữa tối kỷ niệm; và lời nói của Ellen vang lên từ đầu bàn bên kia, Các con có chắc là đã suy nghĩ thấu đáo chưa?
 

@@ -88,7 +88,7 @@ Biểu cảm của cô tối sầm lại.
 
 Alfie cựa quậy trên ghế, cảm nhận đôi tay siết chặt lấy vô lăng.
 
-“Lẽ ra hai chị em phải cùng nhau chạy bán marathon sau vài tuần nữa,” Tilly nói tiếp, hoàn toàn phớt lờ cơn đau ở thái dương Alfie, “nhưng em còn chẳng biết con bé có còn tập luyện nữa không. Chạy một mình chẳng vui chút nào cả. Và em cứ nghĩ hoài về nó. Hồi ở Scotland, lúc nào em cũng muốn gửi ảnh cho con bé. Chắc chắn nó sẽ thích tất cả mọi thứ ở đó cho dù trời mưa. Con bé luôn là người thích phiêu lưu mạo hiểm. Có lẽ vì thế nên nó mới nhiệt tình mai mối em với một gã ngẫu nhiên nào đó trên mạng đến vậy. Biết đâu nó chỉ chán ngấy cảnh em cứ mãi buồn bã và tẻ nhạt rồi thì sao.”
+“Lẽ ra hai chị em phải cùng nhau chạy bán marathon sau vài tuần nữa,” Tilly nói tiếp, hoàn toàn không hề hay biết cơn đau ở thái dương Alfie, “nhưng em còn chẳng biết con bé có còn tập luyện nữa không. Chạy một mình chẳng vui chút nào cả. Và em cứ nghĩ hoài về nó. Hồi ở Scotland, lúc nào em cũng muốn gửi ảnh cho con bé. Chắc chắn nó sẽ thích tất cả mọi thứ ở đó cho dù trời mưa. Con bé luôn là người thích phiêu lưu mạo hiểm. Có lẽ vì thế nên nó mới nhiệt tình mai mối em với một gã ngẫu nhiên nào đó trên mạng đến vậy. Biết đâu nó chỉ chán ngấy cảnh em cứ mãi buồn bã và tẻ nhạt rồi thì sao.”
 
 Dạ dày Alfie thắt lại trước lời nói của Tilly cùng vẻ mặt thẫn thờ của cô khi nhìn ra ngoài cửa sổ.
 
@@ -118,7 +118,7 @@ Nhưng khi liếc sang nhìn, Alfie thấy đôi mắt cô đã nhắm nghiền,
 
 <hr class="scene-break"/>
 
-“Ôi trời ơi, em ngủ gục hả?”
+“Ôi trời ơi, em có ngáy không?”
 
 Tilly vươn vai, thả lỏng đôi vai. Chiếc xe đã dừng lại, và cô nhận ra họ đang đậu xe ngay trước cửa căn hộ của mình.
 
@@ -126,7 +126,7 @@ Tilly vươn vai, thả lỏng đôi vai. Chiếc xe đã dừng lại, và cô 
 
 “Ôi, ơn trời. Cảm ơn anh vì đã đến đón em lần nữa nhé. Nếu mà đi tàu điện ngầm chắc em ngủ quên rồi trôi dạt ra tận Morden mất.”
 
-Nhìn Alfie chui ra khỏi xe giống như chứng kiến một chú hươu cao cổ tập đi những bước đầu tiên vậy. Anh cúi đầu xuống, suýt thì tránh được việc va vào mui xe, rồi lách người bước ra, vươn duỗi đôi chân dài. Anh với lấy mấy chiếc túi của cô ở cốp xe.
+Nhìn Alfie chui ra khỏi xe giống như chứng kiến một chú hươu cao cổ tập đi những bước đầu tiên vậy. Anh cúi đầu xuống, vừa kịp tránh không va vào mui xe, rồi lách người bước ra, vươn duỗi đôi chân dài. Anh với lấy mấy chiếc túi của cô ở cốp xe.
 
 “Em tự cầm được mà…”
 

@@ -174,7 +174,7 @@
 
 <p class="para-en">“But you’re not,” she says fiercely. “You have made an impact, Alfie Lane, even if you can’t always see it. But hopefully today, you will.”</p>
 
-<p class="para-vi-sub">“Nhưng anh không phải thế,” cô quả quyết nói. “Anh đã tạo ra những ảnh hưởng sâu sắc, Alfie Lane ạ, dường như anh không phải lúc nào cũng nhận ra điều đó. Nhưng hy vọng là ngày hôm nay, anh sẽ thấy được.”</p>
+<p class="para-vi-sub">“Nhưng anh không phải thế,” cô quả quyết nói. “Anh đã tạo ra những ảnh hưởng sâu sắc, Alfie Lane ạ, ngay cả khi anh không phải lúc nào cũng nhận ra điều đó. Nhưng hy vọng là ngày hôm nay, anh sẽ thấy được.”</p>
 
 <p class="para-en">He doesn’t know what to say to that. So instead he opens the door, letting his customers in one last time.</p>
 

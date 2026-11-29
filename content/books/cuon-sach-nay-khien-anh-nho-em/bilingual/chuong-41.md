@@ -8,7 +8,7 @@
 
 <p class="para-en">You’ve never understood…Did you stop for one moment to think what I might want…</p>
 
-<p class="para-vi-sub">Em chưa bao giờ hiểu... Anh đã dừng lại dù chỉ một khoảnh khắc để nghĩ xem anh muốn gì chưa...</p>
+<p class="para-vi-sub">Em chưa bao giờ hiểu... Anh đã dừng lại dù chỉ một khoảnh khắc để nghĩ xem em muốn gì chưa...</p>
 
 <p class="para-en">Sweat clings to her hair. The house is silent, her room still dark. She immediately knows two things: that she won’t be able to get back to sleep, and that she needs to get out of the house. Right now. Perhaps she will be able to breathe outside.</p>
 

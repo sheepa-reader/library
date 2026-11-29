@@ -94,7 +94,7 @@
 
 <p class="para-en">“Well, that’s a relief.” Tilly swings her legs off the chair, her brown leather boots with the red laces touching down on the shiny floor. She tucks her long ginger hair behind her ears and shrugs on her tweed coat with the mismatched colorful buttons, thinking as she does that it’s strange that this woman has just been so close that Tilly noticed her chapped lips and could smell her violet-scented perfume, and yet they likely won’t see each other again for at least a year. She doesn’t even know Dr. Jafari’s first name.</p>
 
-<p class="para-vi-sub">“Vậy thì nhẹ nhõm quá.” Tilly nhấc chân khỏi ghế, đôi bốt da màu nâu với phần dây buộc đỏ chạm xuống sàn nhà bóng loáng. Cô vén mái tóc đỏ dài ra sau tai và khoác vội chiếc áo khoác vải tuýt đính những chiếc cúc màu mè lệch tông, tự nghĩ thật kỳ lạ khi người phụ nữ này vừa đứng gần đến mức Tilly nhận ra đôi môi nứt nẻ và ngửi thấy mùi nước hoa thoang hương hoa tử đinh hương của bà ấy, thế mà có lẽ họ sẽ chẳng còn gặp lại nhau trong ít nhất một năm nữa. Thậm chí cô còn chẳng biết tên riêng của bác sĩ Jafari.</p>
+<p class="para-vi-sub">“Vậy thì nhẹ nhõm quá.” Tilly nhấc chân khỏi ghế, đôi bốt da màu nâu với phần dây buộc đỏ chạm xuống sàn nhà bóng loáng. Cô vén mái tóc đỏ dài ra sau tai và khoác vội chiếc áo khoác vải tuýt đính những chiếc cúc màu mè lệch tông, tự nghĩ thật kỳ lạ khi người phụ nữ này vừa đứng gần đến mức Tilly nhận ra đôi môi nứt nẻ và ngửi thấy mùi nước hoa thoang thoảng hương hoa violet của bà ấy, thế mà có lẽ họ sẽ chẳng còn gặp lại nhau trong ít nhất một năm nữa. Thậm chí cô còn chẳng biết tên riêng của bác sĩ Jafari.</p>
 
 <p class="para-en">“Excuse me,” says Dr. Jafari, “I think your phone is ringing.”</p>
 

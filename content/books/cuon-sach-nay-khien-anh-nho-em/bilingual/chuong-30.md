@@ -32,7 +32,7 @@
 
 <p class="para-en">“Did you hear about Fred’s Café closing down?” the customer says as she pays for her book.</p>
 
-<p class="para-vi-sub">“Cậu có nghe tin Quán rượu Fred's Café sắp đóng cửa không thế?” vị khách hàng cất lời khi thanh toán tiền sách.</p>
+<p class="para-vi-sub">“Cậu có nghe tin Quán cà phê Fred's Café sắp đóng cửa không thế?” vị khách hàng cất lời khi thanh toán tiền sách.</p>
 
 <p class="para-en">“Oh no, that’s terrible,” says Prudence from the children’s section, where she is reorganizing the picture books after a toddler decided to pull every single one from the shelves. Prudence suggested moving the children’s books to a higher shelf, but Alfie thinks that rather defeats the point. His youngest customers might make a mess, but he wants them to grow up thinking of books as things that can be touched and played with and enjoyed.</p>
 
@@ -84,7 +84,7 @@
 
 <p class="para-en">The truth is when he’d seen the Closing sign in the window of Fred’s Café, it had shaken him too. He remembers his father taking him there when he was young. The café is part of Primrose Hill, just like the red telephone box at the end of the street and the pastel-colored houses. Just like Book Lane.</p>
 
-<p class="para-vi-sub">Sự thật là khi nhìn thấy tấm biển Đóng Cửa trên ô cửa sổ của Quán rượu Fred's Café, anh cũng đã vô cùng dao động. Anh nhớ khoảnh khắc người cha đưa mình đến đó khi còn nhỏ. Quán cà phê ấy là một phần của Primrose Hill, giống như bốt điện thoại màu đỏ ở cuối con phố và những ngôi nhà sơn màu pastel. Giống như Hiệu sách Book Lane.</p>
+<p class="para-vi-sub">Sự thật là khi nhìn thấy tấm biển Đóng Cửa trên ô cửa sổ của Quán cà phê Fred's Café, anh cũng đã vô cùng dao động. Anh nhớ khoảnh khắc người cha đưa mình đến đó khi còn nhỏ. Quán cà phê ấy là một phần của Primrose Hill, giống như bốt điện thoại màu đỏ ở cuối con phố và những ngôi nhà sơn màu pastel. Giống như Hiệu sách Book Lane.</p>
 
 <p class="para-en">His hand hovers over the rolls of ribbon he keeps behind the desk. He chooses a bright yellow, wondering if this customer’s relative will appreciate it or whether it’s a waste of time. And money. But the bookshop has always wrapped their orders in ribbon for as long as he can remember. It’s just one of the small things he has never wanted to let go of, determined to keep the shop as it has always been.</p>
 

@@ -238,7 +238,7 @@
 
 <p class="para-en">I know you stopped reading when I got my diagnosis. You told me you just couldn’t concentrate on reading anymore and I got it, but it still made me really sad. For as long as I’ve known you (and long before that) you’ve been a reader. It’s who you are. You need books, my library mouse. And I suspect you need them now more than ever.</p>
 
-<p class="para-vi-sub">Anh biết em đã ngừng đọc sách từ khi anh nhận chẩn đoán bệnh. Em bảo với anh rằng em không thể nào tập trung đọc được nữa và anh hiểu điều đó, nhưng nó vẫn khiến anh vô cùng buồn lòng. Chừng nào anh còn biết đến em (và từ rất lâu trước đó nữa), em vẫn luôn là một người đọc sách. Đó chính là con người em. Em cần những cuốn sách, cô chuột thư viện của anh ạ. Và anh đoán rằng bây giờ hơn lúc nào hết, em lại càng cần chúng biết bao.</p>
+<p class="para-vi-sub">Anh biết em đã ngừng đọc sách từ khi anh nhận chẩn đoán bệnh. Em bảo với anh rằng em không thể nào tập trung đọc được nữa và anh hiểu điều đó, nhưng nó vẫn khiến anh vô cùng buồn lòng. Từ lúc anh quen em đến nay (và từ rất lâu trước đó nữa), em vẫn luôn là một người đọc sách. Đó chính là con người em. Em cần những cuốn sách, cô chuột thư viện của anh ạ. Và anh đoán rằng bây giờ hơn lúc nào hết, em lại càng cần chúng biết bao.</p>
 
 <p class="para-en">I remember asking you once why you loved reading so much and you said that books can change lives. I am determined that these will change yours.</p>
 
@@ -246,7 +246,7 @@
 
 <p class="para-en">I’ve started with a book that always makes me think of you. How could your first book not be this one? I hope that reading the book that is your namesake might remind you of how and why you became a reader. And that Roald Dahl’s Matilda might make mine smile again.</p>
 
-<p class="para-vi-sub">Anh đã chọn mở đầu bằng một cuốn sách luôn khiến anh nghĩ về em. Cuốn sách đầu tiên của em sao có thể là cuốn nào khác ngoài cuốn này chứ? Anh hy vọng việc đọc cuốn sách mang chính tên mình sẽ gợi nhắc em nhớ về cách thức và lý do vì sao em lại trở thành một người đọc sách. Và rằng cô bé Matilda của Roald Dahl có thể khiến nụ cười nở lại trên môi em.</p>
+<p class="para-vi-sub">Anh đã chọn mở đầu bằng một cuốn sách luôn khiến anh nghĩ về em. Cuốn sách đầu tiên của em sao có thể là cuốn nào khác ngoài cuốn này chứ? Anh hy vọng việc đọc cuốn sách mang chính tên mình sẽ gợi nhắc em nhớ về cách thức và lý do vì sao em lại trở thành một người đọc sách. Và rằng cô bé Matilda của Roald Dahl có thể khiến cô bé Matilda của anh mỉm cười trở lại.</p>
 
 <p class="para-en">I love you.</p>
 

@@ -6,7 +6,7 @@
 
 Khi Harper gọi điện báo rằng mình có một vé miễn phí tham gia khóa học làm mì ống ở Tuscany, Tilly chẳng mất nhiều thời gian để đồng ý đi cùng.
 
-“Nghe đến chữ ‘mì ống’ là em nghĩ ngay đến chị,” Harper nói qua điện thoại. “Khung cảnh ở đó trông tuyệt lắm. Một căn biệt thự giữa chốn thâm sơn cùng cốc. Chẳng phải sẽ rất vui nếu hai chị em mình lại được đi du lịch cùng nhau sao? Dù sao thì chuyến đi cũng trùng vào ngày giỗ của Joe. Nhưng em nghĩ tụi mình có thể làm gì đó để tưởng nhớ anh ấy ở trển? Và em sẽ ở đó để đồng hành cùng chị.”
+“Nghe đến chữ ‘mì ống’ là em nghĩ ngay đến chị,” Harper nói qua điện thoại. “Khung cảnh ở đó trông tuyệt lắm. Một căn biệt thự giữa chốn thâm sơn cùng cốc. Chẳng phải sẽ rất vui nếu hai chị em mình lại được đi du lịch cùng nhau sao? Dù sao thì chuyến đi cũng trùng vào ngày giỗ của Joe. Nhưng em nghĩ tụi mình có thể làm gì đó để tưởng nhớ anh ấy ở đó? Và em sẽ ở đó để đồng hành cùng chị.”
 
 Từ chối lời mời về thăm gia đình nhà Joe, Tilly vẫn chưa biết phải kỷ niệm ngày đó ra sao. Cô biết bố mẹ sẽ ngỏ ý đến thăm hoặc mời cô về Hay vào cuối tuần, nhưng cô không chắc mình có thể chịu đựng được sự lo lắng cùng tình thương đôi khi hơi ngột ngạt của họ. Cô từng nghiêng về phương án trải qua ngày hôm đó một mình, nhưng ngay khi Harper gợi ý chuyến đi, Tilly nhận ra em gái chính là người cô muốn ở bên trong một ngày chắc chắn sẽ rất đau lòng này.
 
@@ -82,7 +82,7 @@ Cô cầm cuốn The Poetry Pharmacy lên và giở đến phần Tình yêu và
 
 “Em biết mà... em đã giải thích lý do tại sao em... Raj...”
 
-Giọng em gái cô căng cứng đầy vẻ áp lực, hoàn toàn khác với giọng điệu vô tư lự mà cô vẫn dùng suốt cả ngày. Vách tường cách âm truyền sang tiếng thở dài đầy bất lực nghe chẳng giống Harper chút nào.
+Giọng em gái cô căng cứng đầy vẻ áp lực, hoàn toàn khác với giọng điệu vô tư lự mà cô vẫn dùng suốt cả ngày. Xuyên qua bức tường truyền sang tiếng thở dài đầy bất lực nghe chẳng giống Harper chút nào.
 
 “Bây giờ không phải thời điểm thích hợp...”
 

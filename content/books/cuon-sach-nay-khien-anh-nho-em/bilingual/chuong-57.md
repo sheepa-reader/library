@@ -8,7 +8,7 @@
 
 <p class="para-en">Tilly has dressed for the occasion in her tweed coat worn over a red floral tea dress, cream tights, blue Converse, and earrings made from dollhouse teapots she found at a charity shop and fashioned into jewelry. Alfie is in one of his usual chunky knit sweaters, this time rust brown, but worn with dark indigo jeans that actually fit him and look brand-new. Tilly keeps wanting to tell him how nice he looks but holds back, deciding it would probably mortify him.</p>
 
-<p class="para-vi-sub">Tilly diện bộ đồ điệu đà cho dịp đặc biệt: chiếc áo khoác vải tweed khoác ngoài đầm liền họa tiết hoa nhí đỏ, quần tất kem, giày Converse xanh và đôi hoa tai làm từ những chiếc ấm trà nhà búp bê mà cô tìm thấy ở một cửa hàng từ thiện rồi tự tay chế tác thành trang phục. Alfie mặc chiếc áo len dày dặn quen thuộc, lần này là màu nâu gỉ sắt, phối cùng quần jeans xanh chàm vừa vặn trông như mới tinh. Tilly cứ muốn khen trông anh thật bảnh bao nhưng lại kìm lại, nghĩ rằng làm thế có lẽ sẽ khiến anh ngượng chín mặt.</p>
+<p class="para-vi-sub">Tilly diện bộ đồ điệu đà cho dịp đặc biệt: chiếc áo khoác vải tweed khoác ngoài đầm liền họa tiết hoa nhí đỏ, quần tất kem, giày Converse xanh và đôi hoa tai làm từ những chiếc ấm trà nhà búp bê mà cô tìm thấy ở một cửa hàng từ thiện rồi tự tay chế tác thành trang sức. Alfie mặc chiếc áo len dày dặn quen thuộc, lần này là màu nâu gỉ sắt, phối cùng quần jeans xanh chàm vừa vặn trông như mới tinh. Tilly cứ muốn khen trông anh thật bảnh bao nhưng lại kìm lại, nghĩ rằng làm thế có lẽ sẽ khiến anh ngượng chín mặt.</p>
 
 <p class="para-en">“Yes, I can see they went for a muted, minimalist look in here,” she whispers.</p>
 
@@ -144,7 +144,7 @@
 
 <p class="para-en">They have reached the iconic brick building of the Oxo Tower, and he veers off the path, heading for a pier that juts out over the river. Tilly follows until they are standing side by side at the very end of the jetty, Tilly hugging her coat tightly to her, hair flying like ribbons in the wind. Below them people beachcomb on the rocky shore, and boats cruise up and down the river.</p>
 
-<p class="para-vi-sub">Họ đã đến tòa nhà hình khối quen thuộc của Tháp Oxo, và anh rẽ khỏi lối đi, hướng thẳng ra một bến tàu nhô ra giữa lòng sông. Tilly bước theo cho đến khi cả hai đứng sóng vai nhau ở tận cùng đầu mút của cầu tàu, Tilly khẽ ôm chặt lấy chiếc áo khoác, mái tóc bay phần phật như dải lụa trong gió. Phía dưới họ, dòng người đang cào tìm vỏ sò trên bãi đá, và những chiếc thuyền xập xình xuôi ngược trên sông.</p>
+<p class="para-vi-sub">Họ đã đến tòa nhà bằng gạch quen thuộc của Tháp Oxo, và anh rẽ khỏi lối đi, hướng thẳng ra một bến tàu nhô ra giữa lòng sông. Tilly bước theo cho đến khi cả hai đứng sóng vai nhau ở tận cùng đầu mút của cầu tàu, Tilly khẽ ôm chặt lấy chiếc áo khoác, mái tóc bay phần phật như dải lụa trong gió. Phía dưới họ, dòng người đang cào tìm vỏ sò trên bãi đá, và những chiếc thuyền xập xình xuôi ngược trên sông.</p>
 
 <p class="para-en">“What happened?” Tilly asks.</p>
 
