@@ -30,7 +30,7 @@ Horation nặng hơn cô tới tám mươi pound, cao hơn một cái đầu, v�
 
   
 
-Thế nhưng cô chẳng có lấy một manh mối nào để gợi chuyện với hắn. Cô thầm ước giá như mình có thêm một ly vang nữa, ước gì bản thân có thể say mèm hơn nữa. Nguồn cảm hứng dường như đang lẩn khuất đâu đó ngay phía bên kia ngưỡng nồng độ cồn không phẩy mười hai phần trăm trong máu. Bản thân cô giờ đây chẳng khác nào một chai rượu vang, mọi ý niệm cứu rỗi đều bị nút chặt nơi cổ chai, kẹt cứng giữa lý trí tỉnh táo và tiềm thức mông lung.
+Thế nhưng cô chẳng có lấy một manh mối nào để ra tay với hắn. Cô thầm ước giá như mình có thêm một ly vang nữa, ước gì bản thân có thể say mèm hơn nữa. Nguồn cảm hứng dường như đang lẩn khuất đâu đó ngay phía bên kia ngưỡng nồng độ cồn không phẩy mười hai phần trăm trong máu. Bản thân cô giờ đây chẳng khác nào một chai rượu vang, mọi ý niệm cứu rỗi đều bị nút chặt nơi cổ chai, kẹt cứng giữa lý trí tỉnh táo và tiềm thức mông lung.
 
   
 
@@ -58,7 +58,7 @@ Và như để ứng nghiệm cho lời tuyên bố ngạo mạn ấy, một tia
 
   
 
-Ai đó hét lên thảng thốt. Chiếc phi cơ phản lực tròng trành tựa như hụt chân rơi tự do, chúi mũi lao thẳng xuống chừng mười thước trước khi gằn mình khựng lại giữa tầng không. Allie hoảng hốt hướng mắt nhìn qua khung cửa sổ, và ngoài kia, giữa vết rách toạc hoác trên tầng mây dông đen kịt, trong ánh chớp đang lụi tàn, Vua Đau Thương đang hiện hình. Cảnh tượng ấy giáng vào tâm trí cô chẳng khác nào một cú sét đánh trời giáng. Một cú sốc kinh hoàng của nỗi choáng ngợp và khiếp đảm tột cùng.
+Ai đó hét lên thảng thốt. Chiếc phi cơ phản lực tròng trành tựa như hụt chân rơi tự do, chúi mũi lao thẳng xuống chừng mười foot trước khi gằn mình khựng lại giữa tầng không. Allie hoảng hốt hướng mắt nhìn qua khung cửa sổ, và ngoài kia, giữa vết rách toạc hoác trên tầng mây dông đen kịt, trong ánh chớp đang lụi tàn, Vua Đau Thương đang hiện hình. Cảnh tượng ấy giáng vào tâm trí cô chẳng khác nào một cú sét đánh trời giáng. Một cú sốc kinh hoàng của nỗi choáng ngợp và khiếp đảm tột cùng.
 
   
 

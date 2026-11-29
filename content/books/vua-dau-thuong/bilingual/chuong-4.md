@@ -10,7 +10,7 @@
 
 <p class="para-en">Arthur always thought the House of Correction looked like a high school: a three-story block of sandstone brick, with narrow slots for windows. He slowed to a stop behind a Ford Ranchero disgorging oily black smoke from the exhaust pipe. A bumper sticker read: no free rides—gas, grass, or ass. There was a bumper sticker a man could respect. Arthur’s VW had been his mother’s ride before it was his, and the Rabbit had bumper stickers too . . . a lot of them. His mother hadn’t let a square inch of the rear end go to waste. One said are you following jesus this close? Another showed a picture of Gandhi and said an eye for an eye makes the whole world blind. They should’ve locked her up for crimes against her own car. It grated on him, parking his inherited Christmobile in a lot full of vehicles that had probably seen action as getaway cars.</p>
 
-<p class="para-vi-sub">Arthur luôn nghĩ Trại Cải tạo trông chẳng khác gì một ngôi trường trung học công lập: một khối nhà gạch sa thạch ba tầng u tối với những khe cửa sổ hẹp chật chội. Anh giảm tốc rồi dừng hẳn đằng sau chiếc Ford Ranchero đang nhả ra từng luồng khói đen kịt nhơm nhớp dầu từ ống xả. Tấm dán ở cản sau xe ghi: *Không cho đi nhờ xe miễn phí: Trả tiền xăng, cỏ khô, hoặc bằng thân xác*. Đó là kiểu khẩu hiệu mà những gã đàn ông thô ráp thường gật gù tâm đắc. Chiếc Volkswagen Rabbit của Arthur vốn là xe của mẹ trước khi được chuyển lại cho anh, và đuôi xe cũng dán đầy những thông điệp tương tự, thậm chí là rất nhiều. Mẹ anh chưa bao giờ bỏ phí dù chỉ một inch vuông ở cản sau. Một tấm ghi: *Bạn đi theo Chúa Jesus sát rạt thế này sao?* Tấm khác in hình Gandhi cùng dòng chữ: *Mắt đổi mắt chỉ khiến cả thế giới mù lòa*. Đáng ra người ta nên tống giam bà vì tội ngược đãi chiếc xe của chính mình. Anh thấy bực bội khôn nguôi khi phải đỗ chiếc xe “Chúa ban” được thừa kế này trong một bãi đỗ ngổn ngang những phương tiện nát tươm, nơi có lẽ từng tham gia vào các vụ đào tẩu tàn khốc của tội phạm.</p>
+<p class="para-vi-sub">Arthur luôn nghĩ Trại Cải tạo trông chẳng khác gì một ngôi trường trung học công lập: một khối nhà gạch sa thạch ba tầng u tối với những khe cửa sổ hẹp chật chội. Anh giảm tốc rồi dừng hẳn đằng sau chiếc Ford Ranchero đang nhả ra từng luồng khói đen kịt nhơm nhớp dầu từ ống xả. Tấm dán ở cản sau xe ghi: *Không cho đi nhờ xe miễn phí: Trả tiền xăng, cần sa, hoặc bằng thân xác*. Đó là kiểu khẩu hiệu mà những gã đàn ông thô ráp thường gật gù tâm đắc. Chiếc Volkswagen Rabbit của Arthur vốn là xe của mẹ trước khi được chuyển lại cho anh, và đuôi xe cũng dán đầy những thông điệp tương tự, thậm chí là rất nhiều. Mẹ anh chưa bao giờ bỏ phí dù chỉ một inch vuông ở cản sau. Một tấm ghi: *Bạn đi theo Chúa Jesus sát rạt thế này sao?* Tấm khác in hình Gandhi cùng dòng chữ: *Mắt đổi mắt chỉ khiến cả thế giới mù lòa*. Đáng ra người ta nên tống giam bà vì tội ngược đãi chiếc xe của chính mình. Anh thấy bực bội khôn nguôi khi phải đỗ chiếc xe “Chúa ban” được thừa kế này trong một bãi đỗ ngổn ngang những phương tiện nát tươm, nơi có lẽ từng tham gia vào các vụ đào tẩu tàn khốc của tội phạm.</p>
 
 <p class="para-en">If the exterior of the Black Cricket Women’s House of Correction looked like a big public high school, the lobby resembled a cramped ER waiting room. Fluorescent lights buzzed and cast a dispiriting, impoverished glow. A TV set played daytime talk.</p>
 
@@ -54,7 +54,7 @@
 
 <p class="para-en">“My sis is coming with us, lez,” said the older sister.</p>
 
-<p class="para-vi-sub">“Em tao sẽ vào cùng bọn tao, đồ mụ già,” ả chị gầm lên.</p>
+<p class="para-vi-sub">“Em tao sẽ vào cùng bọn tao, con ô môi,” ả chị gầm lên.</p>
 
 <p class="para-en">“What’s that?” asked the officer. She cocked her head, turning her ear to the glass. Arthur thought it possible she genuinely hadn’t heard.</p>
 
@@ -122,7 +122,7 @@
 
 <p class="para-en">“Why’d you do that?” she asked him. She sounded genuinely aggrieved. “Why’n’t you mind your own business?”</p>
 
-<p class="para-vi-sub">“Sao cậu lại làm thế?” thị hỏi anh, giọng nghe chừng thực sự bực bội. “Sao cậu không biết tự lo cho cái thân mình đi?”</p>
+<p class="para-vi-sub">“Sao cậu lại làm thế?” thị hỏi anh, giọng nghe chừng thực sự bực bội. “Sao cậu không lo chuyện của mình đi?”</p>
 
 <p class="para-en">“Oh,” Arthur said, “I don’t know. Just trying to help. It’s what my mother would’ve done.”</p>
 

@@ -182,7 +182,7 @@ Trong lúc họ đối đáp, Arthur dùng đôi bàn tay nặng trĩu như đeo
 
   
 
-Anh chạm tay vào vùng ngực ngay phía trên đầu vú trái, và Dấu ấn Hộ Mệnh Xà Thần lập tức hiện rõ mồn một từ thắt lưng trở lên, uốn lượn cuộn chặt lấy thân trên. Hai bên mạn sườn anh nhói buốt, cảm giác nham nháp như thể vừa bị một sợi dây leo đầy gai cào xước qua da thịt.
+Anh chạm tay vào vùng ngực ngay phía trên đầu vú trái, và Dấu ấn Xà Thần lập tức hiện rõ mồn một từ thắt lưng trở lên, uốn lượn cuộn chặt lấy thân trên. Hai bên mạn sườn anh nhói buốt, cảm giác nham nháp như thể vừa bị một sợi dây leo đầy gai cào xước qua da thịt.
 
   
 

@@ -34,7 +34,7 @@ Gwen nói, “Thà tưởng tượng cảnh cậu cạo trọc đầu còn dễ 
 
 “Allie thì sẽ làm mấy trò thông minh với toán học,” Donna nói. “Colin sẽ làm mấy trò thông minh với máy tính. Tao thì sẽ lên truyền hình và trở nên nổi tiếng. Thằng Van thì sẽ chìm nghỉm trong ma túy và phá sản. Còn cậu sẽ làm gì hả, Arthur?”
 
-Van trả lời thay anh: “Cậu ấy sẽ làm cái trò mà cậu ấy giỏi nhất: làm người ta chán đến chết. Cậu ấy sẽ trở thành chuyên gia hàng đầu thế giới về tiếng Anglo-Saxon cổ và học thuộc lòng các văn bản cổ về phương pháp tốt nhất để trồng khoai tây. Tất cả chúng ta rồi sẽ tốt nghiệp đại học, nhưng Arthur thì không bao giờ, ít nhất là không thực sự như vậy. Cậu ấy sẽ chỉ chuyển từ việc muốn sàm sỡ nữ sinh sang việc giảng dạy họ thôi.”
+Van trả lời thay anh: “Cậu ấy sẽ làm cái trò mà cậu ấy giỏi nhất: làm người ta chán đến chết. Cậu ấy sẽ trở thành chuyên gia hàng đầu thế giới về tiếng Hungary cổ và học thuộc lòng các văn bản tiếng Hungary cổ về phương pháp tốt nhất để trồng khoai tây. Tất cả chúng ta rồi sẽ tốt nghiệp đại học, nhưng Arthur thì không bao giờ, ít nhất là không thực sự như vậy. Cậu ấy sẽ chỉ chuyển từ việc muốn sàm sỡ nữ sinh sang việc giảng dạy họ thôi.”
 
 “Cậu ấy vẫn sẽ muốn sàm sỡ họ thôi,” Donna nói.
 

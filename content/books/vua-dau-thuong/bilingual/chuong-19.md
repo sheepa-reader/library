@@ -118,7 +118,7 @@
 
 <p class="para-en">“Ha ha,” she said. “More like I’d accidentally take yours, Arthur.”</p>
 
-<p class="para-vi-sub">“Hả hả,” cô nói. “Có khi là tôi vô tình cướp đời trai của anh thì đúng hơn đấy, Arthur.”</p>
+<p class="para-vi-sub">“Ha ha,” cô nói. “Có khi là tôi vô tình cướp đời trai của anh thì đúng hơn đấy, Arthur.”</p>
 
 <p class="para-en">He thought of Tana and a sick feeling pulsed through him. He took a deep scouring breath of cold air and pushed his guilt away.</p>
 
@@ -142,7 +142,7 @@
 
 <p class="para-en">“Unless one of your parents is faculty. Then you’re eligible for one of three different payment plans, all at massively reduced rates.”</p>
 
-<p class="para-vi-sub">“Trừ khi bố hoặc mẹ em là nhân viên của trường. Khi ấy em sẽ đủ điều kiện tham gia một trong ba chương trình hỗ trợ học phí khác nhau, tất cả đều được giảm giá rất nhiều.”</p>
+<p class="para-vi-sub">“Trừ khi bố hoặc mẹ em là giảng viên của trường. Khi ấy em sẽ đủ điều kiện tham gia một trong ba chương trình hỗ trợ học phí khác nhau, tất cả đều được giảm giá rất nhiều.”</p>
 
 <p class="para-en">“My father isn’t a teacher. He plows the roads. In the summer, he pilots the riding mower.”</p>
 
@@ -202,7 +202,7 @@
 
 <p class="para-en">“Mrs. Underfoot?” Arthur asked. “Will you sled down this hill with me? I’ll take care not to steer us into anything that can give you hepatitis.”</p>
 
-<p class="para-vi-sub">“Bác Underfoot?” Arthur cất tiếng gọi. “Bác trượt tuyết xuống con dốc này với con nhé? Con sẽ cẩn thận không bẻ lái lao vào mấy thứ có thể khiến bác bị uốn ván đâu.”</p>
+<p class="para-vi-sub">“Bác Underfoot?” Arthur cất tiếng gọi. “Bác trượt tuyết xuống con dốc này với con nhé? Con sẽ cẩn thận không bẻ lái lao vào mấy thứ có thể khiến bác bị viêm gan đâu.”</p>
 
 <p class="para-en">“Arthur Oakes, have you been drinking?”</p>
 

@@ -206,7 +206,7 @@
 
 <p class="para-en">The sudden motion rocked him backward, off balance, and he slammed the heel of his extended hand into Mama Nighswander’s face. The impact snapped the older woman’s head back. Her calves struck the chair behind her and she toppled. The chairs were bolted to the floor, same as the table, and had no give. She crashed across it and went sprawling.</p>
 
-<p class="para-vi-sub">Cú đẩy đột ngột khiến anh chao đảo ngửa về phía sau, mất thăng bằng hoàn toàn, và ức bàn tay đang giơ ra của anh xỉa thẳng vào mặt mụ Daphne Nighswander. Cú va chạm nảy lửa làm đầu mụ bật ngửa. Bắp chân mụ đập mạnh vào mép ghế phía sau khiến mụ ngã nhào. Những chiếc ghế ở đây đều được bắt vít chặt xuống sàn nhà giống như chiếc bàn, cứng ngắc và không hề có độ nhún. Mụ ngã vật qua thành ghế rồi nằm xoài trên sàn đá.</p>
+<p class="para-vi-sub">Cú đẩy đột ngột khiến anh chao đảo ngửa về phía sau, mất thăng bằng hoàn toàn, và ức bàn tay đang giơ ra của anh xỉa thẳng vào mặt mụ Nighswander. Cú va chạm nảy lửa làm đầu mụ bật ngửa. Bắp chân mụ đập mạnh vào mép ghế phía sau khiến mụ ngã nhào. Những chiếc ghế ở đây đều được bắt vít chặt xuống sàn nhà giống như chiếc bàn, cứng ngắc và không hề có độ nhún. Mụ ngã vật qua thành ghế rồi nằm xoài trên sàn đá.</p>
 
 <p class="para-en">“My node!” she cried, blood spouting from her small, hard, bony nose . . . a nose that looked suddenly, disturbingly crooked. “You mudderfugger!”</p>
 
@@ -214,7 +214,7 @@
 
 <p class="para-en">The elder Nighswander sprang to her feet and lunged, but before she could get her hands on Arthur’s neck, a prison guard caught her in both arms and lifted her right off the floor. Jayne shouldered Arthur aside, sinking her fingers into Tana’s upper arm. Jayne turned a furious glare upon Arthur. “The fuck you think you’re doing, sticking your oar in?”</p>
 
-<p class="para-vi-sub">Mụ Daphne bật dậy lao tới, nhưng trước khi mụ kịp siết lấy cổ Arthur, một viên cai ngục đã dùng cả hai tay ôm chặt lấy mụ và nhấc bổng mụ lên khỏi mặt sàn. Jayne dùng vai hẩy Arthur sang một bên, cắm sâu các ngón tay vào bắp tay Tana. Jayne quay lại trừng mắt đầy phẫn nộ nhìn Arthur: “Mày nghĩ cái đéo gì mà chõ mũi vào đây hả?”</p>
+<p class="para-vi-sub">Mụ Nighswander bật dậy lao tới, nhưng trước khi mụ kịp siết lấy cổ Arthur, một viên cai ngục đã dùng cả hai tay ôm chặt lấy mụ và nhấc bổng mụ lên khỏi mặt sàn. Jayne dùng vai hẩy Arthur sang một bên, cắm sâu các ngón tay vào bắp tay Tana. Jayne quay lại trừng mắt đầy phẫn nộ nhìn Arthur: “Mày nghĩ cái đéo gì mà chõ mũi vào đây hả?”</p>
 
 <p class="para-en">The guard was retreating with Mama Nighswander in his arms while she kicked her legs helplessly in the air. Two more prison guards smacked through the doors at the back of the room. One of them caught Mama Nighswander by the thrashing feet, and then they were carrying her out like a pair of movers with a rolled-up rug. The third guard unsheathed a nightstick and began to strike it against an iron radiator.</p>
 
@@ -226,7 +226,7 @@
 
 <p class="para-en">Mama Nighswander writhed and arced her hips, bucking in the arms of her captors. She howled—a scream of fury that was cut off as they carried her out. Arthur’s own mother moved slowly toward the far wall with the other inmates. She kissed her fingertip and pointed at him, smiling with a kind of tired resignation.</p>
 
-<p class="para-vi-sub">Mụ Daphne quằn quại, uốn cong hông, chồm lên trong tay những kẻ khống chế. Mụ cất tiếng thét phẫn nộ, tiếng thét bị ngắt quãng đột ngột khi bọn họ khiêng mụ ra ngoài. Mẹ của Arthur chậm rãi tiến về phía bức tường xa cùng các tù nhân khác. Bà đặt nụ hôn lên đầu ngón tay rồi chỉ về phía anh, nở một nụ cười vừa mệt mỏi vừa cam chịu.</p>
+<p class="para-vi-sub">Mụ Nighswander quằn quại, uốn cong hông, chồm lên trong tay những kẻ khống chế. Mụ cất tiếng thét phẫn nộ, tiếng thét bị ngắt quãng đột ngột khi bọn họ khiêng mụ ra ngoài. Mẹ của Arthur chậm rãi tiến về phía bức tường xa cùng các tù nhân khác. Bà đặt nụ hôn lên đầu ngón tay rồi chỉ về phía anh, nở một nụ cười vừa mệt mỏi vừa cam chịu.</p>
 
 <p class="para-en">Jayne Nighswander was cursing and marching her sister across the room. Ronnie tossed Arthur a wink before he followed them out. “You got some touch with the ladies, pardner. At my absolute best, I never pissed off more’n two at a time. I think you just collected the whole set.”</p>
 

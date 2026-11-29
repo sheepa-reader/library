@@ -114,7 +114,7 @@ Anh đang đứng trơ trọi nơi góc chiếu nghỉ buồng thang bộ, đôi
 
   
 
-“Em xin anh đấy,” cô nức nở, đưa tay toan nắm lấy bàn tay còn lại đang cầm chiếc bật lửa của anh. “Làm ơn nói cho em biết em đã làm gì sai đi anh! Van, em cầu xin anh đấy, em yêu anh nhiều lắm, làm ơn nói chuyện với em đi!”
+“Em xin anh đấy,” cô nức nở, đưa tay toan nắm lấy bàn tay còn lại đang cầm chiếc bật lửa của anh. “Làm ơn nói cho em biết em đã làm gì sai đi! Donna, làm ơn, em yêu anh nhiều lắm, làm ơn nói chuyện với em đi!”
 
   
 

@@ -126,7 +126,7 @@ Khi Allie phóng vút qua một chiếc xe tải đầu kéo mười tám bánh,
 
   
 
-“Đừng có giở giọng giỡn cợt nữa. Mày thừa biết chuyện này chẳng buồn cười chút nào. Ma thuật tà ác chưa bao giờ là trò đùa.”
+“Đừng có giở giọng giỡn cợt nữa. Mày thừa biết chuyện này chẳng buồn cười chút nào. Mày chưa bao giờ có khiếu hài hước đâu.”
 
   
 
@@ -146,7 +146,7 @@ Nhưng chẳng ai có thể khiến Donna cảm thấy tội lỗi. Lớp vỏ c
 
   
 
-“Gọi cho Van đi,” Donna bảo. “Bảo nó ra bến xe đón mày.”
+“Gọi cho Van đi,” Donna bảo. “Bảo nó ra nhà ga sân bay đón mày.”
 
   
 

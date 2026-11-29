@@ -106,7 +106,7 @@
 
 <p class="para-en">“Please,” she said, and reached for his free hand, the hand with the lighter in it. “Please tell me if I did something wrong. Donna, please, I love you so much, just talk to me.”</p>
 
-<p class="para-vi-sub">“Em xin anh đấy,” cô nức nở, đưa tay toan nắm lấy bàn tay còn lại đang cầm chiếc bật lửa của anh. “Làm ơn nói cho em biết em đã làm gì sai đi anh! Van, em cầu xin anh đấy, em yêu anh nhiều lắm, làm ơn nói chuyện với em đi!”</p>
+<p class="para-vi-sub">“Em xin anh đấy,” cô nức nở, đưa tay toan nắm lấy bàn tay còn lại đang cầm chiếc bật lửa của anh. “Làm ơn nói cho em biết em đã làm gì sai đi! Donna, làm ơn, em yêu anh nhiều lắm, làm ơn nói chuyện với em đi!”</p>
 
 <p class="para-en">He shot her a look then, a look that seemed to express some wild grief. “Jesus, you’re doing it again. This is so fucked. I’m so fucked. Go to bed.”</p>
 

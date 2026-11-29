@@ -58,7 +58,7 @@
 
 <p class="para-en">Van emerged from behind the parked Christmobile, where he had been hiding with Colin. He kicked the knife clattering under the Ranchero, then leaned into the front seat and turned down the volume on the radio. As he dipped back out of the car, Van said, “Sorry, man. Enough people been terrorized tonight without inflicting the Crüe on innocent bystanders.”</p>
 
-<p class="para-vi-sub">Van bước ra từ phía sau chiếc xe tải nhỏ đỗ gần đó, nơi cậu đã nấp cùng Colin. Đá con dao vang lên tiếng lách cách rợn người xuống gầm chiếc Ranchero, cậu ghé người vào ghế trước vặn nhỏ âm lượng đài đĩa. Khi rút người ra khỏi xe, Van cất lời: “Thông cảm nhé, ông bạn. Tối nay quá đủ người bị khủng bố rồi, không cần phải tra tấn những người qua đường tội nghiệp bằng nhạc của Mötley Crüe đâu.”</p>
+<p class="para-vi-sub">Van bước ra từ phía sau chiếc xe “Chúa ban” đỗ gần đó, nơi cậu đã nấp cùng Colin. Đá con dao vang lên tiếng lách cách rợn người xuống gầm chiếc Ranchero, cậu ghé người vào ghế trước vặn nhỏ âm lượng đài đĩa. Khi rút người ra khỏi xe, Van cất lời: “Thông cảm nhé, ông bạn. Tối nay quá đủ người bị khủng bố rồi, không cần phải tra tấn những người qua đường tội nghiệp bằng nhạc của Mötley Crüe đâu.”</p>
 
 <p class="para-en">Jayne struggled up to one knee. She looked bad—worse than in that brief glimpse Arthur had of her through the windshield. She had lost ten pounds she didn’t have to lose and her coke-bright eyes glittered in dark hollows. Her hair had lost its vibrancy, looked fragile and pale. Maybe it was even thinning. In the light from the streetlamp Arthur could see her scalp through the strands.</p>
 
@@ -282,7 +282,7 @@
 
 <p class="para-en">Ronnie didn’t—Ronnie ignored her completely—but Arthur looked. Allie’s right hand had slipped under her fuzzy cardigan. She was not quite touching her heart, but Arthur thought her fingers were stroking the edge of the serpent tattoo upon her breast . . . and her eyes had filmed over with the white nictating membrane of a snake. Van’s eyes had been just the same, when he was coming out of his King Sorrow trance in the smoky kitchen. Somehow he’s inside us now, Arthur thought. Incubating.</p>
 
-<p class="para-vi-sub">Ronnie không nhìn, hắn hoàn toàn phớt lờ ả, nhưng Arthur thì có nhìn. Bàn tay phải của Allie đã luồn dưới chiếc áo len cardigan xù lông. Cô không hẳn đang chạm vào tim mình, nhưng Arthur nghĩ các ngón tay cô đang vuốt ve mép Dấu ấn Hộ Mệnh Xà Thần trên ngực. Đôi mắt cô đã bị bao phủ bởi lớp Màng chớp Mắt rắn màu trắng đục. Đôi mắt của Van cũng từng y hệt như thế khi cậu thoát khỏi trạng thái u mê do Vua Đau Thương gây ra trong căn bếp đầm đìa khói thuốc. *Bằng cách nào đó*, Arthur nghĩ, *hắn đã ở bên trong chúng tôi rồi. Đang ủ bệnh.*</p>
+<p class="para-vi-sub">Ronnie không nhìn, hắn hoàn toàn phớt lờ ả, nhưng Arthur thì có nhìn. Bàn tay phải của Allie đã luồn dưới chiếc áo len cardigan xù lông. Cô không hẳn đang chạm vào tim mình, nhưng Arthur nghĩ các ngón tay cô đang vuốt ve mép Dấu ấn Xà Thần trên ngực. Đôi mắt cô đã bị bao phủ bởi lớp Màng chớp Mắt rắn màu trắng đục. Đôi mắt của Van cũng từng y hệt như thế khi cậu thoát khỏi trạng thái u mê do Vua Đau Thương gây ra trong căn bếp đầm đìa khói thuốc. *Bằng cách nào đó*, Arthur nghĩ, *hắn đã ở bên trong chúng tôi rồi. Đang ủ bệnh.*</p>
 
 <p class="para-en">Steel groaned. The top of the streetlamp began to bend, as if some great weight was pressing down upon it. The brushed steel creaked and buckled.</p>
 

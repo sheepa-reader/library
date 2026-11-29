@@ -138,7 +138,7 @@
 
 <p class="para-en">“Too bad they found a shiv in her cell. That probably scotches that. A concealed weapon, that’s a serious thing. Looks to me like she’s going to have to do her full stretch. Don’t get your hopes up, Arthur. They pass her over, she’s in there another year. Dr. Oakes won’t graduate until 1991, and neither will you. You and me still got a lot more business to do, I think.”</p>
 
-<p class="para-vi-sub">“Tội nghiệp thật, người ta vừa tìm thấy một chiếc dao tự chế trong phòng giam của bà ta đấy. Việc đó coi như dập tắt hoàn toàn cơ hội rồi nhé. Tàng trữ vũ khí giấu kín, đó là một tội cực kỳ nghiêm trọng. Theo tao thấy thì bà ta sẽ phải bóc lịch trọn vẹn bản án thôi. Đừng có hão huyền nữa, Arthur. Họ mà bỏ qua cho bà ta lần này thì bà ta phải bóc lịch thêm một năm nữa. Tiến sĩ Oakes sẽ chẳng thể tốt nghiệp cho đến năm 1991 đâu, và mày cũng thế. Tao nghĩ mày với tao vẫn còn nhiều việc làm ăn chung lắm đấy.”</p>
+<p class="para-vi-sub">“Tội nghiệp thật, người ta vừa tìm thấy một chiếc dao tự chế trong phòng giam của bà ta đấy. Việc đó coi như dập tắt hoàn toàn cơ hội rồi nhé. Tàng trữ vũ khí giấu kín, đó là một tội cực kỳ nghiêm trọng. Theo tao thấy thì bà ta sẽ phải bóc lịch trọn vẹn bản án thôi. Đừng có hão huyền nữa, Arthur. Họ mà gạt hồ sơ ân xá của bà ta lần này thì bà ta phải bóc lịch thêm một năm nữa. Tiến sĩ Oakes sẽ chẳng thể tốt nghiệp cho đến năm 1991 đâu, và mày cũng thế. Tao nghĩ mày với tao vẫn còn nhiều việc làm ăn chung lắm đấy.”</p>
 
 <p class="para-en">He felt ill at the thought of being caught, ruined, arrested. But he felt worse at the thought of continuing to get away with it, stealing for Jayne month after month, with no hope of reprieve.</p>
 

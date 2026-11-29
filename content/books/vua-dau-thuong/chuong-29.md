@@ -138,7 +138,7 @@ Một cảm giác ghê tởm cuộn lên, dành cho chính bản thân anh cũng
 
   
 
-“Tội nghiệp thật, người ta vừa tìm thấy một chiếc dao tự chế trong phòng giam của bà ta đấy. Việc đó coi như dập tắt hoàn toàn cơ hội rồi nhé. Tàng trữ vũ khí giấu kín, đó là một tội cực kỳ nghiêm trọng. Theo tao thấy thì bà ta sẽ phải bóc lịch trọn vẹn bản án thôi. Đừng có hão huyền nữa, Arthur. Họ mà bỏ qua cho bà ta lần này thì bà ta phải bóc lịch thêm một năm nữa. Tiến sĩ Oakes sẽ chẳng thể tốt nghiệp cho đến năm 1991 đâu, và mày cũng thế. Tao nghĩ mày với tao vẫn còn nhiều việc làm ăn chung lắm đấy.”
+“Tội nghiệp thật, người ta vừa tìm thấy một chiếc dao tự chế trong phòng giam của bà ta đấy. Việc đó coi như dập tắt hoàn toàn cơ hội rồi nhé. Tàng trữ vũ khí giấu kín, đó là một tội cực kỳ nghiêm trọng. Theo tao thấy thì bà ta sẽ phải bóc lịch trọn vẹn bản án thôi. Đừng có hão huyền nữa, Arthur. Họ mà gạt hồ sơ ân xá của bà ta lần này thì bà ta phải bóc lịch thêm một năm nữa. Tiến sĩ Oakes sẽ chẳng thể tốt nghiệp cho đến năm 1991 đâu, và mày cũng thế. Tao nghĩ mày với tao vẫn còn nhiều việc làm ăn chung lắm đấy.”
 
   
 

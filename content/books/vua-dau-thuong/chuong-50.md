@@ -8,7 +8,7 @@
 
 <p align="center">**1**</p>
 
-“Tôi vẫn luôn rất có nghề với những nhát dao,” ông cụ bảo cô hôm nọ, hơi thở nồng nặc mùi hôi, vòm miệng trắng bệch và mềm nhũn vì bệnh tưa miệng. Ông cười toe toét, và trong bóng tối của phòng ngủ, cô có thể thấy hàm răng vàng ố của ông. Ông hệt như con mèo Cheshire trong *Alice*, Gwen thầm nghĩ, nếu như con mèo ấy đang mục rữa từ trong ra ngoài. “Tôi thuận tay với cận chiến. Tôi từng mắc chứng suy nhược trí tưởng tượng. Tôi chưa bao giờ có thể coi trọng việc ai đó muốn giết mình. Mọi thứ luôn mang cảm giác như thể cả hai chúng tôi đang diễn kịch, chỉ là đang vờ vĩnh rằng chúng tôi sắp làm điều gì đó tồi tệ với đối phương. Điều đó mang lại cho tôi sự tự do về mặt tâm lý để pha chút ít cảm giác trò chơi vào những hành động sát nhân. Gần giai đoạn cuối của chiến dịch ở Ý, chúng tôi bất ngờ tóm được một thằng nhóc đang trốn trong đống cỏ khô, nó trông khoảng mười tuổi, dẫu tôi đoán chắc nó phải lớn hơn thế, bọn Đức khi ấy vẫn chưa đến mức tuyệt vọng phải trưng binh cả trẻ con (và nó lao vào tôi bằng một lưỡi lê). Tôi đã phải cố gắng lắm để không bật cười trong suốt thời gian đó.”
+“Tôi vẫn luôn rất có nghề với những nhát dao,” ông cụ bảo cô hôm nọ, hơi thở nồng nặc mùi hôi, vòm miệng trắng bệch và mềm nhũn vì bệnh tưa miệng. Ông cười toe toét, và trong bóng tối của phòng ngủ, cô có thể thấy hàm răng vàng ố của ông. Ông hệt như con mèo Cheshire trong *Alice*, Gwen thầm nghĩ, nếu như con mèo ấy đang mục rữa từ trong ra ngoài. “Tôi thuận tay với cận chiến. Tôi từng mắc chứng suy nhược trí tưởng tượng. Tôi chưa bao giờ có thể coi trọng việc ai đó muốn giết mình. Mọi thứ luôn mang cảm giác như thể cả hai chúng tôi đang diễn kịch, chỉ là đang vờ vĩnh rằng chúng tôi sắp làm điều gì đó tồi tệ với đối phương. Điều đó mang lại cho tôi sự tự do về mặt tâm lý để pha chút ít cảm giác trò chơi vào những hành động sát nhân. Gần giai đoạn cuối của chiến dịch ở Ý, chúng tôi bất ngờ tóm được một thằng nhóc đang trốn trong đống cỏ khô, nó trông khoảng mười hai tuổi, dẫu tôi đoán chắc nó phải lớn hơn thế, bọn Đức khi ấy vẫn chưa đến mức tuyệt vọng phải trưng binh cả trẻ con (và nó lao vào tôi bằng một lưỡi lê). Tôi đã phải cố gắng lắm để không bật cười trong suốt thời gian đó.”
 
 “Ông nên nghỉ ngơi đi,” Gwen nói.
 
@@ -30,7 +30,7 @@ Tuyết bắt đầu rơi vào chiều thứ Tư và không ngớt cho đến t�
 
 Sau khi ông rời đi, Gwen ngồi lại bên bàn bếp, nhấm nháp tách trà và giải ô chữ. Cô mới giải được nửa chừng rồi bỏ dở. Cô coi phần chưa hoàn thành ấy là nửa của Arthur. Anh luôn là đáp án cho những phần của trò chơi mà cô không thể tự giải quyết. Cô sẽ gặp lại anh trước khi ngày hôm nay kết thúc, lần đầu tiên sau nhiều tháng trời. Một ý nghĩ gieo rắc vào lồng ngực cô cảm giác râm ran phấn khích đầy kỳ lạ.
 
-Cánh cửa hầm nằm ngay dưới gầm cầu thang và chỉ cao chừng bốn foot rưỡi. Hồi Gwen còn nhỏ, dì Ethelyn từng hứa với cô rằng Alabagüslen sống đằng sau những cánh cửa nhỏ xíu như thế, một lão già cằn cỗi sống lâu như các dòng sông, kẻ rất thích mút sạch phần thịt ngọt ngào bám trên xương trẻ con. Gwen căm ghét việc phải bước qua cánh cửa đó để xuống tầng hầm, ngay cả đến tận bây giờ, nhưng đống muối mỏ thì chẳng thể tự bò lên lầu được.
+Cánh cửa hầm nằm ngay dưới gầm cầu thang và chỉ cao chừng bốn foot rưỡi. Hồi Gwen còn nhỏ, dì Ethelyn từng hứa với cô rằng Alamagüslen sống đằng sau những cánh cửa nhỏ xíu như thế, một lão già cằn cỗi sống lâu như các dòng sông, kẻ rất thích mút sạch phần thịt ngọt ngào bám trên xương trẻ con. Gwen căm ghét việc phải bước qua cánh cửa đó để xuống tầng hầm, ngay cả đến tận bây giờ, nhưng đống muối mỏ thì chẳng thể tự bò lên lầu được.
 
 Tầng hầm có nền đất nện và những bức tường trát vữa, lớp vữa bong tróc thành từng mảng lởm chởm để lộ ra những viên đá bên dưới. Cô vừa đặt chân xuống bậc thứ hai từ dưới lên thì Vua Đau Thương đã vươn tay qua khe hở giữa các bậc thang để túm lấy mắt cá chân cô.
 
@@ -146,7 +146,7 @@ Nhưng cô lại bận tâm đến Jett và phải có mặt ở nhà Tana sau b
 
 “Một cảnh tượng tuyệt đỉnh để quay về,” cô hùa theo. “Vào tầm này thì chắc anh đang ước gì mình đừng trở lại thì hơn.”
 
-“Không. Anh không ước gì mình đừng trở lại. Anh chỉ ước gì mình quay về sớm hơn. Đã vài lần anh suýt làm thế. Anh cứ có những khoảnh khắc mà bản thân bắt đầu tính toán, mất bao lâu để đi từ Oxford đến Luân Đôn bằng tàu hỏa, mất bao lâu để đến Heathrow, và anh sẽ phải chờ đợi chuyến bay của mình trong bao lâu. Anh thấy phấn khích chỉ bằng cách nghĩ về nó. Anh có thể tưởng tượng ra cảnh vứt xách toàn bộ đồ đạc của mình lại, thậm chí chẳng thèm bận tâm đến việc thu dọn hành lý.”
+“Không. Anh không ước gì mình đừng trở lại. Anh chỉ ước gì mình quay về sớm hơn. Đã vài lần anh suýt làm thế. Anh cứ có những khoảnh khắc mà bản thân bắt đầu tính toán, mất bao lâu để đi từ Oxford đến Luân Đôn bằng tàu hỏa, mất bao lâu để đến Heathrow, và anh sẽ phải chờ đợi chuyến bay của mình trong bao lâu. Anh thấy phấn khích chỉ bằng cách nghĩ về nó. Anh có thể tưởng tượng ra cảnh vứt sạch toàn bộ đồ đạc của mình lại, thậm chí chẳng thèm bận tâm đến việc thu dọn hành lý.”
 
 “Thế còn các lớp học của anh thì sao?”
 
@@ -298,7 +298,7 @@ Cậu bé đã bú hết sạch một bình và gần hết cả bình thứ hai
 
 Lúc ấy, mọi thứ lóe lên trong đầu cô. “Đó là tên những cuốn sách. Katherine Porter.”
 
-*Những Kẻ Giết Người*. Chết tiệt thật, chúng là sách, đúng không?
+*Những Thiên Thần Sát Thủ*. Chết tiệt thật, chúng là sách, đúng không?
 
 Màn đêm không đưa ra ý kiến gì về vấn đề này.
 
@@ -472,7 +472,7 @@ Cả năm người họ nhồi nhét vào trong xe, Arthur ngồi ở ghế trư
 
 “Hy vọng là em đang uống thuốc tránh thai đấy nhé,” Van bảo cô. “Nếu chúng ta va phải một ổ gà nào đó, chắc chắn chúng ta sẽ cần đến biện pháp bảo vệ đấy.”
 
-Họ phóng hết tốc lực hướng về Boston trong ánh hoàng hôn đang lịm dần, mặt trời cháy rực như một lỗ kim bằng đồng giữa bầu trời xanh ngắt lạnh lẽo và khắc nghiệt. Khi chiếc xe Caddy đạt vận tốc sáu mươi dặm rưỡi một giờ, tiếng gió gào thét rần rần qua lớp mui vải bạt lớn đến mức họ phải hét lên mới nghe rõ tiếng nhau.
+Họ phóng hết tốc lực hướng về Boston trong ánh hoàng hôn đang lịm dần, mặt trời cháy rực như một lỗ kim bằng đồng giữa bầu trời xanh ngắt lạnh lẽo và khắc nghiệt. Khi chiếc xe Caddy đạt vận tốc sáu mươi lăm dặm một giờ, tiếng gió gào thét rần rần qua lớp mui vải bạt lớn đến mức họ phải hét lên mới nghe rõ tiếng nhau.
 
 “TÔI ƯỚC GÌ CHÚNG TA CÓ MỘT KHẨU SÚNG,” Donna hét lớn.
 
@@ -622,7 +622,7 @@ Cô đút cho ông một thìa đá.
 
 “Bác nên nghỉ ngơi đi ạ,” cô nói.
 
-“Cô có biết tao muốn chết như thế nào không, Colin?”
+“Cháu có biết ông muốn chết như thế nào không, Colin?”
 
 “Nói cho cháu nghe đi,” Colin nói, mắt không rời màn hình TV.
 
@@ -698,7 +698,7 @@ Trống không.
 
 “Ta muốn ngươi phải nói với Arthur rằng ngươi không yêu cậu ta và chưa bao giờ yêu. Ngươi sẽ không được nằm chung giường với cậu ta nữa, tuyệt đối không bao giờ, hai người không bao giờ được trao hơi ấm cho nhau theo cách đó nữa. Nếu vi phạm điều này, mạng sống của ngươi sẽ bị tước đoạt, và cả mạng sống của cậu ta nữa. Nụ hôn của Hoàng tử Bạch Mã đã đánh thức Người Đẹp Ngủ Trong Rừng, nhưng nụ hôn của *chính ngươi*, hỡi Gwendolyn, sẽ đẩy kẻ ngươi yêu xuống thẳng vực thẳm tử thần.”
 
-Gwen cảm thấy cơn bàng hoàng trong lòng ngưng đọng lại thành một khối cứng ngắc như đá ở tận đáy dạ dày. Cô từng lường trước một sự tàn nhẫn bệnh hoạn nào đó: hắn sẽ muốn cào nát khuôn mặt cô, muốn làm cô tàn phế, muốn hãm hại bố mẹ cô. Cô chưa từng tưởng tượng rằng hắn lại muốn chơi một trò quái gở với chính chút hạnh phúc bình dị nhất mà cô còn sót lại: sự ân cần tự nhiên của Arthur, vòng tay anh ôm trọn lấy cô, hay cảm giác đầu cô tựa lên vai anh. Chỉ chưa đầy mười lăm phút nữa thôi, cô sẽ được nhận những nụ hôn dịu dàng của Arthur; chưa đầy mười lăm phút nữa, cô sẽ được chạm vào cơ thể ấm áp, trần trụi của anh.
+Gwen cảm thấy cơn bàng hoàng trong lòng ngưng đọng lại thành một khối cứng ngắc như đá ở tận đáy dạ dày. Cô từng lường trước một sự tàn nhẫn bệnh hoạn nào đó: hắn sẽ muốn cào nát khuôn mặt cô, muốn làm cô tàn phế, muốn hãm hại bố mẹ cô. Cô chưa từng tưởng tượng rằng hắn lại muốn chơi một trò quái gở với chính chút hạnh phúc bình dị nhất mà cô còn sót lại: sự ân cần tự nhiên của Arthur, vòng tay anh ôm trọn lấy cô, hay cảm giác đầu cô tựa lên vai anh. Chỉ chưa đầy mười lăm phút trước, cô vẫn còn trong vòng tay với những nụ hôn dịu dàng của Arthur; chưa đầy mười lăm phút trước, cô vẫn còn chạm vào cơ thể ấm áp, trần trụi của anh.
 
 “Khốn nạn thật,” cô nói, và Vua Đau Thương lại bật cười. Một làn khói mỏng mang mùi hương tựa như nhang trầm lan tỏa, tràn ngập hàng ghế trước.
 
@@ -998,7 +998,7 @@ Colin khuỵu một bên gối xuống, siết chặt bàn tay phải của Llew
 
 Colin không sao thốt nên lời. Hắn vùi gương mặt đẫm nước mắt vào cẳng tay của ông cụ.
 
-Llewellyn nâng chiếc chén về phía Gwen. “Nâng ly vì nghệ thuật khiêu dâm, whiskey, những chuyến dạo bước dài và những cuốn sách hay. Cháu hãy chắc chắn rằng mình sẽ tận hưởng thật nhiều cả bốn điều đó.” Ông nhắm nghiền mắt rồi uống một hơi cạn sạch, ngụm này tiếp nối ngụm khác.
+Llewellyn nâng chiếc chén về phía Gwen. “Nâng ly vì nghệ thuật khiêu dâm, whiskey, những chuyến dạo bước dài và những cuốn sách hay. Cháu hãy chắc chắn rằng mình sẽ tận hưởng thật nhiều cả bốn điều đó.” Ông nhắm nghiền mắt rồi uống nhanh từng ngụm một.
 
 Khi ông đặt chiếc chén xuống, chất lỏng bên trong vẫn còn đầy tới ba phần tư. Nhưng đôi mắt ông đã trợn trừng kinh ngạc. Ông đưa bàn tay còn lại lên ôm lấy ngực áo.
 
@@ -1052,7 +1052,7 @@ Gwen không đáp lời. Một linh cảm tồi tệ gõ cửa tâm trí cô, ma
 
 Họ đến căn nhà phố của Bridget Fleming trước cả khi những chiếc xe cứu hỏa đầu tiên kịp tiếp cận, nhưng ngọn lửa khi đó đã bùng lên tận tầng ba. Những lưỡi lửa đỏ rực liếm qua các khung cửa sổ vỡ nát do bị sức nóng nổ tung ra ngoài. Một cột khói đen đặc cuồn cuộn bốc lên từ mái nhà. Người dân xung quanh đã đổ ra hiên hóng hớt, khuôn mặt họ bị dội lên sắc vàng và đỏ thẫm chập chờn từ ánh hỏa hoạn. Đêm tối chứng kiến một kẻ đang nhảy múa điên dại ngay trên lòng đường trước nhà Fleming, nhún nhảy trong đôi giày bảo hộ tuột dây, quơ quào chân tay cứ như thể đang chìm đắm giữa đám đông cuồng nhiệt trong một buổi biểu diễn của Jane’s Addiction.
 
-Gwen giảm tốc độ xuống rùa bò để vòng qua gã đàn ông đang nhảy múa. Khi Sheldon liếc qua vai, hắn dường như chẳng hề nhận ra cô. Tròng kính của hắn bám đầy muội than đen nhòe nhoẹt. Vạt áo sơ mi tuột khỏi chiếc quần gân nhung bẩn thỉu. Hắn lăm lăm trên tay chiếc đèn khò butane chuyên dùng làm bánh crème brûlée; khi hắn bóp cò, một ngọn lửa lam phụt lên rực rỡ giữa màn đêm. Chiếc lưỡi của hắn thè lè ra ngoài như một con chó chửa sau cuộc rượt đuổi điên cuồng.
+Gwen giảm tốc độ xuống rùa bò để vòng qua gã đàn ông đang nhảy múa. Khi Sheldon liếc qua vai, hắn dường như chẳng hề nhận ra cô. Tròng kính của hắn bám đầy muội than đen nhòe nhoẹt. Vạt áo sơ mi tuột khỏi chiếc quần gân nhung bẩn thỉu. Hắn lăm lăm trên tay chiếc đèn khò butane chuyên dùng làm bánh crème brûlée; khi hắn bóp cò, một ngọn lửa lam phụt lên rực rỡ giữa màn đêm. Chiếc lưỡi của hắn thè lè ra ngoài như một con chó sau cuộc rượt đuổi điên cuồng.
 
 “Lái đi, Gwen,” Tana giục giã. “Cứ tiếp tục lái đi!”
 

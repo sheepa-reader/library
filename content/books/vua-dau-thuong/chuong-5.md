@@ -206,7 +206,7 @@ Anh quay lưng về phía mẹ của Tana để đỡ cô đứng dậy khỏi s
 
   
 
-Cú đẩy đột ngột khiến anh chao đảo ngửa về phía sau, mất thăng bằng hoàn toàn, và ức bàn tay đang giơ ra của anh xỉa thẳng vào mặt mụ Daphne Nighswander. Cú va chạm nảy lửa làm đầu mụ bật ngửa. Bắp chân mụ đập mạnh vào mép ghế phía sau khiến mụ ngã nhào. Những chiếc ghế ở đây đều được bắt vít chặt xuống sàn nhà giống như chiếc bàn, cứng ngắc và không hề có độ nhún. Mụ ngã vật qua thành ghế rồi nằm xoài trên sàn đá.
+Cú đẩy đột ngột khiến anh chao đảo ngửa về phía sau, mất thăng bằng hoàn toàn, và ức bàn tay đang giơ ra của anh xỉa thẳng vào mặt mụ Nighswander. Cú va chạm nảy lửa làm đầu mụ bật ngửa. Bắp chân mụ đập mạnh vào mép ghế phía sau khiến mụ ngã nhào. Những chiếc ghế ở đây đều được bắt vít chặt xuống sàn nhà giống như chiếc bàn, cứng ngắc và không hề có độ nhún. Mụ ngã vật qua thành ghế rồi nằm xoài trên sàn đá.
 
   
 
@@ -214,7 +214,7 @@ Cú đẩy đột ngột khiến anh chao đảo ngửa về phía sau, mất th
 
   
 
-Mụ Daphne bật dậy lao tới, nhưng trước khi mụ kịp siết lấy cổ Arthur, một viên cai ngục đã dùng cả hai tay ôm chặt lấy mụ và nhấc bổng mụ lên khỏi mặt sàn. Jayne dùng vai hẩy Arthur sang một bên, cắm sâu các ngón tay vào bắp tay Tana. Jayne quay lại trừng mắt đầy phẫn nộ nhìn Arthur: “Mày nghĩ cái đéo gì mà chõ mũi vào đây hả?”
+Mụ Nighswander bật dậy lao tới, nhưng trước khi mụ kịp siết lấy cổ Arthur, một viên cai ngục đã dùng cả hai tay ôm chặt lấy mụ và nhấc bổng mụ lên khỏi mặt sàn. Jayne dùng vai hẩy Arthur sang một bên, cắm sâu các ngón tay vào bắp tay Tana. Jayne quay lại trừng mắt đầy phẫn nộ nhìn Arthur: “Mày nghĩ cái đéo gì mà chõ mũi vào đây hả?”
 
   
 
@@ -226,7 +226,7 @@ Viên cai ngục lùi lại, bế xốc mụ Daphne trong tay trong khi mụ gi�
 
   
 
-Mụ Daphne quằn quại, uốn cong hông, chồm lên trong tay những kẻ khống chế. Mụ cất tiếng thét phẫn nộ, tiếng thét bị ngắt quãng đột ngột khi bọn họ khiêng mụ ra ngoài. Mẹ của Arthur chậm rãi tiến về phía bức tường xa cùng các tù nhân khác. Bà đặt nụ hôn lên đầu ngón tay rồi chỉ về phía anh, nở một nụ cười vừa mệt mỏi vừa cam chịu.
+Mụ Nighswander quằn quại, uốn cong hông, chồm lên trong tay những kẻ khống chế. Mụ cất tiếng thét phẫn nộ, tiếng thét bị ngắt quãng đột ngột khi bọn họ khiêng mụ ra ngoài. Mẹ của Arthur chậm rãi tiến về phía bức tường xa cùng các tù nhân khác. Bà đặt nụ hôn lên đầu ngón tay rồi chỉ về phía anh, nở một nụ cười vừa mệt mỏi vừa cam chịu.
 
   
 

@@ -38,7 +38,7 @@ Khi anh đến tiệm Shut-Up-And-Eat-It, trời đã chạng vạng tối. Jayn
 
   
 
-“Tao đã nói gì với mày về việc mang cái thứ rác rưởi rẻ tiền vài xu này đến đây hả?” Jayne hỏi, đảo ánh mắt lạnh lẽo qua cuốn *Cuộc hẹn ở Samarra*. “Cái này trông như một nắm phân vậy. Nếu cái thứ này nằm trong thùng đại hạ giá một đô trong buổi bán đồ cũ trước sân, tao cũng chẳng thèm ngó tới lần thứ hai.”
+“Tao đã nói gì với mày về việc mang cái thứ rác rưởi rẻ tiền vài xu này đến đây hả?” Jayne hỏi, đảo ánh mắt lạnh lẽo qua cuốn *Cuộc hẹn ở Samarra*. “Cái này trông như một nắm phân vậy. Nếu cái thứ này nằm trong thùng đồng giá 25 xu trong buổi bán đồ cũ trước sân, tao cũng chẳng thèm ngó tới lần thứ hai.”
 
   
 

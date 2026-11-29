@@ -42,7 +42,7 @@ Donna gật đầu. “Đúng thế đấy.”
 
 “Chẳng bao giờ nghĩ điều *gì* có thể xảy ra với họ cơ?” Colin cất lời hỏi.
 
-“Mẹ kiếp,” cô gái thốt lên, tay mân me chiếc thánh giá bằng vàng đeo trên cổ. “Mọi người cứ nghĩ quỷ dữ chỉ là chuyện bịa. Nhưng có một trường mầm non ở California, nơi các giáo viên bắt tất cả lũ trẻ làm chuyện ấy với nhau rồi đâm chết một con dê. Quỷ Satan đang trở lại hoành tráng lắm đấy.”
+“Sự đọa đày,” cô gái thốt lên, tay mân me chiếc thánh giá bằng vàng đeo trên cổ. “Mọi người cứ nghĩ quỷ dữ chỉ là chuyện bịa. Nhưng có một trường mầm non ở California, nơi các giáo viên bắt tất cả lũ trẻ làm chuyện ấy với nhau rồi đâm chết một con dê. Quỷ Satan đang trở lại hoành tráng lắm đấy.”
 
 Van bảo: “Quần ống loe cũng đang trở lại đấy thôi. Đúng là minh chứng cho thấy, chẳng có thứ tà ác kinh khủng nào thực sự bị chôn vùi vĩnh viễn.”
 

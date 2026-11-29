@@ -70,7 +70,7 @@
 
 <p class="para-en">Van answered for him. “He’ll do what he does best—bore people to death. He’ll become the world’s expert in ancient Hungarian and memorize ancient Hungarian texts about the best way to grow potatoes. All of us will graduate from college but Arthur never will, not really. He’ll just go from wanting to molest the co-eds to teaching them.”</p>
 
-<p class="para-vi-sub">Van trả lời thay anh: “Cậu ấy sẽ làm cái trò mà cậu ấy giỏi nhất: làm người ta chán đến chết. Cậu ấy sẽ trở thành chuyên gia hàng đầu thế giới về tiếng Anglo-Saxon cổ và học thuộc lòng các văn bản cổ về phương pháp tốt nhất để trồng khoai tây. Tất cả chúng ta rồi sẽ tốt nghiệp đại học, nhưng Arthur thì không bao giờ, ít nhất là không thực sự như vậy. Cậu ấy sẽ chỉ chuyển từ việc muốn sàm sỡ nữ sinh sang việc giảng dạy họ thôi.”</p>
+<p class="para-vi-sub">Van trả lời thay anh: “Cậu ấy sẽ làm cái trò mà cậu ấy giỏi nhất: làm người ta chán đến chết. Cậu ấy sẽ trở thành chuyên gia hàng đầu thế giới về tiếng Hungary cổ và học thuộc lòng các văn bản tiếng Hungary cổ về phương pháp tốt nhất để trồng khoai tây. Tất cả chúng ta rồi sẽ tốt nghiệp đại học, nhưng Arthur thì không bao giờ, ít nhất là không thực sự như vậy. Cậu ấy sẽ chỉ chuyển từ việc muốn sàm sỡ nữ sinh sang việc giảng dạy họ thôi.”</p>
 
 <p class="para-en">“He’ll still want to molest them,” Donna said.</p>
 

@@ -58,7 +58,7 @@ Có lẽ vậy.
 
   
 
-Chỉ để đề phòng trường hợp bản thân phỏng đoán sai, Jayne đã dành trọn ba phút để viết một bức thư tại chiếc bàn nhỏ trong phòng nhà nghỉ. Giờ đây, ả dừng bước trước một chiếc hòm thư màu xanh và gõ nhẹ cạnh chiếc phong bì lên đó.
+Chỉ để đề phòng trường hợp bản thân phỏng đoán sai, Jayne đã dành trọn ba mươi phút để viết một bức thư tại chiếc bàn nhỏ trong phòng nhà nghỉ. Giờ đây, ả dừng bước trước một chiếc hòm thư màu xanh và gõ nhẹ cạnh chiếc phong bì lên đó.
 
   
 
@@ -78,7 +78,7 @@ Những chiếc móng vuốt túm lại thành một nắm đấm nện thẳng 
 
   
 
-*Thật không công bằng! Chúng tao đã lái xe suốt hai nghìn dặm! Bọn chúng bảo mày không thể theo tao đến tận đây và tao đang đeo cái vòng cổ tỏi chết tiệt này cơ mà, THẬT QUÁ KHÔNG CÔNG BẰNG!* Nhưng ả chẳng còn chút hơi sức nào nữa và mắt ả mờ đi rồi ả va vào ai đó, nảy bật ra khỏi người hắn, quay vòng và rồi, mười phút sau, ngã nhào qua cánh cửa lao vào không gian mờ ảo của căn phòng motel. Ronnie vẫn đang ngủ say. Ả chộp lấy đôi tay hắn, kéo hắn ngồi dậy. Đầu hắn ngả quẹo một cách yếu ớt trên cổ, mí mắt chớp chớp liên hồi. Hắn hoàn toàn trần truồng ngoại trừ chiếc quần đùi jockeys và chính cái vòng cổ tỏi đã khô khốc, mục rữa của mình.
+*Thật không công bằng! Chúng tao đã lái xe suốt hai nghìn dặm! Bọn chúng bảo mày không thể theo tao đến tận đây và tao đang đeo cái vòng cổ tỏi chết tiệt này cơ mà, THẬT QUÁ KHÔNG CÔNG BẰNG!* Nhưng ả chẳng còn chút hơi sức nào nữa và mắt ả mờ đi rồi ả va vào ai đó, nảy bật ra khỏi người hắn, quay vòng và rồi, mười hai phút sau, ngã nhào qua cánh cửa lao vào không gian mờ ảo của căn phòng motel. Ronnie vẫn đang ngủ say. Ả chộp lấy đôi tay hắn, kéo hắn ngồi dậy. Đầu hắn ngả quẹo một cách yếu ớt trên cổ, mí mắt chớp chớp liên hồi. Hắn hoàn toàn trần truồng ngoại trừ chiếc quần đùi jockeys và chính cái vòng cổ tỏi đã khô khốc, mục rữa của mình.
 
   
 
@@ -154,7 +154,7 @@ Nhưng khi họ đến rạp American, lúc ấy chiếc xe đang trôi theo đ�
 
   
 
-Họ lách qua những tán cây củ tùng để tiến vào một bãi cỏ xơ xác với tấm màn chiếu phim sừng sững ở một đầu. Tấm bạt rách rưới và bám bẩn, trên góc xuất hiện một lỗ thủng rộng mười foot để lộ ra hệ thống khung giằng chống đỡ phía bên dưới. Những thanh gỗ lộ thiên trông giống như những cây thánh giá đang ngóng chờ tử tù. Ở đầu kia của bãi đất là một trạm gác bằng bê tông từng đóng vai trò là phòng chiếu phim. Bãi đất rộng lớn ken đầy những hàng ống nước rỉ sét đều đặn. Thuở trước, những chiếc loa từng được đặt trên đỉnh các ống nước ấy, nhưng chúng đã bị tháo gỡ đi từ lâu.
+Họ lách qua những tán cây củ tùng để tiến vào một bãi cỏ xơ xác với tấm màn chiếu phim sừng sững ở một đầu. Tấm bạt rách rưới và bám bẩn, trên góc xuất hiện một lỗ thủng rộng mười hai foot để lộ ra hệ thống khung giằng chống đỡ phía bên dưới. Những thanh gỗ lộ thiên trông giống như những cây thánh giá đang ngóng chờ tử tù. Ở đầu kia của bãi đất là một trạm gác bằng bê tông từng đóng vai trò là phòng chiếu phim. Bãi đất rộng lớn ken đầy những hàng ống nước rỉ sét đều đặn. Thuở trước, những chiếc loa từng được đặt trên đỉnh các ống nước ấy, nhưng chúng đã bị tháo gỡ đi từ lâu.
 
   
 
@@ -210,7 +210,7 @@ Một cơn gió giật thốc vào chiếc xe Ranchero, khiến nó tròng tràn
 
   
 
-Chỉ một tích tắc sau, Ronnie Volpe rơi bịch xuống mui xe, rớt từ độ cao ít nhất một trăm thước. Gã đập xuống với một lực mạnh đến mức làm móp bẹp cả phần đầu xe, va chạm với một tiếng BẰNG bằng sắt chói tai khiến bốn bánh xe sau nảy tung khỏi mặt đất. Tiếng cười của Jayne biến thành một tiếng khóc thét. Cô trân trân nhìn vào cái cuống cổ đỏ lòm, lởm chởm vết móng vuốt.
+Chỉ một tích tắc sau, Ronnie Volpe rơi bịch xuống mui xe, rớt từ độ cao ít nhất một trăm foot. Gã đập xuống với một lực mạnh đến mức làm móp bẹp cả phần đầu xe, va chạm với một tiếng BẰNG bằng sắt chói tai khiến hai bánh xe sau nảy tung khỏi mặt đất. Tiếng cười của Jayne biến thành một tiếng khóc thét. Cô trân trân nhìn vào cái cuống cổ đỏ lòm, lởm chởm vết móng vuốt.
 
   
 

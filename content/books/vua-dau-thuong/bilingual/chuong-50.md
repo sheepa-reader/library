@@ -50,7 +50,7 @@
 
 <p class="para-en">The basement door was under the stairs and only four and a half feet high. When Gwen was small, her aunt Ethelyn had promised her that Alamagüslen lived behind little doors like that, a shrunken old man who was as old as rivers, and who liked to suck the sweet flesh off children’s bones. Gwen hated going through that door into the basement, even now, but the rock salt wasn’t going to bring itself upstairs.</p>
 
-<p class="para-vi-sub">Cánh cửa hầm nằm ngay dưới gầm cầu thang và chỉ cao chừng bốn foot rưỡi. Hồi Gwen còn nhỏ, dì Ethelyn từng hứa với cô rằng Alabagüslen sống đằng sau những cánh cửa nhỏ xíu như thế, một lão già cằn cỗi sống lâu như các dòng sông, kẻ rất thích mút sạch phần thịt ngọt ngào bám trên xương trẻ con. Gwen căm ghét việc phải bước qua cánh cửa đó để xuống tầng hầm, ngay cả đến tận bây giờ, nhưng đống muối mỏ thì chẳng thể tự bò lên lầu được.</p>
+<p class="para-vi-sub">Cánh cửa hầm nằm ngay dưới gầm cầu thang và chỉ cao chừng bốn foot rưỡi. Hồi Gwen còn nhỏ, dì Ethelyn từng hứa với cô rằng Alamagüslen sống đằng sau những cánh cửa nhỏ xíu như thế, một lão già cằn cỗi sống lâu như các dòng sông, kẻ rất thích mút sạch phần thịt ngọt ngào bám trên xương trẻ con. Gwen căm ghét việc phải bước qua cánh cửa đó để xuống tầng hầm, ngay cả đến tận bây giờ, nhưng đống muối mỏ thì chẳng thể tự bò lên lầu được.</p>
 
 <p class="para-en">The basement had a soil floor and plastered walls, the plaster falling away in jagged flakes to show the stone behind. She was two steps from the bottom when King Sorrow reached through the space between steps to grasp her ankle.</p>
 
@@ -262,7 +262,7 @@
 
 <p class="para-en">“No. I don’t wish I’d stayed. I wish I’d come back sooner. I almost did a couple times. I’d have these moments when I’d begin doing the math . . . how long it takes to get from Oxford to London by train, how long it would take to get to Heathrow, how long I’d be waiting for my flight. I’d get excited just thinking about it. I could imagine leaving all my stuff, not even bothering to pack.”</p>
 
-<p class="para-vi-sub">“Không. Anh không ước gì mình đừng trở lại. Anh chỉ ước gì mình quay về sớm hơn. Đã vài lần anh suýt làm thế. Anh cứ có những khoảnh khắc mà bản thân bắt đầu tính toán, mất bao lâu để đi từ Oxford đến Luân Đôn bằng tàu hỏa, mất bao lâu để đến Heathrow, và anh sẽ phải chờ đợi chuyến bay của mình trong bao lâu. Anh thấy phấn khích chỉ bằng cách nghĩ về nó. Anh có thể tưởng tượng ra cảnh vứt xách toàn bộ đồ đạc của mình lại, thậm chí chẳng thèm bận tâm đến việc thu dọn hành lý.”</p>
+<p class="para-vi-sub">“Không. Anh không ước gì mình đừng trở lại. Anh chỉ ước gì mình quay về sớm hơn. Đã vài lần anh suýt làm thế. Anh cứ có những khoảnh khắc mà bản thân bắt đầu tính toán, mất bao lâu để đi từ Oxford đến Luân Đôn bằng tàu hỏa, mất bao lâu để đến Heathrow, và anh sẽ phải chờ đợi chuyến bay của mình trong bao lâu. Anh thấy phấn khích chỉ bằng cách nghĩ về nó. Anh có thể tưởng tượng ra cảnh vứt sạch toàn bộ đồ đạc của mình lại, thậm chí chẳng thèm bận tâm đến việc thu dọn hành lý.”</p>
 
 <p class="para-en">“What about your classes?”</p>
 
@@ -874,7 +874,7 @@
 
 <p class="para-en">They hauled ass for Boston in the dying light, the sun burning a bronze pinhole in the cold, austere blue of the sky. When the Caddy got up to sixty-five, the wind roaring over the canvas top was so loud, they had to shout to talk.</p>
 
-<p class="para-vi-sub">Họ phóng hết tốc lực hướng về Boston trong ánh hoàng hôn đang lịm dần, mặt trời cháy rực như một lỗ kim bằng đồng giữa bầu trời xanh ngắt lạnh lẽo và khắc nghiệt. Khi chiếc xe Caddy đạt vận tốc sáu mươi dặm rưỡi một giờ, tiếng gió gào thét rần rần qua lớp mui vải bạt lớn đến mức họ phải hét lên mới nghe rõ tiếng nhau.</p>
+<p class="para-vi-sub">Họ phóng hết tốc lực hướng về Boston trong ánh hoàng hôn đang lịm dần, mặt trời cháy rực như một lỗ kim bằng đồng giữa bầu trời xanh ngắt lạnh lẽo và khắc nghiệt. Khi chiếc xe Caddy đạt vận tốc sáu mươi lăm dặm một giờ, tiếng gió gào thét rần rần qua lớp mui vải bạt lớn đến mức họ phải hét lên mới nghe rõ tiếng nhau.</p>
 
 <p class="para-en">“I WISH WE HAD A GUN,” Donna shouted.</p>
 
@@ -1170,7 +1170,7 @@
 
 <p class="para-en">“Do you know how I want to die, Colin?”</p>
 
-<p class="para-vi-sub">“Cô có biết tao muốn chết như thế nào không, Colin?”</p>
+<p class="para-vi-sub">“Cháu có biết ông muốn chết như thế nào không, Colin?”</p>
 
 <p class="para-en">“Tell me,” Colin said, without looking from the TV.</p>
 
@@ -1308,7 +1308,7 @@
 
 <p class="para-en">Gwen felt her shock as a stone hardness in the pit of her stomach. She had anticipated some macabre cruelty. He would want to claw her face off; he would want to cripple her; he would want to harm her parents. She had not imagined he would want to play some kind of game with the simplest bit of happiness she had left to her: Arthur’s easy affection, his arms around her, his head on her shoulder. She was not fifteen minutes from Arthur’s gentle kisses, not fifteen minutes from Arthur’s warm, bare body.</p>
 
-<p class="para-vi-sub">Gwen cảm thấy cơn bàng hoàng trong lòng ngưng đọng lại thành một khối cứng ngắc như đá ở tận đáy dạ dày. Cô từng lường trước một sự tàn nhẫn bệnh hoạn nào đó: hắn sẽ muốn cào nát khuôn mặt cô, muốn làm cô tàn phế, muốn hãm hại bố mẹ cô. Cô chưa từng tưởng tượng rằng hắn lại muốn chơi một trò quái gở với chính chút hạnh phúc bình dị nhất mà cô còn sót lại: sự ân cần tự nhiên của Arthur, vòng tay anh ôm trọn lấy cô, hay cảm giác đầu cô tựa lên vai anh. Chỉ chưa đầy mười lăm phút nữa thôi, cô sẽ được nhận những nụ hôn dịu dàng của Arthur; chưa đầy mười lăm phút nữa, cô sẽ được chạm vào cơ thể ấm áp, trần trụi của anh.</p>
+<p class="para-vi-sub">Gwen cảm thấy cơn bàng hoàng trong lòng ngưng đọng lại thành một khối cứng ngắc như đá ở tận đáy dạ dày. Cô từng lường trước một sự tàn nhẫn bệnh hoạn nào đó: hắn sẽ muốn cào nát khuôn mặt cô, muốn làm cô tàn phế, muốn hãm hại bố mẹ cô. Cô chưa từng tưởng tượng rằng hắn lại muốn chơi một trò quái gở với chính chút hạnh phúc bình dị nhất mà cô còn sót lại: sự ân cần tự nhiên của Arthur, vòng tay anh ôm trọn lấy cô, hay cảm giác đầu cô tựa lên vai anh. Chỉ chưa đầy mười lăm phút trước, cô vẫn còn trong vòng tay với những nụ hôn dịu dàng của Arthur; chưa đầy mười lăm phút trước, cô vẫn còn chạm vào cơ thể ấm áp, trần trụi của anh.</p>
 
 <p class="para-en">“That’s fucked,” she said, and King Sorrow laughed again. A little smoke, smelling almost of incense, gushed into the front seat.</p>
 
@@ -1864,7 +1864,7 @@
 
 <p class="para-en">Llewellyn lifted the goblet in Gwen’s general direction. “Here’s to pornography, whiskey, long walks, and good books. Make sure you get plenty of all four.” He shut his eyes and drank swiftly, one swallow and then another.</p>
 
-<p class="para-vi-sub">Llewellyn nâng chiếc chén về phía Gwen. “Nâng ly vì nghệ thuật khiêu dâm, whiskey, những chuyến dạo bước dài và những cuốn sách hay. Cháu hãy chắc chắn rằng mình sẽ tận hưởng thật nhiều cả bốn điều đó.” Ông nhắm nghiền mắt rồi uống một hơi cạn sạch, ngụm này tiếp nối ngụm khác.</p>
+<p class="para-vi-sub">Llewellyn nâng chiếc chén về phía Gwen. “Nâng ly vì nghệ thuật khiêu dâm, whiskey, những chuyến dạo bước dài và những cuốn sách hay. Cháu hãy chắc chắn rằng mình sẽ tận hưởng thật nhiều cả bốn điều đó.” Ông nhắm nghiền mắt rồi uống nhanh từng ngụm một.</p>
 
 <p class="para-en">When he set the goblet back down, it was still three-quarters full. But his eyes had widened in surprise. He put his free hand to his breastbone.</p>
 
@@ -1954,7 +1954,7 @@
 
 <p class="para-en">Gwen slowed to a crawl as she went around the dancer in the street, and when Sheldon glanced over his shoulder, he didn’t appear to recognize her. His glasses were smeared over with soot. One tail of his shirt had come out of his filthy corduroys. He had the crème brûlée butane torch in one hand, and he squeezed the trigger and blue flame spurted into the darkness. His tongue hung out, like a dog after a crazed run.</p>
 
-<p class="para-vi-sub">Gwen giảm tốc độ xuống rùa bò để vòng qua gã đàn ông đang nhảy múa. Khi Sheldon liếc qua vai, hắn dường như chẳng hề nhận ra cô. Tròng kính của hắn bám đầy muội than đen nhòe nhoẹt. Vạt áo sơ mi tuột khỏi chiếc quần gân nhung bẩn thỉu. Hắn lăm lăm trên tay chiếc đèn khò butane chuyên dùng làm bánh crème brûlée; khi hắn bóp cò, một ngọn lửa lam phụt lên rực rỡ giữa màn đêm. Chiếc lưỡi của hắn thè lè ra ngoài như một con chó chửa sau cuộc rượt đuổi điên cuồng.</p>
+<p class="para-vi-sub">Gwen giảm tốc độ xuống rùa bò để vòng qua gã đàn ông đang nhảy múa. Khi Sheldon liếc qua vai, hắn dường như chẳng hề nhận ra cô. Tròng kính của hắn bám đầy muội than đen nhòe nhoẹt. Vạt áo sơ mi tuột khỏi chiếc quần gân nhung bẩn thỉu. Hắn lăm lăm trên tay chiếc đèn khò butane chuyên dùng làm bánh crème brûlée; khi hắn bóp cò, một ngọn lửa lam phụt lên rực rỡ giữa màn đêm. Chiếc lưỡi của hắn thè lè ra ngoài như một con chó sau cuộc rượt đuổi điên cuồng.</p>
 
 <p class="para-en">“Keep going, Gwen,” Tana told her. “Just keep driving.”</p>
 

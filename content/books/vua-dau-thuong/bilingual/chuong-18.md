@@ -42,7 +42,7 @@
 
 <p class="para-en">“What did I tell you about bringing us this nickel-and-dime junk?” Jayne asked, casting her cold gaze across Appointment in Samarra. “This looks like a handful of crap. If this was in the quarter box at a yard sale I wouldn’t give it a second look.”</p>
 
-<p class="para-vi-sub">“Tao đã nói gì với mày về việc mang cái thứ rác rưởi rẻ tiền vài xu này đến đây hả?” Jayne hỏi, đảo ánh mắt lạnh lẽo qua cuốn *Cuộc hẹn ở Samarra*. “Cái này trông như một nắm phân vậy. Nếu cái thứ này nằm trong thùng đại hạ giá một đô trong buổi bán đồ cũ trước sân, tao cũng chẳng thèm ngó tới lần thứ hai.”</p>
+<p class="para-vi-sub">“Tao đã nói gì với mày về việc mang cái thứ rác rưởi rẻ tiền vài xu này đến đây hả?” Jayne hỏi, đảo ánh mắt lạnh lẽo qua cuốn *Cuộc hẹn ở Samarra*. “Cái này trông như một nắm phân vậy. Nếu cái thứ này nằm trong thùng đồng giá 25 xu trong buổi bán đồ cũ trước sân, tao cũng chẳng thèm ngó tới lần thứ hai.”</p>
 
 <p class="para-en">“I bet you wouldn’t. But if your buyer knows her twat from her Twain she’ll have a cardiac arrest when she sees it. That’s a mint Harcourt and Brace first edition. Good luck finding a copy for anything less than seventy-five hundred dollars.”</p>
 

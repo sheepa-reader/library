@@ -12,3 +12,6 @@
 
 <p class="para-vi-sub">Ngàn lần Gillian</p>
 
+---
+
+<p class="para-en"><b>HC SVNT DRACONES</b></p>

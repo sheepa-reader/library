@@ -90,7 +90,7 @@ Nó đang phát đi phát lại cùng một đoạn ngắn đó, mỗi lần l�
 
 Cuộn băng quay rồ rồ, nện thịch một tiếng rồi phát thanh.
 
-“TA ĐÃ ĐỘT NHẬP VÀO ĐƯỢC RỒI chíiiiiiii vvvvvvvvv”
+“TA ĐÃ VƯỢT SANG ĐƯỢC RỒI chíiiiiiii vvvvvvvvv”
 
 THỊCH.
 

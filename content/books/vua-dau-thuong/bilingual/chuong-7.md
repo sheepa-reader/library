@@ -166,7 +166,7 @@
 
 <p class="para-en">“Try six grand, shit for brains,” Jayne said. “Don’t play games with me. I can get a crack addict to face-fuck your mother with a shiv while a guard keeps watch to make sure no one interrupts them. You want her to come home fucking blind?”</p>
 
-<p class="para-vi-sub">“Thử *sáu nghìn đô* đi, đồ óc bã đậu,” Jayne nói. “Đừng có giỡn mặt với tao. Tao có thể thuê một gã nghiện ma túy đá rạch nát mặt mẹ cậu bằng một con dao găm tự chế trong khi tên cai ngục đứng gác để đảm bảo không ai can thiệp. Cậu có muốn bà ta trở về nhà với cái mặt *mù dở* không?”</p>
+<p class="para-vi-sub">“Thử *sáu nghìn đô* đi, đồ óc bã đậu,” Jayne nói. “Đừng có giỡn mặt với tao. Tao có thể thuê một con nghiện ma túy đá rạch nát mặt mẹ cậu bằng một con dao găm tự chế trong khi tên cai ngục đứng gác để đảm bảo không ai can thiệp. Cậu có muốn bà ta trở về nhà với cái mặt *mù dở* không?”</p>
 
 <p class="para-en">“That’s a lie,” Arthur said, but his voice came out pitched barely above a whisper.</p>
 
@@ -174,7 +174,7 @@
 
 <p class="para-en">“Which part don’t you believe? About the crack addict or about the guard? Who do you think handed me these Polaroids? There’s plenty of men in blue, happy to make a couple bucks on the side and watch some crazy bitches rip each other up. Prison guard pay is even worse than cop pay, and I got a couple cops in my employ too, bitch. There’s officers come in to Shut-Up-And-Eat-It for a slice of pizza, a large Coke, and two hundred bucks under the table so we can run weed and PCP through this place.”</p>
 
-<p class="para-vi-sub">“Cậu không tin đoạn nào? Về con mụ nghiện ma túy đá hay về tên cai ngục? Cậu nghĩ ai đã đưa cho tao những tấm ảnh Polaroid này? Mấy gã mặc cảnh phục thiếu gì, tụi nó sẵn sàng kiếm thêm vài đồng lẻ rồi đứng nhìn mấy con mụ điên cào xé lẫn nhau. Lương cai ngục còn bèo bọt hơn lương cảnh sát, mà tao cũng bao nuôi vài cảnh sát rồi đấy, đồ con hoang. Có những viên sĩ quan ghé vào tiệm Shut-Up-And-Eat-It chỉ để lấy một miếng pizza, một ly Coke lớn và hai trăm đô đút lót dưới gầm bàn để chúng tao có thể luân chuyển cần sa cùng PCP qua cái chốn này.”</p>
+<p class="para-vi-sub">“Cậu không tin đoạn nào? Về con nghiện ma túy đá hay về tên cai ngục? Cậu nghĩ ai đã đưa cho tao những tấm ảnh Polaroid này? Mấy gã mặc cảnh phục thiếu gì, tụi nó sẵn sàng kiếm thêm vài đồng lẻ rồi đứng nhìn mấy con mụ điên cào xé lẫn nhau. Lương cai ngục còn bèo bọt hơn lương cảnh sát, mà tao cũng bao nuôi vài cảnh sát rồi đấy, đồ con hoang. Có những viên sĩ quan ghé vào tiệm Shut-Up-And-Eat-It chỉ để lấy một miếng pizza, một ly Coke lớn và hai trăm đô đút lót dưới gầm bàn để chúng tao có thể luân chuyển cần sa cùng PCP qua cái chốn này.”</p>
 
 <p class="para-en">The rear door to Shut-Up-And-Eat-It swung open, and Tana came out. She cast a disinterested look at Arthur as she went by.</p>
 

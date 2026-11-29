@@ -122,7 +122,7 @@
 
 <p class="para-en">“Don’t make jokes. You know you aren’t funny. You’ve never been funny.”</p>
 
-<p class="para-vi-sub">“Đừng có giở giọng giỡn cợt nữa. Mày thừa biết chuyện này chẳng buồn cười chút nào. Ma thuật tà ác chưa bao giờ là trò đùa.”</p>
+<p class="para-vi-sub">“Đừng có giở giọng giỡn cợt nữa. Mày thừa biết chuyện này chẳng buồn cười chút nào. Mày chưa bao giờ có khiếu hài hước đâu.”</p>
 
 <p class="para-en">“Who’s being funny? Meet me at the airport.” Allie felt a surge of almost desperate need to have Donna with her, to be in this together. If Donna was with her, Allie wouldn’t need to be brave. Donna was always brave enough for both of them.</p>
 
@@ -142,7 +142,7 @@
 
 <p class="para-en">“Call Van,” Donna said. “Get him to meet you at the terminal.”</p>
 
-<p class="para-vi-sub">“Gọi cho Van đi,” Donna bảo. “Bảo nó ra bến xe đón mày.”</p>
+<p class="para-vi-sub">“Gọi cho Van đi,” Donna bảo. “Bảo nó ra nhà ga sân bay đón mày.”</p>
 
 <p class="para-en">It was in Allie’s head to say he doesn’t want to talk to me. It was in her head to say he can’t bear to look at me anymore, never mind talk to me. Instead she said, “I don’t think Horation Matthews is going to want a threesome with Van.”</p>
 

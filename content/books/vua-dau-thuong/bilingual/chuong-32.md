@@ -182,7 +182,7 @@
 
 <p class="para-en">He touched his chest above his left nipple and the tattoo faded in from his waist upward, winding itself around his torso. His sides prickled, as if he were being kissed by a rope of thorns.</p>
 
-<p class="para-vi-sub">Anh chạm tay vào vùng ngực ngay phía trên đầu vú trái, và Dấu ấn Hộ Mệnh Xà Thần lập tức hiện rõ mồn một từ thắt lưng trở lên, uốn lượn cuộn chặt lấy thân trên. Hai bên mạn sườn anh nhói buốt, cảm giác nham nháp như thể vừa bị một sợi dây leo đầy gai cào xước qua da thịt.</p>
+<p class="para-vi-sub">Anh chạm tay vào vùng ngực ngay phía trên đầu vú trái, và Dấu ấn Xà Thần lập tức hiện rõ mồn một từ thắt lưng trở lên, uốn lượn cuộn chặt lấy thân trên. Hai bên mạn sườn anh nhói buốt, cảm giác nham nháp như thể vừa bị một sợi dây leo đầy gai cào xước qua da thịt.</p>
 
 <p class="para-en">“What happens if I touch the—”</p>
 

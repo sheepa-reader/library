@@ -22,7 +22,7 @@
 
 <p class="para-en">Humbersome, who was built wide, with tree-trunk thighs, and who had dull silver eyes under drooping eyelids, already had her baton out. “Convict 51-696, stand against the wall. We’re conducting a search of your cell. Would you like to alert us to any potential contraband?”</p>
 
-<p class="para-vi-sub">Humbersome, mụ quản giáo sở hữu vóc người thô bè ngang, đôi chân hộ pháp to như cột đình cùng đôi mắt xám đục lờ đờ dưới hàng mi sụp xuống, đã lăm lăm chiếc còi hiệu kim loại trên tay. “Phạm nhân 51-696, đứng sát úp mặt vào tường mau. Chúng tôi tiến hành khám xét buồng giam của cô. Cô có muốn tự giác khai báo trước về bất kỳ vật dụng cấm nào không?”</p>
+<p class="para-vi-sub">Humbersome, mụ quản giáo sở hữu vóc người thô bè ngang, đôi chân hộ pháp to như cột đình cùng đôi mắt xám đục lờ đờ dưới hàng mi sụp xuống, đã lăm lăm chiếc dùi cui trên tay. “Phạm nhân 51-696, đứng sát úp mặt vào tường mau. Chúng tôi tiến hành khám xét buồng giam của cô. Cô có muốn tự giác khai báo trước về bất kỳ vật dụng cấm nào không?”</p>
 
 <p class="para-en">“You find anything, it was fuckin’ planted,” Daphne said. One of the guards gestured with his own nightstick for her to stand against the wall, and he murmured, “Hands on your head,” without looking at her.</p>
 
@@ -306,7 +306,7 @@
 
 <p class="para-en">“Oh, man!” Van yelled. “Let’s go, lover! Wait’ll you see me carve up the goddamn floor! I’m a goddamn angel on wheels! A goddamn angel!”</p>
 
-<p class="para-vi-sub">“Chúa ơi!” Van phấn khích thét gào. “Lên đường thôi các tình yêu! Cứ chờ đấy mà chiêm ngưỡng anh lướt bay trên cái sàn gỗ chết tiệt ấy nhé! Anh đích thực là một thiên thần đẹt-mờ-ni trên những bánh xe đấy! Một thiên thần nổi loạn!”</p>
+<p class="para-vi-sub">“Chúa ơi!” Van phấn khích thét gào. “Lên đường thôi các tình yêu! Cứ chờ đấy mà chiêm ngưỡng anh lướt bay trên cái sàn gỗ chết tiệt ấy nhé! Anh đích thực là một thiên thần chết tiệt trên những bánh xe đấy! Một thiên thần nổi loạn!”</p>
 
 <p class="para-en">Gwen looked past the Caddy, which was whirling around and around in tight circles, tires throwing smoke. Because of course there was one other place open on the strip on a Friday night: Merlin’s Cave Roller Rink, on the far side of the highway. The neon sign showed a bearded man in a wizard’s hat, holding up the sagging hem of his wizard robe and dashing along on a pair of roller skates. Gwen hadn’t been there since a friend’s birthday party when she was twelve.</p>
 
@@ -414,7 +414,7 @@
 
 <p class="para-en">“They’d have the perfect marriage if she wasn’t gay and he wasn’t a drug addict,” Arthur said.</p>
 
-<p class="para-vi-sub">“Họ hẳn đã có được một cuộc hôn nhân hoàn mỹ không tì vết, nếu như cô ấy không phải là người đồng tính và cậu ta không phải là một kẻ nghiện ngập chìm đắm trong thuốc súng,” Arthur cay đắng buông lời.</p>
+<p class="para-vi-sub">“Họ hẳn đã có được một cuộc hôn nhân hoàn mỹ không tì vết, nếu như cô ấy không phải là người đồng tính và cậu ta không phải là một kẻ nghiện ngập nghiện ngập ma túy,” Arthur cay đắng buông lời.</p>
 
 <p class="para-en">“I see why your class is so popular,” Gwen said. “Who could resist your relentlessly sunny outlook?”</p>
 
@@ -518,7 +518,7 @@
 
 <p class="para-en">“Come off. Mother. Fucker.” He grunted. Another lacrosse kid—a broad-shouldered dude, with a jutting, caveman forehead that threw his eyes into shadow—stood next to him, pointing his stick at the crowd, warning people back. Some of the other lacrosse boys were standing around with their sticks, looking anxious and defiant. Colin and Gregg had their arms around Donna, who was snarling, spitting, trying to get free and throw herself at the lacrosse squad. Colin watched them work on his car with an air of weary acceptance.</p>
 
-<p class="para-vi-sub">“Cút mẹ chúng mày đi!” nó gầm gừ đe dọa. Một tên khác trong đội, một gã to xác vai u thịt bắp với vầng trán dô gồ ghề tựa như người tiền sử che khuất đôi mắt vào khoảng tối tăm, đang đứng sừng sững bên cạnh, chĩa thẳng đầu lưới cây gậy bóng vợt về phía đám đông như một lời cảnh báo cấm bất kỳ ai dám bước tới gần. Vài tên đồng bọn khác đứng tản mát xung quanh với những cây gậy lăm lăm trên tay, nét mặt vừa căng thẳng âu lo lại vừa cố tỏ vẻ nghênh ngang thách thức. Colin và Gregg đang phải dùng hết sức bình sinh ôm chặt lấy Donna, trong khi cô nàng đang gầm thét điên cuồng, nhổ nước bọt phì phì, giãy giụa dữ dội toan chồm lên ăn thua đủ với nhóm cầu thủ bóng vợt. Colin đứng nhìn chiếc xe cổ yêu quý của mình bị đập phá tan hoang bằng một ánh mắt cam chịu đầy vẻ mệt mỏi.</p>
+<p class="para-vi-sub">“Bật ra đi. Đồ. Khốn.” nó gầm gừ rặn sức. Một tên khác trong đội, một gã to xác vai u thịt bắp với vầng trán dô gồ ghề tựa như người tiền sử che khuất đôi mắt vào khoảng tối tăm, đang đứng sừng sững bên cạnh, chĩa thẳng đầu lưới cây gậy bóng vợt về phía đám đông như một lời cảnh báo cấm bất kỳ ai dám bước tới gần. Vài tên đồng bọn khác đứng tản mát xung quanh với những cây gậy lăm lăm trên tay, nét mặt vừa căng thẳng âu lo lại vừa cố tỏ vẻ nghênh ngang thách thức. Colin và Gregg đang phải dùng hết sức bình sinh ôm chặt lấy Donna, trong khi cô nàng đang gầm thét điên cuồng, nhổ nước bọt phì phì, giãy giụa dữ dội toan chồm lên ăn thua đủ với nhóm cầu thủ bóng vợt. Colin đứng nhìn chiếc xe cổ yêu quý của mình bị đập phá tan hoang bằng một ánh mắt cam chịu đầy vẻ mệt mỏi.</p>
 
 <p class="para-en">“I’ll take that stick,” Donna screamed at the blockhead, who was pointing said stick into her face. “And jam it up your ass! You fucking wannabe rapists! I’ll put your wannabe rapist faces on the news and fucking destroy you! Poking your sticks in his car cause you can’t poke a woman! I’ll ruin you!”</p>
 

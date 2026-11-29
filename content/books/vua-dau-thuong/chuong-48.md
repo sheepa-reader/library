@@ -62,7 +62,7 @@ Gwen đọc to bức thư đó cho Arthur nghe khi hai người đang nằm trê
 
   
 
-Căn hộ ở tầng trệt của Arthur, cách Rackham vài dãy nhà, không có điều hòa, và mùa hè năm đó bên trong nóng đến ngột ngạt, một cái nóng ẩm ướt, bức bối đến mức việc mặc quần áo trở nên thật nực cười. Anh chưa từng nghĩ mình có thể tôn sùng một cơ thể con người khác nhiều đến thế, tôn sùng đường cong của hông Gwen, những lúm đồng tiền ở thắt lưng và chiếc bụng tròn vo đáng yêu của cô. Họ đã có tám tuần rưỡi mùa hè đó, cả hai quấn quýt vì khát khao đối phương trong phòng ngủ của anh, mùi nhựa đường nung chảy và cỏ mới cắt luồn lách qua những lớp rèm từ ô cửa sổ mở toang. Không gian có chút ngột ngạt ấy càng làm cho những trận ân ái thêm phần mãnh liệt, khi anh lần đầu đọc về hiện tượng ngạt thở tự thỏa mãn, anh đã hiểu ngay lập tức, bởi vì mùa hè ấy, có những lúc thật khó để hít thở, khi căn phòng nhỏ của anh quá đỗi nóng bức.
+Căn hộ ở tầng trệt của Arthur, cách Rackham vài dãy nhà, không có điều hòa, và mùa hè năm đó bên trong nóng đến ngột ngạt, một cái nóng ẩm ướt, bức bối đến mức việc mặc quần áo trở nên thật nực cười. Anh chưa từng nghĩ mình có thể tôn sùng một cơ thể con người khác nhiều đến thế, tôn sùng đường cong của hông Gwen, những lúm đồng tiền ở thắt lưng và chiếc bụng tròn vo đáng yêu của cô. Họ đã có tám tuần mùa hè đó, cả hai quấn quýt vì khát khao đối phương trong phòng ngủ của anh, mùi nhựa đường nung chảy và cỏ mới cắt luồn lách qua những lớp rèm từ ô cửa sổ mở toang. Không gian có chút ngột ngạt ấy càng làm cho những trận ân ái thêm phần mãnh liệt, khi anh lần đầu đọc về hiện tượng ngạt thở tự thỏa mãn, anh đã hiểu ngay lập tức, bởi vì mùa hè ấy, có những lúc thật khó để hít thở, khi căn phòng nhỏ của anh quá đỗi nóng bức.
 
   
 

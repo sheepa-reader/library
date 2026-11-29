@@ -34,7 +34,7 @@
 
 <p class="para-en">She hadn’t a clue how to go at him, though. She wished for another glass of wine, wished to be drunker. Inspiration lay somewhere just beyond a blood alcohol level of .12 percent. She was a little like a wine bottle herself now, every useful thought corked up in the bottleneck between conscious thought and unconscious possibility.</p>
 
-<p class="para-vi-sub">Thế nhưng cô chẳng có lấy một manh mối nào để gợi chuyện với hắn. Cô thầm ước giá như mình có thêm một ly vang nữa, ước gì bản thân có thể say mèm hơn nữa. Nguồn cảm hứng dường như đang lẩn khuất đâu đó ngay phía bên kia ngưỡng nồng độ cồn không phẩy mười hai phần trăm trong máu. Bản thân cô giờ đây chẳng khác nào một chai rượu vang, mọi ý niệm cứu rỗi đều bị nút chặt nơi cổ chai, kẹt cứng giữa lý trí tỉnh táo và tiềm thức mông lung.</p>
+<p class="para-vi-sub">Thế nhưng cô chẳng có lấy một manh mối nào để ra tay với hắn. Cô thầm ước giá như mình có thêm một ly vang nữa, ước gì bản thân có thể say mèm hơn nữa. Nguồn cảm hứng dường như đang lẩn khuất đâu đó ngay phía bên kia ngưỡng nồng độ cồn không phẩy mười hai phần trăm trong máu. Bản thân cô giờ đây chẳng khác nào một chai rượu vang, mọi ý niệm cứu rỗi đều bị nút chặt nơi cổ chai, kẹt cứng giữa lý trí tỉnh táo và tiềm thức mông lung.</p>
 
 <p class="para-en">The corkscrew, she thought, and remembered that silver dragon embossed on its handle.</p>
 
@@ -58,7 +58,7 @@
 
 <p class="para-en">Someone screamed. The plane seemed to fall, to drop straight down, maybe ten feet, before arresting its plunge. Allie cast her gaze outside and there was a rent in the black thunderheads, and in the dying flare of lightning, King Sorrow was there. The sight was like being struck by lightning itself. It was a thunderclap of wonderment and terror.</p>
 
-<p class="para-vi-sub">Ai đó hét lên thảng thốt. Chiếc phi cơ phản lực tròng trành tựa như hụt chân rơi tự do, chúi mũi lao thẳng xuống chừng mười thước trước khi gằn mình khựng lại giữa tầng không. Allie hoảng hốt hướng mắt nhìn qua khung cửa sổ, và ngoài kia, giữa vết rách toạc hoác trên tầng mây dông đen kịt, trong ánh chớp đang lụi tàn, Vua Đau Thương đang hiện hình. Cảnh tượng ấy giáng vào tâm trí cô chẳng khác nào một cú sét đánh trời giáng. Một cú sốc kinh hoàng của nỗi choáng ngợp và khiếp đảm tột cùng.</p>
+<p class="para-vi-sub">Ai đó hét lên thảng thốt. Chiếc phi cơ phản lực tròng trành tựa như hụt chân rơi tự do, chúi mũi lao thẳng xuống chừng mười foot trước khi gằn mình khựng lại giữa tầng không. Allie hoảng hốt hướng mắt nhìn qua khung cửa sổ, và ngoài kia, giữa vết rách toạc hoác trên tầng mây dông đen kịt, trong ánh chớp đang lụi tàn, Vua Đau Thương đang hiện hình. Cảnh tượng ấy giáng vào tâm trí cô chẳng khác nào một cú sét đánh trời giáng. Một cú sốc kinh hoàng của nỗi choáng ngợp và khiếp đảm tột cùng.</p>
 
 <p class="para-en">She did not see the King himself. The lightning ignited a cloud from within and projected his shadow in sharp relief against a distant wall of churning pale vapor. It was impossible to guess his size. The shadow, though, was as big as the 747 itself. That flash of brightness pinned his shadow in place for one instant, his great, bat-like wings lifted above the colossal mass of his torso. Jaws of shadow gaped, as if he were screaming. Or laughing. His tail was a whip that went on forever, streaming behind him, disappearing into the larger darkness.</p>
 

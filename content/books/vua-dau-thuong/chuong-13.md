@@ -126,7 +126,7 @@ Jayne còn đang trố mắt nhìn đám sinh viên quằn quại dưới chân 
 
   
 
-“Từ từ đã nào, chàng bồi đầm,” Ronnie nói.
+“Từ từ đã nào, chàng cao bồi,” Ronnie nói.
 
   
 

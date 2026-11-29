@@ -58,7 +58,7 @@
 
 <p class="para-en">Just in case she’s wrong about that, Jayne spent thirty minutes working on a letter at the little desk in the motel room. Now she stops in front of a blue mailbox and taps the edge of the envelope against it.</p>
 
-<p class="para-vi-sub">Chỉ để đề phòng trường hợp bản thân phỏng đoán sai, Jayne đã dành trọn ba phút để viết một bức thư tại chiếc bàn nhỏ trong phòng nhà nghỉ. Giờ đây, ả dừng bước trước một chiếc hòm thư màu xanh và gõ nhẹ cạnh chiếc phong bì lên đó.</p>
+<p class="para-vi-sub">Chỉ để đề phòng trường hợp bản thân phỏng đoán sai, Jayne đã dành trọn ba mươi phút để viết một bức thư tại chiếc bàn nhỏ trong phòng nhà nghỉ. Giờ đây, ả dừng bước trước một chiếc hòm thư màu xanh và gõ nhẹ cạnh chiếc phong bì lên đó.</p>
 
 <p class="para-en">(On his hands and knees in The Briars, Arthur gave his head an unconscious little shake, as if a biting insect were humming around his face. He couldn’t see far enough into Jayne’s mind to learn anything more about the letter in her right hand. It bothered him not to know what was in it and who it was for. In the next moment it struck him that the King was happy to show them most of his cards, his dragon of clubs, his dragon of diamonds . . . but he had decided to keep this one back, a bad thought.)</p>
 
@@ -78,7 +78,7 @@
 
 <p class="para-en">—twelve minutes later falls through the door into the dim of their motel room. Ronnie is still asleep. She grabs his hands, pulls him into a sitting position. His head rolls limply on his neck, his eyelids fluttering. He’s naked except for his jockeys and his own dried-out and crumbling garlic necklace.</p>
 
-<p class="para-vi-sub">*Thật không công bằng! Chúng tao đã lái xe suốt hai nghìn dặm! Bọn chúng bảo mày không thể theo tao đến tận đây và tao đang đeo cái vòng cổ tỏi chết tiệt này cơ mà, THẬT QUÁ KHÔNG CÔNG BẰNG!* Nhưng ả chẳng còn chút hơi sức nào nữa và mắt ả mờ đi rồi ả va vào ai đó, nảy bật ra khỏi người hắn, quay vòng và rồi, mười phút sau, ngã nhào qua cánh cửa lao vào không gian mờ ảo của căn phòng motel. Ronnie vẫn đang ngủ say. Ả chộp lấy đôi tay hắn, kéo hắn ngồi dậy. Đầu hắn ngả quẹo một cách yếu ớt trên cổ, mí mắt chớp chớp liên hồi. Hắn hoàn toàn trần truồng ngoại trừ chiếc quần đùi jockeys và chính cái vòng cổ tỏi đã khô khốc, mục rữa của mình.</p>
+<p class="para-vi-sub">*Thật không công bằng! Chúng tao đã lái xe suốt hai nghìn dặm! Bọn chúng bảo mày không thể theo tao đến tận đây và tao đang đeo cái vòng cổ tỏi chết tiệt này cơ mà, THẬT QUÁ KHÔNG CÔNG BẰNG!* Nhưng ả chẳng còn chút hơi sức nào nữa và mắt ả mờ đi rồi ả va vào ai đó, nảy bật ra khỏi người hắn, quay vòng và rồi, mười hai phút sau, ngã nhào qua cánh cửa lao vào không gian mờ ảo của căn phòng motel. Ronnie vẫn đang ngủ say. Ả chộp lấy đôi tay hắn, kéo hắn ngồi dậy. Đầu hắn ngả quẹo một cách yếu ớt trên cổ, mí mắt chớp chớp liên hồi. Hắn hoàn toàn trần truồng ngoại trừ chiếc quần đùi jockeys và chính cái vòng cổ tỏi đã khô khốc, mục rữa của mình.</p>
 
 <p class="para-en">“Wake up,” says Jayne. “It’s here. We have to go. Right now.”</p>
 
@@ -154,7 +154,7 @@
 
 <p class="para-en">They pull through the sequoias into a scruffy meadow with the drive-in screen at one end. The canvas is dirty and there’s a twelve-foot-wide hole in one corner revealing the strut work behind. The exposed wooden beams look like crosses waiting for the condemned. At the other end of the field is a concrete pillbox that once served as the projection booth. The great field is filled with even rows of rusting pipes. Once upon a time, speakers sat on top of those pipes, but they’ve long since been removed.</p>
 
-<p class="para-vi-sub">Họ lách qua những tán cây củ tùng để tiến vào một bãi cỏ xơ xác với tấm màn chiếu phim sừng sững ở một đầu. Tấm bạt rách rưới và bám bẩn, trên góc xuất hiện một lỗ thủng rộng mười foot để lộ ra hệ thống khung giằng chống đỡ phía bên dưới. Những thanh gỗ lộ thiên trông giống như những cây thánh giá đang ngóng chờ tử tù. Ở đầu kia của bãi đất là một trạm gác bằng bê tông từng đóng vai trò là phòng chiếu phim. Bãi đất rộng lớn ken đầy những hàng ống nước rỉ sét đều đặn. Thuở trước, những chiếc loa từng được đặt trên đỉnh các ống nước ấy, nhưng chúng đã bị tháo gỡ đi từ lâu.</p>
+<p class="para-vi-sub">Họ lách qua những tán cây củ tùng để tiến vào một bãi cỏ xơ xác với tấm màn chiếu phim sừng sững ở một đầu. Tấm bạt rách rưới và bám bẩn, trên góc xuất hiện một lỗ thủng rộng mười hai foot để lộ ra hệ thống khung giằng chống đỡ phía bên dưới. Những thanh gỗ lộ thiên trông giống như những cây thánh giá đang ngóng chờ tử tù. Ở đầu kia của bãi đất là một trạm gác bằng bê tông từng đóng vai trò là phòng chiếu phim. Bãi đất rộng lớn ken đầy những hàng ống nước rỉ sét đều đặn. Thuở trước, những chiếc loa từng được đặt trên đỉnh các ống nước ấy, nhưng chúng đã bị tháo gỡ đi từ lâu.</p>
 
 <p class="para-en">Ronnie rolls to a stop in one of the rear slots and puts the Ranchero into park. The dusk reverberates with insect song.</p>
 
@@ -210,7 +210,7 @@
 
 <p class="para-en">A moment later, Ronnie Volpe hits the hood, falling from a height of at least a hundred feet. He strikes with enough force to collapse the front end of the car, landing with a concussive iron BANG! that jumps the rear tires off the ground. Jayne’s laughter turns to a wail. She’s staring at the reddened, clawed stump of his neck.</p>
 
-<p class="para-vi-sub">Chỉ một tích tắc sau, Ronnie Volpe rơi bịch xuống mui xe, rớt từ độ cao ít nhất một trăm thước. Gã đập xuống với một lực mạnh đến mức làm móp bẹp cả phần đầu xe, va chạm với một tiếng BẰNG bằng sắt chói tai khiến bốn bánh xe sau nảy tung khỏi mặt đất. Tiếng cười của Jayne biến thành một tiếng khóc thét. Cô trân trân nhìn vào cái cuống cổ đỏ lòm, lởm chởm vết móng vuốt.</p>
+<p class="para-vi-sub">Chỉ một tích tắc sau, Ronnie Volpe rơi bịch xuống mui xe, rớt từ độ cao ít nhất một trăm foot. Gã đập xuống với một lực mạnh đến mức làm móp bẹp cả phần đầu xe, va chạm với một tiếng BẰNG bằng sắt chói tai khiến hai bánh xe sau nảy tung khỏi mặt đất. Tiếng cười của Jayne biến thành một tiếng khóc thét. Cô trân trân nhìn vào cái cuống cổ đỏ lòm, lởm chởm vết móng vuốt.</p>
 
 <p class="para-en">Ronnie’s head comes through the windshield a moment later. It hits the driver’s seat and rolls, comes to a stop against her hip, staring up at her. His mouth is open and stuffed with bulbs of garlic. Splinters of broken glass glint in his curly hair.</p>
 

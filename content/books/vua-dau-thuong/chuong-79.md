@@ -18,7 +18,7 @@ Vừa qua bữa điểm tâm sáng, tin đồn đã râm ran lan truyền khắp
 
   
 
-Humbersome, mụ quản giáo sở hữu vóc người thô bè ngang, đôi chân hộ pháp to như cột đình cùng đôi mắt xám đục lờ đờ dưới hàng mi sụp xuống, đã lăm lăm chiếc còi hiệu kim loại trên tay. “Phạm nhân 51-696, đứng sát úp mặt vào tường mau. Chúng tôi tiến hành khám xét buồng giam của cô. Cô có muốn tự giác khai báo trước về bất kỳ vật dụng cấm nào không?”
+Humbersome, mụ quản giáo sở hữu vóc người thô bè ngang, đôi chân hộ pháp to như cột đình cùng đôi mắt xám đục lờ đờ dưới hàng mi sụp xuống, đã lăm lăm chiếc dùi cui trên tay. “Phạm nhân 51-696, đứng sát úp mặt vào tường mau. Chúng tôi tiến hành khám xét buồng giam của cô. Cô có muốn tự giác khai báo trước về bất kỳ vật dụng cấm nào không?”
 
   
 
@@ -342,7 +342,7 @@ Van cũng đang gào thét cuồng loạn trong lúc Colin đánh lái xoay chi�
 
   
 
-“Chúa ơi!” Van phấn khích thét gào. “Lên đường thôi các tình yêu! Cứ chờ đấy mà chiêm ngưỡng anh lướt bay trên cái sàn gỗ chết tiệt ấy nhé! Anh đích thực là một thiên thần đẹt-mờ-ni trên những bánh xe đấy! Một thiên thần nổi loạn!”
+“Chúa ơi!” Van phấn khích thét gào. “Lên đường thôi các tình yêu! Cứ chờ đấy mà chiêm ngưỡng anh lướt bay trên cái sàn gỗ chết tiệt ấy nhé! Anh đích thực là một thiên thần chết tiệt trên những bánh xe đấy! Một thiên thần nổi loạn!”
 
   
 
@@ -482,7 +482,7 @@ Arthur im lặng không đáp lời.
 
   
 
-“Họ hẳn đã có được một cuộc hôn nhân hoàn mỹ không tì vết, nếu như cô ấy không phải là người đồng tính và cậu ta không phải là một kẻ nghiện ngập chìm đắm trong thuốc súng,” Arthur cay đắng buông lời.
+“Họ hẳn đã có được một cuộc hôn nhân hoàn mỹ không tì vết, nếu như cô ấy không phải là người đồng tính và cậu ta không phải là một kẻ nghiện ngập nghiện ngập ma túy,” Arthur cay đắng buông lời.
 
   
 
@@ -602,7 +602,7 @@ Chiếc Cadillac đời 1949 màu đỏ anh đào của Colin đang đậu ngay 
 
   
 
-“Cút mẹ chúng mày đi!” nó gầm gừ đe dọa. Một tên khác trong đội, một gã to xác vai u thịt bắp với vầng trán dô gồ ghề tựa như người tiền sử che khuất đôi mắt vào khoảng tối tăm, đang đứng sừng sững bên cạnh, chĩa thẳng đầu lưới cây gậy bóng vợt về phía đám đông như một lời cảnh báo cấm bất kỳ ai dám bước tới gần. Vài tên đồng bọn khác đứng tản mát xung quanh với những cây gậy lăm lăm trên tay, nét mặt vừa căng thẳng âu lo lại vừa cố tỏ vẻ nghênh ngang thách thức. Colin và Gregg đang phải dùng hết sức bình sinh ôm chặt lấy Donna, trong khi cô nàng đang gầm thét điên cuồng, nhổ nước bọt phì phì, giãy giụa dữ dội toan chồm lên ăn thua đủ với nhóm cầu thủ bóng vợt. Colin đứng nhìn chiếc xe cổ yêu quý của mình bị đập phá tan hoang bằng một ánh mắt cam chịu đầy vẻ mệt mỏi.
+“Bật ra đi. Đồ. Khốn.” nó gầm gừ rặn sức. Một tên khác trong đội, một gã to xác vai u thịt bắp với vầng trán dô gồ ghề tựa như người tiền sử che khuất đôi mắt vào khoảng tối tăm, đang đứng sừng sững bên cạnh, chĩa thẳng đầu lưới cây gậy bóng vợt về phía đám đông như một lời cảnh báo cấm bất kỳ ai dám bước tới gần. Vài tên đồng bọn khác đứng tản mát xung quanh với những cây gậy lăm lăm trên tay, nét mặt vừa căng thẳng âu lo lại vừa cố tỏ vẻ nghênh ngang thách thức. Colin và Gregg đang phải dùng hết sức bình sinh ôm chặt lấy Donna, trong khi cô nàng đang gầm thét điên cuồng, nhổ nước bọt phì phì, giãy giụa dữ dội toan chồm lên ăn thua đủ với nhóm cầu thủ bóng vợt. Colin đứng nhìn chiếc xe cổ yêu quý của mình bị đập phá tan hoang bằng một ánh mắt cam chịu đầy vẻ mệt mỏi.
 
   
 

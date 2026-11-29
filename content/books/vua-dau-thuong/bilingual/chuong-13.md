@@ -130,7 +130,7 @@
 
 <p class="para-en">“Whoa there, cowboy,” Ronnie said.</p>
 
-<p class="para-vi-sub">“Từ từ đã nào, chàng bồi đầm,” Ronnie nói.</p>
+<p class="para-vi-sub">“Từ từ đã nào, chàng cao bồi,” Ronnie nói.</p>
 
 <p class="para-en">Jayne’s eyes were cold and unfocused. She righted herself and Ronnie let her go.</p>
 

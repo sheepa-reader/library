@@ -82,7 +82,7 @@ Lần tiếp theo Arthur băng qua những tấm đá lát đường phía sau n
 
   
 
-“Bay tiếp đi!” Gwen cất tiếng gọi. “Hãy bay đến vùng đất Honalee và đưa anh ấy trở về!”
+“Bay tiếp đi!” Gwen cất tiếng gọi. “Hãy bay đến vùng đất Honalee và đưa hắn trở về!”
 
   
 

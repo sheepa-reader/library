@@ -78,7 +78,7 @@ Donna chắc hẳn cũng sẽ khoái cái nết ấy của anh ta, cái cách an
 
   
 
-“Chắc bác sẽ tâm đầu ý hợp với một người bạn của cháu lắm, anh Arthur,” Allie khẽ mỉm cười nói. Cô cảm thấy từ *luận án tiến sĩ* lúc này nghe có phần quá đao to búa lớn, liền ngửa cổ nốc cạn phần rượu gin tonic còn lại trong ly để đầu óc thêm phần tỉnh táo.
+“Chắc bác sẽ tâm đầu ý hợp với một người bạn của cháu lắm, Arthur,” Allie nói. “Cậu ấy đã viết cả một bài *phóng túng* về loài rồng.” Cô không chắc *phóng túng* có phải từ mình muốn nói hay không, liền ngửa cổ nốc cạn phần rượu gin tonic còn lại trong ly để đầu óc thêm phần tỉnh táo.
 
   
 

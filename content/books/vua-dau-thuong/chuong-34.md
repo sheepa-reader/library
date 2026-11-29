@@ -54,7 +54,7 @@ Arthur đã ngoảnh mặt khỏi Ronnie, sự chú ý bị cuốn theo màn gi�
 
   
 
-Van bước ra từ phía sau chiếc xe tải nhỏ đỗ gần đó, nơi cậu đã nấp cùng Colin. Đá con dao vang lên tiếng lách cách rợn người xuống gầm chiếc Ranchero, cậu ghé người vào ghế trước vặn nhỏ âm lượng đài đĩa. Khi rút người ra khỏi xe, Van cất lời: “Thông cảm nhé, ông bạn. Tối nay quá đủ người bị khủng bố rồi, không cần phải tra tấn những người qua đường tội nghiệp bằng nhạc của Mötley Crüe đâu.”
+Van bước ra từ phía sau chiếc xe “Chúa ban” đỗ gần đó, nơi cậu đã nấp cùng Colin. Đá con dao vang lên tiếng lách cách rợn người xuống gầm chiếc Ranchero, cậu ghé người vào ghế trước vặn nhỏ âm lượng đài đĩa. Khi rút người ra khỏi xe, Van cất lời: “Thông cảm nhé, ông bạn. Tối nay quá đủ người bị khủng bố rồi, không cần phải tra tấn những người qua đường tội nghiệp bằng nhạc của Mötley Crüe đâu.”
 
   
 
@@ -286,7 +286,7 @@ Một tiếng nổ chát chúa vang lên như tiếng súng thật, khiến ru�
 
   
 
-Ronnie không nhìn, hắn hoàn toàn phớt lờ ả, nhưng Arthur thì có nhìn. Bàn tay phải của Allie đã luồn dưới chiếc áo len cardigan xù lông. Cô không hẳn đang chạm vào tim mình, nhưng Arthur nghĩ các ngón tay cô đang vuốt ve mép Dấu ấn Hộ Mệnh Xà Thần trên ngực. Đôi mắt cô đã bị bao phủ bởi lớp Màng chớp Mắt rắn màu trắng đục. Đôi mắt của Van cũng từng y hệt như thế khi cậu thoát khỏi trạng thái u mê do Vua Đau Thương gây ra trong căn bếp đầm đìa khói thuốc.
+Ronnie không nhìn, hắn hoàn toàn phớt lờ ả, nhưng Arthur thì có nhìn. Bàn tay phải của Allie đã luồn dưới chiếc áo len cardigan xù lông. Cô không hẳn đang chạm vào tim mình, nhưng Arthur nghĩ các ngón tay cô đang vuốt ve mép Dấu ấn Xà Thần trên ngực. Đôi mắt cô đã bị bao phủ bởi lớp Màng chớp Mắt rắn màu trắng đục. Đôi mắt của Van cũng từng y hệt như thế khi cậu thoát khỏi trạng thái u mê do Vua Đau Thương gây ra trong căn bếp đầm đìa khói thuốc.
 
   
 

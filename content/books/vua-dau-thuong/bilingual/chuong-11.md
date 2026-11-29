@@ -182,7 +182,7 @@
 
 <p class="para-en">I’VE COME THROUGH wheeeeee vvvvvvvvv THUD.</p>
 
-<p class="para-vi-sub">“TA ĐÃ ĐỘT NHẬP VÀO ĐƯỢC RỒI chíiiiiiii vvvvvvvvv”</p>
+<p class="para-vi-sub">“TA ĐÃ VƯỢT SANG ĐƯỢC RỒI chíiiiiiii vvvvvvvvv”</p>
 
 <p class="para-en">I’VE.</p>
 

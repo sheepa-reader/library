@@ -2,7 +2,7 @@
 
 # 6 giờ 25 chiều (Giờ Miền Đông)
 
-Còn 5 tiếng 35 phút nữa là đến Giờ Rồng Thức Tỉnh Tỉnh.
+Còn 5 tiếng 35 phút nữa là đến Giờ Rồng Thức Tỉnh.
 
   
 
@@ -114,7 +114,7 @@ Một tiếp viên hàng không đẩy chiếc xe phục vụ đi dọc lối đ
 
   
 
-Mới lúc nãy thôi, khi còn bon bánh trên đường cao tốc, cô từng hoang mang cùng cực không biết liệu mình có kịp đặt chân lên chuyến bay này hay không, từng khiếp hãi sợ rằng bản thân sẽ lỡ mất thời khắc tại sân bay JFK. Cô đã phải liên tục guồng chân chạy đua với tử thần kể từ lúc Vua Đau Thương thò vuốt tóm lấy cổ tay cô trong chiếc máy sấy quần áo; thậm chí tâm trí cô đã lao đi với tốc độ tám mươi dặm một giờ từ trước cả khi cô ngồi sau tay lái. Chính tốc độ điên cuồng đó, cơn cuồng phong hỗn loạn đó, lại đem đến cho cô một cảm giác an toàn kỳ quặc: sự gia tốc tột độ đã cuốn phăng mọi nỗi hoài nghi. Nhưng giờ đây, khi đã ngồi lọt thỏm trên khoang tàu bay, cô buộc phải dừng lại hoàn toàn, để rồi thấm thía lớp mồ hôi nhôm nhớp lạnh ngắt râm ran trên da thịt và đầu óc chao đảo vì nỗi kinh hoàng tột độ. Giờ đây cô phải ngồi yên một chỗ để đối diện với mớ suy nghĩ của chính mình, và điều cứ quẩn quanh gặm nhấm tâm can cô là linh cảm bản thân đã bỏ sót một điều gì đó cực kỳ hiển nhiên nhưng lại hệ trọng đến mức sinh tử. Nó giống hệt cảm giác thắt nghẹn khi tự hỏi liệu mình có quên tắt lò nướng trước khi khóa cửa rời nhà hay không, chỉ có điều nỗi ám ảnh lần này tàn khốc hơn gấp vạn lần.
+Mới lúc nãy thôi, khi còn bon bánh trên đường cao tốc, cô từng hoang mang cùng cực không biết liệu mình có kịp đặt chân lên chuyến bay này hay không, từng khiếp hãi sợ rằng bản thân sẽ lỡ mất thời khắc tại sân bay JFK. Cô đã phải liên tục guồng chân chạy đua với tử thần kể từ lúc Vua Đau Thương thò vuốt tóm lấy cổ tay cô trong chiếc máy sấy quần áo; thậm chí tâm trí cô đã lao đi với tốc độ tám mươi dặm một giờ từ trước cả khi cô ngồi sau tay lái. Chính tốc độ điên cuồng đó, cơn cuồng phong hỗn loạn đó, lại đem đến cho cô một cảm giác an toàn kỳ quặc: sự gia tốc tột độ đã cuốn phăng mọi nỗi hoài nghi. Nhưng giờ đây, khi đã ngồi lọt thỏm trên khoang tàu bay, cô buộc phải dừng lại hoàn toàn, để rồi thấm thía lớp mồ hôi nhơm nhớp lạnh ngắt râm ran trên da thịt và đầu óc chao đảo vì nỗi kinh hoàng tột độ. Giờ đây cô phải ngồi yên một chỗ để đối diện với mớ suy nghĩ của chính mình, và điều cứ quẩn quanh gặm nhấm tâm can cô là linh cảm bản thân đã bỏ sót một điều gì đó cực kỳ hiển nhiên nhưng lại hệ trọng đến mức sinh tử. Nó giống hệt cảm giác thắt nghẹn khi tự hỏi liệu mình có quên tắt lò nướng trước khi khóa cửa rời nhà hay không, chỉ có điều nỗi ám ảnh lần này tàn khốc hơn gấp vạn lần.
 
   
 

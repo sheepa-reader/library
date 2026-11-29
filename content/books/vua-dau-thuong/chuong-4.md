@@ -6,7 +6,7 @@ Vào dịp cuối tuần đầu tiên của tháng Chín, Arthur Oakes lái xe v
 
   
 
-Arthur luôn nghĩ Trại Cải tạo trông chẳng khác gì một ngôi trường trung học công lập: một khối nhà gạch sa thạch ba tầng u tối với những khe cửa sổ hẹp chật chội. Anh giảm tốc rồi dừng hẳn đằng sau chiếc Ford Ranchero đang nhả ra từng luồng khói đen kịt nhơm nhớp dầu từ ống xả. Tấm dán ở cản sau xe ghi: *Không cho đi nhờ xe miễn phí: Trả tiền xăng, cỏ khô, hoặc bằng thân xác*. Đó là kiểu khẩu hiệu mà những gã đàn ông thô ráp thường gật gù tâm đắc. Chiếc Volkswagen Rabbit của Arthur vốn là xe của mẹ trước khi được chuyển lại cho anh, và đuôi xe cũng dán đầy những thông điệp tương tự, thậm chí là rất nhiều. Mẹ anh chưa bao giờ bỏ phí dù chỉ một inch vuông ở cản sau. Một tấm ghi: *Bạn đi theo Chúa Jesus sát rạt thế này sao?*
+Arthur luôn nghĩ Trại Cải tạo trông chẳng khác gì một ngôi trường trung học công lập: một khối nhà gạch sa thạch ba tầng u tối với những khe cửa sổ hẹp chật chội. Anh giảm tốc rồi dừng hẳn đằng sau chiếc Ford Ranchero đang nhả ra từng luồng khói đen kịt nhơm nhớp dầu từ ống xả. Tấm dán ở cản sau xe ghi: *Không cho đi nhờ xe miễn phí: Trả tiền xăng, cần sa, hoặc bằng thân xác*. Đó là kiểu khẩu hiệu mà những gã đàn ông thô ráp thường gật gù tâm đắc. Chiếc Volkswagen Rabbit của Arthur vốn là xe của mẹ trước khi được chuyển lại cho anh, và đuôi xe cũng dán đầy những thông điệp tương tự, thậm chí là rất nhiều. Mẹ anh chưa bao giờ bỏ phí dù chỉ một inch vuông ở cản sau. Một tấm ghi: *Bạn đi theo Chúa Jesus sát rạt thế này sao?*
 
   
 
@@ -54,7 +54,7 @@ Tana xoa xoa khuôn ngực bị đau rồi cất tiếng: “Áo phông đi xem 
 
   
 
-“Em tao sẽ vào cùng bọn tao, đồ mụ già,” ả chị gầm lên.
+“Em tao sẽ vào cùng bọn tao, con ô môi,” ả chị gầm lên.
 
   
 
@@ -122,7 +122,7 @@ Nữ quản giáo phía sau tấm kính Plexiglas khẽ lắc đầu, cơ hàm b
 
   
 
-“Sao cậu lại làm thế?” thị hỏi anh, giọng nghe chừng thực sự bực bội. “Sao cậu không biết tự lo cho cái thân mình đi?”
+“Sao cậu lại làm thế?” thị hỏi anh, giọng nghe chừng thực sự bực bội. “Sao cậu không lo chuyện của mình đi?”
 
   
 

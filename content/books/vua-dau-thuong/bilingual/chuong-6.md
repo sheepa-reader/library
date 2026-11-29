@@ -86,7 +86,7 @@
 
 <p class="para-en">“Damnation,” the girl said. She plucked at a gold cross around her neck. “They think the devil is just a story. But there’s a preschool in California where the teachers made all the kids have sex with each other and then stab a goat. Satan is coming back in a big way.”</p>
 
-<p class="para-vi-sub">“Mẹ kiếp,” cô gái thốt lên, tay mân me chiếc thánh giá bằng vàng đeo trên cổ. “Mọi người cứ nghĩ quỷ dữ chỉ là chuyện bịa. Nhưng có một trường mầm non ở California, nơi các giáo viên bắt tất cả lũ trẻ làm chuyện ấy với nhau rồi đâm chết một con dê. Quỷ Satan đang trở lại hoành tráng lắm đấy.”</p>
+<p class="para-vi-sub">“Sự đọa đày,” cô gái thốt lên, tay mân me chiếc thánh giá bằng vàng đeo trên cổ. “Mọi người cứ nghĩ quỷ dữ chỉ là chuyện bịa. Nhưng có một trường mầm non ở California, nơi các giáo viên bắt tất cả lũ trẻ làm chuyện ấy với nhau rồi đâm chết một con dê. Quỷ Satan đang trở lại hoành tráng lắm đấy.”</p>
 
 <p class="para-en">Van said, “So are bell-bottoms. Just goes to show, no great evil is ever truly laid to rest.”</p>
 

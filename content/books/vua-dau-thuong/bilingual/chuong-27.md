@@ -78,7 +78,7 @@
 
 <p class="para-en">“Go on!” Gwen called. “Fly to the land of Honalee and bring him back!”</p>
 
-<p class="para-vi-sub">“Bay tiếp đi!” Gwen cất tiếng gọi. “Hãy bay đến vùng đất Honalee và đưa anh ấy trở về!”</p>
+<p class="para-vi-sub">“Bay tiếp đi!” Gwen cất tiếng gọi. “Hãy bay đến vùng đất Honalee và đưa hắn trở về!”</p>
 
 <p class="para-en">Crane was limping now. He had slipped again in the snow and gone down hard on one knee. Arthur thought he had twisted the leg. It pleased Arthur to run him to earth—he felt the simple murderous joy of the hawk falling on the hare.</p>
 

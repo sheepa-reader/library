@@ -114,7 +114,7 @@ Xuống đến chân dốc, chiếc xe rít lên một tiếng rồi từ từ d
 
   
 
-“Hả hả,” cô nói. “Có khi là tôi vô tình cướp đời trai của anh thì đúng hơn đấy, Arthur.”
+“Ha ha,” cô nói. “Có khi là tôi vô tình cướp đời trai của anh thì đúng hơn đấy, Arthur.”
 
   
 
@@ -138,7 +138,7 @@ Khi cô cất lời lần nữa, anh nhận ra cô đang cố kìm nén sự b�
 
   
 
-“Trừ khi bố hoặc mẹ em là nhân viên của trường. Khi ấy em sẽ đủ điều kiện tham gia một trong ba chương trình hỗ trợ học phí khác nhau, tất cả đều được giảm giá rất nhiều.”
+“Trừ khi bố hoặc mẹ em là giảng viên của trường. Khi ấy em sẽ đủ điều kiện tham gia một trong ba chương trình hỗ trợ học phí khác nhau, tất cả đều được giảm giá rất nhiều.”
 
   
 
@@ -202,7 +202,7 @@ Anh không nói câu nào cho đến khi cả hai đã lên tới đỉnh đồi
 
   
 
-“Bác Underfoot?” Arthur cất tiếng gọi. “Bác trượt tuyết xuống con dốc này với con nhé? Con sẽ cẩn thận không bẻ lái lao vào mấy thứ có thể khiến bác bị uốn ván đâu.”
+“Bác Underfoot?” Arthur cất tiếng gọi. “Bác trượt tuyết xuống con dốc này với con nhé? Con sẽ cẩn thận không bẻ lái lao vào mấy thứ có thể khiến bác bị viêm gan đâu.”
 
   
 

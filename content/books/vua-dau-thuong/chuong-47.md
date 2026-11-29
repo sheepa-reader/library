@@ -12,7 +12,7 @@ Nhưng với anh, Gwen trông không giống như đang *suy sụp* cho lắm, m
 
 “Đừng hòng, ông bạn già,” cô đáp lại, cười yếu ớt, rồi chẳng nói gì thêm nữa.
 
-Ngay cả khi tất cả bọn họ tụ tập cùng nhau, thì tâm trí họ cũng chẳng ở cùng nhau. Đã có lúc Gwen bảo với anh rằng khoảng cách giữa Đại học Rackham và Gogan, Maine, xa xôi hơn những gì thể hiện trên giấy mực. Nơi đó không chỉ cách một dặm rưỡi; mà là một nghìn một dặm rưỡi. Vào thời điểm ấy, anh thấy mình hiểu được ý cô, nhưng giờ đây anh còn hiểu cô hơn thế gấp bội, khi anh có thể ngồi ngay bên cạnh mà vẫn cảm thấy hai người thậm chí chẳng ở chung một căn phòng. Phần cốt lõi nhất trong con người Gwen đã trôi dạt đến một nơi nào đó nằm ngoài tầm với của giọng nói anh. Ý nghĩ đó khiến anh tuyệt vọng, dẫu chỉ một chút. Chẳng còn những nụ hôn đến nghẹt thở, chẳng còn cái ôm chặt lấy nhau như đêm cô trúng tuyển vào Rackham nữa. Thật nực cười, cái cách mà một vụ giết người kép có thể dập tắt hoàn toàn sự lãng mạn.
+Ngay cả khi tất cả bọn họ tụ tập cùng nhau, thì tâm trí họ cũng chẳng ở cùng nhau. Đã có lúc Gwen bảo với anh rằng khoảng cách giữa Đại học Rackham và Gogan, Maine, xa xôi hơn những gì thể hiện trên giấy mực. Nơi đó không chỉ cách một dặm rưỡi; mà là một nghìn dặm rưỡi. Vào thời điểm ấy, anh thấy mình hiểu được ý cô, nhưng giờ đây anh còn hiểu cô hơn thế gấp bội, khi anh có thể ngồi ngay bên cạnh mà vẫn cảm thấy hai người thậm chí chẳng ở chung một căn phòng. Phần cốt lõi nhất trong con người Gwen đã trôi dạt đến một nơi nào đó nằm ngoài tầm với của giọng nói anh. Ý nghĩ đó khiến anh tuyệt vọng, dẫu chỉ một chút. Chẳng còn những nụ hôn đến nghẹt thở, chẳng còn cái ôm chặt lấy nhau như đêm cô trúng tuyển vào Rackham nữa. Thật nực cười, cái cách mà một vụ giết người kép có thể dập tắt hoàn toàn sự lãng mạn.
 
 Và dù sao đi nữa, vẫn còn đó bức thư mà anh đã nhận được, cùng với những gì được viết trong đó. Anh không tài nào tìm ra cách để nói cho cô biết. Anh không có đủ can đảm.
 
@@ -200,7 +200,7 @@ Anh vẫn đứng bên cửa sổ, tận lâu sau khi lũ gấu mèo đã rời 
 
 “Mọi chuyện thế nào rồi?” Arthur hỏi.
 
-Cô phải kìm nén một cơn run rẩy chực dâng trào trong cảm xúc. “Không ổn lắm đâu. Họ sắp phải mổ lấy thai. Đúng là có những đứa con gái sinh ra đã ngậm thìa vàng.”
+Cô phải kìm nén một cơn run rẩy chực dâng trào trong cảm xúc. “Không ổn lắm đâu. Họ sắp phải mổ lấy thai. Đúng là có những đứa con gái số hưởng hết phần thiên hạ.”
 
 “Ồ,” anh nói. “Tại sao lại thế?”
 
@@ -246,7 +246,7 @@ Anh cảm thấy một cảm giác lạnh ngắt như bị tiêm thuốc tê lan
 
 Anh lắc đầu.
 
-“Em muốn giúp đỡ mọi người, Arthur. Ngay *lúc này*, chứ không phải đợi đến sau này. Em cần phải làm thế. Giống như cách một người cần phải hít thở khi có ai đó dìm đầu họ xuống dưới nước vậy. Anh và những người khác cứ việc đi tìm sự cứu chuộc theo cách của các anh. Còn đây là cách của em. Em có thể làm điều gì đó cho ông Wren. Em có thể giúp những tháng ngày cuối đời của ông ấy dễ chịu hơn. Em cũng có thể chăm sóc Tana nữa. Cô ấy sẽ cần phải nhờ cậy đến hệ thống dịch vụ xã hội, và em có thể giúp việc đó. Em rất kiên nhẫn và em đủ sức bào mòn sự quan liêu của bọn họ. Và khi cô ấy đi làm trở lại, cô ấy sẽ cần người trông trẻ, và em có thể giúp một tay. Tana và ông Wren không biết điều này, nhưng họ chính là con đường cứu rỗi của em. Nếu em làm được đủ nhiều điều tốt cho họ, thì có lẽ một ngày nào đó, vài năm nữa, em sẽ có thể nhìn vào gương mà không phải thấy một vết xăm tà ác nào khác ngoài chính mình. Em muốn được *yêu mến* bản thân mình một lần nữa, Arthur. Anh không thể hiểu được điều đó sao?”
+“Em muốn giúp đỡ mọi người, Arthur. Ngay *lúc này*, chứ không phải đợi đến sau này. Em cần phải làm thế. Giống như cách một người cần phải hít thở khi có ai đó dìm đầu họ xuống dưới nước vậy. Anh và những người khác cứ việc đi tìm sự cứu chuộc theo cách của các anh. Còn đây là cách của em. Em có thể làm điều gì đó cho ông Wren. Em có thể giúp những tháng ngày cuối đời của ông ấy dễ chịu hơn. Em cũng có thể chăm sóc Tana nữa. Cô ấy sẽ cần phải nhờ cậy đến hệ thống dịch vụ xã hội, và em có thể giúp việc đó. Em rất kiên nhẫn và em đủ sức bào mòn sự quan liêu của bọn họ. Và khi cô ấy đi làm trở lại, cô ấy sẽ cần người trông trẻ, và em có thể giúp một tay. Tana và ông Wren không biết điều này, nhưng họ chính là con đường cứu rỗi của em. Nếu em làm được đủ nhiều điều tốt cho họ, thì có lẽ một ngày nào đó, vài năm nữa, em sẽ có thể nhìn vào gương và thấy một thứ gì khác ngoài hình xăm tà ác đó. Em muốn được *yêu mến* bản thân mình một lần nữa, Arthur. Anh không thể hiểu được điều đó sao?”
 
 “Em có thể giúp được nhiều người hơn nếu có một tấm bằng đại học.” Anh thấy giọng nói của chính mình vừa có vẻ bướng bỉnh lại vừa trẻ con.
 

@@ -170,7 +170,7 @@ Jayne gật đầu với vẻ chịu đựng, rồi bước tới, đặt tay l�
 
   
 
-“Thử *sáu nghìn đô* đi, đồ óc bã đậu,” Jayne nói. “Đừng có giỡn mặt với tao. Tao có thể thuê một gã nghiện ma túy đá rạch nát mặt mẹ cậu bằng một con dao găm tự chế trong khi tên cai ngục đứng gác để đảm bảo không ai can thiệp. Cậu có muốn bà ta trở về nhà với cái mặt *mù dở* không?”
+“Thử *sáu nghìn đô* đi, đồ óc bã đậu,” Jayne nói. “Đừng có giỡn mặt với tao. Tao có thể thuê một con nghiện ma túy đá rạch nát mặt mẹ cậu bằng một con dao găm tự chế trong khi tên cai ngục đứng gác để đảm bảo không ai can thiệp. Cậu có muốn bà ta trở về nhà với cái mặt *mù dở* không?”
 
   
 
@@ -178,7 +178,7 @@ Jayne gật đầu với vẻ chịu đựng, rồi bước tới, đặt tay l�
 
   
 
-“Cậu không tin đoạn nào? Về con mụ nghiện ma túy đá hay về tên cai ngục? Cậu nghĩ ai đã đưa cho tao những tấm ảnh Polaroid này? Mấy gã mặc cảnh phục thiếu gì, tụi nó sẵn sàng kiếm thêm vài đồng lẻ rồi đứng nhìn mấy con mụ điên cào xé lẫn nhau. Lương cai ngục còn bèo bọt hơn lương cảnh sát, mà tao cũng bao nuôi vài cảnh sát rồi đấy, đồ con hoang. Có những viên sĩ quan ghé vào tiệm Shut-Up-And-Eat-It chỉ để lấy một miếng pizza, một ly Coke lớn và hai trăm đô đút lót dưới gầm bàn để chúng tao có thể luân chuyển cần sa cùng PCP qua cái chốn này.”
+“Cậu không tin đoạn nào? Về con nghiện ma túy đá hay về tên cai ngục? Cậu nghĩ ai đã đưa cho tao những tấm ảnh Polaroid này? Mấy gã mặc cảnh phục thiếu gì, tụi nó sẵn sàng kiếm thêm vài đồng lẻ rồi đứng nhìn mấy con mụ điên cào xé lẫn nhau. Lương cai ngục còn bèo bọt hơn lương cảnh sát, mà tao cũng bao nuôi vài cảnh sát rồi đấy, đồ con hoang. Có những viên sĩ quan ghé vào tiệm Shut-Up-And-Eat-It chỉ để lấy một miếng pizza, một ly Coke lớn và hai trăm đô đút lót dưới gầm bàn để chúng tao có thể luân chuyển cần sa cùng PCP qua cái chốn này.”
 
   
 

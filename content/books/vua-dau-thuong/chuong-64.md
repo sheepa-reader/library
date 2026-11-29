@@ -146,7 +146,7 @@ Horation bật ra một tiếng cười trầm đục, âm thanh gầm gừ vang
 
   
 
-“Hắn bảo đó là cánh cửa sinh tồn duy nhất của tôi,” cô nói với hắn. “Hắn bảo nếu muốn sống, tôi buộc phải tìm ra ông. Tại sao hắn lại ráo riết truy lùng ông?” Cô khao khát muốn quét sạch nụ cười nửa miệng ghê tởm trên gương mặt hắn, muốn hắn phải nhớ lại hình bóng người vợ mà hắn đã thiêu sống thành tro bụi, đứa con gái nhỏ mà hắn đã đày đọa đến mức tự sát.
+“Hắn bảo đó là cánh cửa sinh tồn duy nhất của tôi,” cô nói với hắn. “Hắn bảo nếu muốn sống, tôi buộc phải tìm ra ông. Tại sao hắn lại ráo riết truy lùng ông?” Cô khao khát muốn quét sạch nụ cười nửa miệng ghê tởm trên gương mặt hắn, muốn hắn phải nhớ lại người phụ nữ mà hắn đã thiêu sống đến chết, cô bé mà hắn đã ép xe văng khỏi đường.
 
   
 
@@ -206,7 +206,7 @@ Chỉ có điều Arthur tuyệt đối chẳng mảy may dính líu gì đến 
 
   
 
-“Nhiễm tội tà thần ư?” Allie hỏi lại, tâm trí bỗng liên tưởng đến con đường cao tốc tối tăm mờ mịt giữa đám hạt dẻ và hạ bộ nhơ nhớp, và ngay tức khắc cô phải nghiến chặt răng để kìm nén một tràng cười ngặt nghẽo đang chực bùng nổ. Cô thừa biết đó là sự cuồng loạn và cơn phấn khích bệnh hoạn đang cào xé tâm can mình. Cô cũng thừa hiểu việc bật cười giễu cợt trước mặt con quái vật này nguy hiểm đến nhường nào, và chưa từng quên bàn tay hộ pháp kia vừa bóp nghẹt khí quản cô dứt khoát ra sao chỉ trong tích tắc.
+“Nhiễm tội tà thần ư?” Allie hỏi lại, tâm trí bỗng liên tưởng đến con đường cao tốc tối tăm mờ mịt giữa hai hòn bi và hậu môn nhơ nhớp, và ngay tức khắc cô phải nghiến chặt răng để kìm nén một tràng cười ngặt nghẽo đang chực bùng nổ. Cô thừa biết đó là sự cuồng loạn và cơn phấn khích bệnh hoạn đang cào xé tâm can mình. Cô cũng thừa hiểu việc bật cười giễu cợt trước mặt con quái vật này nguy hiểm đến nhường nào, và chưa từng quên bàn tay hộ pháp kia vừa bóp nghẹt khí quản cô dứt khoát ra sao chỉ trong tích tắc.
 
   
 
