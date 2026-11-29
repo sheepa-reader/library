@@ -1,5 +1,16 @@
 [
   {
+    "id": "log-20261129-04",
+    "timestamp": "2026-11-29T16:58:00+07:00",
+    "bookId": "loi-ra-so-8",
+    "bookTitle": "Lối Ra Số 8",
+    "type": "chapter_update",
+    "typeName": "Cập nhật Ebook & Đọc online",
+    "badgeClass": "badge-chapter",
+    "title": "Đồng bộ bản dịch & cập nhật nội dung đọc online tác phẩm Lối Ra Số 8",
+    "description": "Cập nhật lại toàn bộ các chương đọc trực tuyến cho tác phẩm Lối Ra Số 8 (The Exit 8 - Genki Kawamura) khớp hoàn toàn với phiên bản EPUB vừa được hiệu đính và hoàn thiện."
+  },
+  {
     "id": "log-20261129-03",
     "timestamp": "2026-11-29T11:10:00+07:00",
     "bookId": "mr-yay",

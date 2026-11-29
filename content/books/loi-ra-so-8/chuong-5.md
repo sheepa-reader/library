@@ -1,6 +1,7 @@
 # Chương 3: Người Đàn Ông Bước Đi
 
-Khỉ thật, sao lại thành ra thế này chứ.Đi mãi đi hoài, rốt cuộc vẫn cứ quay cuồng quanh một chỗ.
+Khỉ thật, sao lại thành ra thế này chứ.
+ Đi mãi đi hoài, rốt cuộc vẫn cứ quay cuồng quanh một chỗ.
 
 Rốt cuộc chuyện này là thế nào?
 
@@ -22,7 +23,7 @@ Số 8, miệng ống thông gió… xong. Tiếp theo là cửa. Phòng điện
 
 Ồ, đến rồi kìa. Lại là nhỏ nữ sinh cấp ba quen thuộc. Váy đồng phục ngắn cũn cỡn cùng chiếc áo khoác rộng thùng thình, trên cặp sách lủng lẳng mấy món đồ chơi treo lèo khèo. Lần nào tôi mở lời hỏi han với vẻ lo lắng thì nó cũng phớt lờ. Chỉ cắm cổ bước đi với cái mặt đơ ra như mặt nạ tuồng… trông thế này thì chẳng còn ra con người gì nữa rồi. Rô-bốt chắc? Hay là AI gì đó à? Thật sự quá mức kỳ quái. Dù sao thì cũng phải kiểm tra xem con nhỏ này có dính chút dị thường nào không đã. Nữ sinh cấp ba, ghi nhận.
 
-Tiếp theo là áp phích. 1, 2, 3, 4, 5, 6, 7… Không có dị thường. Rẽ qua góc tường, tủ đựng đồ xong xuôi. Mấy đống rác rưởi tởm lợm của kẻ vô gia cư với cả buồng chụp ảnh thẻ xem chừng cũng bình thường không có gì lạ.
+Tiếp theo là áp phích. 1, 2, 3, 4, 5, 6, 7… Không có dị thường. Rẽ qua góc tường, tủ gửi đồ xong xuôi. Mấy đống rác rưởi tởm lợm của kẻ vô gia cư với cả buồng chụp ảnh thẻ xem chừng cũng bình thường không có gì lạ.
 
 Thế nhưng, cái thằng nhóc này, trong khi mình thì đang cố gắng hết sức tìm đường thế này mà nó hoàn toàn chẳng có lấy một chút ý định hợp tác gì cả. Cứ lững thững bước đi trước với vẻ phơi phới thản nhiên. Hay là kích thích chút tinh thần chiến đấu của nó xem sao nhỉ? Sao thế? Có phát hiện ra cái gì không hả? Nhìn cái bộ dạng liếc xéo gì đấy hả? Người ta đã chủ động xích lại gần để cùng nhau tìm đường rồi cơ mà. Cứ ngậm chặt miệng vào thì sao mà biết được chứ. Này này, đừng có mà sợ hãi thế chứ. Tôi đang cố gắng hết sức nói chuyện bằng giọng điệu ôn hòa đấy chứ bộ. Ài, chà. Đừng có mà nhíu chặt mày lại thế chứ. Xin lỗi vì đã làm cháu sợ nhé… mà sao mình lại phải cất lời xin lỗi cơ chứ. Đã thế lại còn phải nở nụ cười giả lả chẳng quen thuộc chút nào nữa chứ. A, không được không được rồi. Hồi trước người vợ cũ ly hôn cũng từng trách móc nói thế. Cô ta bảo rằng bản thân đã buông xuôi rồi, nên ít nhất hãy đối xử dịu dàng hơn với thằng bé đi. Phải rồi. Hôm nay là ngày tôi có hẹn gặp lại đứa con trai cơ mà. Cứ coi như đây là buổi tập dượt đi vậy.
 
@@ -52,7 +53,7 @@ Chịu thôi, ngoài câu “Ai mà biết được” thì tôi biết trả l�
 
 “Biết đâu… tụi mình đã chết rồi thì sao nhỉ?”
 
-Bị nó bất ngờ sỗ sàng bắn ra câu nói đó, tôi nghẹn họng cứng họng chẳng nói nên lời. Làm gì có chuyện quái đản đó cơ chứ?
+Bị nó bất ngờ sỗ sàng bắn ra câu nói đó, tôi nghẹn họng chẳng nói nên lời. Làm gì có chuyện quái đản đó cơ chứ?
 
 “Địa ngục ư? Luyện ngục chăng? Em cứ nghĩ hay là vì trót làm chuyện xấu nên không ra ngoài được ấy chứ. Hồi nãy ở trường học môn văn em vừa mới được học xong đấy. Bản Thần khúc của Dante ấy? Nơi gọi là luyện ngục ấy. Là chốn nằm giữa thiên đường và địa ngục, nơi những kẻ đã làm điều ác phải chịu đựng sự đày ải trong lúc chờ đợi phán quyết cuối cùng?”
 
@@ -118,7 +119,7 @@ Sao thế? Vừa khua tay ngay trước mặt nó, con nhỏ bỗng mở trừng
 
 Cái gì thế… này? Giọng nói này nghe quen quá… Giọng của ai thế này?
 
-“Nggày nnào ccũng cchen cchúc đtrên nnhững cchuyến ttàu nnghẹt thởi đđể đđi llàm, rrồi llại llặp đđi llặp llại đđúng mmột cchu ttrình ttẻ nnhạt đđó, bbên đđó mmới ggiống đđịa nngục hhơn đđấy, đđáng ttương llàm sssao!!!”
+“Nggày nnào ccũng cchen cchúc ttrên nnhững cchuyến ttàu nnghẹt thở đđể đđi llàm, rrồi llại llặp đđi llặp llại đđúng mmột cchu ttrình ttẻ nnhạt đđó, bbên đđó mmới ggiống đđịa nngục hhơn đđấy, đđáng tthương llàm sssao!!!”
 
 Cái quái gì thế này… Chẳng phải đó là giọng của chính mình sao… Rốt cuộc là thế quái nào chứ? Nhìn thấy con nhỏ nữ sinh cứ lặp đi lặp lại câu hét bằng chính giọng nói của mình, thằng nhóc đứng bên cạnh bỗng tái nhợt cả mặt mày. Dị thường rồi, dị thường rồi. Tôi thô bạo kéo giật tay thằng bé, quay đầu chạy ngược trở lại đường hầm. Suốt quãng đường đó, con nhỏ nữ sinh vẫn tiếp tục hét lên bằng chính giọng nói của tôi.
 
@@ -132,7 +133,7 @@ Hả?
 
 Trước mắt tôi bỗng trắng xoá một màu. Không thể nào có chuyện đó được… Sao lại quay về 【Lối ra số 0】 nữa thế này.
 
-Aaaaaa! Lại phải bắt đầu làm lại từ đầu nữa rồi sao. Phải đưa về vạch xuất phát mấy chục lần thì mới vừa lòng hả hả cái lũ khốn kiếp này!
+Aaaaaa! Lại phải bắt đầu làm lại từ đầu nữa rồi sao. Phải đưa về vạch xuất phát mấy chục lần thì mới vừa lòng hả cái lũ khốn kiếp này!
 
 Tiếng thét của tôi vang vọng khắp đường hầm ngầm hệt như tiếng vọng lại của hang động. Tại sao lại không chịu nhìn cho kỹ hả trời đất ơi! Tôi trừng mắt nhìn thằng nhóc trân trân. Khốn kiếp thật đấy! Cục tức nghẹn ứ cuộn trào trong lồng ngực khiến tôi giơ chân đá phăng tấm biển chỉ dẫn 【Lối ra số 0】 bay đi. Không được, không được, không được. Không được phép nổi giận. Không được dùng bạo lực. Chính vì cái tính này nên tôi mới bị đuổi khỏi nhà. Mới không được gặp lại vợ và con trai nữa. Phải kìm nén lại, kìm nén lại, kìm nén lại. Càng nghĩ thế bao nhiêu, máu nóng lại càng dồn lên não bấy nhiêu khiến bản thân chẳng tài nào kìm chế lại được.
 
@@ -168,7 +169,7 @@ Tránh khỏi đôi mắt đen láy ấy, tôi cắm cổ chạy ngược lên c
 
 “Tao không sai…”
 
-Nhắm mắt nhắm mũi sải bước thật nhanh lên cầu thang. Con trai đang đợi tôi. Tôi còn phải trả tiền trợ cấp nuôi con. Tôi không thể bỏ mạng xó bỉnh ở đây được.
+Nhắm mắt nhắm mũi sải bước thật nhanh lên cầu thang. Con trai đang đợi tôi. Tôi còn phải trả tiền trợ cấp nuôi con. Tôi không thể bỏ mạng xó xỉnh ở đây được.
 
 “Thoát rồi…”
 
@@ -185,4 +186,3 @@ Nhận ra thì câu nói ấy đã trào khỏi miệng không làm sao kìm l�
 “Không sai… Không sai… Tao không có sai!”
 
 Đó chính là câu nói mà trước đây tôi vẫn thường gầm lên mỗi khi quát mắng thằng con trai mình.
-

@@ -1,6 +1,7 @@
 # Chương 6: Biển
 
-Tôi đưa tay che ánh mặt trời chói chang.Qua kẽ năm ngón tay, những vệt sáng vàng óng rọi thẳng xuống.
+Tôi đưa tay che ánh mặt trời chói chang. 
+Qua kẽ năm ngón tay, những vệt sáng vàng óng rọi thẳng xuống.
 
 Từ bên cạnh vang lên tiếng cười.
 
@@ -123,4 +124,3 @@ Một con sóng lớn ập vào chân chúng tôi. Bọt nước bắn tung tóe
 Theo phản xạ, tôi luồn hai tay vào nách thằng bé, dồn lực bám chắc gót chân xuống nền cát rồi nhấc bổng nó lên thật cao.
 
 Đôi chân nhỏ bé của thằng bé rời khỏi mặt nước, bay vút lên thoát khỏi những ngọn sóng bạc đầu đang chồm tới. Cơ thể đứa trẻ mà tôi nhấc bổng lên dần tan hòa vào vòng hào quang rực rỡ của vầng thái dương vàng óng.
-

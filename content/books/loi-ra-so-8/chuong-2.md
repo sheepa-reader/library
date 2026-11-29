@@ -70,7 +70,7 @@ Cùng tiếng âm thông báo lanh lảnh, những tin nhắn từ cô ấy dồ
 
 Tính sao đây? Đúng khoảnh khắc tôi tự vấn bản thân, con tàu cập ga. Chen qua dòng người đông đúc để tiến về phía cửa toa, tôi liếc qua đứa trẻ ở góc mắt. Đứa bé vẫn khóc ré lên, người mẹ liên tục cúi đầu, còn người đàn ông vẫn đang gầm ghè quát tháo. Xung quanh, những vị hành khách vẫn vô cảm đứng trơ trơ cắm mặt vào điện thoại. Cảnh tượng đó trông thật lố bịch, hệt như một vở kịch câm trên sân khấu.
 
-Bị dòng người cuốn xuống sân ga, tôi bước đi loạng choạng tiến về phía cầu thang. Giai điệu báo hiệu chuyến tàu tiếp theo chuẩn bị tới vang lên văng vẳng qua chiếc tai nghe. Một giai điệu quen thuộc… Đúng rồi, là bản ‘Boléro’ của Ravel. Hồi tôi còn nhỏ, mẹ rất thích và hay nghe bản nhạc này. Một kiệt tác lặp đi lặp lại cùng một nhịp điệu, tựa như một đường xoắn ốc vươn dần lên đỉnh cao. Tiếng tàu điện ngầm rầm rộ trên đường ray nghe chẳng khác nào nhịp điệu của bản Boléro. Hòa vào nhịp điệu ấy, tôi rảo bước lên cầu thang, trở thành một phần của hàng người màu xám xếp hàng tắp lự. Tay vẫn dán vào điện thoại, còn đang loay hoay chưa biết đáp lời cô ấy làm sao thì cuộc gọi đến.
+Bị dòng người cuốn xuống sân ga, tôi bước đi loạng choạng tiến về phía cầu thang. Giai điệu báo hiệu chuyến tàu tiếp theo chuẩn bị tới vang lên văng vẳng qua chiếc tai nghe. Một giai điệu quen thuộc… Đúng rồi, là bản *Boléro* của Ravel. Hồi tôi còn nhỏ, mẹ rất thích và hay nghe bản nhạc này. Một kiệt tác lặp đi lặp lại cùng một nhịp điệu, tựa như một đường xoắn ốc vươn dần lên đỉnh cao. Tiếng tàu điện ngầm rầm rộ trên đường ray nghe chẳng khác nào nhịp điệu của bản Boléro. Hòa vào nhịp điệu ấy, tôi rảo bước lên cầu thang, trở thành một phần của hàng người màu xám xếp hàng tắp lự. Tay vẫn dán vào điện thoại, còn đang loay hoay chưa biết đáp lời cô ấy làm sao thì cuộc gọi đến.
 
 “Alo.” Tôi vẫn đeo tai nghe và nhấc máy.
 
@@ -156,7 +156,7 @@ Giọng nói qua điện thoại bắt đầu chập chờn đứt quãng.
 
 “Alo?”
 
-“Sinh sinh sinh sinh……… khônggggggggggggg”
+“Sinh sinh sinh sinh……… không…”
 
 Giọng cô ấy lặp đi lặp lại một cách kỳ quái rồi biến thành tiếng thét chói tai rồi tắt ngấm.
 
@@ -172,7 +172,7 @@ Nhìn về phía trước, một hành lang dài thun thút trải rộng trư�
 
 <div class="text-center my-4"><img src="content/books/loi-ra-so-8/images/005.jpg" alt="p-023" style="max-width: 100%; border-radius: 8px; margin: 1.5rem auto; display: block;" /></div>
 
-Bức tường bên trái dán sáu tấm áp phích. Xếp hàng lượt từ trái sang là quảng cáo phòng khám nha khoa, thông báo triển lãm Escher tại bảo tàng nghệ thuật, bảng giới thiệu văn phòng luật sư tư pháp, quảng cáo thẩm mỹ viện, thông tin tuyển dụng việc làm thu nhập cao cùng áp phích hướng dẫn văn hóa đi tàu điện ngầm; còn ở phía bên phải những tấm áp phích là biển báo camera an ninh đang hoạt động với hình con mắt được vẽ rất lớn.
+Bức tường bên trái dán sáu tấm áp phích. Xếp hàng lượt từ trái sang là quảng cáo phòng khám nha khoa, thông báo triển lãm Escher tại bảo tàng nghệ thuật, bảng giới thiệu văn phòng tư pháp, quảng cáo thẩm mỹ viện, thông tin tuyển dụng việc làm thu nhập cao cùng áp phích hướng dẫn văn hóa đi tàu điện ngầm; còn ở phía bên phải những tấm áp phích là biển báo camera an ninh đang hoạt động với hình con mắt được vẽ rất lớn.
 
 Bức tường bên phải có ba cánh cửa sắt nằm song song, ngay kế bên là họng nước chữa cháy trong nhà. Trên mỗi cánh cửa lần lượt ghi dòng chữ “Phòng máy điện”, “Dành riêng cho nhân viên” và “Phòng kiểm tra van cuối”, phía trên chúng là hai cửa thông khí.
 
@@ -190,7 +190,7 @@ Tôi nghiêng đầu thắc mắc trước con số lối ra kỳ quái ấy. Ng
 
 Biểu tượng cột sóng trên điện thoại vẫn hiển thị chữ “Ngoài vùng phủ sóng”. Phải nhanh chóng ra ngoài và đến bệnh viện thôi. Tôi rảo bước, rẽ trái rồi rẽ phải theo đường đi thêm hai lần nữa trước khi lại khẽ nghiêng đầu thắc mắc.
 
-Ngay trước mặt là một lối đi ngầm màu trắng dài dằng dặc, trên trần nhà tấm biển 【←Lối ra số 8】 đang phát sáng màu vàng. Sáu tấm poster dán trên tường cùng tấm biển thông báo camera an ninh đang hoạt động, ba cánh cửa sắt, trụ cứu hỏa trong nhà, và ngay phía trên là hai chiếc ống thông gió.
+Ngay trước mặt là một lối đi ngầm màu trắng dài dằng dặc, trên trần nhà tấm biển 【← Lối ra số 8】 đang phát sáng màu vàng. Sáu tấm poster dán trên tường cùng tấm biển thông báo camera an ninh đang hoạt động, ba cánh cửa sắt, trụ cứu hỏa trong nhà, và ngay phía trên là hai chiếc ống thông gió.
 
 Cảm giác như mới lúc nãy thôi, tôi đã trông thấy khung cảnh y hệt thế này. Mang tâm trạng bàng hoàng như bị ma dắt, tôi dấn bước dọc hành lang. Dưới tấm biển 【← Lối ra số 8】, tôi lướt qua một người đàn ông trung niên. Đó là một ông chú trung niên điển hình với mái tóc thưa thớt và bộ râu lún phún. Ông ta mặc áo sơ mi trắng, quần âu đen và đi giày da. Tay phải cầm cặp, tay trái giữ chiếc điện thoại.
 
@@ -262,7 +262,7 @@ Thoảng đâu đây có mùi giống như sắt rỉ, tôi ngẩng đầu lên 
 
 “Hức!”
 
-Tôi hoảng hốt chà sát các ngón tay vào nhau, mùi máu tanh nồng xộc thẳng vào sống mũi. Vừa dùng tay áo lau đi vết bẩn, tôi vừa quay gót bước ngược lại con đường vừa đi qua.
+Tôi hoảng hốt chà xát các ngón tay vào nhau, mùi máu tanh nồng xộc thẳng vào sống mũi. Vừa dùng tay áo lau đi vết bẩn, tôi vừa quay gót bước ngược lại con đường vừa đi qua.
 
 Vừa quẹo qua góc cua, ông chú đó đang đứng cầm điện thoại trên tay. Ông ta đứng đờ ra đó, dán chặt mắt vào màn hình mà không hề nhúc nhích. Vừa liếc nhìn dáng vẻ kỳ dị đứng bất động cầm điện thoại chẳng khác gì một bức tượng sáp, tôi vừa tiến lại gần tấm biển chỉ dẫn phía trước, để rồi phải thốt lên một tiếng ngớ ngẩn: “Ơ?”
 
@@ -276,15 +276,15 @@ Liệu vũng máu lúc nãy có liên quan gì đến chuyện này không? Tạ
 
 “Bảng hướng dẫn… ư?”
 
-Bởi vì đó là một tấm biển quá đỗi mờ nhạt nên từ nãy đến giờ tôi chẳng thèm bận tâm đến nó, nhưng nhìn kỹ lại thì đây quả là một tấm 【Bảng hướng dẫn】 vô cùng kỳ lạ.
+Bởi vì đó là một tấm biển quá đỗi mờ nhạt nên từ nãy đến giờ tôi chẳng thèm bận tâm đến nó, nhưng nhìn kỹ lại thì đây quả là một tấm 【Hướng dẫn】 vô cùng kỳ lạ.
 
 <div class="text-center my-4"><img src="content/books/loi-ra-so-8/images/004.jpg" alt="004" style="max-width: 100%; border-radius: 8px; margin: 1.5rem auto; display: block;" /></div>
 
 “Không được bỏ sót bất kỳ dị thường nào… Nếu tìm thấy dị thường, phải quay lại ngay lập tức… Nếu không tìm thấy dị thường nào, tuyệt đối không được quay lại… Đi ra ngoài từ Lối Ra Số 8…”
 
-Tôi vừa vuốt nhẹ lên những dòng chữ trên tấm biển 【Chỉ dẫn】 vừa khẽ đọc thành lời.
+Tôi vừa vuốt nhẹ lên những dòng chữ trên tấm biển 【Hướng dẫn】 vừa khẽ đọc thành lời.
 
-Rốt cuộc là ai đã lắp đặt tấm biển này với mục đích gì cơ chứ? Chắc chắn không phải nhân viên ga tàu điện ngầm rồi. Trò đùa ác ý của ai đó sao? Nhưng nếu vậy thì quả thực quá đỗi công phu. Lặng nhìn tấm 【Chỉ dẫn】, tôi không khỏi cảm thấy cái không gian điên rồ này dường như đã được lập trình sẵn từ trước.
+Rốt cuộc là ai đã lắp đặt tấm biển này với mục đích gì cơ chứ? Chắc chắn không phải nhân viên ga tàu điện ngầm rồi. Trò đùa ác ý của ai đó sao? Nhưng nếu vậy thì quả thực quá đỗi công phu. Lặng nhìn tấm 【Hướng dẫn】, tôi không khỏi cảm thấy cái không gian điên rồ này dường như đã được lập trình sẵn từ trước.
 
 Vết máu hồi nãy có phải là “dị thường” không? Có phải vì tôi đã quay đầu lại từ nơi đó nên con số mới tăng từ 0 lên 1? Nếu vậy, nụ cười của người đàn ông trung niên khi nãy cũng là một “dị thường” sao?
 
@@ -298,7 +298,7 @@ Nếu không thấy dị thường, tiếp tục tiến lên.
 
 Cứ lặp đi lặp lại như vậy thì con số sẽ tăng dần từ 1 lên 2, từ 2 lên 3, và cuối cùng có thể thoát ra ngoài qua 【Lối Ra Số 8】 phải không?
 
-Dù chẳng biết độ xác thực tới đâu, lúc này tôi chỉ còn cách tin vào tấm 【Chỉ dẫn】 này mà dấn bước tiến lên. Phải rời khỏi đây càng sớm càng tốt để trở về bên cô ấy.
+Dù chẳng biết độ xác thực tới đâu, lúc này tôi chỉ còn cách tin vào tấm 【Hướng dẫn】 này mà dấn bước tiến lên. Phải rời khỏi đây càng sớm càng tốt để trở về bên cô ấy.
 
 “Không được bỏ sót bất kỳ dị thường nào… Nếu tìm thấy dị thường, phải quay lại ngay lập tức… Nếu không tìm thấy dị thường nào, tuyệt đối không được quay lại… Đi ra ngoài từ Lối Ra Số 8…”
 
@@ -306,7 +306,6 @@ Vừa nhẩm đi nhẩm lại trong đầu, tôi vừa rảo bước rẽ qua g�
 
 Trước mắt vẫn là dãy hành lang ngầm lát gạch trắng vô tri, kéo dài thăm thẳm quen thuộc.
 
-Phía trên trần nhà, tấm biển 【← Lối ra 8】 tỏa ra thứ ánh sáng vàng vọt.
+Phía trên trần nhà, tấm biển 【← Lối ra số 8】 tỏa ra thứ ánh sáng vàng vọt.
 
 Nó tĩnh lặng nhìn xuống tôi, tựa như một vị thần kiêu hãnh.
-

@@ -26,13 +26,13 @@ Chuỗi ngày sinh viên tự do tựa giấc mộng tạm bợ ở Tokyo trôi 
 
 Một ngày nọ, trận đại địa chấn xảy ra.
 
-Cả tàu điện lẫn ô tô đều hoàn toàn tê liệt, tôi phải đi bộ ròng rã hai tiếng đồng hồ mới về đến căn hộ. Khi tôi vừa bước vào nhà, cô ấy đang ngồi thẫn thờ trong căn phòng tối om, dán mắt vào chiếc ti-vê mà chẳng buồn bật đèn.
+Cả tàu điện lẫn ô tô đều hoàn toàn tê liệt, tôi phải đi bộ ròng rã hai tiếng đồng hồ mới về đến căn hộ. Khi tôi vừa bước vào nhà, cô ấy đang ngồi thẫn thờ trong căn phòng tối om, dán mắt vào chiếc ti-vi mà chẳng buồn bật đèn.
 
 “Em sao thế?”
 
 “Anh… nhìn này.”
 
-Giọng cô ấy run rẩy, ngón tay chỉ về phía màn hình ti-vê.
+Giọng cô ấy run rẩy, ngón tay chỉ về phía màn hình ti-vi.
 
 Ở đó, thị trấn tuổi thơ của chúng tôi đang bị trận sóng thần khổng lồ nuốt chửng.
 
@@ -92,7 +92,7 @@ Cổ họng nghẹn đắng, tôi không sao thốt lên lời để đáp lại
 
 “Phải làm sao đây…”
 
-Hòa lẫn với tiếng cô ấy sụt sịt là tiếng trẻ sơ sinh khóc ré lên từ phía bên kia điện thoại. Tưởng tượng đến sự giằng xé trong lòng cô ấy khiến ngực tôi quặn thắt. Cảm xúc vốn đồn nén bấy lâu trong tim bỗng chốc trào dâng thành những lời lộn xộn.
+Hòa lẫn với tiếng cô ấy sụt sịt là tiếng trẻ sơ sinh khóc ré lên từ phía bên kia điện thoại. Tưởng tượng đến sự giằng xé trong lòng cô ấy khiến ngực tôi quặn thắt. Cảm xúc vốn dồn nén bấy lâu trong tim bỗng chốc trào dâng thành những lời lộn xộn.
 
 “Sáng nay lúc đi tàu điện ngầm… anh thấy có một tên đã gào thét vào mặt người mẹ đang bế đứa con nhỏ khóc ngặt nghẽo.”
 
@@ -108,7 +108,7 @@ Càng nói với cô ấy, giọng tôi càng khào đi.
 
 “Nhưng nãy giờ trong lòng anh cứ thấy giày vò mãi… tâm trí cứ rối bời…”
 
-Tôi nhớ lại ngày hôm ấy, dù tận mắt chứng kiến thị trấn bị sóng thần nuốt chửng qua màn hình ti-vê nhưng bản thân lại chẳng làm gì cả. Và rồi hôm nay, một lần nữa tôi lại ngoảnh mặt đi, vờ như không thấy. Những ngày tháng trốn chạy ấy cứ lặp đi lặp lại mãi.
+Tôi nhớ lại ngày hôm ấy, dù tận mắt chứng kiến thị trấn bị sóng thần nuốt chửng qua màn hình ti-vi nhưng bản thân lại chẳng làm gì cả. Và rồi hôm nay, một lần nữa tôi lại ngoảnh mặt đi, vờ như không thấy. Những ngày tháng trốn chạy ấy cứ lặp đi lặp lại mãi.
 
 “Anh muốn thay đổi…”
 
@@ -132,7 +132,7 @@ Cô ấy đang chờ mình. Biết đâu chừng, cuối cùng chúng tôi cũng
 
 Cất lời rõ ràng với cô ấy xong, tôi rẽ qua góc khuất. Những đứa trẻ sơ sinh ở đầu dây bên kia bắt đầu lần lượt ré lên khóc. Hòa lẫn vào tiếng khóc gào hỗn loạn, giọng cô ấy méo mó dần.
 
-“Ba ba ba ba ba đang đang đang đang l l l l l l l l l”
+“Đang… đang… chờ… chờ… chờ…”
 
 Giọng nói vừa lặp đi lặp lại vừa biến thành tiếng thét chói tai, rồi đột ngột đứt quãng.
 
@@ -178,8 +178,6 @@ Thứ hiện ra trước mắt tôi chính là một lối đi ngầm ngập tr�
 
 <div class="text-center my-4"><img src="content/books/loi-ra-so-8/images/p-072.jpg" alt="p-072" style="max-width: 100%; border-radius: 8px; margin: 1.5rem auto; display: block;" /></div>
 
-Chỉ có tiếng rên rỉ thảm hại vang vọng khắp hành lang.
-
 Chứng kiến không gian ngập chìm trong sắc vàng chói mắt từ tường, sàn cho đến trần nhà, chiếc vòng kìm giữ lý trí mong manh mà tôi cố níu kéo cuối cùng cũng đứt phựt.
 
 “Aaaaaaaaaa!!!!!!!”
@@ -192,7 +190,7 @@ Có lẽ mình sẽ chết ở đây mất.
 
 Nỗi sợ hãi ập đến khiến những cơn ho càng lúc càng dữ dội hơn.
 
-Cuống cuồng cuộn tay vào ba lô tìm lọ thuốc hít nhưng chẳng thấy đâu. Tôi thô bạo dốc ngược chiếc ba lô, hất tung toàn bộ đồ đạc ra giữa hành lang. Chai nước suối rỗng, pin dự phòng, hộp kính, mấy chiếc khẩu trang dự phòng vương vãi khắp mặt sàn vàng óng. Lần mò thấy ống hít lẫn giữa đống đồ, tôi vội ngậm lấy nhưng thuốc không còn để phun ra nữa, chỉ phát ra mấy tiếng rít khàn khè.
+Cuống cuồng thọc tay vào ba lô tìm lọ thuốc hít nhưng chẳng thấy đâu. Tôi thô bạo dốc ngược chiếc ba lô, hất tung toàn bộ đồ đạc ra giữa hành lang. Chai nước suối rỗng, pin dự phòng, hộp kính, mấy chiếc khẩu trang dự phòng vương vãi khắp mặt sàn vàng óng. Lần mò thấy ống hít lẫn giữa đống đồ, tôi vội ngậm lấy nhưng thuốc không còn để phun ra nữa, chỉ phát ra mấy tiếng rít khàn khè.
 
 “Khặc…!!!”
 
@@ -211,6 +209,8 @@ Tôi cố ổn định nhịp thở rồi đứng dậy.
 “Không sao đâu… Không sao đâu…”
 
 Vừa lẩm bẩm tự trấn an, tôi vừa chậm rãi bước đi và rẽ qua khúc cua. Cứ thế này, chẳng còn cách nào khác ngoài việc kiên trì tiến lên từng bước một. Chẳng biết sẽ mất thêm mấy tiếng, hay mấy ngày nữa. Nhưng chắc chắn sẽ có lúc tôi đặt chân được đến 【Lối ra 8】.
+
+---
 
 Vẫn là lối đi ngầm màu trắng dài hun hút quen thuộc, và trên trần nhà là tấm biển 【← Lối ra 8】.
 
@@ -238,23 +238,15 @@ Rõ ràng phát hiện ra dị thường nên mới quay đầu, tại sao tôi 
 
 Hỗn loạn đảo mắt quanh hành lang, tôi nhìn lên bảng 【Hướng dẫn】.
 
-【ご案内　Information】
+【Hướng dẫn — Information】
 
-異変を見逃さないこと
+Không được bỏ sót bất kỳ dị thường nào.
 
-Do not overlook any anomalies.
+Nếu tìm thấy dị thường, phải quay lại ngay lập tức.
 
-異変を見つけたら、すぐに引き返すこと
+Nếu không tìm thấy dị thường, tuyệt đối không được quay lại.
 
-If you find an anomaly, turn back immediately.
-
-異変が見つからなかったら、引き返さないこと
-
-If you do not find any anomalies, do not turn back.
-
-８番出口から外に出ること
-
-Go out from Exit 8.
+Đi ra ngoài từ Lối ra số 8.
 
 “Tìm thấy dị thường… lập tức quay lại…”
 
@@ -294,5 +286,4 @@ Tôi nén một tiếng thở dài, nhìn người đàn ông đang tiến lại
 
 Rốt cuộc thế này là sao? Cảnh tượng tôi và cậu bé nhìn thấy không giống nhau ư? Giữa cậu bé và gã đàn ông kia từng xảy ra chuyện gì chăng?
 
-Trong lúc tôi còn đang mải miết suy đoán, gã đàn ông với gương mặt vô cảm vẫn bước đi bằng nhịp điệu đều đặn tắp lấp, rồi cứ thế lướt qua người tôi.
-
+Trong lúc tôi còn đang mải miết suy đoán, gã đàn ông với gương mặt vô cảm vẫn bước đi bằng nhịp điệu đều đặn tăm tắp, rồi cứ thế lướt qua người tôi.

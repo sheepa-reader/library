@@ -36,7 +36,7 @@ Quay mặt trở lại lối đi ngầm, tôi vừa dán mắt dò dẫm vừa b
 
 “Không có dị thường.”
 
-Vừa lầm bầm vừa rẽ qua góc khuất, đập vào mắt tôi là dãy tủ giữ đồ xu dọc theo vách tường, máy chụp ảnh thẻ, cùng chỗ ngủ của người vô gia cư nằm ở khoảng trống giữa chúng. Thoạt nhìn, không có sự thay đổi nào kiểu như vũng máu cả. Vẫn như mọi khi. Ổn rồi, không có dị thường. Tôi quyết định rẽ phải ở đoạn cuối hành lang. Bảng hướng dẫn đến Lối ra số 2 chắc chắn đang nằm ở đó.
+Vừa lầm bầm vừa rẽ qua góc khuất, đập vào mắt tôi là dãy tủ gửi đồ xu dọc theo vách tường, máy chụp ảnh thẻ, cùng chỗ ngủ của người vô gia cư nằm ở khoảng trống giữa chúng. Thoạt nhìn, không có sự thay đổi nào kiểu như vũng máu cả. Vẫn như mọi khi. Ổn rồi, không có dị thường. Tôi quyết định rẽ phải ở đoạn cuối hành lang. Bảng hướng dẫn đến Lối ra số 2 chắc chắn đang nằm ở đó.
 
 【Lối ra số 0】
 
@@ -52,7 +52,7 @@ Tôi không tìm thấy dị thường. Thế nên tôi mới tiến về phía 
 
 Vừa lặp đi lặp lại như đọc kinh, tôi vừa rẽ qua góc khuất để rồi trông thấy dãy hành lang trắng xóa dài dằng dặc quen thuộc. Trên trần nhà là tấm biển 【← Lối ra 8】.
 
-“Nha khoa… Escher… Thừa phát biện…” Tôi kiểm tra từng tấm áp phích xếp hàng bên bức tường phía trái. Liệu họa tiết có thay đổi không, các con số hay chữ cái có bị biến đổi hay không. “Phòng khám thẩm mỹ… Việc làm thêm lương cao… Phép lịch sự ở tàu điện ngầm…”
+“Nha khoa… Escher… Văn phòng tư pháp…” Tôi kiểm tra từng tấm áp phích xếp hàng bên bức tường phía trái. Liệu họa tiết có thay đổi không, các con số hay chữ cái có bị biến đổi hay không. “Phòng khám thẩm mỹ… Việc làm thêm lương cao… Phép lịch sự trên tàu điện ngầm…”
 
 Thế nhưng trí nhớ của tôi đã trở nên mờ mịt, khiến mọi thứ trông đều tựa như dị thường. Kiểm tra xong đám áp phích, tôi dừng lại trước tấm biển ‘Camera an ninh đang hoạt động’ nằm ở phía trước. Biểu tượng con mắt to lớn đang nhìn chằm chằm về phía này. Tôi nhìn thẳng vào nó, trân trân quan sát. Mồ hôi từ thái dương túa ra, nhỏ giọt xuống cằm.
 
@@ -62,7 +62,7 @@ Nếu chụp lại thế này, tôi có thể xác định được rốt cuộc
 
 “…Ông chú.”
 
-Tôi rảo bước đuổi theo, vòng lên trước mặt người đàn ông rồi chĩa camera về phía anh và bấm nút chụp. Dù bị chĩa máy ảnh ngay trước mặt, người đàn ông vẫn chẳng mảy may bận tâm, tiếp tục bước đi với vẻ mặt vô cảm. Tiễn đưa bóng lưng người đàn ông khuất dạng, lần lượt đến lượt tôi kiểm tra các cánh cửa sắt và lỗ thông gió ở phía bên phải rồi chụp ảnh lại.
+Tôi rảo bước đuổi theo, vòng lên trước mặt người đàn ông rồi chĩa camera về phía anh và bấm nút chụp. Dù bị chĩa máy ảnh ngay trước mặt, người đàn ông vẫn chẳng mảy may bận tâm, tiếp tục bước đi với vẻ mặt vô cảm. Tiễn đưa bóng lưng người đàn ông khuất dạng, tôi lần lượt kiểm tra các cánh cửa sắt và lỗ thông gió ở phía bên phải rồi chụp ảnh lại.
 
 “Họng cứu hỏa… Cửa… Cửa… Lỗ thông gió… Cửa… Lỗ thông gió…”
 
@@ -102,7 +102,7 @@ Trong lúc cùng đường tuyệt vọng, tôi mở ứng dụng nhắn tin.
 
 『Anh tính sao đây?』
 
-Câu hỏi từ cô ấy mà tôi vẫn chưa thể đáp lại đập thẳng vào mắt. Sóng điện thoại vẫn không tài nào bắt được, biểu tượng cột sóng hiển thị dòng chữ Vùng ngoài phủ sóng như mọi khi.
+Câu hỏi từ cô ấy mà tôi vẫn chưa thể đáp lại đập thẳng vào mắt. Sóng điện thoại vẫn không tài nào bắt được, biểu tượng cột sóng hiển thị dòng chữ Ngoài vùng phủ sóng như mọi khi.
 
 Dù thế nào đi nữa, tôi cũng phải nhanh chóng thoát khỏi nơi này. Kìm nén nhịp thở đang dần trở nên dồn dập, tôi ngước nhìn về phía trước và chỉ tay lên tấm biển trên trần nhà.
 
@@ -110,7 +110,7 @@ Dù thế nào đi nữa, tôi cũng phải nhanh chóng thoát khỏi nơi này
 
 Quay sang trái, tôi bắt đầu kiểm tra từng tấm áp phích một.
 
-“Nha khoa… Escher… Thừa phát biện… Phòng khám thẩm mỹ… Việc làm thêm lương cao…”
+“Nha khoa… Escher… Văn phòng tư pháp… Phòng khám thẩm mỹ… Việc làm thêm lương cao…”
 
 Tiếng bước chân của ông chú vừa lướt qua bỗng khựng lại đột ngột.
 
@@ -118,21 +118,21 @@ Linh tính mách bảo điều chẳng lành, tôi chậm rãi quay đầu lại
 
 “Nếu tìm thấy dị thường… phải quay lại ngay lập tức…”
 
-Vừa lầm bầm để giữ sự bình tĩnh, tôi vừa né tránh người đàn ông đang cười cợt trước mặt để quay đầu bước ngược lại. Vừa lùi bước, tôi vừa thấy cái cổ của anh từ từ vặn vẹo ngoắt sang hướng này để bám theo tôi. Động tác đều đặn hệt như được điều khiển bằng động cơ cơ khí. Đó hoàn toàn không còn là cử chỉ của một con người nữa.
+Vừa lầm bầm để giữ sự bình tĩnh, tôi vừa né tránh người đàn ông đang cười cợt trước mặt để quay đầu bước ngược lại. Vừa lùi bước, tôi vừa thấy cái cổ của ông ta từ từ vặn vẹo ngoắt sang hướng này để bám theo tôi. Động tác đều đặn hệt như được điều khiển bằng động cơ cơ khí. Đó hoàn toàn không còn là cử chỉ của một con người nữa.
 
 Tôi rảo bước hướng về phía góc khuất của con đường vừa quay lại. Đúng lúc đó, tôi cảm nhận có bóng người ở sau lưng.
 
 Linh cảm chẳng lành, tôi ngoảnh lại thì thấy người đàn ông đang đứng sát ngay sau lưng mình.
 
-Một tiếng “híc” bật ra khỏi cổ họng. Anh đang hướng nụ cười về phía tôi, còn cự ly gần hơn cả lúc nãy. Dù ở khoảng cách gần đến thế, vậy mà tôi chẳng hề nghe thấy chút tiếng thở nào của anh. Như để rũ bỏ nụ cười rợn người ấy, tôi lại rảo bước tiến về phía trước.
+Một tiếng “hức” bật ra khỏi cổ họng. Ông ta đang hướng nụ cười về phía tôi, còn cự ly gần hơn cả lúc nãy. Dù ở khoảng cách gần đến thế, vậy mà tôi chẳng hề nghe thấy chút tiếng thở nào của ông ta. Như để rũ bỏ nụ cười rợn người ấy, tôi lại rảo bước tiến về phía trước.
 
 Và rồi, tôi lại cảm nhận được bóng người phía sau lưng.
 
-Sợ hãi quay đầu lại, tôi thấy anh còn đứng sát hơn nữa, khoảng cách chỉ cách nhau trong gang tấc; nụ cười tựa chiếc mặt nạ cao su ấy đang lù lù hiện diện ngay trước chóp mũi.
+Sợ hãi quay đầu lại, tôi thấy ông ta còn đứng sát hơn nữa, khoảng cách chỉ cách nhau trong gang tấc; nụ cười tựa chiếc mặt nạ cao su ấy đang lù lù hiện diện ngay trước chóp mũi.
 
-Cảm giác dạ dày thắt lại kèm theo những cơn ho cứ chực trào lên. Thế nhưng, nếu phát ra tiếng động, tôi chẳng biết chuyện gì sẽ xảy ra với mình nữa. Trông hệt như bọn trẻ đang chơi trò Daruma-san ga koronda (Búp bê Daruma ngã), nhưng nếu cứ để anh bắt lấy lúc này thì không biết chuyện khủng khiếp gì sẽ giáng xuống đầu tôi đây.
+Cảm giác dạ dày thắt lại kèm theo những cơn ho cứ chực trào lên. Thế nhưng, nếu phát ra tiếng động, tôi chẳng biết chuyện gì sẽ xảy ra với mình nữa. Trông hệt như bọn trẻ đang chơi trò Daruma-san ga koronda (Búp bê Daruma ngã), nhưng nếu cứ để ông ta bắt lấy lúc này thì không biết chuyện khủng khiếp gì sẽ giáng xuống đầu tôi đây.
 
-Chằm chằm nhìn vào tròng đen trống rỗng của người đàn ông, tôi chậm rãi lùi lại. Khi đã tạo được khoảng cách hai, ba bước chân, tôi quay mặt về phía trước rồi cắm cổ chạy vụt đi. Vừa chạy vừa cảm nhận có bóng người bám riết phía sau, tôi ngoảnh lại thì thấy anh đang đuổi theo với tốc độ tối đa. Anh lao tới với nụ cười dán chết trên mặt, ưỡn ngực và vung tay thật rộng. Tâm trí rối bời, tôi vừa rẽ qua góc khuất thì trượt chân ngã nhào xuống đất. Tôi nhận ra người đàn ông đang áp sát ngay đằng sau. Sự hoảng loạn khiến tôi ho sặc sụa. Cứu tôi với… Vừa khẩn nài bằng một giọng yếu ớt lẫn lộn giữa tiếng thét và những tiếng ho rũ rượi, tôi ngẩng đầu lên thì thấy bóng dáng người đàn ông đang đứng thẳng tắp, chăm chú nhìn vào màn hình điện thoại. Anh đang cầm điện thoại ở vị trí quen thuộc của mình, hoàn toàn không thở hổn hển, đứng im bất động như thể thời gian đã ngừng trôi.
+Chằm chằm nhìn vào tròng đen trống rỗng của người đàn ông, tôi chậm rãi lùi lại. Khi đã tạo được khoảng cách hai, ba bước chân, tôi quay mặt về phía trước rồi cắm cổ chạy vụt đi. Vừa chạy vừa cảm nhận có bóng người bám riết phía sau, tôi ngoảnh lại thì thấy ông ta đang đuổi theo với tốc độ tối đa. Ông ta lao tới với nụ cười dán chết trên mặt, ưỡn ngực và vung tay thật rộng. Tâm trí rối bời, tôi vừa rẽ qua góc khuất thì trượt chân ngã nhào xuống đất. Tôi nhận ra người đàn ông đang áp sát ngay đằng sau. Sự hoảng loạn khiến tôi ho sặc sụa. Cứu tôi với… Vừa khẩn nài bằng một giọng yếu ớt lẫn lộn giữa tiếng thét và những tiếng ho rũ rượi, tôi ngẩng đầu lên thì thấy bóng dáng người đàn ông đang đứng thẳng tắp, chăm chú nhìn vào màn hình điện thoại. Ông ta đang cầm điện thoại ở vị trí quen thuộc của mình, hoàn toàn không thở hổn hển, đứng im bất động như thể thời gian đã ngừng trôi.
 
 Nín thở, tôi bước lại gần tấm biển chỉ dẫn.
 
@@ -146,7 +146,7 @@ Sự bất an và sợ hãi dâng trào khiến tôi vớ lấy chai nước su�
 
 Trước mắt tôi lại là lối đi ngầm trắng xóa và kéo dài. Trên trần nhà là tấm biển 【← Lối ra 8】.
 
-“Nha khoa… Escher… Thừa phát biện… Phòng khám thẩm mỹ… Việc làm thêm lương cao…” Vừa bước đi vừa kiểm tra từng tấm áp phích, tôi bỗng nghe thấy từ tận đầu bên kia hành lang vọng lại tiếng chụp ảnh tách một tiếng.
+“Nha khoa… Escher… Văn phòng tư pháp… Phòng khám thẩm mỹ… Việc làm thêm lương cao…” Vừa bước đi vừa kiểm tra từng tấm áp phích, tôi bỗng nghe thấy từ tận đầu bên kia hành lang vọng lại tiếng chụp ảnh tách một tiếng.
 
 “Đang in ảnh.”
 
@@ -218,13 +218,13 @@ Nơi đó vẫn là lối đi ngầm trắng xóa và kéo dài. Trên trần nh
 
 Sau khi kiểm tra xong đám áp phích, ông chú, những cánh cửa và lỗ thông gió, tôi rẽ qua góc khuất.
 
-Ánh mắt tôi hướng về phía chiếc máy chụp ảnh thẻ nằm cạnh dãy tủ giữ đồ. Lần này tấm rèm đang mở và chẳng có ai ở đó cả. Bức ảnh ở khe nhận cũng đã biến mất. Nghĩ lại thì, đó quả là một dị thường rợn người như muốn ám chỉ tương lai của chính tôi vậy. Những ngón tay vừa chạm vào mép rèm lúc nãy vẫn còn đang run lẩy bẩy.
+Ánh mắt tôi hướng về phía chiếc máy chụp ảnh thẻ nằm cạnh dãy tủ gửi đồ. Lần này tấm rèm đang mở và chẳng có ai ở đó cả. Bức ảnh ở khe nhận cũng đã biến mất. Nghĩ lại thì, đó quả là một dị thường rợn người như muốn ám chỉ tương lai của chính tôi vậy. Những ngón tay vừa chạm vào mép rèm lúc nãy vẫn còn đang run lẩy bẩy.
 
 Tuy nhiên, lần này có vẻ như không có dị thường nào cả.
 
-Khi tôi đang yên tâm bước ngang qua dãy tủ giữ đồ, từ đằng sau bỗng vẳng lại tiếng khóc mè nheo của một đứa trẻ.
+Khi tôi đang yên tâm bước ngang qua dãy tủ gửi đồ, từ đằng sau bỗng vẳng lại tiếng khóc mè nheo của một đứa trẻ.
 
-Tôi sững người lại rồi ngoảnh đầu nhìn ra phía sau. Tiếng thở yếu ớt lọt vào tai. Phát ra từ đâu chứ? Dảo mắt quan sát hành lang trắng xóa, tôi chẳng thấy bóng dáng ai cả. Lần này, tiếng khóc của đứa trẻ vang lên rõ mồn một. Lắng tai nghe ngóng, tôi chậm rãi bước ngược lại lối đi. Tiếng khóc nức nở như đang run rẩy ấy phát ra từ bên trong những chiếc tủ giữ đồ xếp hàng.
+Tôi sững người lại rồi ngoảnh đầu nhìn ra phía sau. Tiếng thở yếu ớt lọt vào tai. Phát ra từ đâu chứ? Dảo mắt quan sát hành lang trắng xóa, tôi chẳng thấy bóng dáng ai cả. Lần này, tiếng khóc của đứa trẻ vang lên rõ mồn một. Lắng tai nghe ngóng, tôi chậm rãi bước ngược lại lối đi. Tiếng khóc nức nở như đang run rẩy ấy phát ra từ bên trong những chiếc tủ gửi đồ xếp hàng.
 
 “Dị thường…?”
 
@@ -262,13 +262,13 @@ Dùng lòng bàn tay lau mặt vài lần để giữ sự tỉnh táo, tôi gư
 
 Nơi đó vẫn là lối đi ngầm trắng xóa và kéo dài. Trên trần nhà là tấm biển 【← Lối ra 8】.
 
-“Nha khoa… Escher… Thừa phát biện… Phòng khám thẩm mỹ… Việc làm thêm lương cao… Phép lịch sự ở tàu điện ngầm… Ông chú”
+“Nha khoa… Escher… Văn phòng tư pháp… Phòng khám thẩm mỹ… Việc làm thêm lương cao… Phép lịch sự trên tàu điện ngầm… Ông chú”
 
 Tôi bắt đầu kiểm tra từng tấm áp phích xếp hàng ở bức tường bên trái.
 
 “Camera an ninh đang hoạt động…?”
 
-Kiểm tra xong dãy áp phích và gã đàn ông đang đi tới, tôi dừng lại trước tấm biển 【Camera an ninh đang hoạt động】 nằm ở phía trước. Có cảm giác như tôi đang bị dòm ngó bởi biểu tượng con mắt to lớn, nên tôi dời tầm mắt sang những tấm áp phích vừa xem qua. Con thỏ và con gấu được vẽ trên áp phích 【Muôn màu phép lịch sự trên tàu điện ngầm】, nhân vật anime mặc đồ hầu gái trên áp phích 【Việc làm thêm lương cao】, và người phụ nữ trẻ đẹp trên áp phích 【Phòng khám thẩm mỹ】, tôi cảm thấy hơi gờn gợn một chút khác lạ ở những hình ảnh đó.
+Kiểm tra xong dãy áp phích và gã đàn ông đang đi tới, tôi dừng lại trước tấm biển 【Camera an ninh đang hoạt động】 nằm ở phía trước. Có cảm giác như tôi đang bị dòm ngó bởi biểu tượng con mắt to lớn, nên tôi dời tầm mắt sang những tấm áp phích vừa xem qua. Con thỏ và con gấu được vẽ trên áp phích 【Phép lịch sự trên tàu điện ngầm】, nhân vật anime mặc đồ hầu gái trên áp phích 【Việc làm thêm lương cao】, và người phụ nữ trẻ đẹp trên áp phích 【Phòng khám thẩm mỹ】, tôi cảm thấy hơi gờn gợn một chút khác lạ ở những hình ảnh đó.
 
 Thế nhưng tôi không thể dùng điện thoại để xác thực lại được. Lấy lại tinh thần, tôi tiếp tục kiểm tra họng cứu hỏa, cửa sắt và lỗ thông gió xếp hàng ở phía bên kia.
 
@@ -278,11 +278,11 @@ Cảm nhận được động tĩnh phía sau lưng, tôi hốt hoảng quay ph�
 
 Sau đó, tôi tiếp tục đi qua đi lại năm, sáu lần trước dãy áp phích để kiểm tra. Càng suy nghĩ, tôi lại càng thấy mông lung khó hiểu. Rốt cuộc đây có phải là “dị thường” hay không? Suy nghĩ quá nhiều khiến tôi thấy thứ gì cũng mang dáng dấp của “dị thường”. Đã cất công tiến đến tận 【Lối ra số 4】 rồi, tôi tuyệt đối không thể để bản thân rơi vào trạng thái hoang tưởng rồi lại phải quay về vạch xuất phát được.
 
-Ngay trước mặt tôi là nhân vật anime mặc đồ hầu gái trên tấm áp phích 【Việc làm thêm lương cao】. Có cái gì đó khác so với ban nãy. Tôi rón rén tiến lại gần tấm áp phích. Cô hầu gái đang nhìn thẳng vào tôi. Cảm nhận được ánh mắt đổ dồn từ hai bên, tôi lắc đầu nguầy nguậy. Người phụ nữ trẻ xuất hiện trên áp phích 【Phòng khám thẩm mỹ】, hay cả con thỏ và con gấu trên áp phích 【Muôn màu phép lịch sự trên tàu điện ngầm】 nữa, rõ ràng ban nãy chúng đều nhìn thẳng về phía trước, vậy mà lúc này tất cả lại đang đổ dồn ánh mắt về phía tôi.
+Ngay trước mặt tôi là nhân vật anime mặc đồ hầu gái trên tấm áp phích 【Việc làm thêm lương cao】. Có cái gì đó khác so với ban nãy. Tôi rón rén tiến lại gần tấm áp phích. Cô hầu gái đang nhìn thẳng vào tôi. Cảm nhận được ánh mắt đổ dồn từ hai bên, tôi lắc đầu nguầy nguậy. Người phụ nữ trẻ xuất hiện trên áp phích 【Phòng khám thẩm mỹ】, hay cả con thỏ và con gấu trên áp phích 【Phép lịch sự trên tàu điện ngầm】 nữa, rõ ràng ban nãy chúng đều nhìn thẳng về phía trước, vậy mà lúc này tất cả lại đang đổ dồn ánh mắt về phía tôi.
 
 “Chúng đang… nhìn mình…?”
 
-Được ăn cả ngã về không. Sau khi đưa ra quyết định, tôi vừa lùi bước vừa quay đầu quay ngược trở lại con đường cũ.
+Được ăn cả ngã về không. Sau khi đưa ra quyết định, tôi vừa lùi bước vừa quay ngược trở lại con đường cũ.
 
 Từng con mắt, con mắt và con mắt nằm trong những tấm áp phích đang lùi dần ra xa. Tôi thấy tất cả chúng đều đang đảo tròng mắt ráo hoảnh để bám theo từng bước chân mình.
 
@@ -292,7 +292,7 @@ Mang theo khí thế chiến thắng ở lằn ranh sinh tử, tôi rẽ qua gó
 
 Nơi đó vẫn là lối đi ngầm trắng xóa và kéo dài. Trên trần nhà là tấm biển 【← Lối ra 8】.
 
-“Lối ra số 8… Nha khoa… Escher… Thừa phát biện… Phòng khám thẩm mỹ… Việc làm thêm lương cao… Phép lịch sự ở tàu điện ngầm…”
+“Lối ra số 8… Nha khoa… Escher… Văn phòng tư pháp… Phòng khám thẩm mỹ… Việc làm thêm lương cao… Phép lịch sự trên tàu điện ngầm…”
 
 Tôi kiểm tra từng tấm áp phích một. Ánh mắt của tất cả nhân vật đều đang nhìn thẳng về phía trước. Tôi thầm khẳng định ban nãy quả nhiên tất cả bọn chúng đã nhìn mình từ trong áp phích. Nếu mắt đã có thể chuyển động, liệu tay chúng có cử động được không? Biết đâu những bàn tay đó sẽ vươn ra rồi kéo thốc tôi vào trong áp phích thì sao. Một “dị thường” nổi da gà rợn tóc gáy khiến mồ hôi lạnh túa ra, nhưng niềm hy vọng rằng đích đến đã cận kề lại thôi thúc đôi chân tôi bước tiếp.
 
@@ -302,7 +302,7 @@ Người đàn ông lướt qua xem ra cũng không có “dị thường” nà
 
 “Họng cứu hỏa… Cửa… Cửa…”
 
-Khi vừa kiểm tra xong cánh cửa mang dòng chữ 【Chỉ dành cho nhân viên】, tiếng chuông điện thoại bỗng vang lên bất ngờ. Trong lối đi ngầm tĩnh mịch, âm thanh điện tử ấy vang lên chói tai kì lạ.
+Khi vừa kiểm tra xong cánh cửa mang dòng chữ 【Chỉ dành cho nhân viên】, tiếng chuông điện thoại bỗng vang lên bất ngờ. Trong lối đi ngầm tĩnh mịch, âm thanh điện tử ấy vang lên chói tai kỳ lạ.
 
 Tôi rút điện thoại ra xem. Biểu tượng con mèo đen đập thẳng vào mắt.
 
@@ -327,4 +327,3 @@ Tôi cất tiếng trả lời, giọng nói run rẩy.
 “…Cuối cùng cũng gọi được rồi… Anh đang ở đâu đấy?”
 
 Thứ vang lên bên tai tôi chính là giọng nói không thể lẫn vào đâu được của cô ấy.
-

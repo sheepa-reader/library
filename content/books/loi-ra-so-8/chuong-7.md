@@ -1,6 +1,7 @@
 # Chương 5: Tội
 
-“Mẹ ơi?”Cậu bé lẩm bẩm bên cạnh tôi.
+“Mẹ ơi?” 
+Cậu bé lẩm bẩm bên cạnh tôi.
 
 “Mẹ… con xin lỗi.”
 
@@ -86,7 +87,7 @@ Cậu bé lặng lẽ ngồi bên cạnh tôi, tựa lưng vào tường rồi c
 
 “Em bị… lạc mất mẹ à?”
 
-Cậu bé không đáp, chỉ đưa tay quệt lên mũi. Vệt máu khô vẫn còn đọng lại dưới nhân trung. Tôi dùng tay áo lau đi cho thằng bé, và rồi cậu thì thì thầm với giọng nhỏ đến mức suýt chút nữa bị tiếng gió nuốt chửng.
+Cậu bé không đáp, chỉ đưa tay quệt lên mũi. Vệt máu khô vẫn còn đọng lại dưới nhân trung. Tôi dùng tay áo lau đi cho thằng bé, và rồi cậu thì thầm với giọng nhỏ đến mức suýt chút nữa bị tiếng gió nuốt chửng.
 
 “Cố ý…”
 
@@ -138,7 +139,7 @@ Tôi nhìn cậu bé đang cúi đầu lặng im bên cạnh. Ngày trước, ch
 
 Một hành lang ngầm trắng toát hun hút trải dài trước mắt, trên trần nhà tấm biển 【← Lối Ra 8】 phát sáng sắc vàng lạnh lẽo.
 
-“Nha khoa… Escher… Thư ký tư pháp… Thẩm mỹ viện… Việc làm thu nhập cao… Phép tắc tàu điện ngầm…”
+“Nha khoa… Escher… Văn phòng tư pháp… Thẩm mỹ viện… Việc làm thu nhập cao… Phép lịch sự trên tàu điện ngầm…”
 
 Vừa lẩm bẩm rà soát từng tấm áp phích bên tường trái, tôi vừa liếc mắt sang người đàn ông đang lướt qua bên cạnh, tập trung quan sát xem có chi tiết dị thường nào không.
 
@@ -156,7 +157,7 @@ Cậu bé đáng lẽ vẫn sóng đôi bên tôi vừa mới đây thôi, giờ
 
 Cuống quýt rẽ qua góc ngoặt để tìm kiếm.
 
-Hành lang phía sau khúc cua cũng vắng ngắt, chỉ có những chiếc tủ khóa sắt đứng sừng sững thành hàng. Chạy trước rồi sao? Tôi thở dài thốt lên, rõ ràng chưa kịp kiểm tra xong sự dị thường mà… Đúng lúc ấy, tấm rèm buồng chụp ảnh bỗng khẽ lay động. Nín thở bước lại gần, tôi dồn lực giật phắt tấm rèm.
+Hành lang phía sau khúc cua cũng vắng ngắt, chỉ có những chiếc tủ gửi đồ đứng sừng sững thành hàng. Chạy trước rồi sao? Tôi thở dài thốt lên, rõ ràng chưa kịp kiểm tra xong sự dị thường mà… Đúng lúc ấy, tấm rèm buồng chụp ảnh bỗng khẽ lay động. Nín thở bước lại gần, tôi dồn lực giật phắt tấm rèm.
 
 “Trốn tìm!”
 
@@ -168,7 +169,7 @@ Trút một hơi thở dài nhẹ nhõm, tôi bật cười mỉm. Xem ra nhóc 
 
 Đúng lúc ấy, một tiếng thở khò khè kèm theo trận ho hen suyễn nặng nhọc bỗng rít lên ngay sát sườn. Giật mình ngoảnh về phía phát ra âm thanh, tôi kinh ngạc nhận ra đống chăn cũ đè lên nhau giữa khoảng trống tủ gửi đồ và buồng chụp ảnh đang phồng lên hình dáng một con người.
 
-Rón rén tiến lại gần đống chăn khô rát, tôi thấy khối vải run lên bần bật rồi ho sặc sụa. Tiếng thở rít nghẽn đờm vang lên rõ mùng mọt. Như bị lây nhiễm, lồng ngực tôi cũng thắt lại, những cơn ho khan dồn dập trào lên cổ họng hai, ba tiếng. Đáp lại tiếng ho của tôi, từ trong đống chăn bùng lên cơn ho dữ dội đến xé phổi.
+Rón rén tiến lại gần đống chăn khô rát, tôi thấy khối vải run lên bần bật rồi ho sặc sụa. Tiếng thở rít nghẽn đờm vang lên rõ mồn một. Như bị lây nhiễm, lồng ngực tôi cũng thắt lại, những cơn ho khan dồn dập trào lên cổ họng hai, ba tiếng. Đáp lại tiếng ho của tôi, từ trong đống chăn bùng lên cơn ho dữ dội đến xé phổi.
 
 “Ông… không sao chứ?”
 
@@ -212,11 +213,11 @@ Giọng tôi khàn đi vì ho rát.
 
 “…Mày thừa biết.”
 
-Bàn tay gầy giuộc khô đét của lão vươn ra, chộp chặt lấy chiếc cốc giấy của thương hiệu cà phê chuỗi.
+Bàn tay gầy guộc khô đét của lão vươn ra, chộp chặt lấy chiếc cốc giấy của thương hiệu cà phê chuỗi.
 
 “Đây chính là… tội lỗi của mày…”
 
-Tôi nín thở rụt rè nhìn vào bên trong chiếc cốc giấy. Dưới đáy cốc, một thứ gì đó đỏ rực đang cựa quậy ngoằn ngoèo. Tiếng khóc e ẻ của trẻ sơ sinh thoắt ẩn thoắt hiện vọng ra từ lòng cốc. Lão già đột ngột giật mạnh tay tôi, ghé sát chiếc cốc giấy vào trước mắt tôi. Bên trong đó là những ngón tay, móng tay bé xíu đẫm máu cùng vài lọn tóc tơ, đang xoay tròn chầm chậm như nước trong lồng giặt. Nhìn những mảnh vỡ vụn tựa như hài nhi bị xé nhỏ ấy, máu trong người tôi dường như rút sạch.
+Tôi nín thở rụt rè nhìn vào bên trong chiếc cốc giấy. Dưới đáy cốc, một thứ gì đó đỏ rực đang cựa quậy ngoằn ngoèo. Tiếng khóc oe oe của trẻ sơ sinh thoắt ẩn thoắt hiện vọng ra từ lòng cốc. Lão già đột ngột giật mạnh tay tôi, ghé sát chiếc cốc giấy vào trước mắt tôi. Bên trong đó là những ngón tay, móng tay bé xíu đẫm máu cùng vài lọn tóc tơ, đang xoay tròn chầm chậm như nước trong lồng giặt. Nhìn những mảnh vỡ vụn tựa như hài nhi bị xé nhỏ ấy, máu trong người tôi dường như rút sạch.
 
 “Dị thường… chính là tội ác mà cái hành lang này đang bắt mày phải chứng kiến.”
 
@@ -286,7 +287,7 @@ Cứ đà đó, tôi rẽ ngoắt qua khúc cua và bước ra con đường h�
 
 Tôi vừa lẩm bẩm vừa chỉ vào tấm biển sáng vàng, cậu bé liền đáp lại bằng một tiếng Được. Lần đầu tiên, nhóc ấy cùng tôi đi tìm sự dị thường. Nụ cười bất giác nở trên môi, tôi cùng cậu bé chỉ tay về phía những tấm áp phích.
 
-“Nha khoa… Escher… Thư ký tư pháp…”
+“Nha khoa… Escher… Văn phòng tư pháp…”
 
 “Được.”
 
@@ -298,11 +299,11 @@ Cậu bé phụ họa rồi chỉ tay về phía người đàn ông đang đi t
 
 Đến lượt tôi đáp lời.
 
-“Thẩm mỹ viện… Việc làm thu nhập cao… Phép tắc tàu điện ngầm…”
+“Thẩm mỹ viện… Việc làm thu nhập cao… Phép lịch sự trên tàu điện ngầm…”
 
 Vừa cất tiếng đồng thanh bước đi, bất chợt từ phía sau vang lên tiếng cọt kẹt.
 
-Quay đầu lại, cánh cửa mang bảng 【Dành Riêng Cho Nhân Viên】 đang từ từ hé mở. Sau những âm thanh khô khốc, cánh cửa mở ra đến nửa chừng thì đột ngột dừng lại. Cánh cửa vừa nãy dẫu có đẩy hay kéo thế nào cũng không suy suyển, cớ sao lúc này lại tự động mở ra? Liệu đây lại là một sự dị thường, hay bên trong thực sự có nhân viên? Tiến lại gần cánh cửa mở không một tiếng động, tôi dồn lực đẩy mạnh nắm đấm cửa.
+Quay đầu lại, cánh cửa mang bảng 【Dành Riêng Cho Nhân Viên】 đang từ từ hé mở. Sau những âm thanh khô khốc, cánh cửa mở ra đến nửa chừng thì đột ngột dừng lại. Cánh cửa vừa nãy dẫu có đẩy hay kéo thế nào cũng không suy suyển, cớ sao lúc này lại tự động mở ra? Liệu đây lại là một sự dị thường, hay bên trong thực sự có nhân viên? Tiến lại gần cánh cửa mở không một tiếng động, tôi dồn lực đẩy mạnh tay nắm cửa.
 
 Bên trong tối đen như mực.
 
@@ -312,15 +313,15 @@ Bên trong tối đen như mực.
 
 “Tàu điện ngầm?”
 
-Khi tôi căng mắt nhìn, tôi thấytôiđang ở bên trong toa tàu.
+Khi tôi căng mắt nhìn, tôi thấy *tôi* đang ở bên trong toa tàu.
 
-Tôitrên tàu điện đang đeo tai nghe, tay cầm điện thoại thẫn thờ nhìn ra ngoài cửa sổ. Bỗng nhiên, tiếng trẻ con khóc vang lên từ trong khoang tàu. Tiếng khóc lanh lảnh vọng vào màn đêm như đang van xin cứu giúp.Tôiđang cắm cúi xem điện thoại liền tháo tai nghe ra, nhìn về phía phát ra tiếng khóc. Khoảnh khắc ấy, tiếng một người đàn ông gầm lên quát tháo đứa trẻ vang lên: Ồn ào quá đấy, câm miệng đi! Tiếng quát tháo khiến đứa bé càng thêm hoảng sợ gào khóc.
+*Tôi* trên tàu điện đang đeo tai nghe, tay cầm điện thoại thẫn thờ nhìn ra ngoài cửa sổ. Bỗng nhiên, tiếng trẻ con khóc vang lên từ trong khoang tàu. Tiếng khóc lanh lảnh vọng vào màn đêm như đang van xin cứu giúp. *Tôi* đang cắm cúi xem điện thoại liền tháo tai nghe ra, nhìn về phía phát ra tiếng khóc. Khoảnh khắc ấy, tiếng một người đàn ông gầm lên quát tháo đứa trẻ vang lên: Ồn ào quá đấy, câm miệng đi! Tiếng quát tháo khiến đứa bé càng thêm hoảng sợ gào khóc.
 
-Tôitrên tàu điện nhìn đứa bé khóc lóc một lúc rồi như muốn bít tai lại, thản nhiên đeo tai nghe lên lần nữa. Ngay lập tức, mọi âm thanh đều biến mất. Cả tiếng tàu chạy, tiếng đứa trẻ khóc, lẫn tiếng người đàn ông gầm thét. Giống như ngoài vũ trụ xa xôi, mọi thứ chìm vào màn đêm tĩnh lặng tuyệt đối.
+*Tôi* trên tàu điện nhìn đứa bé khóc lóc một lúc rồi như muốn bít tai lại, thản nhiên đeo tai nghe lên lần nữa. Ngay lập tức, mọi âm thanh đều biến mất. Cả tiếng tàu chạy, tiếng đứa trẻ khóc, lẫn tiếng người đàn ông gầm thét. Giống như ngoài vũ trụ xa xôi, mọi thứ chìm vào màn đêm tĩnh lặng tuyệt đối.
 
 Đó chính là hình ảnh của tôi ngày trước, không lẫn đi đâu được.
 
-Tôivới đôi tai đeo tai nghe đang hướng đôi mắt nhìn ra ngoài cửa sổ từ trong toa tàu. Phía trước là màn đêm tăm tối. Trong thế giới hoàn toàn tĩnh lặng ấy, tôi đối diện với chínhtôicủa quá khứ. Thứ hiện lên trong ánh mắt ấy chính là một tâm hồn trống rỗng, tội lỗi, kẻ đã sống qua những vòng lặp ngày qua ngày vô định và luôn ngoảnh mặt làm ngơ trước những điều bất như ý.
+*Tôi* với đôi tai đeo tai nghe đang hướng đôi mắt nhìn ra ngoài cửa sổ từ trong toa tàu. Phía trước là màn đêm tăm tối. Trong thế giới hoàn toàn tĩnh lặng ấy, tôi đối diện với chính *tôi* của quá khứ. Thứ hiện lên trong ánh mắt ấy chính là một tâm hồn trống rỗng, tội lỗi, kẻ đã sống qua những vòng lặp ngày qua ngày vô định và luôn ngoảnh mặt làm ngơ trước những điều bất như ý.
 
 “Từ trước đến nay mình vẫn luôn làm ngơ…”
 
@@ -328,7 +329,7 @@ Tôi lẩm bẩm với giọng run rẩy, cậu bé lo lắng nhìn sang.
 
 “Chắc là… người ta đang bắt mình phải nhìn lại chuyện đó ở đây đấy.”
 
-Tôi khép cánh cửa đang kêu có cót két lại rồi quay lưng bước đi, quay lại con đường cũ và rẽ qua khúc cua.
+Tôi khép cánh cửa đang kêu cót két lại rồi quay lưng bước đi, quay lại con đường cũ và rẽ qua khúc cua.
 
 “Nếu… chúng ta ra được khỏi đây, em sẽ làm gì?”
 
@@ -425,4 +426,3 @@ Tôi xoay gót quay đầu, lao thẳng về phía cậu bé.
 Hít một hơi thật sâu, tôi vươn tay về phía cậu bé. Khoảnh khắc ấy, cả người tôi bị ngọn sóng thần nuốt chửng. Dòng nước đục ngầu ồ ạt tràn vào phổi khiến tôi không tài nào thở nổi. Áp lực nước bịt kín tai, mang theo âm thanh va đập đinh tai nhức óc của gạch đá đổ nát. Bị cuốn vào dòng xoáy cuồng loạn, toàn bộ tàn tích sinh hoạt của đời sống con người từ quần áo, đồ đạc, sách vở, nhạc cụ, thiết bị điện tử cho tới bát đĩa… cứ thế bị cuốn trôi. Bị đè bẹp bởi thứ bạo lực quá đỗi kinh hoàng ấy, tôi chẳng thể làm gì khác ngoài việc phó mặc cơ thể. Buông xuôi tất cả, dần dần tôi bắt đầu cảm nhận được cả sự dễ chịu. Tấm biển 【← Lối Ra 8】 phát ra ánh sáng màu vàng ở phía cuối tầm nhìn đang từ từ xoay tròn rồi xa dần, xa dần.
 
 Liệu cậu bé có bình an vô sự không? Giữa ý thức đang dần lu mờ, tôi cầu nguyện cho sự an toàn của nhóc. Xin hãy bình an, xin hãy sống sót. Xuyên qua màn đêm tăm tối đang bao trùm lấy tầm nhìn, một tia sáng vàng rực rỡ bỗng rọi chiếu xuống.
-
