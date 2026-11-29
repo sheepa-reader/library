@@ -42,7 +42,7 @@
 
 <p class="p">Anh nhìn tôi như thể khuôn mặt tôi đang bị nhòe đi. Bên ngoài, gió rít qua những tán cây: “Nhiều người sẽ coi đó là một gánh nặng khi kết hôn với một người mắc căn bệnh như em.”</p>
 
-<p class="p">Cảm giác tê dại lan khắp cơ thể khi tôi hoảng hốt tìm kiếm câu trả lời. Lẽ ra tôi phải biết trước đây là cách anh phản ứng. Và dẫu những lời này tàn nhẫn đến đâu, tôi cũng thừa biết chúng là sự thật. Nhiều người <i>sẽ</i> coi việc kết hôn với một người mắc căn bệnh của tôi là một gánh nặng. <i>Chính tôi</i> cũng sẽ thấy việc kết hôn với một người mắc căn bệnh của tôi là một gánh nặng. Đâu phải tôi thích thú gì việc phải tuân thủ một lịch trình cứng nhắc. Đâu phải tôi vui sướng gì khi phải chơi trò chơi khăm y khoa với các triệu chứng của mình mỗi khi hoàn cảnh thay đổi.</p>
+<p class="p">Cảm giác tê dại lan khắp cơ thể khi tôi hoảng hốt tìm kiếm câu trả lời. Lẽ ra tôi phải biết trước đây là cách anh phản ứng. Và dẫu những lời này tàn nhẫn đến đâu, tôi cũng thừa biết chúng là sự thật. Nhiều người <i>sẽ</i> coi việc kết hôn với một người mắc căn bệnh của tôi là một gánh nặng. <i>Chính tôi</i> cũng sẽ thấy việc kết hôn với một người mắc căn bệnh của tôi là một gánh nặng. Đâu phải tôi thích thú gì việc phải tuân thủ một lịch trình cứng nhắc. Đâu phải tôi vui sướng gì khi phải chơi trò đập chuột y khoa với các triệu chứng của mình mỗi khi hoàn cảnh thay đổi.</p>
 
 <p class="p">“Anh không nghĩ thế.” Anh véo mũi tôi. “Nhưng nếu em cần không gian riêng, em cứ việc có nó.”</p>
 
@@ -140,7 +140,7 @@
 
 <p class="p">Tôi đau lòng khi phải nói rằng vẫn còn những cảnh tượng khác giống như thế này. Những cuộc cãi vã khác. Những chiếc áo nỉ khác vào những ngày trời nóng. “Em thật may mắn vì anh rất kiên nhẫn với em đấy,” Xander thường nói thế.</p>
 
-<p class="p">Mỗi lần, tôi tự hứa với lòng mình rằng tôi sẽ kể cho Benny nghe chuyện gì đang xảy ra, và mỗi lần, tôi lại tìm được một lý do để không làm thế. Cậu ấy và Luna vẫn đang cố gắng hàn gắn cuộc hôn nhân của chính họ. Tôi không muốn gánh thêm một đống rắc rối nữa lên vai cậu ấy. Hơn nữa, việc nói cho Benny biết sẽ chỉ đẩy tôi vào thế tiến thoái lưỡng nan, và rốt cuộc thì tôi đang nắm trong tay những con bài gì cơ chứ? Xander gắn kết chặt chẽ không thể tách rời với mọi khía cạnh của podcast <i>Câu Chuyện Này Có Thể Cứu Mạng Bạn</i>, với mọi khía cạnh trong sự tồn tại của tôi. Mọi chuyện thật là. Mệt mỏi. Rắc rối.</p>
+<p class="p">Mỗi lần, tôi tự hứa với lòng mình rằng tôi sẽ kể cho Benny nghe chuyện gì đang xảy ra, và mỗi lần, tôi lại tìm được một lý do để không làm thế. Cậu ấy và Luna vẫn đang cố gắng hàn gắn cuộc hôn nhân của chính họ. Tôi không muốn gánh thêm một đống rắc rối nữa lên vai cậu ấy. Hơn nữa, việc nói cho Benny biết sẽ chỉ đẩy tôi vào thế tiến thoái lưỡng nan, và rốt cuộc thì tôi đang nắm trong tay những con bài gì cơ chứ? Xander gắn kết chặt chẽ không thể tách rời với mọi khía cạnh của podcast, với mọi khía cạnh trong sự tồn tại của tôi. Mọi chuyện thật là. Mệt mỏi. Rắc rối.</p>
 
 <p class="p">Giống như một ngôi sao sắp chết, tôi bắt đầu sụp đổ vào bên trong chính mình. Và như mọi khi, Xander đã chăm sóc tôi: cho tôi ăn, mang thuốc đến cho tôi, hộ tống tôi đến các cuộc hẹn khám bệnh. Để làm dịu lòng anh ấy, để cảm ơn sự giúp đỡ của anh ấy, tôi đã ngậm miệng lại.</p>
 

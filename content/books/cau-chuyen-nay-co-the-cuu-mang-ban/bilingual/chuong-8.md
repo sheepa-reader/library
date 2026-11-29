@@ -175,6 +175,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">A rush of cold hard reality washes over me. “Socials?”</p>
+<p class="para-vi-sub">“Đăng lên rồi,” Mallory nói, bước vào phòng khách cùng tôi. “Em cũng cập nhật cả trang web nữa.”</p>
 <p class="para-vi-sub">Một luồng thực tế lạnh lẽo ập đến trong tôi: “Thế còn mạng xã hội thì sao?”</p>
 
 <p class="para-en">She nods.</p>

@@ -91,6 +91,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“Benny tells me you own a fifties-themed cupcakery?” my sister asks. Kindly using small talk to distract us from our grisly task. “What inspired that idea?”</p>
+<p class="para-vi-sub">Đưa tay che nắng, mười người chúng tôi đứng thành vòng tròn trang nghiêm tự giới thiệu bản thân. Tôi lập tức quên sạch tên mọi người và thấy biết ơn khi Mallory đứng ra dẫn đầu, đưa cả nhóm rời khỏi bãi đậu xe. Các nhóm khác tách ra đi theo những hướng khác nhau, còn tôi tụt lại cuối hàng cùng Quinn và Sarah, hai người chưa từng gặp nhau trước hôm nay và đang nhanh chóng làm quen.</p>
 <p class="para-vi-sub">“Benny nói với chị là em sở hữu một tiệm bánh ngọt mang phong cách thập niên năm mươi phải không?” Em gái tôi hỏi, tôi thầm nghĩ con bé đang dùng những câu chuyện xã giao để đánh lạc hướng chúng tôi khỏi nhiệm vụ rùng rợn này. “Điều gì đã truyền cảm hứng cho ý tưởng đó vậy?”</p>
 
 <p class="para-en">“Cupcakes are happiness in a wrapper, for one. And I was already rocking the rockabilly, so…” Quinn makes an up and down gesture at herself—the lipstick, the headscarf, the bright red pedal pushers. Like me, she didn’t cover her ankles, and I imagine she’ll regret the saddle shoes in a matter of minutes. “Figured why not lean into it from the safety of the twenty-first century. Best of both worlds. I get to enjoy the fashion, and Mallory and I don’t have to pretend we’re two old maids sharing a house for financial reasons.”</p>
@@ -193,7 +194,7 @@
 <p class="para-vi-sub">“Chị biết mình nói gì chứ. Điều đó không có nghĩa là hắn bớt khốn nạn đi đâu.” Chị ấy hạ thấp giọng khi nhóm người đi chậm lại và dừng chân ở khúc cua tiếp theo trên đường. “Chị biết hai đứa cũng nghĩ vậy mà.”</p>
 
 <p class="para-en">Sickness swirls through my gut. I’d been genuinely, desperately hoping Sarah and I were wrong, but to hear this now, from Xander’s sister-in-law, while he’s actively missing?</p>
-<p class="para-vi-sub">Cảm giác buồn nôn cuộn trào trong lồng ngực tôi. Tôi đã thực sự, tha thiết hy vọng rằng tôi và Sarah đã sai, nhưng được nghe điều này ngay lúc này, từ chính người em dâu của Xander, trong khi hắn ta đang biến mất một cách bất thường?</p>
+<p class="para-vi-sub">Cảm giác buồn nôn cuộn trào trong bụng tôi. Tôi đã thực sự, tha thiết hy vọng rằng tôi và Sarah đã sai, nhưng được nghe điều này ngay lúc này, từ chính người em dâu của Xander, trong khi hắn ta đang biến mất một cách bất thường?</p>
 
 <p class="para-en">“What were you and Mallory fighting about last night?” I don’t see the point in tiptoeing anymore. “Was it about Xander? About the divorce? Do you know what he was doing to Joy?”</p>
 <p class="para-vi-sub">“Tối qua chị và Mallory cãi nhau chuyện gì vậy?” Tôi chẳng thấy còn lý do gì để phải vòng vo tam quốc nữa. “Có phải vì Xander không? Về chuyện ly hôn á? Chị có biết hắn đã làm gì Joy không?”</p>
@@ -262,7 +263,7 @@
 <p class="para-vi-sub">Mallory hét lên gọi tôi: “Anh có xuống không đấy?”</p>
 
 <p class="para-en">Attic, dismemberments, appliances. Floaters pass before my eyes. I look up and my vision narrows on the human chain lumbering down the hill. “Oh my god.”</p>
-<p class="para-vi-sub"><i>Gác mái, những vụ phanh thây, các thiết bị gia dụng.</i> Những mảnh ký ức trôi bồng bềnh trước mắt tôi. Tôi ngẩng đầu lên và tầm nhìn thu hẹp lại vào chuỗi người đang nặng nề lê bước xuống đồi: “Ôi chúa ơi.”</p>
+<p class="para-vi-sub"><i>Gác mái, những vụ phanh thây, các thiết bị gia dụng.</i> Những đốm mờ trôi bồng bềnh trước mắt tôi. Tôi ngẩng đầu lên và tầm nhìn thu hẹp lại vào chuỗi người đang nặng nề lê bước xuống đồi: “Ôi chúa ơi.”</p>
 
 <p class="para-en">“What?”</p>
 <p class="para-vi-sub">“Sao thế anh?”</p>

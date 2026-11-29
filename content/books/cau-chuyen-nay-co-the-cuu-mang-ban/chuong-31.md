@@ -8,13 +8,19 @@
 
 <p class="p">Ở trong căn phòng này, tôi đã mất hết khái niệm về thời gian.</p>
 
+<p class="p">Tôi tỉnh dậy với vị đắng ngắt trong miệng. Cơ thể tôi nặng trĩu khi lăn người trở lại. Nếu không biết rõ hơn, có lẽ tôi đã tin mình nặng tới năm trăm pound. Tôi hé con mắt lành ra một khe nhỏ và cơn đau đầu lại bùng lên dữ dội. Tôi đành nhắm mắt lại.</p>
+
 <hr class="scene-break"/>
+
+<p class="p">Trời đã tối mịt và các cơ bắp của tôi biểu tình dữ dội khi tôi loạng choạng bước tới. Một, hai, ba, bốn. Năm bước. Tôi lắng tai nghe xem có tiếng người nói, có tiếng bước chân rón rén nào không. Không nghe thấy gì, tôi mở cửa và nhấc khay đồ ăn vào.</p>
 
 <p class="p">Một chai nước. Một chiếc bánh muffin bọc trong lớp vỏ nhựa. Một quả chuối.</p>
 
 <p class="p">Tôi đặt đồ ăn lên tủ đầu giường rồi quay lại giường nằm.</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Tôi bật dậy nhanh đến mức tầm nhìn quay cuồng. Nheo mắt lại, tôi tập trung vào chiếc bánh muffin còn nguyên vẹn. “Hương việt quất tự nhiên” phủ lớp bóng giả tạo bên trong lớp vỏ bọc nhựa. Tôi với tay chạm vào nó, lớp vỏ sột soạt dưới đầu ngón tay. Tôi nhìn hai bàn tay mình như thể chúng tách rời khỏi cơ thể, run rẩy vì phải gắng sức xé một lớp vỏ bọc đơn giản.</p>
 
 <p class="p">Mùi ngọt lịm của bánh nướng xộc vào mũi ngay khi chiếc bánh muffin được giải thoát, và đôi mắt sưng húp của tôi rớm lệ. Kiệt sức, tôi ngả người xuống gối, nhưng tôi không thể ngủ được.</p>
 

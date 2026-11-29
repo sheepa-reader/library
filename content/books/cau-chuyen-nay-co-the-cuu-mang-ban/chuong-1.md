@@ -14,7 +14,7 @@
 
 <p class="p">“Ngoài chuyện chúng là động vật có vú khổng lồ ra ấy hả?” Tôi nhìn sang cô em dâu ở đầu bàn bên kia để tìm gợi ý, nhưng Mallory chỉ chăm chú vào bàn trộn âm; cô gạt cần điều khiển âm lượng, vặn một nút chỉnh, rồi túm mái tóc vàng buộc thành kiểu đuôi ngựa thấp. Hướng về phía micro, tôi đáp: “Biết ít đến mức đáng xấu hổ.”</p>
 
-<p class="p">“Tốt rồi.” Benny ngả người ra sau ghế, hai tay đan lại trước ngực áo phông đen từ đợt sản xuất hàng lưu niệm đầu tiên của chúng tôi. Dòng khẩu hiệu của chương trình in bằng chữ hoa màu trắng phía trước: <small>CÂU CHUYỆN NÀY CÓ THỂ CỨU MẠNG BẠN.</small> “Giả sử cậu đang chèo thuyền kayak dọc bờ biển Thái Bình Dương. Đó là một ngày mùa thu ấm áp. Trời không một gợn mây. Mặt nước lấp lánh. Mồ hôi bắt đầu túa ra. Cuộc sống thật dễ chịu. Thế rồi bất thình lình, một đàn cá mòi lao thẳng vào mạn thuyền của cậu.”</p>
+<p class="p">“Tốt rồi.” Benny ngả người ra sau ghế, hai tay đan lại trước ngực áo phông đen từ đợt sản xuất hàng lưu niệm đầu tiên của chúng tôi. Dòng khẩu hiệu của chương trình in bằng chữ hoa màu trắng phía trước: <small>NHỮNG GÌ KHÔNG GIẾT ĐƯỢC BẠN SẼ KHIẾN BẠN… TRỞ THÀNH NGƯỜI SỐNG SÓT.</small> “Giả sử cậu đang chèo thuyền kayak dọc bờ biển Thái Bình Dương. Đó là một ngày mùa thu ấm áp. Trời không một gợn mây. Mặt nước lấp lánh. Mồ hôi bắt đầu túa ra. Cuộc sống thật dễ chịu. Thế rồi bất thình lình, một đàn cá mòi lao thẳng vào mạn thuyền của cậu.”</p>
 
 <p class="p">“Ngon đấy. Cậu ăn cá mòi chiên bao giờ chưa? Mẹ tớ ngày xưa hay làm món đó ăn với bánh mì nướng và sốt nụ bạch hoa mùi tây…”</p>
 
@@ -36,7 +36,7 @@
 
 <p class="p">Cậu ấy khịt mũi: “Cậu chỉ có một mình thôi.”</p>
 
-<p class="p">Tôi nhăn mặt, nhắc rằng nếu không có cậu ấy giúp, tôi sẽ bị chìm xuống đáy biển cùng bầy cá.</p>
+<p class="p">Tôi làm mặt cún con nài nỉ, nhắc rằng nếu không có cậu ấy giúp, tôi sẽ vừa theo nghĩa bóng lẫn nghĩa đen mà chìm xuống đáy biển cùng bầy cá.</p>
 
 <p class="p">Cậu ấy vẫn trơ ra: “Thế thì cậu phải nghĩ nhanh lên.”</p>
 
@@ -52,9 +52,9 @@
 
 <p class="p">“Chắc chắn không.”</p>
 
-<p class="p">“Được rồi. Thế thì…” Tôi xoa hai tay vào nhau. “Tớ sẽ đâm vào đám hàu bám trong miệng nó cho đến khi nó nhổ tớ ra.”</p>
+<p class="p">“Được rồi. Thế thì…” Tôi xoa hai tay vào nhau. “Tớ sẽ đu lên lưỡi gà của nó rồi đâm vào đám hàu bám trong miệng nó cho đến khi nó nhổ tớ ra.”</p>
 
-<p class="p">Benny lắc đầu ngay khi tôi vừa dứt câu: “Câu đó có quá nhiều điểm vô lý. Cậu lấy cái gì để đâm? Đừng bảo là…”</p>
+<p class="p">Benny lắc đầu ngay khi nghe đến chữ <i>lưỡi gà</i>: “Câu đó có quá nhiều điểm vô lý. Cậu lấy cái gì để đâm? Đừng bảo là…”</p>
 
 <p class="p">“Kiếm của tớ chứ gì nữa.”</p>
 
@@ -150,6 +150,6 @@
 
 <p class="p">Benny nhún vai: “Sao cũng được.”</p>
 
-<p class="p">Chúng tôi hẹn lại giờ. Nhân lúc Mallory không nhìn, tôi nhét mẩu giấy vào túi quần của Benny rồi đưa ngón tay lên miệng: <i>Suỵt.</i> Cậu ấy cười nhếch mép khi tôi giục cậu ấy đi nhanh. Mallory đi theo sau, và qua trần nhà, tôi nghe tiếng Benny gọi con chó của mình, cùng tiếng móng chân nó chạy lách cách trên sàn. Khi tầng trên yên ắng trở lại, tôi đi vào phòng ngủ.</p>
+<p class="p">Chúng tôi hẹn lại giờ. Nhân lúc Mallory không nhìn, tôi nhét mẩu giấy vào túi quần của Benny rồi đưa ngón tay lên miệng: <i>Suỵt.</i> Cậu ấy cười ngượng nghịu khi tôi giục cậu ấy đi nhanh. Mallory đi theo sau, và qua trần nhà, tôi nghe tiếng Benny gọi con chó của mình, cùng tiếng móng chân nó chạy lách cách trên sàn. Khi tầng trên yên ắng trở lại, tôi đi vào phòng ngủ.</p>
 
 <p class="p">Cơn buồn ngủ sẽ kéo đến nhanh thôi. Tôi đặt báo thức rồi lên giường, hình dung cảnh Benny mở mẩu giấy ra xem lời nhắn của tôi. Cậu ấy nhầm khi bảo không có gì phải lo. Có rất nhiều thứ đáng sợ. Tôi ôm lấy chiếc gối, nghe tiếng gió rít bên ngoài và chờ đợi cơn bão thực sự.</p>

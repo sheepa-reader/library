@@ -22,6 +22,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Cô ấy, đúng như lời bác sĩ nói, vô cùng mong manh. Cô ấy sụt cân trông thấy, và bất chấp đủ loại thuốc giảm đau đang được truyền qua đường tĩnh mạch, cô ấy vẫn đang chịu đựng rất nhiều đau đớn. Cô ấy không nhắc gì đến chuyện mang thai, và tôi cũng vậy. Chúng tôi cũng chẳng đề cập đến Xander. Tôi không thể đoán nổi cô ấy biết những gì, và vào khoảnh khắc này điều đó chẳng quan trọng nữa. Tôi nắm tay cô ấy, nói rằng tôi đã nhớ cô ấy biết bao, và chúng tôi né tránh những chuyện gai góc như thể cô ấy vừa mới từ chiến trường trở về.</p>
+
 <p class="p">“Tớ xin lỗi vì đã không tìm thấy cậu sớm hơn,” cuối cùng tôi cũng lên tiếng.</p>
 
 <p class="p">Cô ấy nheo mắt lại; ngay cả khi không thể mỉm cười, nụ cười của Joy vẫn chạm đến đôi mắt: “Tớ đã mặc bộ đồ Wenda của mình.”</p>
@@ -29,6 +31,8 @@
 <p class="p">Tôi quặn thắt với tất cả những điều mình muốn nói, nhưng bây giờ chưa phải lúc. Thay vào đó, tôi hôn lên trán cô ấy và bảo cô ấy nghỉ ngơi.</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Một tiếng sau, bà Keller tìm thấy tôi ngoài khoảng sân bệnh viện. Sarah ngồi thẳng lưng lên khi nữ thanh tra tiến về phía chiếc bàn bê tông nơi nãy giờ chúng tôi ngồi nghỉ dưới bóng râm, chờ Joy tỉnh lại lần nữa.</p>
 
 <p class="p">“Tôi không nói chuyện mà không có luật sư của mình,” tôi nói khi bà ta bước đến trong tầm nghe rõ. Tôi thấy chẳng có lý do gì để tự nguyện khai ra bất kỳ chi tiết nào về cách thức, lý do, địa điểm, ai hay cái gì liên quan đến việc tìm ra Joy, không phải sau những gì người phụ nữ này đã bắt tôi phải chịu đựng.</p>
 
@@ -76,7 +80,7 @@
 
 <p class="p">“Nhưng…” Tôi từ chối chấp nhận điều đó. “Vậy Quinn đang nói về cái gì chứ?”</p>
 
-<p class="p">Keller không hiểu ý, thế là Sarah nhanh chóng thuật lại cuộc trò chuyện của chúng tôi với Quinn ở tiệm bánh: <i>Mấy chuyện tào lao với Ted và Emil</i>. “Bọn em cứ tưởng ý cô ấy là…” Con bé nắm lấy tay tôi. “Những căn bệnh liên quan đến hội chứng ngủ rũ đó lên tin tức vào lúc nào?”</p>
+<p class="p">Keller không hiểu ý, thế là Sarah nhanh chóng thuật lại cuộc trò chuyện của chúng tôi với Quinn ở tiệm bánh: <i>Mấy chuyện tào lao với Ted và Emil</i>. “Bọn em cứ tưởng ý cô ấy là…” Con bé nắm lấy tay tôi. “Những ca ngộ độc Shake Awake đó lên tin tức vào lúc nào?”</p>
 
 <p class="p">Tôi mất một giây để suy nghĩ: “Tháng Tám.”</p>
 

@@ -34,6 +34,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">“Tên kia thì sao rồi?” kỹ thuật viên hỏi trong lúc nhẹ nhàng nắn bàn tay tôi đặt bán phẳng lên bàn chụp X-quang.</p>
+
 <p class="p">Tôi không đáp lời. Cơn đau dữ dội đến mức tôi hầu như chẳng thể thở nổi.</p>
 
 <p class="p">“Giữ nguyên tư thế đó nhé,” anh ta nói rồi đi ra sau bức tường.</p>

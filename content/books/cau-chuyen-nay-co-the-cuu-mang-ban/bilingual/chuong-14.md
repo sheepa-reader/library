@@ -175,6 +175,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">And of course she can’t do that.</p>
+<p class="para-vi-sub">Tôi nằm úp mặt xuống giường suốt một tiếng đồng hồ sau khi Luna rời đi. Lẽ ra tôi nên ngậm cái miệng ngu ngốc của mình lại. Tôi tự nhủ mình không muốn có bí mật nào giữa hai đứa, nhưng điều tôi thực sự muốn là cô ấy nói với tôi rằng tôi chưa làm hỏng mọi thứ. Rằng mọi chuyện rồi sẽ ổn thôi.</p>
 <p class="para-vi-sub">Và tất nhiên là cô ấy không thể làm thế được rồi.</p>
 
 <p class="para-en">I must have drifted off, because the next time I open my eyes, there’s drool on the sheet. The light outside is searingly bright, my hair is damp with sweat, and all I want is to drink a gallon of water and fall back asleep. But the second I check my phone I realize this is not an option. Joy’s disappearance is international news, and messages are flooding in from every source imaginable. Including—my breath catches—a flurry of messages from Joy’s mother.</p>
@@ -283,7 +284,7 @@
 <p class="para-vi-sub">Bây giờ tôi mở máy tính của Joy lên và nhấp vào thư mục mà tôi tìm thấy tối qua: XYZ.</p>
 
 <p class="para-en">I double-check the time stamps. Joy’s texts were sent two minutes after she created the folder. The buzz spreads to my limbs as I open my own computer and do a targeted search. There it is, copied to a TSMSYL cloud folder that only Joy and I share.</p>
-<p class="para-vi-sub">Tôi kiểm tra lại dấu thời gian. Các tin nhắn của Joy được gửi hai phút sau khi cô ấy tạo thư mục đó. Cảm giác tê rần lan khắp chân tay khi tôi mở máy tính của chính mình và thực hiện một tìm kiếm có mục tiêu. Nó đây rồi, được sao chép vào thư mục đám mây của <i>TSMSYL Corp</i> mà chỉ có tôi và Joy dùng chung.</p>
+<p class="para-vi-sub">Tôi kiểm tra lại dấu thời gian. Các tin nhắn của Joy được gửi hai phút sau khi cô ấy tạo thư mục đó. Cảm giác tê rần lan khắp chân tay khi tôi mở máy tính của chính mình và thực hiện một tìm kiếm có mục tiêu. Nó đây rồi, được sao chép vào thư mục đám mây của <i>TSMSYL</i> mà chỉ có tôi và Joy dùng chung.</p>
 
 <p class="para-en">XYZ. A title small and innocuous enough to go unnoticed.</p>
 <p class="para-vi-sub">XYZ. Một tiêu đề đủ nhỏ và vô hại để không bị chú ý.</p>

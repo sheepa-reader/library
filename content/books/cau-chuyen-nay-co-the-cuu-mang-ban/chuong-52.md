@@ -186,6 +186,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Một tiếng sau tôi quay về và thấy Benny đang đứng bên bồn rửa trong bếp với tách cà phê bốc khói nghi ngút, hai chú chó nằm quấn quýt dưới chân cậu ấy.</p>
+
 <p class="p">“Cậu về rồi à.” Cậu ấy mở rộng vòng tay, và tôi rúc vào lòng cậu ấy. Chiếc áo lót trắng của Benny tỏa ra mùi hương ấm áp của khuynh diệp và giấc ngủ, mùi hương rất riêng của cậu ấy, và tôi vùi mũi vào ngực cậu ấy.</p>
 
 <p class="p">“Tớ về rồi.”</p>
@@ -244,7 +246,7 @@
 
 <p class="p">“Tớ sẽ chèo cùng cậu, nhưng cậu phải hứa là ngừng hy sinh tớ cho thú hoang đấy nhé.”</p>
 
-<p class="p">“Được thôi, trừ khi cậu đồng ý để tớ có…” Tôi nghiêng đầu nhìn thẳng vào mắt cậu ấy.</p>
+<p class="p">“Được thôi. Nhưng chỉ khi cậu đồng ý để tớ có…” Tôi nghiêng đầu nhìn thẳng vào mắt cậu ấy.</p>
 
 <p class="p">Cậu ấy chờ đợi điều đó: “Cậu định bắt tớ phải nói ra câu đó bằng được đúng không?”</p>
 

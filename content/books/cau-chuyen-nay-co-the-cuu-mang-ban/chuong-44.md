@@ -56,6 +56,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Mallory nhấc máy ở lần gọi thứ tư của tôi.</p>
+
 <p class="p">“Tôi nghe nói hai mươi tư giờ qua đầy ắp sự kiện đấy.”</p>
 
 <p class="p">Tôi phớt lờ lời châm chọc và đi thẳng vào vấn đề: “Tôi đã tìm thấy camera giám sát rồi.”</p>
@@ -110,7 +112,9 @@
 
 <hr class="scene-break"/>
 
-<p class="p">Luna mở cửa cho chúng tôi vào trước cả khi chúng tôi kịp gõ cửa. Tôi chưa từng bén mảng tới đây kể từ chuyến chở những thùng đồ cuối cùng, và nếu không biết trước thì tôi sẽ tưởng ngôi nhà của cô ấy cũng vừa bị lục soát: quần áo vứt bừa bãi trên chiếc ghế sofa nhung gân màu xanh, những hộp đựng đồ ăn mang đi nằm ngổn ngang trên chiếc bàn cà phê bằng rương chứa đồ, những cuộn len vương vãi trên tấm thảm Maroc chưa hút bụi. Ngay cả Luna, một người vốn luôn chỉn chu, trông cũng tơi tả trong bộ đồ nồng nặc mùi mồ hôi thùng thình và chiếc áo thun ba lỗ màu đen nhàu nhĩ, không mặc áo ngực. Cô ấy khoanh tay trước ngực, trân trân nhìn chúng tôi quan sát bãi chiến trường, như thể đang thách thức chúng tôi thốt lên điều gì đó.</p>
+<p class="p">Sarah khăng khăng đòi cầm lái khi thấy tay thuận của tôi không dùng được, và chúng tôi dẫn theo cả một đoàn paparazzi rời khỏi Mount Washington chạy thẳng tới Hollywood Hills.</p>
+
+<p class="p">Luna mở cửa cho chúng tôi vào trước cả khi chúng tôi kịp gõ cửa. Tôi chưa từng bén mảng tới đây kể từ chuyến chở những thùng đồ cuối cùng, và nếu không biết trước thì tôi sẽ tưởng ngôi nhà của cô ấy cũng vừa bị lục soát: quần áo vứt bừa bãi trên chiếc ghế sofa nhung gân màu xanh, những hộp đựng đồ ăn mang đi nằm ngổn ngang trên chiếc bàn cà phê bằng rương chứa đồ, những cuộn len vương vãi trên tấm thảm Maroc chưa hút bụi. Ngay cả Luna, một người vốn luôn chỉn chu, trông cũng tơi tả trong bộ đồ nỉ thùng thình và chiếc áo thun ba lỗ màu đen nhàu nhĩ, không mặc áo ngực. Cô ấy khoanh tay trước ngực, trân trân nhìn chúng tôi quan sát bãi chiến trường, như thể đang thách thức chúng tôi thốt lên điều gì đó.</p>
 
 <p class="p">“Làm ơn giải quyết cho xong đi,” cô ấy nói.</p>
 

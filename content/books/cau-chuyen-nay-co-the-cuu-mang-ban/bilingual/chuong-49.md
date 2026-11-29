@@ -34,6 +34,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“I’m sorry I didn’t find you sooner,” I say eventually.</p>
+<p class="para-vi-sub">Cô ấy, đúng như lời bác sĩ nói, vô cùng mong manh. Cô ấy sụt cân trông thấy, và bất chấp đủ loại thuốc giảm đau đang được truyền qua đường tĩnh mạch, cô ấy vẫn đang chịu đựng rất nhiều đau đớn. Cô ấy không nhắc gì đến chuyện mang thai, và tôi cũng vậy. Chúng tôi cũng chẳng đề cập đến Xander. Tôi không thể đoán nổi cô ấy biết những gì, và vào khoảnh khắc này điều đó chẳng quan trọng nữa. Tôi nắm tay cô ấy, nói rằng tôi đã nhớ cô ấy biết bao, và chúng tôi né tránh những chuyện gai góc như thể cô ấy vừa mới từ chiến trường trở về.</p>
 <p class="para-vi-sub">“Tớ xin lỗi vì đã không tìm thấy cậu sớm hơn,” cuối cùng tôi cũng lên tiếng.</p>
 
 <p class="para-en">She scrunches her eyes. Even when she can’t smile, Joy’s smile reaches her eyes. “I was wearing my Wenda costume.”</p>
@@ -45,6 +46,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“I’m not talking without my lawyer,” I say when she’s within earshot. I see no reason to volunteer any of the hows or whys or wheres or whos or whats involved with finding Joy. Not after what this woman has put me through.</p>
+<p class="para-vi-sub">Một tiếng sau, bà Keller tìm thấy tôi ngoài khoảng sân bệnh viện. Sarah ngồi thẳng lưng lên khi nữ thanh tra tiến về phía chiếc bàn bê tông nơi nãy giờ chúng tôi ngồi nghỉ dưới bóng râm, chờ Joy tỉnh lại lần nữa.</p>
 <p class="para-vi-sub">“Tôi không nói chuyện mà không có luật sư của mình,” tôi nói khi bà ta bước đến trong tầm nghe rõ. Tôi thấy chẳng có lý do gì để tự nguyện khai ra bất kỳ chi tiết nào về cách thức, lý do, địa điểm, ai hay cái gì liên quan đến việc tìm ra Joy, không phải sau những gì người phụ nữ này đã bắt tôi phải chịu đựng.</p>
 
 <p class="para-en">“I know.” Keller stops just short of the table. “I just wanted to ask how Joy is doing. They said you’ve seen her.”</p>
@@ -114,7 +116,7 @@
 <p class="para-vi-sub">“Nhưng…” Tôi từ chối chấp nhận điều đó. “Vậy Quinn đang nói về cái gì chứ?”</p>
 
 <p class="para-en">Keller doesn’t follow, so Sarah quickly recounts our conversation with Quinn at the bakery. That shit with Ted and Emil. “We thought it meant…” She grabs my arm. “When did those Shake Awake illnesses make the news?”</p>
-<p class="para-vi-sub">Keller không hiểu ý, thế là Sarah nhanh chóng thuật lại cuộc trò chuyện của chúng tôi với Quinn ở tiệm bánh: <i>Mấy chuyện tào lao với Ted và Emil</i>. “Bọn em cứ tưởng ý cô ấy là…” Con bé nắm lấy tay tôi. “Những căn bệnh liên quan đến hội chứng ngủ rũ đó lên tin tức vào lúc nào?”</p>
+<p class="para-vi-sub">Keller không hiểu ý, thế là Sarah nhanh chóng thuật lại cuộc trò chuyện của chúng tôi với Quinn ở tiệm bánh: <i>Mấy chuyện tào lao với Ted và Emil</i>. “Bọn em cứ tưởng ý cô ấy là…” Con bé nắm lấy tay tôi. “Những ca ngộ độc Shake Awake đó lên tin tức vào lúc nào?”</p>
 
 <p class="para-en">It takes me a second. “August.”</p>
 <p class="para-vi-sub">Tôi mất một giây để suy nghĩ: “Tháng Tám.”</p>

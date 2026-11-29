@@ -30,6 +30,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">“Cứ coi như cậu gặp may đi,” Philip nói. “Lần sau họ sẽ dọn sẵn phòng giam cho cậu đấy.” Ông gật đầu cảm ơn khi nhận tách cà phê chị gái tôi đưa rồi ngồi xuống cạnh Luna, người đã chuẩn bị sẵn cuốn sổ tay bên bàn bếp. Trông cô ấy như vừa lăn ra khỏi giường, một bên tóc bẹp dí hơn bên còn lại, chiếc áo thun trắng nhàu nhĩ và lấm vết bẩn ở gấu áo. Cô ấy chưa bao giờ nhìn thấy khía cạnh bốc đồng, dễ kích động này của tôi. Tôi ghét việc mình lại chất thêm căng thẳng vào một tình huống vốn đã quá ngột ngạt.</p>
+
 <p class="p">Bên ngoài trời đã tối, gần mười giờ đêm, và ngôi nhà của tôi vẫn là một bãi chiến trường bất chấp nỗ lực hết sức của Sarah trong việc dọn dẹp sau khi đội khám xét rời đi. Chúng tôi có lẽ đã tiêu tốn một nửa khoản tiền giữ chân đắt đỏ của ông Kim chỉ trong một ngày thuê mướn này, nhưng tôi không quan tâm: tôi cần phải biết tình hình đang ở mức độ nào trước khi tôi gục ngã vì kiệt sức.</p>
 
 <p class="p">Tôi bóp sống mũi: “Sẽ không có lần sau đâu.” Đầu tôi đau nhức, và tóc tôi vẫn còn ẩm sau một lần tắm vội vàng kỳ quặc. Tôi không thể chà rửa thật sạch chỉ với một bàn tay; tôi vẫn cảm thấy mình thật dơ bẩn.</p>
@@ -61,6 +63,8 @@
 <p class="p">Tôi há hốc miệng. Tôi không thể tin nổi là mình đã quên mất.</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Đầu đọc thẻ SD dự phòng của tôi không nhận thẻ nhớ. Tôi rút thiết bị ra rồi cắm lại lần nữa. “Không,” tôi thì thào khi chẳng có gì xảy ra.</p>
 
 <p class="p">“Có thể thẻ đã bị hỏng,” Philip nói từ phía sau lưng tôi, một cách vô ích. Ông quay sang nói với Sarah: “Nó ở trong xe cô cả ngày cơ à? Dưới cái nóng này sao?”</p>
 

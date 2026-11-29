@@ -46,6 +46,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">It’s dark outside, nearing ten o’clock, and my house is a wreck despite Sarah’s best efforts to tidy up after the search team left. We’ve probably exhausted half of Mr. Kim’s exorbitant retainer in this one day of employment, but I don’t care. I need to know where things stand before I cave to my exhaustion.</p>
+<p class="para-vi-sub">“Cứ coi như cậu gặp may đi,” Philip nói. “Lần sau họ sẽ dọn sẵn phòng giam cho cậu đấy.” Ông gật đầu cảm ơn khi nhận tách cà phê chị gái tôi đưa rồi ngồi xuống cạnh Luna, người đã chuẩn bị sẵn cuốn sổ tay bên bàn bếp. Trông cô ấy như vừa lăn ra khỏi giường, một bên tóc bẹp dí hơn bên còn lại, chiếc áo thun trắng nhàu nhĩ và lấm vết bẩn ở gấu áo. Cô ấy chưa bao giờ nhìn thấy khía cạnh bốc đồng, dễ kích động này của tôi. Tôi ghét việc mình lại chất thêm căng thẳng vào một tình huống vốn đã quá ngột ngạt.</p>
 <p class="para-vi-sub">Bên ngoài trời đã tối, gần mười giờ đêm, và ngôi nhà của tôi vẫn là một bãi chiến trường bất chấp nỗ lực hết sức của Sarah trong việc dọn dẹp sau khi đội khám xét rời đi. Chúng tôi có lẽ đã tiêu tốn một nửa khoản tiền giữ chân đắt đỏ của ông Kim chỉ trong một ngày thuê mướn này, nhưng tôi không quan tâm: tôi cần phải biết tình hình đang ở mức độ nào trước khi tôi gục ngã vì kiệt sức.</p>
 
 <p class="para-en">I pinch the bridge of my nose. “There won’t be a next time.” My head aches, and my hair is wet after an awkward shower. I couldn’t scrub thoroughly enough with only one hand. I still feel dirty.</p>
@@ -93,6 +94,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“Could be the card is damaged,” Philip says over my shoulder, unhelpfully. To Sarah, he says, “It was in your car all day? In this heat?”</p>
+<p class="para-vi-sub">Đầu đọc thẻ SD dự phòng của tôi không nhận thẻ nhớ. Tôi rút thiết bị ra rồi cắm lại lần nữa. “Không,” tôi thì thào khi chẳng có gì xảy ra.</p>
 <p class="para-vi-sub">“Có thể thẻ đã bị hỏng,” Philip nói từ phía sau lưng tôi, một cách vô ích. Ông quay sang nói với Sarah: “Nó ở trong xe cô cả ngày cơ à? Dưới cái nóng này sao?”</p>
 
 <p class="para-en">“Yes, but—” She looks stricken. “Wait.” She slides her own computer across the table. “Try mine.”</p>

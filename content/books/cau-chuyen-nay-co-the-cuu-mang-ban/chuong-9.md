@@ -14,7 +14,7 @@
 
 <p class="p">“Anh có nhắm đến ai chưa?”</p>
 
-<p class="p">Anh có. Người đó tên là Luna, bạn của một người bạn mà anh quen qua một buổi giao lưu làm phim, và tôi sẽ nói dối nếu bảo rằng ý định của anh hoàn toàn vô tư. Luna có suất ra vào Magic Castle[13], một câu lạc bộ riêng tư dành riêng cho các ảo thuật gia và khách mời của họ, còn tôi thì đã tìm cách xin lời mời tới đó từ lâu lắm rồi. Tin hay không tùy bạn, ảo thuật chính là cầu nối tuyệt vời cho những người mắc chứng liệt khi ngủ. Khi cuộc sống của bạn bị cắt vụn bởi những giấc ngủ ngắn, bạn luôn phải chạy theo để bắt kịp mọi thứ, luôn phải vắt óc đoán xem mình vừa bỏ lỡ chuyện gì. Nhưng trong thế giới của ảo thuật, không có ai là kẻ ngoài cuộc cả. Câu đố mới chính là mục đích của trò chơi. <i>Chuyện gì vừa xảy ra thế? Họ làm cách nào vậy?</i> Tất cả mọi người đều cùng nhau giải mã.</p>
+<p class="p">Anh có. Người đó tên là Luna, bạn của một người bạn mà anh quen qua một buổi giao lưu làm phim, và tôi sẽ nói dối nếu bảo rằng ý định của anh hoàn toàn vô tư. Luna có suất ra vào Magic Castle[13], một câu lạc bộ riêng tư dành riêng cho các ảo thuật gia và khách mời của họ, còn tôi thì đã tìm cách xin lời mời tới đó từ lâu lắm rồi. Tin hay không tùy bạn, ảo thuật chính là cầu nối tuyệt vời cho những người mắc chứng ngủ rũ. Khi cuộc sống của bạn bị cắt vụn bởi những giấc ngủ ngắn, bạn luôn phải chạy theo để bắt kịp mọi thứ, luôn phải vắt óc đoán xem mình vừa bỏ lỡ chuyện gì. Nhưng trong thế giới của ảo thuật, không có ai là kẻ ngoài cuộc cả. Câu đố mới chính là mục đích của trò chơi. <i>Chuyện gì vừa xảy ra thế? Họ làm cách nào vậy?</i> Tất cả mọi người đều cùng nhau giải mã.</p>
 
 <p class="p">Bốn chúng tôi gặp nhau vào tối thứ Năm tại chiếc kệ sách ngụy trang trong sảnh lâu đài. Luna nhỏ nhắn và xinh xắn, với làn da ngăm mịn cùng mái tóc xoăn tít cắt ngắn, và tôi biết ngay mà không cần ai phải nói ra rằng Benny rất ưng cô ấy từ cái nhìn đầu tiên.</p>
 
@@ -50,7 +50,7 @@
 
 <p class="p">Anh gật đầu vẻ trầm ngâm: “Anh nghĩ hai người họ có thể thành một cặp đẹp đôi đấy.”</p>
 
-<p class="p">Chúng tôi ngồi tại một chiếc bàn bốn người ấm cúng dưới ánh đèn dịu nhẹ trong phòng ăn chính, và tôi tranh thủ lúc ngồi xuống để hỏi thăm người bạn mới của mình. Đến lúc món khai vị được dọn lên, chúng tôi đã biết Luna lớn lên ở vùng gần Santa Cruz cùng một người mẹ đơn thân. Cô học đại học ở UCLA, sau đó lấy bằng luật tại USC. Cô sở hữu một căn nhà ở đồi Hollywood, căn nhà mà cô đã nhanh nhạy và may mắn mua được đúng lúc thị trường chạm đáy sau cuộc Đại Suy Thoái. Cô là con một, không thích tập thể dục, và nhìn lượng đồ ăn cô gọi thì có vẻ cô sở hữu tốc độ trao đổi chất cực nhanh. Cô thích đọc sách nhưng không mặn mà lắm với nhạc sống.</p>
+<p class="p">Chúng tôi ngồi tại một chiếc bàn bốn người ấm cúng dưới ánh đèn dịu nhẹ trong phòng ăn chính, và tôi tranh thủ lúc ngồi xuống để hỏi thăm người bạn mới của mình. Đến lúc món khai vị được dọn lên, chúng tôi đã biết Luna lớn lên ở vùng gần Santa Cruz cùng một người mẹ đơn thân. Cô học đại học ở UCLA, sau đó lấy bằng luật tại USC. Cô sở hữu một căn nhà ở đồi Hollywood, căn nhà mà cô đã nhanh nhạy và may mắn mua được đúng lúc thị trường chạm đáy sau cuộc khủng hoảng tài chính. Cô là con một, không thích tập thể dục, và nhìn lượng đồ ăn cô gọi thì có vẻ cô sở hữu tốc độ trao đổi chất cực nhanh. Cô thích đọc sách nhưng không mặn mà lắm với nhạc sống.</p>
 
 <p class="p">“Bọn mình có thể cải thiện khoản đó,” tôi nói.</p>
 

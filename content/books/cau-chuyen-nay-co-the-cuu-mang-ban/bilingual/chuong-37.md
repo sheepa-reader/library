@@ -43,6 +43,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">I blink up at Mitali and then at my nightstand. The bowl is gone. My cheeks burn. She must have taken it away while I was sleeping. I didn’t even get around to emptying it. “I’m so sorry.”</p>
+<p class="para-vi-sub">“Chị vẫn chưa ăn bát súp mulligatawny.”</p>
 <p class="para-vi-sub">Tôi chớp mắt nhìn Mitali rồi nhìn sang tủ đầu giường. Chiếc bát đã biến mất. Má tôi nóng bừng lên: chắc em ấy đã dọn đi trong lúc tôi đang ngủ, thậm chí tôi còn chưa kịp ăn hết. “Chị rất xin lỗi.”</p>
 
 <p class="para-en">“You need to eat.”</p>
@@ -138,6 +139,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">I go deeper, and deeper, but she keeps shaking her head. Even when I’m up to my waist in the earth, she remains unsatisfied. “Deeper,” she says.</p>
+<p class="para-vi-sub">Bên ngoài trời nóng như đổ lửa, và hai bàn tay tôi phủ đầy đất mùn đen thẫm. Potsie sủa vang về phía con sói đồng cỏ dưới chân đồi trong lúc tôi và chị Carlotta trồng rau trong vườn nhà chị. Tôi đào một cái hố nhỏ, nhưng chị lắc đầu. “Sâu hơn nữa.”</p>
 <p class="para-vi-sub">Tôi đào sâu hơn, rồi lại sâu hơn nữa, nhưng chị ấy vẫn tiếp tục lắc đầu. Ngay cả khi tôi đã lún sâu đến tận eo trong lòng đất, chị ấy vẫn chưa hài lòng: “Sâu hơn nữa,” chị ấy nói.</p>
 
 <p class="para-en">When I wake, I’m covered in sweat. It takes me a minute to realize I’m still in my bed, in the shelter, and not digging a human-sized hole in my neighbor’s yard. But even after the sweat is dry, I’m still thinking about Carlotta.</p>

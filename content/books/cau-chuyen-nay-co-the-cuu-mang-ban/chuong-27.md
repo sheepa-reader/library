@@ -4,7 +4,7 @@
 
 <p class="p-name text-center" align="center"><b>Chín Tháng Trước</b></p>
 
-<p class="p1">Các bài đăng trực tuyến vẫn tiếp tục xuất hiện đều đặn trong suốt dịp nghỉ lễ, kèm theo những bức ảnh chụp tôi ở nhà hàng, trong tiệm tạp hóa, và trên những chuyến xe cùng Xander trên chiếc xe cổ MG đời 1964 của anh ấy. Bạn có biết cảm giác tự ý thức râm ran mỗi khi bị theo dõi không? Tôi đã cảm nhận được điều đó liên tục. Kẻ bám đuôi tôi, lúc này tôi cũng đã quen dùng từ đó, biến mất ở mọi nơi và xuất hiện ở khắp mọi nơi. Chúng tôi đã ghi lại tài liệu, chặn và báo cáo, nhưng hắn vẫn không bao giờ chùn bước mà quay lại. Điều khiến chúng tôi lo lắng nhất chính là sự tập trung kiên định của hắn.</p>
+<p class="p1">Các bài đăng trực tuyến vẫn tiếp tục xuất hiện đều đặn trong suốt dịp nghỉ lễ, kèm theo những bức ảnh chụp tôi ở nhà hàng, trong tiệm tạp hóa, và trên những chuyến xe cùng Xander trên chiếc xe MG của anh ấy. Bạn có biết cảm giác tự ý thức râm ran mỗi khi bị theo dõi không? Tôi đã cảm nhận được điều đó liên tục. Kẻ bám đuôi tôi, lúc này tôi cũng đã quen dùng từ đó, biến mất ở mọi nơi và xuất hiện ở khắp mọi nơi. Chúng tôi đã ghi lại tài liệu, chặn và báo cáo, nhưng hắn vẫn không bao giờ chùn bước mà quay lại. Điều khiến chúng tôi lo lắng nhất chính là sự tập trung kiên định của hắn.</p>
 
 <p class="p">Tôi chìm đắm trong những suy nghĩ đó đến mức suýt không nghe thấy những gì Benny nói khi cậu ấy ngồi xuống để chuẩn bị cho buổi thu âm đầu tháng Giêng: “Cậu… tớ xin lỗi, gì cơ? Cậu vừa nói gì thế?”</p>
 
@@ -92,7 +92,7 @@
 
 <p class="p">Benny và tôi nhìn nhau với vẻ mặt đăm chiêu. Shake Awake là một công ty khởi nghiệp chuyên về đồ uống lắc bữa sáng cung cấp năng lượng suốt cả ngày mà gần đây chúng tôi đã tài trợ không gian quảng cáo. Thông thường, vì CPM của chúng tôi (chi phí cho mỗi một nghìn lượt nghe) khá đắt đỏ, chúng tôi thường hợp tác với các tập đoàn lớn hơn, lâu đời hơn, nhưng khi <i>TSMSYL</i> trở nên ổn định về mặt tài chính, Xander đã đề xuất chúng tôi bắt đầu dành tặng quảng cáo giữa chương không thường xuyên cho các công ty mới thành lập đang cần hỗ trợ. Sau nhiều năm mạo hiểm đầu tư cổ phần, anh ấy hiểu rất rõ các doanh nghiệp mới khó khăn thế nào để có thể đứng vững trên đôi chân của mình. Những đoạn quảng cáo kéo dài ba mươi giây hoặc một phút này là một cách đơn giản để đền đáp lại cộng đồng, giờ đây khi chúng tôi đã có một nền tảng vững chắc.</p>
 
-<p class="p">Một lời đề nghị đáng ngạc nhiên và hào phóng, tôi nghĩ vậy. Benny đồng ý, và vì thế chúng tôi cứ thế làm theo bất cứ khi nào có cơ hội hợp lý xuất hiện. Lần trước, đó là một công ty khởi nghiệp tạo ra thiết bị lọc không khí có thể đeo được. Trước đó nữa, là một công ty bán kính nhìn ban đêm đầy đủ màu sắc. Cả hai sản phẩm về lý thuyết đều có thể cứu mạng một người. Còn về Shake Awake, sự hợp tác này phát sinh do chứng rối loạn giấc ngủ của tôi: còn ai tốt hơn một người mắc chứng liệt khi ngủ để quảng cáo cho một loại đồ uống cung cấp năng lượng suốt cả ngày chứ?</p>
+<p class="p">Một lời đề nghị đáng ngạc nhiên và hào phóng, tôi nghĩ vậy. Benny đồng ý, và vì thế chúng tôi cứ thế làm theo bất cứ khi nào có cơ hội hợp lý xuất hiện. Lần trước, đó là một công ty khởi nghiệp tạo ra thiết bị lọc không khí có thể đeo được. Trước đó nữa, là một công ty bán kính nhìn ban đêm đầy đủ màu sắc. Cả hai sản phẩm về lý thuyết đều có thể cứu mạng một người. Còn về Shake Awake, sự hợp tác này phát sinh do chứng rối loạn giấc ngủ của tôi: còn ai tốt hơn một người mắc chứng ngủ rũ để quảng cáo cho một loại đồ uống cung cấp năng lượng suốt cả ngày chứ?</p>
 
 <p class="p">“Lừa đảo hay thật vậy?” Tôi hỏi.</p>
 
@@ -128,7 +128,7 @@
 
 <p class="p">Lại một nhói đau của sự tội lỗi. Lẽ ra người đó phải là tôi mới đúng: “Được rồi.” Tôi ra hiệu về phía những cánh cửa ở phía sau. “Cho tớ xem nào.”</p>
 
-<p class="p">Cậu ấy gãi cằm: “Nhớ rằng mọi thứ vẫn chưa hoàn tất đâu. Tụi tớ vẫn còn phải sơn vài chỗ, và chưa có chiếc ghế nào được chuyển đến cả. Với lại một số đường viền vẫn chưa…”</p>
+<p class="p">Cậu ấy gãi râu: “Nhớ rằng mọi thứ vẫn chưa hoàn tất đâu. Tụi tớ vẫn còn phải sơn vài chỗ, và chưa có chiếc ghế nào được chuyển đến cả. Với lại một số đường viền vẫn chưa…”</p>
 
 <p class="p">“Ôi Chúa ơi, Benny, cứ dẫn tớ vào xem đi.”</p>
 

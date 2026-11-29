@@ -30,7 +30,7 @@
 
 <p class="p">“Đó là công việc toàn thời gian của các anh chị à?” Bà hỏi cứ như thể việc chúng tôi coi đây là một nghề nghiệp là điều gì đó rất buồn cười.</p>
 
-<p class="p">“Thực ra chúng tôi khá nổi tiếng đấy ạ,” Mallory lên tiếng chen vào.</p>
+<p class="p">“Thực ra họ khá nổi tiếng đấy ạ,” Mallory lên tiếng chen vào.</p>
 
 <p class="p">Điều này thu hút được sự chú ý của Keller. Bà dán mắt vào tôi khi bước ra khỏi phòng tắm: “Hai người vừa bảo chương trình tên là gì nhỉ?”</p>
 
@@ -148,6 +148,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Tôi và Mallory ngồi cạnh nhau trên chiếc ghế sofa nhung siêu mịn màu xanh lá trên lầu, chờ đợi tập phim <i>CSI</i> của riêng chúng tôi bắt đầu.</p>
+
 <p class="p">“Chuyện này tệ thật đấy,” Mallory cứ lặp đi lặp lại, người lắc lư tại chỗ. “Chuyện này tệ thật đấy anh.”</p>
 
 <p class="p">Tôi đồng ý. Chuyện này thực sự rất tệ: “Lẽ ra bọn mình nên gọi cảnh sát ngay lập tức.”</p>
@@ -172,7 +174,7 @@
 
 <p class="p">Tôi quay lại nhìn cậu ta, tim vẫn đập loạn nhịp vì adrenaline. Đó chỉ là một câu hỏi ngây thơ, nhưng vì lý do nào đó mà tôi không tài nào giải thích nổi.</p>
 
-<p class="p">Trước khi Mallory và tôi dắt lũ chó đi dạo, tôi níu lấy bà Keller để hỏi câu hỏi cuối cùng: “Tôi có nên đưa ra thông báo không bà? Trên podcast ấy? Đề phòng trường hợp người nghe của chúng tôi có bất kỳ thông tin gì?”</p>
+<p class="p">Trước khi Mallory và tôi xích lũ chó lại, tôi níu lấy bà Keller để hỏi câu hỏi cuối cùng: “Tôi có nên đưa ra thông báo không bà? Trên podcast ấy? Đề phòng trường hợp người nghe của chúng tôi có bất kỳ thông tin gì?”</p>
 
 <p class="p">“Tôi không thể cản anh, nhưng tôi không khuyên làm vậy đâu.” Keller lắc đầu để nhấn mạnh.</p>
 

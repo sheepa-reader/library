@@ -5,7 +5,7 @@
 <p class="para-vi-sub"><em>TRÍCH ĐOẠN TỪ HỒI KÝ VIẾT CHUNG CHƯA ĐẶT TÊN VỚI BENNY ABBOTT</em></p>
 
 <p class="para-en"><strong>Twelve Years Ago</strong></p>
-<p class="para-vi-sub"><strong>Mười năm trước</strong></p>
+<p class="para-vi-sub"><strong>Mười hai năm trước</strong></p>
 
 <p class="para-en">It came out of the blue. A heart attack at the gas station. Ronald set the pump and sat down in the driver’s seat of his pickup truck, and by the time someone noticed him slumped over the center console he was already gone. Benny went home to settle the estate and ended up staying for three months. Despite Helen’s early death evidencing the fragility of life, no one had accounted for the possibility of Ronald’s early death, and his affairs were a mess. My heart broke for my best friend. He was still coming to terms with the loss of his mother, and now, without any warning, he was an orphan. I offered to come visit, but he didn’t want me to travel alone. It was early days with a new cognition-enhancing drug, and I was suffering from vertigo and migraines.</p>
 <p class="para-vi-sub">Mọi chuyện xảy ra quá đỗi bất ngờ. Một cơn nhồi máu cơ tim ngay tại trạm xăng. Chú Ronald tự mình bơm xăng rồi ngồi vào ghế lái chiếc xe bán tải của mình, và đến khi có người phát hiện ra chú gục ngã trên bảng điều khiển trung tâm thì chú đã qua đời từ lâu. Benny về quê để giải quyết di sản thừa kế rồi ở lại đó suốt ba tháng. Mặc dù sự ra đi quá sớm của cô Helen đã cho thấy sự mong manh của cuộc sống, chẳng ai lường trước được khả năng chú Ronald lại ra đi sớm đến vậy, khiến mọi việc hậu sự của chú đều rối tung lên. Lòng tôi đau thắt vì người bạn thân nhất của mình. Cậu ấy vẫn đang phải đối mặt với nỗi mất mát người mẹ, và giờ đây, không một lời báo trước, cậu ấy đã trở thành một đứa trẻ mồ côi. Tôi ngỏ ý muốn đến thăm, nhưng cậu ấy không muốn tôi phải di chuyển một mình. Đó là giai đoạn đầu khi tôi dùng một loại thuốc tăng cường nhận thức mới, cơ thể phải chịu đựng những cơn chóng mặt cùng chứng đau nửa đầu.</p>
@@ -230,7 +230,7 @@
 <p class="para-vi-sub">“Lúc đó tớ rất cần sự giúp đỡ của cậu.”</p>
 
 <p class="para-en">“I would’ve come. I wasn’t lying to you.” My voice was thin. I knew how I sounded, and I didn’t know how to fix it. He shouldn’t have told me to stay home. I shouldn’t have listened. Benny needed me. Of course he needed me. “I’m sorry.”</p>
-<p class="para-vi-sub">“Tớ đã đến đấy chứ. Tớ có lừa cậu đâu.” Giọng tôi lí nhí. Tôi biết nghe mình thế nào, và tôi không biết phải sửa chữa ra sao. Lẽ ra cậu ấy không nên bảo tôi ở nhà. Lẽ ra tôi không nên nghe theo. Benny cần tôi. Đương nhiên là cậu ấy cần tôi rồi. “Tớ xin lỗi.”</p>
+<p class="para-vi-sub">“Lẽ ra tớ đã đến rồi. Tớ có nói dối cậu đâu.” Giọng tôi lí nhí. Tôi biết nghe mình thế nào, và tôi không biết phải sửa chữa ra sao. Lẽ ra cậu ấy không nên bảo tôi ở nhà. Lẽ ra tôi không nên nghe theo. Benny cần tôi. Đương nhiên là cậu ấy cần tôi rồi. “Tớ xin lỗi.”</p>
 
 <p class="para-en">He grabbed our plates and brought them to the kitchen. I remained on the couch, regret an anchor in my stomach, listening to the old pipes squeal as he washed up. When I finally had the courage to join him, he was standing motionless at the sink.</p>
 <p class="para-vi-sub">Cậu ấy cầm lấy đĩa của chúng tôi rồi mang vào bếp. Tôi vẫn ngồi trên ghế sofa, sự hối hận nặng trĩu trong lòng như một chiếc mỏ neo, lắng nghe tiếng những đường ống nước cũ kẹt rít khi cậu ấy rửa bát. Khi cuối cùng tôi cũng đủ dũng khí để vào cùng, cậu ấy đang đứng thẫn thờ bên bồn rửa bát.</p>
@@ -361,7 +361,7 @@
 <p class="para-vi-sub">Buổi tiệc đã thành công tốt đẹp. Mọi người cùng chúc mừng người bạn thân nhất của tôi, và tất cả chúng tôi cùng ăn bánh cupcake, cười đùa và uống quá chén. Khi tôi bắt đầu mệt mỏi, Benny liền xua mọi người ra về, lớn giọng hô lớn: “Đến giờ đi ngủ rồi! Các cậu không nhất thiết phải về nhà, nhưng ở lại đây thì không được đâu!” Vài phút sau, chỉ còn lại ba chúng tôi là Benny, Xander và tôi trụ lại.</p>
 
 <p class="para-en">“Nah, man, it’s cool.” Benny was already grabbing empty bottles. “We’ve got a whole system, right, Joy?”</p>
-<p class="para-vi-sub">“Joy và anh sẽ dọn dẹp,” Xander nói. “Em cứ đi nghỉ đi. Hôm nay là sinh nhật em mà.”</p>
+<p class="para-vi-sub">“Joy và anh sẽ dọn dẹp,” Xander nói. “Cậu cứ đi nghỉ đi. Hôm nay là sinh nhật cậu mà.”</p>
 
 <p class="para-en">“We do.” I removed the bottles from his hands. “And it usually involves me sitting on the couch and watching you do all the work. Xander is right. Go home, we’ve got this.”</p>
 <p class="para-vi-sub">“Thôi nào, bạn hiền, ổn mà.” Benny đã nhanh tay nhặt những chai lọ trống. “Bọn mình có cả một quy trình dọn dẹp hẳn hoi, đúng không Joy?”</p>

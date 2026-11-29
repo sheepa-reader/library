@@ -24,7 +24,7 @@
 
 <p class="p">“Và làm thế thì còn gì thú vị nữa chứ?”</p>
 
-<p class="p">“Dù sao đi nữa,” tôi của quá khứ nói, tiếp tục câu chuyện, “đây không phải là lần đầu tiên Joy lại ‘nghe thấy những thứ kỳ lạ’ trong ngoặc kép lúc đang ngủ. Chuyện đó xảy ra suốt.”</p>
+<p class="p">“Dù sao đi nữa,” tôi của quá khứ nói, tiếp tục câu chuyện, “đây không phải là lần đầu tiên Joy lại <i>nghe thấy những thứ kỳ lạ</i> lúc đang ngủ. Chuyện đó xảy ra suốt.”</p>
 
 <p class="p">“Ảo giác lúc sắp ngủ và lúc vừa tỉnh giấc, dành cho các thính giả yêu ngôn từ ngoài kia: những dạng ảo giác thính giác, thị giác, cảm giác hoặc xúc giác xuất hiện vào đầu hoặc cuối chu kỳ giấc ngủ. Rất phổ biến ở hội chứng ngủ rũ.”</p>
 
@@ -72,9 +72,11 @@
 
 <p class="p">Và nó đây rồi.</p>
 
-<p class="p">Ba chương. Không nhiều như tôi hy vọng, nhưng dẫu sao thì vẫn có. Hai mươi sáu trang viết về Joy.</p>
+<p class="p">Ba chương. Không nhiều như tôi hy vọng, nhưng dẫu sao thì vẫn có. Hai mươi sáu trang của Joy.</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Cảm giác như thời gian đang quay ngược lại, gặp Joy ở quán Echo, cùng hát theo bản cover bài “Lovesong”. Ngay từ khoảnh khắc đó, tôi đã biết cô ấy sẽ trở thành một phần quan trọng trong cuộc đời mình. Khi đi bộ đưa cô ấy về nhà, tôi cứ nghĩ mãi: <i>Đừng làm hỏng chuyện này. Đừng làm hỏng chuyện này.</i> Bởi vì tôi vốn là một kẻ chuyên phá hỏng mọi thứ. Sau khi mẹ qua đời, tôi gần như biến điều đó thành phương châm sống, và khi gặp Joy ở Echo, tôi vẫn đang cố bò lên từ hố sâu của chính mình. Tôi không muốn kéo cô ấy chìm xuống cùng. Tôi muốn gặp cô ấy ở trên đỉnh cao. Thế nên tôi đã bước đi thật khẽ. Nói với cô ấy rằng tôi đang không ở trong trạng thái tốt. Rằng chúng tôi chỉ nên làm bạn. Tôi đã làm điều mà tôi nghĩ là tốt nhất.</p>
 
 <p class="p">Tôi đã quá đà.</p>
 

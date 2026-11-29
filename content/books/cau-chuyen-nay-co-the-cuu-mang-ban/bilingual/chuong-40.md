@@ -52,6 +52,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“HOW’D THE OTHER guy fare?” the technician asks as he coaxes my hand into a semi-flat position on the X-ray table.</p>
+<p class="para-vi-sub">“Tên kia thì sao rồi?” kỹ thuật viên hỏi trong lúc nhẹ nhàng nắn bàn tay tôi đặt bán phẳng lên bàn chụp X-quang.</p>
 <p class="para-vi-sub">Tôi không đáp lời. Cơn đau dữ dội đến mức tôi hầu như chẳng thể thở nổi.</p>
 
 <p class="para-en">I don’t respond. The pain is so intense I can hardly breathe.</p>

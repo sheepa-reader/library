@@ -23,7 +23,7 @@
 <p class="para-vi-sub">“Ngoài chuyện chúng là động vật có vú khổng lồ ra ấy hả?” Tôi nhìn sang cô em dâu ở đầu bàn bên kia để tìm gợi ý, nhưng Mallory chỉ chăm chú vào bàn trộn âm; cô gạt cần điều khiển âm lượng, vặn một nút chỉnh, rồi túm mái tóc vàng buộc thành kiểu đuôi ngựa thấp. Hướng về phía micro, tôi đáp: “Biết ít đến mức đáng xấu hổ.”</p>
 
 <p class="para-en">“Excellent.” Benny leans back in his chair, hands clasped across a faded black T-shirt from our original merch line. Our catchphrase stretches across the front in white block letters: WHAT DOESN’T KILL YOU MAKES YOU … A SURVIVOR. “Let’s say you’re kayaking along the Pacific coast. It’s a warm fall day. Cloudless skies. Glistening water. You’re working up a sweat. Life is good. Then all at once, dozens of sardines start hurling themselves into your boat.”</p>
-<p class="para-vi-sub">“Tốt rồi.” Benny ngả người ra sau ghế, hai tay đan lại trước ngực áo phông đen từ đợt sản xuất hàng lưu niệm đầu tiên của chúng tôi. Dòng khẩu hiệu của chương trình in bằng chữ hoa màu trắng phía trước: <small>CÂU CHUYỆN NÀY CÓ THỂ CỨU MẠNG BẠN.</small> “Giả sử cậu đang chèo thuyền kayak dọc bờ biển Thái Bình Dương. Đó là một ngày mùa thu ấm áp. Trời không một gợn mây. Mặt nước lấp lánh. Mồ hôi bắt đầu túa ra. Cuộc sống thật dễ chịu. Thế rồi bất thình lình, một đàn cá mòi lao thẳng vào mạn thuyền của cậu.”</p>
+<p class="para-vi-sub">“Tốt rồi.” Benny ngả người ra sau ghế, hai tay đan lại trước ngực áo phông đen từ đợt sản xuất hàng lưu niệm đầu tiên của chúng tôi. Dòng khẩu hiệu của chương trình in bằng chữ hoa màu trắng phía trước: <small>NHỮNG GÌ KHÔNG GIẾT ĐƯỢC BẠN SẼ KHIẾN BẠN… TRỞ THÀNH NGƯỜI SỐNG SÓT.</small> “Giả sử cậu đang chèo thuyền kayak dọc bờ biển Thái Bình Dương. Đó là một ngày mùa thu ấm áp. Trời không một gợn mây. Mặt nước lấp lánh. Mồ hôi bắt đầu túa ra. Cuộc sống thật dễ chịu. Thế rồi bất thình lình, một đàn cá mòi lao thẳng vào mạn thuyền của cậu.”</p>
 
 <p class="para-en">“Delicious. Have you ever tried fried sardines? My mom used to make them with toast and this parsley caper sauce—”</p>
 <p class="para-vi-sub">“Ngon đấy. Cậu ăn cá mòi chiên bao giờ chưa? Mẹ tớ ngày xưa hay làm món đó ăn với bánh mì nướng và sốt nụ bạch hoa mùi tây…”</p>
@@ -56,7 +56,7 @@
 <p class="para-vi-sub">Cậu ấy khịt mũi: “Cậu chỉ có một mình thôi.”</p>
 
 <p class="para-en">I make puppy-dog eyes and remind him that without his assistance I will both figuratively and literally end up sleeping with the fishes.</p>
-<p class="para-vi-sub">Tôi nhăn mặt, nhắc rằng nếu không có cậu ấy giúp, tôi sẽ bị chìm xuống đáy biển cùng bầy cá.</p>
+<p class="para-vi-sub">Tôi làm mặt cún con nài nỉ, nhắc rằng nếu không có cậu ấy giúp, tôi sẽ vừa theo nghĩa bóng lẫn nghĩa đen mà chìm xuống đáy biển cùng bầy cá.</p>
 
 <p class="para-en">He’s unmoved. “Guess you’ll have to work fast, then.”</p>
 <p class="para-vi-sub">Cậu ấy vẫn trơ ra: “Thế thì cậu phải nghĩ nhanh lên.”</p>
@@ -80,10 +80,10 @@
 <p class="para-vi-sub">“Chắc chắn không.”</p>
 
 <p class="para-en">“Okay. In that case…” I rub my palms together. “I’ll swing on his uvula and jab him in the barnacles until he spits me out.”</p>
-<p class="para-vi-sub">“Được rồi. Thế thì…” Tôi xoa hai tay vào nhau. “Tớ sẽ đâm vào đám hàu bám trong miệng nó cho đến khi nó nhổ tớ ra.”</p>
+<p class="para-vi-sub">“Được rồi. Thế thì…” Tôi xoa hai tay vào nhau. “Tớ sẽ đu lên lưỡi gà của nó rồi đâm vào đám hàu bám trong miệng nó cho đến khi nó nhổ tớ ra.”</p>
 
 <p class="para-en">Benny’s been shaking his head since uvula. “There’s so much wrong with what you just said. What are you jabbing him with? And don’t say—”</p>
-<p class="para-vi-sub">Benny lắc đầu ngay khi tôi vừa dứt câu: “Câu đó có quá nhiều điểm vô lý. Cậu lấy cái gì để đâm? Đừng bảo là…”</p>
+<p class="para-vi-sub">Benny lắc đầu ngay khi nghe đến chữ <i>lưỡi gà</i>: “Câu đó có quá nhiều điểm vô lý. Cậu lấy cái gì để đâm? Đừng bảo là…”</p>
 
 <p class="para-en">“My sword, obviously.”</p>
 <p class="para-vi-sub">“Kiếm của tớ chứ gì nữa.”</p>
@@ -227,7 +227,7 @@
 <p class="para-vi-sub">Benny nhún vai: “Sao cũng được.”</p>
 
 <p class="para-en">We agree on a time. When Mallory’s not looking, I tuck the note—now damp from my sweaty palm—into the fraying pocket of Benny’s shorts and press a finger to my lips. Shh. He half smiles with confusion as I urge him along. Mallory trails him out, and through the ceiling, I hear Benny call to his dog, followed by the pitter-patter of paws circling in excitement. When the sounds upstairs fade away, I move into my bedroom.</p>
-<p class="para-vi-sub">Chúng tôi hẹn lại giờ. Nhân lúc Mallory không nhìn, tôi nhét mẩu giấy vào túi quần của Benny rồi đưa ngón tay lên miệng: <i>Suỵt.</i> Cậu ấy cười nhếch mép khi tôi giục cậu ấy đi nhanh. Mallory đi theo sau, và qua trần nhà, tôi nghe tiếng Benny gọi con chó của mình, cùng tiếng móng chân nó chạy lách cách trên sàn. Khi tầng trên yên ắng trở lại, tôi đi vào phòng ngủ.</p>
+<p class="para-vi-sub">Chúng tôi hẹn lại giờ. Nhân lúc Mallory không nhìn, tôi nhét mẩu giấy vào túi quần của Benny rồi đưa ngón tay lên miệng: <i>Suỵt.</i> Cậu ấy cười ngượng nghịu khi tôi giục cậu ấy đi nhanh. Mallory đi theo sau, và qua trần nhà, tôi nghe tiếng Benny gọi con chó của mình, cùng tiếng móng chân nó chạy lách cách trên sàn. Khi tầng trên yên ắng trở lại, tôi đi vào phòng ngủ.</p>
 
 <p class="para-en">Sleep will come soon, whether I’m ready or not. I set my alarm and slip into bed, picturing Benny unfolding my note, squinting curiously at my request. He was wrong when he said there was nothing to worry about. There’s plenty to worry about. Clutching my pillow, I listen to the howling wind and wait for the storm to come.</p>
 <p class="para-vi-sub">Cơn buồn ngủ sẽ kéo đến nhanh thôi. Tôi đặt báo thức rồi lên giường, hình dung cảnh Benny mở mẩu giấy ra xem lời nhắn của tôi. Cậu ấy nhầm khi bảo không có gì phải lo. Có rất nhiều thứ đáng sợ. Tôi ôm lấy chiếc gối, nghe tiếng gió rít bên ngoài và chờ đợi cơn bão thực sự.</p>

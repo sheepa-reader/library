@@ -50,7 +50,7 @@
 <p class="para-vi-sub">“Đã có chuyện gì xảy ra à?” Cô ấy hỏi.</p>
 
 <p class="para-en">“We were hoping you had a minute to talk,” Sarah says when it’s clear I’m not going to take the lead.</p>
-<p class="para-vi-sub">“Bọn anh hy vọng em có một phút để nói chuyện,” Sarah nói khi rõ ràng là tôi sẽ không chịu dẫn dắt câu chuyện.</p>
+<p class="para-vi-sub">“Bọn em hy vọng chị có một phút để nói chuyện,” Sarah nói khi rõ ràng là tôi sẽ không chịu dẫn dắt câu chuyện.</p>
 
 <p class="para-en">It seems entirely likely Quinn will shut the door on us, but she opens it wider without another word. The buttery aroma of baked goods fills our nostrils as we take a seat at a pedestal table with aqua-blue chairs. I wasn’t prepared for how awkward this was going to be.</p>
 <p class="para-vi-sub">Có khả năng cao là Quinn sẽ đóng sập cửa trước mặt chúng tôi, nhưng cô ấy lại mở rộng cửa hơn mà không nói thêm lời nào. Mùi hương béo ngậy của bánh nướng lấp đầy khoang mũi khi chúng tôi ngồi xuống chiếc bàn chân trụ với những chiếc ghế màu xanh ngọc. Tôi không chuẩn bị tinh thần cho việc mọi chuyện sẽ trở nên gượng gạo thế này.</p>
@@ -68,7 +68,7 @@
 <p class="para-vi-sub">Quinn thở dài: “Hai người có ai muốn ăn bánh cupcake không?”</p>
 
 <p class="para-en">“Yes, please,” Sarah says. She follows Quinn to the display and coos over the choices.</p>
-<p class="para-vi-sub">“Dạ có, làm ơn cho chị một cái,” Sarah nói. Con bé đi theo Quinn đến tủ trưng bày và trầm trồ trước các lựa chọn.</p>
+<p class="para-vi-sub">“Dạ có, làm ơn cho em một cái,” Sarah nói. Con bé đi theo Quinn đến tủ trưng bày và trầm trồ trước các lựa chọn.</p>
 
 <p class="para-en">On the wall in front of me is an old poster for milkshakes. Beside it, a marquee sign with old-fashioned light bulbs pointing THIS WAY FOR COCA-COLA. There’s a jukebox in the corner and vintage napkin holders on each of the three tables.</p>
 <p class="para-vi-sub">Trên bức tường trước mặt tôi là một tấm áp phích cũ quảng cáo sữa lắc, bên cạnh đó là một bảng hiệu marquee với những bóng đèn cổ điển chỉ hướng <small>LỐI NÀY ĐỂ UỐNG COCA-COLA</small>. Có một chiếc máy hát tự động ở góc phòng và những chiếc hộp đựng khăn giấy cổ điển đặt trên mỗi chiếc bàn trong ba chiếc bàn.</p>
@@ -116,7 +116,7 @@
 <p class="para-vi-sub">“Biến đi.”</p>
 
 <p class="para-en">“Okay, okay.” Sarah holds out her hands. “We’re all a little on edge right now. Let’s start over. How are you handling this, Quinn? I can imagine your feelings are extremely complicated at the moment.”</p>
-<p class="para-vi-sub">“Thôi nào, thôi nào.” Sarah giơ hai tay ra hiệu. “Tất cả chúng ta đều đang hơi căng thẳng đấy. Hãy bắt đầu lại đi. Em đang giải quyết chuyện này thế nào vậy Quinn? Chị có thể tưởng tượng cảm xúc của em lúc này vô cùng phức tạp.”</p>
+<p class="para-vi-sub">“Thôi nào, thôi nào.” Sarah giơ hai tay ra hiệu. “Tất cả chúng ta đều đang hơi căng thẳng đấy. Hãy bắt đầu lại đi. Em đang giải quyết chuyện này thế nào vậy Quinn? Em có thể tưởng tượng cảm xúc của chị lúc này vô cùng phức tạp.”</p>
 
 <p class="para-en">Quinn sniffs at this.</p>
 <p class="para-vi-sub">Quinn hừ mũi trước câu nói đó.</p>

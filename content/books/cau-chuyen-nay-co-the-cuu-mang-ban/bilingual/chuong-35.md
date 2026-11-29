@@ -34,6 +34,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“We almost forgot,” he says, holding out the Fonz.</p>
+<p class="para-vi-sub">Từ chiếc ghế ngồi bên bàn thu âm, tôi ngắm nhìn ngọn gió làm xao động hàng cây sau phong, nhìn từng đám mây bông trắng xóa trôi dạt ngang bầu trời xanh thẳm không tì vết. Nhờ những câu chuyện kinh hoàng của bà ngoại về loài hươu thích xé rèm cửa và chuột thích làm tổ trên gác mái, tôi chưa từng muốn sống gần thiên nhiên—tất nhiên là cho đến khi có cậu ấy.</p>
 <p class="para-vi-sub">“Bọn mình suýt quên mất,” cậu ấy nói, đưa ra bức tượng Arthur Fonzarelli.</p>
 
 <p class="para-en">I try to rub his ducktail for good luck, but for some reason my limbs don’t work.</p>
@@ -54,6 +55,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“I tried knocking first,” she says. “I just wanted to make sure you were okay. You never leave your room.”</p>
+<p class="para-vi-sub">Lần tiếp theo tôi mở mắt, có một người phụ nữ đang ngồi trên giường mình. Tôi nhận ra cô bé từ phòng máy tính. Mitali. Tôi nghĩ tên em ấy là Mitali.</p>
 <p class="para-vi-sub">“Em đã thử gõ cửa trước,” em ấy nói. “Em chỉ muốn chắc chắn là chị ổn thôi, chị chẳng bao giờ rời khỏi phòng cả.”</p>
 
 <p class="para-en">Threads of light weave through the closed blinds in such a way that I can’t tell if it’s morning or afternoon. “What time is it?”</p>
@@ -86,6 +88,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">Through cloudy eyes, I can just barely identify Mitali holding a washcloth in the dim light of my room.</p>
+<p class="para-vi-sub">“Chị tỉnh rồi đây à. Em lo sốt vó lên nãy giờ đấy.”</p>
 <p class="para-vi-sub">Qua đôi mắt mờ đục, tôi chỉ có thể nhận ra Mitali đang cầm một chiếc khăn lau trong ánh sáng mờ ảo của căn phòng tôi.</p>
 
 <p class="para-en">“I have to tell Benny I’m all right.” I try again to get up, but my body is impossibly heavy. Like trying to lift a car.</p>
@@ -130,6 +133,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">Back in bed, I sink deep, deeper, until I am one with the old cotton sheets. The pillow beneath my weighty head is flat and lumpy. In another life this would bother me. When we toured, I squished my favorite feather pillow into my luggage. Xander made fun of me for it. “You’re like a toddler with her lovey.”</p>
+<p class="para-vi-sub">Khi tỉnh dậy người tôi vẫn nặng trĩu, nhưng lần này lúc thử bước đi, đôi chân tôi đã nghe lời. Chúng đưa tôi bước loạng choạng vào phòng tắm, nơi tôi giải quyết nỗi buồn và uống một cốc nước. Tôi chẳng biết bao nhiêu thời gian đã trôi qua kể từ lúc Mitali rời đi.</p>
 <p class="para-vi-sub">Trở lại giường, tôi chìm sâu xuống, sâu hơn nữa, cho đến khi tôi hòa làm một với tấm ga giường bằng cotton cũ. Chiếc gối dưới cái đầu nặng trĩu của tôi phẳng lỳ và lổn nhổn. Ở một kiếp sống khác, điều này sẽ làm tôi phiền lòng. Khi chúng tôi đi lưu diễn, tôi đã nhét chiếc gối lông vũ yêu thích của mình vào hành lý. Xander đã chế nhạo tôi vì điều đó: “Em giống như một đứa trẻ chập chững với món đồ ôm ấp của nó vậy.”</p>
 
 <p class="para-en">I think of all the times on tour he wedged himself between me and Benny. He’d tell me Benny had dinner plans so I wouldn’t invite him to eat with us while on the same night telling Benny I’d requested a romantic meal for two. He’d inform Benny that I was frustrated with him for running late, and casually mention to me that Benny thought my jokes were off the night before. “I probably shouldn’t tell you this,” Xander said once, “but Benny was making some negative comments about your recent weight gain.”</p>
@@ -174,6 +178,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“I couldn’t figure out how to call Benny, so I called the police.”</p>
+<p class="para-vi-sub">Chiếc giường khẽ lún xuống. Tôi mở mắt ra thì thấy Mitali đang ngồi dưới chân giường. Em ấy nhìn tôi chăm chú hồi lâu đến mức da tôi bắt đầu râm ran. “Chị đã gọi được chưa?”</p>
 <p class="para-vi-sub">“Em không biết cách gọi cho anh Benny, nên em đã gọi cảnh sát rồi chị ạ.”</p>
 
 <p class="para-en">My pulse quickens. “And?”</p>
@@ -218,6 +223,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">I love mulligatawny, but for the life of me I cannot bring myself to reach for the bowl. “I’m sorry. I’m not very hungry.”</p>
+<p class="para-vi-sub">Tôi tỉnh dậy và thấy Mitali đang bưng một chiếc bát. Mùi cà ri, thì là, gừng và tỏi thơm phức. Tôi choáng ngợp đến mức hơi choáng váng. “Ăn đi chị,” em ấy nói. “Súp mulligatawny đấy. Em nấu từ tối qua.”</p>
 <p class="para-vi-sub">Tôi rất thích súp mulligatawny[17], nhưng dù cố gắng thế nào tôi cũng không tài nào với tay lấy cái bát được: “Chị xin lỗi. Chị không đói lắm.”</p>
 
 <p class="para-en">Mitali releases a disappointed sigh.</p>

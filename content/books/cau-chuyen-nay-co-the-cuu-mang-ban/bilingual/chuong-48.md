@@ -2,14 +2,15 @@
 <p class="para-vi-sub"><strong>Joy Moore</strong></p>
 
 <p class="para-en"><strong>Day Seven</strong></p>
-<p class="para-vi-sub"><strong>Ngày Chủ Nhật</strong></p>
+<p class="para-vi-sub"><strong>Ngày Thứ Bảy</strong></p>
 
 <p class="para-en">I feel as though I’m floating. An odd sensation, considering I can’t move my limbs. The nurse, or doctor, or whoever was just here, asked if I knew what day it was and I laughed. Laughed! I don’t know what day it is. I haven’t known what day it is for days. This too strikes me as funny. I’m strapped to things, bleeps and tubes, and this is the best I’ve felt in ages. I’m not sleepy at all. I could stay awake for …</p>
-<p class="para-vi-sub">Tôi có cảm giác như mình đang lơ lửng. Thật kỳ lạ làm sao, khi mà tôi chẳng thể cử động nổi chân tay. Người y tá, hoặc bác sĩ, hay bất cứ ai vừa ở đây, đã hỏi tôi có biết hôm nay là ngày mấy không và tôi bật cười. Bật cười đấy nhé! Tôi chịu chẳng biết hôm nay là ngày mấy. Đã bao ngày nay tôi chẳng hề hay biết điều đó. Chuyện này cũng làm tôi buồn cười nốt. Người tôi nối đủ thứ dây dợ máy móc, tiếng bíp và ống truyền, và đây là lúc tôi cảm thấy khỏe khoắn nhất suốt bao lâu nay. Tôi chẳng buồn ngủ tẹo nào cả. Tôi có thể thức trắng suốt <i>Câu Chuyện Này Có Thể Cứu Mạng Bạn</i>…</p>
+<p class="para-vi-sub">Tôi có cảm giác như mình đang lơ lửng. Thật kỳ lạ làm sao, khi mà tôi chẳng thể cử động nổi chân tay. Người y tá, hoặc bác sĩ, hay bất cứ ai vừa ở đây, đã hỏi tôi có biết hôm nay là ngày mấy không và tôi bật cười. Bật cười đấy nhé! Tôi chịu chẳng biết hôm nay là ngày mấy. Đã bao ngày nay tôi chẳng hề hay biết điều đó. Chuyện này cũng làm tôi buồn cười nốt. Người tôi nối đủ thứ dây dợ máy móc, tiếng bíp và ống truyền, và đây là lúc tôi cảm thấy khỏe khoắn nhất suốt bao lâu nay. Tôi chẳng buồn ngủ tẹo nào cả. Tôi có thể thức trắng để…</p>
 
 <hr class="scene-break"/>
 
 <p class="para-en">“Why am I here?” I ask the nurse or doctor or whoever he is.</p>
+<p class="para-vi-sub">Tôi tỉnh dậy. Cổ họng tôi rát bỏng, và cô y tá—hay bác sĩ gì đó—hỏi tôi có biết hôm nay là thứ mấy không. Tôi bật cười. Tôi chẳng biết hôm nay là thứ mấy. Đã nhiều ngày rồi tôi không biết ngày tháng là gì. Nghĩ đến đó tôi lại bật cười. Người tôi bị gắn chằng chịt ống dây. Vùng bụng dưới hơi âm ỉ khó chịu, và tôi chợt nhận ra mình hoàn toàn không hiểu tại sao mình lại ở đây.</p>
 <p class="para-vi-sub">“Tại sao tôi lại ở đây thế?” Tôi hỏi y tá hoặc bác sĩ hoặc bất cứ ai đang đứng đó.</p>
 
 <p class="para-en">“You had surgery. You’re coming out of anesthesia.”</p>
@@ -24,6 +25,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“Hello?” I croak.</p>
+<p class="para-vi-sub">Tôi tỉnh dậy trong bệnh viện. Đây là điều đầu tiên tôi nhận ra. Điều thứ hai là đám ống dây. Tôi được nối với máy theo dõi, dây truyền dịch và đủ thứ khác chẳng biết tên. Tôi hầu như không nuốt nổi vì cổ họng khô khốc.</p>
 <p class="para-vi-sub">“Có ai ở đây không?” Tôi khàn giọng lên tiếng.</p>
 
 <p class="para-en">A man enters the room. “Well, hey,” he says. He introduces himself as Nurse Todd and asks me what day it is.</p>

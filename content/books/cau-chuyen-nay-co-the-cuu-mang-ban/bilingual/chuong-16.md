@@ -38,7 +38,7 @@
 <p class="para-vi-sub">“Và làm thế thì còn gì thú vị nữa chứ?”</p>
 
 <p class="para-en">“Anyway,” Past Me says, moving on. “This was not the first time Joy had quote-unquote heard things in her sleep. It happened all the time.”</p>
-<p class="para-vi-sub">“Dù sao đi nữa,” tôi của quá khứ nói, tiếp tục câu chuyện, “đây không phải là lần đầu tiên Joy lại ‘nghe thấy những thứ kỳ lạ’ trong ngoặc kép lúc đang ngủ. Chuyện đó xảy ra suốt.”</p>
+<p class="para-vi-sub">“Dù sao đi nữa,” tôi của quá khứ nói, tiếp tục câu chuyện, “đây không phải là lần đầu tiên Joy lại <i>nghe thấy những thứ kỳ lạ</i> lúc đang ngủ. Chuyện đó xảy ra suốt.”</p>
 
 <p class="para-en">“Hypnopompic and hypnagogic hallucinations, for you wordsmiths out there. Auditory, visual, sensory, or tactile hallucinations that occur at the beginning or end of a sleep cycle. Very common in narcolepsy.”</p>
 <p class="para-vi-sub">“Ảo giác lúc sắp ngủ và lúc vừa tỉnh giấc, dành cho các thính giả yêu ngôn từ ngoài kia: những dạng ảo giác thính giác, thị giác, cảm giác hoặc xúc giác xuất hiện vào đầu hoặc cuối chu kỳ giấc ngủ. Rất phổ biến ở hội chứng ngủ rũ.”</p>
@@ -110,11 +110,12 @@
 <p class="para-vi-sub">Và nó đây rồi.</p>
 
 <p class="para-en">Three chapters. Not as much as I’d hoped, but still. Twenty-six pages of Joy.</p>
-<p class="para-vi-sub">Ba chương. Không nhiều như tôi hy vọng, nhưng dẫu sao thì vẫn có. Hai mươi sáu trang viết về Joy.</p>
+<p class="para-vi-sub">Ba chương. Không nhiều như tôi hy vọng, nhưng dẫu sao thì vẫn có. Hai mươi sáu trang của Joy.</p>
 
 <hr class="scene-break"/>
 
 <p class="para-en">I overcorrected.</p>
+<p class="para-vi-sub">Cảm giác như thời gian đang quay ngược lại, gặp Joy ở quán Echo, cùng hát theo bản cover bài “Lovesong”. Ngay từ khoảnh khắc đó, tôi đã biết cô ấy sẽ trở thành một phần quan trọng trong cuộc đời mình. Khi đi bộ đưa cô ấy về nhà, tôi cứ nghĩ mãi: <i>Đừng làm hỏng chuyện này. Đừng làm hỏng chuyện này.</i> Bởi vì tôi vốn là một kẻ chuyên phá hỏng mọi thứ. Sau khi mẹ qua đời, tôi gần như biến điều đó thành phương châm sống, và khi gặp Joy ở Echo, tôi vẫn đang cố bò lên từ hố sâu của chính mình. Tôi không muốn kéo cô ấy chìm xuống cùng. Tôi muốn gặp cô ấy ở trên đỉnh cao. Thế nên tôi đã bước đi thật khẽ. Nói với cô ấy rằng tôi đang không ở trong trạng thái tốt. Rằng chúng tôi chỉ nên làm bạn. Tôi đã làm điều mà tôi nghĩ là tốt nhất.</p>
 <p class="para-vi-sub">Tôi đã quá đà.</p>
 
 <p class="para-en">When my dad died, I realized what I’d done. For weeks, I mulled over the fiction of fairness as my sister and I boxed up photo albums in the attic and found new homes for Dad’s taxidermied busts. Some nights I came upon Sarah cross-legged in the bedroom closet crying into our parents’ clothes. Other nights she found me weeping on the hood of Dad’s old beat-up pickup truck. Both of our parents died in cars. Both of our parents were dead.</p>

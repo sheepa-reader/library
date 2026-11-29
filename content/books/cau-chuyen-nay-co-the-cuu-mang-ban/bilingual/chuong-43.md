@@ -58,6 +58,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">I squint up at the figure hovering over me. A woman. A light halo encircles her head, leaving the rest of her shrouded in darkness. “I have severe narcolepsy,” I croak.</p>
+<p class="para-vi-sub">Một bàn tay chạm lên má tôi. “Chị không sao chứ?”</p>
 <p class="para-vi-sub">Tôi nheo mắt nhìn bóng người đang lơ lửng bên trên mình: một người phụ nữ, một vầng hào quang nhẹ bao quanh đầu cô ấy, khiến phần còn lại chìm trong bóng tối. “Chị bị chứng liệt khi ngủ nặng,” tôi khàn giọng nói.</p>
 
 <p class="para-en">“I know you do.” She kneels at my side, and her face comes into focus. She has on a pink robe, and I recognize her lilac hair. Frankie. The woman who drove me to the clinic. “Do you want me to get Gloria?”</p>
@@ -102,6 +103,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">My head lightens, and I begin to shiver.</p>
+<p class="para-vi-sub">Mọi chuyện bắt đầu ngay tại đây, trong phòng tắm nhà Mitali. Một dòng ấm nóng trào ra giữa hai chân tôi. Tôi đưa tay chạm thử và thấy toàn máu.</p>
 <p class="para-vi-sub">Đầu óc tôi nhẹ bẫng đi, và tôi bắt đầu run rẩy.</p>
 
 <p class="para-en">When the sac first appeared on the ultrasound screen, Dr. Singler’s face was a mask. I thought she was keeping things clinical so as to not sway my judgment, but as she frowned at the heartbeat I realized that wasn’t the case.</p>

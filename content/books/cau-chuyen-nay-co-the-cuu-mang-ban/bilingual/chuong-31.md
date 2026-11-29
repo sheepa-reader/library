@@ -16,6 +16,8 @@
 <hr class="scene-break"/>
 
 <p class="para-en">A bottle of water. A muffin in plastic wrapping. A banana.</p>
+<p class="para-vi-sub">Tôi tỉnh dậy với vị đắng ngắt trong miệng. Cơ thể tôi nặng trĩu khi lăn người trở lại. Nếu không biết rõ hơn, có lẽ tôi đã tin mình nặng tới năm trăm pound. Tôi hé con mắt lành ra một khe nhỏ và cơn đau đầu lại bùng lên dữ dội. Tôi đành nhắm mắt lại.</p>
+<p class="para-vi-sub">Trời đã tối mịt và các cơ bắp của tôi biểu tình dữ dội khi tôi loạng choạng bước tới. Một, hai, ba, bốn. Năm bước. Tôi lắng tai nghe xem có tiếng người nói, có tiếng bước chân rón rén nào không. Không nghe thấy gì, tôi mở cửa và nhấc khay đồ ăn vào.</p>
 <p class="para-vi-sub">Một chai nước. Một chiếc bánh muffin bọc trong lớp vỏ nhựa. Một quả chuối.</p>
 
 <p class="para-en">I set the food on my nightstand and return to bed.</p>
@@ -24,6 +26,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">The sticky scent of baked goods fills my nostrils the moment the muffin is free, and my swollen eyes water. Exhausted, I sag back onto my pillow, but I don’t sleep.</p>
+<p class="para-vi-sub">Tôi bật dậy nhanh đến mức tầm nhìn quay cuồng. Nheo mắt lại, tôi tập trung vào chiếc bánh muffin còn nguyên vẹn. “Hương việt quất tự nhiên” phủ lớp bóng giả tạo bên trong lớp vỏ bọc nhựa. Tôi với tay chạm vào nó, lớp vỏ sột soạt dưới đầu ngón tay. Tôi nhìn hai bàn tay mình như thể chúng tách rời khỏi cơ thể, run rẩy vì phải gắng sức xé một lớp vỏ bọc đơn giản.</p>
 <p class="para-vi-sub">Mùi ngọt lịm của bánh nướng xộc vào mũi ngay khi chiếc bánh muffin được giải thoát, và đôi mắt sưng húp của tôi rớm lệ. Kiệt sức, tôi ngả người xuống gối, nhưng tôi không thể ngủ được.</p>
 
 <p class="para-en">I lie motionless, Benny’s words playing on repeat. Because she knows I’m in love with you. My heart aches as time reverses itself, all the way back to the flaming margaritas, to the first mention of TSMSYL. In hindsight, it’s clear how we ended up here, but who could’ve known back then? We didn’t throw a pebble into a lake. We shot a rocket, and that rocket hurtled us into the stratosphere. Before we knew it, we were all trapped in space.</p>

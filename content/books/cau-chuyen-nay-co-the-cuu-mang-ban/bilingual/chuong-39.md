@@ -82,7 +82,8 @@
 <hr class="scene-break"/>
 
 <p class="para-en">Let’s say you’re at a crossroads. There’s no going back where you came from, there’s only forward, and both roads begin with a terrifying tunnel, so dark and twisty it’s impossible to know what’s on the other side. How do you choose?</p>
-<p class="para-vi-sub"><i>Giả sử bạn đang đứng ở một ngã tư đường, không thể quay lại nơi bạn đã đến.</i></p>
+<p class="para-vi-sub">Cơ thể lắc lư theo chiếc xe khi nó xóc nảy trên đường về, tôi nhắm mắt lại và viết thầm trong đầu một bức thư gửi Benny.</p>
+<p class="para-vi-sub"><i>Giả sử bạn đang đứng ở một ngã tư đường. Không thể quay lại nơi bạn đã đến, chỉ có thể tiến về phía trước, và cả hai con đường đều bắt đầu bằng một đường hầm đáng sợ, tối tăm và ngoằn ngoèo đến mức không thể biết bên kia có gì. Bạn sẽ chọn thế nào?</i></p>
 
 <p class="para-en">Xander coddled me when I was pregnant. No task was too small to take off my plate. He touched my belly a thousand times a day. Sang to my womb. Rubbed my feet. Brought me any food I desired. I was rarely nauseated, just tired. Tired and panicked because I had no idea what I was going to do with a real live baby.</p>
 <p class="para-vi-sub">Xander cưng chiều tôi hết mực khi tôi mang thai: không có công việc nào là quá nhỏ để anh ấy không gánh vác thay tôi, anh ấy chạm vào bụng tôi hàng nghìn lần mỗi ngày, hát cho bào thai nghe, xoa bóp bàn chân cho tôi, mang cho tôi bất kỳ món ăn nào tôi thèm. Tôi hiếm khi bị buồn nôn, chỉ thấy mệt mỏi, mệt mỏi và hoảng loạn vì tôi chẳng có chút ý tưởng nào về việc mình sẽ phải làm gì với một đứa trẻ sơ sinh bằng xương bằng thịt.</p>

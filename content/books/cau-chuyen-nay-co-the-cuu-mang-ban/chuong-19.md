@@ -74,7 +74,7 @@
 
 <p class="p">Luna và tôi suýt phun cả ngụm rượu vang ra ngoài.</p>
 
-<p class="p">Benny là người đầu tiên phản ứng bằng giọng thực tế: “Cậu đùa à?”</p>
+<p class="p">Benny là người đầu tiên phản ứng bằng lời nói thực sự: “Cậu đùa à?”</p>
 
 <p class="p">“Hoàn toàn nghiêm túc.” Xander vắt chéo đôi chân trong chiếc quần âu màu trắng và đưa tay vuốt mái tóc vàng mượt mà của mình. “Hai cậu giống như một nguồn năng lượng sống động vậy. Cơn sốt này có thể chỉ kéo dài thêm một năm nữa, hoặc có thể là hai năm. Tại sao không tận dụng nó? Tại sao không chơi lớn một phen?”</p>
 

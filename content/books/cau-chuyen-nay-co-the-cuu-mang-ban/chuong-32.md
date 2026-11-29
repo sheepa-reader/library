@@ -4,7 +4,7 @@
 
 <p class="p1">Nhiệt độ trong phòng thẩm vấn số ba lúc thì quá nóng, lúc lại quá lạnh. Lúc này, điều hòa đang thổi vù vù, nhưng chẳng mấy chốc nó sẽ tắt và cái nóng ngoài trời sẽ ngấm qua những bức tường cách âm như một thứ độc chất không mùi.</p>
 
-<p class="p">Cho đến nay, tất cả những gì tôi biết được là Xander được phát hiện đã chết bên chiếc xe cổ MG đời 1964 trong Rừng Quốc gia Angeles. Vào một thời điểm nào đó trong đêm thứ Ba, anh ta đã lái xe lệch khỏi một khúc cua và gặp tai nạn tại một vị trí không thể nhìn thấy từ đường cái. Một người đi bộ đường dài đã phát hiện ra anh ta vào chiều nay. Tôi tiếp nhận thông tin này với sự sợ hãi dâng trào: “Còn Joy thì sao? Cô ấy có ở trong xe cùng anh ta không?”</p>
+<p class="p">Cho đến nay, tất cả những gì tôi biết được là Xander được phát hiện đã chết bên chiếc xe MG trong Rừng Quốc gia Angeles. Vào một thời điểm nào đó trong đêm thứ Ba, anh ta đã lái xe lệch khỏi một khúc cua và gặp tai nạn tại một vị trí không thể nhìn thấy từ đường cái. Một người đi bộ đường dài đã phát hiện ra anh ta vào chiều nay. Tôi tiếp nhận thông tin này với sự sợ hãi dâng trào: “Còn Joy thì sao? Cô ấy có ở trong xe cùng anh ta không?”</p>
 
 <p class="p">“Vẫn chưa rõ.”</p>
 
@@ -12,7 +12,7 @@
 
 <p class="p">“Chúng tôi không loại trừ khả năng đó.” Giọng bà ấy không hề tử tế nhưng cũng chẳng ác ý. “Chúng tôi đang có một đội tìm kiếm khu vực đó ngay lúc này.”</p>
 
-<p class="p">Tôi tiếp thu thông tin đó, máu đập thình thịch trong tai. Bằng cách nào đó, điều này chẳng khiến tôi cảm thấy khá hơn chút nào. Điều hòa tắt ngấm, khiến không khí đọng lại: “Người hàng xóm của cô ấy, ông Emil? Bà đã nói chuyện với ông ấy rồi phải không? Tối qua ông ấy có nói gì đó…” Tôi khựng lại. Có phải là tối qua không? Tôi dụi mắt, chớp mắt để lấy lại tiêu cự. “Về chiếc xe cổ MG đời 1964. Ông ấy đã lo lắng, bởi vì đó là một chiếc xe mui trần cổ, ông ấy lo lắng rằng nó có thể gặp một số vấn đề. Có phải chuyện đó đã xảy ra không?”</p>
+<p class="p">Tôi tiếp thu thông tin đó, máu đập thình thịch trong tai. Bằng cách nào đó, điều này chẳng khiến tôi cảm thấy khá hơn chút nào. Điều hòa tắt ngấm, khiến không khí đọng lại: “Người hàng xóm của cô ấy, ông Emil? Bà đã nói chuyện với ông ấy rồi phải không? Tối qua ông ấy có nói gì đó…” Tôi khựng lại. Có phải là tối qua không? Tôi dụi mắt, chớp mắt để lấy lại tiêu cự. “Về chiếc xe MG. Ông ấy đã lo lắng, bởi vì đó là một chiếc xe mui trần cổ, ông ấy lo lắng rằng nó có thể gặp một số vấn đề. Có phải chuyện đó đã xảy ra không?”</p>
 
 <p class="p">Bà ấy ghi chép lại điều này, rồi chăm chú nhìn tôi: “Tôi hỏi anh một câu nhé. Anh sở hữu bao nhiêu bình cứu hỏa?”</p>
 
@@ -26,7 +26,7 @@
 
 <p class="p">“Có một cái ở văn phòng dưới tầng…” Tôi bỏ lửng câu nói. “Chuyện này có liên quan gì đến vụ tai nạn không? Đã có hỏa hoạn xảy ra à?”</p>
 
-<p class="p">Keller liếc nhìn Price mặt búng ra sữa, người đang khoanh tay ngồi trên một chiếc ghế kêu cót két ở cuối chiếc bàn ép mặt nhựa. Sự im lặng kéo dài, và các chi tiết bắt đầu thấm dần: Xander được tìm thấy <i>bên cạnh</i> chiếc xe cổ MG đời 1964, trong rừng, không nhìn thấy từ đường cái. Tôi nhận ra rằng có một thông tin rất quan trọng mà họ đã giấu giếm: “Chính xác thì,” tôi hỏi, “Xander đã chết như thế nào?”</p>
+<p class="p">Keller liếc nhìn Price mặt búng ra sữa, người đang khoanh tay ngồi trên một chiếc ghế kêu cót két ở cuối chiếc bàn ép mặt nhựa. Sự im lặng kéo dài, và các chi tiết bắt đầu thấm dần: Xander được tìm thấy <i>bên cạnh</i> chiếc xe MG, trong rừng, không nhìn thấy từ đường cái. Tôi nhận ra rằng có một thông tin rất quan trọng mà họ đã giấu giếm: “Chính xác thì,” tôi hỏi, “Xander đã chết như thế nào?”</p>
 
 <p class="p">“Chúng tôi vẫn đang chờ kết quả từ bên pháp y,” Keller nói.</p>
 
@@ -53,6 +53,8 @@
 <p class="p">Nhưng bây giờ thì không thể quay đầu lại được nữa. Tôi rút chiếc USB từ trong túi ra và đưa cho bà ấy.</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Họ bảo tôi không nhất thiết phải ở lại. “Anh không <i>bị bắt giữ</i>,” Price nói kèm động tác ngoặc kép ngón tay đầy bất an, rồi nói thêm rằng nhiều khả năng họ sẽ gọi tôi quay lại thẩm vấn thêm sau khi đọc xong. Vậy nên tôi ngồi đợi, tim đập thình thịch và làn da râm ran vì sốt ruột. Tôi muốn được ra ngoài tìm kiếm. Tất cả chúng tôi đáng lẽ phải đang ở ngoài tìm kiếm mới phải.</p>
 
 <p class="p">Được một tiếng đồng hồ, một viên cảnh sát khác mang cho tôi một ly cà phê. Tôi hỏi sẽ còn phải đợi bao lâu nữa, và anh ta nhún vai: “Tôi vừa mới đến thôi.”</p>
 

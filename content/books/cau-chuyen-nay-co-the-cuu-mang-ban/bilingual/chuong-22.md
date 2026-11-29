@@ -172,6 +172,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">While the woman speaks, a compact blue Kia slows in front of my house. The driver idles for a moment and then turns into my driveway.</p>
+<p class="para-vi-sub">Cậu ấy nói đúng. Có ba người lận, một trong số họ là một phụ nữ trẻ đang đứng nói thẳng vào ống kính máy quay. Nhìn họ qua khe rèm chớp khiến da gà tôi nổi rần rật dọc hai cánh tay.</p>
 <p class="para-vi-sub">Trong khi người phụ nữ đang nói chuyện, một chiếc xe Kia màu xanh nhỏ gọn đi chậm lại trước nhà tôi. Người lái xe dừng lại một lát rồi rẽ vào đường lái xe nhà tôi.</p>
 
 <p class="para-en">“Oh no you didn’t,” I growl. I’m about to run out there to give them a piece of my mind when the driver steps out.</p>

@@ -116,6 +116,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Tôi nằm úp mặt xuống giường suốt một tiếng đồng hồ sau khi Luna rời đi. Lẽ ra tôi nên ngậm cái miệng ngu ngốc của mình lại. Tôi tự nhủ mình không muốn có bí mật nào giữa hai đứa, nhưng điều tôi thực sự muốn là cô ấy nói với tôi rằng tôi chưa làm hỏng mọi thứ. Rằng mọi chuyện rồi sẽ ổn thôi.</p>
+
 <p class="p">Và tất nhiên là cô ấy không thể làm thế được rồi.</p>
 
 <p class="p">Chắc là tôi đã thiếp đi, bởi vì lần tiếp theo mở mắt ra, có cả nước dãi chảy trên ga giường. Ánh sáng bên ngoài chói chang đến bỏng rát, tóc tôi đẫm mồ hôi, và tất cả những gì tôi muốn lúc này là uống cạn một bình nước lớn rồi chìm vào giấc ngủ trở lại. Nhưng ngay giây phút tôi kiểm tra điện thoại, tôi nhận ra đây không phải là một lựa chọn. Sự mất tích của Joy đang là tin tức quốc tế, và hàng loạt tin nhắn đang đổ về từ mọi nguồn có thể tưởng tượng được. Bao gồm cả, hơi thở tôi chợt nghẹn lại, một loạt tin nhắn từ mẹ của Joy.</p>
@@ -188,7 +190,7 @@
 
 <p class="p">Bây giờ tôi mở máy tính của Joy lên và nhấp vào thư mục mà tôi tìm thấy tối qua: XYZ.</p>
 
-<p class="p">Tôi kiểm tra lại dấu thời gian. Các tin nhắn của Joy được gửi hai phút sau khi cô ấy tạo thư mục đó. Cảm giác tê rần lan khắp chân tay khi tôi mở máy tính của chính mình và thực hiện một tìm kiếm có mục tiêu. Nó đây rồi, được sao chép vào thư mục đám mây của <i>TSMSYL Corp</i> mà chỉ có tôi và Joy dùng chung.</p>
+<p class="p">Tôi kiểm tra lại dấu thời gian. Các tin nhắn của Joy được gửi hai phút sau khi cô ấy tạo thư mục đó. Cảm giác tê rần lan khắp chân tay khi tôi mở máy tính của chính mình và thực hiện một tìm kiếm có mục tiêu. Nó đây rồi, được sao chép vào thư mục đám mây của <i>TSMSYL</i> mà chỉ có tôi và Joy dùng chung.</p>
 
 <p class="p">XYZ. Một tiêu đề đủ nhỏ và vô hại để không bị chú ý.</p>
 

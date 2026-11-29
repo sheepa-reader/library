@@ -182,10 +182,10 @@
 
 <p class="p">Sau đó, nhiều giờ sau, tôi về nhà và quát mắng Xander, rồi anh ấy khóc và nói với tôi rằng anh ấy rất xin lỗi, anh ấy chỉ đang cố gắng bảo vệ tôi, rằng tôi rất mong manh và anh ấy không hề có ý định kéo dài chuyện đó lâu đến thế. Tôi không tin anh ấy, nhưng dù sao tôi vẫn để anh ấy ôm lấy mình, và khi anh ấy ngừng khóc, tôi bắt anh ấy phải hứa sẽ không bao giờ làm thế nữa, tuyệt đối không bao giờ, và anh ấy thề trên cả tính mạng của mình rằng anh ấy chỉ luôn muốn điều tốt nhất cho tôi, rằng anh ấy yêu tôi rất nhiều, rất rất nhiều. Anh ấy nhắc tôi nhớ rằng mọi chuyện cũng rất khó khăn đối với anh ấy, và cuối cùng tôi đã nhượng bộ vì anh ấy nói đúng. Mọi chuyện khó khăn cho cả hai chúng tôi. Việc duy nhất có thể làm là tiến về phía trước.</p>
 
-<p class="p">Nhưng vào khoảnh khắc này, khi đang nắm lấy bàn tay của Benny trong chiếc ghế dài được thắp đèn lấp lánh tại quán El Coyote, tôi không nghĩ đến tương lai hay quá khứ. Tôi chỉ nghĩ đến việc mình biết ơn nhường nào khi được ban cho cơ thể này cùng cơ hội thứ hai.</p>
+<p class="p">Nhưng vào khoảnh khắc này, khi đang nắm lấy bàn tay của Benny trong chiếc ghế dài được thắp đèn lấp lánh tại quán El Coyote, tôi không nghĩ đến tương lai hay quá khứ. Tôi chỉ nghĩ đến việc mình biết ơn nhường nào khi được ban cho cơ hội thứ hai.</p>
 
 <p class="p">Benny nhìn chằm chằm vào tôi khi nhấm nháp ly margarita, một biểu cảm mơ màng thoáng hiện trên khuôn mặt cậu ấy.</p>
 
 <p class="p">Tôi không thể kìm được mà mỉm cười: “Gì thế?”</p>
 
-<p class="p">“Tớ có ý tưởng này,” cậu ấy nói. “Về một podcast với tên gọi <i>Câu Chuyện Này Có Thể Cứu Mạng Bạn</i>.”</p>
+<p class="p">“Tớ có ý tưởng này,” cậu ấy nói. “Về một chương trình podcast.”</p>

@@ -128,7 +128,7 @@
 <p class="para-vi-sub">“Thế cái gì vậy?” Sarah hỏi khi âm thanh hỗn độn vẫn tiếp tục vang lên trong bản ghi.</p>
 
 <p class="para-en">“Silverfish.” I watch the waveform scrolling across the laptop screen. “Dozens of them. Coming through the crack under her door.”</p>
-<p class="para-vi-sub">“Bọ đuôi bật.” Tôi nhìn biểu đồ âm thanh đang chạy dọc trên màn hình máy tính xách tay. “Hàng tá con, chui qua khe hở bên dưới cửa phòng cô ấy.”</p>
+<p class="para-vi-sub">“Bọ bạc.” Tôi nhìn biểu đồ âm thanh đang chạy dọc trên màn hình máy tính xách tay. “Hàng tá con, chui qua khe hở bên dưới cửa phòng cô ấy.”</p>
 
 <p class="para-en">More shuffling sounds as Joy and I remove the bugs with tissues. Joy’s at least ten feet away from the mic when she says, “Remember how bad the silverfish were at Chez Moi?”</p>
 <p class="para-vi-sub">Lại thêm tiếng sột soạt khi Joy và tôi dùng khăn giấy bắt mấy con bọ ra. Joy đứng cách micro ít nhất ba mét rưỡi khi cô ấy nói: “Cậu có nhớ lũ bọ bạc tệ hại thế nào ở Chez Moi không?”</p>

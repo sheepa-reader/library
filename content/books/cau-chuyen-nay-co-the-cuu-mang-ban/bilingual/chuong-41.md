@@ -133,6 +133,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“How was the doctor?” she asks. “Did you get what you need?”</p>
+<p class="para-vi-sub">Không rõ là mấy giờ khi Mitali ghé qua. Ánh sáng bên ngoài xám xịt, nghĩa là có thể đang là buổi sáng, buổi đêm, hoặc giữa trưa bị một đám mây bay ngang che khuất, nhưng tôi chẳng bận tâm. Em ấy mỉm cười nhìn xuống tôi, hai má ửng hồng, mặc đúng chiếc áo nỉ xanh navy và quần jeans bó như đêm chúng tôi gặp nhau.</p>
 <p class="para-vi-sub">“Buổi gặp bác sĩ thế nào chị?” Em ấy hỏi. “Chị đã lấy được những gì mình cần chưa?”</p>
 
 <p class="para-en">I consider telling her but decide I don’t want to talk about it.</p>

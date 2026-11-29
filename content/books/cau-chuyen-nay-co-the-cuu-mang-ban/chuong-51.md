@@ -30,7 +30,7 @@
 
 <p class="p">Tôi vòng tay ôm lấy cô ấy, rồi nhìn qua khe hở để phóng tầm mắt ra phía trước. Gần như tất cả những người chúng tôi quen biết đều có mặt ở đây, ngồi ngay hàng ghế đầu tiên được bọc nỉ đỏ: bố mẹ của Joy, những người chưa từng để lọt một ngày nào trôi qua mà không trò chuyện với cô ấy kể từ khi họ trở về sau chuyến du lịch biển; cố vấn tài chính của chúng tôi, Alex; người dắt chó dạo của chúng tôi; toàn bộ đội bóng ném kể từ những ngày đầu chúng tôi chập chững lập nghiệp ở Los Angeles.</p>
 
-<p class="p">Xa hơn ở hàng ghế phía dưới là Sarah cùng bạn trai mới của con bé, và tôi dự định sẽ tra khảo anh ta ngay khi chúng tôi có chút thời gian riêng tư. Ngồi bên cạnh họ là trợ lý nghiên cứu, quản trị trang web, quản lý mạng xã hội và đội ngũ phụ trách hàng lưu niệm của chúng tôi, tất cả bọn họ giờ đây đều có quyền lựa chọn làm việc trực tiếp tại văn phòng bất cứ lúc nào họ muốn. Không còn những cánh cửa khép kín tại <i>TSMSYL Corp</i>, không còn những bí mật nào nữa, chẳng còn ai phải trốn tránh ai.</p>
+<p class="p">Xa hơn ở hàng ghế phía dưới là Sarah cùng bạn trai mới của con bé, và tôi dự định sẽ tra khảo anh ta ngay khi chúng tôi có chút thời gian riêng tư. Ngồi bên cạnh họ là trợ lý nghiên cứu, quản trị trang web, quản lý mạng xã hội và đội ngũ phụ trách hàng lưu niệm của chúng tôi, tất cả bọn họ giờ đây đều có quyền lựa chọn làm việc trực tiếp tại văn phòng bất cứ lúc nào họ muốn. Không còn những cánh cửa khép kín tại <i>TSMSYL</i>, không còn những bí mật nào nữa, chẳng còn ai phải trốn tránh ai.</p>
 
 <p class="p">“Tối nay trông Carlotta đẹp tuyệt trần,” Joy nói.</p>
 
@@ -57,6 +57,8 @@
 <p class="p">Thật là siêu thực khi ở đây, chia sẻ khoảnh khắc này với những người hâm mộ sau tất cả những gì chúng tôi đã trải qua. Chúng tôi lắng nghe, trái tim đập thình thịch, khi người dẫn chương trình bắt đầu phần giới thiệu của cô ấy, và tôi nắm lấy tay Joy khi tên của chúng tôi được gọi lên. Khi chúng tôi bước qua tấm màn rèm, khán giả đứng dậy, vỗ tay, hò reo và nhảy cẫng lên: tiếng hò reo kéo dài lâu đến mức Joy và tôi không thể kìm được mà bật cười. Chúng tôi bảo họ dừng lại, thế là quá đủ rồi, chúng tôi không đáng được như vậy, nhưng họ vẫn tiếp tục vỗ tay.</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Khi buổi giao lưu kết thúc, khi chúng tôi đã đọc trích đoạn các chương mở đầu, trả lời câu hỏi, ký tặng cả nghìn cuốn sách, cùng gia đình và bạn bè nâng ly champagne ăn bánh cupcake tại Câu lạc bộ Orpheum, và khi chúng tôi đã đóng cửa nhà hát lịch sử ấy lại, tôi đưa Joy về nhà của tôi—nhà của chúng tôi—rồi cả hai chuẩn bị đi ngủ.</p>
 
 <p class="p">Khi chúng tôi đang đánh răng, điện thoại của tôi trên quầy reo lên: một tin nhắn gửi cho cả hai chúng tôi từ Luna: <span class="mess">Lại xin lỗi vì tối nay tớ không đến được. Nghe nói hai người tuyệt lắm. Chúc mừng nhé!</span></p>
 

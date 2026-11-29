@@ -28,6 +28,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Luna nhắn thêm bốn tin nữa trong lúc tôi, Mallory và Quinn chuyển các manh mối gửi về cho cảnh sát và nối đường dây tiếp nhận tin báo của chúng tôi với họ. Mỗi lần tên cô ấy hiện lên màn hình, Mallory lại liếc xéo tôi. “Anh sẽ trả lời mà,” tôi nói.</p>
+
 <p class="p">Tôi không có lấy một phút để thở cho đến tận hai giờ sáng, và đến lúc đó thì lượng tin nhắn mới bắt đầu thưa dần. Cả ba chúng tôi đều đang thiu thiu ngủ trên ghế sofa thì điện thoại của tôi lại reo lên lúc sáu giờ.</p>
 
 <p class="p">“Anh biết được gì rồi?” Luna hỏi ngay giây phút tôi nhấc máy.</p>
@@ -55,6 +57,8 @@
 <p class="p">“Em sẽ qua đó trong một tiếng nữa. Chuyện này không nói qua điện thoại được.”</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Chuông cửa reo lên, và tôi giật mình bật dậy khỏi bàn ăn sáng, nơi tôi đang gục đầu lên cánh tay nghỉ tạm. Cơ thể tôi râm ran bối rối khi nhận ra ánh mặt trời đang lên. Đã bảy giờ sáng. Bằng giọng nói quá to so với buổi sáng sớm, Quinn gọi bầy chó đang phấn khích quá mức ra sân sau, còn tôi loạng choạng ra mở cửa cho Luna, người đang mặc chiếc quần legging đỏ tươi và áo ba lỗ trắng, tay ôm khay cà phê cùng một túi giấy.</p>
 
 <p class="p">“Trông anh tơi tả quá đấy,” cô ấy nói.</p>
 

@@ -34,6 +34,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Chúng tôi đọc liền một mạch không ngừng nghỉ, không nhúc nhích, thậm chí không dám thở, cho đến khi chạm tới trang cuối cùng.</p>
+
 <p class="p"><i>Tôi vẫn còn sợ hãi.</i></p>
 
 <p class="p">Trái tim tôi đập thình thịch như búa bổ trong lồng ngực.</p>
@@ -153,6 +155,8 @@
 <p class="p">Đó là lần cuối cùng tôi gặp cô ấy. Cô ấy không bao giờ trả lời tin nhắn của tôi nữa, và tập thu âm đó cũng biến mất.</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Tôi đang chìm đắm trong ký ức này thì điện thoại di động reo lên.</p>
 
 <p class="p">Là bà Keller gọi. Đầu óc tôi vẫn còn đang ong ong, tôi mất một giây để định thần lại. Tôi bật loa ngoài để Sarah có thể nghe thấy: “Đã có tin tức gì chưa bà?”</p>
 

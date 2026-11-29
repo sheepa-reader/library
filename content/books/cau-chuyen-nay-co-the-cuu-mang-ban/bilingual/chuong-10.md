@@ -43,6 +43,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">But I don’t have a moment to breathe until 2:00 a.m., and by then the messages have stopped. We’re all half dozing on the couch when my phone rings again at six.</p>
+<p class="para-vi-sub">Luna nhắn thêm bốn tin nữa trong lúc tôi, Mallory và Quinn chuyển các manh mối gửi về cho cảnh sát và nối đường dây tiếp nhận tin báo của chúng tôi với họ. Mỗi lần tên cô ấy hiện lên màn hình, Mallory lại liếc xéo tôi. “Anh sẽ trả lời mà,” tôi nói.</p>
 <p class="para-vi-sub">Tôi không có lấy một phút để thở cho đến tận hai giờ sáng, và đến lúc đó thì lượng tin nhắn mới bắt đầu thưa dần. Cả ba chúng tôi đều đang thiu thiu ngủ trên ghế sofa thì điện thoại của tôi lại reo lên lúc sáu giờ.</p>
 
 <p class="para-en">“What do you know?” Luna says the second I answer.</p>
@@ -84,6 +85,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“You look terrible,” she says.</p>
+<p class="para-vi-sub">Chuông cửa reo lên, và tôi giật mình bật dậy khỏi bàn ăn sáng, nơi tôi đang gục đầu lên cánh tay nghỉ tạm. Cơ thể tôi râm ran bối rối khi nhận ra ánh mặt trời đang lên. Đã bảy giờ sáng. Bằng giọng nói quá to so với buổi sáng sớm, Quinn gọi bầy chó đang phấn khích quá mức ra sân sau, còn tôi loạng choạng ra mở cửa cho Luna, người đang mặc chiếc quần legging đỏ tươi và áo ba lỗ trắng, tay ôm khay cà phê cùng một túi giấy.</p>
 <p class="para-vi-sub">“Trông anh tơi tả quá đấy,” cô ấy nói.</p>
 
 <p class="para-en">I can smell her lavender lotion as she whooshes past me into the house. Before I’ve rubbed the cobwebs from my eyes, she’s set her bag down on the coffee table, handed out drinks, and reintroduced herself to Mallory and Quinn. She’s met them only once before, when they were in town at the start of our tour.</p>

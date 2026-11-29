@@ -50,6 +50,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Có tiếng gõ cửa. Các cơ bắp của tôi không chịu nghe lời và trần nhà đang quay cuồng.</p>
+
 <p class="p">Tôi nói dối: “Em đang không mặc gì cả.” Âm thanh thốt ra nghe như tiếng lẩm bẩm gần như không thể nghe thấy. Tôi liếm môi và nâng cao giọng: “Chị cứ để ngoài hành lang giúp em ạ.”</p>
 
 <p class="p">Giọng Gloria vọng vào: “Chị sẽ đợi.”</p>
@@ -57,6 +59,8 @@
 <p class="p">Tôi chìm sâu hơn vào chiếc gối.</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Cô ấy lại gõ cửa lần nữa.</p>
 
 <p class="p">“Em ra ngay đây,” tôi lầm bầm, lăn người xuống sàn. Tôi bò lê lết qua phòng và vịn chặt lấy tường khi mở cửa.</p>
 
@@ -83,6 +87,8 @@
 <p class="p">Tôi mệt mỏi đến mức chẳng thể suy nghĩ thông suốt. Sự kiệt sức này giống như một hình phạt vậy. Thứ thốt ra cuối cùng là: “Phòng máy tính ạ?”</p>
 
 <hr class="scene-break"/>
+
+<p class="p">“Phòng máy tính” là một cách gọi quá hào phóng dành cho căn phòng chật hẹp chỉ kê vừa hai bộ máy tính để bàn. Ngồi trước chiếc máy đời mới hơn là một cô gái trẻ đeo dấu chấm bindi màu đỏ rượu vang, mặc áo nỉ xanh navy và quần jeans bó. Cô bé ngước nhìn tôi, mắt mở to khi thấy khuôn mặt và vết bầm của tôi. Cô bé húng hắng ho để che giấu vẻ ngạc nhiên, rồi nét mặt chuyển sang vẻ thờ ơ gượng gạo. Tôi chỉ tay vào màn hình đen sì của chiếc máy đang bỏ trống. “Máy này có dùng được không?”</p>
 
 <p class="p">Cô bé nhún vai: “Lẽ ra chúng không được tắt đâu. Khởi động mất cả đời mới xong được.”</p>
 

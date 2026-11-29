@@ -1,10 +1,12 @@
 <h2 class="h2-1 text-center" align="center" id="ch48">Joy Moore</h2>
 
-<p class="p-name text-center" align="center"><b>Ngày Chủ Nhật</b></p>
+<p class="p-name text-center" align="center"><b>Ngày Thứ Bảy</b></p>
 
-<p class="p1">Tôi có cảm giác như mình đang lơ lửng. Thật kỳ lạ làm sao, khi mà tôi chẳng thể cử động nổi chân tay. Người y tá, hoặc bác sĩ, hay bất cứ ai vừa ở đây, đã hỏi tôi có biết hôm nay là ngày mấy không và tôi bật cười. Bật cười đấy nhé! Tôi chịu chẳng biết hôm nay là ngày mấy. Đã bao ngày nay tôi chẳng hề hay biết điều đó. Chuyện này cũng làm tôi buồn cười nốt. Người tôi nối đủ thứ dây dợ máy móc, tiếng bíp và ống truyền, và đây là lúc tôi cảm thấy khỏe khoắn nhất suốt bao lâu nay. Tôi chẳng buồn ngủ tẹo nào cả. Tôi có thể thức trắng suốt <i>Câu Chuyện Này Có Thể Cứu Mạng Bạn</i>…</p>
+<p class="p1">Tôi có cảm giác như mình đang lơ lửng. Thật kỳ lạ làm sao, khi mà tôi chẳng thể cử động nổi chân tay. Người y tá, hoặc bác sĩ, hay bất cứ ai vừa ở đây, đã hỏi tôi có biết hôm nay là ngày mấy không và tôi bật cười. Bật cười đấy nhé! Tôi chịu chẳng biết hôm nay là ngày mấy. Đã bao ngày nay tôi chẳng hề hay biết điều đó. Chuyện này cũng làm tôi buồn cười nốt. Người tôi nối đủ thứ dây dợ máy móc, tiếng bíp và ống truyền, và đây là lúc tôi cảm thấy khỏe khoắn nhất suốt bao lâu nay. Tôi chẳng buồn ngủ tẹo nào cả. Tôi có thể thức trắng để…</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Tôi tỉnh dậy. Cổ họng tôi rát bỏng, và cô y tá—hay bác sĩ gì đó—hỏi tôi có biết hôm nay là thứ mấy không. Tôi bật cười. Tôi chẳng biết hôm nay là thứ mấy. Đã nhiều ngày rồi tôi không biết ngày tháng là gì. Nghĩ đến đó tôi lại bật cười. Người tôi bị gắn chằng chịt ống dây. Vùng bụng dưới hơi âm ỉ khó chịu, và tôi chợt nhận ra mình hoàn toàn không hiểu tại sao mình lại ở đây.</p>
 
 <p class="p">“Tại sao tôi lại ở đây thế?” Tôi hỏi y tá hoặc bác sĩ hoặc bất cứ ai đang đứng đó.</p>
 
@@ -15,6 +17,8 @@
 <p class="p">“Để tôi giúp cô cảm thấy dễ chịu hơn.” Anh ta làm gì đó, và tôi chẳng còn cảm thấy gì nữa. Hoặc có lẽ nói chẳng cảm thấy gì là sai. Chắc chắn là có cảm giác gì đó chứ. Hoặc sự vắng mặt của một thứ gì đó chăng? Đây là lúc tôi cảm thấy khỏe khoắn nhất suốt bao lâu nay. Tôi thậm chí còn chẳng mệt mỏi chút nào. Tôi có thể thức trắng suốt…</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Tôi tỉnh dậy trong bệnh viện. Đây là điều đầu tiên tôi nhận ra. Điều thứ hai là đám ống dây. Tôi được nối với máy theo dõi, dây truyền dịch và đủ thứ khác chẳng biết tên. Tôi hầu như không nuốt nổi vì cổ họng khô khốc.</p>
 
 <p class="p">“Có ai ở đây không?” Tôi khàn giọng lên tiếng.</p>
 

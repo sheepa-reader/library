@@ -60,6 +60,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Đưa tay che nắng, mười người chúng tôi đứng thành vòng tròn trang nghiêm tự giới thiệu bản thân. Tôi lập tức quên sạch tên mọi người và thấy biết ơn khi Mallory đứng ra dẫn đầu, đưa cả nhóm rời khỏi bãi đậu xe. Các nhóm khác tách ra đi theo những hướng khác nhau, còn tôi tụt lại cuối hàng cùng Quinn và Sarah, hai người chưa từng gặp nhau trước hôm nay và đang nhanh chóng làm quen.</p>
+
 <p class="p">“Benny nói với chị là em sở hữu một tiệm bánh ngọt mang phong cách thập niên năm mươi phải không?” Em gái tôi hỏi, tôi thầm nghĩ con bé đang dùng những câu chuyện xã giao để đánh lạc hướng chúng tôi khỏi nhiệm vụ rùng rợn này. “Điều gì đã truyền cảm hứng cho ý tưởng đó vậy?”</p>
 
 <p class="p">“Bánh cupcake là niềm hạnh phúc được gói gọn trong lớp vỏ giấy, đối với em là vậy. Hơn nữa, em vốn đã rất chuộng phong cách rockabilly, nên…” Quinn đưa tay ra hiệu lên xuống trên người mình, từ son môi, khăn trùm đầu cho đến chiếc quần ngố đỏ rực. Giống như tôi, chị ấy không che cổ chân, và tôi đoán là chị ấy sẽ sớm cảm thấy hối hận vì đôi giày đế xuồng ấy chỉ trong vài phút nữa. “Em cứ nghĩ là tại sao lại không tận hưởng nó từ sự an toàn của thế kỷ hai mươi mốt nhỉ. Vẹn cả đôi đường: em vừa được thỏa thích diện thời trang mình thích, lại vừa không phải cùng Mallory đóng vai hai bà cô già ở chung nhà chỉ vì lý do tài chính.”</p>
@@ -128,7 +130,7 @@
 
 <p class="p">“Chị biết mình nói gì chứ. Điều đó không có nghĩa là hắn bớt khốn nạn đi đâu.” Chị ấy hạ thấp giọng khi nhóm người đi chậm lại và dừng chân ở khúc cua tiếp theo trên đường. “Chị biết hai đứa cũng nghĩ vậy mà.”</p>
 
-<p class="p">Cảm giác buồn nôn cuộn trào trong lồng ngực tôi. Tôi đã thực sự, tha thiết hy vọng rằng tôi và Sarah đã sai, nhưng được nghe điều này ngay lúc này, từ chính người em dâu của Xander, trong khi hắn ta đang biến mất một cách bất thường?</p>
+<p class="p">Cảm giác buồn nôn cuộn trào trong bụng tôi. Tôi đã thực sự, tha thiết hy vọng rằng tôi và Sarah đã sai, nhưng được nghe điều này ngay lúc này, từ chính người em dâu của Xander, trong khi hắn ta đang biến mất một cách bất thường?</p>
 
 <p class="p">“Tối qua chị và Mallory cãi nhau chuyện gì vậy?” Tôi chẳng thấy còn lý do gì để phải vòng vo tam quốc nữa. “Có phải vì Xander không? Về chuyện ly hôn á? Chị có biết hắn đã làm gì Joy không?”</p>
 
@@ -174,7 +176,7 @@
 
 <p class="p">Mallory hét lên gọi tôi: “Anh có xuống không đấy?”</p>
 
-<p class="p"><i>Gác mái, những vụ phanh thây, các thiết bị gia dụng.</i> Những mảnh ký ức trôi bồng bềnh trước mắt tôi. Tôi ngẩng đầu lên và tầm nhìn thu hẹp lại vào chuỗi người đang nặng nề lê bước xuống đồi: “Ôi chúa ơi.”</p>
+<p class="p"><i>Gác mái, những vụ phanh thây, các thiết bị gia dụng.</i> Những đốm mờ trôi bồng bềnh trước mắt tôi. Tôi ngẩng đầu lên và tầm nhìn thu hẹp lại vào chuỗi người đang nặng nề lê bước xuống đồi: “Ôi chúa ơi.”</p>
 
 <p class="p">“Sao thế anh?”</p>
 

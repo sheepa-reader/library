@@ -67,6 +67,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“Benny…” Luna says after a while.</p>
+<p class="para-vi-sub">Luna và Sarah tới nơi mười phút sau, và cả ba chúng tôi ngồi cùng nhau trên dãy ghế nhựa vinyl màu xanh dương, lần thứ hai chỉ trong vài ngày tôi phải ngồi trong phòng chờ cấp cứu. Sarah nắm lấy bàn tay lành lặn của tôi, còn tôi nhắm mắt lại, cố dồn toàn bộ năng lượng hướng về Joy, cầu mong cô ấy bình an vô sự.</p>
 <p class="para-vi-sub">“Anh Benny…” một lúc sau Luna lên tiếng.</p>
 
 <p class="para-en">“No. I’m not talking to you right now.”</p>
@@ -103,7 +104,7 @@
 <p class="para-vi-sub">“Nói tiếp đi.”</p>
 
 <p class="para-en">“It wasn’t supposed to be so complicated. She was just going to leave you the memoir so you knew what was happening, then hide out at the shelter while I served Xander with papers. But then she changed her mind, and got the big idea to tell you in person, in front of his cameras.”</p>
-<p class="para-vi-sub">“Mọi chuyện vốn không định rắc rối thế này. Cô ấy chỉ định để lại cho anh cuốn hồi ký để anh biết chuyện gì đang xảy ra, rồi trốn vào nhà lưu trú cho nạn nhân bạo lực gia đình trong lúc em tống giấy tờ ly hôn cho Xander. Nhưng rồi cô ấy đổi ý, và nảy ra ý tưởng lớn là sẽ tự mình nói cho anh biết ngay trước ống kính camera của hắn.”</p>
+<p class="para-vi-sub">“Mọi chuyện vốn không định rắc rối thế này. Cô ấy chỉ định để lại cho anh cuốn hồi ký để anh biết chuyện gì đang xảy ra, rồi trốn vào nhà lưu trú cho nạn nhân bạo lực gia đình trong lúc em tống đạt giấy tờ ly hôn cho Xander. Nhưng rồi cô ấy đổi ý, và nảy ra ý tưởng lớn là sẽ tự mình nói cho anh biết ngay trước ống kính camera của hắn.”</p>
 
 <p class="para-en">I recall a pixelated Joy staring up at the ceiling. “So she did know he was monitoring her.”</p>
 <p class="para-vi-sub">Tôi nhớ lại hình ảnh mờ ảo của Joy đang ngước nhìn lên trần nhà: “Thế ra cô ấy biết hắn đang giám sát mình.”</p>
@@ -207,6 +208,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">Sarah presses a calming hand to my back. “Is she going to be okay?”</p>
+<p class="para-vi-sub">Sarah đã kịp thuyết phục bác sĩ rằng chúng tôi là người nhà, nhờ vậy chúng tôi nhận được thông báo đầy đủ. Joy đã bị mất máu nghiêm trọng do sảy thai sót nhau. Các bác sĩ đã cố gắng cầm máu bằng thủ thuật nong và nạo, nhưng ca phẫu thuật gặp biến chứng do có vài khối u xơ tử cung kích thước lớn. Việc cắt bỏ những khối u này dẫn đến biến chứng nặng hơn, đến mức tình trạng xuất huyết trở nên nghiêm trọng tới nỗi phương án duy nhất được xác định là phẫu thuật cắt tử cung mở, và họ đang tiến hành ngay lúc này.</p>
 <p class="para-vi-sub">Sarah đặt bàn tay trấn an lên lưng tôi: “Chị ấy sẽ ổn chứ ạ?”</p>
 
 <p class="para-en">Beneath the doctor’s blue surgery cap is a hint of fire-red hair. She rubs her clavicle with a dry, cracked hand. “She’s lost a lot of blood. It’s good you found her when you did.”</p>

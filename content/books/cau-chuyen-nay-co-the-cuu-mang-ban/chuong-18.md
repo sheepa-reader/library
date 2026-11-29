@@ -80,6 +80,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Cố vấn tài chính của <i>TSMSYL</i>, Alex, gọi lại cho tôi hai mươi phút sau. Tôi không quen biết anh ta nhiều nên không đi vào chi tiết. Tôi chỉ hỏi về lệnh chuyển tiền bất thành, sau đó anh ta để tôi chờ máy suốt mấy phút dài đằng đẵng. Tôi đi đi lại lại quanh phòng cho đến khi anh ta quay lại.</p>
+
 <p class="p">“Lần cuối cùng anh đăng nhập vào tài khoản là khi nào?” Anh ta hỏi mà không hề xin lỗi hay giải thích xem nãy giờ mình đã làm gì.</p>
 
 <p class="p">“Một tiếng trước,” tôi nhắc lại. “Hoặc ít ra là tôi đã thử.”</p>
@@ -95,6 +97,8 @@
 <p class="p">Tôi cứ đinh ninh rằng anh ta đang ám chỉ cuộc gặp bí mật của tôi với Joy, nhưng giờ đây tôi đang nhìn những từ ngữ này dưới một lăng kính hoàn toàn khác: <span class="mess">CẬU ĐÃ LÀM CÁI QUÁI GÌ THẾ?</span></p>
 
 <hr class="scene-break"/>
+
+<p class="p">“Anh xin lỗi,” tôi nói khi Luna bảo cô ấy đang trên đường tới. “Anh không biết phải gọi cho ai khác.”</p>
 
 <p class="p">“Không sao đâu. Em đang ở gần khu vực đó sẵn mà.”</p>
 

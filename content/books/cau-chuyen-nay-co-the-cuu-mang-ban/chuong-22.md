@@ -114,6 +114,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Cậu ấy nói đúng. Có ba người lận, một trong số họ là một phụ nữ trẻ đang đứng nói thẳng vào ống kính máy quay. Nhìn họ qua khe rèm chớp khiến da gà tôi nổi rần rật dọc hai cánh tay.</p>
+
 <p class="p">Trong khi người phụ nữ đang nói chuyện, một chiếc xe Kia màu xanh nhỏ gọn đi chậm lại trước nhà tôi. Người lái xe dừng lại một lát rồi rẽ vào đường lái xe nhà tôi.</p>
 
 <p class="p">“Ôi đừng có mà làm thế,” tôi gầm gừ. Tôi định chạy ra ngoài để cho họ một trận thì người lái xe bước ra.</p>

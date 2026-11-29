@@ -113,7 +113,7 @@
 <p class="para-vi-sub">Luna và tôi suýt phun cả ngụm rượu vang ra ngoài.</p>
 
 <p class="para-en">Benny was the first to respond with actual words. “You’re joking, right?”</p>
-<p class="para-vi-sub">Benny là người đầu tiên phản ứng bằng giọng thực tế: “Cậu đùa à?”</p>
+<p class="para-vi-sub">Benny là người đầu tiên phản ứng bằng lời nói thực sự: “Cậu đùa à?”</p>
 
 <p class="para-en">“Not at all.” Xander crossed his white-trousered legs and ran a hand through his sleek blond hair. “You’re a live wire. This may only last another year, maybe two. Why not capitalize on it? Why not go big?”</p>
 <p class="para-vi-sub">“Hoàn toàn nghiêm túc.” Xander vắt chéo đôi chân trong chiếc quần âu màu trắng và đưa tay vuốt mái tóc vàng mượt mà của mình. “Hai cậu giống như một nguồn năng lượng sống động vậy. Cơn sốt này có thể chỉ kéo dài thêm một năm nữa, hoặc có thể là hai năm. Tại sao không tận dụng nó? Tại sao không chơi lớn một phen?”</p>

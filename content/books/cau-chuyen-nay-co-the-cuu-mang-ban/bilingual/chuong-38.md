@@ -32,7 +32,7 @@
 <p class="para-vi-sub">“Trang web,” Sarah lặp lại. “Lần cuối cùng anh xem trang web của mình là khi nào?”</p>
 
 <p class="para-en">“We handed that stuff over to the detectives on…” It takes me a second. “Thursday morning.”</p>
-<p class="para-vi-sub">“Bọn anh đã bàn giao những thứ đó cho các thám tử vào…” Tôi mất một giây suy nghĩ. “Sáng thứ Năm tuần trước.”</p>
+<p class="para-vi-sub">“Bọn anh đã bàn giao những thứ đó cho các thám tử vào…” Tôi mất một giây suy nghĩ. “Sáng thứ Năm.”</p>
 
 <p class="para-en">“But you still have access to it, right?”</p>
 <p class="para-vi-sub">“Nhưng anh vẫn có quyền truy cập vào nó chứ, phải không?”</p>
@@ -64,6 +64,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“Should we tell Keller?” she asks.</p>
+<p class="para-vi-sub">Tôi và Sarah ôm nhau thật lâu.</p>
 <p class="para-vi-sub">“Chúng ta có nên nói cho bà Keller biết không anh?” Con bé hỏi.</p>
 
 <p class="para-en">“Yes.” I break away and wipe my face with my sleeve. “No. Yes? What if it’s just a coincidence?”</p>

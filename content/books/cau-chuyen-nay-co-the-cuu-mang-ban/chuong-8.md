@@ -116,6 +116,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">“Đăng lên rồi,” Mallory nói, bước vào phòng khách cùng tôi. “Em cũng cập nhật cả trang web nữa.”</p>
+
 <p class="p">Một luồng thực tế lạnh lẽo ập đến trong tôi: “Thế còn mạng xã hội thì sao?”</p>
 
 <p class="p">Cô gật đầu.</p>

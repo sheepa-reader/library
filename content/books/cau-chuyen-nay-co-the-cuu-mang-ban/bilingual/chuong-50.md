@@ -107,7 +107,7 @@
 <p class="para-vi-sub">Ánh mắt bà ấy dịu lại, bà ấy gật đầu: “Cô có ý gì về lý do tại sao Xander lại lái xe xuyên qua Rừng Quốc gia Angeles vào đêm hôm đó không?”</p>
 
 <p class="para-en">“That was something he did,” I explain. “When we fought. He cooled down with a long drive. He loved that stupid MG.”</p>
-<p class="para-vi-sub">Tôi giải thích: “Đó là việc anh ấy thường làm mỗi khi chúng tôi cãi nhau: anh ấy giải tỏa bằng một chuyến đi dài. Anh ấy rất yêu chiếc xe cổ MG đời 1964 ngốc nghếch đó.”</p>
+<p class="para-vi-sub">Tôi giải thích: “Đó là việc anh ấy thường làm mỗi khi chúng tôi cãi nhau: anh ấy giải tỏa bằng một chuyến đi dài. Anh ấy rất yêu chiếc xe MG ngốc nghếch đó.”</p>
 
 <p class="para-en">“Did he always have a ten-pound fire extinguisher with him?”</p>
 <p class="para-vi-sub">“Có phải lúc nào anh ta cũng mang theo một bình chữa cháy nặng mười pound không?”</p>
@@ -178,6 +178,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“Hey.” I take his hand and tell him I’m better today. I’ll be okay.</p>
+<p class="para-vi-sub">Một cô y tá đánh thức tôi dậy để kiểm tra định kỳ, sau đó tôi nói chuyện với bác sĩ tâm lý, rồi tiếp theo là bác sĩ sản phụ khoa đi buồng. Thật kiệt sức khi phải giao tiếp với quá nhiều người sau ngần ấy ngày cô độc. Đến lúc Benny quay lại thăm, tôi đã mệt lả. Tôi nhìn vào đôi mắt ấm áp của cậu ấy, nhưng tôi có thể nhận ra cậu ấy đang căng thẳng.</p>
 <p class="para-vi-sub">“Chào cậu.” Tôi nắm lấy tay cậu ấy và bảo hôm nay tôi đã khá hơn rồi, tôi sẽ ổn thôi.</p>
 
 <p class="para-en">“It’s not that. I mean, I’m so, so glad to hear it, but…” He pulls up a chair. “Luna called me,” he says quietly. “She told me what you said to the cops, and I guess I’m a little…”</p>

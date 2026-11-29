@@ -47,7 +47,7 @@
 <p class="para-vi-sub">Tôi vòng tay ôm lấy cô ấy, rồi nhìn qua khe hở để phóng tầm mắt ra phía trước. Gần như tất cả những người chúng tôi quen biết đều có mặt ở đây, ngồi ngay hàng ghế đầu tiên được bọc nỉ đỏ: bố mẹ của Joy, những người chưa từng để lọt một ngày nào trôi qua mà không trò chuyện với cô ấy kể từ khi họ trở về sau chuyến du lịch biển; cố vấn tài chính của chúng tôi, Alex; người dắt chó dạo của chúng tôi; toàn bộ đội bóng ném kể từ những ngày đầu chúng tôi chập chững lập nghiệp ở Los Angeles.</p>
 
 <p class="para-en">Farther down the row is Sarah and her new boyfriend, whom I intend to grill as soon as we have a moment alone. Beside them is our research assistant, webmaster, social media manager, and merch team, all of whom now have the option to work in person whenever they want. There are no more closed doors at TSMSYL. No more secrets. No one to hide from.</p>
-<p class="para-vi-sub">Xa hơn ở hàng ghế phía dưới là Sarah cùng bạn trai mới của con bé, và tôi dự định sẽ tra khảo anh ta ngay khi chúng tôi có chút thời gian riêng tư. Ngồi bên cạnh họ là trợ lý nghiên cứu, quản trị trang web, quản lý mạng xã hội và đội ngũ phụ trách hàng lưu niệm của chúng tôi, tất cả bọn họ giờ đây đều có quyền lựa chọn làm việc trực tiếp tại văn phòng bất cứ lúc nào họ muốn. Không còn những cánh cửa khép kín tại <i>TSMSYL Corp</i>, không còn những bí mật nào nữa, chẳng còn ai phải trốn tránh ai.</p>
+<p class="para-vi-sub">Xa hơn ở hàng ghế phía dưới là Sarah cùng bạn trai mới của con bé, và tôi dự định sẽ tra khảo anh ta ngay khi chúng tôi có chút thời gian riêng tư. Ngồi bên cạnh họ là trợ lý nghiên cứu, quản trị trang web, quản lý mạng xã hội và đội ngũ phụ trách hàng lưu niệm của chúng tôi, tất cả bọn họ giờ đây đều có quyền lựa chọn làm việc trực tiếp tại văn phòng bất cứ lúc nào họ muốn. Không còn những cánh cửa khép kín tại <i>TSMSYL</i>, không còn những bí mật nào nữa, chẳng còn ai phải trốn tránh ai.</p>
 
 <p class="para-en">“Carlotta looks beautiful tonight,” Joy says.</p>
 <p class="para-vi-sub">“Tối nay trông Carlotta đẹp tuyệt trần,” Joy nói.</p>
@@ -88,6 +88,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">As we’re brushing our teeth, my phone dings on the counter. A text to both of us from Luna: Sorry again that I couldn’t make it tonight. Heard you were terrific. Congratulations!</p>
+<p class="para-vi-sub">Khi buổi giao lưu kết thúc, khi chúng tôi đã đọc trích đoạn các chương mở đầu, trả lời câu hỏi, ký tặng cả nghìn cuốn sách, cùng gia đình và bạn bè nâng ly champagne ăn bánh cupcake tại Câu lạc bộ Orpheum, và khi chúng tôi đã đóng cửa nhà hát lịch sử ấy lại, tôi đưa Joy về nhà của tôi—nhà của chúng tôi—rồi cả hai chuẩn bị đi ngủ.</p>
 <p class="para-vi-sub">Khi chúng tôi đang đánh răng, điện thoại của tôi trên quầy reo lên: một tin nhắn gửi cho cả hai chúng tôi từ Luna: <span class="mess">Lại xin lỗi vì tối nay tớ không đến được. Nghe nói hai người tuyệt lắm. Chúc mừng nhé!</span></p>
 
 <p class="para-en">I meet Joy’s eyes through the mirror, and we share a look that speaks a thousand words. After this year, I’d say my poker face is getting better, but I don’t need to wear one with Joy.</p>

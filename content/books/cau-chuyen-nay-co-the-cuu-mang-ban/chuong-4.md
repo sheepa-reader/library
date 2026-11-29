@@ -32,7 +32,7 @@
 
 <p class="p">Mallory gật đầu, còn tôi rảo bước nhanh xuống tầng hầm. Thực bụng tôi chẳng có ý định gọi cho phụ huynh của Joy. Cô ấy vừa mua tặng hai bác chuyến du ngoạn xuyên Đại Tây Dương khởi hành từ London nhân kỷ niệm bốn mươi năm ngày cưới; nếu tôi nhớ chuẩn ngày thì giờ này họ đang lênh đênh giữa biển khơi mù mịt rồi. Thay vào đó, có một thứ tôi buộc phải kiểm tra trước khi bản thân thực sự phát điên lên.</p>
 
-<p class="p">Tôi loáng thoáng nghe tiếng một phụ nữ niềm nở bắt máy trên điện thoại của Mallory khi vừa ngồi phịch xuống trước bàn máy tính của Joy. Gần đây Joy vừa đổi mật khẩu theo tên các nhân vật trong phim <i>Happy Days</i> gắn với kênh podcast <span class="mess">TSMSYL Corp</span> của chúng tôi. Tôi gõ ngay: <i>potsierichiefonzie</i>, viết liền không dấu, không hoa, rồi cho quét toàn bộ các bản ghi âm gần nhất. Một danh sách tệp vừa hiện ra, tôi lập tức lướt thật nhanh để tìm xem có bất kỳ thứ gì Joy đã lưu lại trong đêm qua hay không.</p>
+<p class="p">Tôi loáng thoáng nghe tiếng một phụ nữ niềm nở bắt máy trên điện thoại của Mallory khi vừa ngồi phịch xuống trước bàn máy tính của Joy. Gần đây Joy vừa đổi mật khẩu theo tên các nhân vật trong phim <i>Happy Days</i> gắn với kênh podcast <i>TSMSYL</i> của chúng tôi. Tôi gõ ngay: <i>potsierichiefonzie</i>, viết liền không dấu, không hoa, rồi cho quét toàn bộ các bản ghi âm gần nhất. Một danh sách tệp vừa hiện ra, tôi lập tức lướt thật nhanh để tìm xem có bất kỳ thứ gì Joy đã lưu lại trong đêm qua hay không.</p>
 
 <p class="p">Chẳng mấy chốc, tôi đã lục tung từ ổ cứng, bộ nhớ đám mây, thùng rác cho tới hộp thư điện tử của cô ấy nhưng tuyệt đối không thấy bất kỳ tệp tin nào của đêm qua, dưới bất kỳ định dạng hay tên gọi nào. Phát hiện này, hay đúng hơn là sự biến mất hoàn toàn của dữ liệu, khiến đầu óc tôi choáng váng đến mức phải lảo đảo bước ra ngoài sân hiên hít thở luồng gió rít.</p>
 
@@ -91,6 +91,8 @@
 <p class="p">Mallory và tôi trao nhau ánh mắt hoang mang nhưng vẫn lẳng lặng làm theo lời bà.</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Ba tiếng đồng hồ sau, chúng tôi vẫn chẳng tiến gần thêm chút nào tới câu trả lời. Chúng tôi đã gọi cho tất cả những người có thể nghĩ ra, nhưng chẳng ai nhìn thấy hay nghe tin gì từ Joy lẫn Xander. Chúng tôi kiểm tra kỹ lại cả mạng xã hội. Thậm chí còn lái xe quanh khu phố phòng trường hợp Joy tự dắt Potsie đi dạo một mình—một kịch bản khó xảy ra nếu xét đến việc gần đây cô ấy rất ngại bước chân ra khỏi nhà. Dẫu vậy, chúng tôi vẫn rà soát từng lối mòn, từng ngõ cụt, từng con hẻm, cho đến khi có thể tương đối chắc chắn rằng cô ấy không nằm gục ở rãnh nước nào. Tạm thời cạn ý tưởng, tôi và Mallory nghĩ việc tối thiểu mình có thể làm là giúp đóng ván che cửa sổ lại, kẻo một gia đình gấu trúc mèo lại dọn vào ở lúc không ai để ý.</p>
 
 <p class="p">Dưới chân khu vườn bậc thang sau nhà Joy có một gian nhà kho bằng tôn không có cửa sổ. Tôi giật sợi dây công tắc, bóng đèn sợi đốt kêu vo ve rồi bừng sáng. Bụi bặm đóng tầng ở vài góc, nhưng ở vài chỗ khác, sàn nhà lại có dấu tích mới được quét dọn gần đây. Trong góc chất đống những thùng sơn cũ mà chủ nhà trước bàn giao lại cùng với căn nhà, còn tựa vào bức tường phía xa, nép sau một chiếc xe rùa, là đủ loại ván gỗ vụn.</p>
 

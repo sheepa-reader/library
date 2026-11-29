@@ -62,6 +62,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Chúng tôi phải cắt đuôi đám paparazzi trước đã, thế nên Sarah chạy một mình ra xe của cô ấy trong khi tôi và Luna lẻn qua cửa sau của nhà để xe tách rời. Tôi chui xuống trốn dưới một tấm chăn trong khoang hành lý chật chội của chiếc Honda nhà cô ấy, hy vọng vài tay săn ảnh sẽ ở yên tại chỗ nếu họ tin rằng tôi vẫn còn ở lại trong nhà.</p>
+
 <p class="p">Luna lùi xe một cách nhanh chóng, rồi đột ngột chuyển sang số tiến, tăng tốc nhanh đến mức tôi đập mạnh đầu vào cánh cửa phía sau.</p>
 
 <p class="p">“Xin lỗi nhé!” Cô ấy gọi với ra đằng sau.</p>

@@ -166,4 +166,4 @@
 <p class="para-vi-sub">Bạn thân của cậu ấy. Cụm từ đó như một gáo nước lạnh giúp tôi tỉnh táo lại. Tôi nở nụ cười gượng gạo, áp một tay lên má cậu ấy và giả vờ với giọng điệu tự tin nhất: “Tớ ổn mà, Benny.”</p>
 
 <p class="para-en">He bit his lip and brushed my bangs out of my eyes. “Then let’s get you married.”</p>
-<p class="para-vi-sub">Cậu ấy cắn môi và vén những lọn tóc mái rủ xuống mắt tôi: “Vậy thì chúng ta đi kết hôn thôi.”</p>
+<p class="para-vi-sub">Cậu ấy cắn môi và vén những lọn tóc mái rủ xuống mắt tôi: “Vậy thì để tớ làm lễ cưới cho cậu nào.”</p>

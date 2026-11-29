@@ -28,6 +28,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">“Chị vẫn chưa ăn bát súp mulligatawny.”</p>
+
 <p class="p">Tôi chớp mắt nhìn Mitali rồi nhìn sang tủ đầu giường. Chiếc bát đã biến mất. Má tôi nóng bừng lên: chắc em ấy đã dọn đi trong lúc tôi đang ngủ, thậm chí tôi còn chưa kịp ăn hết. “Chị rất xin lỗi.”</p>
 
 <p class="p">“Chị cần phải ăn đấy chị ạ.”</p>
@@ -91,6 +93,8 @@
 <p class="p">“Đó là điều tối thiểu em có thể làm cho podcaster yêu thích của mình. Em rất vinh dự khi chị chia sẻ câu chuyện của mình với em.” Em ấy bóp nhẹ đầu gối tôi. “Nếu chị cần bất cứ điều gì, phòng em ở ngay bên kia hành lang thôi.”</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Bên ngoài trời nóng như đổ lửa, và hai bàn tay tôi phủ đầy đất mùn đen thẫm. Potsie sủa vang về phía con sói đồng cỏ dưới chân đồi trong lúc tôi và chị Carlotta trồng rau trong vườn nhà chị. Tôi đào một cái hố nhỏ, nhưng chị lắc đầu. “Sâu hơn nữa.”</p>
 
 <p class="p">Tôi đào sâu hơn, rồi lại sâu hơn nữa, nhưng chị ấy vẫn tiếp tục lắc đầu. Ngay cả khi tôi đã lún sâu đến tận eo trong lòng đất, chị ấy vẫn chưa hài lòng: “Sâu hơn nữa,” chị ấy nói.</p>
 

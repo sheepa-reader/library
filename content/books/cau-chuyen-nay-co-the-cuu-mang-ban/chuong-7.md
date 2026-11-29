@@ -2,7 +2,7 @@
 
 <p class="p0 text-center" align="center"><span class="h-name-1"><b>TRÍCH ĐOẠN TỪ HỒI KÝ VIẾT CHUNG CHƯA ĐẶT TÊN VỚI BENNY ABBOTT</b></span></p>
 
-<p class="p-name text-center" align="center"><b>Mười năm trước</b></p>
+<p class="p-name text-center" align="center"><b>Mười hai năm trước</b></p>
 
 <p class="p1">Mọi chuyện xảy ra quá đỗi bất ngờ. Một cơn nhồi máu cơ tim ngay tại trạm xăng. Chú Ronald tự mình bơm xăng rồi ngồi vào ghế lái chiếc xe bán tải của mình, và đến khi có người phát hiện ra chú gục ngã trên bảng điều khiển trung tâm thì chú đã qua đời từ lâu. Benny về quê để giải quyết di sản thừa kế rồi ở lại đó suốt ba tháng. Mặc dù sự ra đi quá sớm của cô Helen đã cho thấy sự mong manh của cuộc sống, chẳng ai lường trước được khả năng chú Ronald lại ra đi sớm đến vậy, khiến mọi việc hậu sự của chú đều rối tung lên. Lòng tôi đau thắt vì người bạn thân nhất của mình. Cậu ấy vẫn đang phải đối mặt với nỗi mất mát người mẹ, và giờ đây, không một lời báo trước, cậu ấy đã trở thành một đứa trẻ mồ côi. Tôi ngỏ ý muốn đến thăm, nhưng cậu ấy không muốn tôi phải di chuyển một mình. Đó là giai đoạn đầu khi tôi dùng một loại thuốc tăng cường nhận thức mới, cơ thể phải chịu đựng những cơn chóng mặt cùng chứng đau nửa đầu.</p>
 
@@ -152,7 +152,7 @@
 
 <p class="p">“Lúc đó tớ rất cần sự giúp đỡ của cậu.”</p>
 
-<p class="p">“Tớ đã đến đấy chứ. Tớ có lừa cậu đâu.” Giọng tôi lí nhí. Tôi biết nghe mình thế nào, và tôi không biết phải sửa chữa ra sao. Lẽ ra cậu ấy không nên bảo tôi ở nhà. Lẽ ra tôi không nên nghe theo. Benny cần tôi. Đương nhiên là cậu ấy cần tôi rồi. “Tớ xin lỗi.”</p>
+<p class="p">“Lẽ ra tớ đã đến rồi. Tớ có nói dối cậu đâu.” Giọng tôi lí nhí. Tôi biết nghe mình thế nào, và tôi không biết phải sửa chữa ra sao. Lẽ ra cậu ấy không nên bảo tôi ở nhà. Lẽ ra tôi không nên nghe theo. Benny cần tôi. Đương nhiên là cậu ấy cần tôi rồi. “Tớ xin lỗi.”</p>
 
 <p class="p">Cậu ấy cầm lấy đĩa của chúng tôi rồi mang vào bếp. Tôi vẫn ngồi trên ghế sofa, sự hối hận nặng trĩu trong lòng như một chiếc mỏ neo, lắng nghe tiếng những đường ống nước cũ kẹt rít khi cậu ấy rửa bát. Khi cuối cùng tôi cũng đủ dũng khí để vào cùng, cậu ấy đang đứng thẫn thờ bên bồn rửa bát.</p>
 
@@ -240,7 +240,7 @@
 
 <p class="p">Buổi tiệc đã thành công tốt đẹp. Mọi người cùng chúc mừng người bạn thân nhất của tôi, và tất cả chúng tôi cùng ăn bánh cupcake, cười đùa và uống quá chén. Khi tôi bắt đầu mệt mỏi, Benny liền xua mọi người ra về, lớn giọng hô lớn: “Đến giờ đi ngủ rồi! Các cậu không nhất thiết phải về nhà, nhưng ở lại đây thì không được đâu!” Vài phút sau, chỉ còn lại ba chúng tôi là Benny, Xander và tôi trụ lại.</p>
 
-<p class="p">“Joy và anh sẽ dọn dẹp,” Xander nói. “Em cứ đi nghỉ đi. Hôm nay là sinh nhật em mà.”</p>
+<p class="p">“Joy và anh sẽ dọn dẹp,” Xander nói. “Cậu cứ đi nghỉ đi. Hôm nay là sinh nhật cậu mà.”</p>
 
 <p class="p">“Thôi nào, bạn hiền, ổn mà.” Benny đã nhanh tay nhặt những chai lọ trống. “Bọn mình có cả một quy trình dọn dẹp hẳn hoi, đúng không Joy?”</p>
 

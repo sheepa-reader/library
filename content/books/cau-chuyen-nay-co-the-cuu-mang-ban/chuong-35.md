@@ -22,6 +22,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Từ chiếc ghế ngồi bên bàn thu âm, tôi ngắm nhìn ngọn gió làm xao động hàng cây sau phong, nhìn từng đám mây bông trắng xóa trôi dạt ngang bầu trời xanh thẳm không tì vết. Nhờ những câu chuyện kinh hoàng của bà ngoại về loài hươu thích xé rèm cửa và chuột thích làm tổ trên gác mái, tôi chưa từng muốn sống gần thiên nhiên—tất nhiên là cho đến khi có cậu ấy.</p>
+
 <p class="p">“Bọn mình suýt quên mất,” cậu ấy nói, đưa ra bức tượng Arthur Fonzarelli.</p>
 
 <p class="p">Tôi cố gắng chà xát phần tóc vuốt keo của bức tượng để lấy may, nhưng vì lý do nào đó mà tay chân tôi không cử động được.</p>
@@ -35,6 +37,8 @@
 <p class="p">Tôi từ từ ngoi lên khỏi cơn mê ngủ và hé mắt nhìn qua đôi mi nặng trĩu. Tôi chỉ có một mình. Thất vọng, tôi nhắm mắt lại lần nữa.</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Lần tiếp theo tôi mở mắt, có một người phụ nữ đang ngồi trên giường mình. Tôi nhận ra cô bé từ phòng máy tính. Mitali. Tôi nghĩ tên em ấy là Mitali.</p>
 
 <p class="p">“Em đã thử gõ cửa trước,” em ấy nói. “Em chỉ muốn chắc chắn là chị ổn thôi, chị chẳng bao giờ rời khỏi phòng cả.”</p>
 
@@ -57,6 +61,8 @@
 <p class="p">Tôi định làm gì ư? Thậm chí tôi còn không chắc mình cảm thấy thế nào, hay làm thế nào mà Xander có thể kết thúc cuộc đời ở Rừng Quốc gia Angeles, trong trạng thái <i>đã chết</i>. Lại từ đó lần nữa. Theo tôi tính toán, tôi đã ngủ mười bốn tiếng đồng hồ. Mười bốn tiếng đã trôi qua kể từ khi tôi biết rằng mọi người đang tìm kiếm mình, và tôi chẳng làm gì để cho ai biết tôi vẫn ổn cả. Tôi cố ngồi dậy, nhưng căn phòng quay cuồng.</p>
 
 <hr class="scene-break"/>
+
+<p class="p">“Chị tỉnh rồi đây à. Em lo sốt vó lên nãy giờ đấy.”</p>
 
 <p class="p">Qua đôi mắt mờ đục, tôi chỉ có thể nhận ra Mitali đang cầm một chiếc khăn lau trong ánh sáng mờ ảo của căn phòng tôi.</p>
 
@@ -88,6 +94,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Khi tỉnh dậy người tôi vẫn nặng trĩu, nhưng lần này lúc thử bước đi, đôi chân tôi đã nghe lời. Chúng đưa tôi bước loạng choạng vào phòng tắm, nơi tôi giải quyết nỗi buồn và uống một cốc nước. Tôi chẳng biết bao nhiêu thời gian đã trôi qua kể từ lúc Mitali rời đi.</p>
+
 <p class="p">Trở lại giường, tôi chìm sâu xuống, sâu hơn nữa, cho đến khi tôi hòa làm một với tấm ga giường bằng cotton cũ. Chiếc gối dưới cái đầu nặng trĩu của tôi phẳng lỳ và lổn nhổn. Ở một kiếp sống khác, điều này sẽ làm tôi phiền lòng. Khi chúng tôi đi lưu diễn, tôi đã nhét chiếc gối lông vũ yêu thích của mình vào hành lý. Xander đã chế nhạo tôi vì điều đó: “Em giống như một đứa trẻ chập chững với món đồ ôm ấp của nó vậy.”</p>
 
 <p class="p">Tôi nghĩ về tất cả những lần khi đi lưu diễn, anh ấy chen vào giữa tôi và Benny. Anh ấy sẽ nói với tôi rằng Benny có kế hoạch ăn tối để tôi không mời cậu ấy ăn cùng chúng tôi trong khi cùng tối hôm đó lại nói với Benny rằng tôi đã yêu cầu một bữa tối lãng mạn dành cho hai người. Anh ấy sẽ thông báo với Benny rằng tôi đang bực mình với cậu ấy vì đến muộn, và tiện miệng nhắc nhở tôi rằng Benny nghĩ những trò đùa của tôi tối hôm trước thật nhạt nhẽo. “Anh có lẽ không nên nói điều này với em,” Xander đã từng nói một lần, “nhưng Benny đã có một số bình luận tiêu cực về việc gần đây em bị tăng cân.”</p>
@@ -118,6 +126,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Chiếc giường khẽ lún xuống. Tôi mở mắt ra thì thấy Mitali đang ngồi dưới chân giường. Em ấy nhìn tôi chăm chú hồi lâu đến mức da tôi bắt đầu râm ran. “Chị đã gọi được chưa?”</p>
+
 <p class="p">“Em không biết cách gọi cho anh Benny, nên em đã gọi cảnh sát rồi chị ạ.”</p>
 
 <p class="p">Mạch đập của tôi nhanh hơn: “Và?”</p>
@@ -147,6 +157,8 @@
 <p class="p">“Chị không nên uống thuốc này lúc bụng đói đâu.” Em ấy nhìn đống bánh nướng ăn dở và những quả chuối đang ngả màu của tôi. “Đợi em ở đây nhé.”</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Tôi tỉnh dậy và thấy Mitali đang bưng một chiếc bát. Mùi cà ri, thì là, gừng và tỏi thơm phức. Tôi choáng ngợp đến mức hơi choáng váng. “Ăn đi chị,” em ấy nói. “Súp mulligatawny đấy. Em nấu từ tối qua.”</p>
 
 <p class="p">Tôi rất thích súp mulligatawny[17], nhưng dù cố gắng thế nào tôi cũng không tài nào với tay lấy cái bát được: “Chị xin lỗi. Chị không đói lắm.”</p>
 

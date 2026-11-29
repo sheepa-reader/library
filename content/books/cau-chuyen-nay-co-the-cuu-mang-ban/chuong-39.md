@@ -54,7 +54,9 @@
 
 <hr class="scene-break"/>
 
-<p class="p"><i>Giả sử bạn đang đứng ở một ngã tư đường, không thể quay lại nơi bạn đã đến.</i></p>
+<p class="p">Cơ thể lắc lư theo chiếc xe khi nó xóc nảy trên đường về, tôi nhắm mắt lại và viết thầm trong đầu một bức thư gửi Benny.</p>
+
+<p class="p"><i>Giả sử bạn đang đứng ở một ngã tư đường. Không thể quay lại nơi bạn đã đến, chỉ có thể tiến về phía trước, và cả hai con đường đều bắt đầu bằng một đường hầm đáng sợ, tối tăm và ngoằn ngoèo đến mức không thể biết bên kia có gì. Bạn sẽ chọn thế nào?</i></p>
 
 <p class="p">Xander cưng chiều tôi hết mực khi tôi mang thai: không có công việc nào là quá nhỏ để anh ấy không gánh vác thay tôi, anh ấy chạm vào bụng tôi hàng nghìn lần mỗi ngày, hát cho bào thai nghe, xoa bóp bàn chân cho tôi, mang cho tôi bất kỳ món ăn nào tôi thèm. Tôi hiếm khi bị buồn nôn, chỉ thấy mệt mỏi, mệt mỏi và hoảng loạn vì tôi chẳng có chút ý tưởng nào về việc mình sẽ phải làm gì với một đứa trẻ sơ sinh bằng xương bằng thịt.</p>
 

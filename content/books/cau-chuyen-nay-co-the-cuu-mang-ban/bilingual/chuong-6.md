@@ -47,7 +47,7 @@
 <p class="para-vi-sub">“Đó là công việc toàn thời gian của các anh chị à?” Bà hỏi cứ như thể việc chúng tôi coi đây là một nghề nghiệp là điều gì đó rất buồn cười.</p>
 
 <p class="para-en">“They’re actually pretty famous,” Mallory chimes in.</p>
-<p class="para-vi-sub">“Thực ra chúng tôi khá nổi tiếng đấy ạ,” Mallory lên tiếng chen vào.</p>
+<p class="para-vi-sub">“Thực ra họ khá nổi tiếng đấy ạ,” Mallory lên tiếng chen vào.</p>
 
 <p class="para-en">This gets Keller’s attention. Keller keeps her eyes trained on me as she exits the bathroom. “What did you say it was called?”</p>
 <p class="para-vi-sub">Điều này thu hút được sự chú ý của Keller. Bà dán mắt vào tôi khi bước ra khỏi phòng tắm: “Hai người vừa bảo chương trình tên là gì nhỉ?”</p>
@@ -223,6 +223,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“This is bad,” Mallory keeps saying, rocking in place. “This is bad.”</p>
+<p class="para-vi-sub">Tôi và Mallory ngồi cạnh nhau trên chiếc ghế sofa nhung siêu mịn màu xanh lá trên lầu, chờ đợi tập phim <i>CSI</i> của riêng chúng tôi bắt đầu.</p>
 <p class="para-vi-sub">“Chuyện này tệ thật đấy,” Mallory cứ lặp đi lặp lại, người lắc lư tại chỗ. “Chuyện này tệ thật đấy anh.”</p>
 
 <p class="para-en">I agree. This is bad. “We should’ve called the cops right away.”</p>
@@ -259,7 +260,7 @@
 <p class="para-vi-sub">Tôi quay lại nhìn cậu ta, tim vẫn đập loạn nhịp vì adrenaline. Đó chỉ là một câu hỏi ngây thơ, nhưng vì lý do nào đó mà tôi không tài nào giải thích nổi.</p>
 
 <p class="para-en">Before Mallory and I leash the dogs, I catch Keller for one last question. “Should I make an announcement? On the podcast? In case our listeners have any information?”</p>
-<p class="para-vi-sub">Trước khi Mallory và tôi dắt lũ chó đi dạo, tôi níu lấy bà Keller để hỏi câu hỏi cuối cùng: “Tôi có nên đưa ra thông báo không bà? Trên podcast ấy? Đề phòng trường hợp người nghe của chúng tôi có bất kỳ thông tin gì?”</p>
+<p class="para-vi-sub">Trước khi Mallory và tôi xích lũ chó lại, tôi níu lấy bà Keller để hỏi câu hỏi cuối cùng: “Tôi có nên đưa ra thông báo không bà? Trên podcast ấy? Đề phòng trường hợp người nghe của chúng tôi có bất kỳ thông tin gì?”</p>
 
 <p class="para-en">“I can’t stop you, but I wouldn’t recommend it.” Keller shakes her head for emphasis.</p>
 <p class="para-vi-sub">“Tôi không thể cản anh, nhưng tôi không khuyên làm vậy đâu.” Keller lắc đầu để nhấn mạnh.</p>

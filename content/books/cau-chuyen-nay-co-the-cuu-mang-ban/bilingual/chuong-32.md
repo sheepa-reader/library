@@ -8,7 +8,7 @@
 <p class="para-vi-sub">Nhiệt độ trong phòng thẩm vấn số ba lúc thì quá nóng, lúc lại quá lạnh. Lúc này, điều hòa đang thổi vù vù, nhưng chẳng mấy chốc nó sẽ tắt và cái nóng ngoài trời sẽ ngấm qua những bức tường cách âm như một thứ độc chất không mùi.</p>
 
 <p class="para-en">So far, all I’ve learned is that Xander was found dead beside his MG deep in Angeles National Forest. At some point on Tuesday night he drove off a curve and crashed in a location not visible from the road. A hiker discovered him this afternoon. I receive this information with rising dread. “What about Joy? Was she in the car with him?”</p>
-<p class="para-vi-sub">Cho đến nay, tất cả những gì tôi biết được là Xander được phát hiện đã chết bên chiếc xe cổ MG đời 1964 trong Rừng Quốc gia Angeles. Vào một thời điểm nào đó trong đêm thứ Ba, anh ta đã lái xe lệch khỏi một khúc cua và gặp tai nạn tại một vị trí không thể nhìn thấy từ đường cái. Một người đi bộ đường dài đã phát hiện ra anh ta vào chiều nay. Tôi tiếp nhận thông tin này với sự sợ hãi dâng trào: “Còn Joy thì sao? Cô ấy có ở trong xe cùng anh ta không?”</p>
+<p class="para-vi-sub">Cho đến nay, tất cả những gì tôi biết được là Xander được phát hiện đã chết bên chiếc xe MG trong Rừng Quốc gia Angeles. Vào một thời điểm nào đó trong đêm thứ Ba, anh ta đã lái xe lệch khỏi một khúc cua và gặp tai nạn tại một vị trí không thể nhìn thấy từ đường cái. Một người đi bộ đường dài đã phát hiện ra anh ta vào chiều nay. Tôi tiếp nhận thông tin này với sự sợ hãi dâng trào: “Còn Joy thì sao? Cô ấy có ở trong xe cùng anh ta không?”</p>
 
 <p class="para-en">“That’s still unclear.”</p>
 <p class="para-vi-sub">“Vẫn chưa rõ.”</p>
@@ -20,7 +20,7 @@
 <p class="para-vi-sub">“Chúng tôi không loại trừ khả năng đó.” Giọng bà ấy không hề tử tế nhưng cũng chẳng ác ý. “Chúng tôi đang có một đội tìm kiếm khu vực đó ngay lúc này.”</p>
 
 <p class="para-en">I take this in, blood throbbing in my ears. Somehow this doesn’t make me feel better. The A/C goes off, stilling the air. “Her neighbor—Emil? You talked to him, right? He said something last night…” I pause. Was that last night? I rub my eyes. Blink them into focus. “About the MG. He was worried—because it’s an old roadster—he was worried it might’ve had some issues. Is that what happened?”</p>
-<p class="para-vi-sub">Tôi tiếp thu thông tin đó, máu đập thình thịch trong tai. Bằng cách nào đó, điều này chẳng khiến tôi cảm thấy khá hơn chút nào. Điều hòa tắt ngấm, khiến không khí đọng lại: “Người hàng xóm của cô ấy, ông Emil? Bà đã nói chuyện với ông ấy rồi phải không? Tối qua ông ấy có nói gì đó…” Tôi khựng lại. Có phải là tối qua không? Tôi dụi mắt, chớp mắt để lấy lại tiêu cự. “Về chiếc xe cổ MG đời 1964. Ông ấy đã lo lắng, bởi vì đó là một chiếc xe mui trần cổ, ông ấy lo lắng rằng nó có thể gặp một số vấn đề. Có phải chuyện đó đã xảy ra không?”</p>
+<p class="para-vi-sub">Tôi tiếp thu thông tin đó, máu đập thình thịch trong tai. Bằng cách nào đó, điều này chẳng khiến tôi cảm thấy khá hơn chút nào. Điều hòa tắt ngấm, khiến không khí đọng lại: “Người hàng xóm của cô ấy, ông Emil? Bà đã nói chuyện với ông ấy rồi phải không? Tối qua ông ấy có nói gì đó…” Tôi khựng lại. Có phải là tối qua không? Tôi dụi mắt, chớp mắt để lấy lại tiêu cự. “Về chiếc xe MG. Ông ấy đã lo lắng, bởi vì đó là một chiếc xe mui trần cổ, ông ấy lo lắng rằng nó có thể gặp một số vấn đề. Có phải chuyện đó đã xảy ra không?”</p>
 
 <p class="para-en">She makes a note of this, and then studies me. “Let me ask you a question. How many fire extinguishers do you own?”</p>
 <p class="para-vi-sub">Bà ấy ghi chép lại điều này, rồi chăm chú nhìn tôi: “Tôi hỏi anh một câu nhé. Anh sở hữu bao nhiêu bình cứu hỏa?”</p>
@@ -41,7 +41,7 @@
 <p class="para-vi-sub">“Có một cái ở văn phòng dưới tầng…” Tôi bỏ lửng câu nói. “Chuyện này có liên quan gì đến vụ tai nạn không? Đã có hỏa hoạn xảy ra à?”</p>
 
 <p class="para-en">Keller glances at baby-face Price, who sits cross-armed in a squeaky chair at the end of the laminate table. The silence stretches, and the details sink in—Xander was found beside the MG. In the forest. Not visible from the road. There is, I realize, a very important piece of information they’ve been leaving out. “How exactly,” I ask, “did Xander die?”</p>
-<p class="para-vi-sub">Keller liếc nhìn Price mặt búng ra sữa, người đang khoanh tay ngồi trên một chiếc ghế kêu cót két ở cuối chiếc bàn ép mặt nhựa. Sự im lặng kéo dài, và các chi tiết bắt đầu thấm dần: Xander được tìm thấy <i>bên cạnh</i> chiếc xe cổ MG đời 1964, trong rừng, không nhìn thấy từ đường cái. Tôi nhận ra rằng có một thông tin rất quan trọng mà họ đã giấu giếm: “Chính xác thì,” tôi hỏi, “Xander đã chết như thế nào?”</p>
+<p class="para-vi-sub">Keller liếc nhìn Price mặt búng ra sữa, người đang khoanh tay ngồi trên một chiếc ghế kêu cót két ở cuối chiếc bàn ép mặt nhựa. Sự im lặng kéo dài, và các chi tiết bắt đầu thấm dần: Xander được tìm thấy <i>bên cạnh</i> chiếc xe MG, trong rừng, không nhìn thấy từ đường cái. Tôi nhận ra rằng có một thông tin rất quan trọng mà họ đã giấu giếm: “Chính xác thì,” tôi hỏi, “Xander đã chết như thế nào?”</p>
 
 <p class="para-en">“We’re still waiting on results from the coroner,” Keller says.</p>
 <p class="para-vi-sub">“Chúng tôi vẫn đang chờ kết quả từ bên pháp y,” Keller nói.</p>
@@ -82,6 +82,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">An hour in, another officer brings me a coffee. I ask how much longer it will be, and he shrugs. “Just got here.”</p>
+<p class="para-vi-sub">Họ bảo tôi không nhất thiết phải ở lại. “Anh không <i>bị bắt giữ</i>,” Price nói kèm động tác ngoặc kép ngón tay đầy bất an, rồi nói thêm rằng nhiều khả năng họ sẽ gọi tôi quay lại thẩm vấn thêm sau khi đọc xong. Vậy nên tôi ngồi đợi, tim đập thình thịch và làn da râm ran vì sốt ruột. Tôi muốn được ra ngoài tìm kiếm. Tất cả chúng tôi đáng lẽ phải đang ở ngoài tìm kiếm mới phải.</p>
 <p class="para-vi-sub">Được một tiếng đồng hồ, một viên cảnh sát khác mang cho tôi một ly cà phê. Tôi hỏi sẽ còn phải đợi bao lâu nữa, và anh ta nhún vai: “Tôi vừa mới đến thôi.”</p>
 
 <p class="para-en">I slink down into my chair. The coffee is hot and weak. I’m not thirsty, but I finish it anyway. Keller could’ve skimmed Joy’s pages at least twice by now. Tearing the waxy paper cup into tiny pieces, I review what I’ve learned over the past twenty-four hours. Mallory’s documented duplicity. Quinn’s odd behavior at the search party. Did they or did they not know what Xander was doing to Joy behind closed doors? Because if they did … And then Ted. I want to punch a hole through this boring cream wall knowing Joy was this close to telling me everything when he stepped in with his stupid camera. If it weren’t for Ted, the truth would’ve come out sooner, and I would’ve taken Joy far, far away from Xander, and we would’ve cut him out of our lives, and our business, and Joy would not be missing today.</p>

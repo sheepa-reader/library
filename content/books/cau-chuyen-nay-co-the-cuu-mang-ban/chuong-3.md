@@ -14,7 +14,7 @@
 
 <p class="p">Cho đến khi Benny, tưởng tôi uống quá chén, vỗ nhẹ vào vai tôi: <i>Này, dậy đi.</i> Chỉ cần thế thôi. Cơn mê biến mất. Tôi mở mắt, quay đầu lại và thấy cậu ấy đang đứng đó: Benny của tôi.</p>
 
-<p class="p">Bạn có biết cảm giác khi lần đầu gặp một ai đó, rõ ràng đến mức bạn tự nhủ, <i>mình cần người này trong đời</i>, hoặc ngược lại, <i>phải tránh xa người này ra</i>? Tôi nhìn thấy nụ cười nhếch mép và mái tóc xoăn đỏ bù xù của Benny, và tôi đã không bỏ chạy. Cậu ấy gãi râu rồi nói: “Cậu đây rồi.”</p>
+<p class="p">Bạn có biết cảm giác khi lần đầu gặp một ai đó, rõ ràng đến mức bạn tự nhủ, <i>mình cần người này trong đời</i>, hoặc ngược lại, <i>phải tránh xa người này ra</i>? Tôi nhìn thấy nụ cười méo xệch và mái tóc xoăn đỏ bù xù của Benny, và tôi đã không bỏ chạy. Cậu ấy gãi râu rồi nói: “Cậu đây rồi.”</p>
 
 <p class="p">“Tớ đây rồi,” tôi lầm bầm đáp.</p>
 
@@ -46,7 +46,7 @@
 
 <p class="p">Vanessa vừa là đội trưởng đội cổ vũ vừa giỏi toán, và cô ấy thích được người khác khen mình thông minh: “Được rồi,” cô ấy đồng ý, “nhưng chỉ đi quanh khu này thôi nhé.”</p>
 
-<p class="p">Cô ấy dạy khá tốt. Chẳng mấy chốc hai đứa đã hạ cửa kính, chạy xe quanh khu dân cư của tôi. Chuyện xảy ra sau đó hoàn toàn là lỗi của tôi. Tôi quá phấn khích trong khi người đang mệt dần, rồi công tắc trong đầu tôi tắt ngúm. Đầu tôi bắt đầu gật gù. Ngủ. Tỉnh. Ngủ. Tỉnh. Tôi tự vỗ vào mặt mình, thầm nhủ, <i>Làm ơn đừng phải lúc này</i>, trong khi tay chân cuống cuồng tìm cách về số. Càng hoảng, chiếc xe càng giật cục, còn Vanessa thì cười ngặt nghẽo vì tôi chỉ đi chưa đến tám cây số một giờ và tưởng tôi đang đùa. Rồi tôi chợt nhớ ra mình chỉ cần đạp phanh. Nhưng đã muộn. Căn nhà của Dorothy đã rơi xuống rồi.</p>
+<p class="p">Cô ấy dạy khá tốt. Chẳng mấy chốc hai đứa đã hạ cửa kính, chạy xe quanh khu dân cư của tôi. Chuyện xảy ra sau đó hoàn toàn là lỗi của tôi. Tôi quá phấn khích trong khi đúng nghĩa đen là đang ngồi sát mặt đường, rồi công tắc trong đầu tôi tắt ngúm. Đầu tôi bắt đầu gật gù. Ngủ. Tỉnh. Ngủ. Tỉnh. Tôi tự vỗ vào mặt mình, thầm nhủ, <i>Làm ơn đừng phải lúc này</i>, trong khi tay chân cuống cuồng tìm cách về số. Càng hoảng, chiếc xe càng giật cục, còn Vanessa thì cười ngặt nghẽo vì tôi chỉ đi chưa đến tám cây số một giờ và tưởng tôi đang đùa. Rồi tôi chợt nhớ ra mình chỉ cần đạp phanh. Nhưng đã muộn. Căn nhà của Dorothy đã rơi xuống rồi.</p>
 
 <p class="p">Điều tiếp theo tôi biết là Vanessa đang lắc mạnh vai tôi, vừa khóc vừa hét, còn chiếc xe thì đã leo lên vỉa hè và đâm vào gốc một cây cọ nhỏ.</p>
 

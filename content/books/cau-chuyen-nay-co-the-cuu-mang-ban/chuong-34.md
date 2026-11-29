@@ -188,7 +188,7 @@
 
 <p class="p">“Lớn đến mức thiêu rụi cả khu rừng,” Keller nói. Biểu cảm của bà ấy đơ cứng. “May mắn là có kẻ đã lo xa mang theo một bình chữa cháy loại mười pound.”</p>
 
-<p class="p">“Có kẻ… ý bà là Xander sao?” Điều đó hoàn toàn hợp lý. Như ông Emil đã nói, việc chiếc xe cổ MG đời 1964 gặp trục trặc không phải là không thể xảy ra. Xander có thể đã nhận thấy khói, tạt xe vào lề, dập tắt ngọn lửa, và rồi… Tôi bắt đầu hiểu rõ mọi chuyện rắc rối đến mức nào: tại sao anh ta lại lái xe băng qua Rừng Quốc gia Angeles từ đầu? Và tại sao anh ta lại mang theo bình chữa cháy của văn phòng? Vậy thì vào thời điểm nào thì chứng xuất huyết não xuất hiện? Chuyện này tồi tệ hơn tôi tưởng. Keller đang chăm chú quan sát tôi. Cuối cùng, tôi cố gắng thốt lên: “Bà đang giấu chúng tôi điều gì?”</p>
+<p class="p">“Có kẻ… ý bà là Xander sao?” Điều đó hoàn toàn hợp lý. Như ông Emil đã nói, việc chiếc xe MG gặp trục trặc không phải là không thể xảy ra. Xander có thể đã nhận thấy khói, tạt xe vào lề, dập tắt ngọn lửa, và rồi… Tôi bắt đầu hiểu rõ mọi chuyện rắc rối đến mức nào: tại sao anh ta lại lái xe băng qua Rừng Quốc gia Angeles từ đầu? Và tại sao anh ta lại mang theo bình chữa cháy của văn phòng? Vậy thì vào thời điểm nào thì chứng xuất huyết não xuất hiện? Chuyện này tồi tệ hơn tôi tưởng. Keller đang chăm chú quan sát tôi. Cuối cùng, tôi cố gắng thốt lên: “Bà đang giấu chúng tôi điều gì?”</p>
 
 <p class="p">Keller không đáp lời. Mấy con chó đang sủa ở bên ngoài. Tôi đứng dậy, cảm thấy cần phải làm gì đó với cơ thể mình, rồi bước đến bên cửa sổ. Con chó sói đồng cỏ đã quay lại, ngồi bất động phía bên phần rào chắn của Carlotta. Richie và Potsie đi lại đi lui trước mặt nó, cố trêu chọc để nó chịu chơi đùa.</p>
 

@@ -110,4 +110,4 @@
 
 <p class="p">Bạn thân của cậu ấy. Cụm từ đó như một gáo nước lạnh giúp tôi tỉnh táo lại. Tôi nở nụ cười gượng gạo, áp một tay lên má cậu ấy và giả vờ với giọng điệu tự tin nhất: “Tớ ổn mà, Benny.”</p>
 
-<p class="p">Cậu ấy cắn môi và vén những lọn tóc mái rủ xuống mắt tôi: “Vậy thì chúng ta đi kết hôn thôi.”</p>
+<p class="p">Cậu ấy cắn môi và vén những lọn tóc mái rủ xuống mắt tôi: “Vậy thì để tớ làm lễ cưới cho cậu nào.”</p>

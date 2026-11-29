@@ -88,6 +88,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Không rõ là mấy giờ khi Mitali ghé qua. Ánh sáng bên ngoài xám xịt, nghĩa là có thể đang là buổi sáng, buổi đêm, hoặc giữa trưa bị một đám mây bay ngang che khuất, nhưng tôi chẳng bận tâm. Em ấy mỉm cười nhìn xuống tôi, hai má ửng hồng, mặc đúng chiếc áo nỉ xanh navy và quần jeans bó như đêm chúng tôi gặp nhau.</p>
+
 <p class="p">“Buổi gặp bác sĩ thế nào chị?” Em ấy hỏi. “Chị đã lấy được những gì mình cần chưa?”</p>
 
 <p class="p">Tôi định kể cho em ấy nghe nhưng quyết định rằng mình không muốn nói về điều đó.</p>

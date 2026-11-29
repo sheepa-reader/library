@@ -70,7 +70,7 @@
 
 <p class="p">Ánh mắt bà ấy dịu lại, bà ấy gật đầu: “Cô có ý gì về lý do tại sao Xander lại lái xe xuyên qua Rừng Quốc gia Angeles vào đêm hôm đó không?”</p>
 
-<p class="p">Tôi giải thích: “Đó là việc anh ấy thường làm mỗi khi chúng tôi cãi nhau: anh ấy giải tỏa bằng một chuyến đi dài. Anh ấy rất yêu chiếc xe cổ MG đời 1964 ngốc nghếch đó.”</p>
+<p class="p">Tôi giải thích: “Đó là việc anh ấy thường làm mỗi khi chúng tôi cãi nhau: anh ấy giải tỏa bằng một chuyến đi dài. Anh ấy rất yêu chiếc xe MG ngốc nghếch đó.”</p>
 
 <p class="p">“Có phải lúc nào anh ta cũng mang theo một bình chữa cháy nặng mười pound không?”</p>
 
@@ -117,6 +117,8 @@
 <p class="p">Thám tử mặt búng ra sữa để lại một tấm danh thiếp trên bàn ăn của bệnh viện và bảo tôi hãy gọi cho họ nếu nhớ ra thêm điều gì khác. Tôi gật đầu, rồi nhắm mắt lại và giả vờ ngủ.</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Một cô y tá đánh thức tôi dậy để kiểm tra định kỳ, sau đó tôi nói chuyện với bác sĩ tâm lý, rồi tiếp theo là bác sĩ sản phụ khoa đi buồng. Thật kiệt sức khi phải giao tiếp với quá nhiều người sau ngần ấy ngày cô độc. Đến lúc Benny quay lại thăm, tôi đã mệt lả. Tôi nhìn vào đôi mắt ấm áp của cậu ấy, nhưng tôi có thể nhận ra cậu ấy đang căng thẳng.</p>
 
 <p class="p">“Chào cậu.” Tôi nắm lấy tay cậu ấy và bảo hôm nay tôi đã khá hơn rồi, tôi sẽ ổn thôi.</p>
 

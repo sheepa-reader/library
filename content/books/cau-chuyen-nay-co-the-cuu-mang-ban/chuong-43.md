@@ -38,6 +38,8 @@
 
 <hr class="scene-break"/>
 
+<p class="p">Một bàn tay chạm lên má tôi. “Chị không sao chứ?”</p>
+
 <p class="p">Tôi nheo mắt nhìn bóng người đang lơ lửng bên trên mình: một người phụ nữ, một vầng hào quang nhẹ bao quanh đầu cô ấy, khiến phần còn lại chìm trong bóng tối. “Chị bị chứng liệt khi ngủ nặng,” tôi khàn giọng nói.</p>
 
 <p class="p">“Em biết chị bị mà.” Cô ấy quỳ xuống bên cạnh tôi, và khuôn mặt cô ấy hiện rõ vào tầm ngắm. Cô ấy đang mặc một chiếc áo choàng màu hồng, và tôi nhận ra mái tóc màu tử đinh hương của cô ấy: Frankie, người phụ nữ đã chở tôi đến phòng khám. “Chị có muốn em gọi chị Gloria không?”</p>
@@ -67,6 +69,8 @@
 <p class="p">Di chuyển chậm chạp, chống chọi với cơn chóng mặt, tôi lê bước dọc theo hành lang. Cửa phòng Mitali không khóa. Tôi đẩy cửa bước vào mà không gõ cửa. Ánh sáng mờ ảo lọt qua các khe cửa chớp: giường của em ấy đã được dọn gối chăn, phòng ốc sạch sẽ. Tôi lảo đảo bước vào phòng tắm nhỏ của em ấy và thấy nơi này cũng ngăn nắp không kém, thậm chí không có lấy một tuýp kem đánh răng.</p>
 
 <hr class="scene-break"/>
+
+<p class="p">Mọi chuyện bắt đầu ngay tại đây, trong phòng tắm nhà Mitali. Một dòng ấm nóng trào ra giữa hai chân tôi. Tôi đưa tay chạm thử và thấy toàn máu.</p>
 
 <p class="p">Đầu óc tôi nhẹ bẫng đi, và tôi bắt đầu run rẩy.</p>
 

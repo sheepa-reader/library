@@ -52,6 +52,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">I am still afraid.</p>
+<p class="para-vi-sub">Chúng tôi đọc liền một mạch không ngừng nghỉ, không nhúc nhích, thậm chí không dám thở, cho đến khi chạm tới trang cuối cùng.</p>
 <p class="para-vi-sub"><i>Tôi vẫn còn sợ hãi.</i></p>
 
 <p class="para-en">My heart jackhammers my chest.</p>
@@ -231,6 +232,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">It’s Keller. My head is swarming. It takes me a second to recalibrate. I put her on speakerphone so Sarah can hear. “Is there any news?”</p>
+<p class="para-vi-sub">Tôi đang chìm đắm trong ký ức này thì điện thoại di động reo lên.</p>
 <p class="para-vi-sub">Là bà Keller gọi. Đầu óc tôi vẫn còn đang ong ong, tôi mất một giây để định thần lại. Tôi bật loa ngoài để Sarah có thể nghe thấy: “Đã có tin tức gì chưa bà?”</p>
 
 <p class="para-en">Keller doesn’t waste a beat. “There’s no easy way to say this, Benny, but we found a body.”</p>

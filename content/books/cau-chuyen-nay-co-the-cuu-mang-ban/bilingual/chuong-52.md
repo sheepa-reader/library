@@ -280,6 +280,7 @@
 <hr class="scene-break"/>
 
 <p class="para-en">“You’re back.” He opens his arms, and I tuck into his embrace. His white undershirt gives off the warm scent of eucalyptus and sleep, of Benny, and I burrow my nose into it.</p>
+<p class="para-vi-sub">Một tiếng sau tôi quay về và thấy Benny đang đứng bên bồn rửa trong bếp với tách cà phê bốc khói nghi ngút, hai chú chó nằm quấn quýt dưới chân cậu ấy.</p>
 <p class="para-vi-sub">“Cậu về rồi à.” Cậu ấy mở rộng vòng tay, và tôi rúc vào lòng cậu ấy. Chiếc áo lót trắng của Benny tỏa ra mùi hương ấm áp của khuynh diệp và giấc ngủ, mùi hương rất riêng của cậu ấy, và tôi vùi mũi vào ngực cậu ấy.</p>
 
 <p class="para-en">“I’m back.”</p>
@@ -367,7 +368,7 @@
 <p class="para-vi-sub">“Tớ sẽ chèo cùng cậu, nhưng cậu phải hứa là ngừng hy sinh tớ cho thú hoang đấy nhé.”</p>
 
 <p class="para-en">“Fine. But only if he lets me have—” I angle back to meet his eye.</p>
-<p class="para-vi-sub">“Được thôi, trừ khi cậu đồng ý để tớ có…” Tôi nghiêng đầu nhìn thẳng vào mắt cậu ấy.</p>
+<p class="para-vi-sub">“Được thôi. Nhưng chỉ khi cậu đồng ý để tớ có…” Tôi nghiêng đầu nhìn thẳng vào mắt cậu ấy.</p>
 
 <p class="para-en">He waits for it. “You’re going to make me say it, aren’t you?”</p>
 <p class="para-vi-sub">Cậu ấy chờ đợi điều đó: “Cậu định bắt tớ phải nói ra câu đó bằng được đúng không?”</p>
