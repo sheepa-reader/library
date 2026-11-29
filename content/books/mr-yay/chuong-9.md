@@ -2,7 +2,7 @@
 
 **MÓN ĂN HỢP LÝ NHẤT** sau một ngày dài cặm cụi dọn bãi nôn hiển nhiên phải là món thịt cuộn nướng. Đằng nào thì lũ trẻ, những chuyên gia bẩm sinh đã đạt tới cảnh giới thượng thừa trong nghệ thuật nôn mửa lên ga trải giường, thảm trải sàn, đệm bọc ghế và thậm chí cả vào chính mớ tóc của chúng, cũng sẽ chẳng buồn đụng một miếng.
 
-Ổ BÁNH THỊT NÔN MỬA, con bé Lindsey đã trìu mến đặt tên cho món ăn như thế. Bản thân Miriam chưa bao giờ ưa nổi món đó, nhưng Jack thì mê tít. Thịt cuộn nướng vốn là biểu tượng kinh điển trong ký ức tuổi thơ kiểu Mỹ của Jack: thời kỳ thảnh thơi rong ruổi đạp xe và quây quần bên bữa tối gia đình. Thịt cuộn nướng ăn kèm khoai tây nghiền và ngô ngọt nguyên bắp. Nước sốt thịt sánh mịn rót ra từ chiếc âu bạc sang trọng. Liệu có bánh quy bơ xốp không nhỉ? Dĩ nhiên là phải có rồi: từng lớp bánh giòn rụm, thơm nức mùi bơ, rồi lại được phết thêm một lớp bơ béo ngậy nữa cho cẩn tắc vô áy náy.
+Ổ BÁNH THỊT NÔN MỬA, con bé Lindsey đã trìu mến đặt tên cho món ăn như thế. Bản thân Miriam chưa bao giờ ưa nổi món đó, nhưng Jack thì mê tít. Thịt cuộn nướng vốn là biểu tượng kinh điển trong ký ức tuổi thơ kiểu Mỹ của Jack: thời kỳ thảnh thơi rong ruổi đạp xe và quây quần bên bữa tối gia đình. Thịt cuộn nướng ăn kèm khoai tây nghiền và ngô ngọt nguyên bắp. Nước sốt thịt sánh mịn rót ra từ chiếc âu bạc sang trọng. Liệu có bánh quy bơ xốp không nhỉ? *Dĩ nhiên là phải có rồi:* từng lớp bánh giòn rụm, thơm nức mùi bơ, rồi lại được phết thêm một lớp bơ béo ngậy nữa cho cẩn tắc vô áy náy.
 
 Miriam chẳng mấy khi nấu những món như thế. Thực đơn ưa thích của cô là món gà xào với ức gà nạc không da, bánh taco nhân đậu phụ và súp đậu lăng. Toàn những món lành mạnh, thanh đạm và bảo đảm tuyệt đối không làm tắc nghẽn động mạch vành. Jack vẫn luôn miệng khẳng định mình chẳng hề phiền lòng. Thế nhưng thi thoảng, vào những lúc ngỡ cô không để ý, anh lại lén đút đám hạt đậu và súp lơ xanh cho con chó giải quyết giùm.
 
@@ -10,7 +10,7 @@ Jack chẳng bao giờ nấu nướng, đơn giản vì anh bận làm việc. A
 
 Thế nhưng, biết đâu cô nên bao dung và thấu hiểu hơn một chút? Đó chính xác là những gì Miriam Chuyên viên Trị liệu tâm lý đang nhỏ nhẹ khuyên nhủ Miriam Người Vợ Bất Mãn: *Dĩ nhiên là cô có quyền bực bội. Đây đâu phải cuộc sống màu hồng mà cô từng kỳ vọng khi bước chân vào hôn nhân. Nhưng hãy thử nhìn nhận sự tình từ góc độ của chồng cô xem sao.*
 
-Jack phải cày cuốc cả ngày thứ Bảy. Anh lại phải nai lưng làm việc vào Chủ nhật. Hãng luật Rufus Mather nơi anh làm việc luôn muốn anh có mặt túc trực tại văn phòng. Bù lại, anh được đặc ân làm việc tại nhà vào Đêm Giáng sinh. Đã nhiều tháng trôi qua anh chưa từng có nổi một kỳ nghỉ cuối tuần trọn vẹn, và mỗi bận anh lê bước về đến nhà, cô vợ lại trưng ra bộ mặt cáu kỉnh (điều này âu cũng dễ hiểu thôi). Rồi sau đó, cô dọn ra cho anh một tảng đạm lúa mì seitan kẹp bánh mì nguyên cám, kèm theo một phần rau chân vịt luộc nhạt phèo.
+Jack phải cày cuốc cả ngày thứ Bảy. Anh lại phải nai lưng làm việc vào Chủ nhật. Công ty nơi anh làm việc luôn muốn anh có mặt túc trực tại văn phòng. Bù lại, anh được đặc ân làm việc tại nhà vào Đêm Giáng sinh. Đã nhiều tháng trôi qua anh chưa từng có nổi một kỳ nghỉ cuối tuần trọn vẹn, và mỗi bận anh lê bước về đến nhà, cô vợ lại trưng ra bộ mặt cáu kỉnh (điều này âu cũng dễ hiểu thôi). Rồi sau đó, cô dọn ra cho anh một tảng đạm lúa mì seitan kẹp bánh mì nguyên cám, kèm theo một phần rau chân vịt luộc nhạt phèo.
 
 Chính nỗ lực học cách cảm thông ấy đã thôi thúc cô xắn tay chuẩn bị Bữa Tối Bất Ngờ Với Thịt Cuộn Nướng. Cô nướng hẳn hai ổ lớn, chu đáo tính sẵn phần thức ăn thừa để anh mang theo ăn trưa tại công ty vào hôm sau. Cô hào phóng cho thêm thật nhiều bơ vào bắp ngô. Cô làm món khoai tây nghiền béo ngậy. Cô thậm chí còn cẩn thận nhắn tin cho Jack tới hai lần nhằm bảo đảm chắc chắn anh sẽ về ăn tối. Anh quả quyết khẳng định rằng có, anh nhất định sẽ về.
 
@@ -28,7 +28,7 @@ Thế rồi đến bảy giờ tối, điện thoại đổ chuông.
 
 Miriam hít một hơi thật sâu, cố nén cơn thịnh nộ đang chực bốc hỏa.
 
-*Mày đâu có* thực sự *muốn đấm thẳng vào mặt anh ấy đâu*, nhà trị liệu nội tâm bên trong cô lên tiếng nhắc nhở đầy lý trí.
+*Cô đâu có* thực sự *muốn đấm thẳng vào mặt anh ấy đâu*, nhà trị liệu nội tâm bên trong cô lên tiếng nhắc nhở đầy lý trí.
 
 Cô cất thức ăn lại vào lò nướng, bật chế độ giữ ấm. Cô cho lũ trẻ lót dạ tạm bằng bánh quy mặn saltine. Cô kiên nhẫn đọc truyện cho chúng nghe rồi đắp chăn dỗ hai đứa ngủ. Xong xuôi, cô đi đi lại lại trong gian bếp, lòng ngập tràn nỗi ấm ức nghẹn ứ nơi cổ họng. Cô nhai hết cả một thanh bánh quy mặn và tự thưởng cho mình một ly rượu vang sóng sánh. Đúng lúc ấy, tiếng động cơ xe quen thuộc của Jack vang lên ngoài lối lái xe trước nhà.
 

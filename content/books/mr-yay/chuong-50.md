@@ -48,7 +48,7 @@ Mr. Yay đang ở đâu?
 
 Mr. Yay chỉ còn cách buổi diễn cháy vé tại một hộp đêm ở Las Vegas đúng hai ngày.
 
-Mr. Yay chỉ còn bốn ngày nữa là tới buổi phỏng vấn với…
+Mr. Yay chỉ còn bốn ngày nữa là tới buổi phỏng vấn với tạp chí *Rolling Stone*.
 
 Mr. Yay đang đứng trên ván nhảy. Cậu lao mình xuống nước. Với hai bàn tay móc câu hay đôi chân gỗ, đáng lẽ cậu sẽ chẳng bao giờ nổi lên nổi. Thế nhưng cậu đã trồi lên, đầy vẻ đắc thắng, bởi giấc mơ này chính là giấc mơ tuyệt vời nhất mà cậu hay Bratty từng kinh qua.
 
@@ -66,7 +66,7 @@ Bratty mở mắt. “Tao ngủ bao lâu rồi?”
 
 “Ai mà biết, chắc cũng một lúc rồi đấy? Tao có thèm đeo cái đồng hồ chết tiệt nào đâu.”
 
-Đúng lúc đó, một người bồi bàn bước tới với hai phần khoai tây chiên cỡ lớn và hai lon soda Diet Fizz Wizard.
+Đúng lúc đó, một người bồi bàn bước tới với hai phần khoai tây chiên cỡ lớn và hai lon soda Dr. Fizz.
 
 “Chắc tới giờ ăn khoai tây chiên rồi,” Bratty nói.
 
@@ -253,9 +253,6 @@ Nằm giữa chiếc ghế sofa và khung cửa sổ là một chiếc bàn nh�
 ***Tao sẽ làm bá chủ trò chơi ấy***
 
 ***Tao sẽ làm bậc thầy của rap***
-
-![Chương](images/chapter.jpg)
-
 
 Bratty có thể nghe thấy đoạn rap ấy vang lên mồn một trong tâm trí. Anh mở máy tính xách tay, bắt đầu nhào nặn những đoạn beat. Anh lơ đãng nghịch ngợm vài thanh âm và tiết tấu, trong khi chú chó lười nhác nằm bên cạnh, bình thản gác cái đầu nặng trịch lên đùi anh. Thế rồi, ừ thì, anh thong thả nhai một viên kẹo dẻo cần sa, lục lọi quầy minibar và tự hỏi cái quái quỷ gì đang diễn ra ở đây. Hình bóng phản chiếu của anh trông chẳng khác nào một bóng ma lướt nhẹ trên kính, với đôi mắt thẫn thờ nhìn xuống khung cảnh Vegas tráng lệ ngoài cửa sổ (nơi người ta tưởng chừng các vị thần từng ngồi xổm giữa sa mạc rồi xả ra hàng tỷ hạt đá quý lấp lánh, từ kim cương, hồng ngọc, lam ngọc cho đến vàng bạc và mấy thứ của nợ linh tinh). Thật choáng ngợp chết tiệt. Và kỳ quặc đến phát điên.
 

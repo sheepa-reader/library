@@ -56,6 +56,8 @@ Miriam lao ngay lại kiểm tra máy tính. Anh đã khóa màn hình.
 
 Cô cố đoán mật khẩu của anh nhưng bất thành. Cô nhấc chiếc cốc sứ lên, nhấp thử một ngụm. Có thoáng vị cà phê thật, nhưng phần lớn là rượu whiskey.
 
+---
+
 Ngày hôm sau, Jack đi làm sớm (anh nói vậy), còn Miriam dành hẳn hai tiếng đồng hồ kỳ công tạo hình một chiếc răng khổng lồ bằng giấy bồi cho buổi diễn kịch ở trường tiểu học. Chiếc răng có các lỗ chừa sẵn cho tay chân chui qua, cùng một cái lỗ trên đỉnh để con gái cô nhô đầu ra. Lindsey đã được giao thủ vai Răng Hàm trong vở kịch vệ sinh răng miệng của lớp mẫu giáo.
 
 *Các phụ huynh không BẮT BUỘC phải tự làm trang phục đâu*, cô giáo đã dặn dò như thế. Một câu nói mà dịch ra tiếng người có nghĩa là: *Phải tự làm trang phục đấy, bằng không sẽ bị xã hội phán xét tới cùng.*
@@ -148,7 +150,7 @@ Jack vỗ nhẹ lên đôi vai bằng giấy bồi báo cũ của lũ trẻ. “
 
 Miriam cảm thấy một làn sóng bực bội len nhẹ qua người. Cô đã phải còng lưng suốt hàng giờ đồng hồ để đánh vật với đống giấy bồi bẩn thỉu, trong khi Jack chỉ việc tạt qua rồi nghiễm nhiên trở thành đấng cứu thế đãi chúng một chầu kem. Cô đứng đó, lòng đầy hậm hực, nhìn lũ trẻ nhảy tưng tưng quanh người cha vừa bỗng dưng hóa thành vị thần mang phép màu kem ngọt. Cô thậm chí còn chẳng buồn bận tâm khi Jack đan những ngón tay vào tay cô rồi khẽ đặt một nụ hôn lên má.
 
-Jack lái xe chở cả nhà đến tiệm kem. Miriam ngồi ở ghế phụ phía trước, lửa giận bốc ngùn ngụt. Đáng lẽ cô phải thấy mừng vì Jack đã mò về nhà. Thế nhưng Jack đâu có bị vẹo cổ sau hàng giờ cặm cụi làm đồ thủ công. Jack đâu phải đưa lũ trẻ đến trường rồi lại tất tả đón về. Jack đâu phải vật lộn ép chúng ăn cà rốt (với Lindsey là mất đứt ba mươi phút chỉ để giải quyết một củ cà rốt bi, còn Rory thì nhất quyết phải chấm đẫm sốt mayonaise mới chịu nuốt), rồi tắm rửa, chải tóc cho từng đứa. Jack chỉ việc đùng một cái xuất hiện vào phút chót và biến kem thành bữa tối.
+Jack lái xe chở cả nhà đến tiệm kem. Miriam ngồi ở ghế phụ phía trước, lửa giận bốc ngùn ngụt. Đáng lẽ cô phải thấy mừng vì Jack đã mò về nhà. Thế nhưng Jack đâu có bị vẹo cổ sau hàng giờ cặm cụi làm đồ thủ công. Jack đâu phải đưa lũ trẻ đến trường rồi lại tất tả đón về. Jack đâu phải vật lộn ép chúng ăn cà rốt (với Lindsey là mất đứt ba mươi phút chỉ để giải quyết một củ cà rốt bi, còn Rory thì nhất quyết phải chấm đẫm sốt mayonnaise mới chịu nuốt), rồi tắm rửa, chải tóc cho từng đứa. Jack chỉ việc đùng một cái xuất hiện vào phút chót và biến kem thành bữa tối.
 
 Jack đang dối gạt cô.
 
@@ -156,7 +158,7 @@ Jack đang dối gạt cô.
 
 “Con ăn vị truyền thống!” Rory hô to.
 
-Cô đang mải bực tức, nên chẳng hề nhận ra bàn tay Jack đang len qua hộc để đồ ở giữa rồi đặt lên đùi mình. Cô cũng chẳng để ý đến người phụ nữ Thuyết Âm Mưu đứng nơi góc phố bên ngoài quán Diggity Hot, Doggery đang hăng hái vẫy tấm biển “CONSPIRACY!”. Ban đầu, cô thậm chí còn không nhận ra bài hát đang cất lên từ radio, với nút dò đài đã bị một bàn tay nào đó chuyển sang kênh KISS 95 FM.
+Cô đang mải bực tức, nên chẳng hề nhận ra bàn tay Jack đang len qua hộc để đồ ở giữa rồi đặt lên đùi mình. Cô cũng chẳng để ý đến người phụ nữ Thuyết Âm Mưu đứng nơi góc phố bên ngoài quán Diggity Hot, Doggery đang hăng hái vẫy tấm biển “THUYẾT ÂM MƯU!”. Ban đầu, cô thậm chí còn không nhận ra bài hát đang cất lên từ radio, với nút dò đài đã bị một bàn tay nào đó chuyển sang kênh KISS 95 FM.
 
 “Bật to lên đi bố!” Lũ trẻ gào lên. Ông bố lập tức chiều lòng ngay. Tiếng bass dồn dập vang lên từ dàn loa. Các cửa kính ô tô rung bần bật. Những âm thanh điện tử sủi tăm cuộn trào từ dải âm trầm sub-bass, vừa kỳ quặc vừa chao đảo, nhưng giai điệu lại êm tai đến lạ kỳ. Thứ âm thanh gợi nhớ đến một hải trình băng qua vùng biển lấp lánh ánh bạc, cách thật xa cái thực tại đầy điên rồ mang tên Jack này.
 

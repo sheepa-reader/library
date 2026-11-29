@@ -1,6 +1,6 @@
 # RỒI RẤT LÂU VỀ SAU
 
-**HỌ CHẲNG BAO GIỜ** chịu giữ im lặng cả. “Bố đã dặn con thế nào hả Bradford? Bỏ học đại học ư? Con nghĩ đời mình rồi sẽ đi về đâu?”
+**HỌ CHẲNG BAO GIỜ** chịu giữ im lặng cả. “Bố đã dặn con thế nào hả Bradford? Bỏ học đại học ư? Con nghĩ đời mình rồi sẽ đi về đâu? Đời con rồi sẽ chẳng làm nên trò trống gì đâu.”
 
 Chỉ có điều, họ đã sai.
 

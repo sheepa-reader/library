@@ -1,6 +1,4 @@
-*THÁNG BA*
-
-# CHUYẾN DU THUYỀN TIỆC TÙNG
+# THÁNG BA
 
 **MR. YAY MUỐN CÓ** một chai rượu rum từ cửa hàng miễn thuế.
 
@@ -125,9 +123,6 @@ Anh chạy vài vòng thể dục quanh boong tàu tầng trên. Giờ đây anh
 Tux Chân Bật Tốc. Chú Chó Điền Kinh McChạy Bộ.
 
 *Chạy đi, Tux, chạy đi.*
-
-![Chương](images/chapter.jpg)
-
 
 Anh hít một hơi thật sâu rồi hòa mình vào bữa tiệc.
 

@@ -60,7 +60,7 @@ Hai đứa nhóc đã sẵn sàng với mũ bảo hiểm trên đầu: chiếc m
 
 “Thế *ông ấy* có thật sự tồn tại không? Ricardo Merman ấy?”
 
-“Từng tồn tại chứ. Toàn bộ các bộ phim cũ của ông ấy vẫn còn sờ sờ ra đó: *The Treacherous Ten, Shotgun Solstice, Connie at Crossroads*, và dĩ nhiên là cả *Peregrine* nữa. Nhưng liệu ông ấy còn sống hay không thì anh chịu. Anh vẫn chưa tìm ra tung tích. Ông ấy chẳng để lại chút dấu vết nào trên mạng Internet cả. Ông ấy…”
+“Từng tồn tại chứ. Toàn bộ các bộ phim cũ của ông ấy vẫn còn sờ sờ ra đó: *The Treacherous Ten, Shotgun Solstice, Connie at the Crossroads*, và dĩ nhiên là cả *Peregrine* nữa. Nhưng liệu ông ấy còn sống hay không thì anh chịu. Anh vẫn chưa tìm ra tung tích. Ông ấy chẳng để lại chút dấu vết nào trên mạng Internet cả. Ông ấy…”
 
 Rory cắt ngang bằng một tiếng reo phấn khích: “Bố ơi! Bố!”
 
@@ -150,9 +150,6 @@ Jack nhìn Miriam. Ánh mắt anh như muốn nói:
 
 *Em thấy chưa? Nhìn họ bây giờ xem? Em có nhớ ngày trước họ như thế nào không?*
 
-![Chương](images/chapter.jpg)
-
-
 Cô nhớ Fred từng giống hệt Tom. Cùng chiếc áo sơ mi kẻ sọc, cùng chiếc quần jeans là phẳng tắp, cùng kiểu tóc ngắn gọn gàng. Cô nhớ Kate từng mặc áo lót nâng ngực, tóc nhuộm, móng tay sơn hồng bóng lộn.
 
 “Này, tôi có câu hỏi này muốn hỏi hai người,” Jack nói với hai người hàng xóm. “Hai người có nhớ một chương trình truyền hình có tên *The Adventures of Mr. Yay* không?”
@@ -169,7 +166,7 @@ Cô nhớ Fred từng giống hệt Tom. Cùng chiếc áo sơ mi kẻ sọc, c�
 
 “Thế thì tớ chưa bao giờ nghe nói đến rồi,” Kate nói.
 
-“Anh nói thật đấy à?” Fred cất lời với vợ. “Sao em lại chưa bao giờ nghe nói đến cơ chứ?”
+“Em nói thật đấy à?” Fred cất lời với vợ. “Sao em lại chưa bao giờ nghe nói đến cơ chứ?”
 
 Kate nhún vai. “Em chịu.”
 

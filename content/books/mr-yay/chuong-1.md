@@ -1,6 +1,6 @@
-![Emily Jane](images/emily Jane.png)
-
 # TÁC GIẢ
+
+<div class="text-center my-4"><img src="content/books/mr-yay/images/emily_Jane.png" alt="Emily Jane" style="max-width: 180px; border-radius: 50%; margin: 1.5rem auto; display: block; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" /></div>
 
 **EMILY JANE**
 

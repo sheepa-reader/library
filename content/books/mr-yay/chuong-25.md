@@ -1,6 +1,4 @@
-*THÁNG HAI*
-
-# THANH VÁN TRƯỢT SHOT-SKI
+# THÁNG HAI
 
 **MR. YAY MUỐN TÌM CHÚT VUI VẺ.**
 “Mày thà đổ mồ hôi ra bia,” anh hỏi Bratty, “hay xì hơi ra khói cần sa?”

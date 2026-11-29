@@ -16,7 +16,7 @@ Giờ đây, ông đã thuộc diện giàu có bậc trung, dù nhìn vẻ ngo�
 
 Ông chưa từng trang điểm khi ở trên tàu, ngoại trừ một đường viền mắt đen tuyền nhằm giảm độ chói của ánh nắng. Thế nhưng tại đây, trong phòng hậu trường của trường quay *The Whimsy Hour*, ông đành ngồi im lìm để chuyên viên trang điểm mặc sức chấm phấn, dặm cọ và bôi trét lên mặt mình.
 
-“Tôi nhớ ra bác từ trước cả khi bác làm chương trình này đấy,” chuyên viên trang điểm lên tiếng. Bà đã đứng tuổi, cũng xấp xỉ tuổi ông. “Phim *The Treacherous Ten*. Phim *Shotgun Solstice*. Cả phim *Connie at Crossroads* nữa. Anh trai tôi mê phim viễn tây lắm. À, còn phim *The Lucky and Unlucky*, đấy là bộ phim ruột của anh ấy.”
+“Tôi nhớ ra bác từ trước cả khi bác làm chương trình này đấy,” chuyên viên trang điểm lên tiếng. Bà đã đứng tuổi, cũng xấp xỉ tuổi ông. “Phim *The Treacherous Ten*. Phim *Shotgun Solstice*. Cả phim *Connie at the Crossroads* nữa. Anh trai tôi mê phim viễn tây lắm. À, còn phim *The Lucky and Unlucky*, đấy là bộ phim ruột của anh ấy.”
 
 “Cũng là phim ruột của tôi đấy,” ông đáp. Nhưng thực ra ông chưa từng ưa nổi nó. Ông toàn phải đóng vai phản diện thô bạo - một kẻ chuyên khơi mào ẩu đả, kẻ nổ súng trước rồi mới hỏi sau. Ông luôn cảm thấy ngột ngạt, tù túng, bất chấp những đồng cỏ mênh mông cùng bầu trời lồng lộng trên màn ảnh.
 
@@ -86,7 +86,7 @@ Nhiều thập kỷ sau, tác phẩm ấy trở thành một bộ phim kinh đi�
 
 Dù sao thì ông vẫn còn quyền lựa chọn. Đơn giản vì đó quả là một ân huệ lớn lao - thứ mà không phải diễn viên hết thời nào cũng có may mắn sở hữu.
 
-Ông lỡ làm mất ví. Ròng rã ba ngày trời, thực đơn duy nhất của ông là cá ngừ đóng hộp trong lúc khắc khoải chờ thẻ ngân hàng mới gửi tới. Sang ngày thứ ba, ông cảm thấy kiệt sức trước áp lực của sự do dự. Ông ước gì mình có thể quay trở lại với *Peregrine*, quay về khoảnh khắc lơ lửng giữa *lúc đó* và *bây giờ*, cái thời điểm mà hiện tại vẫn còn cơ hội biến chuyển thành một điều gì đó khác biệt. Ông nhìn chằm chằm vào bóng mình trong gương. Đôi mắt ông bị lác một bên. Ông mường tượng ra bộ râu xồm xoàm mà mình có thể nuôi dài, dính đét cát biển và nước muối mặn chát. Ông vốn có những lựa chọn vô cùng an toàn, khôn ngoan và vững chãi: một công việc ổn định hoặc tiếp tục đi học. Thế nhưng, ông lại đèo bồng thêm cả cái giấc mơ điên rồ chết tiệt này.
+Ông lỡ làm mất ví. Ròng rã ba ngày trời, thực đơn duy nhất của ông là cá ngừ đóng hộp trong lúc khắc khoải chờ thẻ ngân hàng mới gửi tới. Sang ngày thứ ba, ông cảm thấy kiệt sức trước áp lực của sự do dự. Ông ước gì mình có thể quay trở lại với *Peregrine*, quay về khoảnh khắc lơ lửng giữa *lúc đó* và *bây giờ*, cái thời điểm mà hiện tại vẫn còn cơ hội biến chuyển thành một điều gì đó khác biệt. Ông nhìn chằm chằm vào bóng mình trong gương. Ông cố tình làm mắt lé một bên. Ông mường tượng ra bộ râu xồm xoàm mà mình có thể nuôi dài, dính đét cát biển và nước muối mặn chát. Ông vốn có những lựa chọn vô cùng an toàn, khôn ngoan và vững chãi: một công việc ổn định hoặc tiếp tục đi học. Thế nhưng, ông lại đèo bồng thêm cả cái giấc mơ điên rồ chết tiệt này.
 
 Ông tiếp tục nhìn trân trân vào chính mình trong gương, và suốt một hồi lâu, nỗi sợ hãi tột cùng bủa vây lấy ông. Ông cảm nhận rõ sức kéo cuộn trào từ những lựa chọn an toàn hơn. Bên tai ông văng vẳng lời lẽ của mọi người lớn, mọi nhà phê bình, mọi đạo diễn từng bước qua cuộc đời ông:
 

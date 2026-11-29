@@ -34,9 +34,6 @@ Tiếng khóa lách cách vang lên. Cánh cửa bật mở. Miriam trừng mắ
 
 **SCIENCE, BITCHES!**
 
-![Chương](images/chapter.jpg)
-
-
 Anh ta dắt theo một chú chó bằng dây xích, một chú chó corgi. “Tôi là SherLok Ohms. Tôi tới vì chuyện liên quan đến Mr. Yay.”
 
 “Ồ. Jack đang ở ngoài sân sau,” cô nói. “Mời anh đi đường này.”
@@ -175,7 +172,7 @@ Thử tưởng tượng có hai vũ trụ cực kỳ giống nhau,” Kai tiếp
 
 “À, phải rồi,” Kai gật gù. “Như tôi đã nói, thời gian ở đây không vận hành theo kiểu trước hay sau. Nó giống như thế này… Hãy hình dung anh ném một hòn đá xuống mặt hồ phẳng lặng. Các gợn sóng sẽ lan tỏa tròn ra xung quanh từ điểm hòn đá chạm nước. Biến cố đó, vụ va chạm ấy (nếu nó thực sự xảy ra) chính là điểm va chạm, một điểm nút thời gian. Và các tác động sẽ gợn sóng lan tỏa, ngược về quá khứ lẫn xuôi đến tương lai thông qua cái mà chúng ta gọi là thời gian. Càng ra xa điểm va chạm, tác động sẽ càng suy giảm và khó nhận biết hơn. Cuối cùng, tôi ngờ rằng chúng ta còn chẳng nhận ra nó từng tồn tại.”
 
-Robert Kai nán lại thêm một lúc. Họ ngồi trên sàn hiên sau nhà, nhâm nhi rượu Hennessy pha nước chanh, cùng nhau thêu dệt nên đủ loại giả thuyết về sự va chạm đa vũ trụ, rồi bồi hồi sống lại những kỷ niệm thời thơ ấu về Mr. Yay. Miriam và Jack đem khoe những cổ vật đa vũ trụ mà họ thu thập được. Họ cho Giáo sư Kai xem cuốn sổ tay của Ricardo Merman cùng chiếc quần may ghép mảnh sặc sỡ (món đồ mà Jack đã khăng khăng đòi ôm theo bằng được khi rời khỏi ngôi nhà).
+Robert Kai nán lại thêm một lúc. Họ ngồi trên sàn hiên sau nhà, nhâm nhi rượu Hennessy pha nước chanh, cùng nhau thêu dệt nên đủ loại giả thuyết về sự va chạm đa vũ trụ, rồi bồi hồi sống lại những kỷ niệm thời thơ ấu về Mr. Yay. Miriam và Jack đem khoe những cổ vật đa vũ trụ mà họ thu thập được. Họ cho Robert Kai xem cuốn sổ tay của Ricardo Merman cùng chiếc quần may ghép mảnh sặc sỡ (món đồ mà Jack đã khăng khăng đòi ôm theo bằng được khi rời khỏi ngôi nhà).
 
 “Vì ông ấy đâu còn cần đến chúng nữa,” Jack phân trần. “Ông ấy biến mất rồi còn đâu.”
 
@@ -193,7 +190,7 @@ Anh hào hứng reo to: “Nó được chọn rồi!”
 
 “Ai cơ?”
 
-“Roxster đấy! Em nhớ hôm nọ anh dắt Roxster đi dạo không? Họ đang tìm chó cho đêm nhạc của Mr. Yay…”
+“Roxster đấy! Em nhớ hôm nọ anh đi cùng Roxster không? Họ đang tìm chó cho đêm nhạc của Mr. Yay…”
 
 “Mr. Yay chàng rapper ấy hả?”
 

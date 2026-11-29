@@ -108,7 +108,7 @@ Jack cũng ngồi bật dậy, trừng mắt nhìn cô: “Cuối tuần rồi a
 
 “Hóa ra tất cả chuyện này chỉ vì một buổi đánh golf?” Jack gắt lên, bắt đầu chuyển sang thế phòng thủ. “Đúng một lần duy nhất thôi đấy nhé. Một lần! Chẳng lẽ anh không được phép làm cái gì để giải khuây sao?”
 
-“Không, chuyện này chẳng can hệ gì đến việc đánh golf cả. Vấn đề nằm ở anh đấy, Jack. Anh mặc định em phải ôm đồm tất tần tật mọi thứ. Cứ như em là cô vợ nội trợ bé nhỏ ngoan hiền đảm đang vậy. Anh quên rồi sao Jack, em cũng có sự nghiệp của mình đấy? Anh quên khuấy rằng sáng mai em có một đống ca hẹn với thân chủ à? Rằng em cũng chỉ còn chưa đầy năm tiếng đồng hồ nữa là phải thức dậy rồi sao?”
+“Không, chuyện này chẳng can hệ gì đến việc đánh golf cả. Vấn đề nằm ở *anh* đấy, Jack. Anh mặc định em phải ôm đồm tất tần tật mọi thứ. Cứ như em là cô vợ nội trợ bé nhỏ ngoan hiền đảm đang vậy. Anh quên rồi sao Jack, em cũng có sự nghiệp của mình đấy? Anh quên khuấy rằng sáng mai em có một đống ca hẹn với thân chủ à? Rằng em cũng chỉ còn chưa đầy năm tiếng đồng hồ nữa là phải thức dậy rồi sao?”
 
 “Thì… chuyện đó đâu có giống nhau.”
 
@@ -200,7 +200,7 @@ Thế nhưng, ngay trên mặt đường, con thỏ vẫn ngồi nguyên ở đ�
 
 Nó không đơn thuần là chạy về hướng cô. Nó đang lao thẳng vào cô: đầu cúi gập, đôi tai cụp sát về sau, cắm đầu phi như bay vào người cô.
 
-Miriam chẳng rảnh rỗi đâu mà đứng chờ xem phân cảnh tiếp theo của *Cuộc Tấn Công Của Thỏ Báo Hiệu Đứt Gãy Thực Tại Vùng Ngoại Ô*. Thế là cô co giò, ba chân bốn cẳng tháo chạy ngược xuống phố, nhắm thẳng hướng nhà mình mà phóng. Cô chạy một cách vụng về trong đôi ủng đi mưa lòe xòe, và cứ qua từng bước chân, cô lại càng thấm thía bản thân nực cười đến mức nào khi phải phát khiếp trước một sinh vật bé nhỏ, nhiều lông và vốn dĩ vô cùng đáng yêu.
+Miriam chẳng rảnh rỗi đâu mà đứng chờ xem phân cảnh tiếp theo của *Cuộc Tấn Công Của Thỏ Ma Vùng Ngoại Ô*. Thế là cô co giò, ba chân bốn cẳng tháo chạy ngược xuống phố, nhắm thẳng hướng nhà mình mà phóng. Cô chạy một cách vụng về trong đôi ủng đi mưa lòe xòe, và cứ qua từng bước chân, cô lại càng thấm thía bản thân nực cười đến mức nào khi phải phát khiếp trước một sinh vật bé nhỏ, nhiều lông và vốn dĩ vô cùng đáng yêu.
 
 Bước chân cô chậm dần lại. Cô cảnh giác liếc qua vai. Con thỏ vẫn lẵng đẽo bám sát ngay phía sau, giữ khoảng cách đều đặn và nom có vẻ hoàn toàn vô hại.
 

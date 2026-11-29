@@ -1,12 +1,10 @@
-*HẠ CHÍ*
-
-# MR. YAY LÀM NÊN CHUYỆN
+# HẠ CHÍ
 
 **MR. YAY ĐANG Ở PHÍA SAU HẬU TRƯỜNG.** Chỉ chốc lát nữa thôi, buổi diễn sẽ bắt đầu.
 
 Rapper Mr. Yay đang rít chung một điếu thuốc với một chú hươu cao cổ. Đã từng, ở một vũ trụ khác, chú hươu cao cổ ấy ngã nhào khỏi mạn thuyền, suýt chết đuối, rồi học được cách bơi. Đã từng, ngay tại chính vũ trụ này, chú hươu cao cổ lại là một kỹ sư điện, cày cuốc sáu mươi tiếng mỗi tuần, và từng thầm ước giá như mình có thể dong buồm chu du khắp chốn. Thế nhưng anh ta luôn quá nhút nhát, chẳng bao giờ dám vươn cái cổ dài ngoẵng của mình ra để mạo hiểm.
 
-DJ Mr. Yay kéo chiếc quần may ghép mảnh Patchwork Pants của mình lên. Chiếc quần vốn đã trễ nải, giờ lại càng lỏng lẻo hơn sau ngần ấy lần chạy bộ cùng chú chó của anh. Anh ngắm nghía mình trong gương: bộ râu giả dài thượt, đường viền kẻ mắt đen tuyền nhằm chống chói trước ánh nắng đại dương, cùng một tia sáng lấp lánh nơi đáy mắt. Anh nghĩ về *The Adventures of Mr. Yay*, về cái thuở bé con cùng Tommy dán mắt vào chương trình ấy. Rồi sau này, khi bước vào cấp ba, mỗi bận tan trường về nhà, anh đều co rúm lại trước tiếng cửa garage mở toang, căm ghét - *ghét cay ghét đắng* - chính bản thân mình vì con người thực sự của anh. Một người vốn chẳng có gì to tát: chỉ là một cậu nhóc tròn trĩnh, bình thường nhưng tốt bụng, trót đem lòng say mê âm nhạc. Anh nghĩ về Mr. Yay trước khi trở thành Mr. Yay, và cái cách nhân vật ấy chuyển mình: từ một tên tướng cướp thành chàng thủy thủ, xen giữa là một quãng làm thám tử. Anh nghĩ về bố mình, người luôn xem đi xem lại những bộ phim viễn Tây cũ rích của Ricardo Merman, làm việc thâu đêm suốt sáng và xa cách khôn cùng. Ngoại trừ đúng một lần duy nhất vào dịp Lễ Tạ ơn năm ấy, khi hai bố con cùng đi xem *Peregrine* tại rạp chiếu bóng rồi chén đẫy những viên mì macaroni phô mai chiên giòn, nơi ánh mắt của bố bất chợt lóe lên tia sáng mong manh khó nắm bắt kia. Lẽ ra mọi chuyện đối với ông đã có thể khác. Giờ đây, biết đâu chừng vẫn còn có thể khác. Anh nghĩ về nỗi sợ hãi ngày trước của mình, tất cả những bận đói lả phải lén lút mò vào phòng để thức ăn, tất cả những món ăn vặt anh đã vét sạch trong bóng tối, cùng nỗi kinh hoàng rằng người nhà sẽ bắt quả tang.
+DJ Mr. Yay kéo chiếc quần may ghép mảnh của mình lên. Chiếc quần vốn đã trễ nải, giờ lại càng lỏng lẻo hơn sau ngần ấy lần chạy bộ cùng chú chó của anh. Anh ngắm nghía mình trong gương: bộ râu giả dài thượt, đường viền kẻ mắt đen tuyền nhằm chống chói trước ánh nắng đại dương, cùng một tia sáng lấp lánh nơi đáy mắt. Anh nghĩ về *The Adventures of Mr. Yay*, về cái thuở bé con cùng Tommy dán mắt vào chương trình ấy. Rồi sau này, khi bước vào cấp ba, mỗi bận tan trường về nhà, anh đều co rúm lại trước tiếng cửa garage mở toang, căm ghét - *ghét cay ghét đắng* - chính bản thân mình vì con người thực sự của anh. Một người vốn chẳng có gì to tát: chỉ là một cậu nhóc bình thường nhưng tốt bụng, trót đem lòng say mê âm nhạc. Anh nghĩ về Mr. Yay trước khi trở thành Mr. Yay, và cái cách nhân vật ấy chuyển mình: từ một tên tướng cướp thành chàng thủy thủ, xen giữa là một quãng làm thám tử. Anh nghĩ về bố mình, người luôn xem đi xem lại những bộ phim viễn Tây cũ rích của Ricardo Merman, làm việc thâu đêm suốt sáng và xa cách khôn cùng. Ngoại trừ đúng một lần duy nhất vào dịp Lễ Tạ ơn năm ấy, khi hai bố con cùng đi xem *Peregrine* tại rạp chiếu bóng rồi chén đẫy những viên mì macaroni phô mai chiên giòn, nơi ánh mắt của bố bất chợt lóe lên tia sáng mong manh khó nắm bắt kia. Lẽ ra mọi chuyện đối với ông đã có thể khác. Giờ đây, biết đâu chừng vẫn còn có thể khác. Anh nghĩ về nỗi sợ hãi ngày trước của mình, tất cả những bận đói lả phải lén lút mò vào phòng để thức ăn, tất cả những món ăn vặt anh đã vét sạch trong bóng tối, cùng nỗi kinh hoàng rằng người nhà sẽ bắt quả tang.
 
 *Phải im lặng*, anh từng tự nhủ. *Im lặng như một con sao biển.*
 
@@ -14,7 +12,7 @@ Anh nghĩ về lần duy nhất trong đời mình được đi thuyền buồm:
 
 Thế nhưng giờ đây, họ chính là Mr. Yay. Có lẽ con thuyền năm xưa vẫn còn nằm đó, phủ đầy rêu phong xanh rì êm mượt, mòn mỏi ngóng chờ Mr. Yay dong buồm đưa nó ra khơi. Và biết đâu đấy, Mr. Yay sẽ làm thật. Mr. Yay vốn thuộc mẫu người sống trọn cho từng khoảnh khắc. Anh chẳng hề biết sợ hãi là gì.
 
-Bratty từng quen đứng trên sân khấu, nép một bên, khuất sau ánh đèn rọi. Đêm nay mọi sự sẽ khác. Tối nay, hậu trường chật ních người. Hàng loạt nghệ sĩ khác đã tề tựu về cho đêm diễn: các rapper; các DJ; một ban nhạc punk tên là Yay, Yay, Yays; rồi cả Nữ hoàng Nhạc Pop Lộng lẫy Vô song Nova Z’Rhae. Hàng chục vũ công đang xoạc chân khởi động, dặm lại lớp phấn son, chỉnh trang trang phục biểu diễn. Họ hóa trang thành sư tử và báo đốm, gấu và hươu, thỏ, sóc, rùa, chó sói; những chàng trai diện quần soóc ngắn cũn cỡn và những cô nàng mặc áo yếm bó sát cùng váy ngắn mang hoa văn rực rỡ của muôn vàn quốc gia: một bộ sưu tập trang phục vải thun gợi cảm đậm chất đa văn hóa, làn da họ lấp lánh lớp kim tuyến phủ mờ. Đội hậu đài rục rịch chuẩn bị con tàu mô hình: kiểm tra bánh xe, căng buồm, thử đèn neon cùng khẩu pháo chuyên dùng để bắn hoa giấy vào đám đông. Cả chục chú chó đội mũ thuyền trưởng đang tụ tập trên boong, nơi cất giấu đồ ăn vặt. Lũ chó đều lục tục kéo cả lên đó, trừ mỗi Tux: chàng Tux Trung thành, chàng Tux Đầy ân tình, người bạn bốn chân tuyệt vời nhất trần đời mà một người có thể ước ao. Tux vẫn quấn quít bên cạnh Bratty khi anh lách qua đám đông hậu trường, bước tới mép sân khấu, rồi phóng tầm mắt nhìn ra hàng nghìn con người đã tề tựu trong đêm nay, vì Mr. Yay.
+Bratty từng quen đứng trên sân khấu, nép một bên, khuất sau ánh đèn rọi. Đêm nay mọi sự sẽ khác. Tối nay, hậu trường chật ních người. Hàng loạt nghệ sĩ khác đã tề tựu về cho đêm diễn: các rapper; các DJ; một ban nhạc punk tên là Yay-Yay-Yays; rồi cả Nữ hoàng Nhạc Pop Lộng lẫy Vô song Nova Z’Rhae. Hàng chục vũ công đang xoạc chân khởi động, dặm lại lớp phấn son, chỉnh trang trang phục biểu diễn. Họ hóa trang thành sư tử và báo đốm, gấu và hươu, thỏ, sóc, rùa, chó sói; những chàng trai diện quần soóc ngắn cũn cỡn và những cô nàng mặc áo yếm bó sát cùng váy ngắn mang hoa văn rực rỡ của muôn vàn quốc gia: một bộ sưu tập trang phục vải thun gợi cảm đậm chất đa văn hóa, làn da họ lấp lánh lớp kim tuyến phủ mờ. Đội hậu đài rục rịch chuẩn bị con tàu mô hình: kiểm tra bánh xe, căng buồm, thử đèn neon cùng khẩu pháo chuyên dùng để bắn hoa giấy vào đám đông. Cả chục chú chó đội mũ thuyền trưởng đang tụ tập trên boong, nơi cất giấu đồ ăn vặt. Lũ chó đều lục tục kéo cả lên đó, trừ mỗi Tux: chàng Tux Trung thành, chàng Tux Đầy ân tình, người bạn bốn chân tuyệt vời nhất trần đời mà một người có thể ước ao. Tux vẫn quấn quít bên cạnh Bratty khi anh lách qua đám đông hậu trường, bước tới mép sân khấu, rồi phóng tầm mắt nhìn ra hàng nghìn con người đã tề tựu trong đêm nay, vì Mr. Yay.
 
 Sân khấu hướng thẳng ra một bãi đất trống, và bãi đất ấy chật kín như nêm: vai kề vai sát hàng rào chắn, gối chen gối ở tít phía sau, nơi người ta trải bạt dã ngoại, tu bia ừng ực, chuyền tay nhau những điếu cần, để làn khói lảng bảng vấn vương trong không khí mùa hè tĩnh lặng, rộn rã phong vị lễ hội, sẵn sàng bùng nổ cùng những luồng sáng laser.
 
@@ -48,6 +46,8 @@ Họ đứng đợi ở cánh gà. Bên ngoài, đám đông ngày một đông 
 
 Nhưng lúc này, họ vẫn còn một khoảng lặng. Bratty nhắm nghiền mắt lại. Anh có thể thấy những đợt sóng đang cuộn trào về phía mình (một vùng biển bao la vô tận, nơi cuộc đời anh chỉ là một con thuyền nhỏ bé do chính anh làm thuyền trưởng), đồng hành cùng người bạn thân nhất của mình, và Chú Chó Tình Cờ Này.
 
+---
+
 Ngoài kia giữa đám đông, trên bãi cỏ, một người đàn ông tay cầm hai cốc bia sóng sánh rót đầy tràn tới miệng. Bia trào ra ngoài, chảy ướt cả tay anh. Trên ngón tay anh đeo một chiếc nhẫn. Anh không tài nào diễn tả hết chiếc nhẫn ấy có ý nghĩa lớn lao đến nhường nào. Anh từng làm luật sư, từng là một người viết văn. Anh thấu hiểu sức mạnh của ngôn từ. Thế nhưng ngôn từ lại quá đỗi tầm thường, nhạt nhẽo và bất lực khi đặt cạnh sinh linh rạng ngời này: vợ anh.
 
 Anh tìm thấy cô, đưa cho cô một cốc bia rồi châm hai điếu thuốc, chia cho mỗi người một điếu.
@@ -76,7 +76,7 @@ Thứ âm nhạc ấy, nhịp điệu ấy, những ca từ của Mr. Yay này v
 
 Đám đông gầm vang phấn khích.
 
-Âm nhạc bùng nổ. Mr. Yay này xoay chuyển nhịp beat, Mr. Yay kia xả những tràng rap liên hoàn. Suốt vài bài hát đầu tiên, sân khấu hoàn toàn thuộc về hai người họ: Tommy và Bratty, Mr. Yay song hành cùng Mr. Yay. Cứ sau mỗi bản nhạc, biển người lại càng thêm sôi ùng ục. Rồi ban nhạc punk mang tên Yay, Yay, Yays ùa ra sân khấu. Những chiếc áo được cởi phăng; những bầu ngực trần đẹp đẽ như đang mỉm cười với sân khấu. Một vòng mosh pit cuồng loạn tức thì hình thành dọc theo rào chắn. Từ cần cẩu phía trên sân khấu, một quả cầu disco khổng lồ chậm rãi hạ xuống, để rồi Nữ hoàng Nhạc Pop Kim Sa thong thả bước ra. Cô diện chiếc quần đính kim sa lóng lánh, đầu đội vương miện kết bằng vỏ sò tinh xảo. Cô cất giọng hòa ca, và toàn thể biển người phía dưới lập tức phát *cuồng*.
+Âm nhạc bùng nổ. Mr. Yay này xoay chuyển nhịp beat, Mr. Yay kia xả những tràng rap liên hoàn. Suốt vài bài hát đầu tiên, sân khấu hoàn toàn thuộc về hai người họ: Tommy và Bratty, Mr. Yay song hành cùng Mr. Yay. Cứ sau mỗi bản nhạc, biển người lại càng thêm sôi ùng ục. Rồi ban nhạc punk mang tên Yay-Yay-Yays ùa ra sân khấu. Những chiếc áo được cởi phăng; những bầu ngực trần đẹp đẽ như đang mỉm cười với sân khấu. Một vòng mosh pit cuồng loạn tức thì hình thành dọc theo rào chắn. Từ cần cẩu phía trên sân khấu, một quả cầu disco khổng lồ chậm rãi hạ xuống, để rồi Nữ hoàng Nhạc Pop Kim Sa thong thả bước ra. Cô diện chiếc quần đính kim sa lóng lánh, đầu đội vương miện kết bằng vỏ sò tinh xảo. Cô cất giọng hòa ca, và toàn thể biển người phía dưới lập tức phát *cuồng*.
 
 Khi cô dứt lời, toàn bộ ánh đèn phụt tắt. Sự tĩnh lặng ngự trị tuyệt đối. Trên cánh đồng, một vầng trăng lặng lẽ nhô cao. Máy tạo khói phả ra mịt mù, mở đường cho những vệt laser quét qua rực rỡ.
 
@@ -162,7 +162,15 @@ Mọi lý trí và sự tự chủ hoàn toàn tan biến. Đám đông gào th�
 
 “Mr. Yay đang ở đâu? Rốt cuộc thì Mr. Yay đã đi đâu mất rồi?!”
 
-Đám đông gầm vang đáp lại như một cơn địa chấn.
+Đám đông gầm vang đáp lại.
+
+*Mr. Yay đang ở đâu?*
+
+*Mr. Yay đang ở đâu?*
+
+*Mr. Yay đang ở đâu?*
+
+*Mr. Yay đang ở đâu?*
 
 Nhịp điệu cuốn phăng Miriam đi, để rồi cô nhận ra mình cũng đang nhảy múa, xoay tròn và gào thét hòa vào biển người: “Mr. Yay đang ở đâu?! Rốt cuộc Mr. Yay đang ở đâu rồi?!”
 
@@ -170,8 +178,11 @@ Jack cũng đang nhún nhảy đầy phấn khích. Đôi mắt anh lấp lánh 
 
 *Mr. Yay đang ở đâu?!*
 
-![Chương](images/chapter.jpg)
+*Mr. Yay đang ở đâu?*
 
+*Mr. Yay đang ở đâu?*
+
+*Mr. Yay đang ở đâu?*
 
 Mọi thứ đồng loạt chuyển động, về mọi hướng, cùng một thời điểm.
 

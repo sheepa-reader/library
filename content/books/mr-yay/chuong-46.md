@@ -90,6 +90,8 @@ Cô nhìn anh bằng ánh mắt tràn ngập hoài nghi: “Em không biết anh
 
 “Vấn đề cốt lõi nằm chính ở chỗ đó. Suốt bao năm qua em cứ đinh ninh anh mê tít món ấy. Em cứ ngỡ đó là món khoái khẩu nhất trần đời của anh. Hóa ra em đã nhầm. Rốt cuộc thì em còn hiểu sai điều gì về anh nữa đây, Jack?”
 
+---
+
 Sau khi hoàn tất việc chôn cất cái chân, Jack đi vào nhà và chuẩn bị một bữa sáng muộn mang tính chất tưởng niệm, gồm bánh mì nướng kiểu Pháp, cà phê và thịt xông khói. Roxster cực kỳ mê thịt xông khói. Cả nhà quây quần bên bàn ăn. Miriam cố gắng giữ vẻ bình thản và vui tươi, âu cũng vì lũ trẻ. Jack rưới đẫm siro phong lên đĩa bánh mì của mình, nhiều đến mức bất thường. Lẽ nào từ trước đến nay anh vẫn luôn ăn nhiều siro đến thế này vào bữa sáng?
 
 Cô hoàn toàn không biết.
@@ -120,9 +122,6 @@ Cô chẳng hề biết anh. Ngoại trừ việc thỉnh thoảng anh lại hà
 
 *Ngày hôm sau nữa, Roger Harmon bắt gặp Elaine ở khu trung tâm, bên cạnh một người đàn ông đang ôm eo cô. Người đàn ông đó chính là Dale Golding. Roger tiến lại gần hai người. Ông cảm thấy bị phản bội cùng cực. Dù mới hẹn hò với Elaine được vài tháng, nhưng ông đã dành trọn tình cảm sâu đậm cho cô. Ông muốn đối chất ba mặt một lời, thế nhưng chẳng bao giờ có được cơ hội ấy. Elaine vừa trông thấy ông là lập tức co giò bỏ chạy. Cô phóng vụt qua dãy phố rồi biến mất sau góc ngoặt trước khi Roger hoặc Dale kịp giữ lại. Roger…*
 
-![Chương](images/chapter.jpg)
-
-
 “Anh thôi đọc được rồi đấy,” Miriam lên tiếng.
 
 “Nhưng đã hết đâu em.”
@@ -150,6 +149,8 @@ Cô chẳng hề biết anh. Ngoại trừ việc thỉnh thoảng anh lại hà
 “Họ có tìm thấy cô ta không?”
 
 “Vừa tìm thấy xong. Hay đúng hơn là, có một thám tử tài ba nào đó đã giúp họ tìm ra.” Jack cười rạng rỡ. “Có điều cô ấy hoàn toàn bị mất phương hướng.”
+
+---
 
 “Ồ, mừng cho anh ta quá nhỉ. Rồi sau đó thế nào?”
 
@@ -227,7 +228,7 @@ Jack hoàn thành buổi chạy bộ, rồi gục ngã xuống ghế sofa. Anh n
 
 “Kẻ mạo danh ngoài hành tinh vừa cướp xác chồng tôi lên tiếng đấy à.”
 
-Họ lái xe đến siêu thị Value Valley. Bà Coral Cove - người phụ nữ vẫn thường rảo bước qua lại trước lối vào cùng tấm biển CONSPIRACY! của mình - vẫn đang có mặt ở đó. Họ đi ngang qua bà để bước vào cửa hàng. Họ chất đầy xe đẩy những hoa quả cùng rau xanh, bánh gạo xốp giòn kèm kẹo dẻo hình phi thuyền màu phấn nhạt, các món ăn vặt giòn rụm đủ sắc độ từ vàng đến màu be, cùng loại sữa chua đựng trong dạng tuýp. Người phụ nữ Thuyết Âm Mưu vẫn còn đứng đó khi họ đẩy xe hàng ra bãi đỗ xe.
+Họ lái xe đến siêu thị Value Valley. Người phụ nữ vẫn thường rảo bước qua lại trước lối vào cùng tấm biển CONSPIRACY! của mình - vẫn đang có mặt ở đó. Họ đi ngang qua bà để bước vào cửa hàng. Họ chất đầy xe đẩy những hoa quả cùng rau xanh, bánh gạo xốp giòn kèm kẹo dẻo hình phi thuyền màu phấn nhạt, các món ăn vặt giòn rụm đủ sắc độ từ vàng đến màu be, cùng loại sữa chua đựng trong dạng tuýp. Người phụ nữ Thuyết Âm Mưu vẫn còn đứng đó khi họ đẩy xe hàng ra bãi đỗ xe.
 
 “Tôi từng có năm con gà,” bà lẩm bẩm khi họ bước ngang qua. “Tôi từng có năm con gà. Tôi từng có năm con gà. Năm, năm, năm, năm con.”
 
@@ -267,7 +268,7 @@ Người đàn ông tên Jack mà cô không hề quen biết châm một điế
 
 “Em không… hẳn là ghét anh. Anh có bật lửa không?”
 
-Jack quẹt diêm rồi châm thuốc cho cô. “Dẫu vậy, anh cũng chẳng trách nếu em thực sự căm ghét anh. Anh hiểu mà. Lẽ ra anh phải nhận ra công việc đó tồi tệ đến mức nào từ sớm hơn. Lẽ ra anh không bao giờ nên nhận nó. Khỉ thật, ngay từ đầu lẽ ra anh chẳng bao giờ nên học trường luật mới phải.”
+Jack bật bật lửa rồi châm thuốc cho cô. “Dẫu vậy, anh cũng chẳng trách nếu em thực sự căm ghét anh. Anh hiểu mà. Lẽ ra anh phải nhận ra công việc đó tồi tệ đến mức nào từ sớm hơn. Lẽ ra anh không bao giờ nên nhận nó. Khỉ thật, ngay từ đầu lẽ ra anh chẳng bao giờ nên học trường luật mới phải.”
 
 Cô hoàn toàn không muốn nghe những lời than thở ấy. Thứ cô muốn lúc này chỉ là ngồi yên ổn thưởng thức ly rượu cùng điếu thuốc trong sự tĩnh lặng vô giá. “Ngậm miệng lại, thủy thủ! Im lặng như một con sao biển!”
 

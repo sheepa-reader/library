@@ -88,6 +88,8 @@ Internet trả lời:
 
 “Thuyết âm mưu?” Jack hỏi, tay chỉnh lại chiếc mũ fedora.
 
+---
+
 Bài viết nằm trên một trang web rõ ràng là kỳ quặc có tên Mạng lưới Săn tin Thuyết Âm mưu, ngay bên dưới bài báo về thuyết âm mưu người sói bị cáo buộc dưới thời chính quyền Nixon.
 
 *Bạn có nhớ Mr. Yay không? Không phải chàng rapper hay nói tục với hàm răng bọc vàng cùng những nhịp bass dồn dập, người bước ra từ làn khói cần sa mờ ảo rồi cưỡi trên thanh ván trượt Shot-Ski băng băng tiến thẳng đến đài danh vọng đâu. Mà là người kia cơ. Ngôi sao truyền hình thiếu nhi biểu tượng, người từng giương buồm đi khắp thế giới cùng thủy thủ đoàn động vật, người đã giới thiệu cho bạn biết đến món hummus, kim chi và sashimi, người đã dạy bạn hãy ôm trọn lấy sự quái gở bên trong mình, hãy sống tử tế và tự do, hãy giương buồm đến bất kỳ nơi đâu mà trái tim mách bảo. Chính là Mr. Yay đó.*
@@ -103,6 +105,8 @@ Bài viết nằm trên một trang web rõ ràng là kỳ quặc có tên Mạn
 *Sự biến mất của Mr. Yay chỉ là một bước đi tưởng như nhỏ bé của bè lũ phát xít lắm tiền nhiều của trên con đường thống trị địa chính trị toàn cầu. Mr. Yay từng truyền giảng về tư duy cởi mở và sự đón nhận mọi nền văn hóa. Mr. Yay đại diện cho tinh thần phiêu lưu, khám phá và tự lực cánh sinh. Mr. Yay khuyến khích chúng ta tự suy nghĩ bằng cái đầu của chính mình, đừng để cuộc đời trôi qua vô nghĩa, hãy túm lấy lũ cá mập mắt trắng bằng cái mũi tham lam hám lợi của chúng rồi quẳng trả về biển khơi. Lẽ dĩ nhiên, bè lũ phát xít muốn tống khứ ông đi, quyết liệt đến mức xóa sạch vết dấu tồn tại của ông.*
 
 *Mr. Yay thời thơ ấu của bạn từ đó đã bị thay thế bởi một chàng rapper trùng tên Mr. Yay, người rao giảng những thông điệp bề ngoài tưởng như tương tự. Nhưng cậu ấy hiển nhiên lúc nào cũng phê pha ngập ngụa, và đám thính giả của cậu ấy cũng chẳng kém cạnh. Mà biết đâu đấy mới chính là mục đích: một khi ai nấy đều đủ say xỉn và đủ ngơ ngác, họ sẽ chẳng còn nhận ra lũ tài phiệt công nghệ đang bòn rút tiền túi của mình, hay giới lập pháp đang gặm nhấm dần các quyền dân sự. Mối băn khoăn thực sự ở đây là liệu Mr. Yay mới này chỉ là một tay rapper tầm thường điển hình, hay chính cậu ta mới là tòng phạm đắc lực trong phi vụ xóa sổ người tiền nhiệm trùng tên.*
+
+---
 
 “Vậy là người đó điên rồi,” Jack nói, vừa ghé mắt đọc bài viết qua vai cô.
 
@@ -227,6 +231,8 @@ Con hươu dúi đầu vào tay Jack. Nó tỏ rõ ý muốn anh vuốt ve mình
 “Em cũng muốn biết mà, đúng không?”
 
 Năm phút sau, Miriam đã ngồi chễm chệ trong xe. Hai đứa trẻ với đồ ăn vặt trên tay đã thắt dây an toàn ngay ngắn ở hàng ghế sau. Lũ hươu vẫn thơ thẩn ngoài lối ra vào, chặn cứng đường đi. Jack cố dọn đường, thoạt tiên bằng một cây chổi, rồi sau đó đổi sang thanh kiếm Pháp Sư Vũ Trụ™ của Rory - món đồ chơi gắn đèn nhấp nháy phát ra những âm thanh bíp bíp vút vút. Rõ ràng đối với lũ hươu, thanh kiếm ấy có phép thuật thật. Jack xoay xở dụ được vài con rời khỏi lối đi. Đoạn anh nhảy tót lên xe, rồi cả nhà bắt đầu tiến ra đường.
+
+---
 
 Họ lái xe ngang qua nhà Kate và Fred. Một chiếc máy ủi màu vàng chễm chệ ngay giữa sân trước, đậu trên một ụ đất cao. Thảm cỏ xanh mướt trước kia đã biến sạch không còn lấy một cọng.
 

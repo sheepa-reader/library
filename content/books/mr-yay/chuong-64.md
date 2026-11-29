@@ -86,7 +86,7 @@ Hiếm hoi lắm người ta mới kết thêm được một người bạn m�
 
 “Trừ phi ta có thể quay ngược nó lại,” người đàn ông nói.
 
-“Này, hãy giữ liên lạc nhé. Tôi sẽ cho ông số của tôi. Nếu có dịp sang Mỹ…”
+“Này, hãy giữ liên lạc nhé. Tôi sẽ cho cậu số của tôi. Nếu có dịp sang Mỹ…”
 
 Bạn tìm được một mẩu giấy cùng cây bút. Ông cẩn thận viết số điện thoại và tên mình lên đó.
 

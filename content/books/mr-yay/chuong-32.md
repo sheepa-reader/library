@@ -72,6 +72,8 @@ Holly thoăn thoắt mở trang web của công ty luật trên điện thoại.
 
 “Thì chúng ta cải trang.”
 
+---
+
 Miriam đội một chiếc mũ lưỡi trai có gắn sẵn lọn tóc giả đuôi ngựa màu vàng hoe, quẹt son đỏ chót và đeo thêm một cặp kính không độ. Cô ngồi đợi một mình trong xe của Holly, ngay cạnh cột thu phí đỗ xe bên ngoài tòa nhà văn phòng của Jack, thấp thỏm ngóng hai cô bạn đang làm nhiệm vụ do thám bên trong. Bất giác, cô nhớ lại những lời người phụ nữ Thuyết Âm Mưu từng cảnh báo: Mọi thứ đang biến mất. Mọi thứ cứ thế *biến mất không dấu vết!*
 
 Một tiếng lách tách khe khẽ đột ngột râm ran trong không khí, phảng phất mùi khét lẹt mơ hồ, quyện cùng một luồng hương vị xa xôi thoang thoảng tựa gió biển.

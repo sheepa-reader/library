@@ -3,7 +3,7 @@
 **BRATTY**
 
 **CẬU IM LẶNG** như một con sao biển.
-Cậu phẳng lặng như mặt hồ không một gợn sóng.
+Cậu điềm tĩnh như một con chim ưng.
 
 Cậu không được phép xem tivi. Không được phép ngồi lên ghế sofa. Không được phép ăn vặt trước bữa tối. Càng không được phép đi tất trong nhà nếu đôi tất ấy đã từng xỏ vào giày dù chỉ một giây. Tóm lại, cậu không được phép tồn tại.
 

@@ -1,6 +1,4 @@
-*THÁNG SÁU*
-
-# CHƠI GOLF TRÊN PHỐ
+# THÁNG SÁU
 
 **NẾU TOM KHÔNG** thò chân ra, nếu anh không cố dùng bàn chân quệt xuống mặt đường rồi mất thăng bằng, quặt gấp vào lối dẫn vào nhà xe, bay vút qua khoảng sân xi măng rồi đâm sầm xuống bãi cỏ nhà hàng xóm, thì hẳn anh đã cắm thẳng đầu vào rặng cây đằng kia. Cú va chạm đó sẽ khiến anh ngất lịm ngay lập tức (âu cũng là một diễm phúc), bởi anh sẽ chẳng kịp nghe thấy tiếng cổ mình gãy rắc hay cảm nhận cái chết đang cận kề.
 

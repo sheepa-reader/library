@@ -1,6 +1,4 @@
-*KHÚC ĐỆM*
-
-# MỘT CHÚ CHÓ CỰC KỲ NGOAN
+# KHÚC ĐỆM
 
 **HÃY TƯỞNG TƯỢNG BẠN** là một chú chó.
 

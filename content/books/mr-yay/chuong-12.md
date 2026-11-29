@@ -1,4 +1,4 @@
-# FATTY BRATTY VÀ BẠN THÂN TRI KỶ TOMMY
+# FATTY BRATTY VÀBẠN THÂN TRI KỶ TOMMY
 
 ***HÙNG DŨNG NHƯ CÁ NHỒNG*.** *Táo bạo như cá nhám gai*, Tommy nhắn tin. *Nhanh thoăn thoắt như hải cẩu. Chắc chắn như cá ngựa.*
 
@@ -8,7 +8,7 @@ Quá khứ lùi dần lại phía sau, dẫu vậy phép màu của nó vẫn c�
 
 “Chúng ta làm được hết mọi thứ,” Bratty bảo chú chó khi hai thầy trò vượt qua ranh giới bang Arizona, lúc này vẫn còn cách biển cả ngàn dặm. “Chỉ tao với mày thôi, Tux. Hai đứa mình nhất định sẽ vượt qua.”
 
-*Và đừng có mong đợi ai giúp đỡ khi mày thất bại*, một giọng nói hằn học vang lên trong đầu anh. Giọng nói ấy vốn của mẹ kế Helena, nhưng giờ đây vang lên hệt như tiếng nói của chính anh. Bởi anh đã tự biến những lời chỉ trích của bà ta thành tiếng nói nội tâm của mình (chuyên viên trị liệu của anh từng bảo thế). Anh đã tin lời bà ta. Nhưng ngặt một nỗi, gia đình có bao giờ giúp đỡ anh đâu. Anh tự mua chiếc xe này bằng số tiền kiếm được từ công việc rán bánh mì kẹp thịt tại Buck-a-Bacon. Anh phải vay nợ để trang trải học phí ở trường đại học công lập. Bố anh nhất quyết không chịu hỗ trợ một xu, ông bảo sự bố thí sẽ chẳng dạy nổi Bratty cách sống có trách nhiệm. Nhưng thông điệp ngầm ẩn sau sự thờơ ấy lại rất rõ ràng: anh - thằng nhóc Bratty - không đáng để người ta đặt cược niềm tin.
+*Và đừng có mong đợi ai giúp đỡ khi mày thất bại*, một giọng nói hằn học vang lên trong đầu anh. Giọng nói ấy vốn của mẹ kế Helena, nhưng giờ đây vang lên hệt như tiếng nói của chính anh. Bởi anh đã tự biến những lời chỉ trích của bà ta thành tiếng nói nội tâm của mình (chuyên viên trị liệu của anh từng bảo thế). Anh đã tin lời bà ta. Nhưng ngặt một nỗi, gia đình có bao giờ giúp đỡ anh đâu. Anh tự mua chiếc xe này bằng số tiền kiếm được từ công việc rán bánh mì kẹp thịt tại Buck-a-Bacon. Anh phải vay nợ để trang trải học phí ở trường đại học công lập. Bố anh nhất quyết không chịu hỗ trợ một xu, ông bảo sự bố thí sẽ chẳng dạy nổi Bratty cách sống có trách nhiệm. Nhưng thông điệp ngầm ẩn sau sự thờ ơ ấy lại rất rõ ràng: anh - thằng nhóc Bratty - không đáng để người ta đặt cược niềm tin.
 
 “Chúng ta sẽ làm được thôi,” Bratty lặp lại lần nữa, dù lời nói thốt ra nghe rỗng tuếch.
 
@@ -50,7 +50,7 @@ Cậu buông người bạn thân ra rồi chăm chú nhìn anh: “Mẹ kiếp,
 
 “Vegas đấy.”
 
-“Đúng là cái đất Vegas chết tiệt. Đi làm nhiệm vụ giải cứu cơ đấy! Này, tao thấy mình y hệt Thuyền trưởng Captain Barksford luôn. Mày nhớ không, chú chó trong cái tập phim mà con khỉ đầu chó nằng nặc đòi đi bơi ấy. Thế là nó nhảy bổ xuống vùng nước đầy cá mập, rồi suýt nữa bị xé xác thành từng mảnh nếu thuyền trưởng không kịp cứu cái bàn tọa của nó. Nhưng rốt cuộc thì nó *đã* học được cách bơi.”
+“Đúng là cái đất Vegas chết tiệt. Đi làm nhiệm vụ giải cứu cơ đấy! Này, tao thấy mình y hệt Thuyền trưởng Barksford luôn. Mày nhớ không, chú chó trong cái tập phim mà con khỉ đầu chó nằng nặc đòi đi bơi ấy. Thế là nó nhảy bổ xuống vùng nước đầy cá mập, rồi suýt nữa bị xé xác thành từng mảnh nếu thuyền trưởng không kịp cứu cái bàn tọa của nó. Nhưng rốt cuộc thì nó *đã* học được cách bơi.”
 
 Bratty gật đầu: “Thế tao là con khỉ đầu chó à?”
 

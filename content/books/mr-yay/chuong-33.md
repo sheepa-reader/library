@@ -1,6 +1,4 @@
-*KHÚC ĐỆM*
-
-# VẬN ĐỘNG VIÊN CHẠY ĐƯỜNG DÀI
+# KHÚC ĐỆM
 
 **HÃY TƯỞNG TƯỢNG BẠN** là một vận động viên chạy đường dài.
 

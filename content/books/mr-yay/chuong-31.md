@@ -62,6 +62,8 @@ Người phụ nữ Thuyết Âm Mưu thả một hộp bánh cupcake vào chi�
 
 Miriam tò mò đi theo người phụ nữ Thuyết Âm Mưu ra tận bãi đỗ xe. Người phụ nữ mở cốp một chiếc Rolls-Royce mới tinh, bóng lộn không một tì vết. Bà xếp gọn ghẽ đống đồ tạp hóa cùng tấm biển màu xanh dạ quang của mình vào xe, khẽ vỗ nhẹ lên thành xe đầy âu yếm, rồi trèo vào ghế lái và phóng vút đi.
 
+---
+
 Chiếc xe của Jack đã nằm chễm chệ trên lối vào nhà khi ba mẹ con về đến nơi. Rory thoan thoắt tự gỡ dây an toàn, nhào người qua hàng ghế sau rồi ngụp lặn giữa các túi đồ tạp hóa hòng săn tìm kho báu. Miriam vội giật mấy chiếc bánh cupcake khỏi tay cậu nhóc rồi cắp nách bế thốc vào nhà, mặc cho cậu bé không ngừng giãy giụa và vung chân đạp loạn xạ. Xong xuôi, cô quay lại lấy nốt số đồ còn lại cùng cô con gái lớn, đứa trẻ vẫn đang kiên nhẫn tháo dây an toàn ở hàng ghế sau.
 
 “Lindsey, nào con, nhanh chân lên,” cô giục, có lẽ là lần thứ một tỷ trong đời.

@@ -1,6 +1,4 @@
-*THÁNG TƯ*
-
-# BÓI CHỈ TAY
+# THÁNG TƯ
 
 **MIRIAM BƯỚC VÀO XE** rồi nhấn ga phóng đi. Cô chẳng rõ mình định đi đâu, cho tới khi bản thân đã ở rất gần đích đến. Mọi thứ trông khác hẳn so với hồi tháng Giêng - thời điểm những cành cây trơ trụi đâm thẳng lên nền trời u uất như lao vào ngõ cụt. Nhưng rồi cô nhìn thấy mặt tiền căn tiệm, cùng dòng chữ NGOẠI CẢM, HUYỀN BÍ, BÓI TOÁN sơn màu cam chóe ngay phía trên cửa ra vào. Một mảnh bìa cứng treo lủng lẳng bên dưới, hệt như có ai đó từng cố che tấm biển đi nhưng không thành.
 
@@ -68,7 +66,7 @@ Một tiếng *rầm* lớn đột ngột nện thẳng vào mặt kính cửa s
 
 Miriam đi theo Rosy vào một gian phòng kho chất đống bừa bộn những thùng carton, các mô hình bìa cứng kích thước thật của cầu thủ bóng chày, đá cuội, thạch anh cùng hàng đống tấm gương đủ mọi hình dáng, kích cỡ. Ở góc phòng đứng lù lù một chiếc tủ lạnh cổ lỗ sĩ dán kín các miếng nam châm in hình đội bóng Cincinnati Reds. Nữ thầy bói mở cửa tủ. Mấy miếng nam châm lập tức rơi lạch cạch xuống sàn. Miriam cúi xuống nhặt lên. Cô thử dán chúng trở lại, nhưng chúng quyết chẳng chịu hít vào vỏ tủ nữa.
 
-“Đừng tốn công.” Rosy đưa cho cô một lon nước xá xị giả dược Diet Fizz Wizard kèm chiếc ống hút nhựa xoắn ngoằn ngoèo.
+“Đừng tốn công.” Rosy đưa cho cô một lon nước xá xị ăn kiêng kèm chiếc ống hút nhựa xoắn ngoằn ngoèo.
 
 “Sao cô lại biết chuyện về chú chó của tôi?” Miriam thắc mắc.
 

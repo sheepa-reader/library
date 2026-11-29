@@ -1,5 +1,16 @@
 [
   {
+    "id": "log-20261129-06",
+    "timestamp": "2026-11-29T18:55:00+07:00",
+    "bookId": "mr-yay",
+    "bookTitle": "Mr. Yay",
+    "type": "chapter_update",
+    "typeName": "Cập nhật Bản dịch & Ebook",
+    "badgeClass": "badge-chapter",
+    "title": "Đồng bộ bản dịch mới & chuẩn hóa mục lục 74 chương tác phẩm Mr. Yay (Emily Jane)",
+    "description": "Cập nhật toàn bộ phần đọc trực tuyến và file tải EPUB cho tác phẩm Mr. Yay khớp hoàn toàn với phiên bản mới nhất: loại bỏ các chương bị trùng lặp trước đó, chuẩn hóa chính xác cấu trúc 74 chương kèm Sơ đồ dòng thời gian các nhánh sách."
+  },
+  {
     "id": "log-20261129-05",
     "timestamp": "2026-11-29T17:43:00+07:00",
     "bookId": "giua-hai-ngon-lua",

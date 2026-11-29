@@ -1,6 +1,4 @@
-*XUÂN PHÂN: CẦU NỐI*
-
-# TOÁN HỌC
+# XUÂN PHÂN: CẦU NỐI
 
 **HÃY TƯỞNG TƯỢNG BẠN** là một nhà vật lý thiên văn.
 

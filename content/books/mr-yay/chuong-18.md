@@ -158,7 +158,7 @@ Miriam ngoảnh đầu nhìn lại. Rory đã nắm gọn một con khủng long
 
 “Tớ đoán thế. Trước tuần rồi tớ chưa từng thấy bao giờ. Cả mấy đứa nhóc nhà cậu ấy cũng đeo nữa. Cậu ấy bảo mấy viên đá đó sẽ giúp cân bằng luân xa của tụi nhỏ, hay đại loại thế.”
 
-“Nghe chuyện đó… thật ra cũng chẳng giống tính Kate chút nào,” Miriam nhận xét. “Dù sao thì cậu ấy lúc nào cũng có chút hơi hướng hippie lập dị mà.”
+“Nghe chuyện đó… cũng giống tính Kate đấy chứ,” Miriam nhận xét. “Dù sao thì cậu ấy lúc nào cũng có chút hơi hướng hippie lập dị mà.”
 
 “Đúng là thế, nhưng trước giờ cậu ấy đâu có chưng diện cái chất hippie ấy tơ hơ ngay trước ngực như vậy. Lại còn dưới dạng một viên pha lê phong thủy to tổ bố nữa chứ.”
 
@@ -183,6 +183,8 @@ Xét về diện mạo, chừng nào Miriam còn quen biết Kate, thì cô bạ
 “Mọi chuyện ổn cả chứ?” Miriam cất tiếng hỏi.
 
 “Ổn cả rồi,” Kate mỉm cười đáp. “Chỉ là chút lệch lạc năng lượng tạm thời thôi mà. Bọn mình vừa làm bài tập hít thở sâu, rồi cùng tưởng tượng cơn đau đang bồng bềnh trôi đi mất.”
+
+---
 
 Miriam thậm chí còn chưa uống hết nổi nửa ly cocktail đầu tiên thì chuông điện thoại của Jack đã đổ dồn dập. Cô dõi mắt nhìn chồng rút điện thoại ra khỏi túi quần, ngập ngừng đắn đo mất vài giây, rồi lại nhét tọt vào túi mà không bắt máy. Nhưng chẳng được mấy phút sau, chuông lại reo vang. Lần này thì anh nghe máy. Miriam không tài nào nghe rõ đầu dây bên kia nói gì từ phòng bên cạnh, nhưng cô thấy anh liên tục gật đầu đầy vẻ thuần phục.
 

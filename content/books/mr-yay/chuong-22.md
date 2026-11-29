@@ -1,6 +1,4 @@
-*NGOẠI TRUYỆN*
-
-# PHÓ CHỦ TỊCH
+# NGOẠI TRUYỆN
 
 **HÃY TƯỞNG TƯỢNG BẠN** *không phải* là Phó Chủ tịch Marketing của tập đoàn công nghệ đa quốc gia Machsai Inc. có trụ sở chính tại Tokyo, Nhật Bản.
 

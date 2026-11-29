@@ -92,7 +92,7 @@ Người ta chẳng thể nào vặn lại nổi cái bình phong muôn thuở �
 
 “Chắc tại con xơi đẫm bánh quy quá rồi đấy,” Miriam bảo. Nhưng nhìn sang Lindsey, cô bé trông cũng xanh xao chẳng kém cạnh gì em trai, vầng trán lấm tấm một lớp mồ hôi lạnh.
 
-“Con đã kịp ăn cái bánh nào đâu,” Lindsey thanh minh. “Bụng con đói meo, có được mẩu bánh quy nào vào người đâu ạ.”
+“Con có ăn đủ bánh quy đâu,” Lindsey thanh minh. “Bụng con đâu có thèm ăn bánh quy đến thế đâu ạ.”
 
 “Thế thì có lẽ con không nên lén vét sạch cái âu bột bánh sống lúc nãy,” Miriam vừa dứt lời thì cô con gái lớn đã chúi nhào người về phía trước, nôn thốc nôn tháo lênh láng khắp sàn bếp.
 

@@ -52,7 +52,7 @@ Cô bước ra khỏi xe. Anh ôm chầm lấy cô.
 
 “Nhưng anh đã bảo với họ là em sẽ ghé qua chào tạm biệt một tiếng. Rồi sau đó chúng ta lên đường!”
 
-Một tiếng sau, cô đã ngồi trong xe cùng Jack, nhong nhong về hướng đông, cửa sổ hạ xuống, tiếng nhạc jazz phát ra từ dàn âm thanh để tạo bầu không khí. Thành phố dần mở rộng ra thành những vùng ngoại ô với dãy trung tâm thương mại san sát, các đại lý ô tô, những nhà thờ ven đường cao tốc, dãy nhà nghỉ và quán ăn nhanh cùng trạm xăng nằm kẹp giữa vô số biển quảng cáo: món thịt xông khói Double-Wubble-Bacon đáng đồng tiền bát gạo nhất, chương trình mua một tặng một kem Frosty Freeze, Whip, Sự Trừng Phạt Đời Đời dành cho những kẻ không chịu sám hối, và chàng rapper mang nghệ danh Mr. Yay, biểu diễn trực tiếp trong đêm hòa nhạc ngày 21 tháng Sáu.
+Một tiếng sau, cô đã ngồi trong xe cùng Jack, nhong nhong về hướng đông, cửa sổ hạ xuống, tiếng nhạc jazz phát ra từ dàn âm thanh để tạo bầu không khí. Thành phố dần mở rộng ra thành những vùng ngoại ô với dãy trung tâm thương mại san sát, các đại lý ô tô, những nhà thờ ven đường cao tốc, dãy nhà nghỉ và quán ăn nhanh cùng trạm xăng nằm kẹp giữa vô số biển quảng cáo: món thịt xông khói Double-Wubble-Bacon đáng đồng tiền bát gạo nhất, chương trình mua một tặng một kem Frosty Freeze-Whip, Sự Trừng Phạt Đời Đời dành cho những kẻ không chịu sám hối, và chàng rapper mang nghệ danh Mr. Yay, biểu diễn trực tiếp trong đêm hòa nhạc ngày 21 tháng Sáu.
 
 “Em đổi nhạc đây,” Miriam nói.
 
@@ -162,7 +162,7 @@ Căn nhà nhỏ và trống trải. Không bóng dáng trẻ con hay vật nuôi
 
 Miriam thong thả bước vào phòng ngủ, tiến về phía tủ quần áo của Ricardo Merman. Tủ đồ của ông là một bản trường ca đơn sắc: áo len xanh tím than, áo len xám, áo len nâu, vài chiếc sơ mi cài cúc chân phương cùng quần kaki và quần âu gập nếp phẳng tắp, tuyệt nhiên không có nổi một món đồ màu mè. Ngoại trừ một đốm đỏ lấp ló ở tận góc sâu cùng.
 
-Miriam gạt đống phục trang ảm đạm sang một bên. Sắc đỏ ấy thò ra từ vết rách của chiếc túi bọc giặt khô bằng nilon. Cô xé toàn bộ lớp bọc dọc theo đường may cho đến khi nó tuột hẳn xuống sàn. Lộ ra bên dưới là một chiếc quần ống rộng bằng nhung tuyết may ghép từ nhiều mảnh vải được khâu tay chỉn chu, mỗi ô vuông vải lại mang một sắc màu rực rỡ. Chiếc quần may ghép mảnh Patchwork Pants huyền thoại của Mr. Yay.
+Miriam gạt đống phục trang ảm đạm sang một bên. Sắc đỏ ấy thò ra từ vết rách của chiếc túi bọc giặt khô bằng nilon. Cô xé toàn bộ lớp bọc dọc theo đường may cho đến khi nó tuột hẳn xuống sàn. Lộ ra bên dưới là một chiếc quần ống rộng bằng nhung tuyết may ghép từ nhiều mảnh vải được khâu tay chỉn chu, mỗi ô vuông vải lại mang một sắc màu rực rỡ. Chiếc quần may ghép mảnh huyền thoại của Mr. Yay.
 
 Cô gỡ chiếc quần khỏi móc treo. Chạm tay vào chất vải, cô nhận ra món đồ này dường như chưa từng được mặc lấy một lần. Gấu quần phẳng phiu, chẳng hề sờn rách. Lớp nhung đã cứng lại sau hàng thập kỷ nằm im lìm trong bóng tối. Những chiếc cúc kim loại vẫn sáng bóng, chưa nhuốm chút hoen gỉ nào.
 

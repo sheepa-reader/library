@@ -1,4 +1,4 @@
-# TOM VÀ FRED TRÒN BA-MƯƠI-TÁM TUỔI
+# TOM VÀ FREDTRÒN BA MƯƠI TÁM TUỔI
 
 TOM VÀ FRED TRÒN 38 TUỔI!!!
 
@@ -164,7 +164,7 @@ Holly rót rượu ra ly rồi thêm chanh cùng siro lựu grenadine. Dòng sir
 
 “Đó là chèo bè trên sông mà, đúng không?” Miriam hỏi. “Sông thì làm sao ai sở hữu được chứ?”
 
-“Chẳng ai cả. Cậu chỉ việc quẳng cái bè xuống sông rồi nhảy tót lên.” Holly ợ nhẹ một cái sau ngụm cocktail lớn. “Nhưng nếu gặp phải ghềnh thác thì sao? Làm sao mà lường trước được chứ?”
+“Chẳng ai cả. Cậu chỉ việc quẳng cái bè xuống sông rồi nhảy tót lên.” Holly uống cạn ngụm cocktail lớn. “Nhưng nếu gặp phải ghềnh thác thì sao? Làm sao mà lường trước được chứ?”
 
 “Chẳng phải trò đấy bắt buộc phải có ghềnh thác sao? Ý tớ là, điểm thú vị của chèo bè chính là ở chỗ đó mà?”
 
@@ -254,7 +254,7 @@ Holly nhìn xuống chiếc ly trên tay. Cô tỏ vẻ ngạc nhiên rồi bấ
 
 “Cậu định uống cái thứ đó thật đấy à?”
 
-“Tiết kiệm là quốc sách! Mẹ tớ lúc nào cũng bảo thế. Dù mẹ tớ mắc chứng cuồng ăn nhẹ. Bà toàn xơi sạch sành sanh cả hộp bánh quy rồi nôn thốc nôn tháo ra hết, thế nên là…”
+“Tiết kiệm là quốc sách! Mẹ tớ lúc nào cũng bảo thế. Dù mẹ tớ mắc chứng cuồng ăn rồi nôn. Bà toàn xơi sạch sành sanh cả hộp bánh quy rồi nôn thốc nôn tháo ra hết, thế nên là…”
 
 Kate trông có vẻ phát hoảng. Holly phá lên cười rồi làm điệu bộ giả vờ nôn mửa. Sự kết hợp giữa động tác giả nôn và tràng cười sặc sụa khiến cô bị nấc cụt liên tục.
 
@@ -361,9 +361,6 @@ Miriam tinh tế để mặc cô bạn ở đó. Cô rảo bước men theo mé 
 *Ở đâu?* Nó cất tiếng hỏi.
 
 *Anh ta đã đi đâu rồi?*
-
-![Chương](images/chapter.jpg)
-
 
 Nhưng Miriam chẳng thể cất lời đáp. Chú gấu mèo ngoảnh đầu quay đi rồi nhanh chân lủi mất vào bóng tối.
 

@@ -4,7 +4,7 @@
 
 Cô xuất phát sớm cho thong thả. Bản thân cô cứ ngỡ mình rành đường, chí ít là nắm rõ khu vực xung quanh. Vả lại, cô còn có cả hệ thống định vị GPS hướng dẫn.
 
-Thế nhưng cô vẫn lạc. Hệ thống GPS dẫn cô vào một con đường hai làn ngoằn ngoèo, hai bên chen chúc những dãy nhà cũ kỹ, nhà thờ, mấy cửa tiệm đóng ván kín mít, tiệm cầm đồ, điểm đổi séc thành tiền mặt, đại lý mạng di động, cùng vài quán ăn bán cá chiên và gà rán. Xen kẽ giữa chúng là những bãi đất hoang mọc đầy cỏ dại cùng vài khoảnh rừng nhỏ ngoan cường thách thức sự bủa vằn của đô thị. Cây cối khẳng khiu, trơ trọi cành lá. Cả thế giới nhuốm một màu nâu ẩm ướt, trần trụi lá mục và bùn lầy, tuyệt nhiên không có lấy một hạt tuyết. Suốt cả mùa đông năm nay đều tệ hại như thế. Chỉ độc sương mù và mưa phùn buốt giá.
+Thế nhưng cô vẫn lạc. Hệ thống GPS dẫn cô vào một con đường hai làn ngoằn ngoèo, hai bên chen chúc những dãy nhà cũ kỹ, nhà thờ, mấy cửa tiệm đóng ván kín mít, tiệm cầm đồ, điểm đổi séc thành tiền mặt, đại lý mạng di động, cùng vài quán ăn bán cá chiên và gà rán. Xen kẽ giữa chúng là những bãi đất hoang mọc đầy cỏ dại cùng vài khoảnh rừng nhỏ ngoan cường thách thức sự bủa vây của đô thị. Cây cối khẳng khiu, trơ trọi cành lá. Cả thế giới nhuốm một màu nâu ẩm ướt, trần trụi lá mục và bùn lầy, tuyệt nhiên không có lấy một hạt tuyết. Suốt cả mùa đông năm nay đều tệ hại như thế. Chỉ độc sương mù và mưa phùn buốt giá.
 
 Hệ thống định vị chẳng hề nhắc cô rẽ đâu cả. Có vẻ như đây đúng là hướng đi chuẩn xác rồi. Tư vấn hôn nhân. Cô và Jack sẽ cùng nhau giải quyết những khúc mắc giữa hai vợ chồng, hoặc nói thẳng ra là vấn đề của riêng Jack: chứng nghiện công việc của anh.
 
@@ -84,11 +84,11 @@ Miriam đẩy cửa bước vào. Nơi đây sở hữu đầy đủ nét phô t
 
 Trong lúc cô còn đang đứng trân trân nhìn cỗ máy làm kem tuyết và tự hỏi liệu nó có còn chạy được hay không, một người phụ nữ trẻ tuổi vén rèm hạt cườm bước ra. Người phụ nữ sở hữu mái tóc vàng mỏng, đôi mắt xanh lơ mơ màng, mặc chiếc váy boho phóng khoáng bên ngoài chiếc áo phông đội Cincinnati Reds và đội chiếc mũ nồi màu đỏ xù lông. Người phụ nữ nở nụ cười toe toét khoe trọn hàm răng với Miriam.
 
-“Ồ, cô đến xem chỉ tay hả?” Người phụ nữ cất giọng Kentucky đặc sệt. “Chờ chút xíu nhé darlin’, tôi cần nạp lại năng lượng đã.”
+“Ồ, cô đến xem chỉ tay hả?” Người phụ nữ cất giọng Kentucky đặc sệt. “Chờ chút xíu nhé cưng, tôi cần nạp lại năng lượng đã.”
 
 “Thực ra thì,” Miriam lên tiếng, “tôi chỉ hơi lạc đường chút thôi. Tôi mong…”
 
-“Đúng rồi darlin’ à, cô đang lạc lối mà. Chuyện đó rõ mười mươi như dòng suối ngày hè vậy.”
+“Đúng rồi cưng à, cô đang lạc lối mà. Chuyện đó rõ mười mươi như dòng suối ngày hè vậy.”
 
 “Thế nên tôi mong cô có thể chỉ giúp…”
 
@@ -112,7 +112,7 @@ Thế là giờ đây, cô đang ngồi trên chiếc ghế sofa bọc nhung tí
 
 “Vâng,” Miriam đáp. “Tôi làm việc tự do. Tôi là chuyên viên trị liệu tâm lý.”
 
-“Phải rồi, phải rồi,” Rosy nói. “Tôi cũng thế. Dành cho những kẻ thậm chí còn chẳng nhận ra mình đang cần trị liệu. Nhưng cô biết là cô cần mà, đúng không darlin’.”
+“Phải rồi, phải rồi,” Rosy nói. “Tôi cũng thế. Dành cho những kẻ thậm chí còn chẳng nhận ra mình đang cần trị liệu. Nhưng cô biết là cô cần mà, đúng không cưng.”
 
 “À, vâng, tôi…”
 
@@ -130,7 +130,7 @@ Thế là giờ đây, cô đang ngồi trên chiếc ghế sofa bọc nhung tí
 
 Thường thì Miriam chẳng bao giờ tin vào mấy trò bói toán ngoại cảm (mấy rắc rối hôn nhân thì đoán bừa cũng dễ trúng). Thế nhưng cô đã lỡ ngồi đây, và tính tò mò đã chiến thắng lý trí. Cô xòe bàn tay ra.
 
-Nhà ngoại cảm dán mắt vào lòng bàn tay cô suốt mấy phút dài dằng dặc. Rosy rít một hơi nước xá xị qua ống hút. Cuối cùng, cất lời:
+Nhà ngoại cảm dán mắt vào lòng bàn tay cô suốt mấy phút dài dằng dặc. Rosy rít một hơi nước xá xị qua ống hút. Cuối cùng, bà cất lời:
 
 “Chồng cô, anh ta làm việc tối ngày. Cô cảm thấy anh ta chẳng hề coi trọng mình. Có một thứ gì đó đang âm ỉ lớn dần bên dưới vẻ ngoài của cô. Sự căm hận. Không, chưa hẳn là vậy. Nhưng cũng ngấp nghé rồi. Nó đang gặm nhấm cô. Cuộc hôn nhân của cô,” nhà ngoại cảm bỗng ngưng bặt chừng một phút, dán mắt vào lòng bàn tay cô với vẻ chăm chú đến nghẹt thở, “nó… chấm dứt rồi.”
 

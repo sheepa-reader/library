@@ -52,7 +52,7 @@ Mẹ kiếp, cô thèm một điếu thuốc đến phát rồ.
 
 Miriam chẳng hề chuẩn bị tâm lý cho việc con cáo vẫn còn trơ trơ ở đó, ngay trong sân nhà mình. Vẫn nguyên xi là con cáo ấy. Ngay đúng vị trí cũ. Nó trố mắt nhìn cô khi cô tiến lại gần.
 
-*Người đó đã đi đâu rồi?*
+*Anh ta đã đi đâu rồi?*
 
 Roxster phát ra một tiếng gầm gừ đe dọa.
 
@@ -64,7 +64,7 @@ Con cáo không hề nhúc nhích. Nó chỉ chằm chằm nhìn cô qua hai h�
 
 Cô dắt con chó tiến lên được nửa chừng bậc thềm. Roxster táp đớp vào không khí và sủa vang dội. Con cáo nhất quyết không nhúc nhích dù chỉ một phân. Nó cứ đứng đó lảng vảng, hoàn toàn phớt lờ sự tồn tại của một con chó đang sủa ầm ĩ, đôi mắt vẫn dán chặt vào cô.
 
-*Ở đâu? Người đó đã đi đâu rồi?*
+*Ở đâu? Anh ta đã đi đâu rồi?*
 
 Cô còn có thể đi đâu được cơ chứ? Cô chẳng đời nào dại dột để Roxster vồ lấy sinh vật kia rồi banh thây nó ra ngay tại chỗ. Cảnh tượng đó hẳn sẽ cực kỳ nhếch nhác và tanh bưởi. Bản thân cô cũng không muốn lại quá gần (hành vi bất thường cỡ này rất có thể là biểu hiện của bệnh dại, biến thể protein gây bệnh prion, hoặc một căn bệnh truyền nhiễm mới nổi đáng sợ nào đó). Thế là cô lịch sự nhường lại hàng hiên trước cho con cáo, rồi đi vòng ra cửa sau.
 

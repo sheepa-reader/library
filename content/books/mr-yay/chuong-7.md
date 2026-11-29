@@ -24,7 +24,7 @@ Nhưng anh không gọi ngay. Anh cần phải suy ngẫm thấu đáo về tìn
 
 Dẫu sao thì điều an ủi duy nhất là cô lễ tân cũng chẳng nhớ nổi cái điều mà rõ ràng anh không tài nào nhớ ra. Ít nhất anh không hề đơn độc trong cơn hoang tưởng này.
 
-Dù trên thực tế, anh đang hoàn toàn cô độc, ngoại trừ chú chó này. Tux. Tuxasaurus Lux. Thuyền trưởng Captain Tuxy. Anh tự nghĩ ra đủ thứ danh xưng có thể gọi chú chó. Những cái tên anh từng gọi hoặc đang gọi nó.
+Dù trên thực tế, anh đang hoàn toàn cô độc, ngoại trừ chú chó này. Tux. Tuxasaurus Lux. Thuyền trưởng Tuxy. Anh tự nghĩ ra đủ thứ danh xưng có thể gọi chú chó. Những cái tên anh từng gọi hoặc đang gọi nó.
 
 “Mày thực sự là ai thế hả?” anh hỏi nó. “Mày là một bài kiểm tra sao?”
 
@@ -52,11 +52,15 @@ Anh đã thui thủi một mình kể từ khi người bạn thân nhất, Tomm
 
 *(Bố nốc cạn ly rượu vang của ông.)*
 
+*Bradford:*
+
 *Nhưng… cậu ấy thực sự rất giỏi…*
 
 *Helena:*
 
 *Giỏi khoản ném tiền của gia đình qua cửa sổ ấy.*
+
+*Bố:*
 
 *Mấy cái thứ nhạc rap đó, với bố thì bài nào nghe cũng y hệt như nhau.*
 
@@ -64,7 +68,11 @@ Anh đã thui thủi một mình kể từ khi người bạn thân nhất, Tomm
 
 *Mẹ còn chẳng hiểu nổi làm sao người ta có thể gọi thứ đó là âm nhạc.*
 
+*Bố:*
+
 *Hứa với bố đi, Bradford, hãy hứa với bố là con sẽ không bao giờ làm cái trò ngu xuẩn đến mức ấy.*
+
+*Bradford:*
 
 *Tất nhiên rồi ạ. Con sẽ không bao giờ làm thế đâu.*
 
@@ -90,7 +98,7 @@ Khu vực này dường như đã đổi khác đôi chút kể từ lúc anh r�
 
 Thôi thúc bừng tỉnh ấy lập tức biến thành một màn chạy nước rút vụng về nhắm thẳng hướng bờ sông. Anh nhấc bổng chú chó ra khỏi ba lô, quấn chặt dây xích quanh cổ tay rồi co cẳng chạy hết tốc lực. Chú chó phi nước đại bên cạnh anh, lưỡi thè dài phì phò thở, phấn khởi ra mặt. Với nó, đây ắt hẳn là một trò chơi vô cùng kỳ thú. Đây chính là tự do: được sải chân lao vút giữa làn sương giá buốt mà chẳng mảy may bận tâm đến bất kỳ đích đến nào trên đời.
 
-Thế là một người một chó cùng nhau băng qua đường cao tốc, chạy ngang qua những sân vận động, xuyên thẳng qua công viên rồi rẽ vào lối mòn ven sông. Dòng sông Ohio trôi lờ đờ, đục ngầu sắc nâu xỉn, một minh chứng điển hình cho tình trạng ô nhiễm hóa chất lâu năm. Hàng cây hai bên bờ trơ trụi cành lá và ủ rũ rầu rĩ. Họ cứ thế miệt mài chạy. Vạn vật xung quanh đều ẩm ướt, thê lương và xám xịt, chỉ trừ vệt sáng tuyệt đẹp đang thoăn thoắt lao đi của chú chó, cùng dòng máu đang đập rộn rã trong lồng ngực Bratty, bỗng chốc bùng lên một nguồn sống dạt dào.
+Thế là một người một chó cùng nhau băng qua đường cao tốc, chạy ngang qua những sân vận động, xuyên thẳng qua công viên rồi rẽ vào lối mòn ven sông. Dòng sông trôi lờ đờ, đục ngầu sắc nâu xỉn, một minh chứng điển hình cho tình trạng ô nhiễm hóa chất lâu năm. Hàng cây hai bên bờ trơ trụi cành lá và ủ rũ rầu rĩ. Họ cứ thế miệt mài chạy. Vạn vật xung quanh đều ẩm ướt, thê lương và xám xịt, chỉ trừ vệt sáng tuyệt đẹp đang thoăn thoắt lao đi của chú chó, cùng dòng máu đang đập rộn rã trong lồng ngực Bratty, bỗng chốc bùng lên một nguồn sống dạt dào.
 
 Anh đã chạy một quãng đường quá xa, xa đến mức hai bắp chân rốt cuộc phải gào lên phản đối: *Thôi xin lạy bố, làm ơn dừng lại nghỉ giùm con cái!*
 
@@ -116,7 +124,7 @@ Anh gửi cho Tommy một tấm ảnh chụp chú chó, không kèm một lời 
 
 “Ý cháu là, vâng, cháu chẳng gặp nguy hiểm hay gì đại loại thế đâu ạ.” Anh nhìn sang Tux. Chú chó nở một nụ cười toe toét hết cỡ. “Chỉ là… cháu thực sự không biết phải diễn tả thế nào. Rắc rối lắm ạ.”
 
-“Được rồi,” chuyên viên trị liệu tâm lý của anh ôn tồn bảo. “Cậu có muốn nói về chuyện đó không? Tôi biết lịch hẹn tiếp theo của chúng ta phải đến tuần đầu tiên của tháng Giêng, nhưng mà… *Này, Lindsey! Rory! Trật tự nào! Mẹ đang nói điện thoại đấy! Xin lỗi cậu nhé…*”
+“Được rồi,” chuyên viên trị liệu tâm lý của anh ôn tồn bảo. “Cậu có muốn nói về chuyện đó không? Tôi biết lịch hẹn tiếp theo của chúng ta phải đến tuần đầu tiên của tháng Một, nhưng mà… *Này, Lindsey! Rory! Trật tự nào! Mẹ đang nói điện thoại đấy! Xin lỗi cậu nhé…*”
 
 Tiếng trẻ con rúc rích cười đùa vang lên từ đầu dây bên kia.
 

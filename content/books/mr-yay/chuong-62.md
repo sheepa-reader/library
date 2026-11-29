@@ -1,6 +1,4 @@
-*KHÚC ĐỆM*
-
-# KÝ ỨC ÙA VỀ
+# KHÚC ĐỆM
 
 **BRATTY**
 

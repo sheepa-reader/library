@@ -50,7 +50,7 @@ Miriam chạy thục mạng về nhà. Cô gọi vào điện thoại di động
 
 Nếu ban nãy Jack có ngủ gật thì bây giờ anh đã thức. Cửa kính xe đang hạ xuống. Động cơ vẫn nổ rì rào. Những làn khói khí thải carbon monoxide phả ra lững lờ từ ống xả. Radio trên xe đang phát nhạc jazz (đoạn dạo nhạc ngắt quãng giữa bản tin mười giờ và mười một giờ). Lúc này là mười giờ năm mươi chín phút. Jack ném thứ gì đó ra ngoài cửa sổ xe. Ngay sau đó, anh kéo kính lên rồi nhấn ga phóng đi.
 
-Cô không kịp nhìn xem anh vừa vứt thứ gì, đành vội vã bám đuôi theo anh. Có vẻ như anh chẳng hề để ý. Cô theo chân chiếc xe qua ba khúc rẽ phải, quay trở lại Đường Ravenswood, vòng qua một khúc quay đầu và đi qua hai giao lộ khi đèn đang vàng. Rồi anh tấp xe vào lề, dừng lại trước Trung tâm Phát triển Trẻ thơ Toddlin’ Tots. Trường mẫu giáo của Rory.
+Cô không kịp nhìn xem anh vừa vứt thứ gì, đành vội vã bám đuôi theo anh. Có vẻ như anh chẳng hề để ý. Cô theo chân chiếc xe qua ba khúc rẽ phải, quay trở lại Đại lộ Rosewood, vòng qua một khúc quay đầu và đi qua hai giao lộ khi đèn đang vàng. Rồi anh tấp xe vào lề, dừng lại trước Trung tâm Phát triển Trẻ thơ Toddlin’ Tots. Trường mẫu giáo của Rory.
 
 Jack đỗ xe. Anh bước ra. Anh đi vào trong. Rồi anh trở ra cùng Rory. Anh thắt dây an toàn cho Rory ở ghế sau rồi nhấn ga đi tiếp. Miriam bám theo anh qua thêm vài vạch đèn vàng nữa. Nhưng cô biết thừa anh đang đi đâu. Anh đi đón Lindsey. Anh rẽ vào bãi đỗ xe của Trường Tiểu học Pleasant View. Anh cùng Rory đi vào trong. Rồi cả hai trở ra cùng Lindsey.
 

@@ -6,7 +6,7 @@ Bratty thì nằm bẹp trên chiếc ghế sofa, thiếp đi trong những gi�
 
 *Chú Chó, Con Thuyền, Biển Khơi Độc Nhất Vô Nhị*.
 
-Anh cùng chú chó lướt trên những ngọn sóng bạc (tất nhiên chú chó là người đội chiếc mũ thuyền trưởng). Vai trò của chú chó trong mơ liên tục thay đổi. Trong vài giấc mơ, nó là Tux; ở những giấc khác, nó lại là Thuyền trưởng Captain Barksford nguyên bản. Có lúc nó hóa thành chú chó sục lông ráp sát cánh bên viên thám tử trong phim điện ảnh *Peregrine*. Có khi nó là chú chó Tommy nuôi thời thơ ấu, hoặc chú chó mà Bratty từng khao khát nhưng chưa bao giờ được sở hữu. Thậm chí có lần, nó lại là một chú chó sục Airedale tên Barry với bộ lông bết dính thứ chất nhầy màu xanh lá. Chú chó sắm vai thuyền trưởng, đẩy Bratty xuống làm thuyền phó, hoặc biến anh thành chính con thuyền, hay ngọn gió lướt qua biển rộng. Hoặc biết đâu, anh chỉ là một kẻ rong chơi đi theo ngắm cảnh. Đích đến là đâu? Chẳng ai hay biết, mà điều đó dường như cũng chẳng quan trọng, một khi anh đã có chú chó, con thuyền và đại dương. Bầu trời phía trên lúc thì đục mờ như sữa bởi muôn vàn vì sao, lúc lại hắt lên sắc vàng rạng rỡ của bình minh, hoặc phủ một màu tím hoa oải hương dịu nhẹ tựa khúc hát ru.
+Anh cùng chú chó lướt trên những ngọn sóng bạc (tất nhiên chú chó là người đội chiếc mũ thuyền trưởng). Vai trò của chú chó trong mơ liên tục thay đổi. Trong vài giấc mơ, nó là Tux; ở những giấc khác, nó lại là Thuyền trưởng Barksford nguyên bản. Có lúc nó hóa thành chú chó sục lông ráp sát cánh bên viên thám tử trong phim điện ảnh *Peregrine*. Có khi nó là chú chó Tommy nuôi thời thơ ấu, hoặc chú chó mà Bratty từng khao khát nhưng chưa bao giờ được sở hữu. Thậm chí có lần, nó lại là một chú chó sục Airedale tên Barry với bộ lông bết dính thứ chất nhầy màu xanh lá. Chú chó sắm vai thuyền trưởng, đẩy Bratty xuống làm thuyền phó, hoặc biến anh thành chính con thuyền, hay ngọn gió lướt qua biển rộng. Hoặc biết đâu, anh chỉ là một kẻ rong chơi đi theo ngắm cảnh. Đích đến là đâu? Chẳng ai hay biết, mà điều đó dường như cũng chẳng quan trọng, một khi anh đã có chú chó, con thuyền và đại dương. Bầu trời phía trên lúc thì đục mờ như sữa bởi muôn vàn vì sao, lúc lại hắt lên sắc vàng rạng rỡ của bình minh, hoặc phủ một màu tím hoa oải hương dịu nhẹ tựa khúc hát ru.
 
 Trong giấc mơ của anh tuyệt nhiên không có bóng dáng cướp biển.
 
@@ -136,6 +136,8 @@ Có điều, nói vậy cũng không hoàn toàn chính xác, vì trông chúng 
 
 Thế rồi, chỉ trong một chớp mắt, toàn bộ đàn chim biến mất sạch sẽ, ngoại trừ một con chim sáo đen duy nhất. Nó đậu trên bậu cửa sổ, đôi mắt trong như thủy tinh ngước nhìn Tommy, rồi quay sang chằm chằm nhìn Bratty.
 
+---
+
 Khi cả hai còn đang trố mắt nhìn, bị hút hồn bởi sinh vật kỳ quặc nọ, nó bèn quay đầu lại rồi dùng mỏ gõ lách cách vào mặt kính cửa sổ.
 
 *Cốc. Cốc. Cốc cốc cốc cốc.* Và Bratty lắng nghe nhịp điệu ấy. Nó vang vọng ngay trong tâm trí anh, mở ra giai điệu cho bản phối mà anh sẽ sáng tác đêm nay. Anh cảm nhận rõ ràng sự trọn vẹn của khoảnh khắc đó. Đầy đặn và tự do vô ngần. Đến đêm thứ mười (hoặc thứ mười một, hay thứ mười hai) (mà thôi, ai hơi đâu đếm làm gì) (bởi họ đã đánh mất hoàn toàn khái niệm thời gian), họ đã hoàn thành cả một album thu âm gói gọn trong chiếc máy tính xách tay của Bratty. Hai người ngồi bên bàn ăn, chú chó Tux nằm xoạc dài trên sàn nhà dưới chân họ. Tommy bật nắp chai rượu mạch nha, rót đầy hai chiếc cốc vại.
@@ -245,6 +247,8 @@ Rồi bình minh ló dạng, họ đã ở bên ngoài, đi nhờ xe của gã q
 “Không, *mày* cơ. Mày là rapper. Mày là người dẫn dắt linh hồn ban nhạc. Tao chỉ tạo beat thôi. Tao đứng sau cánh gà.”
 
 “Mày muốn thế thật à?”
+
+“Ừ.”
 
 Họ nhìn nhau chằm chằm một hồi lâu. Chú chó Tux chen mình vào giữa hai người. Bratty cảm thấy chếnh choáng, hoa mắt, gần như say sóng. Tâm trí anh đã nghe thấy những từ ngữ đó trước cả khi Tommy thốt ra thành lời.
 

@@ -40,7 +40,7 @@ Holly pha một bình rượu tequila với nước chanh dâu, rượu mùi cam
 
 “Ừm, cậu biết đấy, tớ nghĩ mình nên ra kiểm tra lũ trẻ thì hơn.”
 
-Cả Holly lẫn Miriam cùng lách về phía cửa sổ phòng khách để ngó ra chỗ lũ trẻ ngoài sân sau. Mọi thứ trông có vẻ hoàn toàn bình thường. Không còn chút dấu vết nào cho thấy mấy chiếc ghế bãi cỏ từng được xếp chồng cao tận ba tầng. Chồng ghế đã được dọn dẹp sạch sẽ nhằm xóa tan mọi nghi ngờ, vừa đúng lúc Người Nhện đang cởi bộ đồ hóa trang của mình ra.
+Cả Holly lẫn Miriam cùng lách về phía cửa sổ phòng khách để ngó ra chỗ lũ trẻ ngoài sân sau. Mọi thứ trông có vẻ hoàn toàn bình thường. Không còn chút dấu vết nào cho thấy mấy chiếc ghế bãi cỏ từng được xếp chồng cao tận ba tầng. Chồng ghế đã được dọn dẹp sạch sẽ nhằm xóa tan mọi nghi ngờ, vừa đúng lúc Người Nhện đang mặc bộ đồ hóa trang của mình vào.
 
 “Tụi nó trông đáng yêu thật đấy,” Miriam nói (tất nhiên là cô chỉ đang ám chỉ đứa con của mình, chứ chẳng mấy mặn mà với lũ nhóc do bạn bè sinh ra).
 

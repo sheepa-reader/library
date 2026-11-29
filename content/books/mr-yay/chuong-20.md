@@ -128,6 +128,8 @@ Thời gian như ngừng trôi. Quai hàm Miriam bặm chặt, các cơ cổ că
 
 “Thật ra thì… ừm, không,” Jack đáp. Anh dùng dĩa chọc chọc vào đống mì trên đĩa. “Nhưng này, nếu tối nay em không muốn nhận ca ru con ngủ thì anh lo được. Anh sẽ chơi với tụi nhỏ để em có thời gian nghỉ ngơi thư giãn.”
 
+---
+
 “Em cứ tưởng anh đang hỗ trợ phiên tòa đó chứ.”
 
 “Ừ thì, chị Jessica bảo chị ấy không cần anh làm thêm muộn, nên anh về nhà.”
