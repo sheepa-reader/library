@@ -33,28 +33,6 @@
     "description": "Chính thức ra mắt video Teaser giới thiệu không khí kịch tính, ngột ngạt và kỳ dị của hành lang vô tận trong tiểu thuyết Lối Ra Số 8 (The Exit 8 - Genki Kawamura). Độc giả có thể thưởng thức video trực tiếp ngay trên bìa sách và trang chi tiết tác phẩm."
   },
   {
-    "id": "log-20261128-06",
-    "timestamp": "2026-11-28T22:50:00+07:00",
-    "bookId": "dua-con-cam-ky",
-    "bookTitle": "Đứa Con Cấm Kỵ",
-    "type": "chapter_update",
-    "typeName": "Chuẩn hóa Đại từ & Tái xuất bản",
-    "badgeClass": "badge-chapter",
-    "title": "Hiệu đính toàn diện đại từ nhân xưng tác phẩm Đứa Con Cấm Kỵ (Yamaguchi Mio)",
-    "description": "Cập nhật lại toàn bộ nội dung đọc online và file tải về EPUB cho tiểu thuyết trinh thám y khoa Đứa Con Cấm Kỵ. Toàn bộ hệ thống ngôi kể và đại từ nhân xưng đã được chuẩn hóa đồng bộ sang ngôi thứ ba (Anh / Wataru), bám sát nguyên tác tiếng Nhật của tác giả Yamaguchi Mio, mang lại trải nghiệm đọc chân thực và cuốn hút nhất."
-  },
-  {
-    "id": "log-20261128-05",
-    "timestamp": "2026-11-28T20:35:00+07:00",
-    "bookId": "dua-con-cam-ky",
-    "bookTitle": "Đứa Con Cấm Kỵ",
-    "type": "video_update",
-    "typeName": "Phát hành Video Teaser",
-    "badgeClass": "badge-video",
-    "title": "Phát hành video Teaser / Giới thiệu tác phẩm Đứa Con Cấm Kỵ (Yamaguchi Mio)",
-    "description": "Chính thức ra mắt video Teaser giới thiệu không khí kịch tính, nghẹt thở của tiểu thuyết trinh thám y khoa đoạt giải Ayukawa Tetsuya “Đứa Con Cấm Kỵ” (Yamaguchi Mio). Độc giả có thể thưởng thức video trực tiếp ngay trên bìa sách và trang chi tiết tác phẩm."
-  },
-  {
     "id": "log-20261128-04",
     "timestamp": "2026-11-28T17:45:00+07:00",
     "bookId": "tam-tru-noi-dia-nguc",
@@ -86,17 +64,6 @@
     "badgeClass": "badge-audio",
     "title": "Cập nhật audio & highlight đồng bộ chương 34 đến 53 tác phẩm Đường Về Miền Dịu Êm",
     "description": "Hoàn tất tải lên trọn bộ 20 chương audio cuối cùng (từ chương 34 đến chương 53) cho tác phẩm Đường Về Miền Dịu Êm (The Road to Tender Hearts - Annie Hartnett), chính thức hoàn thiện 100% toàn bộ 53 chương sách nói của tác phẩm. Hệ thống highlight từng câu chữ khi nghe audio đã được phân tích và đồng bộ chuẩn xác với giọng đọc."
-  },
-  {
-    "id": "log-20261128-01",
-    "timestamp": "2026-11-28T13:30:00+07:00",
-    "bookId": "dua-con-cam-ky",
-    "bookTitle": "Đứa Con Cấm Kỵ",
-    "type": "new_book",
-    "typeName": "Phát hành sách mới",
-    "badgeClass": "badge-new",
-    "title": "Phát hành tiểu thuyết trinh thám y khoa: Đứa Con Cấm Kỵ (Yamaguchi Mio)",
-    "description": "Chính thức ra mắt tác phẩm đoạt giải thưởng Ayukawa Tetsuya lần thứ 34 của bác sĩ kiêm tiểu thuyết gia Yamaguchi Mio. Trọn bộ 10 chương đọc online chất lượng cao kèm sơ đồ nhân vật, bản đồ và file tải EPUB chuẩn xuất bản."
   },
   {
     "id": "log-20261127-01",
