@@ -222,7 +222,7 @@
 
 <p class="para-en">“If you get me paranoid about you being paranoid about being paranoid…”</p>
 
-<p class="para-vi-sub">“Nếu tôi khiến cô hoang tưởng rằng tôi đang hoang tưởng về việc mình đang hoang tưởng…”</p>
+<p class="para-vi-sub">“Nếu cô khiến tôi hoang tưởng về việc cô đang hoang tưởng về chuyện bị hoang tưởng…”</p>
 
 <p class="para-en">“Shit, it’s happening. I really do feel something.”</p>
 

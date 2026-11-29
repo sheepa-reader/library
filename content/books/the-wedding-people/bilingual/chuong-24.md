@@ -4,7 +4,7 @@
 
 <p class="para-en">In the morning, Phoebe wakes to see her husband in bed. There he is again, the man who gets exactly eight hours each night. The man who wakes up without an alarm. The man who puts on clothes right after sex and maybe that is why he looks so strange to Phoebe—so naked—like some caveman unearthed and transplanted to the Cornwall.</p>
 
-<p class="para-vi-sub">Vào buổi sáng, Phoebe tỉnh giấc và nhìn thấy chồng cũ đang ở trên giường. Lại là anh đây rồi, người đàn ông luôn ngủ đủ đúng tám tiếng mỗi đêm. Người đàn ông thức dậy không cần chuông báo thức. Người đàn ông mặc quần áo ngay sau khi làm chuyện đó, và có lẽ đó là lý do tại sao anh trông thật kỳ lạ trong mắt Phoebe, quá trần trụi, giống như một người tiền sử nào đó được khai quật rồi đem đến vùng Cornwall.</p>
+<p class="para-vi-sub">Vào buổi sáng, Phoebe tỉnh giấc và nhìn thấy chồng cũ đang ở trên giường. Lại là anh đây rồi, người đàn ông luôn ngủ đủ đúng tám tiếng mỗi đêm. Người đàn ông thức dậy không cần chuông báo thức. Người đàn ông mặc quần áo ngay sau khi làm chuyện đó, và có lẽ đó là lý do tại sao anh trông thật kỳ lạ trong mắt Phoebe, quá trần trụi, giống như một người tiền sử nào đó được khai quật rồi đem đến khách sạn Cornwall.</p>
 
 <p class="para-en">She looks at her phone. No messages.</p>
 
@@ -450,7 +450,7 @@
 
 <p class="para-en"><span class="caps">P</span><small>HOEBE WAITS WITH</small> the bride in the lobby for the new vintage car.</p>
 
-<p class="para-vi-sub"><span class="caps">P</span><small>HOEBE ĐỨNG ĐỢI</small> cô dâu ở sảnh để đón chiếc xe cổ đời mới.</p>
+<p class="para-vi-sub"><span class="caps">P</span><small>HOEBE ĐỨNG ĐỢI</small> cô dâu ở sảnh để đón chiếc xe cổ mới điều đến.</p>
 
 <p class="para-en">“The car is ready,” a man in burgundy says.</p>
 

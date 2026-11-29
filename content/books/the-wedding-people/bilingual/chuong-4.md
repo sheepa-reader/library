@@ -184,11 +184,11 @@
 
 <p class="para-en">“Gary is actually kind of boring to stalk,” High Bun says, then whispers something about him being a Gen X doctor with a receding hairline so minor, it seems like there’s a good chance he’ll die with most of his hair. “How did you <i>not</i> stalk him after Lila asked you to be a bridesmaid?”</p>
 
-<p class="para-vi-sub">“Gary thực ra khá nhàm chán khi đem ra để stalk đấy,” Suz nói, rồi thì thầm thêm vài chi tiết rằng anh là một bác sĩ thuộc thế hệ Gen X với phần tóc mai bị hói nhẹ đến mức xem chừng khả năng cao là anh sẽ giữ lại được phần lớn mái tóc cho đến cuối đời. “Sao cậu lại <i>không</i> tra cứu về anh ấy sau khi Lila nhờ cậu làm phù dâu cơ chứ?”</p>
+<p class="para-vi-sub">“Gary thực ra khá nhàm chán khi đem ra để theo dõi lén lút đấy,” Suz nói, rồi thì thầm thêm vài chi tiết rằng anh là một bác sĩ thuộc thế hệ Gen X với phần tóc mai bị hói nhẹ đến mức xem chừng khả năng cao là anh sẽ giữ lại được phần lớn mái tóc cho đến cuối đời. “Sao cậu lại <i>không</i> tra cứu về anh ấy sau khi Lila nhờ cậu làm phù dâu cơ chứ?”</p>
 
 <p class="para-en">“I’ve been off the internet,” Neck Pillow says. “My therapist demanded it.”</p>
 
-<p class="para-vi-sub">“Tớ đã cai internet suốt thời gian qua rồi,” Nat đáp. “Bác sĩ tâm lý của tớ yêu cầu thế.”</p>
+<p class="para-vi-sub">“Tớ đã cai internet suốt thời gian qua rồi,” Suz đáp. “Bác sĩ tâm lý của tớ yêu cầu thế.”</p>
 
 <p class="para-en">“For two years?”</p>
 
@@ -200,7 +200,7 @@
 
 <p class="para-en">“He proposed just before the pandemic.”</p>
 
-<p class="para-vi-sub">“Gary cầu hôn ngay trước khi đại dịch bùng nổ mà,” Nat đáp.</p>
+<p class="para-vi-sub">“Gary cầu hôn ngay trước khi đại dịch bùng nổ mà,” Suz đáp.</p>
 
 <p class="para-en">They inch forward in line again.</p>
 
@@ -216,7 +216,7 @@
 
 <p class="para-en">Finally, they are quiet. In their silence, Phoebe is grateful. She can think again. She closes her eyes and pretends she’s looking at her husband across the kitchen, admiring his laugh. Phoebe always loved his laugh, the way it sounded from afar. Like a foghorn in the distance, reminding her of where to go. But then one of the Jims yells, “Here comes the bride!”</p>
 
-<p class="para-vi-sub">Cuối cùng thì họ cũng im lặng. Trong sự tĩnh lặng ấy, Phoebe cảm thấy thật biết ơn. Cô có thể suy nghĩ lại được rồi. Cô nhắm nghiền mắt lại và tưởng tượng mình đang nhìn Matt qua khoảng không căn phòng bếp, ngắm nhìn tiếng cười của anh. Phoebe vẫn luôn yêu tiếng cười ấy, cái âm thanh vang lên từ tận nơi xa. Giống như tiếng còi sương mù ở đâu đó ngoài khơi xa, nhắc nhở cô biết phải đi về đâu. Nhưng rồi một trong những người tên Jim đột nhiên hét lớn: “Cô dâu đến rồi kìa!”</p>
+<p class="para-vi-sub">Cuối cùng thì họ cũng im lặng. Trong sự tĩnh lặng ấy, Phoebe cảm thấy thật biết ơn. Cô có thể suy nghĩ lại được rồi. Cô nhắm nghiền mắt lại và tưởng tượng mình đang nhìn Matt qua khoảng không căn phòng bếp, nghe tiếng cười của anh. Phoebe vẫn luôn yêu tiếng cười ấy, cái âm thanh vang lên từ tận nơi xa. Giống như tiếng còi sương mù ở đâu đó ngoài khơi xa, nhắc nhở cô biết phải đi về đâu. Nhưng rồi một trong những người tên Jim đột nhiên hét lớn: “Cô dâu đến rồi kìa!”</p>
 
 <p class="para-en">“Jim!” the bride says.</p>
 
@@ -364,7 +364,7 @@
 
 <p class="para-en">Uncle Jim is not okay. He is on the floor, yelling something about his ankle, and also the floor, which is a terrible floor, he says, not to mention, total bullshit. The men in burgundy gather around him and start apologizing to him about the floor, which yes, yes, they agree is the worst floor, even though Phoebe can see it’s some kind of Italian marble.</p>
 
-<p class="para-vi-sub">Jim không ổn chút nào. Ông đang nằm bẹp dưới sàn, la oai oái về cái mắt cá chân của mình, và cả cái sàn nhà chết tiệt này nữa, ông bảo thế, chưa kể đến việc nó đúng là một lũ nhảm nhí ngớ ngẩn hết chỗ nói. Mấy người đàn ông mặc âu phục màu đỏ sẫm xúm lại quanh ông và bắt đầu rối rít xin lỗi về cái sàn nhà, mà vâng, vâng, họ đều đồng tình rằng đó đúng là cái sàn tồi tệ nhất thế gian, dẫu cho Phoebe thừa sức nhận ra đó thực chất là một loại đá cẩm thạch Ý cao cấp.</p>
+<p class="para-vi-sub">Jim không ổn chút nào. Ông đang nằm bẹp dưới sàn, la oai oái về cái mắt cá chân của mình, và cả cái sàn nhà chết tiệt này nữa, ông bảo thế, chưa kể đến việc nó đúng là một thứ nhảm nhí ngớ ngẩn hết chỗ nói. Mấy người đàn ông mặc âu phục màu đỏ sẫm xúm lại quanh ông và bắt đầu rối rít xin lỗi về cái sàn nhà, mà vâng, vâng, họ đều đồng tình rằng đó đúng là cái sàn tồi tệ nhất thế gian, dẫu cho Phoebe thừa sức nhận ra đó thực chất là một loại đá cẩm thạch Ý cao cấp.</p>
 
 <p class="para-en">“There it is,” Pauline says. Pauline is a hero. “You’re in the Roaring Twenties.”</p>
 

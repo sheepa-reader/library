@@ -212,7 +212,7 @@
 
 <p class="para-en">“But I’m twenty-eight. I work at an art gallery,” the bride says. “I should know that.”</p>
 
-<p class="para-vi-sub">“Nhưng tôi đã hai mươi tám tuổi rồi. Tôi làm việc ở một phòng tranh Winthrop,” cô dâu nói. “Lẽ ra tôi phải biết mấy chuyện đó chứ.”</p>
+<p class="para-vi-sub">“Nhưng tôi đã hai mươi tám tuổi rồi. Tôi làm việc ở một phòng tranh,” cô dâu nói. “Lẽ ra tôi phải biết mấy chuyện đó chứ.”</p>
 
 <p class="para-en">Phoebe is surprised enough by this new information to want to ask her first question of the bride.</p>
 
@@ -420,7 +420,7 @@
 
 <p class="para-en">“They were really creepy, too. Like once I was stuck running around a racetrack getting beaten with my own leg. Another time I was turned into the oak tree outside my father’s house and I bled every time my mother plucked one of my leaves.”</p>
 
-<p class="para-vi-sub">“Chúng cũng thực sự rợn tóc gáy nữa chứ. Kiểu như có lần em bị kẹt trong cảnh phải chạy bán sống bán chết quanh một đường đua trong khi liên tục bị đánh tơi bời bằng chính cái chân của mình. Lần khác em lại bị biến thành cái cây sồi trước nhà bố, và cứ mỗi lần mẹ vặt một chiếc lá là em lại rớm máu.”</p>
+<p class="para-vi-sub">“Chúng cũng thực sự rợn tóc gáy nữa chứ. Kiểu như có lần tôi bị kẹt trong cảnh phải chạy bán sống bán chết quanh một đường đua trong khi liên tục bị đánh tơi bời bằng chính cái chân của mình. Lần khác tôi lại bị biến thành cái cây sồi trước nhà bố, và cứ mỗi lần mẹ vặt một chiếc lá là tôi lại rớm máu.”</p>
 
 <p class="para-en">Phoebe releases the smoke so slowly in the air, it’s almost beautiful. She is getting good, she thinks.</p>
 
@@ -528,7 +528,7 @@
 
 <p class="para-en">“I mean, yeah?”</p>
 
-<p class="para-vi-sub">“Ý tôi là, thật vậy á?”</p>
+<p class="para-vi-sub">“Ý tôi là, ừ nhỉ?”</p>
 
 <p class="para-en">“This money was the last thing my father ever gave me in this life. I wasn’t about to give thirty-three percent of it away to some wedding planner who suggested it might be nice to parachute into my own reception. No. I wanted my father to be proud of how I spent it, and I know he would be. I know this is going to be the most beautiful fucking wedding, and if I wake up to your corpse being rolled into the lobby tomorrow morning, you should know I’ll never recover from something like that.”</p>
 
@@ -652,7 +652,7 @@
 
 <p class="para-en">“Gary’s mother has noticed that my dress tonight is ‘very young,’ which is code for her saying I look like a godless whore. And Marla, my future sister-in-law, has noticed how expensive this hotel is, though she won’t ever say it. She’ll just list off the price of every single item on the menu until we all want to scream.”</p>
 
-<p class="para-vi-sub">“Mẹ của Gary đã nhận xét chiếc váy tối nay của tôi là ‘trẻ trung quá mức’, nghĩa bóng là mụ đang mắng tôi trông giống như một con đĩ vô ơn bội nghĩa. Còn Marla, chị dâu tương lai của tôi, thì nhận ra khách sạn này đắt đỏ thế nào, dù mụ chẳng bao giờ thốt ra miệng đâu. Mụ sẽ cứ lải nhải giá tiền của từng món ăn trên thực đơn cho đến khi tất cả chúng tôi phát điên lên mới thôi.”</p>
+<p class="para-vi-sub">“Mẹ của Gary đã nhận xét chiếc váy tối nay của tôi là ‘trẻ trung quá mức’, nghĩa bóng là mụ đang mắng tôi trông giống như một con đĩ không sợ Chúa. Còn Marla, chị dâu tương lai của tôi, thì nhận ra khách sạn này đắt đỏ thế nào, dù mụ chẳng bao giờ thốt ra miệng đâu. Mụ sẽ cứ lải nhải giá tiền của từng món ăn trên thực đơn cho đến khi tất cả chúng tôi phát điên lên mới thôi.”</p>
 
 <p class="para-en">Lila backs away from the mirror. “Do you have any floss?”</p>
 
@@ -680,7 +680,7 @@
 
 <p class="para-en">“Let’s wait on the balcony” is all the bride says, like they are a team now and their only job is to restore Lila’s teeth to their perfect condition. But when Phoebe doesn’t budge, she adds, “I think you can hold off on eternity for thirty minutes. Oh, hey, there’s the bird watching kit I bought for everybody.”</p>
 
-<p class="para-vi-sub">“Ra ban công đợi đi” là tất cả những gì cô dâu nói, cứ như thể họ bây giờ là một đội và nhiệm vụ duy nhất của họ là khôi phục lại hàm răng của Lila về trạng thái hoàn hảo nhất vậy. Nhưng khi Phoebe vẫn y nguyên tại chỗ, cô bồi thêm, “Tôi nghĩ chị có thể hoãn lại chuyện vĩnh hằng trong vòng ba mươi phút đấy. Ồ, này, có cả ống nhòm ngắm chim mà tôi mua cho mọi người này.”</p>
+<p class="para-vi-sub">“Ra ban công đợi đi” là tất cả những gì cô dâu nói, cứ như thể họ bây giờ là một đội và nhiệm vụ duy nhất của họ là khôi phục lại hàm răng của Lila về trạng thái hoàn hảo nhất vậy. Nhưng khi Phoebe vẫn y nguyên tại chỗ, cô bồi thêm, “Tôi nghĩ cô có thể hoãn lại chuyện vĩnh hằng trong vòng ba mươi phút đấy. Ồ, này, có cả ống nhòm ngắm chim mà tôi mua cho mọi người này.”</p>
 
 <p class="para-en">She picks up a pair of binoculars from the desk and ignores the pamphlet about North Atlantic birds.</p>
 
@@ -832,7 +832,7 @@
 
 <p class="para-en">“He was like, Lila, this is a man who used to buy his own sister tampons in bulk whenever they were on sale at Costco.”</p>
 
-<p class="para-vi-sub">“Anh ấy còn bảo là, Lila à, đây là thể loại đàn ông từng tự tay ra Costco mua băng vệ sinh sỉ nguyên lốc cho chính em gái mình mỗi khi có đợt giảm giá đấy.”</p>
+<p class="para-vi-sub">“Anh ấy còn bảo là, Lila à, đây là thể loại đàn ông từng tự tay ra Costco mua băng vệ sinh sỉ nguyên lốc cho chính chị gái mình mỗi khi có đợt giảm giá đấy.”</p>
 
 <p class="para-en">“That’s kind of nice, actually,” Phoebe says. Phoebe’s father mostly pretended her period didn’t exist, and so Phoebe pretended it didn’t exist. She felt criminal throwing a tampon in the trash, like she was throwing out a bloody carcass, because her father didn’t think to keep the can lined, so she often flushed them down the toilet. When the toilet backed up once a year, she knew it was her fault but watched her father with the plunger and said nothing.</p>
 
@@ -1156,7 +1156,7 @@
 
 <p class="para-en">“I feel so much better now,” Lila says after, like all the problems are gone now that the body has been restored to perfection. She picks up the brush from the wicker basket. She combs her feathery bangs back into place. She puts a cold washcloth to the back of her neck. She is so quiet, so steady, it almost feels holy, like watching a nun prepare herself for the Lord.</p>
 
-<p class="para-vi-sub">“Giờ thì tôi thấy dễ chịu hơn nhiều rồi,” Lila nói sau đó, cứ như mọi rắc rối đều tan biến ngay khi cơ thể được phục hồi về trạng thái hoàn hảo. Cô nhặt chiếc bàn chải từ chiếc giỏ mây lên. Cô chải lại phần mái lơ phơ cho vào nếp. Cô áp chiếc khăn lạnh lên gáy. Cô tĩnh lặng và vững vàng đến mức gần như mang vẻ gì đó vô cùng thiêng liêng, giống như đang ngắm nhìn một nữ tu đang thành kính chuẩn diện trước Chúa vậy.</p>
+<p class="para-vi-sub">“Giờ thì tôi thấy dễ chịu hơn nhiều rồi,” Lila nói sau đó, cứ như mọi rắc rối đều tan biến ngay khi cơ thể được phục hồi về trạng thái hoàn hảo. Cô nhặt chiếc bàn chải từ chiếc giỏ mây lên. Cô chải lại phần mái lơ phơ cho vào nếp. Cô áp chiếc khăn lạnh lên gáy. Cô tĩnh lặng và vững vàng đến mức gần như mang vẻ gì đó vô cùng thiêng liêng, giống như đang ngắm nhìn một nữ tu đang thành kính chuẩn bị diện kiến Chúa vậy.</p>
 
 <p class="para-en">“I guess I should get back down there,” the bride says, as if now she doesn’t even want to go. Now, she just wants to stay here and drink wine that is really chocolate and talk shit about her entire family with Phoebe. Phoebe almost wants that, too. Phoebe hasn’t sat and talked like this with another woman in so long. But Lila puts her hand on the doorknob.</p>
 

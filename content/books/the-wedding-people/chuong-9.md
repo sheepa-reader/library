@@ -180,7 +180,7 @@ Nhưng tất cả những gì anh nói chỉ là “Mẹ kiếp”, cứ như th
 
 “…rồi lại bị bất ngờ bởi một đám cưới chết tiệt ngáng đường à?”
 
-“Ừ,” cô nói. “Đó là lý do tại sao tôi không thể làm thế được. Cộng thêm việc dịch vụ phòng quá tệ nữa.”
+“Ừ,” cô nói. “Đó là lý do tại sao tôi không thể làm thế được. Cộng thêm việc chẳng có dịch vụ phòng nữa.”
 
 “Cá nhân tôi thì chẳng bao giờ tự tử trừ khi có dịch vụ phòng cả,” anh nói.
 
@@ -252,7 +252,7 @@ Anh trầm ngâm suy nghĩ. “Hồi còn học đại học, có lần tôi b�
 
 “Chính xác. Rồi nó húc chìm con tàu và tất cả mọi người đều bỏ mạng.”
 
-“Ugh, tôi biết ngay mà,” anh nói, và họ cùng bật cười. Cô dang rộng hai tay, lướt những ngón tay dọc theo làn nước ấm áp, ngẩng đầu nhìn vầng trăng. Cuộc đời thật khó tin làm sao, cô thầm nghĩ. Tối qua, cô còn chực chờ chết cô độc trong phòng khách sạn, và giờ đây cô đang ở đây, trong bồn nước nóng, tán tỉnh một người đàn ông mà trước kia cô từng cho là “quá thu hút”. Cô hẳn đã nhìn thấy anh ở một quán bar nào đó và phớt lờ vì anh quá đẹp trai. Và điều đó mới nực cười làm sao? Rằng cô đặt ra những quy tắc là không bị thu hút bởi những người quá đẹp trai, cũng với lý do hệt như việc Matt từng từ chối tuyển dụng một triết gia có người đại diện. “Ý tôi là, chúng ta phải tự hỏi bản thân, liệu một người nổi tiếng như vậy có muốn dạy lớp Nhập môn Đạo đức học của chúng ta không?” anh từng hỏi cô. “Tôi nghĩ là không.” Và cô đã đồng ý, bởi vì đây thường là điều cô tự hỏi khi gặp những người đàn ông: Liệu một người đẹp trai như thế có muốn lau chùi những vết bẩn vương vãi trên quầy bếp? Có muốn giữ tóc cho con gái chúng ta khi con nôn mửa vì cúm không? Có muốn lắng nghe tôi huyên thuyên về nền tảng tư tưởng đằng sau những bộ râu thời kỳ Victoria không?
+“Ừ, tôi biết ngay mà,” anh nói, và họ cùng bật cười. Cô dang rộng hai tay, lướt những ngón tay dọc theo làn nước ấm áp, ngẩng đầu nhìn vầng trăng. Cuộc đời thật khó tin làm sao, cô thầm nghĩ. Tối qua, cô còn chực chờ chết cô độc trong phòng khách sạn, và giờ đây cô đang ở đây, trong bồn nước nóng, tán tỉnh một người đàn ông mà trước kia cô từng cho là “quá thu hút”. Cô hẳn đã nhìn thấy anh ở một quán bar nào đó và phớt lờ vì anh quá đẹp trai. Và điều đó mới nực cười làm sao? Rằng cô đặt ra những quy tắc là không bị thu hút bởi những người quá đẹp trai, cũng với lý do hệt như việc Matt từng từ chối tuyển dụng một triết gia có người đại diện. “Ý tôi là, chúng ta phải tự hỏi bản thân, liệu một người nổi tiếng như vậy có muốn dạy lớp Nhập môn Đạo đức học của chúng ta không?” anh từng hỏi cô. “Tôi nghĩ là không.” Và cô đã đồng ý, bởi vì đây thường là điều cô tự hỏi khi gặp những người đàn ông: Liệu một người đẹp trai như thế có muốn lau chùi những vết bẩn vương vãi trên quầy bếp? Có muốn giữ tóc cho con gái chúng ta khi con nôn mửa vì cúm không? Có muốn lắng nghe tôi huyên thuyên về nền tảng tư tưởng đằng sau những bộ râu thời kỳ Victoria không?
 
 Không. Cô không thể tưởng tượng nổi điều đó. Cô chỉ có thể tưởng tượng những người đẹp làm những điều đẹp đẽ. Nhưng ngay lúc này, cô cảm thấy mình cũng đẹp đẽ không kém. Thậm chí còn đẹp hơn thế. Cô đang sống. Đang đắm chìm trong mê hoặc. <i>Mình có những ngón tay</i>, cô thầm nghĩ, rồi đưa chúng lên mặt nước. Nhìn những ngón tay chết tiệt đầy phép màu này mà xem.
 
@@ -290,7 +290,7 @@ Cô nói với anh rằng cô luôn bị thu hút bởi những câu chuyện c�
 
 “Cô độc mà chẳng có chút tiếng tăm đường phố nào cả.”
 
-“Thật kỳ lạ những điều mà chúng ta tự nhồi sọ bản thân khi còn nhỏ,” anh nói. “Hồi nhỏ, tôi lúc nào cũng mong được ai đó đánh cho một trận nhừ tử.”
+“Thật kỳ lạ những điều mà chúng ta tự thuyết phục bản thân khi còn nhỏ,” anh nói. “Hồi nhỏ, tôi lúc nào cũng mong được ai đó đánh cho một trận nhừ tử.”
 
 “Tại sao?”
 

@@ -92,15 +92,15 @@ Cô nhắm nghiền mắt lại. Đôi bàn chân bắt đầu ê ẩm, và lầ
 
 Suz chỉ biết những gì Lila kể vắn tắt qua điện thoại và những gì cô tìm hiểu được khi lướt mạng tra cứu về Gary.
 
-“Gary thực ra khá nhàm chán khi đem ra để stalk đấy,” Suz nói, rồi thì thầm thêm vài chi tiết rằng anh là một bác sĩ thuộc thế hệ Gen X với phần tóc mai bị hói nhẹ đến mức xem chừng khả năng cao là anh sẽ giữ lại được phần lớn mái tóc cho đến cuối đời. “Sao cậu lại <i>không</i> tra cứu về anh ấy sau khi Lila nhờ cậu làm phù dâu cơ chứ?”
+“Gary thực ra khá nhàm chán khi đem ra để theo dõi lén lút đấy,” Suz nói, rồi thì thầm thêm vài chi tiết rằng anh là một bác sĩ thuộc thế hệ Gen X với phần tóc mai bị hói nhẹ đến mức xem chừng khả năng cao là anh sẽ giữ lại được phần lớn mái tóc cho đến cuối đời. “Sao cậu lại <i>không</i> tra cứu về anh ấy sau khi Lila nhờ cậu làm phù dâu cơ chứ?”
 
-“Tớ đã cai internet suốt thời gian qua rồi,” Nat đáp. “Bác sĩ tâm lý của tớ yêu cầu thế.”
+“Tớ đã cai internet suốt thời gian qua rồi,” Suz đáp. “Bác sĩ tâm lý của tớ yêu cầu thế.”
 
 “Suốt hai năm trời á?”
 
 “Họ đính hôn tận hai năm rồi cơ à?”
 
-“Gary cầu hôn ngay trước khi đại dịch bùng nổ mà,” Nat đáp.
+“Gary cầu hôn ngay trước khi đại dịch bùng nổ mà,” Suz đáp.
 
 Họ lại nhích lên một chút trong hàng.
 
@@ -108,7 +108,7 @@ Họ lại nhích lên một chút trong hàng.
 
 Nat hy vọng rằng phòng của mình sẽ hướng ra biển. “Ngắm nhìn đại dương sẽ giúp cậu hạnh phúc hơn năm phần trăm đấy. Tớ đọc được từ một nghiên cứu hẳn hoi.”
 
-Cuối cùng thì họ cũng im lặng. Trong sự tĩnh lặng ấy, Phoebe cảm thấy thật biết ơn. Cô có thể suy nghĩ lại được rồi. Cô nhắm nghiền mắt lại và tưởng tượng mình đang nhìn Matt qua khoảng không căn phòng bếp, ngắm nhìn tiếng cười của anh. Phoebe vẫn luôn yêu tiếng cười ấy, cái âm thanh vang lên từ tận nơi xa. Giống như tiếng còi sương mù ở đâu đó ngoài khơi xa, nhắc nhở cô biết phải đi về đâu. Nhưng rồi một trong những người tên Jim đột nhiên hét lớn: “Cô dâu đến rồi kìa!”
+Cuối cùng thì họ cũng im lặng. Trong sự tĩnh lặng ấy, Phoebe cảm thấy thật biết ơn. Cô có thể suy nghĩ lại được rồi. Cô nhắm nghiền mắt lại và tưởng tượng mình đang nhìn Matt qua khoảng không căn phòng bếp, nghe tiếng cười của anh. Phoebe vẫn luôn yêu tiếng cười ấy, cái âm thanh vang lên từ tận nơi xa. Giống như tiếng còi sương mù ở đâu đó ngoài khơi xa, nhắc nhở cô biết phải đi về đâu. Nhưng rồi một trong những người tên Jim đột nhiên hét lớn: “Cô dâu đến rồi kìa!”
 
 “Jim!” Lila lên tiếng.
 
@@ -182,7 +182,7 @@ Phoebe gật đầu. “Khủng hoảng lao động.”
 
 “Chú Jim! Chúa tôi! Chú có sao không vậy?” Lila hét lên.
 
-Jim không ổn chút nào. Ông đang nằm bẹp dưới sàn, la oai oái về cái mắt cá chân của mình, và cả cái sàn nhà chết tiệt này nữa, ông bảo thế, chưa kể đến việc nó đúng là một lũ nhảm nhí ngớ ngẩn hết chỗ nói. Mấy người đàn ông mặc âu phục màu đỏ sẫm xúm lại quanh ông và bắt đầu rối rít xin lỗi về cái sàn nhà, mà vâng, vâng, họ đều đồng tình rằng đó đúng là cái sàn tồi tệ nhất thế gian, dẫu cho Phoebe thừa sức nhận ra đó thực chất là một loại đá cẩm thạch Ý cao cấp.
+Jim không ổn chút nào. Ông đang nằm bẹp dưới sàn, la oai oái về cái mắt cá chân của mình, và cả cái sàn nhà chết tiệt này nữa, ông bảo thế, chưa kể đến việc nó đúng là một thứ nhảm nhí ngớ ngẩn hết chỗ nói. Mấy người đàn ông mặc âu phục màu đỏ sẫm xúm lại quanh ông và bắt đầu rối rít xin lỗi về cái sàn nhà, mà vâng, vâng, họ đều đồng tình rằng đó đúng là cái sàn tồi tệ nhất thế gian, dẫu cho Phoebe thừa sức nhận ra đó thực chất là một loại đá cẩm thạch Ý cao cấp.
 
 “Đây rồi,” Pauline nói. Pauline quả là một người hùng. “Phòng của cô thuộc khu Penthouse Thập Niên 20 Náo Nhiệt.”
 

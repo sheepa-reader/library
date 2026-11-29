@@ -152,7 +152,7 @@
 
 <p class="para-en">“So Vivian, my maid of honor, will be flying in from Chicago tonight,” Lila says. “She’s my best friend from college. She’s amazing. I know you’re both going to love her.”</p>
 
-<p class="para-vi-sub">“Vậy là Vivian, phù dâu danh dự của con, sẽ bay từ Chicago đến tối nay,” Lila nói. “Cậu ấy là bạn thân nhất của con thời đại học. Cậu ấy tuyệt vời lắm. Con biết cả hai người sẽ quý cậu ấy mà.”</p>
+<p class="para-vi-sub">“Vậy là Vivian, phù dâu danh dự của em, sẽ bay từ Chicago đến tối nay,” Lila nói. “Cậu ấy là bạn thân nhất của em thời đại học. Cậu ấy tuyệt vời lắm. Em biết cả hai người sẽ quý cậu ấy mà.”</p>
 
 <p class="para-en">“I’m sure we will,” Gary says.</p>
 
@@ -416,7 +416,7 @@
 
 <p class="para-en">When they walk away, it takes only one look from Gary to make Phoebe burst into laughter. Everything is light between them again, like earlier on the boat. Like last night in the hot tub.</p>
 
-<p class="para-vi-sub">Khi họ bước đi, Gary chỉ cần nhìn một cái là đủ khiến Phoebe bật cười. Mọi thứ giữa họ lại nhẹ nhàng trở lại, giống như hồi ở trên thuyền tối qua. Giống như đêm qua trong bồn tắm nước nóng.</p>
+<p class="para-vi-sub">Khi họ bước đi, Gary chỉ cần nhìn một cái là đủ khiến Phoebe bật cười. Mọi thứ giữa họ lại nhẹ nhàng trở lại, giống như hồi ở trên thuyền ban nãy. Giống như đêm qua trong bồn tắm nước nóng.</p>
 
 <p class="para-en">“You must get that a lot, don’t you?” Phoebe asks.</p>
 
@@ -538,7 +538,7 @@
 
 <p class="para-en"><span class="caps">I</span><small>N THE ROOM</small>, Phoebe feels disappointed to return to the facts of her own life, to the night she will spend in the Roaring Twenties all alone. Not to mention, the life she will spend alone. And why does she do this? Why does she have a nice day with people, feel connected to them, and then, when alone, think only about the possible horrors of her isolation ahead?</p>
 
-<p class="para-vi-sub"><span class="caps">T</span><small>RONG CĂN PHÒNG</small>, Phoebe cảm thấy hụt hẫng khi phải quay trở lại với thực tại phũ phàng của cuộc đời mình, với đêm sẽ trôi qua trong phong cách Gatsby Vĩ Đại một mình. Chưa kể đến cuộc đời mà cô sẽ phải sống trong cảnh cô độc. Và tại sao cô lại làm thế này chứ? Tại sao cô lại có một ngày vui vẻ bên mọi người, cảm thấy gắn kết với họ, để rồi khi chỉ có một mình, cô lại chỉ nghĩ về những nỗi kinh hoàng có thể xảy ra trong sự cô lập của mình phía trước?</p>
+<p class="para-vi-sub"><span class="caps">T</span><small>RONG CĂN PHÒNG</small>, Phoebe cảm thấy hụt hẫng khi phải quay trở lại với thực tại phũ phàng của cuộc đời mình, với đêm sẽ trôi qua trong phòng Roaring Twenties một mình. Chưa kể đến cuộc đời mà cô sẽ phải sống trong cảnh cô độc. Và tại sao cô lại làm thế này chứ? Tại sao cô lại có một ngày vui vẻ bên mọi người, cảm thấy gắn kết với họ, để rồi khi chỉ có một mình, cô lại chỉ nghĩ về những nỗi kinh hoàng có thể xảy ra trong sự cô lập của mình phía trước?</p>
 
 <p class="para-en">“You catastrophize,” her therapist said to her once. “Depressive realism.”</p>
 
@@ -684,7 +684,7 @@
 
 <p class="para-en">She didn’t understand this question at the time. She didn’t understand how she could love herself. She didn’t understand what people even meant when they said they loved themselves. She honestly didn’t believe them. How could you love yourself? How could you love yourself when you know every single horrible thing you’ve ever thought? When you end most nights fantasizing about your husband fucking his mistress against the wall? And sometimes, Phoebe is in the fantasy, too. Phoebe is there to watch, to tell her husband he must do it harder and harder and harder.</p>
 
-<p class="para-vi-sub">Cô không hiểu câu hỏi này vào thời điểm đó. Cô không hiểu làm thế nào mà mình có thể yêu bản thân. Cô không hiểu mọi người thực sự có ý gì khi họ nói họ yêu bản thân mình. Thành thật mà nói, cô không tin họ. Làm sao bạn có thể yêu bản thân mình cơ chứ? Làm sao bạn có thể yêu bản thân khi bạn biết rõ từng thứ tồi tệ nhất mà bạn từng nghĩ đến? Khi mà bạn kết thúc hầu hết các buổi tối bằng việc tưởng tượng ra cảnh chồng mình đè nhân tình ra ép quan sát bức tường? Và đôi khi, Phoebe cũng có mặt trong trí tưởng tượng đó. Phoebe ở đó để theo dõi, để bảo chồng mình rằng anh ấy phải làm mạnh hơn nữa, mạnh hơn nữa và mạnh hơn nữa.</p>
+<p class="para-vi-sub">Cô không hiểu câu hỏi này vào thời điểm đó. Cô không hiểu làm thế nào mà mình có thể yêu bản thân. Cô không hiểu mọi người thực sự có ý gì khi họ nói họ yêu bản thân mình. Thành thật mà nói, cô không tin họ. Làm sao bạn có thể yêu bản thân mình cơ chứ? Làm sao bạn có thể yêu bản thân khi bạn biết rõ từng thứ tồi tệ nhất mà bạn từng nghĩ đến? Khi mà bạn kết thúc hầu hết các buổi tối bằng việc tưởng tượng ra cảnh chồng mình đè nhân tình ra ép vào bức tường? Và đôi khi, Phoebe cũng có mặt trong trí tưởng tượng đó. Phoebe ở đó để theo dõi, để bảo chồng mình rằng anh ấy phải làm mạnh hơn nữa, mạnh hơn nữa và mạnh hơn nữa.</p>
 
 <p class="para-en">“It’s sick,” Phoebe told her therapist.</p>
 
@@ -708,7 +708,7 @@
 
 <p class="para-en">But now she can understand what he was trying to tell her. It <i>is</i> good to want things, even the humiliating things. Even the things you aren’t supposed to want, like Gary, the groom. Because every time she thinks of sitting in that hot tub with Gary, she feels so lucky to be alive. She can’t believe she almost missed the chance to meet him. She can’t believe she almost threw her body away. This beautiful body, she thinks, and runs her fingers over the soft fuzz of hair that has grown on her legs. The scar on her knee. Her breasts, sticking out of the water like two smooth and ancient rocks in the ocean. And it turns her on a little, just looking at her breasts, so she starts to touch herself. She always thought it was a myth, all these water orgasms women were having in movies, but she can feel herself get close, feel her whole body begin to shake, when the door opens.</p>
 
-<p class="para-vi-sub">Nhưng giờ thì cô đã có thể hiểu được những gì ông đang cố nói với cô. Thật tuyệt khi biết khao khát mọi thứ, kể cả những điều đáng xấu hổ. Kể cả những thứ mà lẽ ra cô không nên khao khát, như Gary, người đàn ông phục vụ. Bởi vì mỗi lần nghĩ đến việc ngồi trong bồn nước nóng cùng Gary, cô lại cảm thấy mình thật may mắn vì vẫn còn sống. Cô không thể tin rằng mình suýt bỏ lỡ cơ hội được gặp anh. Cô không thể tin rằng mình suýt vứt bỏ cơ thể này. Cơ thể xinh đẹp này, cô thầm nghĩ, và lướt những ngón tay trên lớp lông tơ mềm mại mọc lên trên đôi chân mình. Vết sẹo trên đầu gối cô. Bộ ngực của cô, nhô lên khỏi mặt nước như hai hòn đá nhẵn nhụi và cổ xưa giữa đại dương. Và việc ngắm nhìn bộ ngực ấy khiến cô có chút kích thích, thế nên cô bắt đầu tự chạm vào bản thân. Cô từng nghĩ đó chỉ là hoang đường, tất cả những vụ lên đỉnh dưới nước mà phụ nữ hay kể trong phim ảnh, nhưng cô có thể cảm nhận bản thân đang đến gần, cảm thấy toàn bộ cơ thể bắt đầu run lên, thì cánh cửa bật mở.</p>
+<p class="para-vi-sub">Nhưng giờ thì cô đã có thể hiểu được những gì ông đang cố nói với cô. Thật tuyệt khi biết khao khát mọi thứ, kể cả những điều đáng xấu hổ. Kể cả những thứ mà lẽ ra cô không nên khao khát, như Gary, chú rể. Bởi vì mỗi lần nghĩ đến việc ngồi trong bồn nước nóng cùng Gary, cô lại cảm thấy mình thật may mắn vì vẫn còn sống. Cô không thể tin rằng mình suýt bỏ lỡ cơ hội được gặp anh. Cô không thể tin rằng mình suýt vứt bỏ cơ thể này. Cơ thể xinh đẹp này, cô thầm nghĩ, và lướt những ngón tay trên lớp lông tơ mềm mại mọc lên trên đôi chân mình. Vết sẹo trên đầu gối cô. Bộ ngực của cô, nhô lên khỏi mặt nước như hai hòn đá nhẵn nhụi và cổ xưa giữa đại dương. Và việc ngắm nhìn bộ ngực ấy khiến cô có chút kích thích, thế nên cô bắt đầu tự chạm vào bản thân. Cô từng nghĩ đó chỉ là hoang đường, tất cả những vụ lên đỉnh dưới nước mà phụ nữ hay kể trong phim ảnh, nhưng cô có thể cảm nhận bản thân đang đến gần, cảm thấy toàn bộ cơ thể bắt đầu run lên, thì cánh cửa bật mở.</p>
 
 <p class="para-en">“Phoebe!” Lila shouts as she walks in.</p>
 
@@ -1152,7 +1152,7 @@
 
 <p class="para-en">That was how Phoebe felt at the end of her marriage. They reenacted the beginning—went on date nights, invited each other to things. Matt was always saying, Sure, yes, come to happy hour. But she could feel how he didn’t really care if she came. Her presence had somehow become irrelevant to her own husband, and how are people supposed to tolerate that kind of pain? How are you supposed to go from being the center of someone’s world to being irrelevant? To sobbing in your best friend’s arms unthinkingly to being afraid to call them after your father dies? Phoebe doesn’t know. She, too, was caught unprepared by that kind of loss.</p>
 
-<p class="para-vi-sub">Đó cũng là cảm giác của Phoebe vào giai đoạn cuối cuộc hôn nhân của cô. Họ diễn lại màn khởi đầu của mối quan hệ, cùng nhau đi hẹn hò, mời đối phương tham gia các buổi tiệc tùng. Matt lúc nào cũng nói, Được chứ, vâng, cứ đến buổi tiệc tối đi em. Nhưng cô có thể cảm nhận được rằng anh ấy thực sự chẳng màng tới việc cô có đến hay không. Sự hiện diện của cô từ lúc nào đã trở nên vô nghĩa đối với chính người chồng của mình, và con người ta phải chịu đựng nỗi đau kiểu đó bằng cách nào cơ chứ? Làm sao bạn có thể chuyển từ vị trí là trung tâm thế giới của ai đó thành một kẻ vô tích sự? Từ việc cứ thế oà khóc trong vòng tay bạn thân mà chẳng mùng mẩy gì cho đến việc sợ hãi chẳng dám gọi cho họ sau khi bố mình qua đời? Phoebe không biết. Chính cô cũng bị đánh gục một cách bất ngờ trước loại mất mát đó.</p>
+<p class="para-vi-sub">Đó cũng là cảm giác của Phoebe vào giai đoạn cuối cuộc hôn nhân của cô. Họ diễn lại màn khởi đầu của mối quan hệ, cùng nhau đi hẹn hò, mời đối phương tham gia các buổi tiệc tùng. Matt lúc nào cũng nói, Được chứ, vâng, cứ đến buổi tiệc tối đi em. Nhưng cô có thể cảm nhận được rằng anh ấy thực sự chẳng màng tới việc cô có đến hay không. Sự hiện diện của cô từ lúc nào đã trở nên vô nghĩa đối với chính người chồng của mình, và con người ta phải chịu đựng nỗi đau kiểu đó bằng cách nào cơ chứ? Làm sao bạn có thể chuyển từ vị trí là trung tâm thế giới của ai đó thành một kẻ vô tích sự? Từ việc cứ thế oà khóc trong vòng tay bạn thân mà chẳng mảy may suy nghĩ gì cho đến việc sợ hãi chẳng dám gọi cho họ sau khi bố mình qua đời? Phoebe không biết. Chính cô cũng bị đánh gục một cách bất ngờ trước loại mất mát đó.</p>
 
 <p class="para-en">“That’s sort of how it is with everyone here,” Lila says. “Like I’m pretending. Acting out this idea of what we once were or what we could be.”</p>
 

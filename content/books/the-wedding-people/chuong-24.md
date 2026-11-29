@@ -2,7 +2,7 @@
 
 # Chương 21
 
-Vào buổi sáng, Phoebe tỉnh giấc và nhìn thấy chồng cũ đang ở trên giường. Lại là anh đây rồi, người đàn ông luôn ngủ đủ đúng tám tiếng mỗi đêm. Người đàn ông thức dậy không cần chuông báo thức. Người đàn ông mặc quần áo ngay sau khi làm chuyện đó, và có lẽ đó là lý do tại sao anh trông thật kỳ lạ trong mắt Phoebe, quá trần trụi, giống như một người tiền sử nào đó được khai quật rồi đem đến vùng Cornwall.
+Vào buổi sáng, Phoebe tỉnh giấc và nhìn thấy chồng cũ đang ở trên giường. Lại là anh đây rồi, người đàn ông luôn ngủ đủ đúng tám tiếng mỗi đêm. Người đàn ông thức dậy không cần chuông báo thức. Người đàn ông mặc quần áo ngay sau khi làm chuyện đó, và có lẽ đó là lý do tại sao anh trông thật kỳ lạ trong mắt Phoebe, quá trần trụi, giống như một người tiền sử nào đó được khai quật rồi đem đến khách sạn Cornwall.
 
 Cô nhìn điện thoại của mình. Không có tin nhắn nào cả.
 
@@ -228,7 +228,7 @@ Dưới sảnh tầng trệt, Matt hôn tạm biệt cô và lên chiếc xe bu�
 
 <hr class="scene-break"/>
 
-<span class="caps">P</span><small>HOEBE ĐỨNG ĐỢI</small> cô dâu ở sảnh để đón chiếc xe cổ đời mới.
+<span class="caps">P</span><small>HOEBE ĐỨNG ĐỢI</small> cô dâu ở sảnh để đón chiếc xe cổ mới điều đến.
 
 “Xe đã sẵn sàng rồi thưa cô,” một người đàn ông mặc vest đỏ sẫm nói.
 

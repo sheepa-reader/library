@@ -32,7 +32,7 @@ Phoebe cố nói điều gì đó hay ho về đứa trẻ trường Waldorf. C�
 
 “Tôi nghĩ bây giờ chúng ta gọi là cá voi orca rồi,” Mia nói.
 
-Và thông thường, Phoebe có thể đã nhìn sang chồng mình vào khoảnh khắc này và bật cười. Tôi nghĩ bây giờ chúng ta gọi là cá voi orca rồi, Phoebe tưởng tượng họ sẽ nói vậy. Nhưng chẳng có ai nhìn thẳng vào mắt cô cả. Cô bị bỏ lại một mình với lời chỉnh lưng của họ. Đó không phải là một trò đùa, mà chỉ là một sự thật. Các bậc cha mẹ gọi là cá voi orca, chứ không phải cá voi sát thủ. Thật là chán ngắt. Sau đó họ ăn bữa tối và cô tiếp tục nhận ra chẳng ai trong số họ thực sự nhìn thẳng vào mắt cô. Khi họ kể chuyện, họ phớt lờ Phoebe, như thể cô không phải là một phần của cuộc trò chuyện. Liệu nó có liên quan gì đến mái tóc của cô không? Nó giống như một bức tường màu xám tro hòa lẫn vào bức tường màu xám tro. Cả bàn ăn ồ lên cười lớn. Chồng cô cười vang, ngả đầu ra sau, và nhìn đứa trẻ trường Waldorf với sự trìu mến nhường ấy. Cô chợt nhận ra rằng nếu chồng cô không rời bỏ cô, có lẽ cô sẽ phải rời bỏ anh. Khi nhìn cách anh nhìn một đứa trẻ theo kiểu đó.
+Và thông thường, Phoebe có thể đã nhìn sang chồng mình vào khoảnh khắc này và bật cười. Tôi nghĩ bây giờ chúng ta gọi là cá voi orca rồi, Phoebe tưởng tượng họ sẽ nói vậy. Nhưng chẳng có ai nhìn thẳng vào mắt cô cả. Cô bị bỏ lại một mình với lời trách mắng của họ. Đó không phải là một trò đùa, mà chỉ là một sự thật. Các bậc cha mẹ gọi là cá voi orca, chứ không phải cá voi sát thủ. Thật là chán ngắt. Sau đó họ ăn bữa tối và cô tiếp tục nhận ra chẳng ai trong số họ thực sự nhìn thẳng vào mắt cô. Khi họ kể chuyện, họ phớt lờ Phoebe, như thể cô không phải là một phần của cuộc trò chuyện. Liệu nó có liên quan gì đến mái tóc của cô không? Nó giống như một bức tường màu xám tro hòa lẫn vào bức tường màu xám tro. Cả bàn ăn ồ lên cười lớn. Chồng cô cười vang, ngả đầu ra sau, và nhìn đứa trẻ trường Waldorf với sự trìu mến nhường ấy. Cô chợt nhận ra rằng nếu chồng cô không rời bỏ cô, có lẽ cô sẽ phải rời bỏ anh. Khi nhìn cách anh nhìn một đứa trẻ theo kiểu đó.
 
 Khi họ rời đi, Phoebe không cảm thấy nhẹ nhõm chút nào. Cô cảm thấy bất an, cứ như thể họ mang theo cả cuộc sống thực tại đi vậy. Chiếc bánh nướng thừa. Đứa trẻ trường Waldorf. Cả cuộc đời. Cô bắt đầu dọn dẹp, với hy vọng việc đó sẽ kéo cô trở về với chính mình.
 
@@ -304,7 +304,7 @@ Phoebe cảm thấy vô cùng tò mò trước sự ngượng ngùng dai dẳng 
 
 “Việc tỏ ra quá… chuẩn bị kỹ càng mới nhục chứ ạ.”
 
-Sau đó, họ mua bữa trưa từ một quán cà phê có hỏi xem họ có muốn thêm chút collagen vào món latte của mình không. Phoebe thích cách pha chế của cô nhân viên, cách giọng nói của cô ấy vang to hơn nhiều so với dự tính của mình. Phoebe nhấp một ngụm cà phê ấm, và khi họ đi ngang qua phòng tranh trên đường ra chỗ đỗ xe, Phoebe có thể cảm nhận được vẻ hằn học của Juice đang quay trở lại.
+Sau đó, họ mua bữa trưa từ một quán cà phê có hỏi xem họ có muốn thêm chút collagen vào món latte của mình không. Phoebe thích cách nói chuyện của cô nhân viên, cách giọng nói của cô ấy vang to hơn nhiều so với dự tính của mình. Phoebe nhấp một ngụm cà phê ấm, và khi họ đi ngang qua phòng tranh trên đường ra chỗ đỗ xe, Phoebe có thể cảm nhận được vẻ hằn học của Juice đang quay trở lại.
 
 “Cháu thực sự không tài nào hiểu nổi tại sao có người lại quan tâm đến xe hơi của họ đến vậy,” Juice nói khi mở cửa xe. “Nó chỉ là một đống sắt vụn thôi mà.”
 
@@ -430,4 +430,4 @@ Thế là Phoebe bồng chú chó lên. Cảm nhận được những chiếc b�
 
 Suốt quãng đường về nhà, Juice cố gắng nghĩ ra những cái tên mới cho chú chó của Phoebe. Nhưng khi họ bước trở lại khách sạn, Phoebe đành thông báo tin buồn.
 
-“Cháu không biết nữa, cô Lila,” cô bé nói. “Cháu nghĩ mình thích cái tên Frank hơn.”
+“Cô không biết nữa, Juice,” cô nói. “Cô nghĩ cô thích cái tên Frank hơn.”

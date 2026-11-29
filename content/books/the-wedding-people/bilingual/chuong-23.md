@@ -380,7 +380,7 @@
 
 <p class="para-en">“Try again?” She laughs. “Are you kidding me?”</p>
 
-<p class="para-vi-sub">“Thử lại từ đầu á?” Cô bật cười. “Anh đang đùa tôi đấy à?”</p>
+<p class="para-vi-sub">“Thử lại từ đầu á?” Cô bật cười. “Anh đang đùa em đấy à?”</p>
 
 <p class="para-en">“I love you. I always will, Phoebe. What we had. It was the best part of my life.”</p>
 
@@ -420,7 +420,7 @@
 
 <p class="para-en">“No,” Phoebe says. “I need to go.”</p>
 
-<p class="para-vi-sub">“Không,” Phoebe đáp. “Tôi phải đi đây.”</p>
+<p class="para-vi-sub">“Không,” Phoebe đáp. “Em phải đi đây.”</p>
 
 <p class="para-en">“Go where?”</p>
 
@@ -428,11 +428,11 @@
 
 <p class="para-en">“I don’t know,” she says. She wants to call Gary. She wants to finish their conversation. But when she looks up, Matt has already poured something amber in the little glasses.</p>
 
-<p class="para-vi-sub">“Tôi không biết,” cô nói. Cô muốn gọi cho Gary. Cô muốn kết thúc cuộc trò chuyện dở dang của họ. Nhưng khi cô ngước lên, Matt đã rót sẵn thứ chất lỏng màu hổ phách vào những chiếc ly nhỏ.</p>
+<p class="para-vi-sub">“Em không biết,” cô nói. Cô muốn gọi cho Gary. Cô muốn kết thúc cuộc trò chuyện dở dang của họ. Nhưng khi cô ngước lên, Matt đã rót sẵn thứ chất lỏng màu hổ phách vào những chiếc ly nhỏ.</p>
 
 <p class="para-en">“I should warn you that’s like a million dollars,” she says.</p>
 
-<p class="para-vi-sub">“Tôi phải cảnh báo trước là chai đó đáng giá cả gia tài đấy,” cô nói.</p>
+<p class="para-vi-sub">“Em phải cảnh báo trước là chai đó đáng giá cả gia tài đấy,” cô nói.</p>
 
 <p class="para-en">“Good,” he says.</p>
 
@@ -456,7 +456,7 @@
 
 <p class="para-en">“Good,” she says. “They didn’t worry about me enough.”</p>
 
-<p class="para-vi-sub">“Tốt,” cô nói. “Họ đã chẳng lo lắng cho tôi đủ nhiều.”</p>
+<p class="para-vi-sub">“Tốt,” cô nói. “Họ đã chẳng lo lắng cho em đủ nhiều.”</p>
 
 <p class="para-en">“I know.”</p>
 

@@ -230,7 +230,7 @@ Cô thừa hiểu cái khó của Jim lúc này: Cụm từ “làm tình” ngh
 
 Pauline thậm chí còn chẳng chớp mắt, ngay cả khi một bên lông mi giả của cô ấy rơi rụng xuống. Cô ấy vẫn cứ đứng im ở đó, y như thể đang trong quá trình tự huấn luyện bản thân để không bao giờ phải có thêm bất kỳ phản ứng nào nữa trong đời.
 
-“Việc đó… quả là vô cùng bất thường. Chúng tôi vô cùng tiếc vì sự cố này. Chúng tôi sẽ… ghi nhận lại. Chưa từng có chiếc xe nào của chúng tôi… Chúng tôi sẽ sắp xếp ngay một chiếc xe mới cho quý vị. Ồ, và xin hãy nhắn lại với cô dâu rằng ly Punch của Thiếu tướng vào tối nay là tôi mời nhé.”
+“Việc đó… quả là vô cùng bất thường. Chúng tôi vô cùng tiếc vì sự cố này. Chúng tôi sẽ… ghi nhận lại. Chưa từng có chiếc xe nào của chúng tôi… Chúng tôi sẽ sắp xếp ngay một chiếc xe mới cho quý vị. Ồ, và xin hãy nhắn lại với cô dâu rằng bình Punch của Thiếu tướng vào tối nay là tôi mời nhé.”
 
 Phoebe rời đi và tự hỏi không biết Pauline sẽ phải đợi bao lâu trước khi cúi xuống nhặt lại hàng mi giả của mình.
 
@@ -262,7 +262,7 @@ Suz nhận được một tin nhắn, và đây là một sự kiện mang tính
 
 “Ôi trời. Tớ chẳng hiểu sao chồng tớ cứ nhắn tin liên tục về từng chi tiết nhỏ nhặt liên quan đến bãi phân của Con Giun Nhỏ nữa,” Suz than thở. “Cứ như thể anh ấy nghĩ ngay lúc này tớ phải biết nó có màu gì vậy. Tớ đang ở trong tiệc độc thân cơ mà!”
 
-Nhưng bầu không khí tiệc tùng chỉ thực sự trở lại khi Ryun mang đến năm ly rượu Commodore’s Punch. Lila có vẻ thở phào nhẹ nhõm. Cô nhấp một ngụm cocktail, trong khi Marla quay sang hỏi Ryun: “Sự khác biệt giữa Chuyên gia thức uống và nhân viên pha chế thông thường là gì?”, và “Tại sao lại có chữ <i>u</i> trong từ đó thế?”
+Nhưng bầu không khí tiệc tùng chỉ thực sự trở lại khi Ryun mang đến năm ly rượu Commodore’s Punch. Lila có vẻ thở phào nhẹ nhõm. Cô nhấp một ngụm cocktail, trong khi Marla quay sang hỏi Ryun: “Sự khác biệt giữa Chuyên gia thức uống và nhân viên pha chế thông thường là gì?”, và “Tại sao lại có chữ <i>u</i> trong tên cậu thế?”
 
 “Chắc bố mẹ tôi nghĩ thế trông sẽ độc đáo hơn,” Ryun đáp.
 
@@ -404,7 +404,7 @@ Tiếp theo, Chuyên gia tình dục học phát những mảnh giấy nhỏ. T�
 
 Lila đỏ bừng mặt và nhìn sang Marla. “Tôi không thể nói khi có mặt Marla được.”
 
-“Tôi thừa nhận Gary là một con người bằng xương bằng thịt có nhu cầu tình dục,” Marla đáp. “Thực ra, tôi từng bắt gặp anh ta một lần rồi.”
+“Tôi thừa biết Gary là một con người bằng xương bằng thịt có nhu cầu tình dục,” Marla đáp. “Thực ra, tôi từng bắt gặp anh ta một lần rồi.”
 
 Nhưng Lila trông có vẻ bối rối. Sự khác biệt giữa một Lila khi ở bên trong phòng khách sạn của Phoebe và một Lila khi ở bên ngoài đang khiến Phoebe cảm thấy cấn cá. Phoebe đã quen với sự thẳng thắn của Lila, cái cách cô xồng xộc bước vào, ngồi xuống và thú nhận ngay lập tức về bất cứ điều gì đang khiến cô không vui. Nó khiến Phoebe cảm giác mình giống như một vị linh mục hay một nhà tâm lý học vậy. Nhưng ở bên ngoài này, xung quanh những người phụ nữ ấy, Lila lại vô cùng khép kín. Cảnh giác. Cứ như thể việc thành thật trước mặt Marla là một thử thách quá khó khăn. Hoặc có lẽ trong đời sống chăn gối của cô có điều gì đó khiến cô vô cùng xấu hổ. Nhưng đó là gì chứ?
 
@@ -428,7 +428,7 @@ Nhưng rồi khuôn mặt cô lại đỏ lựng lên, y như thể bản thân 
 
 Robert là một người đàn ông dùng cả các gạch đầu dòng trong thiệp Ngày Valentine để giải thích ba lý do tại sao anh ta yêu cô, mà nghe chúng thậm chí còn chẳng lấy gì làm ngọt ngào cho lắm. Anh ta là một kẻ mắc chứng bệnh lý bẩm sinh không biết cách khen ngợi vợ mình.
 
-“Và các cô có biết cảm giác khi không bao giờ nhận được một lời khen từ chính chồng mình là như thế nào không?” Marla hỏi. “Tôi vẫn luôn nghĩ đó là vì anh ấy làm thẩm phán. Kiểu như anh ấy giữ thái độ trung lập chuyên nghiệp ấy. Thế nhưng rồi có lần chúng tôi tham gia một sự kiện cơ quan và tôi trò chuyện với một vị thẩm phán khác, và ông ấy khen chiếc váy của tôi, cứ như chẳng có gì to tát, và rồi chuyện quái gì đến cũng phải đến, chúng tôi đã ở nhà ông ấy bên vịnh Chesapeake, vừa xem bầu cử sơ bộ giữa nhiệm kỳ vừa…”
+“Và các cô có biết cảm giác khi không bao giờ nhận được một lời khen từ chính chồng mình là như thế nào không?” Marla hỏi. “Tôi vẫn luôn nghĩ đó là vì anh ấy làm thẩm phán. Kiểu như anh ấy giữ thái độ trung lập chuyên nghiệp ấy. Thế nhưng rồi có lần chúng tôi tham gia một sự kiện cơ quan và tôi trò chuyện với một vị thẩm phán khác, và ông ấy khen chiếc váy của tôi, cứ như chẳng có gì to tát, và thoắt cái, chúng tôi đã ở nhà ông ấy bên vịnh Chesapeake, vừa xem bầu cử sơ bộ giữa nhiệm kỳ vừa…”
 
 Họ phá lên cười ngặt nghẽo. “Nghe kích thích đấy chứ,” Suz nói.
 
@@ -754,7 +754,7 @@ Marla sau này sẽ làm ăn rất khấm khá trong lĩnh vực thương mại 
 
 “Nghe nóng bỏng hơn mấy nhà cung cấp thông thường nhiều chứ,” Suz bảo.
 
-“Vợ chồng tôi sẽ sinh một cậu con trai,” Nat nói. “Và rồi sẽ bay thẳng sang Ý.”
+“Tôi và vợ tôi sẽ sinh một cậu con trai,” Nat nói. “Và rồi sẽ bay thẳng sang Ý.”
 
 “Tôi sắp sở hữu bất động sản,” Phoebe nói.
 
@@ -804,7 +804,7 @@ Họ đi bộ về khách sạn. Quãng đường đi bộ dài hơn những gì
 
 “Cậu ấy <i>nói</i> với cậu thế á?” Nat hỏi, cứ như thể đó là một lời lăng mạ nặng nề lắm vậy.
 
-“Cậu ấy bảo: ‘Em yêu à, em giống như một nghìn con người khác nhau đang quay quần quanh một chiếc cột,’” Lila vừa nói vừa nhại lại giọng Pháp.
+“Cậu ấy bảo: ‘Em yêu à, em giống như một nghìn con người khác nhau đang xoay quanh một chiếc cột,’” Lila vừa nói vừa nhại lại giọng Pháp.
 
 “Nhưng cô ta có phải người Pháp đâu cơ chứ,” Marla nói.
 

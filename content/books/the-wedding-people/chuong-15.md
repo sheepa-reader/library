@@ -40,7 +40,7 @@ Những con sóng dồn dập dâng lên từ đằng xa rồi vỗ mạnh vào 
 
 <i>Làm ơn nói cho anh biết em vẫn ổn và anh không phải gọi cảnh sát nhé</i>, Matt nhắn tin tới.
 
-Đây chính là cách người chồng của cô thể hiện sự quan tâm. Giống như cha cô, người cảm thấy thoải mái nhất khi bày tỏ tình yêu bằng cách thông báo trước những kịch bản mà ông nghĩ Phoebe có thể bỏ mạng: con sẽ vấp phải đống tất này và gãy cổ cho xem, con có thể trượt chân trên lớp băng đen rồi lao thẳng xuống đường cái cho coi! Ông lúc nào cũng lo lắng tìm cách bảo vệ Phoebe khỏi chính bản thân cô. Giống như hồi Phoebe mang thai, Matt nhìn vào hai vạch trên que thử rồi bảo, “Còn quá sớm để mừng hụt phải không em?”, và cô đã đồng ý, thế nhưng khi cô bắt đầu chảy máu mười tuần sau đó trong thai kỳ không khả thi, cô đã căm ghét bản thân vì đã hùa theo câu nói ấy, vì đã không cho phép mình vui mừng khi còn có cơ hội.
+Đây chính là cách người chồng của cô thể hiện sự quan tâm. Giống như cha cô, người cảm thấy thoải mái nhất khi bày tỏ tình yêu bằng cách thông báo trước những kịch bản mà ông nghĩ Phoebe có thể bỏ mạng: con sẽ vấp phải đống tất này và gãy cổ cho xem, con có thể trượt chân trên lớp băng đen rồi lao thẳng xuống đường cái cho coi! Ông lúc nào cũng lo lắng tìm cách bảo vệ Phoebe khỏi chính bản thân cô. Giống như hồi Phoebe mang thai, Matt nhìn vào hai vạch trên que thử rồi bảo, “Còn quá sớm để mừng hụt phải không em?”, và cô đã đồng ý, thế nhưng khi cô bắt đầu chảy máu mười tuần sau đó cô đã căm ghét bản thân vì đã hùa theo câu nói ấy, vì đã không cho phép mình vui mừng khi còn có cơ hội.
 
 Thế nên cô không thèm trả lời chồng mình. Anh không đáng nhận được một lời hồi đáp nào cả, cô thầm nghĩ. Anh đáng phải chịu đựng cảm giác giống như cô, phải rơi vào cảnh mất kiểm soát hoàn toàn. Bởi vì vấn đề nằm ở chỗ đó. Anh chưa bao giờ đánh mất sự kiểm soát. Và cô cũng vậy.
 
@@ -188,7 +188,7 @@ Vụ rút trứng ấy mà, cô từng đùa cợt với chồng mình như th�
 
 Khách sạn giờ đã hiện ra trước mắt. Bữa tiệc trưa của cô dâu đang chờ đợi ở bên trong. Phoebe bước những bước thật nhỏ và chậm rãi.
 
-“Đến nơi rồi,” điều đó khiến Gary lên tiếng.
+“Đến nơi rồi,” Gary nói.
 
 “Anh chưa sẵn sàng để vào nói chuyện với mọi người à?”
 
@@ -402,7 +402,7 @@ Thêm nhiều khách dự đám cưới kéo đến, và cô dâu bị vây kín
 
 “Chúng ta đã bàn về chuyện này rồi mà, thưa Bà,” Lila nói, cúi xuống hôn lên má bà. “Đây không phải đám cưới của Jackie. Giờ thì chúng ta làm mọi thứ theo cách khác rồi ạ.”
 
-“Nhưng nơi này trông phô trương quá cơ, cứ như Dinh thự The Breakers vậy. Chẳng khác nào bản sao tồi tàn của một lâu đài bên châu Âu,” Bootsie chê bai.
+“Nhưng Dinh thự The Breakers trông phô trương quá cơ. Chẳng khác nào bản sao tồi tàn của một lâu đài bên châu Âu,” Bootsie chê bai.
 
 Lila quay sang nhìn Anh Người Yêu. “Anh giúp Bà ổn định chỗ ở trong phòng St. Georges được không ạ?”
 
@@ -412,7 +412,7 @@ Họ dõi theo bóng Bootsie khuất dần, và Phoebe thì thầm hỏi, “Jac
 
 <hr class="scene-break"/>
 
-<span class="caps">T</span><small>RONG</small> <span class="caps">C</span><small>ẢM</small> <span class="caps">G</span><small>IÁC</small> N<small>HẸ</small> N<small>HÕM</small> V<small>Ì</small> Đ<small>Ã</small> Đ<small>ỒNG</small> T<small>UẬN</small>, Phoebe mở cặp tài liệu của phù dâu danh dự ra và cảm thấy bản thân như được trở về con người cũ, sắp sửa dấn thân vào một loạt nhiệm vụ. Cô chợt nhận ra mình đang muốn làm cho ngày hôm nay trở nên hoàn hảo nhất đối với Lila. Cô mở đầu bằng cách nhấc điện thoại gọi vào số của Người hướng dẫn tình dục.
+<span class="caps">T</span><small>RONG</small> <span class="caps">P</span><small>HÒNG</small> <span class="caps">R</span><small>OARING</small> <span class="caps">T</span><small>WENTIES</small>, Phoebe mở cặp tài liệu của phù dâu danh dự ra và cảm thấy bản thân như được trở về con người cũ, sắp sửa dấn thân vào một loạt nhiệm vụ. Cô chợt nhận ra mình đang muốn làm cho ngày hôm nay trở nên hoàn hảo nhất đối với Lila. Cô mở đầu bằng cách nhấc điện thoại gọi vào số của Người hướng dẫn tình dục.
 
 “A lô?” một giọng phụ nữ vang lên.
 
@@ -434,7 +434,7 @@ Phoebe hy vọng cô ấy sẽ trả lời bằng cách tự giới thiệu gi�
 
 <span class="caps">T</span><small>ẠI QUẦY LỄ</small> tân, trong lúc chờ đợi Juice, Phoebe hỏi Pauline xem cô có thể tìm mua dao dĩa hình dương vật làm từ vật liệu hữu cơ sinh học ở thị trấn này ở đâu.
 
-“Ồ!” Pauline thốt lên, và nếu cô ấy thấy đây là một câu hỏi kỳ quặc, thì cô không hề bộc lộ điều đó ra ngoài. “Món đó có thật sao? Tôi không biết là có loại đó đấy. Nhưng nếu có, chắc nó nằm ở một cửa hàng tên là Coastal Intimates dưới khu Navy district. Để tôi gọi xe đưa cô đi nhé?”
+“Ồ!” Pauline thốt lên, và nếu cô ấy thấy đây là một câu hỏi kỳ quặc, thì cô không hề bộc lộ điều đó ra ngoài. “Món đó có thật sao? Tôi không biết là có loại đó đấy. Nhưng nếu có, chắc nó nằm ở một cửa hàng tên là Coastal Intimates dưới khu Hải quân. Để tôi gọi xe đưa cô đi nhé?”
 
 “Không, tôi sẽ lái chiếc xe cổ,” Phoebe nói. “À nhân tiện, chúng tôi sẽ cần một máy chiếu đúng vào lúc năm giờ chiều tại phòng bida cho bữa tiệc độc thân nhé.”
 

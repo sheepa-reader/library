@@ -28,7 +28,7 @@
 
 <p class="para-en">As soon as she leaves, people slacken. Marla walks over to introduce her son, Oliver, to Phoebe, because Phoebe is a professor of literature. Oliver gets excited about this in a way a twelve-year-old child normally does not.</p>
 
-<p class="para-vi-sub">Ngay khi cô ấy vừa rời đi, mọi người liền thả lỏng. Marla bước đến để giới thiệu con trai mình, Oliver, với Phoebe, bởi vì Phoebe là một giáo sư văn học. Oliver tỏ ra hào hứng với điều này theo một cách mà một đứa trẻ mười tuổi rưỡi thường không hay thể hiện.</p>
+<p class="para-vi-sub">Ngay khi cô ấy vừa rời đi, mọi người liền thả lỏng. Marla bước đến để giới thiệu con trai mình, Oliver, với Phoebe, bởi vì Phoebe là một giáo sư văn học. Oliver tỏ ra hào hứng với điều này theo một cách mà một đứa trẻ mười hai tuổi thường không hay thể hiện.</p>
 
 <p class="para-en">“I’ve read all the Percy Jackson books,” Oliver says. “My favorite by far is <i>The Titan’s Curse</i>. Have you ever read it?”</p>
 
@@ -338,23 +338,23 @@
 
 <p class="para-en">While half of the room does the sign of the cross, Juice reaches out for Jim’s wine.</p>
 
-<p class="para-vi-sub">Trong lúc một nửa bàn ăn làm dấu thánh, Juice liền với tay lấy ly rượu vang của bố.</p>
+<p class="para-vi-sub">Trong lúc một nửa bàn ăn làm dấu thánh, Juice liền với tay lấy ly rượu vang của Jim.</p>
 
 <p class="para-en">“Can I have a sip?” Juice asks.</p>
 
-<p class="para-vi-sub">“Con uống ké một ngụm được không bố?” Juice hỏi.</p>
+<p class="para-vi-sub">“Cháu uống ké một ngụm được không chú?” Juice hỏi.</p>
 
 <p class="para-en">“No,” Jim says.</p>
 
-<p class="para-vi-sub">“Không,” Gary nói.</p>
+<p class="para-vi-sub">“Không,” Jim nói.</p>
 
 <p class="para-en">“But everyone else is drinking,” Juice says.</p>
 
-<p class="para-vi-sub">“Nhưng ai cũng đang uống mà bố.”</p>
+<p class="para-vi-sub">“Nhưng ai cũng đang uống mà chú.”</p>
 
 <p class="para-en">“When you’re older, you’ll have time to drink more drinks than you’ll ever want. Trust your uncle on this one.”</p>
 
-<p class="para-vi-sub">“Khi con lớn hơn, con sẽ có khối thời gian để uống nhiều thứ đồ uống hơn mức con muốn. Cứ tin lời bố đi,” Gary nói.</p>
+<p class="para-vi-sub">“Khi con lớn hơn, con sẽ có khối thời gian để uống nhiều thứ đồ uống hơn mức con muốn. Cứ tin lời chú đi,” Jim nói.</p>
 
 <p class="para-en">Gary is just watching all of this, always a little stunned by Juice’s attempts to get older. Or maybe he is just studying Jim, who is leaning into Phoebe now, very obviously, whispering something in her ear.</p>
 
@@ -398,7 +398,7 @@
 
 <p class="para-en">“He’s an adult human,” Jim says. “Statistically, most children in America live to see their own drinking age.”</p>
 
-<p class="para-vi-sub">“Con bé này lý sự như người lớn vậy,” Jim nói. “Về mặt thống kê, hầu hết trẻ em ở Mỹ đều sống thọ đến tuổi được phép uống rượu bia.”</p>
+<p class="para-vi-sub">“Anh ta là một người lớn mà,” Jim nói. “Về mặt thống kê, hầu hết trẻ em ở Mỹ đều sống thọ đến tuổi được phép uống rượu bia.”</p>
 
 <p class="para-en">“How do you know that?”</p>
 
@@ -442,7 +442,7 @@
 
 <p class="para-en">“It’s a good question,” Jim says. “Which one is the real meal? Which one is the actual dinner for which we must be the most grateful, Professor Stone?”</p>
 
-<p class="para-vi-sub">“Đó là một câu hỏi hay đấy,” Jim nói. “Món nào mới là bữa ăn thực sự? Món nào mới là bữa tối chính thức mà chúng ta phải bày tỏ lòng biết ơn sâu sắc nhất, thưa Tiến sĩ Stone?”</p>
+<p class="para-vi-sub">“Đó là một câu hỏi hay đấy,” Jim nói. “Món nào mới là bữa ăn thực sự? Món nào mới là bữa tối chính thức mà chúng ta phải bày tỏ lòng biết ơn sâu sắc nhất, thưa Giáo sư Stone?”</p>
 
 <p class="para-en">“Sorry, I don’t do philosophical inquiries,” Phoebe says. “If you want to debate the categorical nature of a meal, you’ll need my ex-husband for that. He’s the philosopher.”</p>
 
@@ -792,7 +792,7 @@
 
 <p class="para-en">“I mean, he tells you the truth. Makes a stupid joke about your mom’s painting and makes you laugh.”</p>
 
-<p class="para-vi-sub">“Ý chị là, anh ấy nói sự thật với em. Khiến tất cả những thứ khác dường như chỉ là giả tạo.”</p>
+<p class="para-vi-sub">“Ý chị là, anh ấy nói sự thật với em. Pha một trò đùa ngớ ngẩn về bức tranh của mẹ em rồi làm em bật cười.”</p>
 
 <p class="para-en">Lila turns to Phoebe. “If he loves me, then why is he hitting on you, too?”</p>
 

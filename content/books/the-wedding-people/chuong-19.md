@@ -192,7 +192,7 @@ Phoebe trượt lên ván, cảm nhận Aspen đỡ lấy ván từ phía sau.
 
 “Được rồi, quạt nước đi!” Aspen hét lên khi con sóng ập tới.
 
-Nhưng Phoebe không biết từ quạt nước có ý nghĩa gì khi Aspen hét lên chèo. Cô nên dùng cả hai tay cùng lúc giống như hai mái chèo dài hay giống như bơi sải hơn? Cô chỉ dùng tay thôi sao? Aspen không giải thích gì thêm. Trong một phút, Phoebe cảm thấy thật ngốc nghếch khi chèo nước giống như một con cá voi mắc cạn, nhưng rồi ngọn sóng cuốn lấy cô và cô thấy làn nước lướt qua tấm ván, qua đôi bàn tay mình, và cô dùng lực đẩy người lên hệt như lúc ở trên cát. Cô bật dậy và thế là cô đang đứng trên mặt nước. Cô không thể tin nổi. “Ôi Chúa ơi!” Cô hét lên với không một ai cả, với chính mình, với Gary và Juice. Cô đang giữ thăng bằng. Vững vàng.
+Nhưng Phoebe không biết từ quạt nước có ý nghĩa gì khi Aspen hét lên quạt nước. Cô nên dùng cả hai tay cùng lúc giống như hai mái chèo dài hay giống như bơi sải hơn? Cô chỉ dùng tay thôi sao? Aspen không giải thích gì thêm. Trong một phút, Phoebe cảm thấy thật ngốc nghếch khi chèo nước giống như một con cá voi mắc cạn, nhưng rồi ngọn sóng cuốn lấy cô và cô thấy làn nước lướt qua tấm ván, qua đôi bàn tay mình, và cô dùng lực đẩy người lên hệt như lúc ở trên cát. Cô bật dậy và thế là cô đang đứng trên mặt nước. Cô không thể tin nổi. “Ôi Chúa ơi!” Cô hét lên với không một ai cả, với chính mình, với Gary và Juice. Cô đang giữ thăng bằng. Vững vàng.
 
 Nhưng rồi cô ngã xuống nước.
 

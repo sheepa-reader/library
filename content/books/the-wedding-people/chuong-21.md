@@ -80,11 +80,11 @@ Cô cất giọng hát to câu cuối, và Gary cười phá lên. Anh hạ kín
 
 “Thật á? Tôi thì cực kỳ xấu hổ về gu âm nhạc của mình, đến mức có người ngồi trên xe là tôi chẳng bao giờ dám bật đài lên luôn.”
 
-“Cô sẽ làm gì nếu tôi bảo bật nhạc lên ngay lúc này nhỉ?”
+“Anh sẽ làm gì nếu tôi bảo bật nhạc lên ngay lúc này nhỉ?”
 
-“Tôi sẽ đánh trống lảng rồi hỏi anh muốn nghe bài gì, vì anh mới là chủ xe mà. Tùy anh quyết định hết đấy.”
+“Tôi sẽ đánh trống lảng rồi hỏi cô muốn nghe bài gì, vì cô là người lái xe mà. Tùy cô quyết định hết đấy.”
 
-“Ồ, hóa ra cô lại biến nỗi lo âu của mình thành một sự hy sinh cao cả nào đó cơ à.”
+“Ồ, hóa ra anh lại biến nỗi lo âu của mình thành một sự hy sinh cao cả nào đó cơ à.”
 
 “Chính xác luôn.”
 
@@ -274,7 +274,7 @@ Tuần trăng mật. Chỉ ba ngày nữa thôi, Gary và Lila sẽ bước lên
 
 “Văn phòng chúng tôi mở cửa đến tận trưa mà.”
 
-Phòng khám của Gary nằm ở Tiverton. Trông nó giống như một ngôi nhà hơn. Tọa lạc ngay bên một con đường ven biển tuyệt đẹp, bởi hầu hết mọi con đường ở đây đều thơ mộng như thế. Nằm ở tận rìa của thị trấn. Nó mang lại cho Phoebe cảm giác như thể cô sắp rơi tõm xuống bờ vực đến nơi.
+Phòng khám của Gary nằm ở Tiverton. Trông nó giống như một ngôi nhà hơn. Tọa lạc ngay bên một con đường ven biển tuyệt đẹp, bởi hầu hết mọi con đường ở đây đều thơ mộng như thế. Nằm ở tận rìa của đất nước. Nó mang lại cho Phoebe cảm giác như thể cô sắp rơi tõm xuống bờ vực đến nơi.
 
 Bên trong, các nhân viên lễ tân nhìn thấy Gary liền tỏ ra vô cùng phấn khích. Họ đã rất nhớ anh, nhưng đồng thời cũng muốn biết quái nào mà anh lại có mặt ở đây.
 
@@ -468,7 +468,7 @@ Phoebe hiểu chứ. Cô cũng cảm thấy thế. Hoàn toàn như vậy. Và c
 
 Tiếng chuông cửa vang lên. Nick đã quay lại.
 
-“Bây giờ anh phải dùng thẻ tín dụng rồi đấy nhé,” Nick nói. “Thế nào, vẫn kiểu quen thuộc chứ?”
+“Bây giờ cậu phải dùng thẻ tín dụng rồi đấy nhé,” Nick nói. “Thế nào, vẫn kiểu quen thuộc chứ?”
 
 “Kiểu quen thuộc,” Gary đáp.
 
@@ -484,7 +484,7 @@ Khi gần xong việc, Phoebe ngẩng đầu lên, và ánh mắt họ chạm nh
 
 <hr class="scene-break"/>
 
-<span class="caps">T</span><small>ƯƠNG TỰ</small> như suốt cả quãng đường lái xe về, cảm giác như thể cô đang ngồi cạnh một Gary hoàn toàn khác.
+<span class="caps">S</span><small>UỐT</small> cả quãng đường lái xe về, cảm giác như thể cô đang ngồi cạnh một Gary hoàn toàn khác.
 
 “Lạ lắm à cô?” Gary hỏi. “Mặt tôi trông giống mấy người vừa bị cạo râu nhẵn thín lắm không?”
 
@@ -548,4 +548,4 @@ Lila dành cho Phoebe một cái ôm thật chặt và ấm áp hệt như ngày
 
 Đó là một câu hỏi tu từ, nhưng Phoebe không sao kìm lại được.
 
-“Bác ấy không thể không uống vào buổi tối được,” Phoebe nói. “Rồi em sẽ hiểu, khi em lớn hơn.”
+“Bác ấy không thể uống vào buổi tối được,” Phoebe nói. “Rồi em sẽ hiểu, khi em lớn hơn.”

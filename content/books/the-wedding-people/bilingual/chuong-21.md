@@ -158,15 +158,15 @@
 
 <p class="para-en">“What would you do if I asked you to turn on some music right now?”</p>
 
-<p class="para-vi-sub">“Cô sẽ làm gì nếu tôi bảo bật nhạc lên ngay lúc này nhỉ?”</p>
+<p class="para-vi-sub">“Anh sẽ làm gì nếu tôi bảo bật nhạc lên ngay lúc này nhỉ?”</p>
 
 <p class="para-en">“I would deflect the question and ask what you would like to listen to since you’re the driver. Dealer’s choice.”</p>
 
-<p class="para-vi-sub">“Tôi sẽ đánh trống lảng rồi hỏi anh muốn nghe bài gì, vì anh mới là chủ xe mà. Tùy anh quyết định hết đấy.”</p>
+<p class="para-vi-sub">“Tôi sẽ đánh trống lảng rồi hỏi cô muốn nghe bài gì, vì cô là người lái xe mà. Tùy cô quyết định hết đấy.”</p>
 
 <p class="para-en">“Oh, so you’d make your anxiety seem like some noble self-sacrifice.”</p>
 
-<p class="para-vi-sub">“Ồ, hóa ra cô lại biến nỗi lo âu của mình thành một sự hy sinh cao cả nào đó cơ à.”</p>
+<p class="para-vi-sub">“Ồ, hóa ra anh lại biến nỗi lo âu của mình thành một sự hy sinh cao cả nào đó cơ à.”</p>
 
 <p class="para-en">“Exactly.”</p>
 
@@ -538,7 +538,7 @@
 
 <p class="para-en">Gary’s office is in Tiverton. It looks like a house. Sits on the side of a beautiful coastal road, because most of the roads are beautiful here. On the edge of the country. It gives Phoebe this feeling like she is just about to fall off.</p>
 
-<p class="para-vi-sub">Phòng khám của Gary nằm ở Tiverton. Trông nó giống như một ngôi nhà hơn. Tọa lạc ngay bên một con đường ven biển tuyệt đẹp, bởi hầu hết mọi con đường ở đây đều thơ mộng như thế. Nằm ở tận rìa của thị trấn. Nó mang lại cho Phoebe cảm giác như thể cô sắp rơi tõm xuống bờ vực đến nơi.</p>
+<p class="para-vi-sub">Phòng khám của Gary nằm ở Tiverton. Trông nó giống như một ngôi nhà hơn. Tọa lạc ngay bên một con đường ven biển tuyệt đẹp, bởi hầu hết mọi con đường ở đây đều thơ mộng như thế. Nằm ở tận rìa của đất nước. Nó mang lại cho Phoebe cảm giác như thể cô sắp rơi tõm xuống bờ vực đến nơi.</p>
 
 <p class="para-en">Inside, the receptionists see Gary and get excited. They have missed him, but they also want to know what the hell he is doing here.</p>
 
@@ -922,7 +922,7 @@
 
 <p class="para-en">“You got to use a fucking credit card now,” Nick says. “So, the usual?”</p>
 
-<p class="para-vi-sub">“Bây giờ anh phải dùng thẻ tín dụng rồi đấy nhé,” Nick nói. “Thế nào, vẫn kiểu quen thuộc chứ?”</p>
+<p class="para-vi-sub">“Bây giờ cậu phải dùng thẻ tín dụng rồi đấy nhé,” Nick nói. “Thế nào, vẫn kiểu quen thuộc chứ?”</p>
 
 <p class="para-en">“The usual,” Gary says.</p>
 
@@ -952,7 +952,7 @@
 
 <p class="para-en"><span class="caps">T</span><small>HE WHOLE WAY</small> home, it’s like driving with a different Gary.</p>
 
-<p class="para-vi-sub"><span class="caps">T</span><small>ƯƠNG TỰ</small> như suốt cả quãng đường lái xe về, cảm giác như thể cô đang ngồi cạnh một Gary hoàn toàn khác.</p>
+<p class="para-vi-sub"><span class="caps">S</span><small>UỐT</small> cả quãng đường lái xe về, cảm giác như thể cô đang ngồi cạnh một Gary hoàn toàn khác.</p>
 
 <p class="para-en">“Is it weird?” Gary asks. “Do I have beard face?”</p>
 
@@ -1076,4 +1076,4 @@
 
 <p class="para-en">“She can’t drink at night,” Phoebe says. “You’ll understand, when you’re older.”</p>
 
-<p class="para-vi-sub">“Bác ấy không thể không uống vào buổi tối được,” Phoebe nói. “Rồi em sẽ hiểu, khi em lớn hơn.”</p>
+<p class="para-vi-sub">“Bác ấy không thể uống vào buổi tối được,” Phoebe nói. “Rồi em sẽ hiểu, khi em lớn hơn.”</p>

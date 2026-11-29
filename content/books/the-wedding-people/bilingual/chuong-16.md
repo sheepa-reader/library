@@ -64,7 +64,7 @@
 
 <p class="para-en">And normally, Phoebe could have looked to her husband in this moment and laughed. I think we say orcas now, Phoebe imagined them saying. But nobody met her eye. She was left alone with her scolding. It was not a joke, just a fact. Parents say orcas, not killer whales. Ho hum. Then they ate the meal and she continued to notice how none of them really looked her in the eye. When they told stories, they bypassed Phoebe, as if she were not part of the conversation. Did it have something to do with her hair? It was a taupe wall that blended in with the taupe wall. The table roared. Her husband laughed, head back, and looked at the Waldorf Child with such tenderness. It occurred to her that if her husband didn’t leave her, she would probably have to leave him. Looking at him look at a child that way.</p>
 
-<p class="para-vi-sub">Và thông thường, Phoebe có thể đã nhìn sang chồng mình vào khoảnh khắc này và bật cười. Tôi nghĩ bây giờ chúng ta gọi là cá voi orca rồi, Phoebe tưởng tượng họ sẽ nói vậy. Nhưng chẳng có ai nhìn thẳng vào mắt cô cả. Cô bị bỏ lại một mình với lời chỉnh lưng của họ. Đó không phải là một trò đùa, mà chỉ là một sự thật. Các bậc cha mẹ gọi là cá voi orca, chứ không phải cá voi sát thủ. Thật là chán ngắt. Sau đó họ ăn bữa tối và cô tiếp tục nhận ra chẳng ai trong số họ thực sự nhìn thẳng vào mắt cô. Khi họ kể chuyện, họ phớt lờ Phoebe, như thể cô không phải là một phần của cuộc trò chuyện. Liệu nó có liên quan gì đến mái tóc của cô không? Nó giống như một bức tường màu xám tro hòa lẫn vào bức tường màu xám tro. Cả bàn ăn ồ lên cười lớn. Chồng cô cười vang, ngả đầu ra sau, và nhìn đứa trẻ trường Waldorf với sự trìu mến nhường ấy. Cô chợt nhận ra rằng nếu chồng cô không rời bỏ cô, có lẽ cô sẽ phải rời bỏ anh. Khi nhìn cách anh nhìn một đứa trẻ theo kiểu đó.</p>
+<p class="para-vi-sub">Và thông thường, Phoebe có thể đã nhìn sang chồng mình vào khoảnh khắc này và bật cười. Tôi nghĩ bây giờ chúng ta gọi là cá voi orca rồi, Phoebe tưởng tượng họ sẽ nói vậy. Nhưng chẳng có ai nhìn thẳng vào mắt cô cả. Cô bị bỏ lại một mình với lời trách mắng của họ. Đó không phải là một trò đùa, mà chỉ là một sự thật. Các bậc cha mẹ gọi là cá voi orca, chứ không phải cá voi sát thủ. Thật là chán ngắt. Sau đó họ ăn bữa tối và cô tiếp tục nhận ra chẳng ai trong số họ thực sự nhìn thẳng vào mắt cô. Khi họ kể chuyện, họ phớt lờ Phoebe, như thể cô không phải là một phần của cuộc trò chuyện. Liệu nó có liên quan gì đến mái tóc của cô không? Nó giống như một bức tường màu xám tro hòa lẫn vào bức tường màu xám tro. Cả bàn ăn ồ lên cười lớn. Chồng cô cười vang, ngả đầu ra sau, và nhìn đứa trẻ trường Waldorf với sự trìu mến nhường ấy. Cô chợt nhận ra rằng nếu chồng cô không rời bỏ cô, có lẽ cô sẽ phải rời bỏ anh. Khi nhìn cách anh nhìn một đứa trẻ theo kiểu đó.</p>
 
 <p class="para-en">When they left, Phoebe didn’t feel relieved. She felt nervous, as if they took real life with them. The extra pie. The Waldorf Child. The whole life. She started to clean up, hoping it would return her to herself.</p>
 
@@ -602,7 +602,7 @@
 
 <p class="para-en">After, they buy lunch from a café that asks if they want collagen shots in their lattes. Phoebe likes the way the barista talks, how her voice is much louder than she expects it to be. Phoebe takes a sip of the warm coffee, and as they pass the art gallery on the way to the car, Phoebe can feel Juice’s sourness return.</p>
 
-<p class="para-vi-sub">Sau đó, họ mua bữa trưa từ một quán cà phê có hỏi xem họ có muốn thêm chút collagen vào món latte của mình không. Phoebe thích cách pha chế của cô nhân viên, cách giọng nói của cô ấy vang to hơn nhiều so với dự tính của mình. Phoebe nhấp một ngụm cà phê ấm, và khi họ đi ngang qua phòng tranh trên đường ra chỗ đỗ xe, Phoebe có thể cảm nhận được vẻ hằn học của Juice đang quay trở lại.</p>
+<p class="para-vi-sub">Sau đó, họ mua bữa trưa từ một quán cà phê có hỏi xem họ có muốn thêm chút collagen vào món latte của mình không. Phoebe thích cách nói chuyện của cô nhân viên, cách giọng nói của cô ấy vang to hơn nhiều so với dự tính của mình. Phoebe nhấp một ngụm cà phê ấm, và khi họ đi ngang qua phòng tranh trên đường ra chỗ đỗ xe, Phoebe có thể cảm nhận được vẻ hằn học của Juice đang quay trở lại.</p>
 
 <p class="para-en">“I seriously just don’t get why anybody cares about their car,” Juice says, opening the car door. “It’s just a hunk of metal.”</p>
 
@@ -850,4 +850,4 @@
 
 <p class="para-en">“I don’t know, Juice,” she says. “I think I like the name Frank.”</p>
 
-<p class="para-vi-sub">“Cháu không biết nữa, cô Lila,” cô bé nói. “Cháu nghĩ mình thích cái tên Frank hơn.”</p>
+<p class="para-vi-sub">“Cô không biết nữa, Juice,” cô nói. “Cô nghĩ cô thích cái tên Frank hơn.”</p>

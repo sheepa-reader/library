@@ -80,7 +80,7 @@
 
 <p class="para-en">The conversation would have ended there, had her husband and Mia not walked into her office, which was also the photocopier room and the coffee station. The university never built the adjunct faculty lounge—the committee went bust after pandemic budget cuts. Then Bob had given away her old office to the new hire after Phoebe chose to continue teaching virtually during the second year of the pandemic. And now that she was back, Bob was at a loss. There was nowhere else to put her except next to the Keurig and the pound cake that Jane the admin brought in.</p>
 
-<p class="para-vi-sub">Cuộc hội thoại ấy lẽ ra đã kết thúc tại đó, nếu như Matt và Mia không bước vào phòng làm việc của cô, nơi vốn kiêm luôn phòng máy photocopy và góc pha cà phê. Trường đại học chưa từng xây phòng chờ cho giảng viên thỉnh giảng, ban quản trị đã phá sản sau các đợt cắt giảm ngân sách thời đại dịch. Sau đó, Bob đã phân chia căn phòng làm việc cũ của cô cho một giảng viên mới tuyển dụng, bởi Phoebe từng chọn tiếp tục dạy học trực tuyến trong năm thứ hai của đại dịch. Và giờ đây khi cô quay lại, Bob đành bó tay chịu trói. Chẳng còn chỗ nào khác để nhét cô vào ngoài cái góc cạnh chiếc máy pha cà phê Keurig và ổ bánh bông lan pound cake mà nhân viên hành chính Jane mang đến.</p>
+<p class="para-vi-sub">Cuộc hội thoại ấy lẽ ra đã kết thúc tại đó, nếu như Matt và Mia không bước vào phòng làm việc của cô, nơi vốn kiêm luôn phòng máy photocopy và góc pha cà phê. Trường đại học chưa từng xây phòng chờ cho giảng viên thỉnh giảng, ban quản trị đã phá sản sau các đợt cắt giảm ngân sách thời đại dịch. Sau đó, Bob đã nhường hẳn căn phòng làm việc cũ của cô cho một giảng viên mới tuyển dụng, bởi Phoebe từng chọn tiếp tục dạy học trực tuyến trong năm thứ hai của đại dịch. Và giờ đây khi cô quay lại, Bob đành bó tay chịu trói. Chẳng còn chỗ nào khác để nhét cô vào ngoài cái góc cạnh chiếc máy pha cà phê Keurig và ổ bánh bông lan pound cake mà nhân viên hành chính Jane mang đến.</p>
 
 <p class="para-en">Mia and Matt looked shocked to see Phoebe there but then quickly said, “Hello,” as if she were any other colleague in the department, and Phoebe could not think. Could not breathe. Could not say hello. She just stared at her student Adam, focused intensely on his nose as she said, “But maybe I can still help you?”</p>
 
@@ -136,7 +136,7 @@
 
 <p class="para-en">“That’s what I got from the poem, too,” another kid said. “But I’m glad you said it.”</p>
 
-<p class="para-vi-sub">“Em cũng thấy bài thơ ra cái nghĩa đấy,” một đứa khác phụ họa. “Nhưng em mừng vì cô đã nói ra hộ.”</p>
+<p class="para-vi-sub">“Em cũng thấy bài thơ ra cái nghĩa đấy,” một đứa khác phụ họa. “Nhưng em mừng vì cậu đã nói ra hộ.”</p>
 
 <p class="para-en">This made a few kids snicker, which made another student raise her hand and proclaim that there was “nothing funny about rape, not in the 1600s, not now, and not even when it happened to a dead white man.”</p>
 
@@ -164,7 +164,7 @@
 
 <p class="para-en">“I’m not trying to be funny! You <i>know</i> I’m gay!”</p>
 
-<p class="para-vi-sub">“Em có cố tình pha trò đâu! Cô <i>thừa biết</i> em là người đồng tính cơ mà!”</p>
+<p class="para-vi-sub">“Em có cố tình pha trò đâu! Cậu <i>thừa biết</i> em là người đồng tính cơ mà!”</p>
 
 <p class="para-en">Phoebe stumbled backward into the desk.</p>
 
@@ -316,7 +316,7 @@
 
 <p class="para-en">“Assuming you take United,” she joked, and at least she could still joke. At least she still had Harry. Where was Harry anyway? She rattled his bottle of painkillers, which always made Harry come running because the pills were flavored like tuna. But Harry didn’t come running, and she knew. Before she found him in the basement, curled up into himself, she knew.</p>
 
-<p class="para-vi-sub">“Giả sử như anh chịu nhận thẻ United nhé,” cô tự trào phúng, ít ra thì cô vẫn còn có thể đùa cợt được. Ít ra cô vẫn còn chú mèo Harry. Mà rốt cuộc Harry đang ở đâu nhỉ? Cô lắc lắc lọ thuốc giảm đau, thứ luôn khiến Harry phải ba chân bốn cẳng chạy ù tới vì viên thuốc có mùi vị cá ngừ. Thế nhưng Harry đã chẳng chạy đến, và cô đã linh cảm được điều đó. Trước khi tìm thấy nó dưới tầng hầm, cuộn tròn người lại, cô đã biết thừa rồi.</p>
+<p class="para-vi-sub">“Giả sử như anh chịu nhận bảo hiểm United nhé,” cô tự trào phúng, ít ra thì cô vẫn còn có thể đùa cợt được. Ít ra cô vẫn còn chú mèo Harry. Mà rốt cuộc Harry đang ở đâu nhỉ? Cô lắc lắc lọ thuốc giảm đau, thứ luôn khiến Harry phải ba chân bốn cẳng chạy ù tới vì viên thuốc có mùi vị cá ngừ. Thế nhưng Harry đã chẳng chạy đến, và cô đã linh cảm được điều đó. Trước khi tìm thấy nó dưới tầng hầm, cuộn tròn người lại, cô đã biết thừa rồi.</p>
 
 <p class="para-en">She was too distraught to bury him. Instead, she just left Harry there, drove to Joe’s, got mind-blisteringly drunk, and woke up the next morning with such a headache, such a weight on her chest, she knew her life was over.</p>
 

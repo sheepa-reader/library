@@ -272,7 +272,7 @@ Mọi người trên thuyền đều bật cười sảng khoái trước màn �
 
 “Ờ thì, giờ thì bố mày đếch thèm mua nữa, được chưa nào!” Jim tếu táo vặc lại một câu tục tĩu khiến cả đám lại phá lên cười xòa.
 
-Marla ngả lưng ra mạn thuyền, gương mặt toát lên vẻ mãn nguyện của một công dân vừa hoàn thành nghĩa vụ với pháp luật. Bất chợt một con sóng lớn đánh vào mạn thuyền làm chiếc mui trần lắc lư, ly cocktail trên tay Marla sóng sánh tràn hết ra vạt áo len.
+Marla ngả lưng ra mạn thuyền, gương mặt toát lên vẻ mãn nguyện của một công dân vừa hoàn thành nghĩa vụ với pháp luật. Chiếc thuyền nghiêng về phía bà, làm ly cocktail trên tay Marla sóng sánh tràn hết ra vạt áo.
 
 “Mẹ kiếp thật chứ,” Marla càu nhàu bực bội, và Suz nhanh nhẹn tiến lại gần rót đầy lại ly cho cô.
 
@@ -344,7 +344,7 @@ Gary cẩn thận bọc món đồ chơi nhỏ lại bằng một mảnh khăn g
 
 “Cảm ơn em,” Phoebe khẽ thì thầm với chú chó nhỏ của Juice, nhưng thực chất tâm can cô đang hướng về chú mèo Harry nơi quê nhà.
 
-Cảm ơn vì đã kiên nhẫn làm bạn với mẹ suốt mười năm dài đằng đẵng. Cảm ơn vì đã là nhân chứng trung thành duy nhất cho cuộc hôn nhân đầy tổn thương của mẹ. Cảm ơn vì sáng nào cũng ngồi đợi mẹ trước cửa phòng ngủ, và đặc biệt là đêm kinh hoàng ấy khi con kiên nhẫn ngồi canh giữ ngoài cửa phòng tắm. Bởi vì Harry luôn linh cảm được điềm dữ trước cả con người: cái đêm định mệnh khi cái thai mười tuần tuổi của Phoebe bị sẩy và dòng máu bắt đầu tuôn trào không dứt. <i>Nhìn máu kìa anh, máu đang chảy</i>, cô từng hoảng loạn lặp đi lặp lại câu nói đó trong nước mắt, và Matt đã bế bổng cô vào bồn tắm, bàn tay run rẩy áp chặt giữa hai chân cô như muốn hứng trọn lấy giọt sống đang rời bỏ cơ thể mẹ. Sau đêm định mệnh ấy, Harry lặng lẽ nhảy lên giường cuộn tròn nép sát vào người họ: Matt ôm trọn lấy Phoebe từ phía sau, còn Phoebe thì ôm chặt lấy Harry vào lòng để tìm kiếm hơi ấm sinh tồn.
+Cảm ơn vì đã kiên nhẫn làm bạn với mẹ suốt mười năm dài đằng đẵng. Cảm ơn vì đã là nhân chứng trung thành duy nhất cho cuộc hôn nhân đầy tổn thương của mẹ. Cảm ơn vì sáng nào cũng ngồi đợi mẹ trước cửa phòng ngủ, và đặc biệt là đêm kinh hoàng ấy khi con kiên nhẫn ngồi canh giữ ngoài cửa phòng tắm. Bởi vì Harry luôn linh cảm được điềm dữ trước cả con người: cái đêm định mệnh khi cái thai mười tuần tuổi của Phoebe bị sẩy và dòng máu bắt đầu tuôn trào không dứt. <i>Nhìn máu kìa anh, máu đang chảy</i>, cô từng hoảng loạn lặp đi lặp lại câu nói đó trong nước mắt, và Matt đã bế bổng cô vào bồn tắm, bàn tay run rẩy áp chặt giữa hai chân cô như muốn hứng trọn lấy giọt sống đang rời bỏ cơ thể mẹ. Hoặc có lẽ chỉ để cảm nhận nó. Để trở thành một phần của nó. Sau đêm định mệnh ấy, Harry lặng lẽ nhảy lên giường cuộn tròn nép sát vào người họ: Matt ôm trọn lấy Phoebe từ phía sau, còn Phoebe thì ôm chặt lấy Harry vào lòng để tìm kiếm hơi ấm sinh tồn.
 
 “Mẹ thực sự yêu thương con rất nhiều,” Phoebe bật thốt lên trong nghẹn ngào, bởi vì giờ đây khi nỗi kinh hoàng đã lùi xa, cô mới cảm nhận trọn vẹn tình yêu thương vô bờ bến dành cho tổ ấm nhỏ bé của mình: tổ ấm mà cô từng có và một mái ấm mà cô vĩnh viễn không bao giờ có cơ hội chạm tới được nữa. Cảm xúc bi thương dồn nén bấy lâu vỡ òa khiến cô phải gục mặt vào hai bàn tay nức nở khóc. Trên boong thuyền, mọi người đều xúc động nín lặng, ngoại trừ sự ngây thơ của Juice.
 

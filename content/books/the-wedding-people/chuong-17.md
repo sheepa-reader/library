@@ -136,7 +136,7 @@ Vào ban đêm, bà nhìn chằm chằm vào bầu ngực xệ xuống, những 
 
 “Lúc đó bác ngại ngùng quá mức,” bà kể. “Nói một cách đơn giản, bác nghĩ mình béo. Và bác không cho thế là thanh tao đối với một người phụ nữ đã có gia đình khi làm chuyện như vậy. Mẹ của bác đã đúng. Bác khi ấy quả là một kẻ trịch thượng tồi tệ. Nhưng tiếc làm sao. Bởi vì giờ đây, bác nhận ra rằng khi ấy mình còn quá trẻ và quá xinh đẹp để mà không khỏa thân suốt quãng thời gian đó.”
 
-Khi Patricia nhận ra rằng đó chính xác là cảm giác bà sẽ có ở tuổi chín mươi, rằng ở tuổi sáu mươi bà đã quá trẻ trung và xinh đẹp để mà phải khỏa thân suốt thời gian qua, bà đã chủ động liên lạc với người họa sĩ nọ.
+Khi Patricia nhận ra rằng đó chính xác là cảm giác bà sẽ có ở tuổi chín mươi, rằng ở tuổi sáu mươi bà đã quá trẻ trung và xinh đẹp để mà không khỏa thân suốt thời gian qua, bà đã chủ động liên lạc với người họa sĩ nọ.
 
 “Đã mấy thập kỷ trôi qua rồi,” Patricia nói. “Nhưng bác cứ thế gọi cho William như thể chẳng có khoảng cách thời gian nào giữa hai người, và bảo rằng: Em đã sẵn sàng làm mẫu cho anh rồi. Chúa ơi, đó mới là điều khiến bác kinh ngạc nhất vào lúc này. Cách mà bác đã làm điều đó. Cảm giác như đó là việc táo bạo nhất mà bác từng làm, có khi còn đáng sợ hơn cả việc kết hôn nữa.”
 
@@ -184,7 +184,7 @@ Bà uống cạn ly cocktail của mình.
 
 Patricia lắc đầu.
 
-“Phoebe à, mọi chuyện hoàn toàn là về việc bước tiếp. Là nói lời tạm biệt với bất cứ ai mà cháu từng nghĩ mình là, bất cứ ai mà cháu từng nghĩ mình sẽ trở thành. Để bác làm mẫu cho cháu xem nhé.”
+“Pamela, mọi chuyện *hoàn toàn* là về việc bước tiếp. Là nói lời tạm biệt với bất cứ ai mà cháu từng nghĩ mình là, bất cứ ai mà cháu từng nghĩ mình sẽ trở thành. Để bác làm mẫu cho cháu xem nhé.”
 
 Bà đứng dậy, mở túi quần áo ra. Giơ chiếc áo len của mình lên trước ánh sáng.
 

@@ -32,7 +32,7 @@ Chẳng mấy chốc, những người khác cũng nhập cuộc. Người mẹ,
 
 Mỗi khi có một gương mặt mới bước vào nhập tiệc, Phoebe lại thầm hy vọng đó là Gary. Nhưng chưa bao giờ là anh. Chỉ là chú Jim. Chỉ là Roy.
 
-“Đúng là cả một lũ khốn khiếp!” Jim gầm lên trong điện thoại. “Lết cái mông của cậu xuống đây ngay, Gary.”
+“Cả đại gia đình đều ở đây hết rồi đấy!” Jim gầm lên trong điện thoại. “Lết cái mông của cậu xuống đây ngay, Gary.”
 
 “Thằng bé ổn chứ?” Mẹ của Gary hỏi Jim.
 
@@ -152,7 +152,7 @@ Juice đứng vụt dậy. Khuôn mặt cô bé đỏ bừng. “Con phải xu�
 
 “Bố <i>chính là</i> bác sĩ mà cô,” Juice nhắc nhở.
 
-“Nhưng cháu không thể tự làm bác sĩ chữa cái lưng của chính mình được,” Marla khăng khăng.
+“Nhưng em không thể tự làm bác sĩ chữa cái lưng của chính mình được,” Marla khăng khăng.
 
 “Chắc chắn đó không phải là cách tôi dùng từ để diễn đạt rồi,” Gary nói.
 

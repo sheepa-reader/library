@@ -112,7 +112,7 @@ Jim bật cười thành tiếng. “Cô buồn cười thật đấy.”
 
 “Đúng thế thật, tôi nghĩ là tự dưng tôi đang thấy cực kỳ hoang tưởng về việc mình sắp bị hoang tưởng đây này.”
 
-“Nếu tôi khiến cô hoang tưởng rằng tôi đang hoang tưởng về việc mình đang hoang tưởng…”
+“Nếu cô khiến tôi hoang tưởng về việc cô đang hoang tưởng về chuyện bị hoang tưởng…”
 
 “Mẹ kiếp, chuyện đó đang diễn ra thật đấy. Tôi thực sự cảm thấy có gì đó rồi.”
 

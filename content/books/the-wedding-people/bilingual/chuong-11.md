@@ -112,15 +112,15 @@
 
 <p class="para-en">“Well, you should tell the researchers that you know a woman who made her bed every single day of her life for forty years and it didn’t work.”</p>
 
-<p class="para-vi-sub">“Thế thì em nên đến gặp mấy nhà nghiên cứu đó mà thông báo rằng họ vừa tìm ra một người phụ nữ đã dọn giường đều đặn mỗi ngày suốt bốn mươi năm cuộc đời mà chẳng thấy khá khẩm hơn chút mẹ kiếp nào đây này.”</p>
+<p class="para-vi-sub">“Thế thì cô nên đến gặp mấy nhà nghiên cứu đó mà thông báo rằng họ vừa tìm ra một người phụ nữ đã dọn giường đều đặn mỗi ngày suốt bốn mươi năm cuộc đời mà chẳng thấy khá khẩm hơn chút nào đây này.”</p>
 
 <p class="para-en">“But maybe it did work. Maybe you would have killed yourself years earlier if you hadn’t been making the bed. See? You never know.”</p>
 
-<p class="para-vi-sub">“Nhưng nhỡ đâu nó có tác dụng thật thì sao. Biết đâu chị đã tự kết liễu đời mình từ mấy năm trước rồi nếu không chịu khó dọn giường ấy chứ. Thấy chưa? Ai mà biết trước được điều gì.”</p>
+<p class="para-vi-sub">“Nhưng nhỡ đâu nó có tác dụng thật thì sao. Biết đâu cô đã tự kết liễu đời mình từ mấy năm trước rồi nếu không chịu khó dọn giường ấy chứ. Thấy chưa? Ai mà biết trước được điều gì.”</p>
 
 <p class="para-en">“I invite you to make the bed then. This is your wedding week. You should have all the happiness that’s available.”</p>
 
-<p class="para-vi-sub">“Vậy mời em cứ tự nhiên dọn chiếc giường này giùm chị. Dù sao đây cũng là tuần lễ cưới của em mà. Em xứng đáng tận hưởng mọi niềm hạnh phúc sẵn có trên đời.”</p>
+<p class="para-vi-sub">“Vậy mời cô cứ tự nhiên dọn chiếc giường này giùm tôi. Dù sao đây cũng là tuần lễ cưới của em mà. Em xứng đáng tận hưởng mọi niềm hạnh phúc sẵn có trên đời.”</p>
 
 <p class="para-en">“No, I mean, it literally has to be your bed to get the happiness.”</p>
 

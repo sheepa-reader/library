@@ -458,7 +458,7 @@
 
 <p class="para-en">“That’s … highly unusual. We are very sorry for that. We will … make a note of it. None of our cars have ever … We’ll arrange for a new one right away. Oh, and please tell the bride that the Commodore’s Punch Bowl tonight is on me.”</p>
 
-<p class="para-vi-sub">“Việc đó… quả là vô cùng bất thường. Chúng tôi vô cùng tiếc vì sự cố này. Chúng tôi sẽ… ghi nhận lại. Chưa từng có chiếc xe nào của chúng tôi… Chúng tôi sẽ sắp xếp ngay một chiếc xe mới cho quý vị. Ồ, và xin hãy nhắn lại với cô dâu rằng ly Punch của Thiếu tướng vào tối nay là tôi mời nhé.”</p>
+<p class="para-vi-sub">“Việc đó… quả là vô cùng bất thường. Chúng tôi vô cùng tiếc vì sự cố này. Chúng tôi sẽ… ghi nhận lại. Chưa từng có chiếc xe nào của chúng tôi… Chúng tôi sẽ sắp xếp ngay một chiếc xe mới cho quý vị. Ồ, và xin hãy nhắn lại với cô dâu rằng bình Punch của Thiếu tướng vào tối nay là tôi mời nhé.”</p>
 
 <p class="para-en">Phoebe leaves and wonders how long Pauline will wait before she reaches out to pick up her eyelashes.</p>
 
@@ -518,7 +518,7 @@
 
 <p class="para-en">But it doesn’t feel like one until Ryun arrives with five glasses of the Commodore’s Punch. Lila looks relieved. She sips her cocktail, while Marla asks Ryun, “What’s the difference between a Drink Concierge and a bartender?” and “Why the <i>u</i>?”</p>
 
-<p class="para-vi-sub">Nhưng bầu không khí tiệc tùng chỉ thực sự trở lại khi Ryun mang đến năm ly rượu Commodore’s Punch. Lila có vẻ thở phào nhẹ nhõm. Cô nhấp một ngụm cocktail, trong khi Marla quay sang hỏi Ryun: “Sự khác biệt giữa Chuyên gia thức uống và nhân viên pha chế thông thường là gì?”, và “Tại sao lại có chữ <i>u</i> trong từ đó thế?”</p>
+<p class="para-vi-sub">Nhưng bầu không khí tiệc tùng chỉ thực sự trở lại khi Ryun mang đến năm ly rượu Commodore’s Punch. Lila có vẻ thở phào nhẹ nhõm. Cô nhấp một ngụm cocktail, trong khi Marla quay sang hỏi Ryun: “Sự khác biệt giữa Chuyên gia thức uống và nhân viên pha chế thông thường là gì?”, và “Tại sao lại có chữ <i>u</i> trong tên cậu thế?”</p>
 
 <p class="para-en">“Guess my parents thought it’d be more original,” Ryun says.</p>
 
@@ -800,7 +800,7 @@
 
 <p class="para-en">“I am very aware that Gary’s a human being who has sex,” Marla says. “In fact, I caught him once.”</p>
 
-<p class="para-vi-sub">“Tôi thừa nhận Gary là một con người bằng xương bằng thịt có nhu cầu tình dục,” Marla đáp. “Thực ra, tôi từng bắt gặp anh ta một lần rồi.”</p>
+<p class="para-vi-sub">“Tôi thừa biết Gary là một con người bằng xương bằng thịt có nhu cầu tình dục,” Marla đáp. “Thực ra, tôi từng bắt gặp anh ta một lần rồi.”</p>
 
 <p class="para-en">But Lila looks flustered. The difference between Lila inside Phoebe’s hotel room and Lila outside Phoebe’s hotel room is becoming jarring to Phoebe. Phoebe has become used to Lila’s honesty, the storming in, the sitting down, the immediate confession about whatever it was that was making her unhappy. It made Phoebe feel like a priest or a therapist. But out here, around these women, Lila is private. Guarded. Like it’s too difficult to be honest in front of Marla. Or maybe there is something about her sex life that she is terribly embarrassed about. But what is it?</p>
 
@@ -848,7 +848,7 @@
 
 <p class="para-en">“And do you know what it’s like to never be complimented by your own husband?” Marla asks. “I always thought it was because he was a judge. He was like, professionally neutral. But then we’re at this work thing and I’m talking to this other judge, and he compliments my dress, like no big deal, and the next thing I know, we’re at his house on the Chesapeake, watching the midterm primaries—”</p>
 
-<p class="para-vi-sub">“Và các cô có biết cảm giác khi không bao giờ nhận được một lời khen từ chính chồng mình là như thế nào không?” Marla hỏi. “Tôi vẫn luôn nghĩ đó là vì anh ấy làm thẩm phán. Kiểu như anh ấy giữ thái độ trung lập chuyên nghiệp ấy. Thế nhưng rồi có lần chúng tôi tham gia một sự kiện cơ quan và tôi trò chuyện với một vị thẩm phán khác, và ông ấy khen chiếc váy của tôi, cứ như chẳng có gì to tát, và rồi chuyện quái gì đến cũng phải đến, chúng tôi đã ở nhà ông ấy bên vịnh Chesapeake, vừa xem bầu cử sơ bộ giữa nhiệm kỳ vừa…”</p>
+<p class="para-vi-sub">“Và các cô có biết cảm giác khi không bao giờ nhận được một lời khen từ chính chồng mình là như thế nào không?” Marla hỏi. “Tôi vẫn luôn nghĩ đó là vì anh ấy làm thẩm phán. Kiểu như anh ấy giữ thái độ trung lập chuyên nghiệp ấy. Thế nhưng rồi có lần chúng tôi tham gia một sự kiện cơ quan và tôi trò chuyện với một vị thẩm phán khác, và ông ấy khen chiếc váy của tôi, cứ như chẳng có gì to tát, và thoắt cái, chúng tôi đã ở nhà ông ấy bên vịnh Chesapeake, vừa xem bầu cử sơ bộ giữa nhiệm kỳ vừa…”</p>
 
 <p class="para-en">They burst into laughter. “Hot,” Suz says.</p>
 
@@ -1492,7 +1492,7 @@
 
 <p class="para-en">“My wife and I are going to have a son,” Nat says. “And then immediately go to Italy.”</p>
 
-<p class="para-vi-sub">“Vợ chồng tôi sẽ sinh một cậu con trai,” Nat nói. “Và rồi sẽ bay thẳng sang Ý.”</p>
+<p class="para-vi-sub">“Tôi và vợ tôi sẽ sinh một cậu con trai,” Nat nói. “Và rồi sẽ bay thẳng sang Ý.”</p>
 
 <p class="para-en">“I am going to come into property,” Phoebe says.</p>
 
@@ -1592,7 +1592,7 @@
 
 <p class="para-en">“She said, ‘My dear, you are a thousand different people orbiting around a pole,’” Lila says, in a French accent.</p>
 
-<p class="para-vi-sub">“Cậu ấy bảo: ‘Em yêu à, em giống như một nghìn con người khác nhau đang quay quần quanh một chiếc cột,’” Lila vừa nói vừa nhại lại giọng Pháp.</p>
+<p class="para-vi-sub">“Cậu ấy bảo: ‘Em yêu à, em giống như một nghìn con người khác nhau đang xoay quanh một chiếc cột,’” Lila vừa nói vừa nhại lại giọng Pháp.</p>
 
 <p class="para-en">“She wasn’t French, though,” Marla says.</p>
 

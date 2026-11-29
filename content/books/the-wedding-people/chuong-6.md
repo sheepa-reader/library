@@ -40,7 +40,7 @@ Nhưng rồi cô lại chẳng biết phải làm gì với bản thân. Cô v�
 
 “Không,” Phoebe đáp.
 
-Cuộc hội thoại ấy lẽ ra đã kết thúc tại đó, nếu như Matt và Mia không bước vào phòng làm việc của cô, nơi vốn kiêm luôn phòng máy photocopy và góc pha cà phê. Trường đại học chưa từng xây phòng chờ cho giảng viên thỉnh giảng, ban quản trị đã phá sản sau các đợt cắt giảm ngân sách thời đại dịch. Sau đó, Bob đã phân chia căn phòng làm việc cũ của cô cho một giảng viên mới tuyển dụng, bởi Phoebe từng chọn tiếp tục dạy học trực tuyến trong năm thứ hai của đại dịch. Và giờ đây khi cô quay lại, Bob đành bó tay chịu trói. Chẳng còn chỗ nào khác để nhét cô vào ngoài cái góc cạnh chiếc máy pha cà phê Keurig và ổ bánh bông lan pound cake mà nhân viên hành chính Jane mang đến.
+Cuộc hội thoại ấy lẽ ra đã kết thúc tại đó, nếu như Matt và Mia không bước vào phòng làm việc của cô, nơi vốn kiêm luôn phòng máy photocopy và góc pha cà phê. Trường đại học chưa từng xây phòng chờ cho giảng viên thỉnh giảng, ban quản trị đã phá sản sau các đợt cắt giảm ngân sách thời đại dịch. Sau đó, Bob đã nhường hẳn căn phòng làm việc cũ của cô cho một giảng viên mới tuyển dụng, bởi Phoebe từng chọn tiếp tục dạy học trực tuyến trong năm thứ hai của đại dịch. Và giờ đây khi cô quay lại, Bob đành bó tay chịu trói. Chẳng còn chỗ nào khác để nhét cô vào ngoài cái góc cạnh chiếc máy pha cà phê Keurig và ổ bánh bông lan pound cake mà nhân viên hành chính Jane mang đến.
 
 Mia và Matt có vẻ bàng hoàng khi nhìn thấy Phoebe ở đó, nhưng rồi họ nhanh chóng cất lời “Xin chào,” cứ như thể cô chỉ là một đồng nghiệp bình thường nào đó trong khoa, còn Phoebe thì đâm ra đờ đẫn. Không thể suy nghĩ nổi. Không thể thở nổi. Không tài nào thốt lên được lời chào. Cô chỉ trân trân nhìn cậu sinh viên Adam, dồn toàn bộ tâm trí vào chóp mũi của cậu ta khi cất lời, “Nhưng biết đâu tôi vẫn có thể giúp được gì cho cậu thì sao?”
 
@@ -68,7 +68,7 @@ Tất cả cùng cười ồ lên. Chúng đang chờ đợi Phoebe thốt lên 
 
 “Ôi trời ơi, có phải thư <i>tình</i> đâu,” một nữ sinh lên tiếng. “Ông ấy cơ bản là đang xin Chúa cưỡng hiếp mình đấy chứ.”
 
-“Em cũng thấy bài thơ ra cái nghĩa đấy,” một đứa khác phụ họa. “Nhưng em mừng vì cô đã nói ra hộ.”
+“Em cũng thấy bài thơ ra cái nghĩa đấy,” một đứa khác phụ họa. “Nhưng em mừng vì cậu đã nói ra hộ.”
 
 Câu này khiến vài đứa khúc khích cười, làm một nữ sinh khác phải giơ tay phản đối và lớn tiếng tuyên bố rằng “chẳng có gì là buồn cười về nạn cưỡng hiếp cả, dù là ở những năm 1600, bây giờ, hay thậm chí ngay cả khi chuyện đó xảy ra với một lão đàn ông da trắng đã chết.”
 
@@ -82,7 +82,7 @@ Câu này khiến vài đứa khúc khích cười, làm một nữ sinh khác p
 
 “Sao mấy người cứ cười thế hả? Chuyện này nghiêm túc mà, có gì buồn cười đâu!”
 
-“Em có cố tình pha trò đâu! Cô <i>thừa biết</i> em là người đồng tính cơ mà!”
+“Em có cố tình pha trò đâu! Cậu <i>thừa biết</i> em là người đồng tính cơ mà!”
 
 Phoebe lùi phắt lại phía sau, va cả người vào chiếc bàn làm việc.
 
@@ -158,7 +158,7 @@ Cô dập máy cái rụp. Cô làm gì có khả năng tài chính để mà ti
 
 Thế nên cô đành phải bán ngôi nhà đi. Đó là giải pháp duy nhất. Nhưng cô không sao chịu nổi cảnh phải bán ngôi nhà này. Ngôi nhà là thứ duy nhất cô còn sót lại trên đời. Cả Harry nữa.
 
-“Giả sử như anh chịu nhận thẻ United nhé,” cô tự trào phúng, ít ra thì cô vẫn còn có thể đùa cợt được. Ít ra cô vẫn còn chú mèo Harry. Mà rốt cuộc Harry đang ở đâu nhỉ? Cô lắc lắc lọ thuốc giảm đau, thứ luôn khiến Harry phải ba chân bốn cẳng chạy ù tới vì viên thuốc có mùi vị cá ngừ. Thế nhưng Harry đã chẳng chạy đến, và cô đã linh cảm được điều đó. Trước khi tìm thấy nó dưới tầng hầm, cuộn tròn người lại, cô đã biết thừa rồi.
+“Giả sử như anh chịu nhận bảo hiểm United nhé,” cô tự trào phúng, ít ra thì cô vẫn còn có thể đùa cợt được. Ít ra cô vẫn còn chú mèo Harry. Mà rốt cuộc Harry đang ở đâu nhỉ? Cô lắc lắc lọ thuốc giảm đau, thứ luôn khiến Harry phải ba chân bốn cẳng chạy ù tới vì viên thuốc có mùi vị cá ngừ. Thế nhưng Harry đã chẳng chạy đến, và cô đã linh cảm được điều đó. Trước khi tìm thấy nó dưới tầng hầm, cuộn tròn người lại, cô đã biết thừa rồi.
 
 Cô quá đau đớn để có thể chôn cất nó. Thay vào đó, cô cứ để mặc Harry ở đó, lái xe thẳng tới tiệm rượu của Joe, uống say khướt cho đến khi đầu óc mụ mị, để rồi sáng hôm sau tỉnh dậy với một cơn đau đầu dữ dội, cùng một tảng đá đè nặng ngực trái, cô biết chắc rằng cuộc đời mình đã thực sự chấm hết.
 

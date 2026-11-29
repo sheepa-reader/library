@@ -64,7 +64,7 @@
 
 <p class="para-en">“It’s the whole goddamned family!” Jim shouts into the phone. “Get your ass down here, Gary.”</p>
 
-<p class="para-vi-sub">“Đúng là cả một lũ khốn khiếp!” Jim gầm lên trong điện thoại. “Lết cái mông của cậu xuống đây ngay, Gary.”</p>
+<p class="para-vi-sub">“Cả đại gia đình đều ở đây hết rồi đấy!” Jim gầm lên trong điện thoại. “Lết cái mông của cậu xuống đây ngay, Gary.”</p>
 
 <p class="para-en">“Is he okay?” Gary’s mother asks Jim.</p>
 
@@ -296,7 +296,7 @@
 
 <p class="para-en">“But you can’t be the doctor of your own back,” Marla insists.</p>
 
-<p class="para-vi-sub">“Nhưng cháu không thể tự làm bác sĩ chữa cái lưng của chính mình được,” Marla khăng khăng.</p>
+<p class="para-vi-sub">“Nhưng em không thể tự làm bác sĩ chữa cái lưng của chính mình được,” Marla khăng khăng.</p>
 
 <p class="para-en">“That’s certainly not how I’d go around phrasing it,” Gary says.</p>
 

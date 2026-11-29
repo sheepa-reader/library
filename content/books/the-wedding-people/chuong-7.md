@@ -106,7 +106,7 @@ Cô dâu nghe có vẻ thực sự ấn tượng, và Phoebe phải thừa nhậ
 
 “Nhiều sinh viên của tôi cũng thế.”
 
-“Nhưng tôi đã hai mươi tám tuổi rồi. Tôi làm việc ở một phòng tranh Winthrop,” cô dâu nói. “Lẽ ra tôi phải biết mấy chuyện đó chứ.”
+“Nhưng tôi đã hai mươi tám tuổi rồi. Tôi làm việc ở một phòng tranh,” cô dâu nói. “Lẽ ra tôi phải biết mấy chuyện đó chứ.”
 
 Phoebe cảm thấy đủ ngạc nhiên trước thông tin mới mẻ này nên muốn hỏi cô dâu câu hỏi đầu tiên.
 
@@ -210,7 +210,7 @@ Lila nói rằng nỗi sợ hãi Địa ngục của cô ấy thực sự rất 
 
 Những cơn ác mộng kéo dài suốt nhiều năm.
 
-“Chúng cũng thực sự rợn tóc gáy nữa chứ. Kiểu như có lần em bị kẹt trong cảnh phải chạy bán sống bán chết quanh một đường đua trong khi liên tục bị đánh tơi bời bằng chính cái chân của mình. Lần khác em lại bị biến thành cái cây sồi trước nhà bố, và cứ mỗi lần mẹ vặt một chiếc lá là em lại rớm máu.”
+“Chúng cũng thực sự rợn tóc gáy nữa chứ. Kiểu như có lần tôi bị kẹt trong cảnh phải chạy bán sống bán chết quanh một đường đua trong khi liên tục bị đánh tơi bời bằng chính cái chân của mình. Lần khác tôi lại bị biến thành cái cây sồi trước nhà bố, và cứ mỗi lần mẹ vặt một chiếc lá là tôi lại rớm máu.”
 
 Phoebe nhả làn khói chậm rãi vào không trung, đẹp đến mức gần như hoàn hảo. Cô nghĩ mình đang làm ngày càng tốt hơn.
 
@@ -264,7 +264,7 @@ Nhưng Phoebe tuyệt đối không được tỏ ra quá ấn tượng, vì cô
 
 “Cô nghĩ tôi sẽ dám giao tiền của người cha quá cố cho một kẻ tổ chức tiệc cưới á?” Lila hỏi ngược lại.
 
-“Ý tôi là, thật vậy á?”
+“Ý tôi là, ừ nhỉ?”
 
 “Số tiền này là thứ cuối cùng cha trao cho tôi trong cuộc đời này. Tôi không đời nào đem ba mươi ba phần trăm trong số đó dâng cho mấy tay tổ chức đám cưới, kẻ mà còn gợi ý rằng nhảy dù xuống lễ cưới của chính mình nghe có vẻ hay ho cơ chứ. Không. Tôi muốn cha phải tự hào về cách tôi tiêu số tiền ấy, và tôi biết ông sẽ tự hào. Tôi biết đây sẽ là đám cưới mẹ kiếp tuyệt vời nhất, và nếu ngày mai tôi tỉnh dậy thấy xác cô được khiêng ra sảnh, thì cô nên nhớ rằng tôi sẽ không bao giờ bình tâm lại sau chuyện như thế đâu.”
 
@@ -326,7 +326,7 @@ Cô dâu bước đến trước chiếc gương phòng tắm cao bằng cả c�
 
 Cô ta rướn người sát hơn vào gương, dùng sức khều mạnh hơn.
 
-“Mẹ của Gary đã nhận xét chiếc váy tối nay của tôi là ‘trẻ trung quá mức’, nghĩa bóng là mụ đang mắng tôi trông giống như một con đĩ vô ơn bội nghĩa. Còn Marla, chị dâu tương lai của tôi, thì nhận ra khách sạn này đắt đỏ thế nào, dù mụ chẳng bao giờ thốt ra miệng đâu. Mụ sẽ cứ lải nhải giá tiền của từng món ăn trên thực đơn cho đến khi tất cả chúng tôi phát điên lên mới thôi.”
+“Mẹ của Gary đã nhận xét chiếc váy tối nay của tôi là ‘trẻ trung quá mức’, nghĩa bóng là mụ đang mắng tôi trông giống như một con đĩ không sợ Chúa. Còn Marla, chị dâu tương lai của tôi, thì nhận ra khách sạn này đắt đỏ thế nào, dù mụ chẳng bao giờ thốt ra miệng đâu. Mụ sẽ cứ lải nhải giá tiền của từng món ăn trên thực đơn cho đến khi tất cả chúng tôi phát điên lên mới thôi.”
 
 Lila lùi ra khỏi gương. “Cô có chỉ nha khoa không?”
 
@@ -340,7 +340,7 @@ Phoebe giúp cô lục lọi đống đồ trong chiếc giỏ mây đẹp nhấ
 
 “Sao cô lại bắt anh ta mang lên tận đây?” Phoebe hỏi khi cô cúp máy.
 
-“Ra ban công đợi đi” là tất cả những gì cô dâu nói, cứ như thể họ bây giờ là một đội và nhiệm vụ duy nhất của họ là khôi phục lại hàm răng của Lila về trạng thái hoàn hảo nhất vậy. Nhưng khi Phoebe vẫn y nguyên tại chỗ, cô bồi thêm, “Tôi nghĩ chị có thể hoãn lại chuyện vĩnh hằng trong vòng ba mươi phút đấy. Ồ, này, có cả ống nhòm ngắm chim mà tôi mua cho mọi người này.”
+“Ra ban công đợi đi” là tất cả những gì cô dâu nói, cứ như thể họ bây giờ là một đội và nhiệm vụ duy nhất của họ là khôi phục lại hàm răng của Lila về trạng thái hoàn hảo nhất vậy. Nhưng khi Phoebe vẫn y nguyên tại chỗ, cô bồi thêm, “Tôi nghĩ cô có thể hoãn lại chuyện vĩnh hằng trong vòng ba mươi phút đấy. Ồ, này, có cả ống nhòm ngắm chim mà tôi mua cho mọi người này.”
 
 Cô nhặt chiếc ống nhòm trên bàn lên và phớt lờ cuốn cẩm nang về các loài chim vùng Bắc Đại Tây Dương.
 
@@ -416,7 +416,7 @@ Cô giải thích rằng vị hôn phu của cô, Gary, là một bác sĩ đi�
 
 Phoebe rất thích cách Lila nhại lại giọng điệu của Gary. Xem chừng Lila rất có khiếu giả giọng đấy chứ.
 
-“Anh ấy còn bảo là, Lila à, đây là thể loại đàn ông từng tự tay ra Costco mua băng vệ sinh sỉ nguyên lốc cho chính em gái mình mỗi khi có đợt giảm giá đấy.”
+“Anh ấy còn bảo là, Lila à, đây là thể loại đàn ông từng tự tay ra Costco mua băng vệ sinh sỉ nguyên lốc cho chính chị gái mình mỗi khi có đợt giảm giá đấy.”
 
 “Nghe cũng hay ho phết đấy chứ,” Phoebe nói. Cha của Phoebe hầu như lúc nào cũng giả vờ như kỳ kinh nguyệt của cô không hề tồn tại, thế nên Phoebe cũng hùa theo mà giả vờ như nó không có thật. Cô cứ có cảm giác mình giống như một kẻ phạm tội khi vứt chiếc băng vệ sinh vào sọt rác, cứ như thể cô đang vứt đi một cái xác bê bết máu vậy, bởi vì cha cô chẳng bao giờ nghĩ đến việc lót túi ni-lông vào sọt rác, thế nên cô thường tiện tay quăng thẳng chúng xuống bồn cầu. Cứ mỗi năm một lần khi bồn cầu bị tắc nghẽn, cô biết thừa đó là lỗi do mình nhưng vẫn đứng nhìn cha dùng cây thụt bồn cầu mà chẳng thèm hé răng nửa lời.
 
@@ -578,7 +578,7 @@ Có tiếng gõ cửa vang lên, Lila liền vội vã chạy ra mở.
 
 Lila bắt đầu dùng chỉ nha khoa trong lúc Phoebe đưa tiền boa cho anh ta.
 
-“Giờ thì tôi thấy dễ chịu hơn nhiều rồi,” Lila nói sau đó, cứ như mọi rắc rối đều tan biến ngay khi cơ thể được phục hồi về trạng thái hoàn hảo. Cô nhặt chiếc bàn chải từ chiếc giỏ mây lên. Cô chải lại phần mái lơ phơ cho vào nếp. Cô áp chiếc khăn lạnh lên gáy. Cô tĩnh lặng và vững vàng đến mức gần như mang vẻ gì đó vô cùng thiêng liêng, giống như đang ngắm nhìn một nữ tu đang thành kính chuẩn diện trước Chúa vậy.
+“Giờ thì tôi thấy dễ chịu hơn nhiều rồi,” Lila nói sau đó, cứ như mọi rắc rối đều tan biến ngay khi cơ thể được phục hồi về trạng thái hoàn hảo. Cô nhặt chiếc bàn chải từ chiếc giỏ mây lên. Cô chải lại phần mái lơ phơ cho vào nếp. Cô áp chiếc khăn lạnh lên gáy. Cô tĩnh lặng và vững vàng đến mức gần như mang vẻ gì đó vô cùng thiêng liêng, giống như đang ngắm nhìn một nữ tu đang thành kính chuẩn bị diện kiến Chúa vậy.
 
 “Chắc tôi phải quay lại dưới đó thôi,” cô dâu nói, cứ như thể lúc này cô ấy thậm chí chẳng còn muốn đi nữa. Giờ thì cô ấy chỉ muốn ở lại đây, uống thứ rượu vang có vị hệt như sô-cô-la và cùng Phoebe nói xấu toàn bộ gia đình mình. Bản thân Phoebe suýt chút nữa cũng muốn điều đó. Đã lâu lắm rồi Phoebe mới được ngồi trò chuyện tâm sự như thế này với một người phụ nữ khác. Nhưng Lila đã đặt tay lên nắm đấm cửa.
 

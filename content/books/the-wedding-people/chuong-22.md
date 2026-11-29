@@ -14,7 +14,7 @@ Mọi người bật cười.
 
 “Tôi sẽ quay lại ngay,” Nancy nói. “Và khi tôi quay lại, hãy sẵn sàng nhé.”
 
-Ngay khi cô ấy vừa rời đi, mọi người liền thả lỏng. Marla bước đến để giới thiệu con trai mình, Oliver, với Phoebe, bởi vì Phoebe là một giáo sư văn học. Oliver tỏ ra hào hứng với điều này theo một cách mà một đứa trẻ mười tuổi rưỡi thường không hay thể hiện.
+Ngay khi cô ấy vừa rời đi, mọi người liền thả lỏng. Marla bước đến để giới thiệu con trai mình, Oliver, với Phoebe, bởi vì Phoebe là một giáo sư văn học. Oliver tỏ ra hào hứng với điều này theo một cách mà một đứa trẻ mười hai tuổi thường không hay thể hiện.
 
 “Cháu đã đọc hết các sách về Percy Jackson rồi ạ,” Oliver nói. “Cuốn cháu thích nhất từ trước đến nay là <i>Lời nguyền của các Titan</i>. Cô đã đọc bao giờ chưa?”
 
@@ -172,15 +172,15 @@ Phoebe nắm tay Patricia, bàn tay bà mềm mại và khô ráo tựa như m�
 
 “Xin Chúa hãy ban phúc cho chúng con và những món quà này, là những ơn phước mà chúng con sắp sửa lãnh nhận từ lòng nhân ái của Ngài. Nhờ Đức Kitô, Chúa chúng con,” mẹ của Gary nói. “Amen.”
 
-Trong lúc một nửa bàn ăn làm dấu thánh, Juice liền với tay lấy ly rượu vang của bố.
+Trong lúc một nửa bàn ăn làm dấu thánh, Juice liền với tay lấy ly rượu vang của Jim.
 
-“Con uống ké một ngụm được không bố?” Juice hỏi.
+“Cháu uống ké một ngụm được không chú?” Juice hỏi.
 
-“Không,” Gary nói.
+“Không,” Jim nói.
 
-“Nhưng ai cũng đang uống mà bố.”
+“Nhưng ai cũng đang uống mà chú.”
 
-“Khi con lớn hơn, con sẽ có khối thời gian để uống nhiều thứ đồ uống hơn mức con muốn. Cứ tin lời bố đi,” Gary nói.
+“Khi con lớn hơn, con sẽ có khối thời gian để uống nhiều thứ đồ uống hơn mức con muốn. Cứ tin lời chú đi,” Jim nói.
 
 Gary chỉ lặng lẽ quan sát tất cả những chuyện này, lúc nào cũng hơi ngạc nhiên trước những nỗ lực muốn lớn trước tuổi của Juice. Hoặc có lẽ anh đang chăm chú quan sát Jim, người lúc này đang cúi sát người vào Phoebe, một cách vô cùng rõ ràng, thì thầm gì đó vào tai cô.
 
@@ -202,7 +202,7 @@ Phoebe bật cười, và trong khoảng không gian áp sát vào Jim thế nà
 
 “Bố là Chúa à?”
 
-“Con bé này lý sự như người lớn vậy,” Jim nói. “Về mặt thống kê, hầu hết trẻ em ở Mỹ đều sống thọ đến tuổi được phép uống rượu bia.”
+“Anh ta là một người lớn mà,” Jim nói. “Về mặt thống kê, hầu hết trẻ em ở Mỹ đều sống thọ đến tuổi được phép uống rượu bia.”
 
 “Sao chú biết điều đó?”
 
@@ -224,7 +224,7 @@ Jim khẽ lướt ngón tay dọc theo lòng bàn tay Phoebe.
 
 Cầu nguyện xong, Jim vẫn không chịu buông tay cô ra. Gary và Lila cứ chằm chằm nhìn vào hai bàn tay đang đan vào nhau, trong khi Phoebe cố gắng lái câu chuyện sang những chủ đề mang tính trêu chọc về việc khi nào và tần suất mọi người nên cầu nguyện trong một bữa tối năm món.
 
-“Đó là một câu hỏi hay đấy,” Jim nói. “Món nào mới là bữa ăn thực sự? Món nào mới là bữa tối chính thức mà chúng ta phải bày tỏ lòng biết ơn sâu sắc nhất, thưa Tiến sĩ Stone?”
+“Đó là một câu hỏi hay đấy,” Jim nói. “Món nào mới là bữa ăn thực sự? Món nào mới là bữa tối chính thức mà chúng ta phải bày tỏ lòng biết ơn sâu sắc nhất, thưa Giáo sư Stone?”
 
 “Xin lỗi, tôi không bàn về triết học,” Phoebe tiếp lời. “Nếu anh muốn tranh luận về bản chất phân loại của một bữa ăn, anh sẽ cần phải tìm chồng cũ của tôi đấy. Anh ta mới là triết gia cơ.”
 
@@ -400,7 +400,7 @@ Lila quay lại phía gương.
 
 “Tính khí của em? Tính khí gì cơ?”
 
-“Ý chị là, anh ấy nói sự thật với em. Khiến tất cả những thứ khác dường như chỉ là giả tạo.”
+“Ý chị là, anh ấy nói sự thật với em. Pha một trò đùa ngớ ngẩn về bức tranh của mẹ em rồi làm em bật cười.”
 
 Lila quay phắt lại nhìn Phoebe. “Nếu anh ta yêu em, thì sao anh ta lại tán tỉnh cả chị nữa chứ?”
 

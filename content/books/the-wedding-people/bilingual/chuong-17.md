@@ -272,7 +272,7 @@
 
 <p class="para-en">When Patricia realized that’s exactly how she would feel when she was ninety—that she was too young and beautiful at sixty not to have been naked all of the time—she reached out to the artist.</p>
 
-<p class="para-vi-sub">Khi Patricia nhận ra rằng đó chính xác là cảm giác bà sẽ có ở tuổi chín mươi, rằng ở tuổi sáu mươi bà đã quá trẻ trung và xinh đẹp để mà phải khỏa thân suốt thời gian qua, bà đã chủ động liên lạc với người họa sĩ nọ.</p>
+<p class="para-vi-sub">Khi Patricia nhận ra rằng đó chính xác là cảm giác bà sẽ có ở tuổi chín mươi, rằng ở tuổi sáu mươi bà đã quá trẻ trung và xinh đẹp để mà không khỏa thân suốt thời gian qua, bà đã chủ động liên lạc với người họa sĩ nọ.</p>
 
 <p class="para-en">“It had been decades,” Patricia says. “But I just called William like no time had passed and said, I’m ready to pose for you. God, that’s what impresses me now the most. How I just did that. It felt like the boldest thing I had ever done, somehow scarier than even getting married.</p>
 
@@ -368,7 +368,7 @@
 
 <p class="para-en">“Pamela, it is <i>all</i> about moving on. Saying goodbye to whoever you thought you were, whoever you thought you would be. Let me demonstrate.”</p>
 
-<p class="para-vi-sub">“Phoebe à, mọi chuyện hoàn toàn là về việc bước tiếp. Là nói lời tạm biệt với bất cứ ai mà cháu từng nghĩ mình là, bất cứ ai mà cháu từng nghĩ mình sẽ trở thành. Để bác làm mẫu cho cháu xem nhé.”</p>
+<p class="para-vi-sub">“Pamela, mọi chuyện <i>hoàn toàn</i> là về việc bước tiếp. Là nói lời tạm biệt với bất cứ ai mà cháu từng nghĩ mình là, bất cứ ai mà cháu từng nghĩ mình sẽ trở thành. Để bác làm mẫu cho cháu xem nhé.”</p>
 
 <p class="para-en">She gets up, opens the bag of clothes. Holds up her sweater to the light.</p>
 

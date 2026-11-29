@@ -190,7 +190,7 @@ Cô đưa mắt nhìn ra phía ban công để tìm kiếm bóng dáng Gary tron
 
 “Rằng anh muốn thử lại từ đầu.”
 
-“Thử lại từ đầu á?” Cô bật cười. “Anh đang đùa tôi đấy à?”
+“Thử lại từ đầu á?” Cô bật cười. “Anh đang đùa em đấy à?”
 
 “Anh yêu em. Anh sẽ mãi mãi yêu em, Phoebe à. Những gì chúng ta từng có… đó là khoảng thời gian tuyệt vời nhất trong cuộc đời anh.”
 
@@ -210,13 +210,13 @@ Cô cảm thấy lòng mình mềm đi trước từ <i>gia đình</i>. Hình �
 
 “Hay là làm một ly nhé?” Matt lên tiếng.
 
-“Không,” Phoebe đáp. “Tôi phải đi đây.”
+“Không,” Phoebe đáp. “Em phải đi đây.”
 
 “Đi đâu cơ?”
 
-“Tôi không biết,” cô nói. Cô muốn gọi cho Gary. Cô muốn kết thúc cuộc trò chuyện dở dang của họ. Nhưng khi cô ngước lên, Matt đã rót sẵn thứ chất lỏng màu hổ phách vào những chiếc ly nhỏ.
+“Em không biết,” cô nói. Cô muốn gọi cho Gary. Cô muốn kết thúc cuộc trò chuyện dở dang của họ. Nhưng khi cô ngước lên, Matt đã rót sẵn thứ chất lỏng màu hổ phách vào những chiếc ly nhỏ.
 
-“Tôi phải cảnh báo trước là chai đó đáng giá cả gia tài đấy,” cô nói.
+“Em phải cảnh báo trước là chai đó đáng giá cả gia tài đấy,” cô nói.
 
 “Tốt quá,” anh đáp.
 
@@ -228,7 +228,7 @@ Biết đâu bây giờ anh cũng đã đổi khác. Cô nhìn anh nhấp một 
 
 “Họ có lo thật mà.”
 
-“Tốt,” cô nói. “Họ đã chẳng lo lắng cho tôi đủ nhiều.”
+“Tốt,” cô nói. “Họ đã chẳng lo lắng cho em đủ nhiều.”
 
 “Anh biết.”
 

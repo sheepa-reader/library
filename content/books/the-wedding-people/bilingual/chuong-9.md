@@ -356,7 +356,7 @@
 
 <p class="para-en">“Yeah,” she says. “That’s why I couldn’t do it. That and the lack of room service.”</p>
 
-<p class="para-vi-sub">“Ừ,” cô nói. “Đó là lý do tại sao tôi không thể làm thế được. Cộng thêm việc dịch vụ phòng quá tệ nữa.”</p>
+<p class="para-vi-sub">“Ừ,” cô nói. “Đó là lý do tại sao tôi không thể làm thế được. Cộng thêm việc chẳng có dịch vụ phòng nữa.”</p>
 
 <p class="para-en">“Personally, I never kill myself unless there’s room service,” he says.</p>
 
@@ -500,7 +500,7 @@
 
 <p class="para-en">“Ugh, I knew it,” he says, and they laugh. She spreads her arms out and trails her fingers along the warm water, looks up at the moon. Life is unbelievable, she thinks. Last night, she was about to die alone in her hotel room and now she is here, in a hot tub, flirting with a man she would have deemed “too attractive” before. She would have seen him out at a bar and dismissed him because he was beautiful. And how ridiculous is that? That she made rules about not being attracted to people who were too attractive for the same reason her husband refused to hire a philosopher with an agent. “I mean, we have to ask ourselves, Is someone that famous going to want to teach our Intro to Ethics course?” he asked her. “I think not.” And she agreed, because this is often what she wondered when she met men. Is someone that handsome going to want to wipe up the spills on the counter? Hold our daughter’s hair when she vomits with the flu? Listen to me talk at length about the ideological underpinnings of the Victorian beard trend?</p>
 
-<p class="para-vi-sub">“Ugh, tôi biết ngay mà,” anh nói, và họ cùng bật cười. Cô dang rộng hai tay, lướt những ngón tay dọc theo làn nước ấm áp, ngẩng đầu nhìn vầng trăng. Cuộc đời thật khó tin làm sao, cô thầm nghĩ. Tối qua, cô còn chực chờ chết cô độc trong phòng khách sạn, và giờ đây cô đang ở đây, trong bồn nước nóng, tán tỉnh một người đàn ông mà trước kia cô từng cho là “quá thu hút”. Cô hẳn đã nhìn thấy anh ở một quán bar nào đó và phớt lờ vì anh quá đẹp trai. Và điều đó mới nực cười làm sao? Rằng cô đặt ra những quy tắc là không bị thu hút bởi những người quá đẹp trai, cũng với lý do hệt như việc Matt từng từ chối tuyển dụng một triết gia có người đại diện. “Ý tôi là, chúng ta phải tự hỏi bản thân, liệu một người nổi tiếng như vậy có muốn dạy lớp Nhập môn Đạo đức học của chúng ta không?” anh từng hỏi cô. “Tôi nghĩ là không.” Và cô đã đồng ý, bởi vì đây thường là điều cô tự hỏi khi gặp những người đàn ông: Liệu một người đẹp trai như thế có muốn lau chùi những vết bẩn vương vãi trên quầy bếp? Có muốn giữ tóc cho con gái chúng ta khi con nôn mửa vì cúm không? Có muốn lắng nghe tôi huyên thuyên về nền tảng tư tưởng đằng sau những bộ râu thời kỳ Victoria không?</p>
+<p class="para-vi-sub">“Ừ, tôi biết ngay mà,” anh nói, và họ cùng bật cười. Cô dang rộng hai tay, lướt những ngón tay dọc theo làn nước ấm áp, ngẩng đầu nhìn vầng trăng. Cuộc đời thật khó tin làm sao, cô thầm nghĩ. Tối qua, cô còn chực chờ chết cô độc trong phòng khách sạn, và giờ đây cô đang ở đây, trong bồn nước nóng, tán tỉnh một người đàn ông mà trước kia cô từng cho là “quá thu hút”. Cô hẳn đã nhìn thấy anh ở một quán bar nào đó và phớt lờ vì anh quá đẹp trai. Và điều đó mới nực cười làm sao? Rằng cô đặt ra những quy tắc là không bị thu hút bởi những người quá đẹp trai, cũng với lý do hệt như việc Matt từng từ chối tuyển dụng một triết gia có người đại diện. “Ý tôi là, chúng ta phải tự hỏi bản thân, liệu một người nổi tiếng như vậy có muốn dạy lớp Nhập môn Đạo đức học của chúng ta không?” anh từng hỏi cô. “Tôi nghĩ là không.” Và cô đã đồng ý, bởi vì đây thường là điều cô tự hỏi khi gặp những người đàn ông: Liệu một người đẹp trai như thế có muốn lau chùi những vết bẩn vương vãi trên quầy bếp? Có muốn giữ tóc cho con gái chúng ta khi con nôn mửa vì cúm không? Có muốn lắng nghe tôi huyên thuyên về nền tảng tư tưởng đằng sau những bộ râu thời kỳ Victoria không?</p>
 
 <p class="para-en">No. She couldn’t imagine it. She could only imagine beautiful people doing beautiful things. But right now, she feels equally beautiful. More beautiful. She is alive. Enchanted. I have fingers, she thinks, and brings them to the surface of the water. Look at these magical fucking fingers.</p>
 
@@ -576,7 +576,7 @@
 
 <p class="para-en">“Strange the things we convince ourselves as kids,” he says. “I always wanted to get the shit kicked out of me when I was younger.”</p>
 
-<p class="para-vi-sub">“Thật kỳ lạ những điều mà chúng ta tự nhồi sọ bản thân khi còn nhỏ,” anh nói. “Hồi nhỏ, tôi lúc nào cũng mong được ai đó đánh cho một trận nhừ tử.”</p>
+<p class="para-vi-sub">“Thật kỳ lạ những điều mà chúng ta tự thuyết phục bản thân khi còn nhỏ,” anh nói. “Hồi nhỏ, tôi lúc nào cũng mong được ai đó đánh cho một trận nhừ tử.”</p>
 
 <p class="para-en">“Why?”</p>
 

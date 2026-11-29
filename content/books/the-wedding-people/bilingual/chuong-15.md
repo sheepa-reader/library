@@ -78,7 +78,7 @@
 
 <p class="para-en">This is how her husband shows affection. Like her father, who was most comfortable showing love by announcing the ways he thought Phoebe might die—you’re going to trip on these socks and break your neck! You could slip on some black ice and drive right off the road! He was always worried about protecting Phoebe from herself. Like when Phoebe was pregnant, Matt looked at the two lines on the stick and said, “It’s too early to get excited, isn’t it?” and she agreed, but when she started bleeding ten weeks later, she hated herself for agreeing, for not getting excited when she had the chance.</p>
 
-<p class="para-vi-sub">Đây chính là cách người chồng của cô thể hiện sự quan tâm. Giống như cha cô, người cảm thấy thoải mái nhất khi bày tỏ tình yêu bằng cách thông báo trước những kịch bản mà ông nghĩ Phoebe có thể bỏ mạng: con sẽ vấp phải đống tất này và gãy cổ cho xem, con có thể trượt chân trên lớp băng đen rồi lao thẳng xuống đường cái cho coi! Ông lúc nào cũng lo lắng tìm cách bảo vệ Phoebe khỏi chính bản thân cô. Giống như hồi Phoebe mang thai, Matt nhìn vào hai vạch trên que thử rồi bảo, “Còn quá sớm để mừng hụt phải không em?”, và cô đã đồng ý, thế nhưng khi cô bắt đầu chảy máu mười tuần sau đó trong thai kỳ không khả thi, cô đã căm ghét bản thân vì đã hùa theo câu nói ấy, vì đã không cho phép mình vui mừng khi còn có cơ hội.</p>
+<p class="para-vi-sub">Đây chính là cách người chồng của cô thể hiện sự quan tâm. Giống như cha cô, người cảm thấy thoải mái nhất khi bày tỏ tình yêu bằng cách thông báo trước những kịch bản mà ông nghĩ Phoebe có thể bỏ mạng: con sẽ vấp phải đống tất này và gãy cổ cho xem, con có thể trượt chân trên lớp băng đen rồi lao thẳng xuống đường cái cho coi! Ông lúc nào cũng lo lắng tìm cách bảo vệ Phoebe khỏi chính bản thân cô. Giống như hồi Phoebe mang thai, Matt nhìn vào hai vạch trên que thử rồi bảo, “Còn quá sớm để mừng hụt phải không em?”, và cô đã đồng ý, thế nhưng khi cô bắt đầu chảy máu mười tuần sau đó cô đã căm ghét bản thân vì đã hùa theo câu nói ấy, vì đã không cho phép mình vui mừng khi còn có cơ hội.</p>
 
 <p class="para-en">So she doesn’t respond to her husband. He doesn’t deserve a response, she thinks. He deserves to suffer like she did, to spiral out of control. Because that was the problem. He never lost control. Neither did she.</p>
 
@@ -372,7 +372,7 @@
 
 <p class="para-en">“Here we go,” Gary says.</p>
 
-<p class="para-vi-sub">“Đến nơi rồi,” điều đó khiến Gary lên tiếng.</p>
+<p class="para-vi-sub">“Đến nơi rồi,” Gary nói.</p>
 
 <p class="para-en">“Not ready to talk to people again?”</p>
 
@@ -798,7 +798,7 @@
 
 <p class="para-en">“But the Breakers is very gaudy. A poor man’s imitation of a European castle,” Bootsie says.</p>
 
-<p class="para-vi-sub">“Nhưng nơi này trông phô trương quá cơ, cứ như Dinh thự The Breakers vậy. Chẳng khác nào bản sao tồi tàn của một lâu đài bên châu Âu,” Bootsie chê bai.</p>
+<p class="para-vi-sub">“Nhưng Dinh thự The Breakers trông phô trương quá cơ. Chẳng khác nào bản sao tồi tàn của một lâu đài bên châu Âu,” Bootsie chê bai.</p>
 
 <p class="para-en">Lila looks at My Guy. “Can you help Grandmother get settled in the St. Georges room?”</p>
 
@@ -816,7 +816,7 @@
 
 <p class="para-en"><span class="caps">I</span><small>N THE</small> <span class="caps">R</span><small>OARING</small> T<small>WENTIES</small>, Phoebe opens the maid of honor binder and feels like her old self, about to embark on a series of tasks. She finds herself wanting to make today perfect for Lila. She starts by calling the number for the Sex Woman.</p>
 
-<p class="para-vi-sub"><span class="caps">T</span><small>RONG</small> <span class="caps">C</span><small>ẢM</small> <span class="caps">G</span><small>IÁC</small> N<small>HẸ</small> N<small>HÕM</small> V<small>Ì</small> Đ<small>Ã</small> Đ<small>ỒNG</small> T<small>UẬN</small>, Phoebe mở cặp tài liệu của phù dâu danh dự ra và cảm thấy bản thân như được trở về con người cũ, sắp sửa dấn thân vào một loạt nhiệm vụ. Cô chợt nhận ra mình đang muốn làm cho ngày hôm nay trở nên hoàn hảo nhất đối với Lila. Cô mở đầu bằng cách nhấc điện thoại gọi vào số của Người hướng dẫn tình dục.</p>
+<p class="para-vi-sub"><span class="caps">T</span><small>RONG</small> <span class="caps">P</span><small>HÒNG</small> <span class="caps">R</span><small>OARING</small> <span class="caps">T</span><small>WENTIES</small>, Phoebe mở cặp tài liệu của phù dâu danh dự ra và cảm thấy bản thân như được trở về con người cũ, sắp sửa dấn thân vào một loạt nhiệm vụ. Cô chợt nhận ra mình đang muốn làm cho ngày hôm nay trở nên hoàn hảo nhất đối với Lila. Cô mở đầu bằng cách nhấc điện thoại gọi vào số của Người hướng dẫn tình dục.</p>
 
 <p class="para-en">“Hello?” a woman answers.</p>
 
@@ -858,7 +858,7 @@
 
 <p class="para-en">“Oh!” Pauline says, and if she thinks this is a weird question, she doesn’t show it. “Does that exist? I don’t know if that exists. But if it does, it would be at a place called Coastal Intimates down in the Navy district. I can get you a driver?”</p>
 
-<p class="para-vi-sub">“Ồ!” Pauline thốt lên, và nếu cô ấy thấy đây là một câu hỏi kỳ quặc, thì cô không hề bộc lộ điều đó ra ngoài. “Món đó có thật sao? Tôi không biết là có loại đó đấy. Nhưng nếu có, chắc nó nằm ở một cửa hàng tên là Coastal Intimates dưới khu Navy district. Để tôi gọi xe đưa cô đi nhé?”</p>
+<p class="para-vi-sub">“Ồ!” Pauline thốt lên, và nếu cô ấy thấy đây là một câu hỏi kỳ quặc, thì cô không hề bộc lộ điều đó ra ngoài. “Món đó có thật sao? Tôi không biết là có loại đó đấy. Nhưng nếu có, chắc nó nằm ở một cửa hàng tên là Coastal Intimates dưới khu Hải quân. Để tôi gọi xe đưa cô đi nhé?”</p>
 
 <p class="para-en">“No, I’ll be taking the vintage car,” Phoebe says. “Oh, and we’ll need a projector at five p.m. sharp in the billiards room for the bachelorette party.”</p>
 

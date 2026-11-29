@@ -56,11 +56,11 @@ Lila lững thững bước ra cửa nhưng rồi lại khựng lại khi nhìn 
 
 “Nếu chị đang bị trầm cảm, tốt nhất là nên tập thói quen dọn giường vào buổi sáng đi,” Lila khuyên nhủ. “Người ta bảo thế sẽ giúp chị hạnh phúc hơn đấy. Em đọc được trong một công trình nghiên cứu hẳn hoi nhé.”
 
-“Thế thì em nên đến gặp mấy nhà nghiên cứu đó mà thông báo rằng họ vừa tìm ra một người phụ nữ đã dọn giường đều đặn mỗi ngày suốt bốn mươi năm cuộc đời mà chẳng thấy khá khẩm hơn chút mẹ kiếp nào đây này.”
+“Thế thì cô nên đến gặp mấy nhà nghiên cứu đó mà thông báo rằng họ vừa tìm ra một người phụ nữ đã dọn giường đều đặn mỗi ngày suốt bốn mươi năm cuộc đời mà chẳng thấy khá khẩm hơn chút nào đây này.”
 
-“Nhưng nhỡ đâu nó có tác dụng thật thì sao. Biết đâu chị đã tự kết liễu đời mình từ mấy năm trước rồi nếu không chịu khó dọn giường ấy chứ. Thấy chưa? Ai mà biết trước được điều gì.”
+“Nhưng nhỡ đâu nó có tác dụng thật thì sao. Biết đâu cô đã tự kết liễu đời mình từ mấy năm trước rồi nếu không chịu khó dọn giường ấy chứ. Thấy chưa? Ai mà biết trước được điều gì.”
 
-“Vậy mời em cứ tự nhiên dọn chiếc giường này giùm chị. Dù sao đây cũng là tuần lễ cưới của em mà. Em xứng đáng tận hưởng mọi niềm hạnh phúc sẵn có trên đời.”
+“Vậy mời cô cứ tự nhiên dọn chiếc giường này giùm tôi. Dù sao đây cũng là tuần lễ cưới của em mà. Em xứng đáng tận hưởng mọi niềm hạnh phúc sẵn có trên đời.”
 
 “Không, ý em là, phải là chiếc giường của chính chị thì mới nhận được sự hạnh phúc ấy cơ.”
 
