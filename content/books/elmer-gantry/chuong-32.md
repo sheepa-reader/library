@@ -80,7 +80,7 @@ Một ô cửa sổ trên lầu bật mở, và một giọng nói bực bội, 
 
 “Được rồi. Xuống ngay đây.”
 
-Trong bộ áo ngủ cổ lỗ sĩ trông dị kợm và ngậm điếu xì-gà phả khói, Rigg mở cửa cho gã rồi dẫn vào phòng đọc sách.
+Trong bộ áo ngủ cổ lỗ sĩ trông dị hợm và ngậm điếu xì-gà phả khói, Rigg mở cửa cho gã rồi dẫn vào phòng đọc sách.
 
 “Anh <abbr epub:type="z3998:given-name">T. J.</abbr>, tụi nó tóm được tôi rồi!”
 
@@ -104,7 +104,7 @@ Elmer khai báo sạch sẽ mọi chuyện.
 
 ### IV
 
-Con người Elmer sau khi được cải tạo, quyết tâm ăn ăn hối cải và quả thực là thề thốt lần cuối cùng đã kéo dài được vài ngày. Gã ngồi im lặng trong cuộc họp với Oscar Dowler, luật sư của hắn là Mannie Silverhorn, và <abbr epub:type="z3998:given-name">T. J.</abbr> Rigg tại phòng làm việc của nhà thờ vào trưa hôm sau. Rigg và Silverhorn là những người đứng ra thương thảo. (Và Elmer không khỏi bàng hoàng khi thấy Rigg tỏ ra thân thiết và cợt nhả đến thế với Silverhorn, kẻ mà trước đây ông từng nhắc đến bằng những từ ngữ hoàn toàn không mang phong thái Giám lý chút nào.)
+Con người Elmer sau khi được cải tạo, quyết tâm ăn năn hối cải và quả thực là thề thốt lần cuối cùng đã kéo dài được vài ngày. Gã ngồi im lặng trong cuộc họp với Oscar Dowler, luật sư của hắn là Mannie Silverhorn, và <abbr epub:type="z3998:given-name">T. J.</abbr> Rigg tại phòng làm việc của nhà thờ vào trưa hôm sau. Rigg và Silverhorn là những người đứng ra thương thảo. (Và Elmer không khỏi bàng hoàng khi thấy Rigg tỏ ra thân thiết và cợt nhả đến thế với Silverhorn, kẻ mà trước đây ông từng nhắc đến bằng những từ ngữ hoàn toàn không mang phong thái Giám lý chút nào.)
 
 “Ừ, các anh đã nắm thóp được Tiến sĩ rồi”, Rigg nói. “Chúng tôi thừa nhận điều đó. Và tôi đồng ý rằng vụ này đáng giá mười ngàn. Nhưng các anh phải cho chúng tôi một tuần để gom tiền.”
 

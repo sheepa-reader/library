@@ -98,7 +98,7 @@ Elmer cố gắng ra vẻ đàng hoàng, rồi bỗng sụp đổ, rên rỉ: �
 
 Qua ly rượu đầu tiên, Elmer im lặng, ngơ ngác, mơ hồ dựa dẫm vào Jim, người sẽ dìu dắt gã thoát khỏi cơn ác mộng này.
 
-Nhưng gã đã lâu không uống rượu, nên thứ rượu mạnh ấy ngấm rất nhanh. Đến giữa ly thứ hai, gã đã bắt đầu khoác lác về tài hùng biện tôn giáo của mình, bắt đầu để cho Jim biết rằng ở Chủng viện Thần học Mizpah chưa từng xuất hiện một diễn giả nào có triển vọng đến thế, rằng ngay lúc này đây, họ đang ở đó cầu nguyện cho gã, đang chờ đợi gã, từ ông Quarles cho đến toàn bộ cái đám đó.
+Nhưng gã đã lâu không uống rượu, nên thứ rượu mạnh ấy ngấm rất nhanh. Đến giữa ly thứ hai, gã đã bắt đầu khoác lác về tài hùng biện tôn giáo của mình, bắt đầu để cho Jim biết rằng ở Trường Đại học Terwillinger chưa từng xuất hiện một diễn giả nào có triển vọng đến thế, rằng ngay lúc này đây, họ đang ở đó cầu nguyện cho gã, đang chờ đợi gã, từ ông Quarles cho đến toàn bộ cái đám đó.
 
 “Nhưng,” với một chút vẻ hối lỗi thoáng qua, “tôi đoán có lẽ cậu nghĩ rằng có khi tôi không nên quay lại với bọn họ nhỉ.”
 
@@ -132,7 +132,7 @@ Elmer khựng lại. Họ vẫn lặng lẽ lắng nghe, kèm theo những tiế
 
 ### III
 
-Trên đường về nhà, khi chỉ có hai người họ đi với nhau, vị giảng viên lớn tuổi nhất liền nói với vị khoa trưởng: “Phải, đó là một khoảnh khắc thật tuyệt vời và đáng phấn khởi. Và... hừm... hơi bất ngờ một chút. Tôi cứ nghĩ là cậu trẻ Elmer sẽ tiếp tục bằng lòng với những niềm hạnh phúc êm dịu của sự cứu rỗi cơ. Hừm. Cậu ta thoang thoảng mùi kẹo bạc hà đâu đây.”
+Trên đường về nhà, khi chỉ có hai người họ đi với nhau, vị giảng viên lớn tuổi nhất liền nói với vị khoa trưởng: “Phải, đó là một khoảnh khắc thật tuyệt vời và đáng phấn khởi. Và... hừm... hơi bất ngờ một chút. Tôi khó mà ngờ được cậu trẻ Elmer lại chịu bằng lòng với những niềm hạnh phúc êm dịu của sự cứu rỗi cơ. Hừm. Cậu ta thoang thoảng mùi kẹo bạc hà đâu đây.”
 
 “Tôi đoán chắc cậu ta đã ghé vào tiệm thuốc trên đường đi để uống chút đồ uống giải khát nào đó. Không biết, thưa Sư huynh,” vị khoa trưởng nói, “liệu tôi có ủng hộ những thứ đồ uống giải khát kiểu này không nữa. Bản thân chúng thì vô hại, nhưng chúng có thể dẫn đến sự buông thả trong việc lựa chọn đồ uống đấy. Một kẻ uống nước gừng... làm sao anh có thể khắc sâu vào đầu hắn sự nguy hiểm tột cùng của việc uống <i>bia</i> cơ chứ?”
 
@@ -200,7 +200,7 @@ Nhưng trong lúc cụ bà thở dài cởi chiếc áo nịt ngực, bà cằn 
 
 “Tôi đoán thế. Ôi chao. Tính ra đã năm mươi năm kể từ ngày tôi cưới một vị mục sư! Và nếu như tôi vẫn có thể chắc chắn về sự trinh sinh của Đức Mẹ... Này, ông đừng có mà giở giọng giải thích đấy nhé. Lạy Chúa, ngần ấy lần ông giải thích rồi còn gì! Tôi biết điều đó là sự thật... nó có trong Kinh Thánh. Phải chi tôi thực sự tin được điều đó. Nhưng mà...”
 
-“Tôi rất muốn thấy ông thử sức với chính trị! Giá như tôi có được dù chỉ một lần, được bước chân vào dinh thự của một thượng nghị sĩ, dự một bữa tiệc tùng hay đại loại thế, chỉ một lần thôi, trong một chiếc váy đỏ rực rỡ kết hợp với đôi giày cao gót bằng vàng, thì tôi cũng sẵn sàng quay lại với vải len alpaca, với việc cọ sàn nhà, và nghe ông luyện tập những bài giảng đạo ở ngoài chuồng ngựa với con ngựa cái giá mà chúng ta đã nuôi suốt bao nhiêu năm trời... ôi chao, tính ra nó chết từ bao giờ rồi nhỉ? Chắc là... vâng, đã hai mươi bảy năm rồi...”
+“Tôi rất muốn thấy ông thử sức với chính trị! Giá như tôi có được dù chỉ một lần, được bước chân vào dinh thự của một thượng nghị sĩ, dự một bữa tiệc tùng hay đại loại thế, chỉ một lần thôi, trong một chiếc váy đỏ rực rỡ kết hợp với đôi giày cao gót bằng vàng, thì tôi cũng sẵn sàng quay lại với vải len alpaca, với việc cọ sàn nhà, và nghe ông luyện tập những bài giảng đạo ở ngoài chuồng ngựa với con ngựa cái già mà chúng ta đã nuôi suốt bao nhiêu năm trời... ôi chao, tính ra nó chết từ bao giờ rồi nhỉ? Chắc là... vâng, đã hai mươi bảy năm rồi...”
 
 “Tại sao cứ phải là trong tôn giáo thì những điều ông buộc phải tin lại đi ngược lại với mọi kinh nghiệm thực tế cơ chứ? Này, mặc thây ông, đừng có mà trích dẫn cái câu ‘Tôi tin bởi vì nó bất khả thi’ đó ra với tôi nữa nhé! Tin bởi vì nó bất khả thi á? Hừ. Đúng là giọng điệu của một gã mục sư.”
 

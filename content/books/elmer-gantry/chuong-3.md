@@ -12,7 +12,7 @@ Giữa các buổi cầu nguyện tại Đại học Terwillinger, Judson Robert
 
 Làm sao Judson Roberts lại có thể đoán ra được cơ chứ? Thật là cừ khôi!
 
-“Đúng thế. Tớ có một kế hoạch tuyệt vời đây, anh bạn trẻ. Hãy nghiên cứu về công tác truyền giáo, và nghĩ xem cậu sẽ muốn trở nên trong sạch, tinh tuyết và nam tính đến nhường nào nếu cậu chuẩn bị mang niềm vui của đạo Cơ Đốc đến cho đám người khốn khổ đang chịu ảnh hưởng tà ác của Phật giáo cùng vô số tôn giáo ngoại đạo khác. Chẳng phải cậu sẽ muốn có thể nhìn thẳng vào mắt họ và khiến họ phải hổ thẹn hay sao? Việc tiếp theo cần làm là tập thể dục thật nhiều. Hãy ra ngoài và chạy bán sống bán chết đi! Và sau đó là tắm nước lạnh. Lạnh ngắt luôn. Thế nhé!” Vừa đứng dậy với một cái bắt tay vô cùng nam tính: “Bây giờ thì chuồn lẹ đi và hãy nhớ...” kèm theo một tiếng cười vang dội, hấp dẫn và đầy nam tính, “cứ chạy bán sống bán chết vào!”
+“Đúng thế. Tớ có một kế hoạch tuyệt vời đây, anh bạn trẻ. Hãy nghiên cứu về công tác truyền giáo, và nghĩ xem cậu sẽ muốn trở nên trong sạch, tinh khiết và nam tính đến nhường nào nếu cậu chuẩn bị mang niềm vui của đạo Cơ Đốc đến cho đám người khốn khổ đang chịu ảnh hưởng tà ác của Phật giáo cùng vô số tôn giáo ngoại đạo khác. Chẳng phải cậu sẽ muốn có thể nhìn thẳng vào mắt họ và khiến họ phải hổ thẹn hay sao? Việc tiếp theo cần làm là tập thể dục thật nhiều. Hãy ra ngoài và chạy bán sống bán chết đi! Và sau đó là tắm nước lạnh. Lạnh ngắt luôn. Thế nhé!” Vừa đứng dậy với một cái bắt tay vô cùng nam tính: “Bây giờ thì chuồn lẹ đi và hãy nhớ...” kèm theo một tiếng cười vang dội, hấp dẫn và đầy nam tính, “cứ chạy bán sống bán chết vào!”
 
 Jim và Elmer đã nghe Judson Roberts giảng ở nhà nguyện. Anh thật là phi thường. Roberts kể cho họ nghe một câu chuyện vui hóm hỉnh về một người đàn ông hôn một cô gái, thế nhưng anh lại vươn lên tầm cao vời vợi khi mô tả sự phước hạnh của việc cầu nguyện thực sự, không chút miễn cưỡng, trong đó một người đủ lớn lao để trở nên bé nhỏ như một đứa trẻ. Anh làm họ rơi nước mắt khi miêu tả sự dịu dàng về Hài Nhi Giê-xu khi Ngài đi lạc khỏi cha mẹ mình, thế nhưng chỉ giây lát sau, anh lại khiến họ tròn xoe mắt thán phục khi ưỡn các cơ vai vạm vỡ của mình ra và tuyên bố rằng anh sẽ đấm vỡ mồm bất kỳ kẻ bắt nạt kiêu ngạo, hèn hạ, dối trá, say xỉn vì bia bọt nào dám bước đến trước mặt anh trong một cuộc họp và định phá rối bộ máy bằng cách lôi ra hàng loạt những mối hoài nghi vô luân, ngụy biện, vô thần và thông thái rởm đời. Các thanh niên vô cùng phấn khích vì anh thực sự đã dùng những cụm từ như “đấm vỡ mồm” và “phá rối bộ máy”. Ồ, anh đúng là một tay cừ khôi, một trang nam nhi đích thực mang dòng máu nóng.
 
@@ -36,7 +36,7 @@ Gã cố gắng giải thích sự sùng bái theo kiểu sử thi này cho Jim 
 
 “Ờ...”
 
-Vào khoảnh khắc nguy hiểm này, Jim ngẩng cái đầu đang choáng váng của mình lên để phản đối: “Hắn là một tên phá hoại đình công đội lốt thánh thiện. Một trong những kẻ cổ cồn to xác sinh ra đã vạm vỡ nhưng lại cứ cố làm cho người ta tưởng rằng hắn lực lưỡng là nhờ cầu nguyện và nhịn ăn. Tớ lấy làm tiếc cho bất kỳ chú nhóc mồ côi tội nghiệp nào lỡ mang theo chút rượu bourbon mà đi lạc vào sự hiện diện của Lão Jud. Phải đấy. Tên hay vỗ ngực tự khoe khoang. ‘Sao mấy tên tôm tép nặng một trăm cân tụi bay không thể trở thành một người theo đạo Cơ Đốc vĩ đại và nam tính như tao chứ.’”
+Vào khoảnh khắc nguy hiểm này, Jim ngẩng cái đầu đang choáng váng của mình lên để phản đối: “Hắn là một tên phá hoại đình công đội lốt thánh thiện. Một trong những kẻ cổ cồn to xác sinh ra đã vạm vỡ nhưng lại cứ cố làm cho người ta tưởng rằng hắn lực lưỡng là nhờ cầu nguyện và nhịn ăn. Tớ lấy làm tiếc cho bất kỳ chú nhóc mồ côi tội nghiệp nào lỡ mang theo chút rượu bourbon mà đi lạc vào sự hiện diện của Lão Jud. Phải đấy. Tên hay vỗ ngực tự khoe khoang. ‘Sao mấy tên tôm tép nặng có trăm pound tụi bay không thể trở thành một người theo đạo Cơ Đốc vĩ đại và nam tính như tao chứ.’”
 
 Cả hai cùng nhau phản đối sự báng bổ này đối với vị anh hùng, và Eddie thừa nhận rằng cậu ta đã mạo muội ca ngợi Elmer với Lão Jud, rằng Lão Jud tỏ ra vô cùng hứng thú, rằng Lão Jud rất có khả năng vì anh ta là một Vĩ Nhân vô cùng thân thiện sẽ ghé qua thăm gã vào chiều nay.
 
@@ -74,7 +74,7 @@ Elmer tận hưởng cảm giác thỏa mãn đó.
 
 “Hả? <i>Ai</i> bảo tôi hèn nhát?”
 
-Judson Roberts bước hiên ngang từ phía giường, đứng với bàn tay đặt lên vai Elmer. “Tất cả bọn họ đều nói thế, Mèo Hoang ạ! Cậu thấy đấy, phải là một người dã chiến can đảm thực thụ mới đủ tầm để cho Chúa có cơ hội chạm đến mình, và thừa nhận mình đã thua cuộc khi dám đấu lại Chúa! Phải là một kẻ có gan quỳ xuống và thừa nhận sự vô giá trị của mình khi cả thế giới đang chế giễu cậu! Và cậu không có loại dũng khí đó, Elmer. Ồ, cậu cứ nghĩ mình là một gã lớn tai to mặt lớn thế này cơ mà...”
+Judson Roberts bước hiên ngang từ phía giường, đứng với bàn tay đặt lên vai Elmer. “Tất cả bọn họ đều nói thế, Mèo Hoang ạ! Cậu thấy đấy, phải là một người đàn ông can đảm chính hiệu mới đủ tầm để cho Chúa có cơ hội chạm đến mình, và thừa nhận mình đã thua cuộc khi dám đấu lại Chúa! Phải là một kẻ có gan quỳ xuống và thừa nhận sự vô giá trị của mình khi cả thế giới đang chế giễu cậu! Và cậu không có loại dũng khí đó, Elmer. Ồ, cậu cứ nghĩ mình là một gã lớn tai to mặt lớn thế này cơ mà...”
 
 Lão Jud xoay người Elmer lại, bàn tay của lão Jud đang bóp chặt lấy vai gã. “Cậu nghĩ mình quá khỏe, quá hoàn hảo, nên không thèm giao du với những kẻ rao giảng phúc âm nhỏ mọn thảm hại chứ gì! Cậu có thể hạ gục bất cứ tên nào trong số bọn chúng, đúng không nào! Ừ thì, tớ là một trong số bọn chúng đấy. Có muốn hạ gục tớ không nào?”
 
@@ -104,7 +104,7 @@ Chỉ với một cú giật nhanh, Roberts đã cởi áo khoác ra, đứng đ
 
 “Ồ, trời ạ, chắc chắn rồi.”
 
-“Thế thì tớ chỉ có một ân huệ này muốn nhờ. Cậu có đến buổi họp lớn của chúng tớ vào tối mai không? Cậu không phải làm gì cả. Nếu cậu nghĩ chúng tớ là những kẻ lừa đảo bịp bóm, cũng được thôi, đó là quyền của cậu. Chỉ là cậu có đến và đừng vội kết luận rằng tất cả chúng tớ đều sai trước khi tìm hiểu, mà hãy thực sự sử dụng bộ óc sắc sảo tuyệt vời đó để nghiên cứu về chúng tớ như những gì chúng tớ đang có không? Cậu có đến không?”
+“Thế thì tớ chỉ có một ân huệ này muốn nhờ. Cậu có đến buổi họp lớn của chúng tớ vào tối mai không? Cậu không phải làm gì cả. Nếu cậu nghĩ chúng tớ là những kẻ lừa đảo bịp bợm, cũng được thôi, đó là quyền của cậu. Chỉ là cậu có đến và đừng vội kết luận rằng tất cả chúng tớ đều sai trước khi tìm hiểu, mà hãy thực sự sử dụng bộ óc sắc sảo tuyệt vời đó để nghiên cứu về chúng tớ như những gì chúng tớ đang có không? Cậu có đến không?”
 
 “Ồ, có chứ, chắc chắn rồi, cứ tin ở tôi.”
 
@@ -128,11 +128,11 @@ Họ nhìn chằm chằm vào nhau trong một cuộc chiến giằng co. Elmer 
 
 “Chuẩn y <i>cái gì</i> cơ?”
 
-“... cho buổi biểu diễn của anh, và anh sắp phải bỏ cuộc để quay lại nghề phụ hồ. Chắc chắn rồi. Anh đọc hết mọi thứ về trận đấu lớn của Jim với Thorvilsen. Đã gửi thư tận Thành phố New York để mua tờ <i epub:type="se:name.publication.magazine">Review of Reviews</i> và đọc thêm về chuyện đó. Eddie Fislinger chưa bao giờ hé lộ với anh dù chỉ nửa lời. Anh đọc về những pha cản phá của Jim trên tờ <i epub:type="se:name.publication.newspaper">London Times</i> đấy. Khỏi phải bàn. Chẳng phải anh đã nói thế sao? Và anh là một linh hồn được cứu rỗi, anh không thể nói dối. Và anh chỉ chịu không nổi nếu không trở thành bạn của Jim. Anh làm sao mà quen nổi vài ngàn cậu ấm sinh viên đại học để mà lôi mấy chuyện đó ra khoe chứ... Cậu thấy đấy, tôi có tin vào Chúa trời râu xóm đạo cổ lỗ sĩ đâu. Không một ai ngoài ngài mới có thể tạo ra tất cả đám đần độn trên đời này.”
+“... cho buổi biểu diễn của anh, và anh sắp phải bỏ cuộc để quay lại nghề phụ hồ. Chắc chắn rồi. Anh đọc hết mọi thứ về trận đấu lớn của cậu với Thorvilsen. Đã gửi thư tận Thành phố New York để mua tờ <i epub:type="se:name.publication.magazine">Review of Reviews</i> và đọc thêm về chuyện đó. Eddie Fislinger chưa bao giờ hé lộ với anh dù chỉ nửa lời. Anh đọc về những pha cản phá của cậu trên tờ <i epub:type="se:name.publication.newspaper">London Times</i> đấy. Khỏi phải bàn. Chẳng phải anh đã nói thế sao? Và anh là một linh hồn được cứu rỗi, anh không thể nói dối. Và anh chỉ chịu không nổi nếu không trở thành bạn của cậu. Anh làm sao mà quen nổi vài ngàn cậu ấm sinh viên đại học để mà lôi mấy chuyện đó ra khoe chứ... Cậu thấy đấy, tôi có tin vào Chúa trời râu xóm đạo cổ lỗ sĩ đâu. Không một ai ngoài ngài mới có thể tạo ra tất cả đám đần độn trên đời này.”
 
 “Trời ạ, Jim, nói thật đấy, cậu không hiểu Jud đâu.”
 
-“Không. Tôi không hiểu. Khi mà Jud hoàn toàn có thể trở thành một võ sĩ quyền Anh đàng hoàng, chứ không phải đi kè kè với mấy con giun đất như Eddie Fislinger day qua ngày.”
+“Không. Tôi không hiểu. Khi mà Jud hoàn toàn có thể trở thành một võ sĩ quyền Anh đàng hoàng, chứ không phải đi kè kè với mấy con giun đất như Eddie Fislinger ngày qua ngày.”
 
 Và cứ thế cho đến tận nửa đêm, bất chấp những cơn sốt của Jim.
 
@@ -168,7 +168,7 @@ Buổi nhóm họp đỉnh cao của Tuần lễ Cầu nguyện thường niên,
 
 Ngôi nhà thờ là một cấu trúc hỗn hợp bằng đá sa thạch nâu, với các vòm cổng theo phong cách Moorish và một cửa sổ hình ngôi sao khổng lồ chưa được lắp kính màu.
 
-Elmer hy vọng đến muộn một chút để có thể lẻn vào mà không gây chú ý, nhưng khi gã và mẹ lê bước đến hiên nhà thờ theo phong cách Romanesque, các sinh viên vẫn còn đang đứng bên ngoài tán gẫu. Gã chắc mẩm bọn họ đang thì thầm: “Kìa hắn đấy, Gantry Hỏa ngục. Này, có đúng thật là hắn đang bị Sự thức tỉnh tội lỗi không? Tớ tưởng hắn chửi rủa nhà thờ nhiều hơn bất cứ ai trong trường cơ mà.”
+Elmer hy vọng đến muộn một chút để có thể lẻn vào mà không gây chú ý, nhưng khi gã và mẹ lê bước đến hiên nhà thờ theo phong cách Romanesque, các sinh viên vẫn còn đang đứng bên ngoài tán gẫu. Gã chắc mẩm bọn họ đang thì thầm: “Kìa hắn đấy, Gantry Hỏa ngục. Này, có đúng thật là hắn đang bị Sự cứu rỗi không? Tớ tưởng hắn chửi rủa nhà thờ nhiều hơn bất cứ ai trong trường cơ mà.”
 
 Dù Elmer có tỏ ra ngoan ngoãn dưới sự chỉ bảo của Jim, những lời đe dọa của Eddie và nỗi khao khát từ mẹ mình đi chăng nữa, bản tính gã vốn không phải là người khiêm tốn, và gã liền trừng mắt nhìn những kẻ đang bình phẩm mình đầy thách thức. “Tớ sẽ cho bọn chúng thấy tay. Nếu bọn chúng tưởng tớ định lẻn vào...”
 
@@ -182,7 +182,7 @@ Giáo đoàn hào hứng hòa mình vào bài thánh ca “Khi Điểm Tên Trê
 
 > <p class="p0">Khi tiếng kèn của Chúa vang lên, và thời gian sẽ không còn nữa, <br/> Và bình minh bừng sáng vĩnh hằng, rực rỡ và xa xôi.</p>
 
-Họ đứng dậy để hát bài “Chúng Ta Sẽ Cùng Tụ Hội Bên Dòng Sông Chứ?”. Elmer bắt đầu mơ hồ cảm nhận được sự gắn kết của mình với những con người khiêm nhường, đầy khát vọng này, những người cùng chung bộ tộc đồng cỏ với gã: người thợ mộc gầy gò này, một người tốt bụng, luôn nở những lời chào thân thiện, người vợ nông dân này, thật kiên cường, hằn sâu những dấu vết của lao động khẩn hoang, người bạn học cũ này, một cầu thủ bóng rổ xuất sắc, vậy mà giờ đây đang hát vang với vẻ mặt thành kính, ngửa cổ, nhắm nghiền mắt, giọng vang lên lanh lỏng. Những con người của riêng gã. Lẽ nào gã lại là kẻ phản bội họ, lẽ nào gã lại có thể chống lại dòng chảy của niềm tin và khát vọng chung của họ?
+Họ đứng dậy để hát bài “Chúng Ta Sẽ Cùng Tụ Hội Bên Dòng Sông Chứ?”. Elmer bắt đầu mơ hồ cảm nhận được sự gắn kết của mình với những con người khiêm nhường, đầy khát vọng này, những người cùng chung bộ tộc đồng cỏ với gã: người thợ mộc gầy gò này, một người tốt bụng, luôn nở những lời chào thân thiện, người vợ nông dân này, thật kiên cường, hằn sâu những dấu vết của lao động khẩn hoang, người bạn học cũ này, một cầu thủ bóng rổ xuất sắc, vậy mà giờ đây đang hát vang với vẻ mặt thành kính, ngửa cổ, nhắm nghiền mắt, giọng vang lên lanh lảnh. Những con người của riêng gã. Lẽ nào gã lại là kẻ phản bội họ, lẽ nào gã lại có thể chống lại dòng chảy của niềm tin và khát vọng chung của họ?
 
 > <p class="p0">Phải, chúng ta sẽ hội tụ bên dòng sông, <br/> Dòng sông tươi đẹp, dòng sông tươi đẹp tuyệt vời, <br/> Cùng tụ họp với các thánh nhân bên dòng sông <br/> Chảy róc rách trước ngai vàng của Chúa Trời.</p>
 
@@ -202,13 +202,13 @@ Roberts thực sự là một vận động viên cừ khôi, và anh thực s�
 
 Giọng của Roberts dịu lại. Anh đang khẩn khoản. Anh nói rằng mình không trò chuyện với những kẻ yếu đuối cần được nuông chiều để bước vào Vương Quốc, mà là với những người mạnh mẽ, những con người hân hoan, những tráng sĩ dũng mãnh trong áo giáp. Có một loại cuộc đua khác phấn khích hơn bất kỳ trò chơi nào, và nó không chỉ dẫn đến một tỷ số trên tấm bảng lớn mà dẫn đến việc kiến tạo một thế giới mới, nó không dẫn đến những dòng tin trên mặt báo mà dẫn đến vinh quang vĩnh cửu. Đầy nguy hiểm nhưng đòi hỏi những con người kiên cường. Đầy ngây ngất và tràn ngập những xúc cảm hồi hộp. Đội bóng do chính Chúa làm đội trưởng. Anh không rao giảng một Chúa Giê-su rụt rè, mà là một nhà thám hiểm từng hoan hỉ khi được giao du với những con người bình dân, với những ngư dân liều lĩnh, với các vị thủ lĩnh và nhà cầm quyền, người từng dám đối mặt với binh lính trong khu vườn, người từng dám thách thức cả đội quân cận vệ của Rome và cái chết. Hãy đến. Ai là kẻ hào hiệp? Ai là kẻ có gan dạ? Ai khao khát một cuộc sống dồi dào? Hãy đến với Ngài.
 
-Họ phải đối mặt với Sự thức tỉnh tội lỗi, họ phải ăn năn, họ phải nhận thức được sự yếu đuối của bản thân ngoại trừ khi được tái sinh trong Chúa Giê-su. Nhưng họ phải xưng tội không phải với sự yếu đuối đi cắp ơn trời, mà là trong tư thế rèn luyện cho trận chiến dưới những lá cờ rách tơi tả trước gió của Vị Thủ Lĩnh Tối Cao. Ai sẽ đến? Ai sẽ đến? Ai vì tầm nhìn lớn và cuộc phiêu lưu vĩ đại?
+Họ phải đối mặt với Sự cứu rỗi, họ phải ăn năn, họ phải nhận thức được sự yếu đuối của bản thân ngoại trừ khi được tái sinh trong Chúa Giê-su. Nhưng họ phải xưng tội không phải với sự yếu đuối đi cắp ơn trời, mà là trong tư thế rèn luyện cho trận chiến dưới những lá cờ rách tơi tả trước gió của Vị Thủ Lĩnh Tối Cao. Ai sẽ đến? Ai sẽ đến? Ai vì tầm nhìn lớn và cuộc phiêu lưu vĩ đại?
 
 Anh đang ở giữa họ, Judson Roberts, với hai cánh tay rộng mở, giọng nói vang lên như tiếng kèn xung trận. Những thanh niên nức nở quỳ lụy, một người phụ nữ thét lên, mọi người đang huých tay vào những người đứng ở lối đi để chen lên phía trước quỳ xuống trong niềm hạnh phúc đau đớn, và bất thình lình, họ đang dồn ép không thương tiếc vào một Elmer Gantry đang ngơ ngác, gã vừa bị lừa phỉnh để quên đi bản thân, để rồi khao khát được hòa làm một với Judson Roberts.
 
 Mẹ gã đang siết chặt tay gã, khẩn khoản: “Ôi, con không đến sao? Con không làm cho người mẹ già này hạnh phúc được sao? Hãy để bản thân cảm nhận niềm vui khi được dâng hiến cho Chúa Giê-su.” Bà đang khóc, đôi mắt già nua nheo lại, và trong tiếng khóc của bà chứa đựng tất cả ký ức của gã về những buổi sáng mùa đông khi bà để gã nằm trên giường và mang cháo đến tận nơi qua căn phòng lạnh buốt giá, những buổi tối mùa đông khi gã thức dậy và vẫn thấy bà cặm cụi may vá, cùng giờ phút bối rối và đầy sợ hãi ấy, trong tận cùng ký ức thuở nhỏ, khi gã nhìn thấy bà run rẩy bên chiếc quan tài chứa đựng một con quái vật lạnh lẽo mang hình hài người cha của gã.
 
-Cầu thủ bóng rổ đang vỗ lên cánh tay gã, nài nỉ: “Hỡi con Mèo Già thân mến, cậu chưa bao giờ để bản thân được hạnh phúc cả. Cậu vẫn luôn cô độc. Hãy để bản thân được hạnh phúc cùng chúng tôi đi. Cậu biết rõ tôi không phải kẻ yếu đuối chiều chuộng bản thân mà. Bộ cậu không muốn biết đến hạnh phúc của sự thức tỉnh tội lỗi khi ở cùng chúng tôi sao?”
+Cầu thủ bóng rổ đang vỗ lên cánh tay gã, nài nỉ: “Hỡi con Mèo Già thân mến, cậu chưa bao giờ để bản thân được hạnh phúc cả. Cậu vẫn luôn cô độc. Hãy để bản thân được hạnh phúc cùng chúng tôi đi. Cậu biết rõ tôi không phải kẻ yếu đuối chiều chuộng bản thân mà. Bộ cậu không muốn biết đến hạnh phúc của sự cứu rỗi khi ở cùng chúng tôi sao?”
 
 Một ông cụ gầy guộc như sợi chỉ, vô cùng đường hoàng, một người với ánh mắt ẩn giấu từng trải qua bao trận chiến và những thung lũng miền núi, đang dang rộng đôi tay về phía gã, khẩn khoản với một sự nhún nhường làm lay động lòng người đến cùng cực: “Ôi, lại đây, lại đây với chúng tôi nào, đừng đứng đó mà bắt Chúa Giê-su phải nài nỉ hết lần này đến lần khác, đừng để Đấng Christ đã hy sinh vì chúng ta phải đứng ngoài trời lạnh giá mà nài xin nữa.”
 
@@ -284,7 +284,7 @@ Thật khó để để tâm đến những tiếng khóc than vì vui mừng c�
 
 “Con đừng có dại dột mà dậy sớm để tiễn Ma ra tàu đấy nhé,” bà nài nỉ. “Tất cả những gì Ma phải làm chỉ là xách chiếc vali nhỏ qua đường cái. Con cần phải ngủ nghỉ, sau tất cả những náo động mà con vừa trải qua tối nay, Ma tự hào lắm, Ma chưa từng thấy ai thực sự vật lộn với Chúa như con đã làm cả. Ôi, Elmy, con sẽ giữ vững đức tin chứ? Con đã làm cho người mẹ già này hạnh phúc biết bao. Suốt cuộc đời Ma đã đau khổ, Ma đã chờ đợi, Ma đã cầu nguyện và giờ đây Ma sẽ không bao giờ phải đau khổ nữa. Ôi, con sẽ giữ vững đức tin chứ?”
 
-Gã dồn phần dự trữ cảm xúc cuối cùng của mình vào một câu nói vang dảng: “Con chắc chắn sẽ giữ, thưa Ma,” rồi cúi xuống hôn tạm biệt bà trước khi ngủ.
+Gã dồn phần dự trữ cảm xúc cuối cùng của mình vào một câu nói vang dội: “Con chắc chắn sẽ giữ, thưa Ma,” rồi cúi xuống hôn tạm biệt bà trước khi ngủ.
 
 Gã chẳng còn chút cảm xúc nào để đối mặt với việc đi bộ một mình, trong một đêm lạnh lẽo và thực tế, dọc theo con đường không có những trụ cột rực rỡ mà là những ngôi nhà lùn tịt giữa khung cảnh tuyết phủ ảm đạm và lạnh lùng dưới những vì sao buốt giá.
 
@@ -322,7 +322,7 @@ Chỉ trong một giây, gã khúc khích cười, nhưng rồi:
 
 “Nói kiểu đó thật chẳng hay ho chút nào. Dù bản thân một kẻ có làm điều sai quấy đi nữa, thì cũng chẳng có lý do gì để kẻ đó chế giễu những kẻ làm việc tốt, như các nhà truyền giáo... Đó là chỗ thằng Jim đã sai lầm.”
 
-“Không đáng làm một nhà truyền giáo chút nào. Nhưng nếu Jim nghĩ trong một giây ngắn ngủi nào rằng mình sợ làm nhà truyền giáo chỉ vì <i>hắn</i> tuôn ra một đống lời lẽ châm chọc... Mình đoán là <i>mình</i> biết bản thân cảm thấy thế nào khi mình đứng đó và tất cả mọi người cùng hò reo mừng rỡ... Mình đoán là <i>mình</i> biết liệu bản thân có trải nghiệm Sự thức tỉnh tội lỗi hay không. Và mình cũng chẳng cần James Blaine Lefferts nào phải bảo ban mình cả.”
+“Không đáng làm một nhà truyền giáo chút nào. Nhưng nếu Jim nghĩ trong một giây ngắn ngủi nào rằng mình sợ làm nhà truyền giáo chỉ vì <i>hắn</i> tuôn ra một đống lời lẽ châm chọc... Mình đoán là <i>mình</i> biết bản thân cảm thấy thế nào khi mình đứng đó và tất cả mọi người cùng hò reo mừng rỡ... Mình đoán là <i>mình</i> biết liệu bản thân có trải nghiệm Sự cứu rỗi hay không. Và mình cũng chẳng cần James Blaine Lefferts nào phải bảo ban mình cả.”
 
 Cứ thế trong suốt một giờ bước đi chóng mặt, lúc thì lạnh buốt vì hoài nghi hơn là vì cơn gió thảo nguyên, lúc thì lấy lại được phần nào sự phấn khích của cuộc phiêu lưu tâm linh, nhưng lúc nào gã cũng biết rằng mình phải thú nhận với một Jim vô cùng cứng rắn.
 
@@ -392,7 +392,7 @@ Hãy để gã xem nào. Chà, có một ý tưởng tuyệt cú mèo đấy ch�
 
 Không. Quỷ tha ma bắt! Đấy là những gì Lão Jud đã nói. Phải có cái gì đó mới mẻ chứ, dù sao thì cũng phải hơi mới một chút.
 
-Gã không được nói từ “khỉ thật”. Phải bỏ ngay đi. Hãy giữ vững đức tin, cho dù điều đó có khó khăn đến nhiêu. Bản thân gã đâu có sợ, Ngài và Lão Jud, họ đủ vạm vỡ để...
+Gã không được nói từ “khỉ thật”. Phải bỏ ngay đi. Hãy giữ vững đức tin, cho dù điều đó có khó khăn đến nhiêu. Bản thân gã đâu có sợ, Nó và Lão Jud, họ đủ vạm vỡ để...
 
 Không, đời nào! Đó không phải Lão Jud, mà là mẹ gã. Mrs. Gantry sẽ nghĩ gì nếu nhìn thấy gã đi với Juanita? Juanita! Cái con ranh lăng loàn ấy! Chẳng có chút nết na nào cả.
 
@@ -434,7 +434,7 @@ Lấy bài phát biểu của mình từ Ingersoll, cái tên vô thần thối 
 
 Nhưng... Thà làm bất cứ điều gì còn hơn là tiếp tục vắt óc suy nghĩ. Gã quên đi những nỗi muộn phiền của mình bằng cách tự chuốc lấy sự tê liệt qua việc đọc sách bất cẩn. Gã lơ mơ lướt qua từng trang văn hoa mỹ và đầy đùa cợt của Ingersoll. Bỗng nhiên gã ngồi bật dậy, nhìn Jim đang im lặng với ánh mắt đầy ngờ vực, rồi lại nhìn lên Thiên đàng với vẻ hoài nghi. Gã lầm bầm, chần chừ, và nhanh chóng bắt đầu chép lại vào cuốn sổ tiếng Đức từ những trang sách của Ingersoll:
 
-> <p class="p0">Tình yêu là chiếc cung duy nhất trên đám mây đen của cuộc đời. Nó là Ngôi sao Mai và Ngôi sao Hôm. Nó chiếu sáng chiếc nôi của trẻ thơ và rưới ánh hào quang lên ngôi mộ tịch mịch. Nó là mẹ của Nghệ thuật, là nguồn cảm hứng cho nhà thơ, nhà ái quốc và nhà triết học. Nó là không khí và ánh sáng của mọi trái tim, là kẻ kiến tạo mọi tổ ấm, là ngọn lửa thắp sáng mọi mái nhà. Nó là kẻ đầu tiên mơ về sự bất tử. Nó lấp đầy thế giới bằng giai điệu, bởi Âm nhạc chính là tiếng nói của Tình yêu. Tình yêu là bậc phù thủy, là kẻ bùa phép, biến những thứ vô giá trị thành niềm vui, và biến những kẻ phàm trần thành những vị vua và hoàng hậu đích thực. Nó là hương thơm của loài hoa kỳ diệu mang tên trái tim, và thiếu đi ngọn lửa thiêng liêng ấy, thiếu đi khoáng chất đê mê thần thánh ấy, chúng ta chẳng khác nào loài thú vật, nhưng với nó, mặt đất chính là thiên đường và chúng ta là những vị thần.</p>
+> <p class="p0">Tình yêu là chiếc cung duy nhất trên đám mây đen của cuộc đời. Nó là Ngôi sao Mai và Ngôi sao Hôm. Nó chiếu sáng chiếc nôi của trẻ thơ và rưới ánh hào quang lên ngôi mộ tịch mịch. Nó là mẹ của Nghệ thuật, là nguồn cảm hứng cho nhà thơ, nhà ái quốc và nhà triết học. Nó là không khí và ánh sáng của mọi trái tim, là kẻ kiến tạo mọi tổ ấm, là ngọn lửa thắp sáng mọi mái nhà. Nó là kẻ đầu tiên mơ về sự bất tử. Nó lấp đầy thế giới bằng giai điệu, bởi Âm nhạc chính là tiếng nói của Tình yêu. Tình yêu là bậc phù thủy, là kẻ bùa phép, biến những thứ vô giá trị thành niềm vui, và biến những kẻ phàm trần thành những vị vua và hoàng hậu đích thực. Nó là hương thơm của loài hoa kỳ diệu mang tên trái tim, và thiếu đi ngọn lửa thiêng liêng ấy, thiếu đi cơn đê mê thần thánh ấy, chúng ta chẳng khác nào loài thú vật, nhưng với nó, mặt đất chính là thiên đường và chúng ta là những vị thần.</p>
 
 Chỉ trong khoảnh khắc, khi đang chép lại, gã mới thoáng tỏ vẻ lưỡng lự, rồi:
 

@@ -4,7 +4,7 @@
 
 <p class="para-en">The state of Winnemac lies between Pittsburgh and Chicago, and in Winnemac, perhaps a hundred miles south of the city of Zenith, is Babylon, a town which suggests New England more than the Middle West. Large elms shade it, there are white pillars beyond lilac bushes, and round about the town is a serenity unknown on the gusty prairies.</p>
 
-<p class="para-vi-sub">Tiểu bang Winnemac nằm giữa Pittsburgh và Chicago, và tại Winnemac có thành phố Banjo, nơi người ta sản xuất ô tô và máy tẽ ngô.</p>
+<p class="para-vi-sub">Tiểu bang Winnemac nằm giữa Pittsburgh và Chicago, và tại Winnemac, cách thành phố Zenith chừng một trăm dặm về phía nam, có thị trấn Babylon — một thị trấn gợi nhớ đến vùng New England hơn là miền Trung Tây.</p>
 
 <p class="para-en">Here is Mizpah Theological Seminary, of the Northern Baptists. (There is a Northern and Southern convention of this distinguished denomination, because before the Civil War the Northern Baptists proved by the Bible, unanswerably, that slavery was wrong; and the Southern Baptists proved by the Bible, irrefutably, that slavery was the will of God.)</p>
 
@@ -192,7 +192,7 @@
 
 <p class="para-en">“Well, I know why I came here,” said Don Pickens. “My dad sent me!”</p>
 
-<p class="para-vi-sub">“Ừm, tôi thì biết tại the sao mình lại có mặt ở đây”, Don Pickens lên tiếng. “Bố tôi bắt tôi đến đấy chứ.”</p>
+<p class="para-vi-sub">“Ừm, tôi thì biết tại sao mình lại có mặt ở đây”, Don Pickens lên tiếng. “Bố tôi bắt tôi đến đấy chứ.”</p>
 
 <p class="para-en">“So did mine!” complained Horace Carp. “But what I can’t understand is: Why are any of us in an ole Baptist school? Horrible denomination﻿—all these moldy barns of churches, and people coughing illiterate hymns, and long-winded preachers always springing a bright new idea like ‘All the world needs to solve its problems is to get back to the gospel of Jesus Christ.’ The only church is the Episcopal! Music! Vestments! Stately prayers! Lovely architecture! Dignity! Authority! Believe me, as soon as I can make the break, I’m going to switch over to the Episcopalians. And then I’ll have a social position, and be able to marry a nice rich girl.”</p>
 
@@ -208,7 +208,7 @@
 
 <p class="para-en">“Because the Baptists and the Methodists have all the numbskulls﻿—except those that belong to the Catholic Church and the henhouse sects﻿—and so even you, Horace, can get away with being a prophet. There are some intelligent people in the Episcopal and Congregational Churches, and a few of the Campbellite flocks, and they check up on you. Of course all Presbyterians are half-wits, too, but they have a standard doctrine, and they can trap you into a heresy trial. But in the Baptist and Methodist Churches, man! There’s the berth for philosophers like me and hoot-owls like you, Eddie! All you have to do with Baptists and Methodists, as Father Carp suggests﻿—”</p>
 
-<p class="para-vi-sub">“Bởi vì người Báp-tít và người Giám lý gom hết mọi kẻ đần độn... ngoại trừ những kẻ gia nhập Giáo hội Công giáo và các giáo phái lụp xụp khác... và thế là ngay cả anh, Horace, cũng có thể phăng phở qua mặt thiên hạ để làm một nhà tiên tri. Vẫn có một số người thông minh trong Giáo hội Giám mục Anh giáo và Giáo hội Cải cách, cùng với một vài bầy chiên theo phái Campbell, và họ sẽ soi mói kiểm tra anh. Dĩ nhiên tất cả những người theo phái Chấp sự cũng là lũ thiểu năng nốt, nhưng họ có một học thuyết chuẩn mực, và họ có thể giăng bẫy tóm lấy anh trong một phiên tòa dị giáo. Nhưng trong Giáo hội Báp-tít và Giáo hội Giám lý ấy hả, trời ơi. Đó mới là cái ổ lý tưởng cho những triết gia như tôi và mấy con cú mèo như anh, Eddie ạ. Tất cả những gì anh phải làm với người Báp-tít và người Giám lý, đúng như Cha Carp gợi ý...”</p>
+<p class="para-vi-sub">“Bởi vì người Báp-tít và người Giám lý gom hết mọi kẻ đần độn... ngoại trừ những kẻ gia nhập Giáo hội Công giáo và các giáo phái lụp xụp khác... và thế là ngay cả anh, Horace, cũng có thể phăng phở qua mặt thiên hạ để làm một nhà tiên tri. Vẫn có một số người thông minh trong Giáo hội Giám mục Anh giáo và Giáo hội Cải cách, cùng với một vài bầy chiên theo phái Campbell, và họ sẽ soi mói kiểm tra anh. Dĩ nhiên tất cả những người theo phái Trưởng lão cũng là lũ thiểu năng nốt, nhưng họ có một học thuyết chuẩn mực, và họ có thể giăng bẫy tóm lấy anh trong một phiên tòa dị giáo. Nhưng trong Giáo hội Báp-tít và Giáo hội Giám lý ấy hả, trời ơi. Đó mới là cái ổ lý tưởng cho những triết gia như tôi và mấy con cú mèo như anh, Eddie ạ. Tất cả những gì anh phải làm với người Báp-tít và người Giám lý, đúng như Cha Carp gợi ý...”</p>
 
 <p class="para-en">“If you agree with me about anything, I withdraw it,” said Horace.</p>
 
@@ -304,7 +304,7 @@
 
 <p class="para-en">“Say, don’t you fellers ever do anything but sit around and argue and discuss and bellyache?” he shouted. “My lands, I can hear your racket way down the hall! Be a lot better for you young fellers if you’d forget your smart-aleck arguin’ and spend the evening on your knees in prayer! Oh, you’re a fine lot of smart educated swells, but you’ll find where that rubbish gets you when you go out and have to wrestle with old Satan for unregenerate souls! What are you gasbags arguing about, anyway?”</p>
 
-<p class="para-vi-sub">“Này, mấy gã các cậu chẳng lẽ không biết làm gì khác ngoài việc ngồi tụm lại tranh cãi, bàn ra tán vào rồi kêu ca phàn nàn nữa hay sao?” ông quát lớn. “Chúa ơi, tớ có thể nghe thấy tiếng mấy cậu cãi nhau vang vọng tận cuối hành lang đấy. Sẽ tốt hơn cho mấy gã trẻ tuổi các cậu biết bao nếu chịu quên đi cái thói tranh cãi ra điều hiểu biết ấy và dành cả buổi tối quỳ gối cầu nguyện. Ôi dào, các cậu đúng là một đám công tử bột học đòi sang chảnh, nhưng rồi các cậu sẽ sáng mắt ra khi phải bước ra ngoài kia và vật lộn với lão Sa-tan để tranh giành những linh hồn chưa được cải đạo cho mà xem. Rốt cuộc thì mấy cái miệng dọc các cậu đang cãi nhau chuyện gì thế hả?”</p>
+<p class="para-vi-sub">“Này, mấy gã các cậu chẳng lẽ không biết làm gì khác ngoài việc ngồi tụm lại tranh cãi, bàn ra tán vào rồi kêu ca phàn nàn nữa hay sao?” ông quát lớn. “Chúa ơi, tớ có thể nghe thấy tiếng mấy cậu cãi nhau vang vọng tận cuối hành lang đấy. Sẽ tốt hơn cho mấy gã trẻ tuổi các cậu biết bao nếu chịu quên đi cái thói tranh cãi ra điều hiểu biết ấy và dành cả buổi tối quỳ gối cầu nguyện. Ôi dào, các cậu đúng là một đám công tử bột học đòi sang chảnh, nhưng rồi các cậu sẽ sáng mắt ra khi phải bước ra ngoài kia và vật lộn với lão Sa-tan để tranh giành những linh hồn chưa được cải đạo cho mà xem. Rốt cuộc thì mấy cái miệng rộng các cậu đang cãi nhau chuyện gì thế hả?”</p>
 
 <p class="para-en">“Harry says,” wailed Eddie Fislinger, “that there’s nothing in the Bible that says Christians have to have a church or preachers.”</p>
 
@@ -356,7 +356,7 @@
 
 <p class="para-en">Frank Shallard and Don Pickens were virgins, timid and fascinated, respectful and urgent; Horace Carp had had one fumbling little greensick experience; and all three listened with nervous eagerness to the experiences of Elmer and Harry Zenz. Tonight Elmer’s mind reeked with it, and he who had been almost silent during the ecclesiastical wrangling was voluble now. The youngsters panted as he chronicled his meetings with a willing choir-singer, this summer past.</p>
 
-<p class="para-vi-sub">Frank Shallard và Don Pickens vẫn còn là những kẻ trinh nguyên, vừa rụt rè vừa bị mê hoặc, đầy kính trọng lẫn thèm khát, Horace Carp đã có một lần trải nghiệm lóng ngóng vụng dại kiểu thiếu niên mới lớn, và cả ba đang chăm chú lắng nghe với sự háo hức đầy bồn chồn trước những chiến tích của Elmer và Harry Zenz. Đêm nay, tâm trí Elmer sực nức mùi xác thịt, và gã, kẻ vốn ngậm miệng ăn tiền suốt buổi cãi vã giáo lý hồi nãy, giờ lại tuôn ra không dứt. Mấy tên nhóc thở dốc khi nghe gã kể lể về những cuộc gặp gỡ với một cô nữ tu sĩ trong ca đoàn đầy dễ dãi vào mùa hè năm ngoái.</p>
+<p class="para-vi-sub">Frank Shallard và Don Pickens vẫn còn là những kẻ trinh nguyên, vừa rụt rè vừa bị mê hoặc, đầy kính trọng lẫn thèm khát, Horace Carp đã có một lần trải nghiệm lóng ngóng vụng dại kiểu thiếu niên mới lớn, và cả ba đang chăm chú lắng nghe với sự háo hức đầy bồn chồn trước những chiến tích của Elmer và Harry Zenz. Đêm nay, tâm trí Elmer sực nức mùi xác thịt, và gã, kẻ vốn ngậm miệng ăn tiền suốt buổi cãi vã giáo lý hồi nãy, giờ lại tuôn ra không dứt. Mấy tên nhóc thở dốc khi nghe gã kể lể về những cuộc gặp gỡ với một cô ca viên trong ca đoàn đầy dễ dãi vào mùa hè năm ngoái.</p>
 
 <p class="para-en">“Tell me﻿—tell me,” fretted Don. “Do girls, oh﻿—nice girls﻿—do they really ever﻿—uh﻿—go with a preacher? And aren’t you ashamed to face them afterwards, in church?”</p>
 

@@ -78,7 +78,7 @@
 
 <p class="para-en">While he shook hands with Lulu, much more tenderly, Elmer gave his benign blessing with “Well, well! Mighty glad to hear it.”</p>
 
-<p class="para-vi-sub">Trong lúc bắt tay Lulu, với vẻ dịu dàng hơn hẳn, Elmer ban phát phúc lành đầy từ mẫu: “Chà, chà! Thật vui khi nghe tin này.”</p>
+<p class="para-vi-sub">Trong lúc bắt tay Lulu, với vẻ dịu dàng hơn hẳn, Elmer ban phát phúc lành đầy hiền từ: “Chà, chà! Thật vui khi nghe tin này.”</p>
 
 <p class="para-en">“Yep, been married﻿—gosh, must be fourteen years now﻿—got married just after we last seen you at Schoenheim.”</p>
 
@@ -134,7 +134,7 @@
 
 <p class="para-en">“Well, perhaps Lulu would like to come now and then.”</p>
 
-<p class="para-vi-sub">“Chà, có lẽ Lulu thỉnh thoại sẽ muốn đến đấy chứ.”</p>
+<p class="para-vi-sub">“Chà, có lẽ Lulu thỉnh thoảng sẽ muốn đến đấy chứ.”</p>
 
 <p class="para-en">“Sure. Women ought to stick by the church, that’s what I always say. Dunno just how we got out of the habit, here in the city, and we’ve always talked about starting going again, but﻿—Oh, we just kinda never got around to it, I guess.”</p>
 
@@ -232,7 +232,7 @@
 
 <p class="para-en">“I’m really not a bad fellow. I don’t go chasing after women﻿—oh, that fool woman at the hotel didn’t count﻿—not now that I’ve got Lulu. Cleo never <em>was</em> married to me; she doesn’t matter. I like to be good. If I’d just been married to somebody like Sharon! O God! Sharon! Am I untrue to her? No! Dear Lulu, sweet kid, I owe something to her, too. I wonder if I could get to see her Saturday﻿—”</p>
 
-<p class="para-vi-sub">“Thực ra mình đâu phải là kẻ tồi. Mình đâu có đi lăng nhăng đu bám phụ nữ, ồ, cái mụ ngốc ở khách sạn thì không tính, nhất là bây giờ khi mình đã có Lulu. Cleo chưa bao giờ thực sự là vợ mình, cô ta không quan trọng. Mình thích làm người lương thiện. Giá như mình kết hôn với một người như Sharon! Ôi Chúa ơi! Sharon! Mình có đang phản bội cô ấy không? Không! Lulu thân yêu, cô bé ngọt ngào, mình cũng có nợ nần gì với cô ấy đâu. Không biết thứ Bảy này mình có ghé qua thăm cô ấy được không nhỉ...”</p>
+<p class="para-vi-sub">“Thực ra mình đâu phải là kẻ tồi. Mình đâu có đi lăng nhăng đu bám phụ nữ, ồ, cái mụ ngốc ở khách sạn thì không tính, nhất là bây giờ khi mình đã có Lulu. Cleo chưa bao giờ thực sự là vợ mình, cô ta không quan trọng. Mình thích làm người lương thiện. Giá như mình kết hôn với một người như Sharon! Ôi Chúa ơi! Sharon! Mình có đang phản bội cô ấy không? Không! Lulu thân yêu, cô bé ngọt ngào, mình cũng nợ cô ấy một điều gì đó. Không biết thứ Bảy này mình có ghé qua thăm cô ấy được không nhỉ...”</p>
 
 <p class="para-en">A new contentment he had, and explosive success.</p>
 

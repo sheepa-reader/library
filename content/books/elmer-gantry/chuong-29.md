@@ -2,7 +2,7 @@
 
 ### I
 
-Dù có bất mãn với Frank đến đâu chăng nữa, nguyện vọng cuối cùng của Philip McGarry tuyệt đối không phải là sùng đạo đến mức xúi giục Elmer Gantry bám theo dấu vết của Frank như chó săn lùng mồi. Đó chỉ là một sự tình cờ. Philip ngồi cạnh Elmer trong một bữa tối bàn về quỹ truyền giáo, anh chợt nhớ ra Frank và Elmer từng là bạn học cùng khóa, thế là với một câu nói đầy vẻ quan tâm chân thành rằng thật đáng tiếc khi tội nghiệp cậu thanh niên ấy cứ phải dằn dặt về những chuyện vốn thuộc về Đức Tin, anh đã vô tình tiết lộ cho Elmer hầu hết các tư tưởng dị giáo của Frank.
+Dù có bất mãn với Frank đến đâu chăng nữa, nguyện vọng cuối cùng của Philip McGarry tuyệt đối không phải là sùng đạo đến mức xúi giục Elmer Gantry bám theo dấu vết của Frank như chó săn lùng mồi. Đó chỉ là một sự tình cờ. Philip ngồi cạnh Elmer trong một bữa tối bàn về quỹ truyền giáo, anh chợt nhớ ra Frank và Elmer từng là bạn học cùng khóa, thế là với một câu nói đầy vẻ quan tâm chân thành rằng thật đáng tiếc khi tội nghiệp cậu thanh niên ấy cứ phải dằn vặt về những chuyện vốn thuộc về Đức Tin, anh đã vô tình tiết lộ cho Elmer hầu hết các tư tưởng dị giáo của Frank.
 
 Lúc bấy giờ, giữa lúc đang bận rộn gây quỹ để xây dựng một ngôi nhà thờ mới hoành tráng, Elmer đã quên bẵng đi ý định cứu rỗi nhà tư bản kim khí lừng danh, ông William Dollinger Styles, cùng hàng triệu đô-la của ông khỏi sự vẩn đục bởi những lời báng bổ của Frank.
 
@@ -274,7 +274,7 @@ Frank lê bước đi trước chúng, im lặng đến rợn người. Chúng �
 
 “Thế này là đủ rồi,” gã gầy gò nghiến răng, đoạn quay sang Frank: “Bây giờ thì chuẩn bị sảng khoái đi nhé.”
 
-Gã đặt chiếc đèn pin bỏ túi lên một mô đất. Trong ánh sáng leo lét đó, Frank thấy gã rút từ trong túi ra một chiếc roi da màu đen cuộn tròn, loại roi chuyên dùng để đánh la mã lực.
+Gã đặt chiếc đèn pin bỏ túi lên một mô đất. Trong ánh sáng leo lét đó, Frank thấy gã rút từ trong túi ra một chiếc roi da màu đen cuộn tròn, loại roi chuyên dùng để đánh la.
 
 “Lần tới,” gã gầy gò chậm rãi lên tiếng, “lần tới mà mày còn bén mảng tới đây, bọn tao sẽ giết chết mày. Cả bất kỳ tên phản bội hèn nhát, hôi hám và vô thần nào khác giống như mày nữa. Cứ nhắn lại với tất cả chúng nó thế nhé! Còn lần này bọn tao chưa giết mày đâu... chưa hẳn thế đâu.”
 

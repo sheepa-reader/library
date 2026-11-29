@@ -8,7 +8,7 @@
 
 <p class="para-en">Vice was ended in Zenith. It was thirty days before any of the gay ladies were really back at work﻿—though the gentlemanly jailers at the workhouse did let some of them out for an occasional night.</p>
 
-<p class="para-vi-sub">Tệ nạn ở Zenith coi như đã bị quét sạch. Phải mất tròn ba mươi ngày thì đám phụ nữ lẳng lơ mới thực sự quay trở lại đường đua kiếm sống, mặc dù những người quản ngục lịch thiệp tại nhà tù lao động vẫn thỉnh thoại thả vài cô ra ngoài vào ban đêm.</p>
+<p class="para-vi-sub">Tệ nạn ở Zenith coi như đã bị quét sạch. Phải mất tròn ba mươi ngày thì đám phụ nữ lẳng lơ mới thực sự quay trở lại đường đua kiếm sống, mặc dù những người quản ngục lịch thiệp tại nhà tù lao động vẫn thỉnh thoảng thả vài cô ra ngoài vào ban đêm.</p>
 
 <p class="para-en">Every Sunday evening now people were turned from the door of Elmer’s church. If they did not always have a sermon about vice, at least they enjoyed the saxophone solos, and singing “<span epub:type="se:name.music.song">There’ll Be a Hot Time in the Old Town Tonight</span>.” And once they were entertained by a professional juggler who wore (it was Elmer’s own idea) a placard proclaiming that he stood for “God’s Word” and who showed how easy it was to pick up weights symbolically labeled “Sin” and “Sorrow” and “Ignorance” and “Papistry.”</p>
 
@@ -160,7 +160,7 @@
 
 <p class="para-en">“Golly, I’ll be right in with all these swells some day! Must work it careful, and be snooty, and not try to pick ’em up too quick.”</p>
 
-<p class="para-vi-sub">“Tr trời ạ, rồi có ngày ta cũng sẽ chen chân vào được giới thượng lưu này thôi! Phải tính toán cho cẩn thận, ra dáng kiêu kỳ chút, chứ đừng có sà vào làm quen vội vàng quá.”</p>
+<p class="para-vi-sub">“Trời ạ, rồi có ngày ta cũng sẽ chen chân vào được giới thượng lưu này thôi! Phải tính toán cho cẩn thận, ra dáng kiêu kỳ chút, chứ đừng có sà vào làm quen vội vàng quá.”</p>
 
 <p class="para-en">A group of weighty-looking men of fifty, near him, were conversing on the arts and public policy. As he listened, Elmer decided, “Yep, Rigg was right. Those are fine fellows at the Rotary Club; fine, high-class, educated gentlemen, and certainly raking in the money; mighty cute in business but upholding the highest ideals. But they haven’t got the class of these really Big Boys.”</p>
 
@@ -168,7 +168,7 @@
 
 <p class="para-en">Entranced, he gave heed to the magnates﻿—a bond broker, a mine-owner, a lawyer, a millionaire lumberman:</p>
 
-<p class="para-vi-sub">Bị cuốn hút hoàn toàn, gã chú ý lắng nghe những bậc tài phiệt ấy, nào là một nhà môi giới trái phiếu, một chủ mỏ khoáng sản, một luật sư, một đại gia gỗ lậu:</p>
+<p class="para-vi-sub">Bị cuốn hút hoàn toàn, gã chú ý lắng nghe những bậc tài phiệt ấy, nào là một nhà môi giới trái phiếu, một chủ mỏ khoáng sản, một luật sư, một đại gia ngành gỗ:</p>
 
 <p class="para-en">“Yes, sir, what the country at large doesn’t understand is that the stabilization of sterling has a good effect on our trade with Britain﻿—”</p>
 
@@ -218,7 +218,7 @@
 
 <p class="para-en">He was delighted with his coming adventure﻿—money, fame in new quarters, crowds for whom he would not have to think up fresh personal experiences. And he might find a woman friend who would understand him and give to his own solid genius that lighter touch of the feminine. He was, he admitted, almost as tired of Lulu as of Cleo. He pictured a Chautauqua lady pianist or soprano or ventriloquist or soloist on the musical saw﻿—he pictured a surprised, thrilled meeting in the amber light under the canvas roof﻿—recognition between kindred fine and lonely souls﻿—</p>
 
-<p class="para-vi-sub">Gã vô cùng phấn khích trước cuộc phiêu lưu sắp tới: nào tiền bạc, danh tiếng ở những chân trời mới, và những đám đông mà gã sẽ chẳng cần phải vắt óc nghĩ ra những trải nghiệm cá nhân mới mẻ nào. Biết đâu gã lại tìm được một người bạn tri kỷ là phụ nữ, người có thể thấu hiểu gã và mang lại cho thiên tài vững chãi của gã cái nét mềm mại dịu dàng của phái đẹp. Gã thừa nhận rằng bản thân đã bắt đầu thấy ngán Lulu gần bằng Cleo rồi. Gã mường tượng ra cảnh một nữ nghệ sĩ dương cầm, nữ ca sĩ soprano, nghệ sĩ múa rối hay người biểu diễn độc tấu cưa âm nhạc của đoàn Chautauqua, gã mường tượng ra một cuộc hội ngộ bất ngờ đầy xúc động dưới ánh sáng hổ phách dưới mái vạt lều bạt, sự nhận ra nhau giữa những tâm hồn đồng điệu cao cả và cô độc...</p>
+<p class="para-vi-sub">Gã vô cùng phấn khích trước cuộc phiêu lưu sắp tới: nào tiền bạc, danh tiếng ở những chân trời mới, và những đám đông mà gã sẽ chẳng cần phải vắt óc nghĩ ra những trải nghiệm cá nhân mới mẻ nào. Biết đâu gã lại tìm được một người bạn tri kỷ là phụ nữ, người có thể thấu hiểu gã và mang lại cho thiên tài vững chãi của gã cái nét mềm mại dịu dàng của phái đẹp. Gã thừa nhận rằng bản thân đã bắt đầu thấy ngán Lulu gần bằng Cleo rồi. Gã mường tượng ra cảnh một nữ nghệ sĩ dương cầm, nữ ca sĩ soprano, nghệ sĩ nói tiếng bụng hay người biểu diễn độc tấu cưa âm nhạc của đoàn Chautauqua, gã mường tượng ra một cuộc hội ngộ bất ngờ đầy xúc động dưới ánh sáng hổ phách dưới mái vạt lều bạt, sự nhận ra nhau giữa những tâm hồn đồng điệu cao cả và cô độc...</p>
 
 <p class="para-en">And he found it of course.</p>
 
@@ -228,7 +228,7 @@
 
 <p class="para-en">Elmer’s metaphysical lecture, entitled “Whoa Up, Youth!” with its counsel about abstinence, chastity, industry, and honesty, its heaven-vaulting poetic passage about Love (the only bow on life’s dark cloud, the morning and the evening star), and its anecdote of his fight to save a college-mate named Jim from drink and atheism, became one of the classics among Chautauqua masterpieces.</p>
 
-<p class="para-vi-sub">Bài thuyết giảng siêu hình của Elmer, mang tựa đề “Kìa, Hỡi Tu Tuổi Trẻ!” cùng những lời khuyên can về sự tiết chế, đức tiết hạnh, sự chăm chỉ và tính trung thực, với đoạn văn thơ bay bổng chạm đến vòm trời về Tình Yêu (chiếc cầu vồng duy nhất trên mây đen cuộc đời, ngôi sao ban mai và ngôi sao buổi chiều hôm), cùng giai thoại về trận chiến cứu một người bạn học đại học tên là Jim thoát khỏi men rượu và chủ nghĩa vô thần, đã trở thành một trong những tác phẩm kinh điển thuộc hàng kiệt tác của hệ thống Chautauqua.</p>
+<p class="para-vi-sub">Bài thuyết giảng siêu hình của Elmer, mang tựa đề “Dừng Lại Đi, Hỡi Tuổi Trẻ!” cùng những lời khuyên can về sự tiết chế, đức tiết hạnh, sự chăm chỉ và tính trung thực, với đoạn văn thơ bay bổng chạm đến vòm trời về Tình Yêu (chiếc cầu vồng duy nhất trên mây đen cuộc đời, ngôi sao ban mai và ngôi sao buổi chiều hôm), cùng giai thoại về trận chiến cứu một người bạn học đại học tên là Jim thoát khỏi men rượu và chủ nghĩa vô thần, đã trở thành một trong những tác phẩm kinh điển thuộc hàng kiệt tác của hệ thống Chautauqua.</p>
 
 <p class="para-en">And Elmer better than anyone else among the Talent (except perhaps the gentleman who played national anthems on water glasses, a Lettish gentleman innocent of English) sidestepped on the question of the <abbr epub:type="z3998:initialism">K.K.K.</abbr></p>
 

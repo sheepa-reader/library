@@ -2,7 +2,7 @@
 
 ### I
 
-Suốt nhiều năm trời, tình trạng tội lỗi mà Elmer Gantry và Jim Lefferts đang đắm chìm đã gieo rắc nỗi thất vọng đầy mê hoặc vào những trái tim Cơ Đốc tại Đại học Terwillinger. Chẳng có buổi phục hưng nào lại không phóng những mũi tên tẩm đầy diêm sinh nhắm vào bộ đôi này, dẫu phần lớn thời gian họ vắng mặt. Chẳng có lời cầu nguyện nào trong các buổi họp của Hiệp hội Thanh niên Cơ Đốc lại không trăn sở trước sự ngu ngốc đến ngỡ ngàng của họ.
+Suốt nhiều năm trời, tình trạng tội lỗi mà Elmer Gantry và Jim Lefferts đang đắm chìm đã gieo rắc nỗi thất vọng đầy mê hoặc vào những trái tim Cơ Đốc tại Đại học Terwillinger. Chẳng có buổi phục hưng nào lại không phóng những mũi tên tẩm đầy diêm sinh nhắm vào bộ đôi này, dẫu phần lớn thời gian họ vắng mặt. Chẳng có lời cầu nguyện nào trong các buổi họp của Hiệp hội Thanh niên Cơ Đốc lại không trăn trở trước sự ngu ngốc đến ngỡ ngàng của họ.
 
 Elmer từng có biểu hiện nhăn mặt khi Hiệu trưởng kiêm Mục sư, Tiến sĩ Willoughby Quarles tỏ ra vô cùng xuất chúng với những thông điệp tại buổi lễ nguyện ban sáng, nhưng Jim đã kìm kẹp gã vững vàng trong đức tin của sự vô thần.
 
@@ -24,11 +24,11 @@ Các giảng viên từng theo dõi bước chân Elmer vào lớp với nỗi b
 
 Gã liên tục trấn an Jim rằng mình chẳng gặp nguy hiểm gì cả, nhưng Jim lại cảm thấy lo lắng, và bản thân Elmer lại càng hoảng sợ hơn qua mỗi giờ trôi qua, với mỗi lời chào mới: “Chúng tôi rất cần cậu đồng hành cùng chúng tôi, anh bạn già ạ... thế giới này đang cần cậu!”
 
-Jim có lý do để lo sợ. Elmer vẫn luôn có nguy cơ từ bỏ những trò vui khoái khẩu của mình, không hẳn là từ bỏ hoàn toàn, mà là phải vã mồ hôi hột sau khi tận hưởng chúng. Nếu không có Jim và những nhận xét sắc sảo của cậu về những nữ sinh sùng đạo hay cầu nguyện công khai và vuốt ngược mái tóc sang hai bên để ra điều thanh cao từ những chiếc trán dô như quả trứng, thì rất có thể một trong những mỹ nhân nhân danh đạo đức ấy đã tóm được gã Elmer lười nhác và dễ dãi này nhờ vào sự gần gũi.
+Jim có lý do để lo sợ. Elmer vẫn luôn có nguy cơ từ bỏ những trò vui khoái khẩu của mình, không hẳn là từ bỏ hoàn toàn, mà là phải vã mồ hôi hột sau khi tận hưởng chúng. Nếu không có Jim và những nhận xét sắc sảo của cậu về những nữ sinh sùng đạo hay cầu nguyện công khai và vuốt ngược mái tóc sang hai bên để ra điều thanh cao từ những chiếc trán dô như quả trứng, thì rất có thể một trong những mỹ nhân nhân danh đạo đức ấy đã tóm được gã Elmer háo sắc và dễ dãi này nhờ vào sự gần gũi.
 
 Một thiếu nữ kinh khủng đến từ Mexico, bang Missouri, từng hay nài nỉ Jim “kể những ý tưởng buồn cười về tôn giáo của cậu ta”, rồi cười khanh khách đầy vẻ sùng đạo, trong khi nghẹn ngào thốt lên: “Ôi, cậu đúng là đáng yêu quá thể! Cậu chẳng hề có ý thật trong những gì cậu nói đâu. Cậu chỉ muốn làm hàng thôi!” Cô ta có cái nhìn liếc xéo đầy vẻ đánh lừa mà thực chất chẳng hứa hẹn bất cứ điều gì có lợi cho bước đường tiến tới hôn nhân, và nếu không có sự cản trở của Jim, cô ta rất có thể đã dẫn dụ Elmer vào một cuộc đính ước.
 
-Ngôi nhà thờ và trường Chúa nhật tại Thị trấn Paris, bang Kansas của Elmer, một cộng đồng gồm chín trăm người gốc Đức và Vermont theo phái truyền giáo, đã nuôi dưỡng trong gã một nỗi sợ hãi đối với cỗ máy tôn giáo mà gã không bao giờ có thể rũ bỏ, thứ đã kìm hãm gã khỏi những hành động hợp lý như nện cho Eddie Fislinger một trận nhừ tử. Ngôi nhà thờ Báp-tít nhỏ bé với bức tường trắng bệch ấy từng là trung tâm của mọi cảm xúc trong gã, ngoại trừ chuyện quậy phá, cơn đói, sự buồn ngủ và ái tình. Và ngay cả những cảm xúc ấy cũng đều hiện diện trong Ngôi Nhà của Chúa, dưới hình thức những chiếc đinh ghim trên đệm ghế, những buổi tiệc truyền giáo với bánh gà và bánh ngọt dâng hiến, những bài giảng đưa người ta vào giấc ngủ, cùng sự kề cận của những cô bé mềm mại trong lớp vải muslin mỏng manh. Nhưng nghệ thuật, tình cảm và sự ủy mị, đối với Elmer, tất cả đều gắn liền vĩnh cửu với nhà thờ mà thôi.
+Ngôi nhà thờ và trường Chúa nhật tại Thị trấn Paris, bang Kansas của Elmer, một cộng đồng gồm chín trăm người gốc Đức và Vermont theo phái truyền giáo, đã nuôi dưỡng trong gã một nỗi sợ hãi đối với cỗ máy tôn giáo mà gã không bao giờ có thể rũ bỏ, thứ đã kìm hãm gã khỏi những hành động hợp lý như nện cho Eddie Fislinger một trận nhừ tử. Ngôi nhà thờ Báp-tít nhỏ bé với bức tường trắng bệch ấy từng là trung tâm của mọi cảm xúc trong gã, ngoại trừ chuyện quậy phá, cơn đói, sự buồn ngủ và ái tình. Và ngay cả những cảm xúc ấy cũng đều hiện diện trong Ngôi Nhà của Chúa, dưới hình thức những chiếc đinh ghim trên đệm ghế, những buổi tiệc truyền giáo với bánh gà và bánh bông lan thiên thần, những bài giảng đưa người ta vào giấc ngủ, cùng sự kề cận của những cô bé mềm mại trong lớp vải muslin mỏng manh. Nhưng nghệ thuật, tình cảm và sự ủy mị, đối với Elmer, tất cả đều gắn liền vĩnh cửu với nhà thờ mà thôi.
 
 Ngoại trừ các ban nhạc gánh xiếc, những cuộc diễu hành Ngày Độc lập, và tiếng hát vang lên với bài “Columbia, the Gem of the Ocean” cùng “Jingle Bells” ở trường học, tất cả thứ âm nhạc mà Elmer thời niên thiếu từng được nghe đều xuất phát từ nhà thờ.
 
@@ -60,7 +60,7 @@ Và buổi sáng tồi tệ khi chính vị mục sư, Mục sư Wilson Hinckley
 
 Và những vị mục sư qua đường khác; Mục sư Organdy, kẻ đã lợi dụng gã cưa gỗ không công cho ông ta; Mục sư Blunt, kẻ rình rập sau các nhà kho để tóm cổ gã vào đêm hội Halloween; Mục sư Ingle, người quá nhiệt thành nhưng còn trẻ và thực sự là một con người bằng xương bằng thịt, kẻ đã đẽo những chiếc còi bằng cành liễu cho gã.
 
-Và buổi sáng khi Elmer giấu một chiếc đồng hồ báo thức đằng sau chiếc đàn ống và nó kêu lên oang oang, đầy hoành tráng, ngay lúc vị giám thị (Tiến sĩ Prouty, nha sĩ) đang thỏ thẻ rằng: “Bây giờ xin tất cả chúng ta hãy hết sức tĩnh lặng khi Sơ Holbrick dẫn dắt chúng ta cầu nguyện.”
+Và buổi sáng khi Elmer giấu một chiếc đồng hồ báo thức đằng sau chiếc đàn ống và nó kêu lên oang oang, đầy hoành tráng, ngay lúc vị giám thị (Bác sĩ Prouty, nha sĩ) đang thỏ thẻ rằng: “Bây giờ xin tất cả chúng ta hãy hết sức tĩnh lặng khi Sơ Holbrick dẫn dắt chúng ta cầu nguyện.”
 
 Và lúc nào cũng vậy, ba chiếc ghế bành đặt sau bục giảng, những chiếc ghế bành cứng nhắc đầy uy quyền bọc nhung vàng với đường viền bằng gỗ sồi chạm trổ, mà gã thầm thấy lo lắng rằng chúng đang chờ đợi Đức Chúa Cha, Đức Chúa Con và Chúa Thánh Thần.
 
@@ -106,7 +106,7 @@ Nói chung, cậu còn tỏ ra nhiệt tình và gây mệt mỏi hơn cả Eddi
 
 Những đêm Elmer khao khát được chìm vào giấc ngủ thì Jim lại tranh cãi; những buổi sáng khi Elmer đáng lẽ phải chuẩn bị bài môn lịch sử thì Jim lại lớn tiếng đọc sách của Ingersoll và Thomas Paine<a class="noteanchor" epub:type="noteref" href="footnotes.xhtml#ftn1">[1]</a>.
 
-“Mày định giải thích chuyện này thế nào, mày định giải thích nó ra sao hả?” Jim nài nỉ. “Sách Phục Luật Mục có chép rằng Chúa đã bắt lũ Do Thái khốn kiếp đó lang thang trong sa mạc suốt bốn mươi năm trời mà giày dép của chúng thậm chí còn chẳng mòn. Sách thánh <i>nói</i> thế cơ mà, rành rành trong Kinh Thánh đấy nhé. Mày có tin nổi chuyện như thế không? Và mày có tin rằng Samson mất hết sức mạnh chỉ vì cô bồ của hắn cắt đi mái tóc của hắn không? Mày có tin không, hử? Mày nghĩ tóc dính líu gì đến sức mạnh của hắn cơ chứ?”
+“Mày định giải thích chuyện này thế nào, mày định giải thích nó ra sao hả?” Jim nài nỉ. “Sách Phục Truyền Luật Lệ Ký có chép rằng Chúa đã bắt lũ Do Thái khốn kiếp đó lang thang trong sa mạc suốt bốn mươi năm trời mà giày dép của chúng thậm chí còn chẳng mòn. Sách thánh <i>nói</i> thế cơ mà, rành rành trong Kinh Thánh đấy nhé. Mày có tin nổi chuyện như thế không? Và mày có tin rằng Samson mất hết sức mạnh chỉ vì cô bồ của hắn cắt đi mái tóc của hắn không? Mày có tin không, hử? Mày nghĩ tóc dính líu gì đến sức mạnh của hắn cơ chứ?”
 
 Jim rảo bước tiến lùi trong căn phòng ngột ngạt, đá thốc vào những chiếc ghế, đôi mắt vốn dĩ ôn hòa nay hừng hực vẻ sốt sắng, ngón trỏ chỉ chực giơ lên đầy phẫn nộ, trong khi Elmer ngồi còng lưng bên mép giường, hai tay ôm trán, có phần tận hưởng cảm giác linh hồn mình đang được tranh giành.
 

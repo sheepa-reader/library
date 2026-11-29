@@ -16,7 +16,7 @@ Chà, gã bèn gợi ý với Sharon, sao cô không biến việc chữa bệnh
 
 “Chắc chắn là em có chứ! Chẳng phải em rất có năng lực tâm linh sao? Cược với em đấy. Cứ làm tới đi. Chúng ta có thể tổ chức vài buổi chữa bệnh xem sao. Anh cá là tiền quyên góp sẽ phá vỡ mọi kỷ lục, và chúng ta sẽ thỏa thuận rõ ràng với các ban đại diện địa phương rằng chúng ta sẽ được hưởng toàn bộ số tiền vượt mức quy định, chưa kể đến khoản tiền quyên góp vào ngày cuối cùng.”
 
-“Thôi được, chúng ta có thể thử một buổi xem sao. Dĩ nhiên là Chúa có thể đã ban cho em những năng khiếu đặc biệt theo hướng đó, và mọi vinh quang đều thuộc về Ngài, ồ, chúng ta ghé vào đây làm một ly kem soda đi, em <i>rất</i> thích kem chuối chia đôi, mong là không ai nhìn thấy em, dù sao thì tối nay em cũng thấy phấn chấn muốn khiêu vũ, dù thế nào đi nữa chúng ta sẽ bàn kỹ hơn về khả năng chữa bệnh, em sẽ ngâm mình trong bồn nước nóng ngay khi về đến nhà với muối tắm losh, thật nhiều, thật nhiều muối tắm losh.”
+“Thôi được, chúng ta có thể thử một buổi xem sao. Dĩ nhiên là Chúa có thể đã ban cho em những năng khiếu đặc biệt theo hướng đó, và mọi vinh quang đều thuộc về Ngài, ồ, chúng ta ghé vào đây làm một ly kem soda đi, em <i>rất</i> thích kem chuối chia đôi, mong là không ai nhìn thấy em, dù sao thì tối nay em cũng thấy phấn chấn muốn khiêu vũ, dù thế nào đi nữa chúng ta sẽ bàn kỹ hơn về khả năng chữa bệnh, em sẽ ngâm mình trong bồn nước nóng ngay khi về đến nhà với đủ thứ muối tắm — thật nhiều, thật nhiều vô kể.”
 
 Thành công đạt được vô cùng to lớn.
 
@@ -224,7 +224,7 @@ Bên trong khu nhà bến tàu trông giống như một cái nhà kho; những 
 
 Một cây thánh giá bằng gỗ sơn trắng đứng sững cạnh bục giảng.
 
-Đó là một đêm oi ả, nhưng qua những cánh cửa mở dọc theo bến tàu, những cơn gió mát rượi lùa vào, mang theo tiếng sóng vỗ rì rào và âm thanh tiếng vỗ cánh khi bầy đàn mòng biển giật mình bay vụt khỏi ổ ngủ. Ai nấy đều cảm nhận được một niềm hân hoan dâng trào trong không gian ấy, một điềm báo về những phép màu sắp xuất hiện.
+Đó là một đêm oi ả, nhưng qua những cánh cửa mở dọc theo bến tàu, những cơn gió mát rượi lùa vào, mang theo tiếng sóng vỗ rì rào và âm thanh tiếng vỗ cánh khi đàn mòng biển giật mình bay vụt khỏi ổ ngủ. Ai nấy đều cảm nhận được một niềm hân hoan dâng trào trong không gian ấy, một điềm báo về những phép màu sắp xuất hiện.
 
 Trước giờ cử hành buổi lễ, ê-kíp truyền giáo ở hậu trường đang vô cùng phấn khích chẳng khác nào một đoàn kịch trong đêm diễn ra mắt. Họ nháo nhác chạy đi khắp nơi chẳng vì mục đích cụ thể nào, vấp ngã vào chân nhau và thì thầm: “Này... trời ơi... trời ơi...” Cho đến phút chót, Adelbert Shoop vẫn đang đưa ra những chỉ dẫn thừa thãi cho cô nữ nghệ sĩ piano mới, người vừa được gọi gấp bằng điện tín từ Philadelphia lên để thay thế Lily Anderson. Cô ta ra điều sùng đạo lắm, nhưng Elmer nhận ra đó là một ả tiểu thư tóc tai bồng bềnh xinh xắn với đôi mắt đưa tình.
 

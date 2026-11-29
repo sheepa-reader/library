@@ -74,7 +74,7 @@
 
 <p class="para-en">The Schoenheim church was a dingy brown box with a toy steeple, in a settlement consisting of the church, the station, a blacksmith shop, two stores, and half a dozen houses. But at least thirty buggies were gathered along the rutty street or in the carriage-sheds behind the church; at least seventy people had come to inspect their new pastor; and they stood in gaping circles, staring between frosty damp mufflers and visored fur caps.</p>
 
-<p class="para-vi-sub">Nhà thờ làng Schoenheim là một khối hộp màu nâu xám kỹ lưỡng với cái tháp chuông đồ chơi, nằm lọt thỏm trong một khu dân cư chỉ gồm nhà thờ, ga tàu, một xưởng rèn, hai cửa hiệu và chừng nửa tá ngôi nhà. Thế nhưng có ít nhất ba mươi cỗ xe ngựa đang đậu dọc theo con đường lầy lội hoặc trong các mái che xe ngựa phía sau nhà thờ, ít nhất bảy mươi con người đã có mặt để diện kiến vị mục sư mới của họ, và họ đứng thành những vòng tròn ngơ ngác, trân trân nhìn nhau qua những chiếc khăn quàng cổ ẩm ướt vì sương giá cùng những chiếc mũ lông có vành.</p>
+<p class="para-vi-sub">Nhà thờ làng Schoenheim là một khối hộp màu nâu xỉn tồi tàn với cái tháp chuông đồ chơi, nằm lọt thỏm trong một khu dân cư chỉ gồm nhà thờ, ga tàu, một xưởng rèn, hai cửa hiệu và chừng nửa tá ngôi nhà. Thế nhưng có ít nhất ba mươi cỗ xe ngựa đang đậu dọc theo con đường lầy lội hoặc trong các mái che xe ngựa phía sau nhà thờ, ít nhất bảy mươi con người đã có mặt để diện kiến vị mục sư mới của họ, và họ đứng thành những vòng tròn ngơ ngác, trân trân nhìn nhau qua những chiếc khăn quàng cổ ẩm ướt vì sương giá cùng những chiếc mũ lông có vành.</p>
 
 <p class="para-en">“I’m scared to death!” murmured Frank, as they strode up the one street from the station, but Elmer felt healthy, proud, expansive. His own church, small but somehow﻿—somehow different from these ordinary country meetinghouses﻿—quite a nice-shaped steeple﻿—not one of those shacks with no steeple at all! And his people, waiting for him, their attention flowing into him and swelling him﻿—</p>
 
@@ -86,7 +86,7 @@
 
 <p class="para-en">A red-faced moustached man swaggered up to greet them, “Brother Gantry? And Brother Shallard? I’m Barney Bains, one of the deacons. Pleased to meet you. The Lord give power to your message. Some time since we had any preachin’ here, and I guess we’re all pretty hungry for spiritual food and the straight gospel. Bein’ from Mizpah, I guess there’s no danger you boys believe in this open communion!”</p>
 
-<p class="para-vi-sub">Một gã đàn ông mặt đỏ lựng, để ria mép nghênh ngang bước đến chào đón họ: “Sư huynh Gantry? Còn Sư huynh Shallard đây phải không? Tôi là Barney Bains, một trong các chấp sự. Rất vui được gặp các anh. Nguyền xin Chúa ban sức mạnh cho thông điệp của các anh. Đã lâu rồi chúng ta không có buổi giảng đạo nào ở đây, và tôi đoán tất cả chúng ta đều đang rất khao khát lương thực tâm linh cùng giáo lý thuần khiết. Đến từ Chủng viện Thần học Mizpah, tôi đoán chắc các cậu không đời nào tin vào thứ Tiệc Thánh khép kín này đâu nhỉ.”</p>
+<p class="para-vi-sub">Một gã đàn ông mặt đỏ lựng, để ria mép nghênh ngang bước đến chào đón họ: “Sư huynh Gantry? Còn Sư huynh Shallard đây phải không? Tôi là Barney Bains, một trong các chấp sự. Rất vui được gặp các anh. Nguyền xin Chúa ban sức mạnh cho thông điệp của các anh. Đã lâu rồi chúng ta không có buổi giảng đạo nào ở đây, và tôi đoán tất cả chúng ta đều đang rất khao khát lương thực tâm linh cùng giáo lý thuần khiết. Đến từ Chủng viện Thần học Mizpah, tôi đoán chắc các cậu không đời nào tin vào thứ Tiệc Thánh mở rộng này đâu nhỉ.”</p>
 
 <p class="para-en">Frank had begun to worry, “Well, what I feel is﻿—” when Elmer interrupted him with a very painful bunt in the side, and chanted with holy joy:</p>
 
@@ -94,7 +94,7 @@
 
 <p class="para-en">“Pleased meet you, Brother Bains. Oh, Brother Shallard and I are absolutely sound both on immersion and close communion. We trust you will pray for us, Brother, that the Holy Ghost may be present in this work today, and that all the brethren may rejoice in a great awakening and a bountiful harvest!”</p>
 
-<p class="para-vi-sub">“Rất vui được gặp ông, Sư huynh Bains. Ồ, Sư huynh Shallard và tôi hoàn toàn vững vàng cả về Phép báp-têm dìm mình lẫn Tiệc Thánh khép kín. Chúng tôi tin rằng ông sẽ cầu nguyện cho chúng tôi, thưa Sư huynh, để Chúa Thánh Thần hiện diện trong công việc hôm nay, và để tất cả các sư huynh đều có thể hân hoan trong một sự thức tỉnh vĩ đại cùng một mùa gặt bội thu.”</p>
+<p class="para-vi-sub">“Rất vui được gặp ông, Sư huynh Bains. Ồ, Sư huynh Shallard và tôi hoàn toàn vững vàng cả về Phép báp-têm dìm mình lẫn Tiệc Thánh mở rộng. Chúng tôi tin rằng ông sẽ cầu nguyện cho chúng tôi, thưa Sư huynh, để Chúa Thánh Thần hiện diện trong công việc hôm nay, và để tất cả các sư huynh đều có thể hân hoan trong một sự thức tỉnh vĩ đại cùng một mùa gặt bội thu.”</p>
 
 <p class="para-en">Deacon Bains and all who heard him muttered, saint to saint, “He’s pretty young yet, but he’s got the right idee. I’m sure we’re going to have real rousing preaching. Don’t think much of Brother Shallard, though. Kind of a nice-looking young fella, but dumm in the head. Stands there like a bump on a log. Well, he’s good enough to teach the kids in Sunday School.”</p>
 
@@ -190,13 +190,13 @@
 
 <p class="para-en">He did not congratulate Frank on having overcome his dread of stolid country audiences (Frank had always lived in cities) or on having made Solomon’s temple not merely a depressing object composed of a substance called “cubits” but an actual shrine in which dwelt an active and terrifying god.</p>
 
-<p class="para-vi-sub">Gã chẳng thèm chúc mừng anh vì đã vượt qua được nỗi sợ hãi trước những cử tọa nhà quê đờ đẫn (anh vốn sống ở thành phố) hay vì đã biến ngôi đền của Solomon thành không chỉ một đối tượng chán ngắt cấu thành từ một thứ chất liệu gọi là cẩm thạch mà là một đền thờ thực sự nơi ngự trị của một vị thần linh sống động và đầy kinh hoàng.</p>
+<p class="para-vi-sub">Gã chẳng thèm chúc mừng anh vì đã vượt qua được nỗi sợ hãi trước những cử tọa nhà quê đờ đẫn (anh vốn sống ở thành phố) hay vì đã biến ngôi đền của Solomon thành không chỉ một đối tượng chán ngắt cấu thành từ một thứ đơn vị gọi là cu-bít mà là một đền thờ thực sự nơi ngự trị của một vị thần linh sống động và đầy kinh hoàng.</p>
 
 ### III
 
 <p class="para-en">For two Sundays now Elmer had striven to impress Lulu not only as an efficient young prophet but as a desirable man. There were always too many people about. Only once did he have her alone. They walked half a mile then to call on a sick old woman. On their way Lulu had fluttered at him (gray-and-white kitten in a close bonnet of soft fuzzy gray, which he wanted to stroke).</p>
 
-<p class="para-vi-sub">Đã hai tuần Chúa nhật liền, Elmer ráng sức gây ấn tượng với Lulu không chỉ như một nhà tiên tri trẻ tuổi tài năng mà còn như một người đàn ông đáng khao khát. Xung quanh lúc nào cũng đông người quá mức. Chỉ có đúng một lần gã có được cô độc quyền. Hôm đó họ đi bộ nửa dặm để thực hiện Ơn Kêu Gọi thăm một cụ già đang đau ốm. Trên đường đi, Lulu cứ ríu rít bên gã, hệt như một con mèo con xám trắng đội chiếc mũ trùm đầu ôm sát bằng vải lông mềm mại màu xám, khiến gã chỉ muốn đưa tay vuốt ve.</p>
+<p class="para-vi-sub">Đã hai tuần Chúa nhật liền, Elmer ráng sức gây ấn tượng với Lulu không chỉ như một nhà tiên tri trẻ tuổi tài năng mà còn như một người đàn ông đáng khao khát. Xung quanh lúc nào cũng đông người quá mức. Chỉ có đúng một lần gã có được cô độc quyền. Hôm đó họ đi bộ nửa dặm để đến thăm một cụ già đang đau ốm. Trên đường đi, Lulu cứ ríu rít bên gã, hệt như một con mèo con xám trắng đội chiếc mũ trùm đầu ôm sát bằng vải lông mềm mại màu xám, khiến gã chỉ muốn đưa tay vuốt ve.</p>
 
 <p class="para-en">“I suppose you’re just bored to death by my sermons,” he fished.</p>
 
@@ -826,7 +826,7 @@
 
 <p class="para-en">“We’ll both go up, right away. But this thing upset me so! Wouldn’t think a big clumsy like me could be such a sensitive chump, would you!”</p>
 
-<p class="para-vi-sub">“Chúng ta sẽ cùng lên ngay bây giờ. Nhưng chuyện này làm em bối rối quá. Anh không nghĩ một kẻ vụng về cục mịch như mình lại có thể là một gã khờ nhạy cảm đến thế đâu, đúng không.”</p>
+<p class="para-vi-sub">“Chúng ta sẽ cùng lên ngay bây giờ. Nhưng chuyện này làm anh bối rối quá. Em không nghĩ một gã vụng về cục mịch như anh lại có thể là một gã khờ nhạy cảm đến thế đâu, đúng không.”</p>
 
 <p class="para-en">He drew her close. She snuggled beside him, unstruggling, sighing:</p>
 

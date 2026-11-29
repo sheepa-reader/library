@@ -4,7 +4,7 @@
 
 Tại tòa án, Elmer đã đạt được bản án kết tội mười sáu trong số hai mươi bảy kẻ đồi bại mà gã cho bắt giữ, kèm theo bản án bổ sung sáu tháng tù giam dành cho Oscar Hochlauf vì tội chống người thi hành công vụ cùng hành vi sử dụng ngôn từ thô tục, nguyền rủa. Viên thẩm phán cất lời tán dương gã, ngài thị trưởng rộng lượng tha thứ cho gã, viên cảnh sát trưởng bắt tay gã và ngỏ lời mời gã sử dụng một đội cảnh sát bất cứ lúc nào gã muốn, và một vài phóng viên trẻ tuổi thậm chí không buồn đưa tay che miệng cười mỉm nữa.
 
-Tệ nạn ở Zenith coi như đã bị quét sạch. Phải mất tròn ba mươi ngày thì đám phụ nữ lẳng lơ mới thực sự quay trở lại đường đua kiếm sống, mặc dù những người quản ngục lịch thiệp tại nhà tù lao động vẫn thỉnh thoại thả vài cô ra ngoài vào ban đêm.
+Tệ nạn ở Zenith coi như đã bị quét sạch. Phải mất tròn ba mươi ngày thì đám phụ nữ lẳng lơ mới thực sự quay trở lại đường đua kiếm sống, mặc dù những người quản ngục lịch thiệp tại nhà tù lao động vẫn thỉnh thoảng thả vài cô ra ngoài vào ban đêm.
 
 Giờ đây, vào mỗi tối Chúa nhật, rất nhiều người đành ngậm ngùi quay về vì không còn chỗ chen chân trước cửa nhà thờ của Elmer. Cho dù bài giảng không phải lúc nào cũng xoay quanh chủ đề tệ nạn xã hội, thì ít nhất họ cũng được thưởng thức những khúc solo kèn saxophone và cùng hòa giọng hát bài “Sẽ có một đêm rực lửa tại thị trấn cổ này”. Và có lần họ còn được giải trí bởi một nghệ sĩ tung hứng chuyên nghiệp đeo tấm biển trước ngực (đó là ý tưởng của chính Elmer) tuyên bố rằng ông ta đại diện cho “Lời của Chúa”, người này đã biểu diễn cho họ thấy việc nhấc bổng những khối tạ mang các nhãn hiệu biểu tượng như “Tội lỗi”, “Nỗi buồn”, “Sự dốt nát” và “Đạo Giáo hoàng” dễ dàng đến thế nào.
 
@@ -80,11 +80,11 @@ Rigg đã lái xe về nhà. Elmer ngồi một mình trên hiên rộng của C
 
 Thực ra Elmer chẳng quen ai trong số họ, ngoại trừ vài người mặt quen quen.
 
-“Tr trời ạ, rồi có ngày ta cũng sẽ chen chân vào được giới thượng lưu này thôi! Phải tính toán cho cẩn thận, ra dáng kiêu kỳ chút, chứ đừng có sà vào làm quen vội vàng quá.”
+“Trời ạ, rồi có ngày ta cũng sẽ chen chân vào được giới thượng lưu này thôi! Phải tính toán cho cẩn thận, ra dáng kiêu kỳ chút, chứ đừng có sà vào làm quen vội vàng quá.”
 
 Một nhóm đàn ông trông có vẻ trọng vọng độ tuổi ngũ tuần, ngồi gần đó, đang bàn luận về nghệ thuật và chính sách công. Vừa lắng nghe, Elmer vừa thầm đúc kết, “Ừ, Rigg nói chuẩn đấy. Kia đúng là những tay cừ khôi ở Câu lạc bộ Rotary; những quý ông thanh cao, có học thức, thực sự kiếm bộn tiền; cực kỳ tháo vát trong kinh doanh mà vẫn đề cao những lý tưởng cao đẹp nhất. Nhưng họ vẫn chưa đạt tới đẳng cấp của mấy Tay Lớn thực thụ này.”
 
-Bị cuốn hút hoàn toàn, gã chú ý lắng nghe những bậc tài phiệt ấy, nào là một nhà môi giới trái phiếu, một chủ mỏ khoáng sản, một luật sư, một đại gia gỗ lậu:
+Bị cuốn hút hoàn toàn, gã chú ý lắng nghe những bậc tài phiệt ấy, nào là một nhà môi giới trái phiếu, một chủ mỏ khoáng sản, một luật sư, một đại gia ngành gỗ:
 
 “Vâng, thưa các anh, điều mà đất nước nói chung không hiểu là việc ổn định đồng bảng Anh đang mang lại tác động tốt cho thương mại của chúng ta với nước Anh...”
 
@@ -110,13 +110,13 @@ Elmer từng lên kế hoạch dành trọn tháng Tám ở cùng gia đình t�
 
 Gã giải thích với vợ rằng nghĩa vụ đang vẫy gọi, rồi chuồn nhanh chóng, chỉ kịp ghé qua thư viện công cộng để mượn vài cuốn sách tiểu luận truyền cảm hứng nhằm làm tài liệu chuẩn bị cho bài diễn thuyết Chautauqua của mình.
 
-Gã vô cùng phấn khích trước cuộc phiêu lưu sắp tới: nào tiền bạc, danh tiếng ở những chân trời mới, và những đám đông mà gã sẽ chẳng cần phải vắt óc nghĩ ra những trải nghiệm cá nhân mới mẻ nào. Biết đâu gã lại tìm được một người bạn tri kỷ là phụ nữ, người có thể thấu hiểu gã và mang lại cho thiên tài vững chãi của gã cái nét mềm mại dịu dàng của phái đẹp. Gã thừa nhận rằng bản thân đã bắt đầu thấy ngán Lulu gần bằng Cleo rồi. Gã mường tượng ra cảnh một nữ nghệ sĩ dương cầm, nữ ca sĩ soprano, nghệ sĩ múa rối hay người biểu diễn độc tấu cưa âm nhạc của đoàn Chautauqua, gã mường tượng ra một cuộc hội ngộ bất ngờ đầy xúc động dưới ánh sáng hổ phách dưới mái vạt lều bạt, sự nhận ra nhau giữa những tâm hồn đồng điệu cao cả và cô độc...
+Gã vô cùng phấn khích trước cuộc phiêu lưu sắp tới: nào tiền bạc, danh tiếng ở những chân trời mới, và những đám đông mà gã sẽ chẳng cần phải vắt óc nghĩ ra những trải nghiệm cá nhân mới mẻ nào. Biết đâu gã lại tìm được một người bạn tri kỷ là phụ nữ, người có thể thấu hiểu gã và mang lại cho thiên tài vững chãi của gã cái nét mềm mại dịu dàng của phái đẹp. Gã thừa nhận rằng bản thân đã bắt đầu thấy ngán Lulu gần bằng Cleo rồi. Gã mường tượng ra cảnh một nữ nghệ sĩ dương cầm, nữ ca sĩ soprano, nghệ sĩ nói tiếng bụng hay người biểu diễn độc tấu cưa âm nhạc của đoàn Chautauqua, gã mường tượng ra một cuộc hội ngộ bất ngờ đầy xúc động dưới ánh sáng hổ phách dưới mái vạt lều bạt, sự nhận ra nhau giữa những tâm hồn đồng điệu cao cả và cô độc...
 
 Và tất nhiên, gã đã tìm thấy điều đó.
 
 ### III
 
-Bài thuyết giảng siêu hình của Elmer, mang tựa đề “Kìa, Hỡi Tu Tuổi Trẻ!” cùng những lời khuyên can về sự tiết chế, đức tiết hạnh, sự chăm chỉ và tính trung thực, với đoạn văn thơ bay bổng chạm đến vòm trời về Tình Yêu (chiếc cầu vồng duy nhất trên mây đen cuộc đời, ngôi sao ban mai và ngôi sao buổi chiều hôm), cùng giai thoại về trận chiến cứu một người bạn học đại học tên là Jim thoát khỏi men rượu và chủ nghĩa vô thần, đã trở thành một trong những tác phẩm kinh điển thuộc hàng kiệt tác của hệ thống Chautauqua.
+Bài thuyết giảng siêu hình của Elmer, mang tựa đề “Dừng Lại Đi, Hỡi Tuổi Trẻ!” cùng những lời khuyên can về sự tiết chế, đức tiết hạnh, sự chăm chỉ và tính trung thực, với đoạn văn thơ bay bổng chạm đến vòm trời về Tình Yêu (chiếc cầu vồng duy nhất trên mây đen cuộc đời, ngôi sao ban mai và ngôi sao buổi chiều hôm), cùng giai thoại về trận chiến cứu một người bạn học đại học tên là Jim thoát khỏi men rượu và chủ nghĩa vô thần, đã trở thành một trong những tác phẩm kinh điển thuộc hàng kiệt tác của hệ thống Chautauqua.
 
 Và Elmer, giỏi giang hơn bất kỳ ai khác trong số các tài năng (ngoại trừ có lẽ vị quý ông chơi quốc thiều trên những chiếc ly thủy tinh, một người gốc Latvia ngơ ngác hoàn toàn về tiếng Anh), đã lách khéo về vấn đề của hội <abbr epub:type="z3998:initialism">K.K.K.</abbr>
 

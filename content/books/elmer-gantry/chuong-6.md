@@ -2,7 +2,7 @@
 
 ### I
 
-Tiểu bang Winnemac nằm giữa Pittsburgh và Chicago, và tại Winnemac có thành phố Banjo, nơi người ta sản xuất ô tô và máy tẽ ngô.
+Tiểu bang Winnemac nằm giữa Pittsburgh và Chicago, và tại Winnemac, cách thành phố Zenith chừng một trăm dặm về phía nam, có thị trấn Babylon — một thị trấn gợi nhớ đến vùng New England hơn là miền Trung Tây.
 
 Nơi đây tọa lạc Chủng viện Thần học Mizpah của Giáo hội Báp-tít phương Bắc. (Ngoài ra còn có Chủng viện Thần học Báp-tít phương Nam ở Louisville, Chủng viện miền Đông ở Philadelphia, Chủng viện miền Tây Nam ở Fort Worth, Chủng viện Berkeley ở California, cùng nhiều nơi khác, tất thảy đều không ngừng sản sinh ra những thanh âm ồn ã, cuồng nhiệt và những chàng trai trẻ đầy nhiệt huyết.)
 
@@ -96,7 +96,7 @@ Horace Carp phẩy tay ra vẻ điệu đà: “Dĩ nhiên là không một kẻ
 
 “Tôi không thể kể cho anh nghe khi anh hỏi với cái giọng điệu giễu cợt đó đâu. Tôi tin rằng có những trải nghiệm thần bí mà người ta chỉ có thể lĩnh hội nếu thực sự được chọn lựa riêng.”
 
-“Ừm, tôi thì biết tại the sao mình lại có mặt ở đây”, Don Pickens lên tiếng. “Bố tôi bắt tôi đến đấy chứ.”
+“Ừm, tôi thì biết tại sao mình lại có mặt ở đây”, Don Pickens lên tiếng. “Bố tôi bắt tôi đến đấy chứ.”
 
 “Bố tôi cũng thế”, Horace Carp càu nhàu. “Nhưng điều tôi không sao hiểu nổi là: Tại sao bất cứ ai trong chúng ta lại chui vào một ngôi trường Báp-tít quái gở này nhỉ? Một giáo phái kinh khủng... toàn những cái nhà thờ cũ rích mốc meo như cái chuồng lợn, rồi đám đông cất tiếng hò hòa mấy bài thánh ca dốt nát, và mấy gã mục sư dài dòng văn tự luôn ném ra một ý tưởng sáng chói mới mẻ kiểu như ‘Tất cả những gì thế giới cần để giải quyết các vấn đề của mình là quay trở lại với phúc âm của Chúa Giê-su Ki-tô.’ Nhà thờ duy nhất đáng giá là nhà thờ Giám mục Anh giáo. Âm nhạc. Lễ phục. Những lời cầu nguyện trang nghiêm. Kiến trúc tuyệt mỹ. Sự uy nghi. Quyền lực. Tin tôi đi, ngay khi có cơ hội thoát thân, tôi sẽ chuyển sang theo phái Giám mục Anh giáo. Và khi đó tôi sẽ có địa vị xã hội, và có thể cưới được một cô vợ giàu có xinh đẹp.”
 
@@ -104,7 +104,7 @@ Horace Carp phẩy tay ra vẻ điệu đà: “Dĩ nhiên là không một kẻ
 
 “Tôi rất mừng khi nghe anh nói vậy đấy”, Eddie Fislinger ngạc nhiên thốt lên.
 
-“Bởi vì người Báp-tít và người Giám lý gom hết mọi kẻ đần độn... ngoại trừ những kẻ gia nhập Giáo hội Công giáo và các giáo phái lụp xụp khác... và thế là ngay cả anh, Horace, cũng có thể phăng phở qua mặt thiên hạ để làm một nhà tiên tri. Vẫn có một số người thông minh trong Giáo hội Giám mục Anh giáo và Giáo hội Cải cách, cùng với một vài bầy chiên theo phái Campbell, và họ sẽ soi mói kiểm tra anh. Dĩ nhiên tất cả những người theo phái Chấp sự cũng là lũ thiểu năng nốt, nhưng họ có một học thuyết chuẩn mực, và họ có thể giăng bẫy tóm lấy anh trong một phiên tòa dị giáo. Nhưng trong Giáo hội Báp-tít và Giáo hội Giám lý ấy hả, trời ơi. Đó mới là cái ổ lý tưởng cho những triết gia như tôi và mấy con cú mèo như anh, Eddie ạ. Tất cả những gì anh phải làm với người Báp-tít và người Giám lý, đúng như Cha Carp gợi ý...”
+“Bởi vì người Báp-tít và người Giám lý gom hết mọi kẻ đần độn... ngoại trừ những kẻ gia nhập Giáo hội Công giáo và các giáo phái lụp xụp khác... và thế là ngay cả anh, Horace, cũng có thể phăng phở qua mặt thiên hạ để làm một nhà tiên tri. Vẫn có một số người thông minh trong Giáo hội Giám mục Anh giáo và Giáo hội Cải cách, cùng với một vài bầy chiên theo phái Campbell, và họ sẽ soi mói kiểm tra anh. Dĩ nhiên tất cả những người theo phái Trưởng lão cũng là lũ thiểu năng nốt, nhưng họ có một học thuyết chuẩn mực, và họ có thể giăng bẫy tóm lấy anh trong một phiên tòa dị giáo. Nhưng trong Giáo hội Báp-tít và Giáo hội Giám lý ấy hả, trời ơi. Đó mới là cái ổ lý tưởng cho những triết gia như tôi và mấy con cú mèo như anh, Eddie ạ. Tất cả những gì anh phải làm với người Báp-tít và người Giám lý, đúng như Cha Carp gợi ý...”
 
 “Nếu anh đồng ý với tôi về bất cứ điều gì, tôi xin rút lại câu nói đó”, Horace bực bội đáp.
 
@@ -152,7 +152,7 @@ Nền giáo dục chính quy duy nhất của ông chỉ vỏn vẹn ở các tr
 
 Nhưng sẽ thật hoài công thương hại nếu thở dài ái ngại cho Sư huynh Karkis như một sinh viên nghèo đầy nghị lực. Ông chẳng có chút khát khao kiến thức nào nữa, ông chắc mẩm rằng bản thân đã thâu tóm tất cả rồi. Ông khinh bỉ các giảng viên là lũ dao động trong đức tin vì bị sách vở nhồi sọ, ông có thể “cầu nguyện át vía, gào thét áp đảo và cứu rỗi vượt qua cả đám bọn chúng.” Ông mong muốn có được tấm bằng của Chủng viện Thần học Mizpah đơn giản chỉ vì nó sẽ giúp ông kiếm được một công việc béo bở hơn, hay như ông tự hào khoe khoang bằng thứ vốn từ vựng lỗi thời từ năm 1850 mà ông vẫn thấy hoàn toàn phù hợp cho năm 1905, là nó sẽ “dẫn dắt ông bước vào một không gian phụng sự rộng lớn hơn.”
 
-“Này, mấy gã các cậu chẳng lẽ không biết làm gì khác ngoài việc ngồi tụm lại tranh cãi, bàn ra tán vào rồi kêu ca phàn nàn nữa hay sao?” ông quát lớn. “Chúa ơi, tớ có thể nghe thấy tiếng mấy cậu cãi nhau vang vọng tận cuối hành lang đấy. Sẽ tốt hơn cho mấy gã trẻ tuổi các cậu biết bao nếu chịu quên đi cái thói tranh cãi ra điều hiểu biết ấy và dành cả buổi tối quỳ gối cầu nguyện. Ôi dào, các cậu đúng là một đám công tử bột học đòi sang chảnh, nhưng rồi các cậu sẽ sáng mắt ra khi phải bước ra ngoài kia và vật lộn với lão Sa-tan để tranh giành những linh hồn chưa được cải đạo cho mà xem. Rốt cuộc thì mấy cái miệng dọc các cậu đang cãi nhau chuyện gì thế hả?”
+“Này, mấy gã các cậu chẳng lẽ không biết làm gì khác ngoài việc ngồi tụm lại tranh cãi, bàn ra tán vào rồi kêu ca phàn nàn nữa hay sao?” ông quát lớn. “Chúa ơi, tớ có thể nghe thấy tiếng mấy cậu cãi nhau vang vọng tận cuối hành lang đấy. Sẽ tốt hơn cho mấy gã trẻ tuổi các cậu biết bao nếu chịu quên đi cái thói tranh cãi ra điều hiểu biết ấy và dành cả buổi tối quỳ gối cầu nguyện. Ôi dào, các cậu đúng là một đám công tử bột học đòi sang chảnh, nhưng rồi các cậu sẽ sáng mắt ra khi phải bước ra ngoài kia và vật lộn với lão Sa-tan để tranh giành những linh hồn chưa được cải đạo cho mà xem. Rốt cuộc thì mấy cái miệng rộng các cậu đang cãi nhau chuyện gì thế hả?”
 
 “Harry bảo rằng”, Eddie Fislinger mếu máo, “trong Kinh Thánh chẳng có câu nào bắt buộc tín đồ Cơ Đốc phải có nhà thờ hay mục sư cả.”
 
@@ -178,7 +178,7 @@ Chẳng ngờ lại có rất ít tiếng lầm bầm phản đối.
 
 Thoát khỏi Eddie, đám người còn lại quay sang chủ đề muôn thuở của họ: thứ mà họ gọi là “tình dục”.
 
-Frank Shallard và Don Pickens vẫn còn là những kẻ trinh nguyên, vừa rụt rè vừa bị mê hoặc, đầy kính trọng lẫn thèm khát, Horace Carp đã có một lần trải nghiệm lóng ngóng vụng dại kiểu thiếu niên mới lớn, và cả ba đang chăm chú lắng nghe với sự háo hức đầy bồn chồn trước những chiến tích của Elmer và Harry Zenz. Đêm nay, tâm trí Elmer sực nức mùi xác thịt, và gã, kẻ vốn ngậm miệng ăn tiền suốt buổi cãi vã giáo lý hồi nãy, giờ lại tuôn ra không dứt. Mấy tên nhóc thở dốc khi nghe gã kể lể về những cuộc gặp gỡ với một cô nữ tu sĩ trong ca đoàn đầy dễ dãi vào mùa hè năm ngoái.
+Frank Shallard và Don Pickens vẫn còn là những kẻ trinh nguyên, vừa rụt rè vừa bị mê hoặc, đầy kính trọng lẫn thèm khát, Horace Carp đã có một lần trải nghiệm lóng ngóng vụng dại kiểu thiếu niên mới lớn, và cả ba đang chăm chú lắng nghe với sự háo hức đầy bồn chồn trước những chiến tích của Elmer và Harry Zenz. Đêm nay, tâm trí Elmer sực nức mùi xác thịt, và gã, kẻ vốn ngậm miệng ăn tiền suốt buổi cãi vã giáo lý hồi nãy, giờ lại tuôn ra không dứt. Mấy tên nhóc thở dốc khi nghe gã kể lể về những cuộc gặp gỡ với một cô ca viên trong ca đoàn đầy dễ dãi vào mùa hè năm ngoái.
 
 “Nói tao nghe xem... nói tao nghe xem nào”, Don bứt rứt. “Liệu con gái... ồ... những cô gái tử tế... liệu họ có thực sự bao giờ... ừm... qua lại với một ông mục sư không? Và bộ anh không thấy ngượng ngùng khi phải giáp mặt họ sau đó ở nhà thờ sao?”
 

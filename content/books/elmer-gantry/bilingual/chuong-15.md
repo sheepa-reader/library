@@ -32,7 +32,7 @@
 
 <p class="para-en">“Well, we might try one. Of course, the Lord may have blessed me with special gifts that way, and to him be all the credit, oh, let’s stop in here and have an ice cream soda, I <em>love</em> banana splits, I hope nobody sees me, I feel like dancing tonight, anyway we’ll talk over the possibility of healing, I’m going to take a hot bath the minute we get home with losh bath salts﻿—losh and losh and losh.”</p>
 
-<p class="para-vi-sub">“Thôi được, chúng ta có thể thử một buổi xem sao. Dĩ nhiên là Chúa có thể đã ban cho em những năng khiếu đặc biệt theo hướng đó, và mọi vinh quang đều thuộc về Ngài, ồ, chúng ta ghé vào đây làm một ly kem soda đi, em <i>rất</i> thích kem chuối chia đôi, mong là không ai nhìn thấy em, dù sao thì tối nay em cũng thấy phấn chấn muốn khiêu vũ, dù thế nào đi nữa chúng ta sẽ bàn kỹ hơn về khả năng chữa bệnh, em sẽ ngâm mình trong bồn nước nóng ngay khi về đến nhà với muối tắm losh, thật nhiều, thật nhiều muối tắm losh.”</p>
+<p class="para-vi-sub">“Thôi được, chúng ta có thể thử một buổi xem sao. Dĩ nhiên là Chúa có thể đã ban cho em những năng khiếu đặc biệt theo hướng đó, và mọi vinh quang đều thuộc về Ngài, ồ, chúng ta ghé vào đây làm một ly kem soda đi, em <i>rất</i> thích kem chuối chia đôi, mong là không ai nhìn thấy em, dù sao thì tối nay em cũng thấy phấn chấn muốn khiêu vũ, dù thế nào đi nữa chúng ta sẽ bàn kỹ hơn về khả năng chữa bệnh, em sẽ ngâm mình trong bồn nước nóng ngay khi về đến nhà với đủ thứ muối tắm — thật nhiều, thật nhiều vô kể.”</p>
 
 <p class="para-en">The success was immense.</p>
 
@@ -440,7 +440,7 @@
 
 <p class="para-en">It was a hot night, but through the doors along the pier the cool breeze filtered in, and the sound of waters, the sound of wings, as the gulls were startled from their roosts. Everyone felt an exaltation in the place, a coming of marvels.</p>
 
-<p class="para-vi-sub">Đó là một đêm oi ả, nhưng qua những cánh cửa mở dọc theo bến tàu, những cơn gió mát rượi lùa vào, mang theo tiếng sóng vỗ rì rào và âm thanh tiếng vỗ cánh khi bầy đàn mòng biển giật mình bay vụt khỏi ổ ngủ. Ai nấy đều cảm nhận được một niềm hân hoan dâng trào trong không gian ấy, một điềm báo về những phép màu sắp xuất hiện.</p>
+<p class="para-vi-sub">Đó là một đêm oi ả, nhưng qua những cánh cửa mở dọc theo bến tàu, những cơn gió mát rượi lùa vào, mang theo tiếng sóng vỗ rì rào và âm thanh tiếng vỗ cánh khi đàn mòng biển giật mình bay vụt khỏi ổ ngủ. Ai nấy đều cảm nhận được một niềm hân hoan dâng trào trong không gian ấy, một điềm báo về những phép màu sắp xuất hiện.</p>
 
 <p class="para-en">Before the meeting the gospel crew, backstage, were excited as a theatrical company on a first night. They rushed with great rapidity nowhere in particular, and tripped over each other, and muttered, “Say﻿—gee﻿—gee﻿—” To the last, Adelbert Shoop was giving needless instructions to the new pianist, who had been summoned by telegraph from Philadelphia, vice Lily Anderson. She professed immense piety, but Elmer noted that she was a pretty fluffy thing with a warm eye.</p>
 

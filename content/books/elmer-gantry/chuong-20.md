@@ -68,7 +68,7 @@ Elmer quan sát cô đi từ lớp này sang lớp khác, gã thấy cách bọn
 
 Các buổi nhóm buổi tối tại nhà thờ Giáo hội Giám lý ở Thị trấn Banjo Crossing thường thu hút chưa đến bốn mươi người, nhưng tối nay có tới một trăm người, khi gã ngập ngừng phá vỡ lề lối nhà thờ kiểu cũ và bắt đầu điều mà sau này trở thành Buổi tối Chúa nhật Sôi động nổi tiếng của gã.
 
-Gã chọn những thánh thi vui tươi hơn: “<i>Tiến Lên, Những Người Lính Đốc-Cơ</i>”, “<i>Những Lời Kỳ Diệu Của Sự Sống</i>”, “<i>Làm Tươi Sáng Góc Nơi Bạn Đang Ở</i>” và khúc khải hoàn ca “<i>Khi Tên Được Xướng Ở Miền Đất Hướng Ấm, Tôi Sẽ Có Mặt Ở Đó</i>”. Thay vì bắt họ lầm rầm qua nhiều khổ thơ, gã bảo họ hát một khổ từ mỗi bài thánh thi. Sau đó, gã khiến họ giật mình khi lớn tiếng hô: “Bây giờ tôi không muốn bất kỳ vị cao niên nào trong số các bạn bị sốc, hay nói rằng điều đó không đúng đắn trong nhà thờ, bởi vì tôi sắp đánh thức tâm linh và có lẽ sẽ khiến con quỷ già phải tháo chạy! Hãy nhớ rằng Chúa là Đấng đã tạo ra ánh nắng mặt trời và những ngọn đồi vui mừng chắc hẳn đã đứng sau những người viết nên những bài hát vui tươi, vì vậy tôi muốn tất cả các bạn cùng cất cao giọng thật hay và sôi nổi với bài ‘<i>Dixie</i>’! Vâng, thưa các vị! Sau đó, cho các vị cao niên, giống như tôi, chúng ta sẽ hát một khổ của khúc tráng ca cổ kính tuyệt vời về sự trấn an của sự công chính, ‘<i>Nền Móng Vững Chắc Dường Nào</i>’.”
+Gã chọn những thánh thi vui tươi hơn: “<i>Tiến Lên, Những Người Lính Đốc-Cơ</i>”, “<i>Những Lời Kỳ Diệu Của Sự Sống</i>”, “<i>Làm Tươi Sáng Góc Nơi Bạn Đang Ở</i>” và khúc khải hoàn ca “<i>Khi Tên Được Xướng Ở Miền Đất Thiên Đàng, Tôi Sẽ Có Mặt Ở Đó</i>”. Thay vì bắt họ lầm rầm qua nhiều khổ thơ, gã bảo họ hát một khổ từ mỗi bài thánh thi. Sau đó, gã khiến họ giật mình khi lớn tiếng hô: “Bây giờ tôi không muốn bất kỳ vị cao niên nào trong số các bạn bị sốc, hay nói rằng điều đó không đúng đắn trong nhà thờ, bởi vì tôi sắp đánh thức tâm linh và có lẽ sẽ khiến con quỷ già phải tháo chạy! Hãy nhớ rằng Chúa là Đấng đã tạo ra ánh nắng mặt trời và những ngọn đồi vui mừng chắc hẳn đã đứng sau những người viết nên những bài hát vui tươi, vì vậy tôi muốn tất cả các bạn cùng cất cao giọng thật hay và sôi nổi với bài ‘<i>Dixie</i>’! Vâng, thưa các vị! Sau đó, cho các vị cao niên, giống như tôi, chúng ta sẽ hát một khổ của khúc tráng ca cổ kính tuyệt vời về sự trấn an của sự công chính, ‘<i>Nền Móng Vững Chắc Dường Nào</i>’.”
 
 Họ có vẻ bị sốc, một số người trong số họ, nhưng những người trẻ tuổi, những thiếu nam và thiếu nữ đang hẹn hò dè dặt ở những hàng ghế phía sau, lại vô cùng thích thú. Gã bắt họ hát đi hát lại phần điệp khúc của bài “Dixie” cho đến khi tất cả mọi người, trừ một hoặc hai tín đồ già đau khớp, đều nở nụ cười tươi vui.
 
@@ -192,7 +192,7 @@ Gã nhận được điểm số cùng với một lá thư trong đó ông nh�
 
 ### X
 
-Song song với các nghiên cứu thần học và giáo hội học, Elmer tự ứng dụng bản thân vào những tài liệu mang tính thế tục hơn. Gã mượn sách từ Cleo và từ thư viện làng nhỏ bé nằm trong trường công lập, và trong những chuyến đi thỉnh thoại đến Thành phố Sparta, thành phố lớn gần nhất, gã thậm chí còn mua một hoặc hai cuốn khi tìm được những ấn bản cũ tốt.
+Song song với các nghiên cứu thần học và giáo hội học, Elmer tự ứng dụng bản thân vào những tài liệu mang tính thế tục hơn. Gã mượn sách từ Cleo và từ thư viện làng nhỏ bé nằm trong trường công lập, và trong những chuyến đi thỉnh thoảng đến Thành phố Sparta, thành phố lớn gần nhất, gã thậm chí còn mua một hoặc hai cuốn khi tìm được những ấn bản cũ tốt.
 
 Gã bắt đầu với Browning.
 
@@ -206,7 +206,7 @@ Tennyson, theo Elmer thấy, mang lại cảm giác nâng cao tinh thần nhiề
 
 Gã từng nghe nói rằng Omar là kẻ phi tôn giáo, nhưng khi gã đọc đoạn:
 
-> <p class="p0">Thời trẻ ta từng tha thiết đến tìm<br/> Bậc thánh nhân và bác sĩ kiếm tìm<br/> Tranh luận đủ điều rồi cuối cùng lại<br/> Bước ra từ cánh cửa lúc ta vào thêm</p>
+> <p class="p0">Thời trẻ ta từng tha thiết đến tìm<br/> Bậc thánh nhân và học giả kiếm tìm<br/> Tranh luận đủ điều rồi cuối cùng lại<br/> Bước ra từ cánh cửa lúc ta vào thêm</p>
 
 gã nhận thấy rằng trong đoạn thơ bốn câu này, Omar rõ ràng có ý rằng mặc dù các thầy dạy có thể tranh luận rất nhiều, bản thân Omar vẫn kiên định với đức tin của mình nơi Chúa Giê-su.
 

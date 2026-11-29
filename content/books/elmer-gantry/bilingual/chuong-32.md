@@ -156,7 +156,7 @@
 
 <p class="para-en">A grotesque little figure in an old-fashioned nightshirt, puffing at a cigar, Rigg admitted him and led him to the library.</p>
 
-<p class="para-vi-sub">Trong bộ áo ngủ cổ lỗ sĩ trông dị kợm và ngậm điếu xì-gà phả khói, Rigg mở cửa cho gã rồi dẫn vào phòng đọc sách.</p>
+<p class="para-vi-sub">Trong bộ áo ngủ cổ lỗ sĩ trông dị hợm và ngậm điếu xì-gà phả khói, Rigg mở cửa cho gã rồi dẫn vào phòng đọc sách.</p>
 
 <p class="para-en">“<abbr epub:type="z3998:given-name">T. J.</abbr>, they’ve got me!”</p>
 
@@ -202,7 +202,7 @@
 
 <p class="para-en">The chastened and positively-for-the-last-time-reformed Elmer lasted for days. He was silent at the conference with Oscar Dowler, Oscar’s lawyer, Mannie Silverhorn, and <abbr epub:type="z3998:given-name">T. J.</abbr> Rigg in the church study next noon. Rigg and Silverhorn did the talking. (And Elmer was dismayed to see how friendly and jocose Rigg was with Silverhorn, of whom he had spoken in most un-Methodist terms.)</p>
 
-<p class="para-vi-sub">Con người Elmer sau khi được cải tạo, quyết tâm ăn ăn hối cải và quả thực là thề thốt lần cuối cùng đã kéo dài được vài ngày. Gã ngồi im lặng trong cuộc họp với Oscar Dowler, luật sư của hắn là Mannie Silverhorn, và <abbr epub:type="z3998:given-name">T. J.</abbr> Rigg tại phòng làm việc của nhà thờ vào trưa hôm sau. Rigg và Silverhorn là những người đứng ra thương thảo. (Và Elmer không khỏi bàng hoàng khi thấy Rigg tỏ ra thân thiết và cợt nhả đến thế với Silverhorn, kẻ mà trước đây ông từng nhắc đến bằng những từ ngữ hoàn toàn không mang phong thái Giám lý chút nào.)</p>
+<p class="para-vi-sub">Con người Elmer sau khi được cải tạo, quyết tâm ăn năn hối cải và quả thực là thề thốt lần cuối cùng đã kéo dài được vài ngày. Gã ngồi im lặng trong cuộc họp với Oscar Dowler, luật sư của hắn là Mannie Silverhorn, và <abbr epub:type="z3998:given-name">T. J.</abbr> Rigg tại phòng làm việc của nhà thờ vào trưa hôm sau. Rigg và Silverhorn là những người đứng ra thương thảo. (Và Elmer không khỏi bàng hoàng khi thấy Rigg tỏ ra thân thiết và cợt nhả đến thế với Silverhorn, kẻ mà trước đây ông từng nhắc đến bằng những từ ngữ hoàn toàn không mang phong thái Giám lý chút nào.)</p>
 
 <p class="para-en">“Yuh, you’ve got the goods on the Doctor,” said Rigg. “We admit it. And I agree that it’s worth ten thousand. But you’ve got to give us a week to raise the money.”</p>
 

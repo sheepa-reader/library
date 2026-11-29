@@ -152,7 +152,7 @@
 
 <p class="para-en">“Lulu, I’ve got something dreadful to tell you. In spite of our carefulness, Cleo﻿—<abbr epub:type="z3998:name-title">Mrs.</abbr> Gantry﻿—is onto us. It simply breaks my heart, but we must stop seeing each other privately. Indeed﻿—”</p>
 
-<p class="para-vi-sub">“Lulu, anh có điều kinh khủng muốn nói với em. Bất chấp sự cẩn trọng của chúng ta, Cleo, <abbr epub:type="z3998:name-title">Mrs.</abbr> Gantry, đã phát hiện ra chuyện của chúng ta rồi. Anh đau đòn đến tan nát cõi lòng, nhưng chúng ta phải dừng việc gặp gỡ riêng tư lại. Thật sự là...”</p>
+<p class="para-vi-sub">“Lulu, anh có điều kinh khủng muốn nói với em. Bất chấp sự cẩn trọng của chúng ta, Cleo, <abbr epub:type="z3998:name-title">Mrs.</abbr> Gantry, đã phát hiện ra chuyện của chúng ta rồi. Anh đau đớn đến tan nát cõi lòng, nhưng chúng ta phải dừng việc gặp gỡ riêng tư lại. Thật sự là...”</p>
 
 <p class="para-en">“Oh, Elmer, Elmer, oh, my lover, <em>please</em>!”</p>
 
@@ -342,7 +342,7 @@
 
 <p class="para-en">“Hell!” he said. “These women want me to be a house dog! To hell with ’em! No! Not with mother, but﻿—Oh, damn it, she’ll understand when I’m the pastor of Yorkville! O God, why can’t Cleo die, so I can marry Hettie!”</p>
 
-<p class="para-vi-sub">“Quỷ tha ma bắt!” gã thốt lên. “Mấy người phụ nữ này muốn biến gã thành một con chó giữ nhà chắc! Mặc thây họ! Không! Không phải với mẹ, nhưng... Ôi chết tiệt, rồi bà ấy sẽ hiểu khi gã trở thành quản nhiệm của Yorkville! Lạy Chúa, sao Cleo không chết quách đi, để con có thể cưới Hettie!”</p>
+<p class="para-vi-sub">“Quỷ tha ma bắt!” gã thốt lên. “Mấy người phụ nữ này muốn biến tôi thành một con chó giữ nhà chắc! Mặc thây họ! Không! Không phải với mẹ, nhưng... Ôi chết tiệt, rồi bà ấy sẽ hiểu khi tôi trở thành quản nhiệm của Yorkville! Lạy Chúa, sao Cleo không chết quách đi, để con có thể cưới Hettie!”</p>
 
 <p class="para-en">Two minutes later he was murmuring to Hettie Dowler, from the telephone instrument in the pantry, while the cook was grumbling and picking over the potatoes down in the basement, “Dear, will you just say something nice to me﻿—anything﻿—anything!”</p>
 

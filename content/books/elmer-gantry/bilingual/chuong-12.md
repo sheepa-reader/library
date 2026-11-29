@@ -72,7 +72,7 @@
 
 <p class="para-en">“I know. Perhaps you won’t always have to. Perhaps! Oh, I need﻿—What I need tonight is some salve for my vanity. Have I ever said that I was a reincarnated Joan of Arc? I really do half believe that sometimes. Of course it’s just insanity. Actually I’m a very ignorant young woman with a lot of misdirected energy and some tiny idealism. I preach elegant sermons for six weeks, but if I stayed in a town six weeks and one day, I’d have to start the music box over again. I can talk my sermons beautifully﻿ ﻿… but Cecil wrote most of ’em for me, and the rest I cheerfully stole.”</p>
 
-<p class="para-vi-sub">“Em biết chứ. Có lẽ anh sẽ không phải nhịn mãi đâu. Có lẽ thế! Ôi, em cần... Điều em cần tối nay là chút thuốc xoa dịu cho sự kiêu ngạo của mình. Đã bao giờ em nói rằng mình là hiện thân luân hồi của Jeanne d’Arc chưa? Thỉnh trò em thực sự tin là vậy đấy. Tất nhiên đó chỉ là sự điên rồ. Thực chất em chỉ là một cô gái trẻ vô tri với rất nhiều năng lượng bị đặt sai chỗ và một chút lòng lý tưởng nhỏ nhoi. Em giảng những bài hùng hồn trong sáu tuần, nhưng nếu em ở lại một thị trấn trong sáu tuần và một ngày, em sẽ phải khởi động lại chiếc hộp âm nhạc đó. Em có thể diễn thuyết các bài giảng của mình thật hay... nhưng Cecil đã viết hầu hết chúng cho em, và số còn lại thì em vui vẻ chộp lấy.”</p>
+<p class="para-vi-sub">“Em biết chứ. Có lẽ anh sẽ không phải nhịn mãi đâu. Có lẽ thế! Ôi, em cần... Điều em cần tối nay là chút thuốc xoa dịu cho sự kiêu ngạo của mình. Đã bao giờ em nói rằng mình là hiện thân luân hồi của Jeanne d’Arc chưa? Thỉnh thoảng em thực sự tin là vậy đấy. Tất nhiên đó chỉ là sự điên rồ. Thực chất em chỉ là một cô gái trẻ vô tri với rất nhiều năng lượng bị đặt sai chỗ và một chút lòng lý tưởng nhỏ nhoi. Em giảng những bài hùng hồn trong sáu tuần, nhưng nếu em ở lại một thị trấn trong sáu tuần và một ngày, em sẽ phải khởi động lại chiếc hộp âm nhạc đó. Em có thể diễn thuyết các bài giảng của mình thật hay... nhưng Cecil đã viết hầu hết chúng cho em, và số còn lại thì em vui vẻ chộp lấy.”</p>
 
 <p class="para-en">“Do you like Cecil?”</p>
 
@@ -344,7 +344,7 @@
 
 <p class="para-en">Yet when they went in, she said gaily that they must be early abed; up early tomorrow; and that she would take ten pounds off him at tennis.</p>
 
-<p class="para-vi-sub">Thế mà khi họ bước vào nhà, cô lại tươi cười bảo rằng họ phải đi ngủ sớm, ngày mai phải dậy thật sớm, và rằng cô sẽ chấp gã mười cân Anh trong trận tennis.</p>
+<p class="para-vi-sub">Thế mà khi họ bước vào nhà, cô lại tươi cười bảo rằng họ phải đi ngủ sớm, ngày mai phải dậy thật sớm, và rằng cô sẽ làm gã sụt mất mười cân Anh trong trận tennis.</p>
 
 <p class="para-en">When he whispered, “Where is your room, sweet?” she laughed with a chilling impersonality, “You’ll never know, poor lamb!”</p>
 
@@ -428,7 +428,7 @@
 
 <p class="para-en">“It is the hour! Blessed Virgin, Mother Hera, Mother Frigga, Mother Ishtar, Mother Isis, dread Mother Astarte of the weaving arms, it is thy priestess, it is she who after the blind centuries and the groping years shall make it known to the world that ye are one, and that in me are ye all revealed, and that in this revelation shall come peace and wisdom universal, the secret of the spheres and the pit of understanding. Ye who have leaned over me and on my lips pressed your immortal fingers, take this my brother to your bosoms, open his eyes, release his pinioned spirit, make him as the gods, that with me he may carry the revelation for which a thousand thousand grievous years the world has panted.</p>
 
-<p class="para-vi-sub">“Đã đến giờ! Hỡi Đức Mẹ Đồng Trinh, Mẹ Hera, Mẹ Frigga, Mẹ Ishtar, Mẹ Isis, Mẹ Astarte đáng sợ với những cánh tay đan cài, đây chính là nữ tư tế của các vị, chính là người sau những thế kỷ u mê và những năm tháng mầy mò tìm kiếm sẽ làm cho thế giới biết rằng các vị là một, rằng trong ta tất cả các vị đều được mặc khải, và rằng sự mặc khải này sẽ mang lại hòa bình cùng trí tuệ phổ quát, bí mật của các tầng trời và vực sâu của sự thấu hiểu. Hỡi những đấng từng cúi mình trên ta và đặt những ngón tay bất tử lên môi ta, hãy ôm lấy người anh em này của ta vào lòng, hãy mở mắt cho anh ấy, hãy giải phóng tâm hồn bị xiềng xích của anh ấy, hãy biến anh ấy thành bậc thần linh, để cùng với ta, anh ấy có thể mang đi sứ mệnh mặc khải mà suốt một ngàn vạn năm đau thương thế giới đã mòn mỏi ngóng chờ.</p>
+<p class="para-vi-sub">“Đã đến giờ! Hỡi Đức Mẹ Đồng Trinh, Mẹ Hera, Mẹ Frigga, Mẹ Ishtar, Mẹ Isis, Mẹ Astarte đáng sợ với những cánh tay đan cài, đây chính là nữ tư tế của các vị, chính là người sau những thế kỷ u mê và những năm tháng mày mò tìm kiếm sẽ làm cho thế giới biết rằng các vị là một, rằng trong ta tất cả các vị đều được mặc khải, và rằng sự mặc khải này sẽ mang lại hòa bình cùng trí tuệ phổ quát, bí mật của các tầng trời và vực sâu của sự thấu hiểu. Hỡi những đấng từng cúi mình trên ta và đặt những ngón tay bất tử lên môi ta, hãy ôm lấy người anh em này của ta vào lòng, hãy mở mắt cho anh ấy, hãy giải phóng tâm hồn bị xiềng xích của anh ấy, hãy biến anh ấy thành bậc thần linh, để cùng với ta, anh ấy có thể mang đi sứ mệnh mặc khải mà suốt một ngàn vạn năm đau thương thế giới đã mòn mỏi ngóng chờ.</p>
 
 <p class="para-en">“O rosy cross and mystic tower of ivory﻿—</p>
 

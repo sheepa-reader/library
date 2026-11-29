@@ -4,7 +4,7 @@
 
 <p class="para-en">However impatient he was with Frank, Philip McGarry’s last wish was to set Elmer Gantry piously baying on Frank’s trail. It was rather an accident. Philip sat next to Elmer at a dinner to discuss missionary funds; he remembered that Frank and Elmer had been classmates; and with a sincerely affectionate “It’s too bad the poor boy worries so over what are really matters for Faith,” he gave away to Elmer most of Frank’s heresies.</p>
 
-<p class="para-vi-sub">Dù có bất mãn với Frank đến đâu chăng nữa, nguyện vọng cuối cùng của Philip McGarry tuyệt đối không phải là sùng đạo đến mức xúi giục Elmer Gantry bám theo dấu vết của Frank như chó săn lùng mồi. Đó chỉ là một sự tình cờ. Philip ngồi cạnh Elmer trong một bữa tối bàn về quỹ truyền giáo, anh chợt nhớ ra Frank và Elmer từng là bạn học cùng khóa, thế là với một câu nói đầy vẻ quan tâm chân thành rằng thật đáng tiếc khi tội nghiệp cậu thanh niên ấy cứ phải dằn dặt về những chuyện vốn thuộc về Đức Tin, anh đã vô tình tiết lộ cho Elmer hầu hết các tư tưởng dị giáo của Frank.</p>
+<p class="para-vi-sub">Dù có bất mãn với Frank đến đâu chăng nữa, nguyện vọng cuối cùng của Philip McGarry tuyệt đối không phải là sùng đạo đến mức xúi giục Elmer Gantry bám theo dấu vết của Frank như chó săn lùng mồi. Đó chỉ là một sự tình cờ. Philip ngồi cạnh Elmer trong một bữa tối bàn về quỹ truyền giáo, anh chợt nhớ ra Frank và Elmer từng là bạn học cùng khóa, thế là với một câu nói đầy vẻ quan tâm chân thành rằng thật đáng tiếc khi tội nghiệp cậu thanh niên ấy cứ phải dằn vặt về những chuyện vốn thuộc về Đức Tin, anh đã vô tình tiết lộ cho Elmer hầu hết các tư tưởng dị giáo của Frank.</p>
 
 <p class="para-en">Now in the bustle of raising funds to build a vast new church, Elmer had forgotten his notion of saving the renowned hardware impresario, <abbr epub:type="z3998:name-title">Mr.</abbr> William Dollinger Styles, and his millions from contamination by Frank’s blasphemies.</p>
 
@@ -532,7 +532,7 @@
 
 <p class="para-en">He set his pocket electric torch on a clod of earth. In its light Frank saw him draw from his pocket a coiled black leather whip, a whip for mules.</p>
 
-<p class="para-vi-sub">Gã đặt chiếc đèn pin bỏ túi lên một mô đất. Trong ánh sáng leo lét đó, Frank thấy gã rút từ trong túi ra một chiếc roi da màu đen cuộn tròn, loại roi chuyên dùng để đánh la mã lực.</p>
+<p class="para-vi-sub">Gã đặt chiếc đèn pin bỏ túi lên một mô đất. Trong ánh sáng leo lét đó, Frank thấy gã rút từ trong túi ra một chiếc roi da màu đen cuộn tròn, loại roi chuyên dùng để đánh la.</p>
 
 <p class="para-en">“Next time,” said the gaunt one, slowly, “next time you come back here, we’ll kill you. And any other yellow traitor and stinker and atheist like you. Tell ’em all that! This time we won’t kill you﻿—not quite.”</p>
 

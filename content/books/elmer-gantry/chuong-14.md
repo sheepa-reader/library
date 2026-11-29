@@ -66,11 +66,11 @@ Dù đôi khi Sharon nổi giận lôi đình quát tháo họ một trận ra t
 
 Lily Anderson, nữ nghệ sĩ đàn có làn da xanh xao, đã lên tiếng bất bình. Cô ta cho rằng tất cả bọn họ phải đi ngủ sớm để sáng hôm sau còn thức dậy sớm. Cô ta bảo họ nên chăm chỉ tham gia các buổi cầu nguyện tại nhà nguyện nhỏ hơn nữa. Những người khác thì khăng khăng rằng yêu cầu như thế là quá sức đối với những kẻ đã kiệt quệ sau ba tiếng làm việc quần quật mỗi ngày, nhưng cô ta liền nhắc nhở họ rằng họ đang làm việc cho Chúa, vậy nên họ phải sẵn sàng vắt kiệt sức mình trong những sứ mệnh thiêng liêng nhường ấy. Bọn họ đáp rằng họ sẵn sàng chứ, nhưng ngặt nỗi không phải là đêm nay.
 
-Sau những ngày mà Art Nichols, tay kèn cornet, cùng Adolph Klebs, tay vĩ cầm, bị những trận đau đầu như búa bổ vào lúc mười giờ sáng đến mức phải uống thuốc giải rượu khẩn cấp, sẽ lại là những ngày mà tất cả bọn họ, kể cả Art và Adolph, bỗng trở nên sùng đạo đến mức cuồng loạn. Khi ấy họ thầm kín cầu nguyện, ăn ăn, rồi cất cao giọng với những tiếng ngân nga nức nở đầy ngây ngất thánh thiện, khiến Sharon phải bực bội thốt lên rằng cô chẳng biết mình nên thích bị đánh thức bởi những trò náo loạn địa ngục hay bởi những khúc alleluia hơn nữa. Thế nhưng, có lần cô vẫn mua hẳn một chiếc máy hát xách tay cho họ, kèm theo vô số đĩa nhạc, một nửa là những bản nhạc nhảy cuồng nhiệt và nửa kia là các bài thánh ca.
+Sau những ngày mà Art Nichols, tay kèn cornet, cùng Adolph Klebs, tay vĩ cầm, bị những trận đau đầu như búa bổ vào lúc mười giờ sáng đến mức phải uống thuốc giải rượu khẩn cấp, sẽ lại là những ngày mà tất cả bọn họ, kể cả Art và Adolph, bỗng trở nên sùng đạo đến mức cuồng loạn. Khi ấy họ thầm kín cầu nguyện, ăn năn, rồi cất cao giọng với những tiếng ngân nga nức nở đầy ngây ngất thánh thiện, khiến Sharon phải bực bội thốt lên rằng cô chẳng biết mình nên thích bị đánh thức bởi những trò náo loạn địa ngục hay bởi những khúc alleluia hơn nữa. Thế nhưng, có lần cô vẫn mua hẳn một chiếc máy hát xách tay cho họ, kèm theo vô số đĩa nhạc, một nửa là những bản nhạc nhảy cuồng nhiệt và nửa kia là các bài thánh ca.
 
 ### VI
 
-Dù sự hiện diện của Sharon gần như đã khỏa lấp hoàn toàn nhu cầu tìm đến các chất kích thích khác của Elmer, từ thuốc lá, rượu chè cho đến phần lớn những lời thề thốt chửi rủa, nhưng phải mất tận một năm gã mới hoàn toàn dứt bỏ được những ý nghĩ tơ tưởng về chúng. Dần Dần, gã nhìn thấy tương lai nắm chắc quyền lực và những tràng pháo tay tán thưởng trong tầm tay với tư cách là một giáo sĩ. Tham vọng của gã đã trở nên quan trọng hơn cả cảm giác kích thích từ men rượu, và gã cảm thấy bản thân vô cùng đạo đức cùng thỏa mãn.
+Dù sự hiện diện của Sharon gần như đã khỏa lấp hoàn toàn nhu cầu tìm đến các chất kích thích khác của Elmer, từ thuốc lá, rượu chè cho đến phần lớn những lời thề thốt chửi rủa, nhưng phải mất tận một năm gã mới hoàn toàn dứt bỏ được những ý nghĩ tơ tưởng về chúng. Dần dần, gã nhìn thấy tương lai nắm chắc quyền lực và những tràng pháo tay tán thưởng trong tầm tay với tư cách là một giáo sĩ. Tham vọng của gã đã trở nên quan trọng hơn cả cảm giác kích thích từ men rượu, và gã cảm thấy bản thân vô cùng đạo đức cùng thỏa mãn.
 
 Đó là những tháng ngày rực rỡ, những ngày tháng hoan ca và ngập tràn ánh nắng. Gã có trong tay mọi thứ: cô người yêu, công việc, danh tiếng, cùng quyền uy thao túng lòng người. Khi họ tổ chức các buổi truyền giảng tại Topeka, mẹ của Elmer đã từ Paris lặn lội đến tham dự, và khi chứng kiến cảnh đứa con trai mình đứng trên bục cất tiếng giảng đạo trước hai ngàn con chiên, mọi mối hoài nghi đen tối ám ảnh nơi nghĩa địa từng gặm nhấm tâm can bà sau khi Elmer rời khỏi Chủng viện Thần học Mizpah đều tan biến sạch sành sanh.
 
@@ -110,7 +110,7 @@ Tất cả bọn họ đều tỏ ra uyên bác.
 
 “Không”, Tiến sĩ Binch đáp, “kinh nghiệm của tôi cho thấy có rất nhiều kẻ rụt rè cần phải được dìu dắt từ từ. Bắt họ đứng dậy là một bước quá lớn. Nhưng thực ra, có lẽ cả hai chúng ta đều đúng. Phương châm của tôi với tư cách là một kẻ cứu rỗi các linh hồn, nếu tôi mạo muội dùng một danh xưng cao cả như vậy cho chính mình, là người ta phải sử dụng mọi phương pháp mà theo ngôn ngữ bình dân gọi là bán được hàng.”
 
-“Tôi đoán là đúng vậy”, Elmer nói. “Này, nói cho tôi nghe, thưa Tiến sĩ Binch, ông tính số lượng người cải đạo của mình bằng cách nào?”
+“Tôi đoán là đúng vậy”, Elmer nói. “Này, nói cho tôi nghe, thưa Tiến sĩ Binch, ông làm gì với những người cải đạo sau khi họ bước lên bục tế?”
 
 “Tôi luôn cố gắng chuẩn bị một căn phòng riêng dành cho họ. Điều đó cho phép anh có cơ hội thực sự để làm sâu sắc và phong phú thêm trải nghiệm mới mẻ của họ. Họ không thể trốn thoát nếu anh khóa cửa lại. Và cũng chẳng có đám đông nào đứng nhìn chằm chằm làm họ bối rối.”
 
@@ -118,7 +118,7 @@ Tất cả bọn họ đều tỏ ra uyên bác.
 
 “Không, tôi không thể đồng ý rằng điều đó quan trọng bằng việc tạo ra ấn tượng sâu sắc hơn cho từng người cải đạo, sao cho mỗi người sau đó đều ra về như một đại diện cho tôi vậy. Nhưng tùy người áp dụng phương pháp của riêng mình. Ý tôi là miễn là Chúa luôn ở cùng và ủng hộ chúng ta.”
 
-“Này, Tiến sĩ Binch”, Elmer hỏi, “ông tính số lượng người cải đạo của mình bằng cách nào? Một số mục sư ở thị trấn gần đây đã buộc tội chúng ta bịa đặt con số đó. Ông tính dựa trên cơ sở nào?”
+“Này, Tiến sĩ Binch”, Elmer hỏi, “ông làm gì với những người cải đạo sau khi họ bước lên bục tế? Một số mục sư ở thị trấn gần đây đã buộc tội chúng ta bịa đặt con số đó. Ông tính dựa trên cơ sở nào?”
 
 “Chà, tôi tính tất cả mọi người, và chúng tôi dùng máy đếm, những ai tiến lên bục phía trước và bắt tay với tôi. Thế lỡ một vài kẻ trong số đó thực chất chỉ là những tín đồ lâu năm được làm nóng lại thì sao? Việc mang lại sức sống tâm linh mới cho những kẻ đã từng có nó rồi lại đánh mất nó chẳng phải cũng có giá trị tương đương hay sao?”
 

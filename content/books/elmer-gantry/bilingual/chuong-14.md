@@ -124,13 +124,13 @@
 
 <p class="para-en">After days when Art Nichols, the cornetist, and Adolph Klebs, the violinist, had such heads at ten in the morning that they had to take pick-me-ups, would come days when all of them, even Art and Adolph, were hysterically religious; when quite privately they prayed and repented, and raised their voices in ululating quavers of divine rapture, till Sharon said furiously that she didn’t know whether she preferred to be waked up by hell-raising or hallelujahs. Yet once she bought a traveling phonograph for them, and many records, half hectic dances and half hymns.</p>
 
-<p class="para-vi-sub">Sau những ngày mà Art Nichols, tay kèn cornet, cùng Adolph Klebs, tay vĩ cầm, bị những trận đau đầu như búa bổ vào lúc mười giờ sáng đến mức phải uống thuốc giải rượu khẩn cấp, sẽ lại là những ngày mà tất cả bọn họ, kể cả Art và Adolph, bỗng trở nên sùng đạo đến mức cuồng loạn. Khi ấy họ thầm kín cầu nguyện, ăn ăn, rồi cất cao giọng với những tiếng ngân nga nức nở đầy ngây ngất thánh thiện, khiến Sharon phải bực bội thốt lên rằng cô chẳng biết mình nên thích bị đánh thức bởi những trò náo loạn địa ngục hay bởi những khúc alleluia hơn nữa. Thế nhưng, có lần cô vẫn mua hẳn một chiếc máy hát xách tay cho họ, kèm theo vô số đĩa nhạc, một nửa là những bản nhạc nhảy cuồng nhiệt và nửa kia là các bài thánh ca.</p>
+<p class="para-vi-sub">Sau những ngày mà Art Nichols, tay kèn cornet, cùng Adolph Klebs, tay vĩ cầm, bị những trận đau đầu như búa bổ vào lúc mười giờ sáng đến mức phải uống thuốc giải rượu khẩn cấp, sẽ lại là những ngày mà tất cả bọn họ, kể cả Art và Adolph, bỗng trở nên sùng đạo đến mức cuồng loạn. Khi ấy họ thầm kín cầu nguyện, ăn năn, rồi cất cao giọng với những tiếng ngân nga nức nở đầy ngây ngất thánh thiện, khiến Sharon phải bực bội thốt lên rằng cô chẳng biết mình nên thích bị đánh thức bởi những trò náo loạn địa ngục hay bởi những khúc alleluia hơn nữa. Thế nhưng, có lần cô vẫn mua hẳn một chiếc máy hát xách tay cho họ, kèm theo vô số đĩa nhạc, một nửa là những bản nhạc nhảy cuồng nhiệt và nửa kia là các bài thánh ca.</p>
 
 ### VI
 
 <p class="para-en">Though her presence nearly took away his need of other stimulants, of tobacco and alcohol and most of his cursing, it was a year before Elmer was altogether secure from the thought of them. But gradually he saw himself certain of future power and applause as a clergyman. His ambition became more important than the titillation of alcohol, and he felt very virtuous and pleased.</p>
 
-<p class="para-vi-sub">Dù sự hiện diện của Sharon gần như đã khỏa lấp hoàn toàn nhu cầu tìm đến các chất kích thích khác của Elmer, từ thuốc lá, rượu chè cho đến phần lớn những lời thề thốt chửi rủa, nhưng phải mất tận một năm gã mới hoàn toàn dứt bỏ được những ý nghĩ tơ tưởng về chúng. Dần Dần, gã nhìn thấy tương lai nắm chắc quyền lực và những tràng pháo tay tán thưởng trong tầm tay với tư cách là một giáo sĩ. Tham vọng của gã đã trở nên quan trọng hơn cả cảm giác kích thích từ men rượu, và gã cảm thấy bản thân vô cùng đạo đức cùng thỏa mãn.</p>
+<p class="para-vi-sub">Dù sự hiện diện của Sharon gần như đã khỏa lấp hoàn toàn nhu cầu tìm đến các chất kích thích khác của Elmer, từ thuốc lá, rượu chè cho đến phần lớn những lời thề thốt chửi rủa, nhưng phải mất tận một năm gã mới hoàn toàn dứt bỏ được những ý nghĩ tơ tưởng về chúng. Dần dần, gã nhìn thấy tương lai nắm chắc quyền lực và những tràng pháo tay tán thưởng trong tầm tay với tư cách là một giáo sĩ. Tham vọng của gã đã trở nên quan trọng hơn cả cảm giác kích thích từ men rượu, và gã cảm thấy bản thân vô cùng đạo đức cùng thỏa mãn.</p>
 
 <p class="para-en">Those were big days, rejoicing days, sunny days. He had everything: his girl, his work, his fame, his power over people. When they held meetings in Topeka, his mother came from Paris to hear them, and as she watched her son addressing two thousand people, all the heavy graveyard doubts which had rotted her after his exit from Mizpah Seminary vanished.</p>
 
@@ -210,7 +210,7 @@
 
 <p class="para-en">“I guess that’s right,” said Elmer. “Say, tell me, <abbr epub:type="z3998:name-title">Dr.</abbr> Binch, what do you do with converts after they come to the altar?”</p>
 
-<p class="para-vi-sub">“Tôi đoán là đúng vậy”, Elmer nói. “Này, nói cho tôi nghe, thưa Tiến sĩ Binch, ông tính số lượng người cải đạo của mình bằng cách nào?”</p>
+<p class="para-vi-sub">“Tôi đoán là đúng vậy”, Elmer nói. “Này, nói cho tôi nghe, thưa Tiến sĩ Binch, ông làm gì với những người cải đạo sau khi họ bước lên bục tế?”</p>
 
 <p class="para-en">“I always try to have a separate room for ’em. That gives you a real chance to deepen and richen their new experience. They can’t escape, if you close the door. And there’s no crowd to stare and embarrass them.”</p>
 
@@ -226,7 +226,7 @@
 
 <p class="para-en">“Say, <abbr epub:type="z3998:name-title">Dr.</abbr> Binch,” said Elmer, “how do you count your converts? Some of the preachers in this last town accused us of lying about the number. On what basis do you count them?”</p>
 
-<p class="para-vi-sub">“Này, Tiến sĩ Binch”, Elmer hỏi, “ông tính số lượng người cải đạo của mình bằng cách nào? Một số mục sư ở thị trấn gần đây đã buộc tội chúng ta bịa đặt con số đó. Ông tính dựa trên cơ sở nào?”</p>
+<p class="para-vi-sub">“Này, Tiến sĩ Binch”, Elmer hỏi, “ông làm gì với những người cải đạo sau khi họ bước lên bục tế? Một số mục sư ở thị trấn gần đây đã buộc tội chúng ta bịa đặt con số đó. Ông tính dựa trên cơ sở nào?”</p>
 
 <p class="para-en">“Why, I count everyone (and we use a recording machine) that comes down to the front and shakes hands with me. What if some of them <em>are</em> merely old church members warmed over? Isn’t it worth just as much to give new spiritual life to those who’ve had it and lost it?”</p>
 

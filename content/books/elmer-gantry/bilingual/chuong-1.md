@@ -232,7 +232,7 @@
 
 <p class="para-en">“Huh! The nominations ain’t secret! Now you go roll your hoop, Fissy, and let all the yellow coyotes know that anybody that nominates anybody except Uncle Hellcat will catch it right where the chicken caught the ax. See? And if they tell me they didn’t know about this, you’ll get merry Hail Columbia for not telling ’em. Get me? If there’s anything but an unanimous vote, you won’t do any praying the rest of this year!”</p>
 
-<p class="para-vi-sub">“Hừ! Việc đề cử thì có kín đâu! Giờ thì mày cút đi chỗ khác chơi đi, Fissy, và hãy cho lũ chó sói hèn nhát kia biết rằng bất cứ kẻ nào dám đề cử bất kỳ ai khác ngoài Bác cả Hellcat sẽ lãnh đòn đau điếng như gà lên thớt. Hiểu chưa? Và nếu bọn chúng bảo với mày rằng chúng không biết gì về chuyện này, mày sẽ được nếm mùi ăn đòn tơi bời hoa lá vì tội không báo trước cho chúng. Hiểu ý tao chưa? Nếu kết quả không phải là sự nhất trí tuyệt đối, phần đời còn lại trong năm nay mày sẽ chẳng còn lòng dạ nào mà cầu nguyện nữa đâu!”</p>
+<p class="para-vi-sub">“Hừ! Việc đề cử thì có kín đâu! Giờ thì mày cút đi chỗ khác chơi đi, Fissy, và hãy cho lũ chó sói hèn nhát kia biết rằng bất cứ kẻ nào dám đề cử bất kỳ ai khác ngoài Bác cả Hellcat sẽ lãnh đòn đau điếng như gà lên thớt. Hiểu chưa? Và nếu bọn chúng bảo với mày rằng chúng không biết gì về chuyện này, mày sẽ được nếm mùi ăn đòn tơi bời hoa lá vì tội không báo trước cho chúng. Hiểu ý tao chưa? Nếu kết quả không phải là sự nhất trí tuyệt đối, suốt phần còn lại của năm nay mày sẽ chẳng thể nào cầu nguyện nổi đâu!”</p>
 
 <p class="para-en">Eddie remembered how Elmer and Jim had shown a Freshman his place in society by removing all his clothes and leaving him five miles in the country.</p>
 
@@ -256,7 +256,7 @@
 
 <p class="para-en">He also knew that Jim, as quarter, was far more the soul of the team than himself as tackle and captain.</p>
 
-<p class="para-vi-sub">Gã cũng thừa biết rằng Jim, với tư cách là tiền vệ, chính là linh hồn của đội bóng nhiều hơn là bản thân gã ở vai trò tiền đạo và đội trưởng.</p>
+<p class="para-vi-sub">Gã cũng thừa biết rằng Jim, với tư cách là tiền vệ, chính là linh hồn của đội bóng nhiều hơn là bản thân gã ở vai trò tuyến chặn và đội trưởng.</p>
 
 <p class="para-en">A huge young man, Elmer Gantry; six foot one, thick, broad, big handed; a large face, handsome as a Great Dane is handsome, and a swirl of black hair, worn rather long. His eyes were friendly, his smile was friendly﻿—oh, he was always friendly enough; he was merely astonished when he found that you did not understand his importance and did not want to hand over anything he might desire. He was a baritone solo turned into portly flesh; he was a gladiator laughing at the comic distortion of his wounded opponent.</p>
 
@@ -488,7 +488,7 @@
 
 <p class="para-en">“But, golly, you don’t know how I need you! The president, old Quarles﻿—quarrels is right, by golly, ha, ha, ha!﻿—’member I was telling you about him?﻿—he’s laying for me because he thinks it was me and Jim that let the bats loose in chapel. And I get so sick of that gosh-awful Weekly Bible Study﻿—all about these holy old gazebos. And then I think about you, and gosh, if you were just sitting on the other side of the stove from me in my room there, with your cute lil red slippers cocked up on the nickel rail﻿—gee, how happy I’d be! You don’t think I’m just a bonehead, do you?”</p>
 
-<p class="para-vi-sub">“Nhưng, trời ạ, em đâu có biết anh cần em đến nhường nào! Lão Hiệu trưởng, lão Quarles cổ hủ ấy, đúng là cái đồ hay gây sự, chà chà chà!, còn nhớ anh từng kể với em về lão không?, lão đang rình mò hãm hại anh vì lão nghĩ chính anh và Jim đã thả dơi trong nhà nguyện. Rồi anh thấy phát ốm lên được cái buổi Học Kinh Thánh Hằng tuần chết tiệt ấy, toàn nói về mấy lão già sùng đạo gàn dở này nọ. Rồi anh lại nghĩ về em, và chà, nếu như em chỉ ngồi phía bên kia lò sưởi trong phòng anh trên trường, với đôi dép lê màu đỏ dễ thương gác lên thanh niken, chà, anh sẽ hạnh phúc biết bao! Em không nghĩ anh chỉ là một gã đầu đất đấy chứ?”</p>
+<p class="para-vi-sub">“Nhưng, trời ạ, em đâu có biết anh cần em đến nhường nào! Lão Hiệu trưởng, lão Quarles cổ hủ ấy, đúng là cái đồ hay gây sự, chà chà chà!, còn nhớ anh từng kể với em về lão không?, lão đang rình mò hãm hại anh vì lão nghĩ chính anh và Jim đã thả dơi trong nhà nguyện. Rồi anh thấy phát ốm lên được cái buổi Học Kinh Thánh Hằng tuần chết tiệt ấy, toàn nói về mấy lão già sùng đạo gàn dở này nọ. Rồi anh lại nghĩ về em, và chà, nếu như em chỉ ngồi phía bên kia lò sưởi trong phòng anh, với đôi dép lê màu đỏ dễ thương gác lên thanh niken, chà, anh sẽ hạnh phúc biết bao! Em không nghĩ anh chỉ là một gã đầu đất đấy chứ?”</p>
 
 <p class="para-en">Jim and Nellie were at the stage now of nudging each other and bawling, “Hey, quit, will yuh!” as they stood over the coffee.</p>
 
@@ -570,7 +570,7 @@
 
 <p class="para-en">“What they picking on that fella that’s talking for? They better let him alone!” rejoiced Elmer, throwing off Jim’s restraining hand, dashing down the side street and into the crowd. He was in that most blissful condition to which a powerful young man can attain﻿—unrighteous violence in a righteous cause. He pushed through the audience, jabbed his elbow into the belly of a small weak man, and guffawed at the cluck of distress. Then he came to a halt, unhappy and doubting.</p>
 
-<p class="para-vi-sub">“Mấy kẻ này đang kiếm chuyện gây sự với người đang nói kia làm gì chứ? Tốt nhất là chúng nên để mặc người ta đi!” Elmer phẫn nộ thốt lên, hất văng bàn tay đang níu giữ của Jim ra, lao sầm xuống con đường phụ rồi xộc thẳng vào giữa đám đông. Gã đang chìm đắm trong trạng thái sung sướng tột cùng mà một thanh niên cường tráng có thể đạt được, hành vi bạo lực bất chính nhân danh một chính nghĩa cao cả. Gân cổ chen chúc qua đám đông, gã thúc mạnh cùi chỏ vào bụng một gã đàn ông gầy yếu nhỏ thó rồi cười hô hố trước tiếng kêu ặc đầy đau đớn. Bỗng gã khựng lại, bất mãn và hoài nghi.</p>
+<p class="para-vi-sub">“Mấy kẻ này đang kiếm chuyện gây sự với người đang nói kia làm gì chứ? Tốt nhất là chúng nên để mặc người ta đi!” Elmer reo lên mừng rỡ, hất văng bàn tay đang níu giữ của Jim ra, lao sầm xuống con đường phụ rồi xộc thẳng vào giữa đám đông. Gã đang chìm đắm trong trạng thái sung sướng tột cùng mà một thanh niên cường tráng có thể đạt được, hành vi bạo lực bất chính nhân danh một chính nghĩa cao cả. Gân cổ chen chúc qua đám đông, gã thúc mạnh cùi chỏ vào bụng một gã đàn ông gầy yếu nhỏ thó rồi cười hô hố trước tiếng kêu ặc đầy đau đớn. Bỗng gã khựng lại, bất mãn và hoài nghi.</p>
 
 <p class="para-en">The heckled speaker was his chief detestation, Eddie Fislinger, president of the Terwillinger College <abbr epub:type="z3998:initialism">Y.M.C.A.</abbr>, that rusty-haired gopher who had obscenely opposed his election as president.</p>
 
@@ -606,7 +606,7 @@
 
 <p class="para-en">“Here, you!” he roared at the baker. “Let the fellow speak! Give him a chance. Whyn’t you pick on somebody your own size, you big stiff!”</p>
 
-<p class="para-vi-sub">“Này, tụi bay!” gã quát lên với tay thợ làm bánh. “Để cho người ta nói! Cho cậu ấy một cơ hội chứ. Sao mày toàn chọn đứa nào vừa tầm mày thôi thế, đồ to đầu xác pháo!”</p>
+<p class="para-vi-sub">“Này, tụi bay!” gã quát lên với tay thợ làm bánh. “Để cho người ta nói! Cho cậu ấy một cơ hội chứ. Sao mày không kiếm đứa nào to ngang cỡ mày mà bắt nạt, đồ to đầu xác pháo!”</p>
 
 <p class="para-en">At his elbow, Jim Lefferts begged, “Let’s get out of this, Hellcat. Good Lord! You ain’t going to help a gospel-peddler!”</p>
 
@@ -782,7 +782,7 @@
 
 <p class="para-en">Eddie Fislinger, the human being, he despised. He considered him a grasshopper, and with satisfaction considered stepping on him. But Eddie Fislinger, the gospeler, fortified with just such a pebble-leather Bible (bookmarks of fringed silk and celluloid smirking from the pages) as his Sunday School teachers had wielded when they assured him that God was always creeping about to catch small boys in their secret thoughts﻿—this armored Eddie was an official, and Elmer listened to him uneasily, never quite certain that he might not yet find himself a dreadful person leading a pure and boresome life in a clean frock coat.</p>
 
-<p class="para-vi-sub">Còn Eddie Fislinger, với tư cách là một con người bằng xương bằng thịt, gã hoàn toàn khinh miệt. Gã coi cậu ta chẳng khác nào một con châu chấu và lấy làm thỏa mãn khi nghĩ đến cảnh giẫm bẹp cậu ta dưới chân. Thế nhưng, Eddie Fislinger với tư cách là một nhà truyền giáo, được vũ trang bằng đúng một cuốn Kinh Thánh bìa da sần sùi hệt như thế (với những dải lụa tua rua và những tấm thẻ nhựa làm dấu sách nhe nhởn ló ra từ các trang giấy) mà những giáo viên trường Chúa nhật của gã từng lăm lăm trong tay khi họ quả quyết rằng Chúa luôn rình rập để bắt quả tang lũ trẻ con trong những suy nghĩ thầm kín nhất... cái gã Eddie được trang bị tận răng ấy lại là một viên chức chính thống, và Elmer lắng nghe cậu ta với sự bất an, chưa bao giờ hoàn toàn chắc chắn rằng có một ngày nào đó gã sẽ không tự thấy mình biến thành một kẻ đáng sợ đang dẫn dắt một cuộc đời thanh bạch mà tẻ nhạt trong chiếc áo khoác dài trang trọng.</p>
+<p class="para-vi-sub">Còn Eddie Fislinger, với tư cách là một con người bằng xương bằng thịt, gã hoàn toàn khinh miệt. Gã coi cậu ta chẳng khác nào một con châu chấu và lấy làm thỏa mãn khi nghĩ đến cảnh giẫm bẹp cậu ta dưới chân. Thế nhưng, Eddie Fislinger với tư cách là một nhà truyền giáo, được vũ trang bằng đúng một cuốn Kinh Thánh bìa da sần sùi hệt như thế (với những dải lụa tua rua và những tấm thẻ nhựa làm dấu sách nhe nhởn ló ra từ các trang giấy) mà những giáo viên trường Chúa nhật của gã từng lăm lăm trong tay khi họ quả quyết rằng Chúa luôn rình rập để bắt quả tang lũ trẻ con trong những suy nghĩ thầm kín nhất... cái gã Eddie được trang bị tận răng ấy lại là một viên chức chính thống, và Elmer lắng nghe cậu ta với sự bất an, chưa bao giờ hoàn toàn chắc chắn rằng có một ngày nào đó gã sẽ không tự thấy mình biến thành một kẻ đáng sợ đang sống một cuộc đời thanh bạch mà tẻ nhạt trong chiếc áo khoác dài trang trọng.</p>
 
 <p class="para-en">“﻿—and remember,” Eddie was wailing, “how terribly dangerous it is to put off the hour of salvation! ‘Watch therefore for you know not what hour your Lord doth come,’ it says. Suppose this train were wrecked! Tonight!”</p>
 

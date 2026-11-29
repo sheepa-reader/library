@@ -38,17 +38,17 @@ Elmer cảm thấy lồng ngực mình trống trải không còn chút bụi b�
 
 > <p class="p0">Có quyền năng, quyền năng, quyền năng làm nên phép lạ <br/> Nơi huyết thiêng <br/> Chiên Con...</p>
 
-Nhà thờ làng Schoenheim là một khối hộp màu nâu xám kỹ lưỡng với cái tháp chuông đồ chơi, nằm lọt thỏm trong một khu dân cư chỉ gồm nhà thờ, ga tàu, một xưởng rèn, hai cửa hiệu và chừng nửa tá ngôi nhà. Thế nhưng có ít nhất ba mươi cỗ xe ngựa đang đậu dọc theo con đường lầy lội hoặc trong các mái che xe ngựa phía sau nhà thờ, ít nhất bảy mươi con người đã có mặt để diện kiến vị mục sư mới của họ, và họ đứng thành những vòng tròn ngơ ngác, trân trân nhìn nhau qua những chiếc khăn quàng cổ ẩm ướt vì sương giá cùng những chiếc mũ lông có vành.
+Nhà thờ làng Schoenheim là một khối hộp màu nâu xỉn tồi tàn với cái tháp chuông đồ chơi, nằm lọt thỏm trong một khu dân cư chỉ gồm nhà thờ, ga tàu, một xưởng rèn, hai cửa hiệu và chừng nửa tá ngôi nhà. Thế nhưng có ít nhất ba mươi cỗ xe ngựa đang đậu dọc theo con đường lầy lội hoặc trong các mái che xe ngựa phía sau nhà thờ, ít nhất bảy mươi con người đã có mặt để diện kiến vị mục sư mới của họ, và họ đứng thành những vòng tròn ngơ ngác, trân trân nhìn nhau qua những chiếc khăn quàng cổ ẩm ướt vì sương giá cùng những chiếc mũ lông có vành.
 
 “Tôi sợ chết khiếp đi được”, anh thì thầm khi hai người rảo bước dọc theo con đường duy nhất từ nhà ga tới, trong khi Elmer lại cảm thấy vô cùng khỏe khoắn, kiêu hãnh và phơi phới. Nhà thờ của riêng gã, dẫu nhỏ bé nhưng dẫu sao... dẫu sao vẫn khác biệt so với mấy cái nhà nguyện thôn quê bình thường này... có cái tháp chuông hình dáng khá đẹp mắt chứ không phải thứ lều tranh chẳng có lấy một cái tháp chuông nào. Và giáo dân của gã đang chờ đợi gã, sự chú ý của họ đang đổ dồn vào gã và làm gã phình to lên.
 
 Gã vung tung chiếc áo khoác ngoài, giữ nó lại bằng một tay chống tay dõng dạc trên hông trái, để họ chiêm ngưỡng không chỉ bộ đồ vải broadcloth màu đen được tậu vào mùa hè vừa qua cho Lễ phong chức mục sư mà còn cả một điểm nhấn ưu việt mà gã vừa thêm vào gần đây, chính là lớp viền trắng sang trọng ngay mép khuyết chiếc áo ghi-lê.
 
-Một gã đàn ông mặt đỏ lựng, để ria mép nghênh ngang bước đến chào đón họ: “Sư huynh Gantry? Còn Sư huynh Shallard đây phải không? Tôi là Barney Bains, một trong các chấp sự. Rất vui được gặp các anh. Nguyền xin Chúa ban sức mạnh cho thông điệp của các anh. Đã lâu rồi chúng ta không có buổi giảng đạo nào ở đây, và tôi đoán tất cả chúng ta đều đang rất khao khát lương thực tâm linh cùng giáo lý thuần khiết. Đến từ Chủng viện Thần học Mizpah, tôi đoán chắc các cậu không đời nào tin vào thứ Tiệc Thánh khép kín này đâu nhỉ.”
+Một gã đàn ông mặt đỏ lựng, để ria mép nghênh ngang bước đến chào đón họ: “Sư huynh Gantry? Còn Sư huynh Shallard đây phải không? Tôi là Barney Bains, một trong các chấp sự. Rất vui được gặp các anh. Nguyền xin Chúa ban sức mạnh cho thông điệp của các anh. Đã lâu rồi chúng ta không có buổi giảng đạo nào ở đây, và tôi đoán tất cả chúng ta đều đang rất khao khát lương thực tâm linh cùng giáo lý thuần khiết. Đến từ Chủng viện Thần học Mizpah, tôi đoán chắc các cậu không đời nào tin vào thứ Tiệc Thánh mở rộng này đâu nhỉ.”
 
 Frank bắt đầu lo lắng: “Ừm, điều tôi cảm thấy là...”, thì Elmer ngắt lời bằng một cú huých khá đau vào sườn, rồi cất giọng sang sảng với niềm hoan hỉ thiêng liêng:
 
-“Rất vui được gặp ông, Sư huynh Bains. Ồ, Sư huynh Shallard và tôi hoàn toàn vững vàng cả về Phép báp-têm dìm mình lẫn Tiệc Thánh khép kín. Chúng tôi tin rằng ông sẽ cầu nguyện cho chúng tôi, thưa Sư huynh, để Chúa Thánh Thần hiện diện trong công việc hôm nay, và để tất cả các sư huynh đều có thể hân hoan trong một sự thức tỉnh vĩ đại cùng một mùa gặt bội thu.”
+“Rất vui được gặp ông, Sư huynh Bains. Ồ, Sư huynh Shallard và tôi hoàn toàn vững vàng cả về Phép báp-têm dìm mình lẫn Tiệc Thánh mở rộng. Chúng tôi tin rằng ông sẽ cầu nguyện cho chúng tôi, thưa Sư huynh, để Chúa Thánh Thần hiện diện trong công việc hôm nay, và để tất cả các sư huynh đều có thể hân hoan trong một sự thức tỉnh vĩ đại cùng một mùa gặt bội thu.”
 
 Ông Bains và tất cả những ai nghe thấy đều thì thầm với nhau, thánh nhân trò chuyện cùng thánh nhân: “Cậu ta hãy còn trẻ lắm, nhưng lại nắm rất rõ tư tưởng đúng đắn. Tôi chắc chắn chúng ta sẽ có những bài giảng thực sự sôi nổi. Dù vậy, tôi không đánh giá cao Sư huynh Shallard cho lắm. Trông cũng là một gã trai trẻ ưa nhìn đấy, nhưng đầu óc thì đần độn. Cứ đứng như trời giáng ở đó. Ờ, mà cậu ta cũng đủ giỏi để dạy dỗ bọn trẻ trong Trường Chủ nhật.”
 
@@ -96,11 +96,11 @@ Cô vui vẻ bắt tay cả hai người. Gã thầm ghen tỵ khi thấy cô ni
 
 “Frank tốt nhất là nên cẩn thận, đừng có mà lân la quanh cô gái của mình”, Elmer thầm nghĩ trong lúc hai người dùng cần bơm xe goòng quay trở lại thị trấn Babylon.
 
-Gã chẳng thèm chúc mừng anh vì đã vượt qua được nỗi sợ hãi trước những cử tọa nhà quê đờ đẫn (anh vốn sống ở thành phố) hay vì đã biến ngôi đền của Solomon thành không chỉ một đối tượng chán ngắt cấu thành từ một thứ chất liệu gọi là cẩm thạch mà là một đền thờ thực sự nơi ngự trị của một vị thần linh sống động và đầy kinh hoàng.
+Gã chẳng thèm chúc mừng anh vì đã vượt qua được nỗi sợ hãi trước những cử tọa nhà quê đờ đẫn (anh vốn sống ở thành phố) hay vì đã biến ngôi đền của Solomon thành không chỉ một đối tượng chán ngắt cấu thành từ một thứ đơn vị gọi là cu-bít mà là một đền thờ thực sự nơi ngự trị của một vị thần linh sống động và đầy kinh hoàng.
 
 ### III
 
-Đã hai tuần Chúa nhật liền, Elmer ráng sức gây ấn tượng với Lulu không chỉ như một nhà tiên tri trẻ tuổi tài năng mà còn như một người đàn ông đáng khao khát. Xung quanh lúc nào cũng đông người quá mức. Chỉ có đúng một lần gã có được cô độc quyền. Hôm đó họ đi bộ nửa dặm để thực hiện Ơn Kêu Gọi thăm một cụ già đang đau ốm. Trên đường đi, Lulu cứ ríu rít bên gã, hệt như một con mèo con xám trắng đội chiếc mũ trùm đầu ôm sát bằng vải lông mềm mại màu xám, khiến gã chỉ muốn đưa tay vuốt ve.
+Đã hai tuần Chúa nhật liền, Elmer ráng sức gây ấn tượng với Lulu không chỉ như một nhà tiên tri trẻ tuổi tài năng mà còn như một người đàn ông đáng khao khát. Xung quanh lúc nào cũng đông người quá mức. Chỉ có đúng một lần gã có được cô độc quyền. Hôm đó họ đi bộ nửa dặm để đến thăm một cụ già đang đau ốm. Trên đường đi, Lulu cứ ríu rít bên gã, hệt như một con mèo con xám trắng đội chiếc mũ trùm đầu ôm sát bằng vải lông mềm mại màu xám, khiến gã chỉ muốn đưa tay vuốt ve.
 
 “Anh đoán chắc là mấy bài giảng của anh làm em chán chết đi được nhỉ”, gã dò hỏi.
 
@@ -420,7 +420,7 @@ Vì mải đồng cảm với gã, cô đã quên béng mất việc phải lác
 
 “Ôi, em không được phép đâu.” Vừa nói cô vừa bước đi cùng gã về phía chiếc ghế sô-pha. “Em phải quay ngay lên lầu đây. Chị họ Adeline đang đa nghi lắm đấy.”
 
-“Chúng ta sẽ cùng lên ngay bây giờ. Nhưng chuyện này làm em bối rối quá. Anh không nghĩ một kẻ vụng về cục mịch như mình lại có thể là một gã khờ nhạy cảm đến thế đâu, đúng không.”
+“Chúng ta sẽ cùng lên ngay bây giờ. Nhưng chuyện này làm anh bối rối quá. Em không nghĩ một gã vụng về cục mịch như anh lại có thể là một gã khờ nhạy cảm đến thế đâu, đúng không.”
 
 Gã ôm cô vào lòng. Cô nép sát bên gã, không hề giãy giụa, thở dài:
 

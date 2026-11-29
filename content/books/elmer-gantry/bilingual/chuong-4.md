@@ -194,7 +194,7 @@
 
 <p class="para-en">But he was out of practice in drinking, and the whisky took hold with speed. By the middle of the second glass he was boasting of his ecclesiastical eloquence, he was permitting Jim to know that never in Terwillinger College had there appeared so promising an orator, that right now they were there praying for him, waiting for him, the president and the whole outfit!</p>
 
-<p class="para-vi-sub">Nhưng gã đã lâu không uống rượu, nên thứ rượu mạnh ấy ngấm rất nhanh. Đến giữa ly thứ hai, gã đã bắt đầu khoác lác về tài hùng biện tôn giáo của mình, bắt đầu để cho Jim biết rằng ở Chủng viện Thần học Mizpah chưa từng xuất hiện một diễn giả nào có triển vọng đến thế, rằng ngay lúc này đây, họ đang ở đó cầu nguyện cho gã, đang chờ đợi gã, từ ông Quarles cho đến toàn bộ cái đám đó.</p>
+<p class="para-vi-sub">Nhưng gã đã lâu không uống rượu, nên thứ rượu mạnh ấy ngấm rất nhanh. Đến giữa ly thứ hai, gã đã bắt đầu khoác lác về tài hùng biện tôn giáo của mình, bắt đầu để cho Jim biết rằng ở Trường Đại học Terwillinger chưa từng xuất hiện một diễn giả nào có triển vọng đến thế, rằng ngay lúc này đây, họ đang ở đó cầu nguyện cho gã, đang chờ đợi gã, từ ông Quarles cho đến toàn bộ cái đám đó.</p>
 
 <p class="para-en">“But,” with a slight return of apology, “I suppose prob’ly you think maybe I hadn’t ought to go back to ’em.”</p>
 
@@ -260,7 +260,7 @@
 
 <p class="para-en">On their way home, they two alone, the oldest faculty-member said to the dean, “Yes, it was a fine gratifying moment. And﻿—herumph!﻿—slightly surprising. I’d hardly thought that young Gantry would go on being content with the mild blisses of salvation. Herumph! Curious smell of peppermint he had about him.”</p>
 
-<p class="para-vi-sub">Trên đường về nhà, khi chỉ có hai người họ đi với nhau, vị giảng viên lớn tuổi nhất liền nói với vị khoa trưởng: “Phải, đó là một khoảnh khắc thật tuyệt vời và đáng phấn khởi. Và... hừm... hơi bất ngờ một chút. Tôi cứ nghĩ là cậu trẻ Elmer sẽ tiếp tục bằng lòng với những niềm hạnh phúc êm dịu của sự cứu rỗi cơ. Hừm. Cậu ta thoang thoảng mùi kẹo bạc hà đâu đây.”</p>
+<p class="para-vi-sub">Trên đường về nhà, khi chỉ có hai người họ đi với nhau, vị giảng viên lớn tuổi nhất liền nói với vị khoa trưởng: “Phải, đó là một khoảnh khắc thật tuyệt vời và đáng phấn khởi. Và... hừm... hơi bất ngờ một chút. Tôi khó mà ngờ được cậu trẻ Elmer lại chịu bằng lòng với những niềm hạnh phúc êm dịu của sự cứu rỗi cơ. Hừm. Cậu ta thoang thoảng mùi kẹo bạc hà đâu đây.”</p>
 
 <p class="para-en">“I suppose he stopped at the drugstore during his walk and had a soft drink of some kind. Don’t know, Brother,” said the dean, “that I approve of these soft drinks. Innocent in themselves, but they might lead to carelessness in beverages. A man who drinks ginger ale﻿—how are you going to impress on him the terrible danger of drinking <em>ale</em>?”</p>
 
@@ -396,7 +396,7 @@
 
 <p class="para-en">“I would of liked to had you try your hand at politics. If I could of been, just once, to a senator’s house, to a banquet or something, just once, in a nice bright red dress with gold slippers, I’d of been willing to go back to alpaca and scrubbing floors, and listening to you rehearsing your sermons, out in the stable, to that old mare we had for so many years﻿—oh, laws, how long is it she’s been dead now? Must be﻿—yes, it’s twenty-seven years﻿—</p>
 
-<p class="para-vi-sub">“Tôi rất muốn thấy ông thử sức với chính trị! Giá như tôi có được dù chỉ một lần, được bước chân vào dinh thự của một thượng nghị sĩ, dự một bữa tiệc tùng hay đại loại thế, chỉ một lần thôi, trong một chiếc váy đỏ rực rỡ kết hợp với đôi giày cao gót bằng vàng, thì tôi cũng sẵn sàng quay lại với vải len alpaca, với việc cọ sàn nhà, và nghe ông luyện tập những bài giảng đạo ở ngoài chuồng ngựa với con ngựa cái giá mà chúng ta đã nuôi suốt bao nhiêu năm trời... ôi chao, tính ra nó chết từ bao giờ rồi nhỉ? Chắc là... vâng, đã hai mươi bảy năm rồi...”</p>
+<p class="para-vi-sub">“Tôi rất muốn thấy ông thử sức với chính trị! Giá như tôi có được dù chỉ một lần, được bước chân vào dinh thự của một thượng nghị sĩ, dự một bữa tiệc tùng hay đại loại thế, chỉ một lần thôi, trong một chiếc váy đỏ rực rỡ kết hợp với đôi giày cao gót bằng vàng, thì tôi cũng sẵn sàng quay lại với vải len alpaca, với việc cọ sàn nhà, và nghe ông luyện tập những bài giảng đạo ở ngoài chuồng ngựa với con ngựa cái già mà chúng ta đã nuôi suốt bao nhiêu năm trời... ôi chao, tính ra nó chết từ bao giờ rồi nhỉ? Chắc là... vâng, đã hai mươi bảy năm rồi...”</p>
 
 <p class="para-en">“Why is that it’s only in religion that the things you got to believe are agin all experience? Now drat it, don’t you go and quote that ‘I believe because it <em>is</em> impossible’ thing at me again! Believe because it’s impossible! Huh! Just like a minister!</p>
 

@@ -52,7 +52,7 @@ Cô ta ngập ngừng, chực trào nước mắt: “Em tưởng anh sẽ thíc
 
 “Elmer!” Tổn thương sâu sắc trong tình cảm vui tươi của mình, quá bàng hoàng trước sự thô thiển trong quan niệm thuần phong mỹ tục của gã, cô chẳng còn lòng dạ nào mà giận dữ nữa.
 
-“Thì anh cư xử đúng là như thế đấy. Bắt em phải đợi ở đây trong khi em phải về lại thị trấn vì có cuộc họp quan trọng, lại còn phải tự mình hì hục bơm chiếc xe goòng đẩy tay đó nữa. Em thực sự ước gì anh đừng có lúc nào cũng hành xử như một đứa nhóc mười tuổi thế chứ.”
+“Thì em cư xử đúng là như thế đấy! Bắt anh phải đợi ở đây trong khi anh phải về lại thị trấn vì có cuộc họp quan trọng, lại còn phải tự mình hì hục bơm chiếc xe goòng đẩy tay đó nữa! Anh thực sự ước gì em đừng có lúc nào cũng hành xử như một đứa nhóc mười tuổi thế chứ!”
 
 “Elmer!”
 
@@ -158,7 +158,7 @@ Mặc cho gã bóp mạnh thế nào, cô vẫn không thèm ngẩng lên. Cô c
 
 “Thế ra cô đã nói dối ư?”
 
-“Ôi, em đã nói dối! Ôi, người yêu dấu, sao anh nỡ làm tổn thương em thế này chứ?” Gã buông tay ra rồi làm bộ điệu lịch sự. “Ôi, ý anh không phải là làm đau vai em. Chuyện đó chẳng có gì quan trọng cả. Ý anh là làm tổn thương <i>chính mình</i> ấy! Sao em lại lạnh lùng với anh đến thế! Và anh đã nghĩ rằng giả như chúng ta kết hôn, anh sẽ làm mọi cách để em được hạnh phúc. Anh sẽ đi bất cứ nơi nào cùng em. Anh chẳng bận tâm nếu chúng ta có một ngôi nhà nhỏ xíu xiu...”
+“Ôi, em có nói thế đâu! Ôi, người yêu dấu, sao anh nỡ làm tổn thương em thế này chứ?” Gã buông tay ra rồi làm bộ điệu lịch sự. “Ôi, ý em không phải là làm đau vai em. Chuyện đó chẳng có gì quan trọng cả. Ý em là làm tổn thương <i>chính em</i> ấy! Sao anh lại lạnh lùng với em đến thế! Và em đã nghĩ rằng giả như chúng ta kết hôn, em sẽ làm mọi cách để anh được hạnh phúc. Em sẽ đi bất cứ nơi nào cùng anh. Em chẳng bận tâm nếu chúng ta có một ngôi nhà nhỏ xíu xiu...”
 
 “Còn cô, lại mong đợi một mục sư của lời Chúa chung sống dưới bất kỳ mái nhà nào với một kẻ dối trá sao! Ôi, cái con rắn độc mà... Ôi, chết tiệt, tôi không thèm nói chuyện như một ông thầy giảng nữa. Tôi đoán là bản thân cũng chẳng hoàn toàn đúng đắn cho lắm, có lẽ vậy. Dẫu cho tôi thấy cô cũng đủ hân hoan khi lén lút chuồn đi gặp tôi ở khắp mọi nơi đấy thôi! Nhưng khi một người đàn bà, một tín đồ Cơ Đốc, lại cố tình nói dối và mưu toan lừa gạt một người đàn ông trong những tình cảm sâu kín nhất của anh ta, thế thì thật quá sức chịu đựng dù tôi có làm gì đi nữa! Đừng bao giờ dám bén mảng tới nói chuyện với tôi nữa! Và nếu cô kể chuyện này với cha mình rồi ép buộc tôi vào cuộc hôn nhân đó, thì tôi sẽ, tôi sẽ, tôi sẽ tự sát!”
 
@@ -180,7 +180,7 @@ Chấp sự Bains cùng người vợ hiền của ông đã sớm nhận ra đ�
 
 Floyd là một người họ hàng của gia đình, một gã thanh niên lêu nghêu tuổi đôi mươi, khỏe như voi, có phần đần độn, làm nông kém cỏi nhưng lại cực kỳ trung chí. Từ nhiều năm nay, gã ta cứ lảng vảng quanh Lulu như con ruồi bâu. Sẽ là quá mức lãng mạn nếu nói rằng gã ta đã héo mòn trái tim trung tình trong nỗi tôn kính đơn phương. Nhưng trong thâm tâm, Floyd luôn coi Lulu là cô gái xinh đẹp, rực rỡ và sâu sắc nhất trên cõi đời này. Ngược lại, cô thì coi gã ta chẳng khác nào khúc gỗ mục, và chấp sự Bains cũng cực kỳ ngứa mắt với những quan điểm của gã ta về cây cỏ linh lăng. Dù sao đi nữa, gã ta cũng là chỗ thân quen trong nhà, xét cho cùng thì y hệt như con chó của nhà hàng xóm vậy.
 
-Floyd bắt gặp chấp sự đang ở ngoài sân rẫy để sửa lại cái xe goòng đẩy tay, liền càu nhàu: “Này, anh họ Barney, cháu thấy lo lắng cho Lulu thế nào ấy.”
+Floyd bắt gặp chấp sự đang ở ngoài sân rẫy để sửa lại thanh ngang mắc cương ngựa, liền càu nhàu: “Này, anh họ Barney, cháu thấy lo lắng cho Lulu thế nào ấy.”
 
 “Hử, chắc là nó đang phải lòng vị mục sư mới này rồi. Ai mà biết được, khéo chúng nó lại làm đám cưới ấy chứ.”
 
@@ -224,7 +224,7 @@ Chấp sự Bains từ trước đến nay vốn chẳng mấy khi để ý sát
 
 “Thế sao dạo này trông con cứ hốc hác tiều tụy thế hả?”
 
-“Ồ, em chỉ thấy trong người không được khỏe thôi. À, em thấy khỏe rồi. Chắc là do tiết trời chuyển mùa ấy mà...” Cô ngã quỵ xuống sàn, tựa đầu vào chiếc thùng đánh bơ, những ngón tay gầy gò đấm thình thịch lên mặt sàn trong cơn tức tưởi cuồng loạn, rồi nghẹn ngào bật khóc.
+“Ồ, con chỉ thấy trong người không được khỏe thôi. À, con thấy khỏe rồi. Chắc là do tiết trời chuyển mùa ấy mà...” Cô ngã quỵ xuống sàn, tựa đầu vào chiếc thùng đánh bơ, những ngón tay gầy gò đấm thình thịch lên mặt sàn trong cơn tức tưởi cuồng loạn, rồi nghẹn ngào bật khóc.
 
 “Thôi nào, thôi nào Lu! Bố con sẽ lo chuyện này mà.”
 
@@ -294,7 +294,7 @@ Elmer có một bài diễn thuyết khá dài, trong đó gã trỏ dẫn mọi
 
 Gã làm thật, nồng nhiệt, nồng nhiệt đến mức bản thân cảm thấy những rung động tò mò.
 
-Gã ngủ lại đó qua đêm, và vì tràn trề ái tình thánh thiện nên khi cả nhà đã chìm vào giấc ngủ, gã liền lẻn vào phòng ngủ của cô. Cô cựa mình trên gối rồi thì thào: “Ôi, người yêu dấu của anh! Và anh đã tha thứ cho em! Ôi, em yêu anh biết bao” trong khi gã hôn mái tóc thơm ngát của cô.
+Gã ngủ lại đó qua đêm, và vì tràn trề ái tình thánh thiện nên khi cả nhà đã chìm vào giấc ngủ, gã liền lẻn vào phòng ngủ của cô. Cô cựa mình trên gối rồi thì thào: “Ôi, người yêu dấu của em! Và anh đã tha thứ cho em! Ôi, em yêu anh biết bao” trong khi gã hôn mái tóc thơm ngát của cô.
 
 ### VI
 
@@ -302,7 +302,7 @@ Các sinh viên Mizpah thường có thói quen báo cho Viện trưởng Trospe
 
 Viện trưởng triệu tập Elmer đến ngôi nhà u ám của ông ở rìa khuôn viên trường, một ngôi nhà thoang thoảng mùi bắp cải và tro ẩm, rồi gặng hỏi:
 
-“Gantry, rốt potassium... rốt cuộc cái vụ giữa cậu với cô gái nào ở Làng Schoenheim là thế nào đây?”
+“Gantry, rốt cuộc cái vụ giữa cậu với cô gái nào ở Làng Schoenheim là thế nào đây?”
 
 “Thưa Viện trưởng”, với vẻ đầy tổn thương vì sự ngay thẳng, “tôi đã đính hôn với một thiếu nữ đoan trang ở trỏng, con gái của một chấp sự trong giáo xứ.”
 

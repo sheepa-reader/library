@@ -118,7 +118,7 @@ Trong cơn tuyệt vọng, với giọng nói lanh lảnh vì khao khát thay đ
 
 “Cậu làm sao ngăn được? Thật đấy, Elm... Hellcat... Tôi chỉ nói vì điều tốt cho cậu thôi. Bầu cử là bỏ phiếu kín. Cậu đâu thể biết được...”
 
-“Hừ! Việc đề cử thì có kín đâu! Giờ thì mày cút đi chỗ khác chơi đi, Fissy, và hãy cho lũ chó sói hèn nhát kia biết rằng bất cứ kẻ nào dám đề cử bất kỳ ai khác ngoài Bác cả Hellcat sẽ lãnh đòn đau điếng như gà lên thớt. Hiểu chưa? Và nếu bọn chúng bảo với mày rằng chúng không biết gì về chuyện này, mày sẽ được nếm mùi ăn đòn tơi bời hoa lá vì tội không báo trước cho chúng. Hiểu ý tao chưa? Nếu kết quả không phải là sự nhất trí tuyệt đối, phần đời còn lại trong năm nay mày sẽ chẳng còn lòng dạ nào mà cầu nguyện nữa đâu!”
+“Hừ! Việc đề cử thì có kín đâu! Giờ thì mày cút đi chỗ khác chơi đi, Fissy, và hãy cho lũ chó sói hèn nhát kia biết rằng bất cứ kẻ nào dám đề cử bất kỳ ai khác ngoài Bác cả Hellcat sẽ lãnh đòn đau điếng như gà lên thớt. Hiểu chưa? Và nếu bọn chúng bảo với mày rằng chúng không biết gì về chuyện này, mày sẽ được nếm mùi ăn đòn tơi bời hoa lá vì tội không báo trước cho chúng. Hiểu ý tao chưa? Nếu kết quả không phải là sự nhất trí tuyệt đối, suốt phần còn lại của năm nay mày sẽ chẳng thể nào cầu nguyện nổi đâu!”
 
 Eddie chợt nhớ lại cách Elmer và Jim từng dạy cho một tên sinh viên năm nhất biết điều bằng cách lột sạch quần áo của hắn rồi vứt bỏ giữa đồng không mông quạnh cách thị trấn năm dặm đường.
 
@@ -130,7 +130,7 @@ Cứ thế, thành ra gã chẳng có lấy một người bạn nào ngoại tr
 
 Chỉ có Jim mới đủ ý chí để bắt nạt gã, buộc gã phải tuân phục trong sự nể trọng. Elmer nuốt chửng mọi ý tưởng không suy nghĩ; gã là một cơn lốc xoáy chứa đầy những thành kiến; nhưng Jim thì mổ xẻ chuẩn xác từng ý niệm đến với mình. Jim đủ ích kỷ, nhưng đó là sự ích kỷ của một kẻ biết suy tư và điềm tĩnh, chẳng mảy may sợ hãi bất cứ cái đích nào mà tư duy của cậu có thể dẫn tới. Gã nhỏ con ấy đối xử với Elmer như thể gã là một chú chó lớn đang ướt nhẹp, còn Elmer thì ngoan ngoãn liếm giày cậu rồi lẽo đẽo đi theo.
 
-Gã cũng thừa biết rằng Jim, với tư cách là tiền vệ, chính là linh hồn của đội bóng nhiều hơn là bản thân gã ở vai trò tiền đạo và đội trưởng.
+Gã cũng thừa biết rằng Jim, với tư cách là tiền vệ, chính là linh hồn của đội bóng nhiều hơn là bản thân gã ở vai trò tuyến chặn và đội trưởng.
 
 Một gã thanh niên vạm vỡ, Elmer Gantry; cao sáu feet một inch, lực lưỡng, vai rộng, bàn tay to thô; gương mặt vuông vức bệ vệ, đẹp trai theo kiểu loài chó ngao Đan Mạch, cùng mái tóc đen dày để hơi dài chải lượn sóng. Đôi mắt gã thân thiện, nụ cười của gã thân thiện... ồ, gã luôn đủ sự thân thiện; gã chỉ cảm thấy ngạc nhiên khi nhận ra bạn không hề thấu hiểu tầm quan trọng của gã và chẳng muốn dâng hiến bất cứ thứ gì gã thèm muốn. Gã chẳng khác nào một giọng nam trung cất lên từ một thân hình đồ sộ; gã là một võ sĩ giác đấu đang cười cợt trước dáng vẻ méo mó thảm hại của đối thủ vừa bị thương.
 
@@ -248,7 +248,7 @@ Khi quay đầu đi, cô thoáng nhìn gã với vẻ bẽn lẽn thừa nhận.
 
 “Anh to lớn và mạnh mẽ làm sao,” cô thở dài.
 
-“Nhưng, trời ạ, em đâu có biết anh cần em đến nhường nào! Lão Hiệu trưởng, lão Quarles cổ hủ ấy, đúng là cái đồ hay gây sự, chà chà chà!, còn nhớ anh từng kể với em về lão không?, lão đang rình mò hãm hại anh vì lão nghĩ chính anh và Jim đã thả dơi trong nhà nguyện. Rồi anh thấy phát ốm lên được cái buổi Học Kinh Thánh Hằng tuần chết tiệt ấy, toàn nói về mấy lão già sùng đạo gàn dở này nọ. Rồi anh lại nghĩ về em, và chà, nếu như em chỉ ngồi phía bên kia lò sưởi trong phòng anh trên trường, với đôi dép lê màu đỏ dễ thương gác lên thanh niken, chà, anh sẽ hạnh phúc biết bao! Em không nghĩ anh chỉ là một gã đầu đất đấy chứ?”
+“Nhưng, trời ạ, em đâu có biết anh cần em đến nhường nào! Lão Hiệu trưởng, lão Quarles cổ hủ ấy, đúng là cái đồ hay gây sự, chà chà chà!, còn nhớ anh từng kể với em về lão không?, lão đang rình mò hãm hại anh vì lão nghĩ chính anh và Jim đã thả dơi trong nhà nguyện. Rồi anh thấy phát ốm lên được cái buổi Học Kinh Thánh Hằng tuần chết tiệt ấy, toàn nói về mấy lão già sùng đạo gàn dở này nọ. Rồi anh lại nghĩ về em, và chà, nếu như em chỉ ngồi phía bên kia lò sưởi trong phòng anh, với đôi dép lê màu đỏ dễ thương gác lên thanh niken, chà, anh sẽ hạnh phúc biết bao! Em không nghĩ anh chỉ là một gã đầu đất đấy chứ?”
 
 Jim và Nellie lúc này đang trong giai đoạn huých cùi chỏ vào nhau và hét ầm lên: “Này, thôi đi cho nhờ nhé!” khi họ đứng cạnh bình cà phê.
 
@@ -290,7 +290,7 @@ Khi gã lảo đảo bước qua lớp bùn tuyết trên vỉa hè nhờ cánh 
 
 Họ tiến đến góc phố chính của thị trấn. Ngay phía dưới con đường một đoạn, sát bức tường gạch đỏ của Khách sạn Congress, ai đó đang đứng diễn thuyết trên một chiếc thùng gỗ, xung quanh là một đám đông la ó chế giễu.
 
-“Mấy kẻ này đang kiếm chuyện gây sự với người đang nói kia làm gì chứ? Tốt nhất là chúng nên để mặc người ta đi!” Elmer phẫn nộ thốt lên, hất văng bàn tay đang níu giữ của Jim ra, lao sầm xuống con đường phụ rồi xộc thẳng vào giữa đám đông. Gã đang chìm đắm trong trạng thái sung sướng tột cùng mà một thanh niên cường tráng có thể đạt được, hành vi bạo lực bất chính nhân danh một chính nghĩa cao cả. Gân cổ chen chúc qua đám đông, gã thúc mạnh cùi chỏ vào bụng một gã đàn ông gầy yếu nhỏ thó rồi cười hô hố trước tiếng kêu ặc đầy đau đớn. Bỗng gã khựng lại, bất mãn và hoài nghi.
+“Mấy kẻ này đang kiếm chuyện gây sự với người đang nói kia làm gì chứ? Tốt nhất là chúng nên để mặc người ta đi!” Elmer reo lên mừng rỡ, hất văng bàn tay đang níu giữ của Jim ra, lao sầm xuống con đường phụ rồi xộc thẳng vào giữa đám đông. Gã đang chìm đắm trong trạng thái sung sướng tột cùng mà một thanh niên cường tráng có thể đạt được, hành vi bạo lực bất chính nhân danh một chính nghĩa cao cả. Gân cổ chen chúc qua đám đông, gã thúc mạnh cùi chỏ vào bụng một gã đàn ông gầy yếu nhỏ thó rồi cười hô hố trước tiếng kêu ặc đầy đau đớn. Bỗng gã khựng lại, bất mãn và hoài nghi.
 
 Kẻ diễn thuyết đang bị quấy rối phá đám ấy chính là đối tượng căm ghét số một của gã, Eddie Fislinger, hội trưởng Hiệp hội Thanh niên Cơ Đốc (<abbr epub:type="z3998:initialism">Y.M.C.A.</abbr>) của Đại học Terwillinger, cái tên chuột nhắt tóc hung đó từng tìm đủ mọi cách trơ trẽn để chống đối việc gã đắc cử chủ tịch.
 
@@ -308,7 +308,7 @@ Eddie là một diễn giả có chất giọng khàn khàn gay gắt và dai d�
 
 Mặc dù Elmer ghê tởm sự ủy mị của Eddie, và dẫu gã có thể rất thích ngồi uống vài chai với cậu thợ làm bánh vui tính thích cà khịa kia, nhưng hoàn toàn chẳng có cơ hội bạo lực đạo đức giả nào thật đã đời ngoại trừ việc đứng lên làm nhà vô địch bảo vệ tôn giáo. Đám đông chen chúc làm gã hưng phấn, cùng với sức ép từ những thân hình lực điền, mùi áo khoác ướt át và tiếng gầm rú của dòng người. Cảm giác ấy hệt như lúc đội hình bóng bầu dục sắp xung trận.
 
-“Này, tụi bay!” gã quát lên với tay thợ làm bánh. “Để cho người ta nói! Cho cậu ấy một cơ hội chứ. Sao mày toàn chọn đứa nào vừa tầm mày thôi thế, đồ to đầu xác pháo!”
+“Này, tụi bay!” gã quát lên với tay thợ làm bánh. “Để cho người ta nói! Cho cậu ấy một cơ hội chứ. Sao mày không kiếm đứa nào to ngang cỡ mày mà bắt nạt, đồ to đầu xác pháo!”
 
 Ngay sát khuỷu tay gã, Jim Lefferts khẩn khoản: “Chuồn thôi, Hellcat. Lạy Chúa! Mày đâu có định đi bênh vực một thằng buôn thần bán thánh đấy chứ!”
 
@@ -396,7 +396,7 @@ Bất chấp những lời lớn mật của mình, Elmer hoàn toàn không có
 
 Những đám mây ấy vẫn treo lơ lửng phía sau và che phủ lấy gã, dẫu gã có tỏ ra táo tợn đến đâu.
 
-Còn Eddie Fislinger, với tư cách là một con người bằng xương bằng thịt, gã hoàn toàn khinh miệt. Gã coi cậu ta chẳng khác nào một con châu chấu và lấy làm thỏa mãn khi nghĩ đến cảnh giẫm bẹp cậu ta dưới chân. Thế nhưng, Eddie Fislinger với tư cách là một nhà truyền giáo, được vũ trang bằng đúng một cuốn Kinh Thánh bìa da sần sùi hệt như thế (với những dải lụa tua rua và những tấm thẻ nhựa làm dấu sách nhe nhởn ló ra từ các trang giấy) mà những giáo viên trường Chúa nhật của gã từng lăm lăm trong tay khi họ quả quyết rằng Chúa luôn rình rập để bắt quả tang lũ trẻ con trong những suy nghĩ thầm kín nhất... cái gã Eddie được trang bị tận răng ấy lại là một viên chức chính thống, và Elmer lắng nghe cậu ta với sự bất an, chưa bao giờ hoàn toàn chắc chắn rằng có một ngày nào đó gã sẽ không tự thấy mình biến thành một kẻ đáng sợ đang dẫn dắt một cuộc đời thanh bạch mà tẻ nhạt trong chiếc áo khoác dài trang trọng.
+Còn Eddie Fislinger, với tư cách là một con người bằng xương bằng thịt, gã hoàn toàn khinh miệt. Gã coi cậu ta chẳng khác nào một con châu chấu và lấy làm thỏa mãn khi nghĩ đến cảnh giẫm bẹp cậu ta dưới chân. Thế nhưng, Eddie Fislinger với tư cách là một nhà truyền giáo, được vũ trang bằng đúng một cuốn Kinh Thánh bìa da sần sùi hệt như thế (với những dải lụa tua rua và những tấm thẻ nhựa làm dấu sách nhe nhởn ló ra từ các trang giấy) mà những giáo viên trường Chúa nhật của gã từng lăm lăm trong tay khi họ quả quyết rằng Chúa luôn rình rập để bắt quả tang lũ trẻ con trong những suy nghĩ thầm kín nhất... cái gã Eddie được trang bị tận răng ấy lại là một viên chức chính thống, và Elmer lắng nghe cậu ta với sự bất an, chưa bao giờ hoàn toàn chắc chắn rằng có một ngày nào đó gã sẽ không tự thấy mình biến thành một kẻ đáng sợ đang sống một cuộc đời thanh bạch mà tẻ nhạt trong chiếc áo khoác dài trang trọng.
 
 “...và hãy nhớ rằng,” Eddie đang rên rỉ, “thật vô cùng nguy hiểm khi trì hoãn giờ phút cứu rỗi! ‘Vậy hãy tỉnh thức vì các ngươi không biết ngày nào Chúa mình sẽ đến’, sách đã chép thế. Giả sử đoàn tàu này bị tai nạn thì sao! Ngay đêm nay!”
 

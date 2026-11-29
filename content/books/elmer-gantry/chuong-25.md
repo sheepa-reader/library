@@ -40,7 +40,7 @@ Gã gồng mình lên, cảm nhận những thớ cơ lớn cuồn cuộn dọc 
 
 Floyd lê bước tới, tỏ ra chẳng hề có chút ác ý nào và siết chặt tay gã với một lực mạnh mẽ. “Lulu và tôi vừa nghe tin anh ở trong thành phố, hình như tụi tôi cũng ít khi đi nhà thờ nên không biết. Tụi tôi cưới nhau rồi đấy!”
 
-Trong lúc bắt tay Lulu, với vẻ dịu dàng hơn hẳn, Elmer ban phát phúc lành đầy từ mẫu: “Chà, chà! Thật vui khi nghe tin này.”
+Trong lúc bắt tay Lulu, với vẻ dịu dàng hơn hẳn, Elmer ban phát phúc lành đầy hiền từ: “Chà, chà! Thật vui khi nghe tin này.”
 
 “Vâng, cưới nhau... trời ạ, chắc cũng phải mười bốn năm nay rồi, cưới nhau ngay sau lần cuối tụi tôi gặp anh ở Schoenheim ấy.”
 
@@ -68,7 +68,7 @@ Elmer ra điều hạ mình ban ơn: “Dĩ nhiên rồi, anh hiểu hoàn toàn
 
 “Thì em nói thật với anh nhé, thưa Mục sư, trong ngành kinh doanh ô tô này... nghe thì có vẻ trái với đạo giáo của em đấy, nhưng anh biết thế nào đấy, làm nghề ô tô bọn em bận túi bụi vào ngày Chúa nhật.”
 
-“Chà, có lẽ Lulu thỉnh thoại sẽ muốn đến đấy chứ.”
+“Chà, có lẽ Lulu thỉnh thoảng sẽ muốn đến đấy chứ.”
 
 “Chắc chắn rồi. Phụ nữ nên gắn bó với nhà thờ, em vẫn luôn nói thế mà. Không hiểu sao khi đến thành phố này tụi em lại bỏ thói quen đó, và tụi em cũng luôn bàn về việc bắt đầu đi lễ trở lại, nhưng... Ồ, tụi em cứ kiểu như chưa sắp xếp được thời gian ấy, chắc là vậy.”
 
@@ -118,6 +118,6 @@ Trước khi Lulu lầm lũi bước qua phần tầng hầm tĩnh mịch của 
 
 Gã tìm lại được một niềm mãn nguyện mới.
 
-“Thực ra mình đâu phải là kẻ tồi. Mình đâu có đi lăng nhăng đu bám phụ nữ, ồ, cái mụ ngốc ở khách sạn thì không tính, nhất là bây giờ khi mình đã có Lulu. Cleo chưa bao giờ thực sự là vợ mình, cô ta không quan trọng. Mình thích làm người lương thiện. Giá như mình kết hôn với một người như Sharon! Ôi Chúa ơi! Sharon! Mình có đang phản bội cô ấy không? Không! Lulu thân yêu, cô bé ngọt ngào, mình cũng có nợ nần gì với cô ấy đâu. Không biết thứ Bảy này mình có ghé qua thăm cô ấy được không nhỉ...”
+“Thực ra mình đâu phải là kẻ tồi. Mình đâu có đi lăng nhăng đu bám phụ nữ, ồ, cái mụ ngốc ở khách sạn thì không tính, nhất là bây giờ khi mình đã có Lulu. Cleo chưa bao giờ thực sự là vợ mình, cô ta không quan trọng. Mình thích làm người lương thiện. Giá như mình kết hôn với một người như Sharon! Ôi Chúa ơi! Sharon! Mình có đang phản bội cô ấy không? Không! Lulu thân yêu, cô bé ngọt ngào, mình cũng nợ cô ấy một điều gì đó. Không biết thứ Bảy này mình có ghé qua thăm cô ấy được không nhỉ...”
 
 Gã tìm thấy một niềm mãn nguyện mới, cùng với thành công vang dội.

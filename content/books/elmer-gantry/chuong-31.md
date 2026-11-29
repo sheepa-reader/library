@@ -80,7 +80,7 @@ Vào tối thứ Ba sau buổi gặp đầu tiên với Hettie, khi Lulu rụt r
 
 Trông cô thật nhỏ bé, thật quê mùa làm sao dẫu cho chiếc áo đầm mới tinh, khi cô run rẩy trên một chiếc ghế thẳng lưng xấu xí.
 
-“Lulu, anh có điều kinh khủng muốn nói với em. Bất chấp sự cẩn trọng của chúng ta, Cleo, <abbr epub:type="z3998:name-title">Mrs.</abbr> Gantry, đã phát hiện ra chuyện của chúng ta rồi. Anh đau đòn đến tan nát cõi lòng, nhưng chúng ta phải dừng việc gặp gỡ riêng tư lại. Thật sự là...”
+“Lulu, anh có điều kinh khủng muốn nói với em. Bất chấp sự cẩn trọng của chúng ta, Cleo, <abbr epub:type="z3998:name-title">Mrs.</abbr> Gantry, đã phát hiện ra chuyện của chúng ta rồi. Anh đau đớn đến tan nát cõi lòng, nhưng chúng ta phải dừng việc gặp gỡ riêng tư lại. Thật sự là...”
 
 “Ôi, Elmer, Elmer, ôi người tình của em, <i>làm ơn</i>!”
 
@@ -178,6 +178,6 @@ Và gã đã cầu nguyện thật; gã quỳ sụp bên giường, vầng trán
 
 Gã chồm dậy.
 
-“Quỷ tha ma bắt!” gã thốt lên. “Mấy người phụ nữ này muốn biến gã thành một con chó giữ nhà chắc! Mặc thây họ! Không! Không phải với mẹ, nhưng... Ôi chết tiệt, rồi bà ấy sẽ hiểu khi gã trở thành quản nhiệm của Yorkville! Lạy Chúa, sao Cleo không chết quách đi, để con có thể cưới Hettie!”
+“Quỷ tha ma bắt!” gã thốt lên. “Mấy người phụ nữ này muốn biến tôi thành một con chó giữ nhà chắc! Mặc thây họ! Không! Không phải với mẹ, nhưng... Ôi chết tiệt, rồi bà ấy sẽ hiểu khi tôi trở thành quản nhiệm của Yorkville! Lạy Chúa, sao Cleo không chết quách đi, để con có thể cưới Hettie!”
 
 Hai phút sau, gã đang thì thầm với Hettie Dowler qua chiếc điện thoại đặt ở phòng đựng thức ăn, trong khi người đầu bếp đang càu nhàu và nhặt khoai dưới tầng hầm: “Em yêu, em hãy nói với anh điều gì đó thật ngọt ngào đi, bất cứ điều gì... bất cứ điều gì cũng được!”

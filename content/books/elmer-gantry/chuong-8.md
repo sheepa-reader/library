@@ -46,7 +46,7 @@ Lý trí của anh mang tính hướng nội, quay lưng lại với việc kh�
 
 Vẫn có những nỗi hoài nghi. Thói quen muốn tàn sát đẫm máu tất cả những kẻ không nịnh hót mình của vị Thượng Đế trong Cựu Ước có vẻ khá phản xã hội, và anh tự hỏi liệu tất cả những trò hoang dại trong Sách Diễm Ca có thực sự ám chỉ sự trung thành giữa Chúa Kitô và Hội Thánh hay không. Nó có vẻ không giống những buổi họp tại Nguyện đường Oberlin và Giáo hội Báp-tít trên Đại lộ Miller ở thành phố Cleveland, bang Ohio. Liệu Solomon có khi nào đang ám chỉ mối quan hệ giữa những sinh vật tầm thường và tinh nghịch hơn chăng?
 
-Những phẩm chất lý trí mà anh có, anh không dùng để khảo sát chứng ngôn mà sự hoài nghi của anh đã hít ngửi ra, mà để khảo sát và xua đuổi chính sự hoài nghi đó. Anh coi việc hoài nghi là một điều tội tệ như một định đề, và anh có thể tận hưởng sự khéo léo đáng kể trong việc trừ tẩu nó. Anh có lòng tự trọng và niềm vui khá lớn giữa những sự mơ hồ thêu hoa tía của tôn giáo.
+Những phẩm chất lý trí mà anh có, anh không dùng để khảo sát chứng ngôn mà sự hoài nghi của anh đã hít ngửi ra, mà để khảo sát và xua đuổi chính sự hoài nghi đó. Anh coi việc hoài nghi là một điều tội tệ như một định đề, và anh có thể tận hưởng sự khéo léo đáng kể trong việc trừ tà nó. Anh có lòng tự trọng và niềm vui khá lớn giữa những sự mơ hồ thêu hoa tía của tôn giáo.
 
 Việc anh trở thành một mục sư luôn là điều được mặc nhiên thừa nhận. Anh không có Ơn Kêu Gọi rõ ràng và ngây ngất như đã đến với Elmer Gantry, nhưng anh luôn biết rằng mình sẽ tiếp tục nhâm nhi các lý thuyết về lễ tiệc thánh, và chỉ cho con người con đường đến những cao nguyên chưa được vẽ bản đồ gọi là Sự công bình, Chủ nghĩa lý tưởng, Sự trung thực, Sự hy sinh, Cái đẹp, Sự cứu rỗi.
 
@@ -56,7 +56,7 @@ Anh là đứa con cưng của ông Trosper, của Giáo sư Giải thích Tân 
 
 Trong năm đầu tiên của anh tại Chủng viện Thần học Mizpah, ông và anh chỉ lịch sự với nhau, họ quan sát lẫn nhau, tôn trọng lẫn nhau và giữ khoảng cách. Anh rụt rè trước học thức của Tiến sĩ Zechlin, và cuối cùng chính ông là người ngỏ lời kết bạn. Ông là một người cô độc. Ông độc thân và khinh thường tất cả các đồng nghiệp mà ông không sợ. Đặc biệt, ông rất ghét bị gọi là Sư huynh Zechlin bởi những gã mục sư gào thét chân đất, cẳng dài nhiệt tình.
 
-Vào đầu năm thứ hai của anh tại Chủng viện Thần học Mizpah, anh đã lo lắng hỏi trong lớp Giải nghĩa Cựu Ước rằng: “Thưa Giáo sư Zechlin, tôi ước gì ông có thể giải thích cho tôi nghe một sự mâu thuẫn rõ mười mươi trong Kinh Thánh. Sách Giăng có chép rằng, hình như ở đâu đó trong chương đầu tiên thì phải, là chẳng hề ai thấy Thượng Đế bao giờ, và rồi trong sách Ti-mô-thê lại khẳng định dứt khoát về Thượng Đế rằng là Đấng không hề ai thấy được và cũng không thể thấy được, thế mà trong sách Xuất Ê-díp-tô ký chương mười bốn, Môi-se và hơn bảy mươi người khác lại thực sự nhìn thấy Ngài, với nền lát đá dưới chân Ngài, và Ê-sai cùng A-mốt cũng nói rằng họ đã nhìn thấy Ngài, và Thượng Đế thậm chí đã sắp xếp riêng để Môi-se nhìn thấy một phần của Ngài. Rồi cả ở chỗ đó nữa, Thượng Đế đã bảo với Môi-se rằng không ai có thể chịu nổi khi nhìn thấy mặt Ngài mà vẫn được sống, nhưng Gia-cóp thực chất đã vật lộn với Thượng Đế và diện kiến Ngài tận mặt mà vẫn sống sót. Thưa Giáo sư, thành thật mà nói, tôi không hề cố tình gây ra sự hoài nghi, nhưng ở đó quả thực có vẻ xuất hiện một sự mâu thuẫn, và tôi rất mong tìm được lời giải thích thỏa đáng.”
+Vào đầu năm thứ hai của anh tại Chủng viện Thần học Mizpah, anh đã lo lắng hỏi trong lớp Giải nghĩa Cựu Ước rằng: “Thưa Giáo sư Zechlin, tôi ước gì ông có thể giải thích cho tôi nghe một sự mâu thuẫn rõ mười mươi trong Kinh Thánh. Sách Giăng có chép rằng, hình như ở đâu đó trong chương đầu tiên thì phải, là chẳng hề ai thấy Thượng Đế bao giờ, và rồi trong sách Ti-mô-thê lại khẳng định dứt khoát về Thượng Đế rằng là Đấng không hề ai thấy được và cũng không thể thấy được, thế mà trong sách Xuất Ê-díp-tô ký chương hai mươi bốn, Môi-se và hơn bảy mươi người khác lại thực sự nhìn thấy Ngài, với nền lát đá dưới chân Ngài, và Ê-sai cùng A-mốt cũng nói rằng họ đã nhìn thấy Ngài, và Thượng Đế thậm chí đã sắp xếp riêng để Môi-se nhìn thấy một phần của Ngài. Rồi cả ở chỗ đó nữa, Thượng Đế đã bảo với Môi-se rằng không ai có thể chịu nổi khi nhìn thấy mặt Ngài mà vẫn được sống, nhưng Gia-cóp thực chất đã vật lộn với Thượng Đế và diện kiến Ngài tận mặt mà vẫn sống sót. Thưa Giáo sư, thành thật mà nói, tôi không hề cố tình gây ra sự hoài nghi, nhưng ở đó quả thực có vẻ xuất hiện một sự mâu thuẫn, và tôi rất mong tìm được lời giải thích thỏa đáng.”
 
 Tiến sĩ Zechlin nhìn anh với một ánh mắt tò mò đầy vẻ mờ ảo linh hoạt: “Cậu hiểu thế nào là một lời giải thích thỏa đáng, Shallard?”
 
@@ -104,7 +104,7 @@ Dẫu là một người học rộng tài cao, nhưng ông lại là một tay 
 
 “Nhưng thầy đâu muốn nó bị phá hủy? Cho dù một vài chi tiết giáo điều không đúng đi chăng nữa, hay thậm chí là tất cả đi nữa, thì hãy nghĩ xem tôn giáo và nhà thờ là chỗ dựa an ủi biết bao cho nhân loại yếu đuối.”
 
-“Thế giới ấy cần sự an ủi đó sao? Ta tự hỏi đấy. Những kẻ theo Chủ nghĩa Chính thống đầy lạc quan, những kẻ biết rằng khi chết đi là hết, liệu có phải lo lắng ít hơn rất nhiều so với những tín đồ Giáo hội Báp-tít ngoan đạo, những người cứ nơm nớp lo sợ rằng con cái, họ hàng và người yêu của họ không thể bước vào thiên đường Báp-tít, hay tồi tệ hơn nữa là họ tự hỏi liệu mình có đoán sai hay không, nhỡ đâu Thượng Đế lại là người Công giáo, hoặc theo Mặc Môn, hay là người Phục Lâm thay vì là tín đồ Báp-tít, và rồi chính họ sẽ rơi xuống địa ngục? Sự an ủi ư? Không đời nào. Nhưng... Cứ ở lại nhà thờ đi. Cho đến khi <i>chính anh</i> muốn bước ra.”
+“Thế giới ấy cần sự an ủi đó sao? Ta tự hỏi đấy. Những người theo thuyết bất khả tri đầy lạc quan, những kẻ biết rằng khi chết đi là hết, liệu có phải lo lắng ít hơn rất nhiều so với những tín đồ Giáo hội Báp-tít ngoan đạo, những người cứ nơm nớp lo sợ rằng con cái, họ hàng và người yêu của họ không thể bước vào thiên đường Báp-tít, hay tồi tệ hơn nữa là họ tự hỏi liệu mình có đoán sai hay không, nhỡ đâu Thượng Đế lại là người Công giáo, hoặc theo Mặc Môn, hay là người Phục Lâm thay vì là tín đồ Báp-tít, và rồi chính họ sẽ rơi xuống địa ngục? Sự an ủi ư? Không đời nào. Nhưng... Cứ ở lại nhà thờ đi. Cho đến khi <i>chính anh</i> muốn bước ra.”
 
 Anh đã ở lại.
 
@@ -124,9 +124,9 @@ Anh vẫn luôn không thích sự cục mịch, bóng bẩy, những câu chuy�
 
 Anh coi Lulu Bains chẳng khác nào một con búp bê sứ, và anh sẽ nâng niu cô như bất kỳ đứa trẻ mười tuổi nào trong lớp Trường Chủ nhật của mình. Anh nhìn thấy toàn bộ cơ thể Elmer cứng đờ lại mỗi khi gã nhìn Lulu. Và anh chẳng thể làm gì được.
 
-Anh sợ rằng nếu mình nói chuyện với ông Bains, hay thậm chí với Lulu, thì trong cơn bùng nổ, Elmer có thể sẽ phải cưới cô, và bất chợt, con người anh từ trước tới nay vẫn luôn chấp nhận thế chế thánh thiện của hôn nhân lại cảm thấy rằng đối với một con ngựa tơ như Lulu, việc tung vó lồng lộn còn hơn nhiều so với việc bị tròng cổ vào chiếc cày lấm bùn của Elmer.
+Anh sợ rằng nếu mình nói chuyện với ông Bains, hay thậm chí với Lulu, thì trong cơn bùng nổ, Elmer có thể sẽ phải cưới cô, và bất chợt, con người anh từ trước tới nay vẫn luôn chấp nhận thể chế thánh thiện của hôn nhân lại cảm thấy rằng đối với một con ngựa tơ như Lulu, việc tung vó lồng lộn còn hơn nhiều so với việc bị tròng cổ vào chiếc cày lấm bùn của Elmer.
 
-Cha mẹ của anh đều là mục sư, họ đã tới California vào dịp Giáng sinh, và anh trải qua kỳ nghỉ cùng Tiến sĩ Zechlin. Hai người họ đã kỷ niệm Đêm Giáng Sinh, và đó là một buổi tối <i>Weihnachtsabend</i> thật rực rỡ, viên mãn và đậm chất Đức. Ông đã kiếm được một con ngỗng, ép vợ của bác sĩ nắn xương phải nấu nó, kèm theo xúc xích làm nhân nhồi và bánh kếp nam việt quất ăn kèm. Ông nấu một mẻ punch chẳng mang chút hơi hướng Báp-tít nào, nó sủi bọt, thơm lừng thần thánh, và đối với anh, nó mang lại những ảo ảnh.
+Người cha mục sư của Frank và mẹ anh, họ đã tới California vào dịp Giáng sinh, và anh trải qua kỳ nghỉ cùng Tiến sĩ Zechlin. Hai người họ đã kỷ niệm Đêm Giáng Sinh, và đó là một buổi tối <i>Weihnachtsabend</i> thật rực rỡ, viên mãn và đậm chất Đức. Ông đã kiếm được một con ngỗng, ép vợ của bác sĩ nắn xương phải nấu nó, kèm theo xúc xích làm nhân nhồi và bánh kếp nam việt quất ăn kèm. Ông nấu một mẻ punch chẳng mang chút hơi hướng Báp-tít nào, nó sủi bọt, thơm lừng thần thánh, và đối với anh, nó mang lại những ảo ảnh.
 
 Họ ngồi trên những chiếc ghế cũ ở hai bên chiếc lò sưởi tròn, khẽ khua những ly punch và cùng cất tiếng hát:
 
@@ -140,7 +140,7 @@ Elmer Gantry luôn rất châm biếm khi nhắc đến Bruno Zechlin. Đôi khi
 
 Trước giờ học Chú giải Kinh Thánh, gã viết lên bảng đen bằng một nét chữ giả mạo:
 
-> <p class="p0">“Ta là Fuzzy Zechlin, gã thông thái biết nhiều hơn cả Chúa trời. Nếu Jacob Trosper phát hiện ra những gì ta thực sự nghĩ về sự linh hứng của Kinh Thánh, lão đá đít ta ra khỏi cái cổ dơ dáy mang phong cách Hà Lan này mất.”</p>
+> <p class="p0">“Ta là Fuzzy Zechlin, gã thông thái biết nhiều hơn cả Chúa trời. Nếu Jacob Trosper phát hiện ra những gì ta thực sự nghĩ về sự linh hứng của Kinh Thánh, lão đá đít ta ra khỏi cái cổ dơ dáy kiểu Đức này mất.”</p>
 
 Đám sinh viên đang tụ tập cười rộ lên, thậm chí cả Sư huynh Karkis nặng nề, tín đồ phái Calvin từ vùng thượng nguồn sông.
 

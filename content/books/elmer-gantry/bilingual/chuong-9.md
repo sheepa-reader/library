@@ -100,7 +100,7 @@
 
 <p class="para-en">“Well, that’s just about how you acted! Making me wait here when I’ve got to be back in town﻿—important meeting﻿—and me having to pump that handcar all alone! I do wish you wouldn’t act like a ten-year-old kid <em>all</em> the time!”</p>
 
-<p class="para-vi-sub">“Thì anh cư xử đúng là như thế đấy. Bắt em phải đợi ở đây trong khi em phải về lại thị trấn vì có cuộc họp quan trọng, lại còn phải tự mình hì hục bơm chiếc xe goòng đẩy tay đó nữa. Em thực sự ước gì anh đừng có lúc nào cũng hành xử như một đứa nhóc mười tuổi thế chứ.”</p>
+<p class="para-vi-sub">“Thì em cư xử đúng là như thế đấy! Bắt anh phải đợi ở đây trong khi anh phải về lại thị trấn vì có cuộc họp quan trọng, lại còn phải tự mình hì hục bơm chiếc xe goòng đẩy tay đó nữa! Anh thực sự ước gì em đừng có lúc nào cũng hành xử như một đứa nhóc mười tuổi thế chứ!”</p>
 
 <p class="para-en">“Elmer!”</p>
 
@@ -312,7 +312,7 @@
 
 <p class="para-en">“Oh, I was! Oh, dearest, how can you hurt me like you do?” He released his grip, and looked polite. “Oh, I don’t mean hurting my shoulder. That doesn’t matter. I mean hurting <em>me</em>! So cold to me! And I thought maybe if we were married﻿—I’d do everything to make you happy. I’d go wherever you did. I wouldn’t mind if we had the tiniest little small house﻿—”</p>
 
-<p class="para-vi-sub">“Ôi, em đã nói dối! Ôi, người yêu dấu, sao anh nỡ làm tổn thương em thế này chứ?” Gã buông tay ra rồi làm bộ điệu lịch sự. “Ôi, ý anh không phải là làm đau vai em. Chuyện đó chẳng có gì quan trọng cả. Ý anh là làm tổn thương <i>chính mình</i> ấy! Sao em lại lạnh lùng với anh đến thế! Và anh đã nghĩ rằng giả như chúng ta kết hôn, anh sẽ làm mọi cách để em được hạnh phúc. Anh sẽ đi bất cứ nơi nào cùng em. Anh chẳng bận tâm nếu chúng ta có một ngôi nhà nhỏ xíu xiu...”</p>
+<p class="para-vi-sub">“Ôi, em có nói thế đâu! Ôi, người yêu dấu, sao anh nỡ làm tổn thương em thế này chứ?” Gã buông tay ra rồi làm bộ điệu lịch sự. “Ôi, ý em không phải là làm đau vai em. Chuyện đó chẳng có gì quan trọng cả. Ý em là làm tổn thương <i>chính em</i> ấy! Sao anh lại lạnh lùng với em đến thế! Và em đã nghĩ rằng giả như chúng ta kết hôn, em sẽ làm mọi cách để anh được hạnh phúc. Em sẽ đi bất cứ nơi nào cùng anh. Em chẳng bận tâm nếu chúng ta có một ngôi nhà nhỏ xíu xiu...”</p>
 
 <p class="para-en">“And you﻿—<em>you</em>﻿—expect a minister of the gospel to share <em>any</em> house with a liar! Oh, you viper that﻿—Oh, hell, I won’t talk like a preacher. I don’t suppose I have done altogether right, maybe. Though I noticed you were glad enough to sneak out and meet me places! But when a woman, a Christian, deliberately lies and tries to deceive a man in his deepest feelings﻿—That’s too much no matter what I did! Don’t you ever dare to speak to me again! And if you tell your father about this, and force me into marriage, I’ll﻿—I’ll﻿—I’ll kill myself!”</p>
 
@@ -354,7 +354,7 @@
 
 <p class="para-en">Floyd found Deacon Bains in the barnyard mending a whiffletree, and grunted, “Say, Cousin Barney, I’m kind of worried about Lulu.”</p>
 
-<p class="para-vi-sub">Floyd bắt gặp chấp sự đang ở ngoài sân rẫy để sửa lại cái xe goòng đẩy tay, liền càu nhàu: “Này, anh họ Barney, cháu thấy lo lắng cho Lulu thế nào ấy.”</p>
+<p class="para-vi-sub">Floyd bắt gặp chấp sự đang ở ngoài sân rẫy để sửa lại thanh ngang mắc cương ngựa, liền càu nhàu: “Này, anh họ Barney, cháu thấy lo lắng cho Lulu thế nào ấy.”</p>
 
 <p class="para-en">“Oh, guess she’s in love with this new preacher. Can’t tell; they might get hitched.”</p>
 
@@ -442,7 +442,7 @@
 
 <p class="para-en">“Oh, I just don’t feel very well. Oh, I feel fine. It’s just the spring coming on, I guess﻿—” She dropped to the floor and, with her head against the churn, her thin fingers beating an hysterical tattoo on the floor, she choked with weeping.</p>
 
-<p class="para-vi-sub">“Ồ, em chỉ thấy trong người không được khỏe thôi. À, em thấy khỏe rồi. Chắc là do tiết trời chuyển mùa ấy mà...” Cô ngã quỵ xuống sàn, tựa đầu vào chiếc thùng đánh bơ, những ngón tay gầy gò đấm thình thịch lên mặt sàn trong cơn tức tưởi cuồng loạn, rồi nghẹn ngào bật khóc.</p>
+<p class="para-vi-sub">“Ồ, con chỉ thấy trong người không được khỏe thôi. À, con thấy khỏe rồi. Chắc là do tiết trời chuyển mùa ấy mà...” Cô ngã quỵ xuống sàn, tựa đầu vào chiếc thùng đánh bơ, những ngón tay gầy gò đấm thình thịch lên mặt sàn trong cơn tức tưởi cuồng loạn, rồi nghẹn ngào bật khóc.</p>
 
 <p class="para-en">“There, there, Lu! Your dad’ll do something about it.”</p>
 
@@ -580,7 +580,7 @@
 
 <p class="para-en">He spent the night there, and was so full of holy affection that when the family was asleep, he crept into Lulu’s bedroom. She stirred on the pillow and whispered, “Oh, my darling! And you forgave me! Oh I do love you so!” as he kissed her fragrant hair.</p>
 
-<p class="para-vi-sub">Gã ngủ lại đó qua đêm, và vì tràn trề ái tình thánh thiện nên khi cả nhà đã chìm vào giấc ngủ, gã liền lẻn vào phòng ngủ của cô. Cô cựa mình trên gối rồi thì thào: “Ôi, người yêu dấu của anh! Và anh đã tha thứ cho em! Ôi, em yêu anh biết bao” trong khi gã hôn mái tóc thơm ngát của cô.</p>
+<p class="para-vi-sub">Gã ngủ lại đó qua đêm, và vì tràn trề ái tình thánh thiện nên khi cả nhà đã chìm vào giấc ngủ, gã liền lẻn vào phòng ngủ của cô. Cô cựa mình trên gối rồi thì thào: “Ôi, người yêu dấu của em! Và anh đã tha thứ cho em! Ôi, em yêu anh biết bao” trong khi gã hôn mái tóc thơm ngát của cô.</p>
 
 ### VI
 
@@ -594,7 +594,7 @@
 
 <p class="para-en">“Gantry, just what is this business about you and some girl at Schoenheim?”</p>
 
-<p class="para-vi-sub">“Gantry, rốt potassium... rốt cuộc cái vụ giữa cậu với cô gái nào ở Làng Schoenheim là thế nào đây?”</p>
+<p class="para-vi-sub">“Gantry, rốt cuộc cái vụ giữa cậu với cô gái nào ở Làng Schoenheim là thế nào đây?”</p>
 
 <p class="para-en">“Why, Dean,” in hurt rectitude, “I’m engaged to a fine young lady there﻿—daughter of one of my deacons.”</p>
 
