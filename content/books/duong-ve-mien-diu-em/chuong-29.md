@@ -44,7 +44,7 @@ Sophie khựng lại. Cô thực sự tổn thương khi mẹ không hề mời 
 
 “Ồ,” cậu bé thốt lên.
 
-Sophie bỏ một tay khỏi vô lăng rồi đấm mạnh vào tay bố. “Bố có thể không say rượu, nhưng đúng là một tên khốn.” Cô quay ra nhìn hàng ghế sau. Cậu bé không khóc, nhưng lại cuộn tròn người lại thành một cục nhỏ xíu. “Chị xin lỗi nhé, Ollie,” Sophie nói. “Bố chị bị tổn thương脑 do nhiều năm nghiện rượu nặng. Bố chị không có ý nói thế đâu.”
+Sophie bỏ một tay khỏi vô lăng rồi đấm mạnh vào tay bố. “Bố có thể không say rượu, nhưng đúng là một tên khốn.” Cô quay ra nhìn hàng ghế sau. Cậu bé không khóc, nhưng lại cuộn tròn người lại thành một cục nhỏ xíu. “Chị xin lỗi nhé, Ollie,” Sophie nói. “Bố chị bị tổn thương não do nhiều năm nghiện rượu nặng. Bố chị không có ý nói thế đâu.”
 
 Ở chiếc ghế sau bên kia, ngay phía sau Sophie, đôi mắt Luna nheo lại. Ông PJ có ý gì đi chăng nữa thì ông ấy vẫn thốt ra những lời đó, và chúng đã làm tổn thương em trai cô bé. Cô bé lục lọi trong túi xách của mình. Cô bé hiểu cảm giác không được mong muốn là thế nào, cô bé lớn hơn Ollie gần trọn một tuổi. Một số đứa trẻ có tất cả mọi thứ, giống như bé Sassafras và con nhỏ ngốc nghếch Elsie Dawson ở trường, còn Luna và Ollie chẳng có gì trong tay. Luna thò tay vào túi xách, lấy ra bộ dụng cụ thủ công mà cô bé mang theo, rướn người về phía trước rồi dùng kéo cắt phăng một nhúm tóc xanh đen dày cộp của Sophie.
 

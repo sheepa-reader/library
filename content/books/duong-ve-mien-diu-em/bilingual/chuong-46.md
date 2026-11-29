@@ -82,11 +82,11 @@
 
 <p class="para-en">“Shit,” Destiny said, getting out of her chair. “Okay.” She slid on her shoes, the comfortable black mules she liked to wear to work, and grabbed her keys off the rack. She put a sign on the door that said: Be back in five. As she hung up the sign, Pancakes came out from under her desk, licking his whiskers.</p>
 
-<p class="para-vi-sub">“Chết tiết thật,” Destiny thốt lên, đứng phắt dậy khỏi ghế. “Được rồi.” Cô xỏ chân vào giày, đôi giày bít mũi thoải mái màu đen mà cô thích đi làm, rồi với lấy chùm chìa khóa trên giá. Cô đặt một tấm biển lên cửa với dòng chữ: Năm phút nữa về. Khi cô vừa treo tấm biển lên, Pancakes liền bước ra từ gầm bàn làm việc của cô, vừa đi vừa liếm mép.</p>
+<p class="para-vi-sub">“Chết tiệt thật,” Destiny thốt lên, đứng phắt dậy khỏi ghế. “Được rồi.” Cô xỏ chân vào giày, đôi giày bít mũi thoải mái màu đen mà cô thích đi làm, rồi với lấy chùm chìa khóa trên giá. Cô đặt một tấm biển lên cửa với dòng chữ: Năm phút nữa về. Khi cô vừa treo tấm biển lên, Pancakes liền bước ra từ gầm bàn làm việc của cô, vừa đi vừa liếm mép.</p>
 
 <p class="para-en">“Excuse me, sir,” PJ said. “How did you get out?”</p>
 
-<p class="para-vi-sub">“Xin lỗi cô,” PJ nói. “Sao chú ấy lại chui ra được thế?”</p>
+<p class="para-vi-sub">“Xin lỗi quý ngài,” PJ nói với con mèo. “Sao chú lại chui ra được thế?”</p>
 
 <p class="para-en">“That’s your cat?”</p>
 

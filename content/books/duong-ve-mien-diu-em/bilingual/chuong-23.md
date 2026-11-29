@@ -58,7 +58,7 @@
 
 <p class="para-en">Instead, there was an orange-peel display on a little velvet pillow, like Cinderella’s slipper. “Well, look at this,” PJ said. “Bobby’s luck ran out.” A few years later, according to the little gold plaque, famous stuntman Bobby Leach had slipped on an orange peel and badly hurt his leg. His leg would need to be amputated, and Bobby died of complications two months later.</p>
 
-<p class="para-vi-sub">Thay vào đó là một vỏ cam được trưng bày trên chiếc gối nhung nhỏ, trông giống như chiếc chiếc giày thủy tinh của Lọ Lem. “Nào, nhìn xem này,” PJ nói. “Vận may của Bobby đã cạn sạch.” Vài năm sau biến cố ngọn thác, theo tấm bảng đồng nhỏ ghi lại, diễn viên đóng thế nổi tiếng Bobby Leach đã trượt chân ngã vì một vỏ cam và bị thương nặng ở chân. Chân của ông ta buộc phải cắt bỏ, và Bobby qua đời vì biến chứng hai tháng sau đó.</p>
+<p class="para-vi-sub">Thay vào đó là một vỏ cam được trưng bày trên chiếc gối nhung nhỏ, trông giống như chiếc giày thủy tinh của Lọ Lem. “Nào, nhìn xem này,” PJ nói. “Vận may của Bobby đã cạn sạch.” Vài năm sau biến cố ngọn thác, theo tấm bảng đồng nhỏ ghi lại, diễn viên đóng thế nổi tiếng Bobby Leach đã trượt chân ngã vì một vỏ cam và bị thương nặng ở chân. Chân của ông ta buộc phải cắt bỏ, và Bobby qua đời vì biến chứng hai tháng sau đó.</p>
 
 <p class="para-en">“That kind of death doesn’t a-peel to me,” PJ said, and Ollie laughed. PJ was glad to make the kid laugh. He looked around for the girl to see if she liked the joke, but Luna had gone off somewhere alone and missed it.</p>
 

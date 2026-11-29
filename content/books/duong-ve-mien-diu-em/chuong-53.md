@@ -92,7 +92,7 @@ Mark Stackpole đỏ bừng mặt, gân cổ nổi phồng lên, và Sophie lo l
 
 “Vâng,” Ollie nói.
 
-“Cháu mong con cá sấu Sassafras chết quách đi,” Luna nói, rồi cúi xuống bế chú mèo lên. PJ buông dây xích ra để chú mèo có thể đi cùng lũ trẻ. “Cháu mong tất cả các người đều chết hết,” Luna nói thêm.
+“Cháu mong Sassafras chết quách đi,” Luna nói, rồi cúi xuống bế chú mèo lên. PJ buông dây xích ra để chú mèo có thể đi cùng lũ trẻ. “Cháu mong tất cả các người đều chết hết,” Luna nói thêm.
 
 “Như tôi đã nói đấy,” PJ nói với Christine và Mark Stackpole, “cứ trả tôi 7 nghìn một tháng, và các người sẽ không bao giờ phải nghe tin gì từ con bé nữa. Đống tiền đáng đồng tiền bát gạo nhất đời các người đấy.”
 

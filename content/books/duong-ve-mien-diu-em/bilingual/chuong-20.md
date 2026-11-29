@@ -106,7 +106,7 @@
 
 <p class="para-en">Sophie rolled her eyes. It was terrible to have any kind of alcoholic as a father, a happy drunk or a mean one. It’s always confusing and scary. It’s always someone who chooses booze over taking care of you.</p>
 
-<p class="para-vi-sub">Sophie đảo mắt ngán ngẩm. Thật kinh khủng khi có một kẻ nghiện rượu làm bố, cho dù đó là một kẻ say vui vẻ hay một kẻ say cục súc. Mọi thứ luôn thật rối rắm và đáng sợ. Đó luôn là một kẻ lựa chọn ma hốt hơn là chăm sóc cho con cái mình.</p>
+<p class="para-vi-sub">Sophie đảo mắt ngán ngẩm. Thật kinh khủng khi có một kẻ nghiện rượu làm bố, cho dù đó là một kẻ say vui vẻ hay một kẻ say cục súc. Mọi thứ luôn thật rối rắm và đáng sợ. Đó luôn là một kẻ lựa chọn ma men hơn là chăm sóc cho con cái mình.</p>
 
 <p class="para-en">A white sports car whizzed by them, cutting them off, and PJ reached over to Sophie’s side and pressed the horn.</p>
 
@@ -178,7 +178,7 @@
 
 <p class="para-en">PJ smiled, feeling good. Kids understood how impressive it was to win the lottery, it wasn’t something anyone could do. He hated how Sophie looked down on it like it was a white-trash thing to play the scratch-offs. He’d won, fair and square, and he’d done good things with his money. He’d been a contributing member of the Pondville community.</p>
 
-<p class="para-vi-sub">PJ mỉm cười, cảm thấy lòng tràn ngập hãnh tiến. Trẻ con luôn hiểu được việc trúng xổ số ấn tượng đến thế nào, đó không phải là thứ mà ai muốn cũng làm được. Ông ghét cái cách Sophie nhìn xuống trò chơi vé cào như thể đó là thú vui của đám người vô lại tầng lớp hạ lưu. Ông đã trúng thưởng đường đường chính chính, và ông đã dùng số tiền của mình để làm những việc có ích. Ông từng là một công dân có đóng góp tích cực cho cộng đồng Pondville.</p>
+<p class="para-vi-sub">PJ mỉm cười, cảm thấy lòng tràn ngập hãnh diện. Trẻ con luôn hiểu được việc trúng xổ số ấn tượng đến thế nào, đó không phải là thứ mà ai muốn cũng làm được. Ông ghét cái cách Sophie nhìn xuống trò chơi vé cào như thể đó là thú vui của đám người vô lại tầng lớp hạ lưu. Ông đã trúng thưởng đường đường chính chính, và ông đã dùng số tiền của mình để làm những việc có ích. Ông từng là một công dân có đóng góp tích cực cho cộng đồng Pondville.</p>
 
 <p class="para-en">“Can we stay in a fancy hotel tonight?” Ollie asked.</p>
 

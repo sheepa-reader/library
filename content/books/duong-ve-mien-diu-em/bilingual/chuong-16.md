@@ -2,7 +2,7 @@
 
 <p class="para-en">PJ shielded his eyes and saw the approaching car was one he knew; it belonged to his daughter Sophie. Sophie was his younger daughter, the living one, she was twenty-six years old, and she was driving her beat-up Honda Civic. It was the car she’d had since she was sixteen, before PJ won the lottery, the car she wouldn’t let him replace with a newer model. Sophie didn’t approve of PJ winning all that money. She thought it had hobbled him, enabled him to stay drunk for the rest of his life. She said she didn’t want a dime.</p>
 
-<p class="para-vi-sub">PJ đưa tay che mắt, nhận ra chiếc xe đang tiến lại gần là một chiếc xe quen thuộc; đó là xe của con gái ông, Sophie. Sophie là con gái út, đứa con còn sống của ông, năm nay hai mươi sáu tuổi, và cô đang lái chiếc Honda Civic cũ rích. Đó là chiếc xe cô đã gắn bó từ năm mươi sáu tuổi, trước thời điểm PJ trúng số, chiếc xe mà Sophie nhất định không cho ông đổi sang đời mới hơn. Sophie không hề ủng hộ việc PJ trúng ngần ấy tiền. Cô cho rằng số tiền đó đã làm trói chân ông, tạo điều kiện cho ông tiếp tục chìm trong men rượu suốt phần đời còn lại. Sophie tuyên bố cô không cần dù chỉ một xu.</p>
+<p class="para-vi-sub">PJ đưa tay che mắt, nhận ra chiếc xe đang tiến lại gần là một chiếc xe quen thuộc; đó là xe của con gái ông, Sophie. Sophie là con gái út, đứa con còn sống của ông, năm nay hai mươi sáu tuổi, và cô đang lái chiếc Honda Civic cũ rích. Đó là chiếc xe cô đã gắn bó từ năm mười sáu tuổi, trước thời điểm PJ trúng số, chiếc xe mà Sophie nhất định không cho ông đổi sang đời mới hơn. Sophie không hề ủng hộ việc PJ trúng ngần ấy tiền. Cô cho rằng số tiền đó đã làm trói chân ông, tạo điều kiện cho ông tiếp tục chìm trong men rượu suốt phần đời còn lại. Sophie tuyên bố cô không cần dù chỉ một xu.</p>
 
 <p class="para-en">PJ looked at his daughter, pulling up. His beloved daughter. She looked a little pale, but maybe that was the moonlight. Sophie wore too much eyeliner; Ivy always complained about that, but PJ thought it suited her. Her black hair had streaks of blue, and she had a gold ring in her nose. PJ could have done without the nose ring, but it was her face, not his. She wore thick leather bracelets on her wrists to cover her scars.</p>
 
@@ -294,7 +294,7 @@
 
 <p class="para-en">“All right,” Sophie said to her dad. “Fine. We’ll drive.”</p>
 
-<p class="para-vi-sub">Hội chứng không thể cất cánh (Failure to launch), cô từng thấy người ta gọi như vậy. Những người ở độ tuổi đôi mươi chẳng chịu dịch chuyển đi đâu xa nhà. Cô đã theo học trường cao đẳng tiểu bang địa phương cách nhà hai mươi phút rồi cứ thế bám trụ lại khu vực đó để làm việc sau khi tốt nghiệp. “Được rồi,” Sophie nói với bố. “Thôi được. Chúng ta sẽ lái xe.”</p>
+<p class="para-vi-sub">Hội chứng chậm trưởng thành, cô từng thấy người ta gọi như vậy. Những người ở độ tuổi đôi mươi chẳng chịu dịch chuyển đi đâu xa nhà. Cô đã theo học trường cao đẳng tiểu bang địa phương cách nhà hai mươi phút rồi cứ thế bám trụ lại khu vực đó để làm việc sau khi tốt nghiệp. “Được rồi,” Sophie nói với bố. “Thôi được. Chúng ta sẽ lái xe.”</p>
 
 <p class="para-en">PJ smiled. “That’s my girl.”</p>
 

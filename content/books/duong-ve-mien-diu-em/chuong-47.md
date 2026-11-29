@@ -38,7 +38,7 @@ Miguel nhún vai. “Lần tới nếu cô ấy có ghé qua, cứ bảo Destiny
 
 PJ đáp: “Một triệu rưỡi đô la.” Ông thích câu hỏi đó. Nó kéo ông trở lại với mặt đất vững chắc. Ông là một người trúng vé số, ông đang ở trong quán bar, và ông đến đây để tìm kiếm niềm vui.
 
-“Mẹ kiếp, ông bạn,” người đàn ông mặc áo Longhorns thốt lên. “Tuyệt thật đấy. Chấu nhậu hôm nay ông bao nhé.”
+“Mẹ kiếp, ông bạn,” người đàn ông mặc áo Longhorns thốt lên. “Tuyệt thật đấy. Chầu nhậu hôm nay ông bao nhé.”
 
 “Được thôi,” PJ nói, nhưng rồi ông lại thở dài. Ông đến đây là để nói chuyện. Ông thực sự cần được giãi bày. Ông cần một ai đó để trút bỏ sự thật, và việc nói ra sự thật ở một quán bar bao giờ cũng dễ dàng hơn. Quán bar là nơi PJ cảm thấy an toàn nhất, dù là ở tận nơi đất khách quê người này. “Thực ra thì, số tiền đó hầu như đã tiêu sạch rồi,” ông thừa nhận. “Lần kiểm tra tài khoản gần nhất tôi chỉ còn lại hai mươi nghìn đô trong ngân hàng, và tôi vừa mới đưa cho Destiny một nghìn hai trăm đô làm tiền công chở tôi đến đây từ nhà nghỉ. Giờ thì tôi đang phải nuôi hai đứa trẻ mồ côi còn rất nhỏ. Tôi là điểm tựa duy nhất mà hai đứa nhỏ đó có kể từ khi bố mẹ chúng qua đời. Một vụ giết người rồi tự sát, theo những gì tôi nghe được. Lẽ ra tôi đã có thể đọc được tin về cái chết của bố mẹ chúng trên báo rồi, nhưng tôi lại không thể đọc báo vì căn bệnh tim của mình. Tôi không chịu nổi những tin xấu. Cơ thể quá nhạy cảm.”
 
@@ -64,7 +64,7 @@ Tại quầy bar, người đàn ông mặc áo Longhorns gật đầu đồng c
 
 PJ gật đầu. Ông đúng là đang bị ám ảnh. Ông cần phải nói ra, hoặc ông cần phải uống rượu để dùng hơi men xóa nhòa nỗi đau. Hoặc cả hai. Ông cần cả hai điều đó.
 
-“Chính việc giữ khép kín lòng mình sẽ đẩy ông tìm đến ma túy và rượu xịn đấy. Ông uống nhiều lắm đúng không?”
+“Chính việc giữ khép kín lòng mình sẽ đẩy ông tìm đến rượu chè đấy. Ông uống nhiều lắm đúng không?”
 
 PJ lại gật đầu.
 
@@ -78,11 +78,11 @@ PJ chưa bao giờ thích tụ tập với những kẻ thất bại đáng thư
 
 Sophie mười hai tuổi khi sự cố đó xảy ra, đúng bằng độ tuổi của Kate khi cô bé bị xe đụng. Một cái tuổi đầy vận xui đối với những đứa trẻ nhà Halliday. Hôm ấy Sophie đang chơi một mình ở ngoài sân. Cô bé đang sống trong những khoảnh khắc cuối cùng của thời thơ ấu, trước khi trí tưởng tượng vĩnh viễn bay biến khỏi tâm trí. Cô bé đi dọc theo bức tường đá ở sân sau ngôi nhà nằm trên góc đường Clear Pond, giả vờ làm một nghệ sĩ đi dây thăng bằng.
 
-Mới lúc trước, cô bé còn hóa thân thành một lực sĩ sĩ, rồi kẻ nuốt lửa, rồi người huấn luyện sư tử. Cô bé là cả một gánh xiếc thu nhỏ của riêng mình. Lẽ ra PJ phải có nhiệm vụ trông chừng cô bé, nhưng một đứa trẻ mười hai tuổi thì đâu cần phải lúc nào cũng có người dán mắt theo dõi. PJ lúc đó đang ở trong nhà xem bóng đá. Hôm ấy là thứ Bảy, và ông đã nốc sạch mười tám chai bia, tương ứng với mỗi năm tuổi mà cô con gái lớn của ông từng sống trên đời. Ivy đi vắng vào cuối tuần để tham gia một trong những chuyến ngắm chim ở vùng Cape. Một người thích ngắm chim thân thiện có ngôi nhà thứ hai nằm ngay cuối phố đã mời bà đi cùng. Đó là một người đàn ông tên Fred, thẩm phán ở Boston, thường xuống Pondville vào cuối tuần để thư giãn và đứng ra tổ chức các chuyến thám hiểm ngắm chim ở Cape. Chính PJ đã ủng hộ và khuyến khích vợ mình chuyến đi đó.
+Mới lúc trước, cô bé còn hóa thân thành một lực sĩ, rồi kẻ nuốt lửa, rồi người huấn luyện sư tử. Cô bé là cả một gánh xiếc thu nhỏ của riêng mình. Lẽ ra PJ phải có nhiệm vụ trông chừng cô bé, nhưng một đứa trẻ mười hai tuổi thì đâu cần phải lúc nào cũng có người dán mắt theo dõi. PJ lúc đó đang ở trong nhà xem bóng đá. Hôm ấy là thứ Bảy, và ông đã nốc sạch mười tám chai bia, tương ứng với mỗi năm tuổi mà cô con gái lớn của ông từng sống trên đời. Ivy đi vắng vào cuối tuần để tham gia một trong những chuyến ngắm chim ở vùng Cape. Một người thích ngắm chim thân thiện có ngôi nhà thứ hai nằm ngay cuối phố đã mời bà đi cùng. Đó là một người đàn ông tên Fred, thẩm phán ở Boston, thường xuống Pondville vào cuối tuần để thư giãn và đứng ra tổ chức các chuyến thám hiểm ngắm chim ở Cape. Chính PJ đã ủng hộ và khuyến khích vợ mình chuyến đi đó.
 
-Vì thế, PJ ở nhà một mình với Sophie, và ông đã say gục ngay trước màn hình ti vi đang phát trận đấu. Ở bên ngoài, Sophie vẫn mải miết đi trên sợi dây thăng bằng tưởng tượng, bước đi trên bức tường đá cao gần một mét, và rồi cô bé trượt chân vào một mảng rêu dày. Cô bé cố gắng vịn tay vào hông nhà vòm để giữ thăng bằng, nhưng ngay tại đó lại có một ô cửa sổ kính. Cô bé ngã nhào, lao thẳng qua lớp kính, khiến cả hai cổ tay bị rách tơi tả và máu chảy lênh láng. PJ ở ngay trong nhà nhưng chẳng hề nghe thấy tiếng la hóc thảm thiết của con gái, bởi ông đã say khướt vì bia và tiếng ti vi phát trận bóng đá được vặn quá to.
+Vì thế, PJ ở nhà một mình với Sophie, và ông đã say gục ngay trước màn hình ti vi đang phát trận đấu. Ở bên ngoài, Sophie vẫn mải miết đi trên sợi dây thăng bằng tưởng tượng, bước đi trên bức tường đá cao gần một mét, và rồi cô bé trượt chân vào một mảng rêu dày. Cô bé cố gắng vịn tay vào hông nhà để xe để giữ thăng bằng, nhưng ngay tại đó lại có một ô cửa sổ kính. Cô bé ngã nhào, lao thẳng qua lớp kính, khiến cả hai cổ tay bị rách tơi tả và máu chảy lênh láng. PJ ở ngay trong nhà nhưng chẳng hề nghe thấy tiếng la hét thảm thiết của con gái, bởi ông đã say khướt vì bia và tiếng ti vi phát trận bóng đá được vặn quá to.
 
-Bà DeAngelis tìm thấy Sophie ở lối ra xe với máu chảy đầm đìa xuống hai cánh tay, cô bé hoảng loạn đến mức không thể thốt lên lời. Bà lập tức bế Sophie lên xe và chở thẳng đến phòng cấp cứu trên chính chiếc Buick cũ kỹ từng đụng phải Kate cùng chiếc xe đạp của cô bé mười năm về trước. Sophie đã làm máu vương vãi khắp nội thất bọc vải, gây ra sự hỗn loạn lớn hơn nhiều so với tai nạn của chị gái mình.
+Bà DeAngelis tìm thấy Sophie ở lối ra xe với máu chảy đầm đìa xuống hai cánh tay, cô bé hoảng loạn đến mức không thể thốt lên lời. Bà lập tức bế Sophie lên xe và chở thẳng đến phòng cấp cứu trên chính chiếc Buick cũ kỹ từng đụng phải Kate cùng chiếc xe đạp của cô bé bảy năm về trước. Sophie đã làm máu vương vãi khắp nội thất bọc vải, gây ra sự hỗn loạn lớn hơn nhiều so với tai nạn của chị gái mình.
 
 Bà DeAngelis cùng một viên cảnh sát tìm đến gõ cửa nhà PJ hai tiếng sau đó, và đó mới là lúc họ đập cửa làm PJ tỉnh giấc.
 
@@ -90,9 +90,9 @@ Bà DeAngelis cùng một viên cảnh sát tìm đến gõ cửa nhà PJ hai ti
 
 “Tôi đã đưa con bé đến bệnh viện rồi,” bà DeAngelis chen vào. “Tôi cứ nghĩ không có ai ở nhà. Tôi không biết là anh lại đang ở trong nhà. Nhưng may mà tôi đưa con bé đến kịp. Họ đã khâu lại cổ tay cho con bé. Con bé đã tự rạch rách cả hai bên.”
 
-Chẳng một ai chịu tin rằng cô bé chỉ vô tình gặp tai nạn, bởi tất cả mọi người đều mặc định đó là hành động cố ý, cô con gái nhỏ nhà Halliday có người chị gái vừa chết đuối mười lăm năm trước. Chắc hẳn cô bé không thể vượt qua nổi bi kịch mất mát ấy. PJ lắc đầu, đầu óc choáng váng mơ hồ. Viên cảnh sát thậm chí còn muốn đưa PJ về đồn thẩm vấn vì tội đe dọa an toàn của trẻ vị thành niên, bỏ mặc con nhỏ không người giám sát, mặc dù hầu hết mọi người vẫn thường xuyên để những đứa trẻ mười hai tuổi ở nhà một mình.
+Chẳng một ai chịu tin rằng cô bé chỉ vô tình gặp tai nạn, bởi tất cả mọi người đều mặc định đó là hành động cố ý, cô con gái nhỏ nhà Halliday có người chị gái vừa chết đuối một năm trước. Chắc hẳn cô bé không thể vượt qua nổi bi kịch mất mát ấy. PJ lắc đầu, đầu óc choáng váng mơ hồ. Viên cảnh sát thậm chí còn muốn đưa PJ về đồn thẩm vấn vì tội đe dọa an toàn của trẻ vị thành niên, bỏ mặc con nhỏ không người giám sát, mặc dù hầu hết mọi người vẫn thường xuyên để những đứa trẻ mười hai tuổi ở nhà một mình.
 
-Khi PJ chạy đến bệnh viện, Sophie đã kể cho ông nghe toàn bộ sự việc, về ô cửa sổ kính, về việc cô bé đã gào khóc gọi tên ông ra sao, và cô bé đã khiếp sợ thế nào khi phải ở một mình trong bệnh viện, nơi chẳng ai chịu lắng nghe cô bé mà chỉ toàn thốt ra những lời đe dọa đáng sợ. Vài tiếng sau, khi Ivy từ chuyến đi ngắm chim trở về hospital, bà đã dùng chiếc ống nhòm đập thẳng vào mặt PJ, làm nứt cả thấu kính và đập gãy một chiếc răng của ông.
+Khi PJ chạy đến bệnh viện, Sophie đã kể cho ông nghe toàn bộ sự việc, về ô cửa sổ kính, về việc cô bé đã gào khóc gọi tên ông ra sao, và cô bé đã khiếp sợ thế nào khi phải ở một mình trong bệnh viện, nơi chẳng ai chịu lắng nghe cô bé mà chỉ toàn thốt ra những lời đe dọa đáng sợ. Vài tiếng sau, khi Ivy từ chuyến đi ngắm chim trở về, bà đã dùng chiếc ống nhòm đập thẳng vào mặt PJ, làm nứt cả thấu kính và đập gãy một chiếc răng của ông.
 
 “Đó thực sự là dấu chấm hết cho cuộc hôn nhân của chúng tôi,” PJ giải thích với người đàn ông mặc áo Longhorns. “Ivy coi chuyện đó tồi tệ hơn bất kỳ vụ tai nạn lái xe khi say rượu nào tôi từng gây ra, bà ấy đổ hết mọi lỗi lầm lên đầu tôi. Các bác sĩ không tin lời chúng tôi, họ không tin Sophie khi con bé giải thích rằng mình chỉ vô tình ngã qua ô cửa kính, rằng đó thuần túy là một tai nạn. Họ ép cô bé phải chịu sự giám sát tâm thần bắt buộc trong suốt bảy mươi hai giờ. Họ tra hỏi đứa trẻ tội nghiệp đó những câu hỏi mà không một đứa trẻ nào trên đời này đáng phải gánh chịu.”
 
@@ -104,7 +104,7 @@ PJ tiếp tục tâm sự: “Nhưng sau chuyện đó, Sophie vẫn vươn lên
 
 “Nghe có vẻ bị phụ thuộc cảm xúc lẫn nhau đấy nhỉ,” người đàn ông mặc áo Longhorns nhận xét.
 
-“Đúng thế, chính xác là cái từ đó đấy. Phụ thuộc lẫn nhau. Nhưng sau khi Sophie hoàn thành việc học đại học, mối quan hệ giữa Ivy và Fred trở nên sâu đậm hơn, ông ta chuyển hẳn về Pondville sống để ở bên bà ấy. Tôi nghĩ từ dạo đó Sophie bắt đầu cảm thấy mình giống như kẻ thừa thãi... chẳng khác nào cảm giác của tôi.”
+“Đúng thế, chính xác là cái từ đó đấy. Phụ thuộc lẫn nhau. Nhưng sau khi Sophie vào đại học, mối quan hệ giữa Ivy và Fred trở nên sâu đậm hơn, ông ta chuyển hẳn về Pondville sống để ở bên bà ấy. Tôi nghĩ từ dạo đó Sophie bắt đầu cảm thấy mình giống như kẻ thừa thãi... chẳng khác nào cảm giác của tôi.”
 
 “Fred chính là gã thích ngắm chim đó sao? Vợ ông bỏ ông để theo gã đó à?”
 
@@ -144,7 +144,7 @@ PJ thốt lên: “Destiny. Cô ấy chính là quản lý.”
 
 “Chính xác,” người đàn ông mặc áo Longhorns gật đầu. “Là Destiny.”
 
-“Destiny không tìm cách ngăn cản họ tự sát sao? Nếu cô ấy biết tống táng họ chuẩn bị làm điều đó?”
+“Destiny không tìm cách ngăn cản họ tự sát sao? Nếu cô ấy biết tỏng họ chuẩn bị làm điều đó?”
 
 “Tôi nghĩ cô ấy cho rằng đó không phải việc của mình. Nhưng cô ấy bắt người ta phải thanh toán tiền phòng trước.”
 
@@ -160,7 +160,7 @@ PJ đáp: “Được rồi.” Ông chẳng biết người đàn ông này cò
 
 “Đến tự sát cũng không xong,” người đàn ông mặc áo Longhorns vẫn thì thầm lẩm bẩm.
 
-“Tôi tin là rồi sẽ đến lúc mọi chuyện ổn thỏa thôi,” PJ nói, bởi ông quá thấu hiểu cảm giác đó. Ông đã mắc kẹt trong cái đống cảm xúc hỗn độn ấy suốt nhiều năm trời, một nửa muốn mọi chuyện sớm kết thúc cho xong, một nửa lại khao khát tìm ra con đường để tiếp tục sống và hy vọng mọi thứ rồi sẽ tốt đẹp hơn. Nhưng đêm nay ông tuyệt đối không muốn chết. Ông còn có bọn trẻ đang chờ ở nhà nghỉ. Ông cần phải từ bỏ rượu. Và có lẽ ông sẽ thử tham gia Hội Cai rượu Vô danh xem sao. Ngồi trong tầng hầm nhà thờ cùng những kẻ thất bại khác. Điều đó chắc chắn sẽ làm Ivy vui. Ông muốn làm cho Ivy vui. Ông muốn làm cho tất cả bọn họ được hạnh phúc. Sophie, Ivy, Fred, và cả bọn trẻ nữa.
+“Tôi tin là rồi thứ gì đó cũng sẽ lấy mạng cậu thôi,” PJ nói, bởi ông quá thấu hiểu cảm giác đó. Ông đã mắc kẹt trong cái đống cảm xúc hỗn độn ấy suốt nhiều năm trời, một nửa muốn mọi chuyện sớm kết thúc cho xong, một nửa lại khao khát tìm ra con đường để tiếp tục sống và hy vọng mọi thứ rồi sẽ tốt đẹp hơn. Nhưng đêm nay ông tuyệt đối không muốn chết. Ông còn có bọn trẻ đang chờ ở nhà nghỉ. Ông cần phải từ bỏ rượu. Và có lẽ ông sẽ thử tham gia Hội Cai rượu Vô danh xem sao. Ngồi trong tầng hầm nhà thờ cùng những kẻ thất bại khác. Điều đó chắc chắn sẽ làm Ivy vui. Ông muốn làm cho Ivy vui. Ông muốn làm cho tất cả bọn họ được hạnh phúc. Sophie, Ivy, Fred, và cả bọn trẻ nữa.
 
 “Về nhà nghỉ sao ông?” Miguel cất tiếng hỏi khi thấy PJ tiến ra phía cửa.
 

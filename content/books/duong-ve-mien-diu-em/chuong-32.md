@@ -106,7 +106,7 @@ Sophie nhận thấy anh đầu bếp Waffle House có thân hình vạm vỡ, n
 
 “Này cưng,” Brandon nói. “Lại đây ăn với anh này.”
 
-Sophie nhìn gã gã tê giác bên cạnh đang chắn đường, thầm cầu nguyện hắn sẽ tránh ra. Hắn đã làm vậy. Hắn lùi lại, bước ra khỏi buồng ghế rồi bỏ sang khu vực khác của nhà hàng. Tên bạn hắn cũng đi theo sau, giống như một cặp khủng long bạo chúa quyết định chuyển sang săn đuổi mục tiêu khác. Sophie đứng dậy, vội vã lách sang khu vực nhà bếp, nơi Brandon đón cô ở phía bên kia quầy. “Cảm ơn anh,” cô nói, tim vẫn đang đập thình thịch.
+Sophie nhìn gã tê giác bên cạnh đang chắn đường, thầm cầu nguyện hắn sẽ tránh ra. Hắn đã làm vậy. Hắn lùi lại, bước ra khỏi buồng ghế rồi bỏ sang khu vực khác của nhà hàng. Tên bạn hắn cũng đi theo sau, giống như một cặp khủng long bạo chúa quyết định chuyển sang săn đuổi mục tiêu khác. Sophie đứng dậy, vội vã lách sang khu vực nhà bếp, nơi Brandon đón cô ở phía bên kia quầy. “Cảm ơn anh,” cô nói, tim vẫn đang đập thình thịch.
 
 “Em phải đeo cái này nếu đứng ở trong này,” anh nói. “Anh đeo cho em nhé?”
 
@@ -136,7 +136,7 @@ Brandon phục vụ cô món bánh quế hồ đào, bánh mì kẹp thịt phô
 
 “Để anh đưa em về khách sạn,” Brandon đề nghị. “Không thể để em đi bộ một mình vào giờ này được.”
 
-“Vâng,” Sophie đồng ý. “Chỉ là khách sạn Days Inn thôi ạ, cách đây một dặm down đường.”
+“Vâng,” Sophie đồng ý. “Chỉ là khách sạn Days Inn thôi ạ, cách đây một dặm dọc theo con đường.”
 
 “Này Diamond,” Brandon nói với một đầu bếp khác. “Trông hàng hộ tao nhé? Tao sẽ quay lại trước giờ cao điểm.”
 
@@ -184,7 +184,7 @@ Anh nhún vai. “Rồi. Bọn anh từng rất hạnh phúc. Cô ấy từng l�
 
 “Chuyện gì đã xảy ra vậy?”
 
-“Anh không biết. Cô ấy bắt đầu trở nên gắt gỏng, muốn anh phải tự định hướng cuộc đời, muốn anh phải tiến xa hơn. Nhưng anh đã định hướng cuộc đời mình rồi đấy chứ. Anh sẽ làm đầu bếp đứng quầy món nhanh hai năm tại Waffle House, sau đó anh có thể xin việc ở bất kỳ căn bếp nào anh muốn. Ai cũng biết nếu em chịu được áp lực ở Waffle House, xử lý được những gã khách say xỉn gây gổ combined với tốc độ nấu nướng cực nhanh, thì nơi nào cũng sẽ nhận em vào làm.”
+“Anh không biết. Cô ấy bắt đầu trở nên gắt gỏng, muốn anh phải tự định hướng cuộc đời, muốn anh phải tiến xa hơn. Nhưng anh đã định hướng cuộc đời mình rồi đấy chứ. Anh sẽ làm đầu bếp đứng quầy món nhanh hai năm tại Waffle House, sau đó anh có thể xin việc ở bất kỳ căn bếp nào anh muốn. Ai cũng biết nếu em chịu được áp lực ở Waffle House, xử lý được những gã khách say xỉn gây gổ kết hợp với tốc độ nấu nướng cực nhanh, thì nơi nào cũng sẽ nhận em vào làm.”
 
 “Ồ,” Sophie nói. “Ý em là, nghe có vẻ là một kế hoạch tốt đấy chứ.”
 
@@ -222,4 +222,4 @@ Brandon đánh xe vào bãi đỗ của Days Inn. Ánh đèn pha chiếu thẳng
 
 “Tất nhiên là có rồi, đâu mà chẳng có sát nhân hàng loạt. Nhưng đêm nay anh phải quay lại làm việc rồi, không có thời gian phi tang một cái xác trước giờ cao điểm lúc ba giờ sáng đâu.” Brandon nháy mắt.
 
-“Ồ,” Sophie thốt lên. Cô biết có lẽ anh đang đùa, hầu như chắc chắn là đùa, nhưng nỗi sợ hãi lại trỗi dậy trong lòng cô. Những sợi tóc sau gáy cô dựng đứng. Chiếc vòng cổ xâu bằng răng người giờ đây trông thật đáng sợ. Không muốn tỏ ra hoảng loạn, cô rướn người sang hôn lên môi Brandon. Không phải nụ hôn nồng nhiệt, mà chỉ là một nụ hôn nhẹ nhàng, ngắn gọn, như thể Brandon là bạn trai và anh vừa đưa cô về nhà sau buổi hẹn hò. Cô cảm ơn anh rồi bước xuống xe van, cố bước thật nhanh nhưng không quá gấp gáp về phòng mình, ngoảnh lại nhìn một lần để chắc chắn anh không đi theo. Cô quẹt thẻ khóa nhựa mở cửa rồi bước vào bên trong. Ổ khóa tự động kêu cách một tiếng sau lưng cô, và tiếng click đó chính là âm thanh tuyệt vời nhất trên đời.
+“Ồ,” Sophie thốt lên. Cô biết có lẽ anh đang đùa, hầu như chắc chắn là đùa, nhưng nỗi sợ hãi lại trỗi dậy trong lòng cô. Những sợi tóc sau gáy cô dựng đứng. Chiếc vòng cổ xâu bằng răng người giờ đây trông thật đáng sợ. Không muốn tỏ ra hoảng loạn, cô rướn người sang hôn lên môi Brandon. Không phải nụ hôn nồng nhiệt, mà chỉ là một nụ hôn nhẹ nhàng, ngắn gọn, như thể Brandon là bạn trai và anh vừa đưa cô về nhà sau buổi hẹn hò. Cô cảm ơn anh rồi bước xuống xe van, cố bước thật nhanh nhưng không quá gấp gáp về phòng mình, ngoảnh lại nhìn một lần để chắc chắn anh không đi theo. Cô quẹt thẻ khóa nhựa mở cửa rồi bước vào bên trong. Ổ khóa tự động kêu cách một tiếng sau lưng cô, và tiếng tách đó chính là âm thanh tuyệt vời nhất trên đời.

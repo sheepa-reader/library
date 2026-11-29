@@ -198,7 +198,7 @@
 
 <p class="para-en">“My brother and I weren’t close,” he told the cat. When Chip was at the bar, they would sit at opposite ends. Everyone at the bar knew the two men hated each other, but most people didn’t know they were brothers. When Chip died, PJ bought everyone at the bar a round in celebration. Some people thought it was in bad taste, since the man had killed himself, but no one turned down the free drink.</p>
 
-<p class="para-vi-sub">“Tao và anh trai không thân nhau,” ông nói với chú mèo. Khi Chip còn ở quán rượu, họ thường ngồi ở hai đầu đối diện. Ai ở quán rượu cũng biết hai kẻ đó căm ghét lẫn nhau, nhưng hầu hết mọi người không biết họ là anh em ruột. Khi Chip chết, PJ đã bao trọn một lượt đồ uống cho cả quán để ăn mừng. Một vài kẻ nghĩ điều đó thật kém sang, vì gã đàn ông đó đã tự kết liễu đời mình, nhưng chẳng ai từ chối ly rượu miễn phí cả.</p>
+<p class="para-vi-sub">“Tao và anh trai không thân nhau,” ông nói với chú mèo. Khi Chip còn ở quán rượu, họ thường ngồi ở hai đầu đối diện. Ai ở quán rượu cũng biết hai kẻ đó căm ghét lẫn nhau, nhưng hầu hết mọi người không biết họ là anh em ruột. Khi Chip chết, PJ đã bao trọn một lượt đồ uống cho cả quán để ăn mừng. Một vài kẻ nghĩ điều đó thật khiếm nhã, vì gã đàn ông đó đã tự kết liễu đời mình, nhưng chẳng ai từ chối ly rượu miễn phí cả.</p>
 
 <p class="para-en">PJ went upstairs to Fred’s office. He sat at the desk and turned on the computer, put in the password for his email. There it was: From Belinda Bell, Licensed Social Worker. Attached was a list of things children needed. Water and food and a place to sleep, pajamas and clothes and books and toys. PJ already knew all this. He had raised two children; he wasn’t a moron.</p>
 

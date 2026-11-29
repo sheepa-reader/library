@@ -10,7 +10,7 @@
 
 <p class="para-en">But Blanche wasn’t so smart about everything. Sometimes Blanche would tell Sophie that she needed more friends her own age, and she had seen some young people at the casino. Sophie couldn’t believe her therapist was telling her to go to the casino, but maybe Blanche thought that Sophie needed to try something, anything, other than what she’d been doing.</p>
 
-<p class="para-vi-sub">Nhưng Blanche chẳng phải lúc nào cũng sáng suốt trong mọi chuyện. Thỉnh thoại bà lại bảo Sophie rằng cô cần kết giao thêm nhiều bạn bè cùng lứa tuổi, và bà từng thấy một vài người trẻ ở sòng bạc. Sophie không thể tin nổi nhà trị liệu của mình lại khuyên cô đi sòng bạc, nhưng có lẽ Blanche nghĩ rằng Sophie cần phải thử một điều gì đó, bất cứ điều gì, miễn là khác với những thói quen quẩn quanh bấy lâu nay.</p>
+<p class="para-vi-sub">Nhưng Blanche chẳng phải lúc nào cũng sáng suốt trong mọi chuyện. Thỉnh thoảng bà lại bảo Sophie rằng cô cần kết giao thêm nhiều bạn bè cùng lứa tuổi, và bà từng thấy một vài người trẻ ở sòng bạc. Sophie không thể tin nổi nhà trị liệu của mình lại khuyên cô đi sòng bạc, nhưng có lẽ Blanche nghĩ rằng Sophie cần phải thử một điều gì đó, bất cứ điều gì, miễn là khác với những thói quen quẩn quanh bấy lâu nay.</p>
 
 <p class="para-en">An out-of-office email bounced back, with the complete lyrics to that song asking if you like piña coladas. It turned out Blanche had gone to Acapulco for the next three weeks. A second honeymoon with her husband of forty years. He’d surprised her, so she apologized to her clients for suddenly leaving. She left the number for another therapist who was available in emergencies, someone Sophie didn’t know, and also a number for a suicide hotline.</p>
 

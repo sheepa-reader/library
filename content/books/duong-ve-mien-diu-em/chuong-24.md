@@ -116,7 +116,7 @@ PJ rất nóng lòng muốn kể cho Sophie nghe về việc ông đã trông no
 
 PJ nhận ra mình biết quá ít về cuộc đời của Sophie, và những gì ông biết đều là qua lời Fred và Ivy kể trong bữa sáng. Ông biết cô từng làm trợ lý ở đâu đó với công việc gì đó. Ông biết dạo gần đây cô chạy bộ rất nhiều, và mẹ cô cho rằng đó là tập luyện quá mức. Ông biết Fred nghĩ Sophie nên quay lại trường để học làm chuyên gia trị liệu ngôn ngữ. Ông biết Fred đã tự mãn thế nào khi đưa ra gợi ý đó, dẫu PJ thấy điều này đi ngược lại quy tắc vàng của Ivy: không nói quá nhiều về Kate, bởi Sophie sẽ không đời nào chịu để bản thân bị định nghĩa là đứa trẻ có người chị đã khuất. Ivy đã đặt ra quy tắc đó từ rất sớm.
 
-Chúng ta không thể lúc nào cũng nhắc về Kate được, Ivy từng nói, ngay cả trong những ngày đầu đau khổ. Chúng ta phải tập trung vào Sophie.
+*Chúng ta không thể lúc nào cũng nhắc về Kate được,* Ivy từng nói, ngay cả trong những ngày đầu đau khổ. *Chúng ta phải tập trung vào Sophie.*
 
 Ivy bị ám ảnh bởi việc làm cho Sophie hạnh phúc, cho cô mọi thứ, đưa cô đi khắp mọi nơi. Học piano, lớp học nhảy, tập bóng đá và bơi lội. Ivy dành đúng một tiếng mỗi tuần để khóc trong phòng Kate, còn ngoài ra, bà chỉ tập trung vào Sophie.
 

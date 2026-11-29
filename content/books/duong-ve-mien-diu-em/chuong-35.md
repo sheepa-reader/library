@@ -86,7 +86,7 @@ Tất cả mọi người đều háo hức.
 
 Big Kevin dẫn họ tới một nhà kho lớn sơn màu đỏ tươi. “Một bé alpaca mới sinh được gọi là cria,” ông giải thích. “Và khi một con alpaca sinh nở, người ta gọi hành động đó là unpacking, tức là khui kiện.”
 
-Bên trong nhà kho, những bé alpaca con chập chùng tiến lại gần mép vách ngăn. Những chú cria bé nhỏ. Big Kevin bảo họ có thể bước hẳn vào trong chuồng cùng lũ trẻ con này, ông cho biết chúng rất thích được gãi nhẹ sau tai, rồi đưa cho mỗi người vài lát táo tươi làm quà thưởng. Lũ alpaca con ngấu nghiến ăn táo, những sợi râu ria cọ vào lòng bàn tay nhột nhạt khiến Luna bật cười nheo mắt.
+Bên trong nhà kho, những bé alpaca con chập chùng tiến lại gần mép vách ngăn. Những chú cria bé nhỏ. Big Kevin bảo họ có thể bước hẳn vào trong chuồng cùng lũ alpaca con này, ông cho biết chúng rất thích được gãi nhẹ sau tai, rồi đưa cho mỗi người vài lát táo tươi làm quà thưởng. Lũ alpaca con ngấu nghiến ăn táo, những sợi râu ria cọ vào lòng bàn tay nhột nhạt khiến Luna bật cười nheo mắt.
 
 “Cháu yêu chúng mất rồi,” Ollie nói. “Chúng dịu dàng quá.”
 
@@ -96,7 +96,7 @@ Bên trong nhà kho, những bé alpaca con chập chùng tiến lại gần mé
 
 Ollie ngước nhìn ông PJ, thầm thắc mắc không biết ông có nghe thấy những lời Sophie và chị gái vừa nói về việc sẽ không bao giờ cảm thấy buồn đau nữa hay không. Cậu thầm ước giá như họ có thể nuôi một con alpaca ở sân sau nhà, ngay cạnh chiếc bạt nhún lò xo. Cậu muốn chị gái mình được hạnh phúc, nhưng cậu lại chẳng hề muốn đến sống cùng Mark Stackpole chút nào. Mọi chuyện sẽ dễ dàng biết bao nếu cả nhóm chỉ việc quay trở về Pondville và xin ông PJ mua cho một con alpaca, sinh vật sẽ rừ rừ ngân nga vui sướng mỗi khi nhìn thấy họ, hệt như một chú chó ngốc nghếch có chiếc cổ dài ngoãng. Ở trường chẳng có ai nuôi alpaca cả, dù là Gabriel, River, Johnny hay Elsie Dawson. Đối với Ollie, đó có vẻ là một kế hoạch tuyệt vời hơn nhiều so với việc lặn lội đi tìm Mark Stackpole tận Texas. Ollie chắc mẩm chuyến đi Texas sẽ là một thảm họa, nhưng chẳng ai thèm hỏi ý kiến của cậu cả.
 
-“Mấy đứa trẻ nhà anh đáng yêu thật đấy,” Big Kevin quay sang nói với Sophie. “Tôi cũng có ba đứa con. Ba cậu con trai. Giờ thì lớn tướng cả rồi.”
+“Mấy đứa trẻ nhà cô đáng yêu thật đấy,” Big Kevin quay sang nói với Sophie. “Tôi cũng có ba đứa con. Ba cậu con trai. Giờ thì lớn tướng cả rồi.”
 
 “Các anh ấy sống quanh đây ạ?” Sophie hỏi. Cô không muốn tốn công giải thích với Big Kevin rằng bọn trẻ không phải là con ruột của mình.
 
@@ -130,7 +130,7 @@ Big Kevin bật cười khà khà. “Không, không đâu cháu. Bọn chúng �
 
 “Một chút thôi cháu.”
 
-Big Kevin dẫn họ rời khỏi khu vực nuôi lũ cria để tiến sang nhà kho thứ hai nằm phía sau nhà kho thứ nhất. Tòa nhà này trông xập xệ hơn, và không khí nơi đây vô cùng tĩnh mịch, không một tiếng alpaca ngân nga, yên ắng tới mức mang lại cảm giác u uốt kỳ quái. Kevin nâng thanh gỗ khóa cửa lớn rồi đẩy cánh cửa ra. Mấy con gà giật mình chạy tán loạn. Giữa lòng nhà kho hiện ra một vật thể thoạt nhìn tưởng như chiếc ghế gỗ thông thường, nhưng trên tay vịn và chân ghế lại gắn những dây đai bằng da chắc chắn, còn phía đỉnh ghế là một chiếc mũ kim loại nối với những sợi dây điện bạc dày cộp.
+Big Kevin dẫn họ rời khỏi khu vực nuôi lũ cria để tiến sang nhà kho thứ hai nằm phía sau nhà kho thứ nhất. Tòa nhà này trông xập xệ hơn, và không khí nơi đây vô cùng tĩnh mịch, không một tiếng alpaca ngân nga, yên ắng tới mức mang lại cảm giác u uất kỳ quái. Kevin nâng thanh gỗ khóa cửa lớn rồi đẩy cánh cửa ra. Mấy con gà giật mình chạy tán loạn. Giữa lòng nhà kho hiện ra một vật thể thoạt nhìn tưởng như chiếc ghế gỗ thông thường, nhưng trên tay vịn và chân ghế lại gắn những dây đai bằng da chắc chắn, còn phía đỉnh ghế là một chiếc mũ kim loại nối với những sợi dây điện bạc dày cộp.
 
 Chú mèo rè lên một tiếng đe dọa rồi nhảy phắt khỏi vòng tay PJ, nhanh như cắt lỉnh mất khỏi nhà kho. Tuyệt đối không, chú mèo thầm nghĩ. Tội lỗi, tội lỗi, tội lỗi. Chú mèo không đời nào chấp nhận những kiểu chết chóc do thứ công cụ tra tấn này gây ra.
 
@@ -138,7 +138,7 @@ Chú mèo rè lên một tiếng đe dọa rồi nhảy phắt khỏi vòng tay 
 
 “Đó là chiếc ghế điện thật đấy ạ?” Sophie thắc mắc.
 
-“Đúng vậy, ghế điện hàng thật giá thật đấy,” Big Kevin hãnh hãnh đáp. “Chiếc cuối cùng còn sót lại ở tiểu bang này. Kentucky chúng tôi đã chuyển sang hình thức tiêm thuốc độc rồi, đừng hỏi tôi lý do tại sao nhé. Chẳng có gì mang lại tính kịch nghệ bằng một chiếc ghế điện cả. Tử tù vẫn có quyền lựa chọn ghế điện, nhưng tôi đoán chẳng còn ai chọn nó nữa, nên họ mới tống khứ cái ghế Ol' Sparky này đi.”
+“Đúng vậy, ghế điện hàng thật giá thật đấy,” Big Kevin hãnh diện đáp. “Chiếc cuối cùng còn sót lại ở tiểu bang này. Kentucky chúng tôi đã chuyển sang hình thức tiêm thuốc độc rồi, đừng hỏi tôi lý do tại sao nhé. Chẳng có gì mang lại tính kịch nghệ bằng một chiếc ghế điện cả. Tử tù vẫn có quyền lựa chọn ghế điện, nhưng tôi đoán chẳng còn ai chọn nó nữa, nên họ mới tống khứ cái ghế Ol' Sparky này đi.”
 
 “Ghế Ol' Sparky? Người ta thực sự gọi tên nó như thế sao?” PJ hỏi.
 
@@ -206,6 +206,6 @@ Nhưng trước khi các dây đai kịp tháo ra, Sophie đã vươn tay bấm 
 
 Bên ngoài nhà kho, ban đầu họ không thấy chú mèo Pancakes đâu, nhưng lại phát hiện một xác chim sẻ tươi nguyên trên đường rải sỏi vừa bị giết chết, điều đó khiến PJ cảm thấy có lỗi. “Mày đúng là một Sứ giả của thần chết,” ông thì thầm với chú mèo rồi quay sang Big Kevin, nhưng Kevin chẳng mấy bận tâm. Những cái chết của loài vật nhỏ vẫn diễn ra thường nhật ở trang trại.
 
-Họ tìm thấy Pancakes trên hiên ngôi nhà trang trại sơn trắng của Big Kevin, đang nằm sưởi ấm ngoan ngoãn trên đùi một người phụ nữ gầy gò ngồi đung đưa trên chiếc ghế bập bênh. Đôi mắt bà trũng sâu thành hai hốc đen u tối, và Big Kevin dặn tốt nhất họ nên dành cho vợ ông khoảng không gian riêng khi bà đang chìm vào ánh nhìn vô định như thế. PJ móc từ trong túi ra bịch bánh thưởng Meow Mix và lắc nhẹ, chú mèo liền nhảy phắt khỏi đùi người phụ nữ và tung tung chạy lại.
+Họ tìm thấy Pancakes trên hiên ngôi nhà trang trại sơn trắng của Big Kevin, đang nằm sưởi ấm ngoan ngoãn trên đùi một người phụ nữ gầy gò ngồi đung đưa trên chiếc ghế bập bênh. Đôi mắt bà trũng sâu thành hai hốc đen u tối, và Big Kevin dặn tốt nhất họ nên dành cho vợ ông khoảng không gian riêng khi bà đang chìm vào ánh nhìn vô định như thế. PJ móc từ trong túi ra bịch bánh thưởng Meow Mix và lắc nhẹ, chú mèo liền nhảy phắt khỏi đùi người phụ nữ và tung tăng chạy lại.
 
 “Đúng là một sinh vật nhỏ bé kỳ diệu,” Big Kevin thốt lên cảm thán khi nhìn chú mèo lon ton bước đi, ngoan ngoãn tháp tùng cả nhóm quay trở lại chiếc ô tô đang chờ sẵn.

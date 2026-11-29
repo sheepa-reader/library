@@ -110,7 +110,7 @@ Luna đứng đó, khuôn mặt sa sầm cau có.
 
 PJ đẩy cánh cửa kính trượt dẫn ra sân sau. Ngay khi nhìn thấy nó, cả hai đứa trẻ liền reo lên thích thú và lập tức lao thẳng ra ngoài sân.
 
-Ông ấy giàu thật rồi! Luna nghĩ trong lòng đầy hân hoan. Cạnh siêu thị IKEA có một cửa hàng Walmart và PJ đã không thể kìm lòng mà quẹt thẻ tín dụng mua ngay chiếc bạt nhún nhún cỡ tám foot. Ông đã phải trả thêm phí giao hàng vì kiện hàng quá lớn không thể nhét vừa chiếc xe hơi.
+Ông ấy giàu thật rồi! Luna nghĩ trong lòng đầy hân hoan. Cạnh siêu thị IKEA có một cửa hàng Walmart và PJ đã không thể kìm lòng mà quẹt thẻ tín dụng mua ngay chiếc bạt nhún cỡ tám foot. Ông đã phải trả thêm phí giao hàng vì kiện hàng quá lớn không thể nhét vừa chiếc xe hơi.
 
 “Bạt nhún thường là nguyên nhân dẫn thẳng người ta đến phòng cấp cứu đấy,” Belinda Bell nói với PJ khi nhìn thấy món quà bất ngờ ngoài sân, nhưng cô phải thừa nhận rằng thật ấm lòng khi thấy lũ trẻ nở nụ cười. Chúng thậm chí còn chẳng mỉm cười lấy một lần khi cô mua tặng những cốc nước Big Gulp.
 
@@ -124,7 +124,7 @@ PJ và Belinda Bell để lũ trẻ tự chơi rồi quay vào nhà để làm t
 
 “Ông Halliday,” Belinda Bell lên tiếng, gương mặt hoàn toàn nghiêm nghị không chút nụ cười, “tôi có cần phải nhắc ông nhớ rằng một trong hai đứa trẻ này vừa trải qua một sự cố ngộ độc nghiêm trọng không?”
 
-“Tôi xin lỗi, cô Bell. Chỉ là lời đùa đút thôi mà. Đã xác nhận: không có chì trong ngũ cốc của bọn trẻ.”
+“Tôi xin lỗi, cô Bell. Chỉ là lời đùa cợt thôi mà. Đã xác nhận: không có chì trong ngũ cốc của bọn trẻ.”
 
 “Tôi cần ông phải coi trọng việc này một cách nghiêm túc,” Belinda Bell nói. Cô cảm thấy vô cùng mệt mỏi với những người đàn ông chẳng bao giờ chịu trưởng thành.
 

@@ -54,7 +54,7 @@ PJ tỉnh dậy trong bệnh viện, một chiếc máy khử rung tim đã kéo
 
 Thế nên, một phép màu trong những phép màu, cả hai cha con đều sống sót. PJ đã cứu được Kate. Nhưng Ivy không đối xử với ông như một người hùng, chẳng thèm nghe lấy một lời như thế. PJ mới là người ở bên Kate khi cô bé bị tông. Ivy đời nào để mặc đứa con nào của mình bị xe tông trúng. Thế nào cũng phải có kẻ chịu lỗi, và đó chính là PJ. PJ ước gì mình có thể đổ lỗi cho bà DeAngelis.
 
-Và dù Kate đã sống sót, cô bé vẫn phải đối mặt với một chặng đường dài phía trước, các bác sĩ nói với họ. Cô bé đã chịu một tổn thương brain injury nghiêm trọng, thứ có thể gây ra đủ loại vấn đề, cả ngắn hạn lẫn dài hạn. Vài tuần sau tai nạn, Kate vẫn gặp khó khăn trong việc nói năng. Tai nạn đã gây tổn thương dây thần kinh, khiến cô bé gặp khó khăn trong việc kiểm soát các cơ ở miệng và lưỡi. Cô bé gặp khó khăn khi phát âm các từ, và bị lắp bắp khi nói.
+Và dù Kate đã sống sót, cô bé vẫn phải đối mặt với một chặng đường dài phía trước, các bác sĩ nói với họ. Cô bé đã chịu một chấn thương sọ não nghiêm trọng, thứ có thể gây ra đủ loại vấn đề, cả ngắn hạn lẫn dài hạn. Vài tuần sau tai nạn, Kate vẫn gặp khó khăn trong việc nói năng. Tai nạn đã gây tổn thương dây thần kinh, khiến cô bé gặp khó khăn trong việc kiểm soát các cơ ở miệng và lưỡi. Cô bé gặp khó khăn khi phát âm các từ, và bị lắp bắp khi nói.
 
 Đó là lúc Kate bắt đầu gặp chuyên gia âm ngữ trị liệu, cô Kristen. Và cô Kristen đúng là một thiên tài. Trong một buổi trị liệu vài tháng sau đó, cô Kristen đưa ra một kế hoạch thông minh để tăng cường cơ miệng cho Kate: Kate sẽ ngậm cây kẹo mút, hàng tá chiếc mỗi ngày. Nó đủ điên rồ để có thể mang lại hiệu quả.
 

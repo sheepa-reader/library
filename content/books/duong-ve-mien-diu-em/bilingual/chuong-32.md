@@ -214,7 +214,7 @@
 
 <p class="para-en">Sophie looked at the rhinoceros next to her, blocking her way, and she prayed he would move. He did. He backed away and got out of the booth and stormed off to another part of the restaurant. His friend followed. It was like watching a pair of T-rexes decide they were going to hunt and eat someone else. Sophie stood and scrambled over to the kitchen, where Brandon welcomed her to the other side of the counter. “Thank you,” she said. Her heart was pounding.</p>
 
-<p class="para-vi-sub">Sophie nhìn gã gã tê giác bên cạnh đang chắn đường, thầm cầu nguyện hắn sẽ tránh ra. Hắn đã làm vậy. Hắn lùi lại, bước ra khỏi buồng ghế rồi bỏ sang khu vực khác của nhà hàng. Tên bạn hắn cũng đi theo sau, giống như một cặp khủng long bạo chúa quyết định chuyển sang săn đuổi mục tiêu khác. Sophie đứng dậy, vội vã lách sang khu vực nhà bếp, nơi Brandon đón cô ở phía bên kia quầy. “Cảm ơn anh,” cô nói, tim vẫn đang đập thình thịch.</p>
+<p class="para-vi-sub">Sophie nhìn gã tê giác bên cạnh đang chắn đường, thầm cầu nguyện hắn sẽ tránh ra. Hắn đã làm vậy. Hắn lùi lại, bước ra khỏi buồng ghế rồi bỏ sang khu vực khác của nhà hàng. Tên bạn hắn cũng đi theo sau, giống như một cặp khủng long bạo chúa quyết định chuyển sang săn đuổi mục tiêu khác. Sophie đứng dậy, vội vã lách sang khu vực nhà bếp, nơi Brandon đón cô ở phía bên kia quầy. “Cảm ơn anh,” cô nói, tim vẫn đang đập thình thịch.</p>
 
 <p class="para-en">“You have to wear one of these if you’re back here,” he said. “May I?”</p>
 
@@ -274,7 +274,7 @@
 
 <p class="para-en">“Okay,” Sophie agreed. “It’s just the Days Inn. It’s only a mile down the road.”</p>
 
-<p class="para-vi-sub">“Vâng,” Sophie đồng ý. “Chỉ là khách sạn Days Inn thôi ạ, cách đây một dặm down đường.”</p>
+<p class="para-vi-sub">“Vâng,” Sophie đồng ý. “Chỉ là khách sạn Days Inn thôi ạ, cách đây một dặm dọc theo con đường.”</p>
 
 <p class="para-en">“Hey, Diamond,” Brandon said to another one of the cooks. “Cover for me? I’ll be back before the rush.”</p>
 
@@ -366,7 +366,7 @@
 
 <p class="para-en">“I don’t know. She started being a bitch. She wants me to figure out my life. She wants me to aim higher. But I have figured out my life. I’m going to work two years as a short-order cook at Waffle House, and then I’ll be able to work in any kitchen I want. Everyone knows if you can handle the pressure at Waffle House, the drunk customers starting fights you have to break up, combined with the speed of the cooking, then they’ll hire you anywhere.”</p>
 
-<p class="para-vi-sub">“Anh không biết. Cô ấy bắt đầu trở nên gắt gỏng, muốn anh phải tự định hướng cuộc đời, muốn anh phải tiến xa hơn. Nhưng anh đã định hướng cuộc đời mình rồi đấy chứ. Anh sẽ làm đầu bếp đứng quầy món nhanh hai năm tại Waffle House, sau đó anh có thể xin việc ở bất kỳ căn bếp nào anh muốn. Ai cũng biết nếu em chịu được áp lực ở Waffle House, xử lý được những gã khách say xỉn gây gổ combined với tốc độ nấu nướng cực nhanh, thì nơi nào cũng sẽ nhận em vào làm.”</p>
+<p class="para-vi-sub">“Anh không biết. Cô ấy bắt đầu trở nên gắt gỏng, muốn anh phải tự định hướng cuộc đời, muốn anh phải tiến xa hơn. Nhưng anh đã định hướng cuộc đời mình rồi đấy chứ. Anh sẽ làm đầu bếp đứng quầy món nhanh hai năm tại Waffle House, sau đó anh có thể xin việc ở bất kỳ căn bếp nào anh muốn. Ai cũng biết nếu em chịu được áp lực ở Waffle House, xử lý được những gã khách say xỉn gây gổ kết hợp với tốc độ nấu nướng cực nhanh, thì nơi nào cũng sẽ nhận em vào làm.”</p>
 
 <p class="para-en">“Oh,” Sophie said. “I mean, that does sound like a good plan.”</p>
 
@@ -442,4 +442,4 @@
 
 <p class="para-en">“Oh,” Sophie said, and she knew he was probably joking, he was almost definitely joking, but she felt the fear in her rising again. The hairs on the back of her neck standing up. The necklace made from human teeth looked awfully sinister now. She didn’t want to show her fear, so she leaned over and kissed Brandon on the lips. Not a make-out, but a quick and simple kiss, as if Brandon were her boyfriend and he was dropping her off at home after a date. She thanked him and climbed down from the van, then tried to walk quickly but not too quickly to her room and looked back once to make sure he wasn’t following her. She opened the door with the plastic keycard, and then she was inside. The automatic lock clicked behind her, and that click was the world’s most beautiful sound.</p>
 
-<p class="para-vi-sub">“Ồ,” Sophie thốt lên. Cô biết có lẽ anh đang đùa, hầu như chắc chắn là đùa, nhưng nỗi sợ hãi lại trỗi dậy trong lòng cô. Những sợi tóc sau gáy cô dựng đứng. Chiếc vòng cổ xâu bằng răng người giờ đây trông thật đáng sợ. Không muốn tỏ ra hoảng loạn, cô rướn người sang hôn lên môi Brandon. Không phải nụ hôn nồng nhiệt, mà chỉ là một nụ hôn nhẹ nhàng, ngắn gọn, như thể Brandon là bạn trai và anh vừa đưa cô về nhà sau buổi hẹn hò. Cô cảm ơn anh rồi bước xuống xe van, cố bước thật nhanh nhưng không quá gấp gáp về phòng mình, ngoảnh lại nhìn một lần để chắc chắn anh không đi theo. Cô quẹt thẻ khóa nhựa mở cửa rồi bước vào bên trong. Ổ khóa tự động kêu cách một tiếng sau lưng cô, và tiếng click đó chính là âm thanh tuyệt vời nhất trên đời.</p>
+<p class="para-vi-sub">“Ồ,” Sophie thốt lên. Cô biết có lẽ anh đang đùa, hầu như chắc chắn là đùa, nhưng nỗi sợ hãi lại trỗi dậy trong lòng cô. Những sợi tóc sau gáy cô dựng đứng. Chiếc vòng cổ xâu bằng răng người giờ đây trông thật đáng sợ. Không muốn tỏ ra hoảng loạn, cô rướn người sang hôn lên môi Brandon. Không phải nụ hôn nồng nhiệt, mà chỉ là một nụ hôn nhẹ nhàng, ngắn gọn, như thể Brandon là bạn trai và anh vừa đưa cô về nhà sau buổi hẹn hò. Cô cảm ơn anh rồi bước xuống xe van, cố bước thật nhanh nhưng không quá gấp gáp về phòng mình, ngoảnh lại nhìn một lần để chắc chắn anh không đi theo. Cô quẹt thẻ khóa nhựa mở cửa rồi bước vào bên trong. Ổ khóa tự động kêu cách một tiếng sau lưng cô, và tiếng tách đó chính là âm thanh tuyệt vời nhất trên đời.</p>

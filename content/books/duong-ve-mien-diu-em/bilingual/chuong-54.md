@@ -50,7 +50,7 @@
 
 <p class="para-en">PJ felt stabbed in the chest. It was all his fault, it really was. He sat down on the curb and waited for a heart attack to kill him. He prayed for a heart attack, a brain aneurysm, a stroke, a bolt of lightning, a sinkhole to open up and take him into the earth. “I can’t do this. I can’t do this again.” He was sucking in air. “Why would they run away?”</p>
 
-<p class="para-vi-sub">PJ cảm thấy như có ai đâm vào ngực mình. Tất cả đúng là lỗi của ông, quả thực là thế. Ông ngồi sụp xuống lề đường và chờ đợi một cơn đau tim cướp đi sinh mạng mình. Ông cầu nguyện cho một cơn đau tim, một chứng phình động mạch脳, một cú đột quỵ, một tia sét đánh xuống, hay một hố tử thần sụt ra nuốt chửng lấy ông vào lòng đất. “Bố không thể làm điều này. Bố không thể chịu đựng thêm một lần nào nữa.” Ông hớp từng ngụm không khí. “Tại sao chúng lại bỏ chạy cơ chứ?”</p>
+<p class="para-vi-sub">PJ cảm thấy như có ai đâm vào ngực mình. Tất cả đúng là lỗi của ông, quả thực là thế. Ông ngồi sụp xuống lề đường và chờ đợi một cơn đau tim cướp đi sinh mạng mình. Ông cầu nguyện cho một cơn đau tim, một chứng phình động mạch não, một cú đột quỵ, một tia sét đánh xuống, hay một hố tử thần sụt ra nuốt chửng lấy ông vào lòng đất. “Bố không thể làm điều này. Bố không thể chịu đựng thêm một lần nào nữa.” Ông hớp từng ngụm không khí. “Tại sao chúng lại bỏ chạy cơ chứ?”</p>
 
 <p class="para-en">“Dad, you hurt Luna’s feelings when you said you needed money to take her from Mark Stackpole. We need to find her and apologize. She’ll forgive you if you apologize. Kids are good at forgiving. Now, stand up and get your ass in the car.”</p>
 
@@ -82,7 +82,7 @@
 
 <p class="para-en">“Shit,” Sophie said. “Let’s go.” A frantic fear gripped her throat. They had to find them. What if they couldn’t find them? Where had they gone? Sophie and her father peeled out of the country club parking lot in the Bird Barn Volvo, out of the iron gates and onto the road. “Fuck that place,” Sophie said under her breath.</p>
 
-<p class="para-vi-sub">“Mẹ kiếp,” Sophie nói. “Đi thôi.” Sự hoảng loạn bóp nghẹt cổ họng cô. Họ phải tìm ra bọn trẻ. Nhỡ như họ không tìm thấy thì sao? Chúng đã đi đâu rồi? Sophie và bố cô phóng chiếc Volvo Chuồng Chim lao vút khỏi bãi đậu xe của câu lạc bộ đồng quê, băng qua những cánh cổng sắt rồi hòa vào lòng đường. “Mấy cái xó xỉnh đó chết tiệt thật,” Sophie lẩm bẩm trong kẽ răng.</p>
+<p class="para-vi-sub">“Mẹ kiếp,” Sophie nói. “Đi thôi.” Sự hoảng loạn bóp nghẹt cổ họng cô. Họ phải tìm ra bọn trẻ. Nhỡ như họ không tìm thấy thì sao? Chúng đã đi đâu rồi? Sophie và bố cô phóng chiếc Volvo Chuồng Chim lao vút khỏi bãi đậu xe của câu lạc bộ đồng quê, băng qua những cánh cổng sắt rồi hòa vào lòng đường. “Cái nơi chết tiệt đó,” Sophie lẩm bẩm trong kẽ răng.</p>
 
 <p class="para-en">Okay, PJ thought, trying to stay calm. No, they weren’t in Pondville, but Sugar Land, Texas, wasn’t the world’s biggest city. It wasn’t Times Square. They could find the kids. Sophie was right, he had to stay calm.</p>
 
@@ -162,7 +162,7 @@
 
 <p class="para-en">Sophie was driving down Beechnut Boulevard, following where she was pretty sure the bus had gone, and that’s when she saw the red-and-blue lights flashing in her mirror. “Oh my God,” Sophie said. “We’re being pulled over.”</p>
 
-<p class="para-vi-sub">Sophie đang lái xe dọc Đại lộ Beechnut, đi theo hướng mà cô khá chắc là chiếc xe buýt đã rẽ vào, và đúng lúc đó cô nhìn thấy ánh đèn đỏ lam chớp nháy liên hồi trong gương chiếu hậu. “Lạy Chúa tôi,” Sophie thốt lên. “Chúng ta đang bị cảnh sát tuýt rơ le tấp vào lề.”</p>
+<p class="para-vi-sub">Sophie đang lái xe dọc Đại lộ Beechnut, đi theo hướng mà cô khá chắc là chiếc xe buýt đã rẽ vào, và đúng lúc đó cô nhìn thấy ánh đèn đỏ lam chớp nháy liên hồi trong gương chiếu hậu. “Lạy Chúa tôi,” Sophie thốt lên. “Chúng ta đang bị cảnh sát tuýt còi tấp vào lề.”</p>
 
 <p class="para-en">“What did you do?” PJ asked, turning around.</p>
 
@@ -186,7 +186,7 @@
 
 <p class="para-en">God, she loved those kids. Even though they had cut her hair and driven her nuts in the car, she loved them. She wasn’t just fond of them, like she’d always liked the kids she babysat, but she loved them. She loved how weird they were, and how funny, and how Ollie kind of smelled like cheese, and how Luna was a little mean, and she loved them. She needed to find them.</p>
 
-<p class="para-vi-sub">Chúa ơi, cô yêu thương những đứa trẻ đó biết bao. Dẫu chúng vừa cắt tóc vừa làm cô phát điên trên xe đi chăng nữa, cô vẫn yêu thương chúng. Cô không chỉ quý mến chúng như những đứa trẻ cô từng trông nom ngày trước, mà cô thực sự yêu thương chúng. Cô yêu sự kỳ quặc của chúng, yêu sự hài hước, yêu cái mùi phảng phất như phô mai ở người Ollie, yêu sự đanh đá nho nhỏ của Luna, cô yêu tất cả. Cô nhất định phải tìm thấy bọn trẻ.</p>
+<p class="para-vi-sub">Chúa ơi, cô yêu thương những đứa trẻ đó biết bao. Dẫu chúng vừa cắt tóc cô vừa làm cô phát điên trên xe đi chăng nữa, cô vẫn yêu thương chúng. Cô không chỉ quý mến chúng như những đứa trẻ cô từng trông nom ngày trước, mà cô thực sự yêu thương chúng. Cô yêu sự kỳ quặc của chúng, yêu sự hài hước, yêu cái mùi phảng phất như phô mai ở người Ollie, yêu sự đanh đá nho nhỏ của Luna, cô yêu tất cả. Cô nhất định phải tìm thấy bọn trẻ.</p>
 
 <p class="para-en">The cop was tapping on her window. Sophie took a deep breath and rolled it down. The cop was wearing aviator sunglasses like a cop from a movie, and he pulled them down to look in the car.</p>
 

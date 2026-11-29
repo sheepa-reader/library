@@ -24,7 +24,7 @@ Sophie lấy hai tay vuốt mặt đầy bực bội. “Được rồi, đượ
 
 “Đúng thế, bố,” Sophie cắt lời. “Là lỗi của bố đấy.”
 
-PJ cảm thấy như có ai đâm vào ngực mình. Tất cả đúng là lỗi của ông, quả thực là thế. Ông ngồi sụp xuống lề đường và chờ đợi một cơn đau tim cướp đi sinh mạng mình. Ông cầu nguyện cho một cơn đau tim, một chứng phình động mạch脳, một cú đột quỵ, một tia sét đánh xuống, hay một hố tử thần sụt ra nuốt chửng lấy ông vào lòng đất. “Bố không thể làm điều này. Bố không thể chịu đựng thêm một lần nào nữa.” Ông hớp từng ngụm không khí. “Tại sao chúng lại bỏ chạy cơ chứ?”
+PJ cảm thấy như có ai đâm vào ngực mình. Tất cả đúng là lỗi của ông, quả thực là thế. Ông ngồi sụp xuống lề đường và chờ đợi một cơn đau tim cướp đi sinh mạng mình. Ông cầu nguyện cho một cơn đau tim, một chứng phình động mạch não, một cú đột quỵ, một tia sét đánh xuống, hay một hố tử thần sụt ra nuốt chửng lấy ông vào lòng đất. “Bố không thể làm điều này. Bố không thể chịu đựng thêm một lần nào nữa.” Ông hớp từng ngụm không khí. “Tại sao chúng lại bỏ chạy cơ chứ?”
 
 “Bố à, bố đã làm tổn thương Luna khi bố nói cần tiền để giành lại con bé từ tay Mark Stackpole. Chúng ta cần tìm ra con bé và xin lỗi. Con bé sẽ tha thứ nếu bố chịu xin lỗi. Trẻ con rất giỏi tha thứ. Giờ thì đứng dậy và nhấc mông lên xe mau.”
 
@@ -46,7 +46,7 @@ Nhưng đó chẳng phải tin lành gì. Điều đó có nghĩa là chúng kh�
 
 “Mẹ kiếp,” Sophie nói. “Đi thôi.” Sự hoảng loạn bóp nghẹt cổ họng cô.
 
-Họ phải tìm ra bọn trẻ. Nhỡ như họ không tìm thấy thì sao? Chúng đã đi đâu rồi? Sophie và bố cô phóng chiếc Volvo Chuồng Chim lao vút khỏi bãi đậu xe của câu lạc bộ đồng quê, băng qua những cánh cổng sắt rồi hòa vào lòng đường. “Mấy cái xó xỉnh đó chết tiệt thật,” Sophie lẩm bẩm trong kẽ răng.
+Họ phải tìm ra bọn trẻ. Nhỡ như họ không tìm thấy thì sao? Chúng đã đi đâu rồi? Sophie và bố cô phóng chiếc Volvo Chuồng Chim lao vút khỏi bãi đậu xe của câu lạc bộ đồng quê, băng qua những cánh cổng sắt rồi hòa vào lòng đường. “Cái nơi chết tiệt đó,” Sophie lẩm bẩm trong kẽ răng.
 
 Cứ bình tĩnh, PJ tự nhủ, cố giữ trấn tĩnh. Không, chúng không còn ở Pondville, nhưng Sugar Land, Texas cũng chẳng phải thành phố lớn nhất thế giới. Nó có phải Quảng trường Thời Đại đâu. Họ nhất định sẽ tìm thấy lũ trẻ. Sophie nói đúng, ông phải giữ bình tĩnh.
 
@@ -90,7 +90,7 @@ Sophie nhắm nghiền mắt và lắc đầu. Cô không thể tin nổi tất 
 
 Nhưng PJ lại cảm thấy tràn đầy hy vọng. Lũ thiếu niên sẽ tìm thấy bọn trẻ. Ông có linh cảm rất tốt về cậu thiếu niên mặc áo đỏ tên Zander ấy. Cậu nhóc vô cùng lễ phép. Cậu ta đã chào kiểu nhà binh như một người lính thực thụ. Họ có cả một đội quân trên đường phố Sugar Land. Đây là một cuộc chiến, nhưng là cuộc chiến mà họ chắc chắn sẽ thắng. Giờ thì Sophie phải tiếp tục lái xe, họ sẽ đi tìm bọn trẻ và chờ đợi Zander cùng đội quân bạn bè của cậu ta gọi điện. Việc tìm ra lũ trẻ sẽ chỉ tốn của ông 5.000 đô la, số tiền có lẽ xấp xỉ phần lớn những gì còn lại trong tài khoản ngân hàng của ông vào lúc này. Nhưng thì sao chứ. Tất cả những gì quan trọng lúc này là PJ đưa được lũ trẻ về nhà an toàn.
 
-Sophie đang lái xe dọc Đại lộ Beechnut, đi theo hướng mà cô khá chắc là chiếc xe buýt đã rẽ vào, và đúng lúc đó cô nhìn thấy ánh đèn đỏ lam chớp nháy liên hồi trong gương chiếu hậu. “Lạy Chúa tôi,” Sophie thốt lên. “Chúng ta đang bị cảnh sát tuýt rơ le tấp vào lề.”
+Sophie đang lái xe dọc Đại lộ Beechnut, đi theo hướng mà cô khá chắc là chiếc xe buýt đã rẽ vào, và đúng lúc đó cô nhìn thấy ánh đèn đỏ lam chớp nháy liên hồi trong gương chiếu hậu. “Lạy Chúa tôi,” Sophie thốt lên. “Chúng ta đang bị cảnh sát tuýt còi tấp vào lề.”
 
 “Con đã làm gì thế?” PJ hỏi, quay người lại.
 
@@ -102,7 +102,7 @@ Sophie đang lái xe dọc Đại lộ Beechnut, đi theo hướng mà cô khá 
 
 Sophie tấp xe vào lề. Biết đâu đèn hậu chiếc Volvo bị hỏng. Biết đâu cô đã vượt biển báo dừng. Biết đâu viên cảnh sát chỉ muốn chào hỏi. Biết đâu cô nên nói ngay với viên cảnh sát rằng họ vừa làm mất tích hai đứa trẻ. Nhưng cô đồng ý với bố mình. Nếu nhân viên công tác xã hội phát hiện họ làm thất lạc lũ trẻ, họ sẽ đưa chúng quay lại hệ thống chăm sóc nuôi dưỡng. Và Ollie với Luna thậm chí còn chưa chắc được ở chung một mái nhà. Cô từng nghe về chuyện đó, rằng đôi khi anh chị em ruột sẽ bị chia cắt. Điều tồi tệ nhất mà cô có thể tưởng tượng là Ollie và Luna không còn được ở bên nhau nữa.
 
-Chúa ơi, cô yêu thương những đứa trẻ đó biết bao. Dẫu chúng vừa cắt tóc vừa làm cô phát điên trên xe đi chăng nữa, cô vẫn yêu thương chúng. Cô không chỉ quý mến chúng như những đứa trẻ cô từng trông nom ngày trước, mà cô thực sự yêu thương chúng. Cô yêu sự kỳ quặc của chúng, yêu sự hài hước, yêu cái mùi phảng phất như phô mai ở người Ollie, yêu sự đanh đá nho nhỏ của Luna, cô yêu tất cả. Cô nhất định phải tìm thấy bọn trẻ.
+Chúa ơi, cô yêu thương những đứa trẻ đó biết bao. Dẫu chúng vừa cắt tóc cô vừa làm cô phát điên trên xe đi chăng nữa, cô vẫn yêu thương chúng. Cô không chỉ quý mến chúng như những đứa trẻ cô từng trông nom ngày trước, mà cô thực sự yêu thương chúng. Cô yêu sự kỳ quặc của chúng, yêu sự hài hước, yêu cái mùi phảng phất như phô mai ở người Ollie, yêu sự đanh đá nho nhỏ của Luna, cô yêu tất cả. Cô nhất định phải tìm thấy bọn trẻ.
 
 Viên cảnh sát đang gõ nhẹ vào cửa kính xe. Sophie hít một hơi thật sâu rồi hạ kính xuống. Viên cảnh sát đeo kính râm phi công hệt như cảnh sát trong phim, anh ta kéo kính xuống thấp để nhìn vào bên trong xe.
 

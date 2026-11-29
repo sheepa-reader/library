@@ -144,7 +144,7 @@ Cảm giác nghẹn đắng dâng lên cổ họng Sophie. Kỳ vọng của cô
 
 “Em hy vọng thế,” Luna nói. “Cuối cùng thì em cũng có lý do để sống tiếp rồi.”
 
-Mẹ kiếp, Sophie thầm nghĩ. Sống vì bố của mình quả là một sai lầm chết người, dù đó là bố ruột hay là người đàn ông mà thỉnh thoảng cô bé vẫn tự huyễn hoặc là bố mình. Sophie đã từng phải chịu quá nhiều thất vọng từ những bóng hình người cha trong đời. Vị giáo sư đại học từng cưỡng hôn cô trong phòng làm việc rồi hỏi xem cô có thể kín đáo về mối quan hệ mập mờ ấy không. Alan Diamond vì dám chết đi khi cô vẫn cần ông giúp mình định hướng cuộc đời. Thậm chí cả Fred, người cứ cằn nhằn mãi chuyện cô khiến mẹ lo lắng quá mức. Chẳng phải bố mẹ sinh ra là để lo cho con cái hay sao?
+Mẹ kiếp, Sophie thầm nghĩ. Sống vì bố của mình quả là một sai lầm chết người, dù đó là bố ruột hay là người đàn ông mà thỉnh thoảng cô bé vẫn tự huyễn hoặc là bố mình. Sophie đã từng phải chịu quá nhiều thất vọng từ những bóng hình người cha trong đời. Vị giáo sư đại học từng hôn cô trong phòng làm việc rồi hỏi xem cô có thể kín đáo về mối quan hệ mập mờ ấy không. Alan Diamond vì dám chết đi khi cô vẫn cần ông giúp mình định hướng cuộc đời. Thậm chí cả Fred, người cứ cằn nhằn mãi chuyện cô khiến mẹ lo lắng quá mức. Chẳng phải bố mẹ sinh ra là để lo cho con cái hay sao?
 
 “Đó là hai câu chuyện về hỏa hoạn trong cùng một ngày đấy nhé,” Ollie chỉ ra. “Vụ cháy ở chỗ làm của chị, và vụ do ông ngoại bọn em châm lửa đốt ở nhà mẹ của ông PJ.”
 

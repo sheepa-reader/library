@@ -54,7 +54,11 @@ Sophie tìm qua các lối đi bán quần áo, đồ chơi, thực phẩm, và 
 
 “Này,” Sophie nói, tiến đến gần Luna thật chậm rãi như thể đang tiếp cận một con thú hoang mà cô định bẫy. “Chị vừa cắt phần tóc còn lại rồi. Chị thấy cũng ưng mắt đấy. Em thấy sao?”
 
-Luna ngước lên đáp: “Cũng được ạ,” rồi lại cúi xuống nhìn cuốn tạp chí. “Chính là chú ấy,” cô bé nói, chỉ vào người ngồi ở giữa. “Đó là bố em. Bố ruột của em đấy.”
+Luna ngước lên đáp: “Cũng được ạ,” rồi lại cúi xuống nhìn cuốn tạp chí. “Chính là chú ấy,” cô bé nói, chỉ vào người ngồi ở giữa. “Đó là Mark Stackpole.”
+
+“Người chị thích thầm à?”
+
+“Eo ôi, không đời nào. Đó là bố em. Bố ruột của em đấy.”
 
 Được rồi, Sophie nghĩ thầm, con bé này phát điên vì đau buồn mất rồi. Hoang tưởng thật rồi. Cô bé nghĩ bố mình là một diễn viên phim truyền hình dài tập.
 
@@ -70,7 +74,7 @@ Luna bắt đầu rưng rưng nước mắt. “Tụi mình sẽ không bao gi�
 
 Luna liền kể cho Sophie nghe về mối quan hệ ba người hồi trung học của mẹ cô bé, câu chuyện mà Luna đã đọc được trong cuốn nhật ký của mẹ. Cô bé phát âm sai cụm từ đó, nhưng Sophie vẫn hiểu được đại ý. Luna nói Mark Stackpole từng học trường trung học Pondville cùng mẹ cô bé. Đó là lý do họ đang trên đường tới California. Để tìm một ngôi sao phim truyền hình dài tập. Mò kim đáy bể. Tai, cổ và mí mắt của Sophie nóng bừng lên. Lẽ ra cô không bao giờ nên đồng ý tham gia chuyến đi này. Không một ai tỉnh táo lại đi đồng ý với một kế hoạch như thế cả.
 
-Sau đó, Sophie mua hai cuốn tạp chí, một cuốn cho Luna để cô bé không ăn trắp vặt, và một cuốn cho chính mình, rồi đi ra ngoài để quất thẳng cuốn tạp chí vào người bố cô. “Rốt cuộc bố có kế hoạch quái quỷ gì thế hả?” cô hỏi. “Bố có biết đứa nhóc này đang nghĩ gì không? Nó nghĩ bố nó là diễn viên phim truyền hình dài tập đấy.”
+Sau đó, Sophie mua hai cuốn tạp chí, một cuốn cho Luna để cô bé không ăn cắp vặt, và một cuốn cho chính mình, rồi đi ra ngoài để quất thẳng cuốn tạp chí vào người bố cô. “Rốt cuộc bố có kế hoạch quái quỷ gì thế hả?” cô hỏi. “Bố có biết đứa nhóc này đang nghĩ gì không? Nó nghĩ bố nó là diễn viên phim truyền hình dài tập đấy.”
 
 “Ừ, ừ, ừ, bố biết chứ.”
 
@@ -92,7 +96,7 @@ Sophie thẫn thờ nhìn thẳng về phía trước, lắng nghe họ nói chu
 
 “Bố xin lỗi, Sophie, bố thực sự xin lỗi. Bố đang cố gắng giúp bọn trẻ. Cô bé rất muốn gặp gã này, và ừm, bố nghĩ chúng ta nên thử xem sao.”
 
-Sophie thở dài. Cô nhận ra bố mình đã nói dối bọn trẻ. Ông có lẽ chưa từng có ý định đưa chúng đến Los Angeles. Ông chỉ muốn đến Arizona để tìm người phụ nữ tên Michelle Cobb mà ông bỗng dưng phát cuồng, và ông đã nói dối để dụ bọn trẻ lên xe. Một chiếc xe mà ông đã mượn từ Fred. Giờ thì cô đã hiểu rõ mọi chuyện. Hừ, cô đời nào thèm chở ông đến Arizona chỉ để ông đi giải quyết chuyện giường chiếu. Mấy trò đó ông tự mà lo lấy. “Được rồi,” cô nói. “Chúng ta sẽ đi Texas.”
+Sophie thở dài. Cô nhận ra bố mình đã nói dối bọn trẻ. Ông có lẽ chưa từng có ý định đưa chúng đến Los Angeles. Ông chỉ muốn đến Arizona để tìm người phụ nữ tên Michelle Cobb mà ông bỗng dưng phát cuồng, và ông đã nói dối để dụ bọn trẻ lên xe. Một chiếc xe mà ông đã tự ý lấy của Fred. Giờ thì cô đã hiểu rõ mọi chuyện. Hừ, cô đời nào thèm chở ông đến Arizona chỉ để ông đi giải quyết chuyện giường chiếu. Mấy trò đó ông tự mà lo lấy. “Được rồi,” cô nói. “Chúng ta sẽ đi Texas.”
 
 PJ hỏi: “Texas á?” Ông lôi tấm bản đồ ra. Có một đường kẻ vắt ngang Bắc Texas, cái vùng trông giống như một chiếc mũ chóp. “Ừ, con nói đúng.”
 
@@ -124,6 +128,6 @@ Ollie lên tiếng: “Thật không đấy?”, cậu bé cảm thấy hình nh
 
 PJ đáp: “Thật chứ.”
 
-“Tuyệt,” Sophie nói. “Đi Texas thôi.” Rồi cô vặn chìa khóa, chiếc xe Volvo nổ máy, nhen nhóm trong Sophie một chút hy vọng nhỏ ngoi. Nếu Mark Stackpole từng học tại trường trung học Pondville với mẹ của Luna, biết đâu chuyện này là khả thi. Biết đâu ông ta có thể là bố cô bé. Cô vẫn thấy các vụ kiện nhận cha con với người nổi tiếng trên tin tức suốt đấy thôi, và đôi khi phía người phụ nữ đã thắng kiện. Biết đâu mọi chuyện lại khả thi thì sao.
+“Tuyệt,” Sophie nói. “Đi Texas thôi.” Rồi cô vặn chìa khóa, chiếc xe Volvo nổ máy, nhen nhóm trong Sophie một chút hy vọng nhỏ nhoi. Nếu Mark Stackpole từng học tại trường trung học Pondville với mẹ của Luna, biết đâu chuyện này là khả thi. Biết đâu ông ta có thể là bố cô bé. Cô vẫn thấy các vụ kiện nhận cha con với người nổi tiếng trên tin tức suốt đấy thôi, và đôi khi phía người phụ nữ đã thắng kiện. Biết đâu mọi chuyện lại khả thi thì sao.
 
 Nhưng rồi, khi lái xe xuyên qua bang Ohio, lúc hệ thống định vị tự động định tuyến lại về hướng đông Texas, Sophie lại tự hỏi liệu trên đời này có ai ngốc hơn cô không khi lại đi nghe lời hai đứa trẻ và một ông bố bợm rượu điên khùng.

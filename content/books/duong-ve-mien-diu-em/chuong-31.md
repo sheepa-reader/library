@@ -4,7 +4,7 @@
 
 Nhưng trước tiên PJ muốn biết bằng cách nào Traci lại lặn lội từ Nevada tới tận Ashtabula này. Thế là Traci đặt bút xuống và kể câu chuyện về Rodney, gã người yêu cũ cùng chiếc xe mô-tô của hắn, về chuyến du ngoạn xuyên nước Mỹ cho đến một ngày cô tỉnh dậy trong nhà nghỉ ở Ashtabula và nhận ra mình chỉ còn lại một mình. Cô mắc kẹt ở đây từ dạo ấy.
 
-Sophie lo lắng bố mình sẽ ngỏ ý cho Traci đi nhờ xe về lại Nevada. Cô thầm ước bố là kiểu người biết để yên cho các nữ phục vụ làm việc, nhưng ngặt nỗi, bố cô lại thở dài: “Bố rất tiếc vì hắn đã bỏ rơi con,” rồi khẳng định giá trị của cô cao hơn rất nhiều so với gã đàn ông rõ ràng là một tên ngốc nghếch kia.
+Sophie lo lắng bố mình sẽ ngỏ ý cho Traci đi nhờ xe về lại Nevada. Cô thầm ước bố là kiểu người biết để yên cho các nữ phục vụ làm việc, nhưng ngặt nỗi, bố cô lại thở dài: “Tôi rất tiếc vì hắn đã bỏ rơi cô,” rồi khẳng định giá trị của cô cao hơn rất nhiều so với gã đàn ông rõ ràng là một tên ngốc nghếch kia.
 
 Khi Traci bưng thức ăn ra, trên khay của cô có thêm một đĩa nhỏ đựng cá hồi nướng không tẩm ướp. “Đãi nhà mình đấy,” cô nói và chỉ tay về phía lồng mèo, “dành cho vị khách đặc biệt này.”
 
@@ -78,7 +78,7 @@ Người đàn ông nhìn Michelle Cobb, toàn bộ cơ thể ông ta thả lỏ
 
 “Chắc hẳn ông cũng đã trải qua một đêm tồi tệ,” Michelle ngọt ngào đáp.
 
-“Ta có thể nói cho con biết miễn phí điều tuyệt vời nhất từng đến với con là gì,” người đàn ông lớn tuổi nói với PJ, lúc này đang đứng không vững và phải dựa vào người Gene Bartlett. “Chính là cô gái đứng ngay kia kìa. Cô ấy là điều tuyệt vời nhất từng đến với con. Và với cả cậu nữa,” ông ta quay sang nhìn Gene. “Đừng có làm hỏng chuyện đấy nhé, mấy cậu trai.”
+“Ta có thể nói cho con biết miễn phí điều tuyệt vời nhất sẽ đến với cô là gì,” người đàn ông lớn tuổi nói với PJ, lúc này đang đứng không vững và phải dựa vào người Gene Bartlett. “Chính là cô gái đứng ngay kia kìa. Cô ấy là điều tuyệt vời nhất từng đến với con. Và với cả cậu nữa,” ông ta quay sang nhìn Gene. “Đừng có làm hỏng chuyện đấy nhé, mấy cậu trai.”
 
 “Tôi sẽ không làm hỏng đâu,” PJ trẻ tuổi và Gene Bartlett trẻ tuổi cùng đồng thanh hứa hẹn vào đúng một thời điểm.
 

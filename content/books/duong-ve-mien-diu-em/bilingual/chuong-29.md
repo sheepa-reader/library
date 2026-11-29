@@ -90,7 +90,7 @@
 
 <p class="para-en">Sophie took her hand off the wheel and punched her father’s arm. “You might not be drunk, but you sure are an asshole.” She looked in the back. The boy wasn’t crying, but he had shrunken himself into a ball. “I’m sorry, Ollie,” Sophie said. “He has brain damage from years of alcohol abuse. My father doesn’t mean what he says.”</p>
 
-<p class="para-vi-sub">Sophie bỏ một tay khỏi vô lăng rồi đấm mạnh vào tay bố. “Bố có thể không say rượu, nhưng đúng là một tên khốn.” Cô quay ra nhìn hàng ghế sau. Cậu bé không khóc, nhưng lại cuộn tròn người lại thành một cục nhỏ xíu. “Chị xin lỗi nhé, Ollie,” Sophie nói. “Bố chị bị tổn thương脑 do nhiều năm nghiện rượu nặng. Bố chị không có ý nói thế đâu.”</p>
+<p class="para-vi-sub">Sophie bỏ một tay khỏi vô lăng rồi đấm mạnh vào tay bố. “Bố có thể không say rượu, nhưng đúng là một tên khốn.” Cô quay ra nhìn hàng ghế sau. Cậu bé không khóc, nhưng lại cuộn tròn người lại thành một cục nhỏ xíu. “Chị xin lỗi nhé, Ollie,” Sophie nói. “Bố chị bị tổn thương não do nhiều năm nghiện rượu nặng. Bố chị không có ý nói thế đâu.”</p>
 
 <p class="para-en">In the other backseat, behind Sophie, Luna’s eyes narrowed. It didn’t matter what Uncle PJ meant, he still said it, and it had hurt her brother. She rooted around in her purse. She understood not being wanted; she was almost one full year older than Ollie. Some kids had everything, like Baby Sassafras and that stupid Elsie Dawson at school, and Luna and Ollie had nothing. Luna reached into the purse and found the arts-and-crafts kit she had brought. Luna leaned forward in her seat and snipped off a large chunk of Sophie’s blue-black hair with her scissors.</p>
 

@@ -154,7 +154,7 @@
 
 <p class="para-en">But of course, he couldn’t blame her. PJ could see himself clearly enough to get it. So, because there was no air conditioning in the car, and it was hot in June in Texas, he decided to take Pancakes out on his leash, and they would go for a walk. His head still hurt, but he felt steady enough to walk, and sometimes it helped to walk off the pain. They started a loop around the golf course.</p>
 
-<p class="para-vi-sub">Nhưng dĩ nhiên, ông chẳng thể trách cô được. PJ tự nhìn nhận bản thân mình đủ rõ để hiểu điều đó. Thế nên, vì trong xe không có điều hòa, lại thêm cái nóng oi bức của tháng Sáu ở Texas, ông quyết định dắt chú mèo Pancakes đi dạo bằng dây xích, hai bác cháu sẽ đi dạo một vòng. Đầu ông vẫn còn đau, nhưng ông cảm thấy đủ vững vàng để bước đi, và đôi khi đi bộ giúp xua đi cơn đau. Họ bắt đầu đi một vòng quanh sân golf.</p>
+<p class="para-vi-sub">Nhưng dĩ nhiên, ông chẳng thể trách cô được. PJ tự nhìn nhận bản thân mình đủ rõ để hiểu điều đó. Thế nên, vì trong xe không có điều hòa, lại thêm cái nóng oi bức của tháng Sáu ở Texas, ông quyết định dắt chú mèo Pancakes đi dạo bằng dây xích, ông và chú mèo sẽ đi dạo một vòng. Đầu ông vẫn còn đau, nhưng ông cảm thấy đủ vững vàng để bước đi, và đôi khi đi bộ giúp xua đi cơn đau. Họ bắt đầu đi một vòng quanh sân golf.</p>
 
 <p class="para-en">Up ahead, PJ saw a little pond, where a giant alligator was sunning himself. When the gator smelled the cat, and the blood from PJ’s open head wound, he opened up his eyes. Golden eyes, lizard eyes, a black slit through the middle. He took a step toward PJ and the cat. PJ scooped up Pancakes. He would protect the cat at any cost. “Shoo,” he told the gator. “Shoo!”</p>
 

@@ -110,7 +110,7 @@
 
 <p class="para-en">And even though Kate had survived, she still had a long road ahead, the doctors told them. She had suffered a traumatic brain injury, which can cause all sorts of problems, short-term and long-term. A few weeks after the accident, Kate was still having trouble speaking. The accident had caused nerve damage, which caused her to have difficulty controlling the muscles in her mouth and tongue. She had trouble making words, and she stuttered when she spoke.</p>
 
-<p class="para-vi-sub">Và dù Kate đã sống sót, cô bé vẫn phải đối mặt với một chặng đường dài phía trước, các bác sĩ nói với họ. Cô bé đã chịu một tổn thương brain injury nghiêm trọng, thứ có thể gây ra đủ loại vấn đề, cả ngắn hạn lẫn dài hạn. Vài tuần sau tai nạn, Kate vẫn gặp khó khăn trong việc nói năng. Tai nạn đã gây tổn thương dây thần kinh, khiến cô bé gặp khó khăn trong việc kiểm soát các cơ ở miệng và lưỡi. Cô bé gặp khó khăn khi phát âm các từ, và bị lắp bắp khi nói.</p>
+<p class="para-vi-sub">Và dù Kate đã sống sót, cô bé vẫn phải đối mặt với một chặng đường dài phía trước, các bác sĩ nói với họ. Cô bé đã chịu một chấn thương sọ não nghiêm trọng, thứ có thể gây ra đủ loại vấn đề, cả ngắn hạn lẫn dài hạn. Vài tuần sau tai nạn, Kate vẫn gặp khó khăn trong việc nói năng. Tai nạn đã gây tổn thương dây thần kinh, khiến cô bé gặp khó khăn trong việc kiểm soát các cơ ở miệng và lưỡi. Cô bé gặp khó khăn khi phát âm các từ, và bị lắp bắp khi nói.</p>
 
 <p class="para-en">That’s when Kate started to see the speech pathologist, Miss Kristen. And Miss Kristen was a genius. One session, a few months in, Miss Kristen came up with a clever plan to strengthen Kate’s speech muscles: Kate would suck on lollipops. Dozens a day. It was just crazy enough to work.</p>
 

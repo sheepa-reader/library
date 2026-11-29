@@ -186,7 +186,7 @@
 
 <p class="para-en">“I hope Sassafras dies,” Luna said, and bent to pick up the cat. PJ dropped the leash so the cat could go with the kids. “I hope you all die,” Luna added.</p>
 
-<p class="para-vi-sub">“Cháu mong con cá sấu Sassafras chết quách đi,” Luna nói, rồi cúi xuống bế chú mèo lên. PJ buông dây xích ra để chú mèo có thể đi cùng lũ trẻ. “Cháu mong tất cả các người đều chết hết,” Luna nói thêm.</p>
+<p class="para-vi-sub">“Cháu mong Sassafras chết quách đi,” Luna nói, rồi cúi xuống bế chú mèo lên. PJ buông dây xích ra để chú mèo có thể đi cùng lũ trẻ. “Cháu mong tất cả các người đều chết hết,” Luna nói thêm.</p>
 
 <p class="para-en">“Like I said,” PJ said to Christine and Mark, “you pay me 7K a month, and you’ll never hear from the girl again. Best money you ever spent.”</p>
 

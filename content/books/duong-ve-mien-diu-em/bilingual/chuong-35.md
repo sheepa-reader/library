@@ -174,7 +174,7 @@
 
 <p class="para-en">Inside the barn, the baby alpacas came to the edge of the stall. The crias. Big Kevin said that they could go in with the babies, said they liked to be scratched behind the ears, and gave them some apple slices as treats. The baby alpacas ate the apples greedily, the whiskers on their lips tickling their hands. Luna laughed.</p>
 
-<p class="para-vi-sub">Bên trong nhà kho, những bé alpaca con chập chùng tiến lại gần mép vách ngăn. Những chú cria bé nhỏ. Big Kevin bảo họ có thể bước hẳn vào trong chuồng cùng lũ trẻ con này, ông cho biết chúng rất thích được gãi nhẹ sau tai, rồi đưa cho mỗi người vài lát táo tươi làm quà thưởng. Lũ alpaca con ngấu nghiến ăn táo, những sợi râu ria cọ vào lòng bàn tay nhột nhạt khiến Luna bật cười nheo mắt.</p>
+<p class="para-vi-sub">Bên trong nhà kho, những bé alpaca con chập chùng tiến lại gần mép vách ngăn. Những chú cria bé nhỏ. Big Kevin bảo họ có thể bước hẳn vào trong chuồng cùng lũ alpaca con này, ông cho biết chúng rất thích được gãi nhẹ sau tai, rồi đưa cho mỗi người vài lát táo tươi làm quà thưởng. Lũ alpaca con ngấu nghiến ăn táo, những sợi râu ria cọ vào lòng bàn tay nhột nhạt khiến Luna bật cười nheo mắt.</p>
 
 <p class="para-en">“I love them,” Ollie said. “They’re so gentle.”</p>
 
@@ -194,7 +194,7 @@
 
 <p class="para-en">“Sweet kids you’ve got there,” Big Kevin said to Sophie. “I’ve got three kids myself. Three boys. All grown-up now.”</p>
 
-<p class="para-vi-sub">“Mấy đứa trẻ nhà anh đáng yêu thật đấy,” Big Kevin quay sang nói với Sophie. “Tôi cũng có ba đứa con. Ba cậu con trai. Giờ thì lớn tướng cả rồi.”</p>
+<p class="para-vi-sub">“Mấy đứa trẻ nhà cô đáng yêu thật đấy,” Big Kevin quay sang nói với Sophie. “Tôi cũng có ba đứa con. Ba cậu con trai. Giờ thì lớn tướng cả rồi.”</p>
 
 <p class="para-en">“Do they live around here?” Sophie asked. She didn’t want to explain to Big Kevin they weren’t really her kids.</p>
 
@@ -262,7 +262,7 @@
 
 <p class="para-en">Big Kevin led them away from the crias to a second barn, behind the first. It was more dilapidated, and it was quiet over at this barn, no alpacas humming—so quiet it was almost eerie. Kevin lifted the bar that locked the big door, and it swung open. A few chickens scattered. In the middle of the barn, there was what first appeared to be a plain wooden chair, but there were leather straps on the arms and legs of the chair, and at the top there was a metal cap, and thick silver wires.</p>
 
-<p class="para-vi-sub">Big Kevin dẫn họ rời khỏi khu vực nuôi lũ cria để tiến sang nhà kho thứ hai nằm phía sau nhà kho thứ nhất. Tòa nhà này trông xập xệ hơn, và không khí nơi đây vô cùng tĩnh mịch, không một tiếng alpaca ngân nga, yên ắng tới mức mang lại cảm giác u uốt kỳ quái. Kevin nâng thanh gỗ khóa cửa lớn rồi đẩy cánh cửa ra. Mấy con gà giật mình chạy tán loạn. Giữa lòng nhà kho hiện ra một vật thể thoạt nhìn tưởng như chiếc ghế gỗ thông thường, nhưng trên tay vịn và chân ghế lại gắn những dây đai bằng da chắc chắn, còn phía đỉnh ghế là một chiếc mũ kim loại nối với những sợi dây điện bạc dày cộp.</p>
+<p class="para-vi-sub">Big Kevin dẫn họ rời khỏi khu vực nuôi lũ cria để tiến sang nhà kho thứ hai nằm phía sau nhà kho thứ nhất. Tòa nhà này trông xập xệ hơn, và không khí nơi đây vô cùng tĩnh mịch, không một tiếng alpaca ngân nga, yên ắng tới mức mang lại cảm giác u uất kỳ quái. Kevin nâng thanh gỗ khóa cửa lớn rồi đẩy cánh cửa ra. Mấy con gà giật mình chạy tán loạn. Giữa lòng nhà kho hiện ra một vật thể thoạt nhìn tưởng như chiếc ghế gỗ thông thường, nhưng trên tay vịn và chân ghế lại gắn những dây đai bằng da chắc chắn, còn phía đỉnh ghế là một chiếc mũ kim loại nối với những sợi dây điện bạc dày cộp.</p>
 
 <p class="para-en">The cat hissed and jumped out of PJ’s arms and skittered out of the barn. Absolutely not, thought the cat. Evil, evil, evil. The cat did not approve of those kinds of deaths.</p>
 
@@ -278,7 +278,7 @@
 
 <p class="para-en">“Yup, it’s a real electric chair,” Big Kevin said proudly. “Last of its kind in the state. We’ve switched over to lethal injection in Kentucky, don’t ask me why. Nothing better than the drama of an electric chair. Prisoners still have the option of choosing the electric chair, but I guess no one picks it, so they got rid of Ol’ Sparky.”</p>
 
-<p class="para-vi-sub">“Đúng vậy, ghế điện hàng thật giá thật đấy,” Big Kevin hãnh hãnh đáp. “Chiếc cuối cùng còn sót lại ở tiểu bang này. Kentucky chúng tôi đã chuyển sang hình thức tiêm thuốc độc rồi, đừng hỏi tôi lý do tại sao nhé. Chẳng có gì mang lại tính kịch nghệ bằng một chiếc ghế điện cả. Tử tù vẫn có quyền lựa chọn ghế điện, nhưng tôi đoán chẳng còn ai chọn nó nữa, nên họ mới tống khứ cái ghế Ol' Sparky này đi.”</p>
+<p class="para-vi-sub">“Đúng vậy, ghế điện hàng thật giá thật đấy,” Big Kevin hãnh diện đáp. “Chiếc cuối cùng còn sót lại ở tiểu bang này. Kentucky chúng tôi đã chuyển sang hình thức tiêm thuốc độc rồi, đừng hỏi tôi lý do tại sao nhé. Chẳng có gì mang lại tính kịch nghệ bằng một chiếc ghế điện cả. Tử tù vẫn có quyền lựa chọn ghế điện, nhưng tôi đoán chẳng còn ai chọn nó nữa, nên họ mới tống khứ cái ghế Ol' Sparky này đi.”</p>
 
 <p class="para-en">“Ol’ Sparky? They really call it that?” PJ asked.</p>
 
@@ -414,7 +414,7 @@
 
 <p class="para-en">They found Pancakes on the porch of Big Kevin’s white farmhouse, warming the lap of a frail-looking woman in a rocking chair. Her eyes were black hollows, and Big Kevin said it was best if they gave his wife her space when she was staring like that. PJ brought out the Meow Mix treats from his pocket and shook the bag and the cat jumped off the woman’s lap and came running.</p>
 
-<p class="para-vi-sub">Họ tìm thấy Pancakes trên hiên ngôi nhà trang trại sơn trắng của Big Kevin, đang nằm sưởi ấm ngoan ngoãn trên đùi một người phụ nữ gầy gò ngồi đung đưa trên chiếc ghế bập bênh. Đôi mắt bà trũng sâu thành hai hốc đen u tối, và Big Kevin dặn tốt nhất họ nên dành cho vợ ông khoảng không gian riêng khi bà đang chìm vào ánh nhìn vô định như thế. PJ móc từ trong túi ra bịch bánh thưởng Meow Mix và lắc nhẹ, chú mèo liền nhảy phắt khỏi đùi người phụ nữ và tung tung chạy lại.</p>
+<p class="para-vi-sub">Họ tìm thấy Pancakes trên hiên ngôi nhà trang trại sơn trắng của Big Kevin, đang nằm sưởi ấm ngoan ngoãn trên đùi một người phụ nữ gầy gò ngồi đung đưa trên chiếc ghế bập bênh. Đôi mắt bà trũng sâu thành hai hốc đen u tối, và Big Kevin dặn tốt nhất họ nên dành cho vợ ông khoảng không gian riêng khi bà đang chìm vào ánh nhìn vô định như thế. PJ móc từ trong túi ra bịch bánh thưởng Meow Mix và lắc nhẹ, chú mèo liền nhảy phắt khỏi đùi người phụ nữ và tung tăng chạy lại.</p>
 
 <p class="para-en">“Isn’t he a marvelous little creature,” Big Kevin remarked as he watched the cat trot along, headed obediently with the group back toward the car.</p>
 

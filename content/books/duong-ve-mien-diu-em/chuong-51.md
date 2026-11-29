@@ -76,7 +76,7 @@ Hàng của họ có vẻ nhích lên rất chậm, nhưng chẳng mấy chốc 
 
 Trong khi Sophie và lũ trẻ đang xếp hàng bên trong chiếc lều trắng, PJ và chú mèo Pancakes bước ra khỏi xe. Trong chiếc Volvo trời khá nóng, và PJ không thể bật điều hòa vì Sophie chẳng để lại chìa khóa cho ông. Sophie không còn tin tưởng ông nữa. Điều đó làm ông tổn thương, khi chính cô con gái của mình, đứa con gái ruột thịt duy nhất còn sống trên đời, lại không tin tưởng ông.
 
-Nhưng dĩ nhiên, ông chẳng thể trách cô được. PJ tự nhìn nhận bản thân mình đủ rõ để hiểu điều đó. Thế nên, vì trong xe không có điều hòa, lại thêm cái nóng oi bức của tháng Sáu ở Texas, ông quyết định dắt chú mèo Pancakes đi dạo bằng dây xích, hai bác cháu sẽ đi dạo một vòng. Đầu ông vẫn còn đau, nhưng ông cảm thấy đủ vững vàng để bước đi, và đôi khi đi bộ giúp xua đi cơn đau. Họ bắt đầu đi một vòng quanh sân golf.
+Nhưng dĩ nhiên, ông chẳng thể trách cô được. PJ tự nhìn nhận bản thân mình đủ rõ để hiểu điều đó. Thế nên, vì trong xe không có điều hòa, lại thêm cái nóng oi bức của tháng Sáu ở Texas, ông quyết định dắt chú mèo Pancakes đi dạo bằng dây xích, ông và chú mèo sẽ đi dạo một vòng. Đầu ông vẫn còn đau, nhưng ông cảm thấy đủ vững vàng để bước đi, và đôi khi đi bộ giúp xua đi cơn đau. Họ bắt đầu đi một vòng quanh sân golf.
 
 Phía trước, PJ nhìn thấy một cái ao nhỏ, nơi một con cá sấu khổng lồ đang nằm phơi nắng. Khi ngửi thấy mùi của chú mèo Pancakes và mùi máu rỉ ra từ vết thương hở trên đầu PJ, nó liền mở mắt. Đôi mắt vàng rực, mắt loài bò sát, với một đường xẻ đen sì ở giữa. Nó bước một bước về phía PJ và chú mèo Pancakes. PJ bế xốc Pancakes lên. Bằng mọi giá, ông phải bảo vệ chú mèo này. “Xéo đi,” ông bảo con cá sấu. “Xéo mau!”
 

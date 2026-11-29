@@ -94,7 +94,7 @@
 
 <p class="para-en">Sophie’s eyes narrowed. “I might be sad, but I am a good daughter to both you and Mom. And you’ve made it impossible for me to have a normal life. I feel like I’m buried under a collapsed building, and I’ll never climb out from under the rubble.” Sophie’s eyes teared up. Don’t fucking cry right now, she told herself.</p>
 
-<p class="para-vi-sub">Mắt Sophie nheo lại. “Con có thể buồn, nhưng con là một người con tốt của cả bố lẫn mẹ. Và bố đã biến cuộc đời bình thường của con thành bất khả thi. Con cảm thấy mình giống như đang bị chôn vùi dưới một tòa nhà đổ sập, và chẳng bao giờ ngoi lên nổi khỏi đống đổ nát đó.” Mắt Sophie rưng rưng ngấn lệ. Sophie tự nhủ: Đừng có khóc vào lúc này, đồ khốn.</p>
+<p class="para-vi-sub">Mắt Sophie nheo lại. “Con có thể buồn, nhưng con là một người con tốt của cả bố lẫn mẹ. Và bố đã biến cuộc đời bình thường của con thành bất khả thi. Con cảm thấy mình giống như đang bị chôn vùi dưới một tòa nhà đổ sập, và chẳng bao giờ ngoi lên nổi khỏi đống đổ nát đó.” Mắt Sophie rưng rưng ngấn lệ. Sophie tự nhủ: Đừng có mà khóc vào lúc này.</p>
 
 <p class="para-en">“I’m sorry you feel that way,” he said. “I’m doing my best. Your mother left and that’s very hard for me. I’ve never been without her.”</p>
 

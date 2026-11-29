@@ -28,7 +28,7 @@ Ollie đấm mạnh tay vào chiếc thùng kim loại trưng bày gần đó. T
 
 “Câu hỏi hay đấy,” PJ tán thành. Nhưng chẳng có tấm biển nào ghi lại điều đó cả.
 
-Thay vào đó là một vỏ cam được trưng bày trên chiếc gối nhung nhỏ, trông giống như chiếc chiếc giày thủy tinh của Lọ Lem. “Nào, nhìn xem này,” PJ nói. “Vận may của Bobby đã cạn sạch.” Vài năm sau biến cố ngọn thác, theo tấm bảng đồng nhỏ ghi lại, diễn viên đóng thế nổi tiếng Bobby Leach đã trượt chân ngã vì một vỏ cam và bị thương nặng ở chân. Chân của ông ta buộc phải cắt bỏ, và Bobby qua đời vì biến chứng hai tháng sau đó.
+Thay vào đó là một vỏ cam được trưng bày trên chiếc gối nhung nhỏ, trông giống như chiếc giày thủy tinh của Lọ Lem. “Nào, nhìn xem này,” PJ nói. “Vận may của Bobby đã cạn sạch.” Vài năm sau biến cố ngọn thác, theo tấm bảng đồng nhỏ ghi lại, diễn viên đóng thế nổi tiếng Bobby Leach đã trượt chân ngã vì một vỏ cam và bị thương nặng ở chân. Chân của ông ta buộc phải cắt bỏ, và Bobby qua đời vì biến chứng hai tháng sau đó.
 
 “Kiểu chết vì vỏ cam đó đúng là chẳng có gì hấp dẫn tẹo nào,” PJ chêm vào một câu đùa chơi chữ, và Ollie bật cười phá lên. PJ rất vui vì đã làm cậu bé cười. Ông quay sang tìm cô bé xem có thích câu đùa đó không, nhưng Luna đã bỏ đi đâu đó một mình từ lúc nào.
 

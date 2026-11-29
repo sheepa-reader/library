@@ -52,7 +52,7 @@ Luna ghét cay ghét đắng khi người lớn cứ lặp đi lặp lại câu 
 
 “Ông không phải kiểu người nghiện rượu giống như bố của các cháu đâu,” PJ nói, bởi ông từng đọc vài dòng ghi chú từ nhân viên công tác xã hội trong hồ sơ và cũng nắm được đại khái. “Ông là một kẻ say vui vẻ. Ông là một người đàn ông giàu tình thương.”
 
-Sophie đảo mắt ngán ngẩm. Thật kinh khủng khi có một kẻ nghiện rượu làm bố, cho dù đó là một kẻ say vui vẻ hay một kẻ say cục súc. Mọi thứ luôn thật rối rắm và đáng sợ. Đó luôn là một kẻ lựa chọn ma hốt hơn là chăm sóc cho con cái mình.
+Sophie đảo mắt ngán ngẩm. Thật kinh khủng khi có một kẻ nghiện rượu làm bố, cho dù đó là một kẻ say vui vẻ hay một kẻ say cục súc. Mọi thứ luôn thật rối rắm và đáng sợ. Đó luôn là một kẻ lựa chọn ma men hơn là chăm sóc cho con cái mình.
 
 Một chiếc xe thể thao màu trắng lao vút qua họ, tạt đầu xe họ một cách nguy hiểm, và PJ vươn người sang phía Sophie rồi ấn mạnh vào còi xe.
 
@@ -88,7 +88,7 @@ Sophie khịt mũi. “Bố chưa kể cho các em nghe à?” cô hỏi.
 
 “Cảm ơn ông PJ,” Luna thì thầm, ôm chặt chiếc iPad vào ngực.
 
-PJ mỉm cười, cảm thấy lòng tràn ngập hãnh tiến. Trẻ con luôn hiểu được việc trúng xổ số ấn tượng đến thế nào, đó không phải là thứ mà ai muốn cũng làm được. Ông ghét cái cách Sophie nhìn xuống trò chơi vé cào như thể đó là thú vui của đám người vô lại tầng lớp hạ lưu. Ông đã trúng thưởng đường đường chính chính, và ông đã dùng số tiền của mình để làm những việc có ích. Ông từng là một công dân có đóng góp tích cực cho cộng đồng Pondville.
+PJ mỉm cười, cảm thấy lòng tràn ngập hãnh diện. Trẻ con luôn hiểu được việc trúng xổ số ấn tượng đến thế nào, đó không phải là thứ mà ai muốn cũng làm được. Ông ghét cái cách Sophie nhìn xuống trò chơi vé cào như thể đó là thú vui của đám người vô lại tầng lớp hạ lưu. Ông đã trúng thưởng đường đường chính chính, và ông đã dùng số tiền của mình để làm những việc có ích. Ông từng là một công dân có đóng góp tích cực cho cộng đồng Pondville.
 
 “Tối nay chúng ta có được ở một khách sạn sang trọng không ạ?” Ollie hỏi.
 

@@ -10,7 +10,7 @@
 
 <p class="para-en">Sophie was worried her dad was going to offer Traci a ride back to Nevada, and wished her dad was the type to leave waitresses alone, but instead, her dad said: “I’m so sorry he abandoned you,” and told her how much more she was worth than that guy, who was clearly a dumb shit.</p>
 
-<p class="para-vi-sub">Sophie lo lắng bố mình sẽ ngỏ ý cho Traci đi nhờ xe về lại Nevada. Cô thầm ước bố là kiểu người biết để yên cho các nữ phục vụ làm việc, nhưng ngặt nỗi, bố cô lại thở dài: “Bố rất tiếc vì hắn đã bỏ rơi con,” rồi khẳng định giá trị của cô cao hơn rất nhiều so với gã đàn ông rõ ràng là một tên ngốc nghếch kia.</p>
+<p class="para-vi-sub">Sophie lo lắng bố mình sẽ ngỏ ý cho Traci đi nhờ xe về lại Nevada. Cô thầm ước bố là kiểu người biết để yên cho các nữ phục vụ làm việc, nhưng ngặt nỗi, bố cô lại thở dài: “Tôi rất tiếc vì hắn đã bỏ rơi cô,” rồi khẳng định giá trị của cô cao hơn rất nhiều so với gã đàn ông rõ ràng là một tên ngốc nghếch kia.</p>
 
 <p class="para-en">When Traci brought out their food, she also had a small plate of plain grilled salmon on the tray. “On the house,” she said, “for our extra guest.” She pointed to the cat carrier.</p>
 
@@ -158,7 +158,7 @@
 
 <p class="para-en">“I can tell the best thing that’ll ever happen to you for free,” the old man said to PJ, who could barely stand and was leaning against Gene Bartlett. “It’s that girl right there. She’s the best thing that will ever happen to you. And to you too,” he said, looking at Gene. “Don’t screw it up, boys.”</p>
 
-<p class="para-vi-sub">“Ta có thể nói cho con biết miễn phí điều tuyệt vời nhất từng đến với con là gì,” người đàn ông lớn tuổi nói với PJ, lúc này đang đứng không vững và phải dựa vào người Gene Bartlett. “Chính là cô gái đứng ngay kia kìa. Cô ấy là điều tuyệt vời nhất từng đến với con. Và với cả cậu nữa,” ông ta quay sang nhìn Gene. “Đừng có làm hỏng chuyện đấy nhé, mấy cậu trai.”</p>
+<p class="para-vi-sub">“Ta có thể nói cho con biết miễn phí điều tuyệt vời nhất sẽ đến với cô là gì,” người đàn ông lớn tuổi nói với PJ, lúc này đang đứng không vững và phải dựa vào người Gene Bartlett. “Chính là cô gái đứng ngay kia kìa. Cô ấy là điều tuyệt vời nhất từng đến với con. Và với cả cậu nữa,” ông ta quay sang nhìn Gene. “Đừng có làm hỏng chuyện đấy nhé, mấy cậu trai.”</p>
 
 <p class="para-en">“I won’t,” young PJ and young Gene Bartlett promised, at exactly the same time.</p>
 

@@ -78,7 +78,7 @@
 
 <p class="para-en">“Shit, man,” the Longhorn said. “Wow. Drinks are on you.”</p>
 
-<p class="para-vi-sub">“Mẹ kiếp, ông bạn,” người đàn ông mặc áo Longhorns thốt lên. “Tuyệt thật đấy. Chấu nhậu hôm nay ông bao nhé.”</p>
+<p class="para-vi-sub">“Mẹ kiếp, ông bạn,” người đàn ông mặc áo Longhorns thốt lên. “Tuyệt thật đấy. Chầu nhậu hôm nay ông bao nhé.”</p>
 
 <p class="para-en">“Sure,” PJ said, but then he sighed. He had come here to talk. He needed to talk. He needed someone to tell the truth to, and it was easier to tell the truth at the bar. A bar was where PJ felt safest, even so far from home. “Well, the money’s almost all gone,” he admitted. “Got twenty thousand left in the bank, last I checked, and I gave one thousand two hundred dollars to Destiny for driving me here from the motel. And now I have two young, orphaned kids to take care of. I’m all those kids have since their parents died. A murder-suicide, from what I hear. I would have read about their parents’ deaths in the newspaper, but I can’t read the newspaper on account of my heart condition. Can’t hear bad news. Too sensitive.”</p>
 
@@ -130,7 +130,7 @@
 
 <p class="para-en">“It’ll drive you to drink, not talking about it. You drink a lot?”</p>
 
-<p class="para-vi-sub">“Chính việc giữ khép kín lòng mình sẽ đẩy ông tìm đến ma túy và rượu xịn đấy. Ông uống nhiều lắm đúng không?”</p>
+<p class="para-vi-sub">“Chính việc giữ khép kín lòng mình sẽ đẩy ông tìm đến rượu chè đấy. Ông uống nhiều lắm đúng không?”</p>
 
 <p class="para-en">PJ nodded.</p>
 
@@ -158,11 +158,11 @@
 
 <p class="para-en">So, PJ was home alone with Sophie, and he was passed out in front of the game. Outside, Sophie was still up on her tightrope, up on the three-foot-tall rock wall, and Sophie slipped on a thick patch of moss. She tried to steady herself on the side of the garage, but there was a windowpane right there, and she fell straight through the window, tumbling through it, badly slicing both wrists. PJ was inside, but he didn’t hear her screaming, passed out from the beer, the baseball game up too loud.</p>
 
-<p class="para-vi-sub">Mới lúc trước, cô bé còn hóa thân thành một lực sĩ sĩ, rồi kẻ nuốt lửa, rồi người huấn luyện sư tử. Cô bé là cả một gánh xiếc thu nhỏ của riêng mình. Lẽ ra PJ phải có nhiệm vụ trông chừng cô bé, nhưng một đứa trẻ mười hai tuổi thì đâu cần phải lúc nào cũng có người dán mắt theo dõi. PJ lúc đó đang ở trong nhà xem bóng đá. Hôm ấy là thứ Bảy, và ông đã nốc sạch mười tám chai bia, tương ứng với mỗi năm tuổi mà cô con gái lớn của ông từng sống trên đời. Ivy đi vắng vào cuối tuần để tham gia một trong những chuyến ngắm chim ở vùng Cape. Một người thích ngắm chim thân thiện có ngôi nhà thứ hai nằm ngay cuối phố đã mời bà đi cùng. Đó là một người đàn ông tên Fred, thẩm phán ở Boston, thường xuống Pondville vào cuối tuần để thư giãn và đứng ra tổ chức các chuyến thám hiểm ngắm chim ở Cape. Chính PJ đã ủng hộ và khuyến khích vợ mình chuyến đi đó. Vì thế, PJ ở nhà một mình với Sophie, và ông đã say gục ngay trước màn hình ti vi đang phát trận đấu. Ở bên ngoài, Sophie vẫn mải miết đi trên sợi dây thăng bằng tưởng tượng, bước đi trên bức tường đá cao gần một mét, và rồi cô bé trượt chân vào một mảng rêu dày. Cô bé cố gắng vịn tay vào hông nhà vòm để giữ thăng bằng, nhưng ngay tại đó lại có một ô cửa sổ kính. Cô bé ngã nhào, lao thẳng qua lớp kính, khiến cả hai cổ tay bị rách tơi tả và máu chảy lênh láng. PJ ở ngay trong nhà nhưng chẳng hề nghe thấy tiếng la hóc thảm thiết của con gái, bởi ông đã say khướt vì bia và tiếng ti vi phát trận bóng đá được vặn quá to.</p>
+<p class="para-vi-sub">Mới lúc trước, cô bé còn hóa thân thành một lực sĩ, rồi kẻ nuốt lửa, rồi người huấn luyện sư tử. Cô bé là cả một gánh xiếc thu nhỏ của riêng mình. Lẽ ra PJ phải có nhiệm vụ trông chừng cô bé, nhưng một đứa trẻ mười hai tuổi thì đâu cần phải lúc nào cũng có người dán mắt theo dõi. PJ lúc đó đang ở trong nhà xem bóng đá. Hôm ấy là thứ Bảy, và ông đã nốc sạch mười tám chai bia, tương ứng với mỗi năm tuổi mà cô con gái lớn của ông từng sống trên đời. Ivy đi vắng vào cuối tuần để tham gia một trong những chuyến ngắm chim ở vùng Cape. Một người thích ngắm chim thân thiện có ngôi nhà thứ hai nằm ngay cuối phố đã mời bà đi cùng. Đó là một người đàn ông tên Fred, thẩm phán ở Boston, thường xuống Pondville vào cuối tuần để thư giãn và đứng ra tổ chức các chuyến thám hiểm ngắm chim ở Cape. Chính PJ đã ủng hộ và khuyến khích vợ mình chuyến đi đó. Vì thế, PJ ở nhà một mình với Sophie, và ông đã say gục ngay trước màn hình ti vi đang phát trận đấu. Ở bên ngoài, Sophie vẫn mải miết đi trên sợi dây thăng bằng tưởng tượng, bước đi trên bức tường đá cao gần một mét, và rồi cô bé trượt chân vào một mảng rêu dày. Cô bé cố gắng vịn tay vào hông nhà để xe để giữ thăng bằng, nhưng ngay tại đó lại có một ô cửa sổ kính. Cô bé ngã nhào, lao thẳng qua lớp kính, khiến cả hai cổ tay bị rách tơi tả và máu chảy lênh láng. PJ ở ngay trong nhà nhưng chẳng hề nghe thấy tiếng la hét thảm thiết của con gái, bởi ông đã say khướt vì bia và tiếng ti vi phát trận bóng đá được vặn quá to.</p>
 
 <p class="para-en">Mrs. DeAngelis found Sophie in the driveway, blood streaming down her arms, unable to speak from the shock, and she put Sophie in the car and took her to the ER in the same old Buick that had run over Kate and her bike seven years before. Sophie bled all over the cloth interior and caused much more damage to the car than her sister had.</p>
 
-<p class="para-vi-sub">Bà DeAngelis tìm thấy Sophie ở lối ra xe với máu chảy đầm đìa xuống hai cánh tay, cô bé hoảng loạn đến mức không thể thốt lên lời. Bà lập tức bế Sophie lên xe và chở thẳng đến phòng cấp cứu trên chính chiếc Buick cũ kỹ từng đụng phải Kate cùng chiếc xe đạp của cô bé mười năm về trước. Sophie đã làm máu vương vãi khắp nội thất bọc vải, gây ra sự hỗn loạn lớn hơn nhiều so với tai nạn của chị gái mình.</p>
+<p class="para-vi-sub">Bà DeAngelis tìm thấy Sophie ở lối ra xe với máu chảy đầm đìa xuống hai cánh tay, cô bé hoảng loạn đến mức không thể thốt lên lời. Bà lập tức bế Sophie lên xe và chở thẳng đến phòng cấp cứu trên chính chiếc Buick cũ kỹ từng đụng phải Kate cùng chiếc xe đạp của cô bé bảy năm về trước. Sophie đã làm máu vương vãi khắp nội thất bọc vải, gây ra sự hỗn loạn lớn hơn nhiều so với tai nạn của chị gái mình.</p>
 
 <p class="para-en">Mrs. DeAngelis and a cop came to PJ’s door two hours later, and that’s when they woke PJ up.</p>
 
@@ -178,11 +178,11 @@
 
 <p class="para-en">No one said she’d done it accidentally, because everyone had assumed it was on purpose, the Halliday girl whose sister had drowned the year before. She must not be coping well with the loss. PJ shook his head, dazed. The cop wanted to take PJ into questioning for endangering a minor, leaving her unsupervised, even though most people leave twelve-year-olds alone all the time.</p>
 
-<p class="para-vi-sub">Chẳng một ai chịu tin rằng cô bé chỉ vô tình gặp tai nạn, bởi tất cả mọi người đều mặc định đó là hành động cố ý, cô con gái nhỏ nhà Halliday có người chị gái vừa chết đuối mười lăm năm trước. Chắc hẳn cô bé không thể vượt qua nổi bi kịch mất mát ấy. PJ lắc đầu, đầu óc choáng váng mơ hồ. Viên cảnh sát thậm chí còn muốn đưa PJ về đồn thẩm vấn vì tội đe dọa an toàn của trẻ vị thành niên, bỏ mặc con nhỏ không người giám sát, mặc dù hầu hết mọi người vẫn thường xuyên để những đứa trẻ mười hai tuổi ở nhà một mình.</p>
+<p class="para-vi-sub">Chẳng một ai chịu tin rằng cô bé chỉ vô tình gặp tai nạn, bởi tất cả mọi người đều mặc định đó là hành động cố ý, cô con gái nhỏ nhà Halliday có người chị gái vừa chết đuối một năm trước. Chắc hẳn cô bé không thể vượt qua nổi bi kịch mất mát ấy. PJ lắc đầu, đầu óc choáng váng mơ hồ. Viên cảnh sát thậm chí còn muốn đưa PJ về đồn thẩm vấn vì tội đe dọa an toàn của trẻ vị thành niên, bỏ mặc con nhỏ không người giám sát, mặc dù hầu hết mọi người vẫn thường xuyên để những đứa trẻ mười hai tuổi ở nhà một mình.</p>
 
 <p class="para-en">When PJ got to the hospital, Sophie told him what happened, about the window, and how she’d called for him, and how scared she’d been, all alone at the hospital, where no one was listening to her and everyone was saying scary things. When Ivy arrived hours later, back from the bird-watching, she hit PJ in the face with her binoculars, cracked the lenses, broke one of his teeth.</p>
 
-<p class="para-vi-sub">Khi PJ chạy đến bệnh viện, Sophie đã kể cho ông nghe toàn bộ sự việc, về ô cửa sổ kính, về việc cô bé đã gào khóc gọi tên ông ra sao, và cô bé đã khiếp sợ thế nào khi phải ở một mình trong bệnh viện, nơi chẳng ai chịu lắng nghe cô bé mà chỉ toàn thốt ra những lời đe dọa đáng sợ. Vài tiếng sau, khi Ivy từ chuyến đi ngắm chim trở về hospital, bà đã dùng chiếc ống nhòm đập thẳng vào mặt PJ, làm nứt cả thấu kính và đập gãy một chiếc răng của ông.</p>
+<p class="para-vi-sub">Khi PJ chạy đến bệnh viện, Sophie đã kể cho ông nghe toàn bộ sự việc, về ô cửa sổ kính, về việc cô bé đã gào khóc gọi tên ông ra sao, và cô bé đã khiếp sợ thế nào khi phải ở một mình trong bệnh viện, nơi chẳng ai chịu lắng nghe cô bé mà chỉ toàn thốt ra những lời đe dọa đáng sợ. Vài tiếng sau, khi Ivy từ chuyến đi ngắm chim trở về, bà đã dùng chiếc ống nhòm đập thẳng vào mặt PJ, làm nứt cả thấu kính và đập gãy một chiếc răng của ông.</p>
 
 <p class="para-en">“It was really the end of our marriage,” PJ explained to the Longhorn. “Ivy took it worse than any of the drunk driving accidents, blamed me for it more. The doctors didn’t believe us, they didn’t believe Sophie, that she’d only gone through a window, that it was only an accident. They put her on a mandatory seventy-two-hour psychiatric hold. They asked that poor kid questions no kid should need to be asked.”</p>
 
@@ -206,7 +206,7 @@
 
 <p class="para-en">“Yes, that’s the word for it. Codependent. But after Sophie went to college, Ivy got more serious with Fred, he moved down to Pondville full-time to be with her. I think Sophie started to feel like a third wheel after that, like I did.”</p>
 
-<p class="para-vi-sub">“Đúng thế, chính xác là cái từ đó đấy. Phụ thuộc lẫn nhau. Nhưng sau khi Sophie hoàn thành việc học đại học, mối quan hệ giữa Ivy và Fred trở nên sâu đậm hơn, ông ta chuyển hẳn về Pondville sống để ở bên bà ấy. Tôi nghĩ từ dạo đó Sophie bắt đầu cảm thấy mình giống như kẻ thừa thãi... chẳng khác nào cảm giác của tôi.”</p>
+<p class="para-vi-sub">“Đúng thế, chính xác là cái từ đó đấy. Phụ thuộc lẫn nhau. Nhưng sau khi Sophie vào đại học, mối quan hệ giữa Ivy và Fred trở nên sâu đậm hơn, ông ta chuyển hẳn về Pondville sống để ở bên bà ấy. Tôi nghĩ từ dạo đó Sophie bắt đầu cảm thấy mình giống như kẻ thừa thãi... chẳng khác nào cảm giác của tôi.”</p>
 
 <p class="para-en">“Fred is the bird-watcher? She left you for him?”</p>
 
@@ -286,7 +286,7 @@
 
 <p class="para-en">“Doesn’t Destiny try to stop the person from killing themselves? If she knows they’re going to do it?”</p>
 
-<p class="para-vi-sub">“Destiny không tìm cách ngăn cản họ tự sát sao? Nếu cô ấy biết tống táng họ chuẩn bị làm điều đó?”</p>
+<p class="para-vi-sub">“Destiny không tìm cách ngăn cản họ tự sát sao? Nếu cô ấy biết tỏng họ chuẩn bị làm điều đó?”</p>
 
 <p class="para-en">“I think she figures it’s not her business. But she does make you pay up-front.”</p>
 
@@ -318,7 +318,7 @@
 
 <p class="para-en">“I’m sure something will, someday,” PJ said, because he knew the feeling. He had been stuck in that feeling for years—half wanting it to be over already and half wanting to find a way to keep living and hope things would get better. But he didn’t want to die tonight. He had kids back at the hotel. He needed to stop drinking. And maybe he would even try AA. Sit in the church basement with the other losers. That would make Ivy happy. He wanted to make Ivy happy. He wanted to make them all happy. Sophie, Ivy, Fred, the kids.</p>
 
-<p class="para-vi-sub">“Tôi tin là rồi sẽ đến lúc mọi chuyện ổn thỏa thôi,” PJ nói, bởi ông quá thấu hiểu cảm giác đó. Ông đã mắc kẹt trong cái đống cảm xúc hỗn độn ấy suốt nhiều năm trời, một nửa muốn mọi chuyện sớm kết thúc cho xong, một nửa lại khao khát tìm ra con đường để tiếp tục sống và hy vọng mọi thứ rồi sẽ tốt đẹp hơn. Nhưng đêm nay ông tuyệt đối không muốn chết. Ông còn có bọn trẻ đang chờ ở nhà nghỉ. Ông cần phải từ bỏ rượu. Và có lẽ ông sẽ thử tham gia Hội Cai rượu Vô danh xem sao. Ngồi trong tầng hầm nhà thờ cùng những kẻ thất bại khác. Điều đó chắc chắn sẽ làm Ivy vui. Ông muốn làm cho Ivy vui. Ông muốn làm cho tất cả bọn họ được hạnh phúc. Sophie, Ivy, Fred, và cả bọn trẻ nữa.</p>
+<p class="para-vi-sub">“Tôi tin là rồi thứ gì đó cũng sẽ lấy mạng cậu thôi,” PJ nói, bởi ông quá thấu hiểu cảm giác đó. Ông đã mắc kẹt trong cái đống cảm xúc hỗn độn ấy suốt nhiều năm trời, một nửa muốn mọi chuyện sớm kết thúc cho xong, một nửa lại khao khát tìm ra con đường để tiếp tục sống và hy vọng mọi thứ rồi sẽ tốt đẹp hơn. Nhưng đêm nay ông tuyệt đối không muốn chết. Ông còn có bọn trẻ đang chờ ở nhà nghỉ. Ông cần phải từ bỏ rượu. Và có lẽ ông sẽ thử tham gia Hội Cai rượu Vô danh xem sao. Ngồi trong tầng hầm nhà thờ cùng những kẻ thất bại khác. Điều đó chắc chắn sẽ làm Ivy vui. Ông muốn làm cho Ivy vui. Ông muốn làm cho tất cả bọn họ được hạnh phúc. Sophie, Ivy, Fred, và cả bọn trẻ nữa.</p>
 
 <p class="para-en">“Headed home?” Miguel asked, as PJ headed to the door.</p>
 

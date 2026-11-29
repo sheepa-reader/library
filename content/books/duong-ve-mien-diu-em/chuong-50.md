@@ -146,4 +146,4 @@ Ollie không nói gì cả, bởi vì đó là lỗi của cậu bé khi chú m�
 
 “Chúa ơi.” Sophie thở dài. Tranh cãi với bố cô chẳng ích gì, và cô cũng chẳng muốn đối phó với sự đau lòng của Luna làm gì. Nếu họ định đi gặp Mark Stackpole, thì đây thực sự là cơ hội duy nhất của họ. “Thôi được rồi. Con sẽ lấy hộp sơ cứu. Rồi chúng ta sẽ đi.”
 
-Làm ơn đừng chết, Sophie thầm nghĩ khi lái xe hướng về Texas, đầu PJ được quấn kỹ như một xác ướp Halloween. Làm ơn, làm ơn, làm ơn đừng chết. Con vẫn cần bố. Cô chẳng biết chính xác mình cần bố để làm gì, ông chẳng giúp ích gì cho cô hay bất kỳ ai khác, nhưng cô vẫn cần ông. Cần trở thành một gánh nặng chẳng hạn. Cần trở thành một nỗi đau đầu hoàn toàn và thường trực.
+Làm ơn đừng chết, Sophie thầm nghĩ khi lái xe hướng về Texas, đầu PJ được quấn kỹ như một xác ướp Halloween. Làm ơn, làm ơn, làm ơn đừng chết. Con vẫn cần bố. Cô chẳng biết chính xác mình cần bố để làm gì, ông chẳng giúp ích gì cho cô hay bất kỳ ai khác, nhưng cô vẫn cần ông. Cần ông trở thành một gánh nặng chẳng hạn. Cần ông trở thành một nỗi phiền toái hoàn toàn và thường trực.

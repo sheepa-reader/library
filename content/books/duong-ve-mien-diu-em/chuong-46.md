@@ -40,9 +40,9 @@ Destiny nhún vai. Người đàn ông này đúng là một ca khó nhằn. “
 
 “Tôi trả gấp đôi,” PJ nói. Ông mở ví, đếm ra những tờ tiền mặt.
 
-“Chết tiết thật,” Destiny thốt lên, đứng phắt dậy khỏi ghế. “Được rồi.” Cô xỏ chân vào giày, đôi giày bít mũi thoải mái màu đen mà cô thích đi làm, rồi với lấy chùm chìa khóa trên giá. Cô đặt một tấm biển lên cửa với dòng chữ: Năm phút nữa về. Khi cô vừa treo tấm biển lên, Pancakes liền bước ra từ gầm bàn làm việc của cô, vừa đi vừa liếm mép.
+“Chết tiệt thật,” Destiny thốt lên, đứng phắt dậy khỏi ghế. “Được rồi.” Cô xỏ chân vào giày, đôi giày bít mũi thoải mái màu đen mà cô thích đi làm, rồi với lấy chùm chìa khóa trên giá. Cô đặt một tấm biển lên cửa với dòng chữ: Năm phút nữa về. Khi cô vừa treo tấm biển lên, Pancakes liền bước ra từ gầm bàn làm việc của cô, vừa đi vừa liếm mép.
 
-“Xin lỗi cô,” PJ nói. “Sao chú ấy lại chui ra được thế?”
+“Xin lỗi quý ngài,” PJ nói với con mèo. “Sao chú lại chui ra được thế?”
 
 “Đó là mèo của ông á?”
 

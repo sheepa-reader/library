@@ -222,7 +222,7 @@
 
 <p class="para-en">“Trampolines often result in trips to the ER,” Belinda Bell told PJ when she saw the surprise in the yard, but she had to admit it was nice to see the kids smile. They hadn’t even smiled when she’d bought them the Big Gulps.</p>
 
-<p class="para-vi-sub">Ông ấy giàu thật rồi! Luna nghĩ trong lòng đầy hân hoan. Cạnh siêu thị IKEA có một cửa hàng Walmart và PJ đã không thể kìm lòng mà quẹt thẻ tín dụng mua ngay chiếc bạt nhún nhún cỡ tám foot. Ông đã phải trả thêm phí giao hàng vì kiện hàng quá lớn không thể nhét vừa chiếc xe hơi. “Bạt nhún thường là nguyên nhân dẫn thẳng người ta đến phòng cấp cứu đấy,” Belinda Bell nói với PJ khi nhìn thấy món quà bất ngờ ngoài sân, nhưng cô phải thừa nhận rằng thật ấm lòng khi thấy lũ trẻ nở nụ cười. Chúng thậm chí còn chẳng mỉm cười lấy một lần khi cô mua tặng những cốc nước Big Gulp.</p>
+<p class="para-vi-sub">Ông ấy giàu thật rồi! Luna nghĩ trong lòng đầy hân hoan. Cạnh siêu thị IKEA có một cửa hàng Walmart và PJ đã không thể kìm lòng mà quẹt thẻ tín dụng mua ngay chiếc bạt nhún cỡ tám foot. Ông đã phải trả thêm phí giao hàng vì kiện hàng quá lớn không thể nhét vừa chiếc xe hơi. “Bạt nhún thường là nguyên nhân dẫn thẳng người ta đến phòng cấp cứu đấy,” Belinda Bell nói với PJ khi nhìn thấy món quà bất ngờ ngoài sân, nhưng cô phải thừa nhận rằng thật ấm lòng khi thấy lũ trẻ nở nụ cười. Chúng thậm chí còn chẳng mỉm cười lấy một lần khi cô mua tặng những cốc nước Big Gulp.</p>
 
 <p class="para-en">PJ had also left a bag of candy in the middle of the trampoline, and the kids tore into it, packages of gummy frogs and gummy worms.</p>
 
@@ -246,7 +246,7 @@
 
 <p class="para-en">“My apologies, Ms. Bell. Only a joke. No lead in their cereal, check.”</p>
 
-<p class="para-vi-sub">“Tôi xin lỗi, cô Bell. Chỉ là lời đùa đút thôi mà. Đã xác nhận: không có chì trong ngũ cốc của bọn trẻ.”</p>
+<p class="para-vi-sub">“Tôi xin lỗi, cô Bell. Chỉ là lời đùa cợt thôi mà. Đã xác nhận: không có chì trong ngũ cốc của bọn trẻ.”</p>
 
 <p class="para-en">“I’m going to need you to take this seriously,” Belinda Bell said. Belinda Bell was frustrated by men who never stopped being children.</p>
 

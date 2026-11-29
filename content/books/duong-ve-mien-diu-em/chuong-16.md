@@ -1,6 +1,6 @@
 <h1 class="chapter-num" style="text-align: center; margin-top: 1.5rem; margin-bottom: 2rem;">11</h1>
 
-PJ đưa tay che mắt, nhận ra chiếc xe đang tiến lại gần là một chiếc xe quen thuộc; đó là xe của con gái ông, Sophie. Sophie là con gái út, đứa con còn sống của ông, năm nay hai mươi sáu tuổi, và cô đang lái chiếc Honda Civic cũ rích. Đó là chiếc xe cô đã gắn bó từ năm mươi sáu tuổi, trước thời điểm PJ trúng số, chiếc xe mà Sophie nhất định không cho ông đổi sang đời mới hơn. Sophie không hề ủng hộ việc PJ trúng ngần ấy tiền. Cô cho rằng số tiền đó đã làm trói chân ông, tạo điều kiện cho ông tiếp tục chìm trong men rượu suốt phần đời còn lại. Sophie tuyên bố cô không cần dù chỉ một xu.
+PJ đưa tay che mắt, nhận ra chiếc xe đang tiến lại gần là một chiếc xe quen thuộc; đó là xe của con gái ông, Sophie. Sophie là con gái út, đứa con còn sống của ông, năm nay hai mươi sáu tuổi, và cô đang lái chiếc Honda Civic cũ rích. Đó là chiếc xe cô đã gắn bó từ năm mười sáu tuổi, trước thời điểm PJ trúng số, chiếc xe mà Sophie nhất định không cho ông đổi sang đời mới hơn. Sophie không hề ủng hộ việc PJ trúng ngần ấy tiền. Cô cho rằng số tiền đó đã làm trói chân ông, tạo điều kiện cho ông tiếp tục chìm trong men rượu suốt phần đời còn lại. Sophie tuyên bố cô không cần dù chỉ một xu.
 
 PJ nhìn con gái đang tấp xe vào lề. Đứa con gái yêu dấu của ông. Trông Sophie có vẻ hơi tái nhợt, nhưng có lẽ đó chỉ là do ánh trăng. Sophie kẻ mắt quá đậm; Ivy vẫn luôn phàn nàn về điều đó, nhưng PJ nghĩ nó rất hợp với cô. Mái tóc đen của Sophie điểm những lọn nhuộm màu xanh, và cô đeo một chiếc khuyên vàng ở mũi. PJ hoàn toàn có thể sống tốt mà không cần chiếc khuyên mũi đó, nhưng đó là khuôn mặt của Sophie, không phải của ông. Cô đeo những chiếc vòng tay bằng da dày để che đi những vết sẹo tự hại trên cổ tay.
 
@@ -148,7 +148,7 @@ PJ không thích đi máy bay, chúng vẫn luôn có vẻ quá nguy hiểm, và
 
 Sophie mím chặt môi. Kể từ khi chị gái qua đời, bố cô chẳng làm gì ngoài việc vùi đầu vào uống rượu cho đến chết. Nhưng cô cũng chẳng đi đến đâu cả.
 
-Hội chứng không thể cất cánh (Failure to launch), cô từng thấy người ta gọi như vậy. Những người ở độ tuổi đôi mươi chẳng chịu dịch chuyển đi đâu xa nhà. Cô đã theo học trường cao đẳng tiểu bang địa phương cách nhà hai mươi phút rồi cứ thế bám trụ lại khu vực đó để làm việc sau khi tốt nghiệp.
+Hội chứng chậm trưởng thành, cô từng thấy người ta gọi như vậy. Những người ở độ tuổi đôi mươi chẳng chịu dịch chuyển đi đâu xa nhà. Cô đã theo học trường cao đẳng tiểu bang địa phương cách nhà hai mươi phút rồi cứ thế bám trụ lại khu vực đó để làm việc sau khi tốt nghiệp.
 
 “Được rồi,” Sophie nói với bố. “Thôi được. Chúng ta sẽ lái xe.”
 

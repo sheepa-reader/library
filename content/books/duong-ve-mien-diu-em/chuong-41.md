@@ -46,7 +46,7 @@ Sophie đáp: “Trước tiên là đừng uống rượu mạnh mạch nha ch�
 
 “Con không nghĩ mọi người đều thấy bộ đồ đen đó à? Bố có nói gì chuyện con đau buồn đâu. Bố có chê bai gì đâu.”
 
-Mắt Sophie nheo lại. “Con có thể buồn, nhưng con là một người con tốt của cả bố lẫn mẹ. Và bố đã biến cuộc đời bình thường của con thành bất khả thi. Con cảm thấy mình giống như đang bị chôn vùi dưới một tòa nhà đổ sập, và chẳng bao giờ ngoi lên nổi khỏi đống đổ nát đó.” Mắt Sophie rưng rưng ngấn lệ. Sophie tự nhủ: Đừng có khóc vào lúc này, đồ khốn.
+Mắt Sophie nheo lại. “Con có thể buồn, nhưng con là một người con tốt của cả bố lẫn mẹ. Và bố đã biến cuộc đời bình thường của con thành bất khả thi. Con cảm thấy mình giống như đang bị chôn vùi dưới một tòa nhà đổ sập, và chẳng bao giờ ngoi lên nổi khỏi đống đổ nát đó.” Mắt Sophie rưng rưng ngấn lệ. Sophie tự nhủ: Đừng có mà khóc vào lúc này.
 
 Ông nói: “Bố xin lỗi vì con cảm thấy như vậy. Bố đang cố gắng hết sức rồi. Mẹ con đã bỏ đi và điều đó rất khó khăn với bố. Bố chưa bao giờ phải sống thiếu mẹ.”
 

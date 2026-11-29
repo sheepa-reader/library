@@ -110,7 +110,11 @@
 
 <p class="para-en">Luna looked up. “It’s fine,” she said. Then she looked down at the magazine again. “That’s him,” she said, pointing to the one in the middle. “That’s Mark Stackpole.”</p>
 
-<p class="para-vi-sub">Luna ngước lên đáp: “Cũng được ạ,” rồi lại cúi xuống nhìn cuốn tạp chí. “Chính là chú ấy,” cô bé nói, chỉ vào người ngồi ở giữa. “Đó là bố em. Bố ruột của em đấy.”</p>
+<p class="para-vi-sub">Luna ngước lên đáp: “Cũng được ạ,” rồi lại cúi xuống nhìn cuốn tạp chí. “Chính là chú ấy,” cô bé nói, chỉ vào người ngồi ở giữa. “Đó là Mark Stackpole.”</p>
+
+<p class="para-vi">“Người chị thích thầm à?”</p>
+
+<p class="para-vi">“Eo ôi, không đời nào. Đó là bố em. Bố ruột của em đấy.”</p>
 
 <p class="para-en">“Your crush?”</p>
 
@@ -150,7 +154,7 @@
 
 <p class="para-en">After that, Sophie bought two copies of the magazine, one for Luna so she wouldn’t steal it, and one for herself, and then went outside to hit her father with it. “What the fuck was your plan here?” she asked. “Do you know what this kid thinks? She thinks her dad is a television actor on a soap opera.”</p>
 
-<p class="para-vi-sub">Sau đó, Sophie mua hai cuốn tạp chí, một cuốn cho Luna để cô bé không ăn trắp vặt, và một cuốn cho chính mình, rồi đi ra ngoài để quất thẳng cuốn tạp chí vào người bố cô. “Rốt cuộc bố có kế hoạch quái quỷ gì thế hả?” cô hỏi. “Bố có biết đứa nhóc này đang nghĩ gì không? Nó nghĩ bố nó là diễn viên phim truyền hình dài tập đấy.”</p>
+<p class="para-vi-sub">Sau đó, Sophie mua hai cuốn tạp chí, một cuốn cho Luna để cô bé không ăn cắp vặt, và một cuốn cho chính mình, rồi đi ra ngoài để quất thẳng cuốn tạp chí vào người bố cô. “Rốt cuộc bố có kế hoạch quái quỷ gì thế hả?” cô hỏi. “Bố có biết đứa nhóc này đang nghĩ gì không? Nó nghĩ bố nó là diễn viên phim truyền hình dài tập đấy.”</p>
 
 <p class="para-en">“Yes, yes, yes, I know that.”</p>
 
@@ -194,7 +198,7 @@
 
 <p class="para-en">Sophie breathed out. She could see her father had lied to the kids. He probably never intended to take them to LA. He just wanted to get to Arizona, to see this Michelle Cobb woman he was suddenly obsessed with, and he lied to get the kids in the car. A car he had taken from Fred. She could see that now. Well, she wasn’t taking him to Arizona so he could get laid. He could do that part alone. “Fine,” she said. “We’re going to Texas.”</p>
 
-<p class="para-vi-sub">Sophie thở dài. Cô nhận ra bố mình đã nói dối bọn trẻ. Ông có lẽ chưa từng có ý định đưa chúng đến Los Angeles. Ông chỉ muốn đến Arizona để tìm người phụ nữ tên Michelle Cobb mà ông bỗng dưng phát cuồng, và ông đã nói dối để dụ bọn trẻ lên xe. Một chiếc xe mà ông đã mượn từ Fred. Giờ thì cô đã hiểu rõ mọi chuyện. Hừ, cô đời nào thèm chở ông đến Arizona chỉ để ông đi giải quyết chuyện giường chiếu. Mấy trò đó ông tự mà lo lấy. “Được rồi,” cô nói. “Chúng ta sẽ đi Texas.”</p>
+<p class="para-vi-sub">Sophie thở dài. Cô nhận ra bố mình đã nói dối bọn trẻ. Ông có lẽ chưa từng có ý định đưa chúng đến Los Angeles. Ông chỉ muốn đến Arizona để tìm người phụ nữ tên Michelle Cobb mà ông bỗng dưng phát cuồng, và ông đã nói dối để dụ bọn trẻ lên xe. Một chiếc xe mà ông đã tự ý lấy của Fred. Giờ thì cô đã hiểu rõ mọi chuyện. Hừ, cô đời nào thèm chở ông đến Arizona chỉ để ông đi giải quyết chuyện giường chiếu. Mấy trò đó ông tự mà lo lấy. “Được rồi,” cô nói. “Chúng ta sẽ đi Texas.”</p>
 
 <p class="para-en">“Texas?” PJ asked. He pulled out his map. There was a line right through North Texas, the part that looks like a top hat. “Yes, you’re right.”</p>
 
@@ -258,7 +262,7 @@
 
 <p class="para-en">“Great,” Sophie said. “Let’s go to Texas.” And she turned the key and the Volvo started up, and Sophie felt the tiniest bit of hope. If Mark Stackpole went to Pondville High School with Luna’s mom, maybe it was possible. Maybe he could be the father. She saw paternity lawsuits against celebrities in the news all the time, and sometimes the women won. Maybe it was possible.</p>
 
-<p class="para-vi-sub">“Tuyệt,” Sophie nói. “Đi Texas thôi.” Rồi cô vặn chìa khóa, chiếc xe Volvo nổ máy, nhen nhóm trong Sophie một chút hy vọng nhỏ ngoi. Nếu Mark Stackpole từng học tại trường trung học Pondville với mẹ của Luna, biết đâu chuyện này là khả thi. Biết đâu ông ta có thể là bố cô bé. Cô vẫn thấy các vụ kiện nhận cha con với người nổi tiếng trên tin tức suốt đấy thôi, và đôi khi phía người phụ nữ đã thắng kiện. Biết đâu mọi chuyện lại khả thi thì sao.</p>
+<p class="para-vi-sub">“Tuyệt,” Sophie nói. “Đi Texas thôi.” Rồi cô vặn chìa khóa, chiếc xe Volvo nổ máy, nhen nhóm trong Sophie một chút hy vọng nhỏ nhoi. Nếu Mark Stackpole từng học tại trường trung học Pondville với mẹ của Luna, biết đâu chuyện này là khả thi. Biết đâu ông ta có thể là bố cô bé. Cô vẫn thấy các vụ kiện nhận cha con với người nổi tiếng trên tin tức suốt đấy thôi, và đôi khi phía người phụ nữ đã thắng kiện. Biết đâu mọi chuyện lại khả thi thì sao.</p>
 
 <p class="para-en">But then again, as she drove on through Ohio, the GPS rerouted toward east Texas, Sophie wondered if there was anyone on the planet dumber than her, listening to two kids and a crazy old drunk.</p>
 
