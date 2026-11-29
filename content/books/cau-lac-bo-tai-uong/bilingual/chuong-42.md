@@ -134,7 +134,7 @@
 
 <p class="para-en">So far, I have only been by myself in a house twice, once when she left for good and now for Tom’s funeral. It gives me a bad case of nerves to think what else could happen. I lie on the floor in the library and look up funeral in the F encyclopedia. Least let me see what I am missing.</p>
 
-<p class="para-vi-sub">Tính đến nay, tôi mới chỉ có vỏn vẹn hai lần phải ở một mình trong căn nhà vắng lặng này: lần đầu là khi cô ta bỏ đi mua sắm ở Memphis và lần này là vì đám tang của chú Tom. Cảm giác phập phồng lo sợ về những biến cố quái gở tiếp theo cứ bủa vây lấy tâm trí tôi. Tôi nằm bệt xuống sàn phòng thư viện, giở cuốn bách khoa toàn thư chữ <i>Đ</i> để tra cứu từ <i>đám tang</i>. Ít ra là để xem tôi đang bỏ lỡ những nghi thức gì của người lớn.</p>
+<p class="para-vi-sub">Tính đến nay, tôi mới chỉ có vỏn vẹn hai lần phải ở một mình trong căn nhà vắng lặng này: lần đầu là khi cô ta bỏ đi biệt tích và lần này là vì đám tang của chú Tom. Cảm giác phập phồng lo sợ về những biến cố quái gở tiếp theo cứ bủa vây lấy tâm trí tôi. Tôi nằm bệt xuống sàn phòng thư viện, giở cuốn bách khoa toàn thư chữ <i>Đ</i> để tra cứu từ <i>đám tang</i>. Ít ra là để xem tôi đang bỏ lỡ những nghi thức gì của người lớn.</p>
 
 <p class="para-en">It says at the Heidelberg kind of service, which is Christian, they will pray for Tom’s soul and stick him in a wood box and bury him in the earth until he is ashes to ashes, dust to dust. That is not really that much to do by comparison.</p>
 

@@ -4,7 +4,7 @@
 
 <p class="para-en">On the seventh day of August, I wake up before the rest. Soft pink light is streaming in the grimy windows. I stare up at the water stains, the sad Santy Claus, the puppies floating dead. But I do not let their old stories suck me in this morning, no siree. It is View Day. And Ole Nutmeg has made her some plans.</p>
 
-<p class="para-vi-sub"><span class="SANS_Helvetica_Neue_LT_Pro_35_Thin_11s">V</span>ào ngày mùng bảy tháng Tám, tôi thức dậy trước tất cả mọi người. Ánh sáng hồng dịu dàng đang rọi qua những ô cửa sổ bám đầy bụi bẩn. Tôi ngước nhìn những vết ố nước, ông già Knox đáng thương, cùng bầy cún con đang trôi dạt trong dòng nước. Nhưng sáng nay tôi không để những câu chuyện cũ kỹ ấy cuốn mình đi đâu, không đời nào. Hôm nay là Ngày Xem Mắt. Và con bé Nutmeg này đã tự lên sẵn cho mình vài kế hoạch.</p>
+<p class="para-vi-sub"><span class="SANS_Helvetica_Neue_LT_Pro_35_Thin_11s">V</span>ào ngày mùng bảy tháng Tám, tôi thức dậy trước tất cả mọi người. Ánh sáng hồng dịu dàng đang rọi qua những ô cửa sổ bám đầy bụi bẩn. Tôi ngước nhìn những vết ố nước, ông già Noel đáng thương, cùng bầy cún con đang trôi dạt trong dòng nước. Nhưng sáng nay tôi không để những câu chuyện cũ kỹ ấy cuốn mình đi đâu, không đời nào. Hôm nay là Ngày Xem Mắt. Và con bé Nutmeg này đã tự lên sẵn cho mình vài kế hoạch.</p>
 
 <p class="para-en">I racked my brain six ways to Sunday how to get my puny self noticed. First thing I did was add a special touch to those View Day cards. I got no idea how long mail takes, but where I am supposed to put INFANTS 2, I put 10. Ten babies, now that should draw a crowd. I also started practicing adoptable looks on my face, tilting it side to side. Or else I tried to put on a one-tough-broad look, sucking up my chest, like I could pick cotton or swing a axe. The look I choose will depend on their particular household needs.</p>
 
@@ -48,7 +48,7 @@
 
 <p class="para-en">Soon as Miss Mildred unlocks the big girl door this morning, I scoot downstairs and fill buckets for the bathtub out on the back porch. There is no point even fooling with a bath if you are third or fourth in line, it will be thick as a soup gravy. Before the rest even come in, I got my hair combed, white Sunday dress on, sash in back tied in a bow. And while I might be on the older side and my parts might be thin, I am bound to smell better than Dorella.</p>
 
-<p class="para-vi-sub">Ngay khi bà Mildred mở khóa cửa phòng đám con gái lớn vào sáng nay, tôi liền thoăn thoắt chạy xuống lầu và xách nước đổ đầy các xô cho bồn tắm ở ngoài hiên sau. Chẳng có ích gì khi phải tắm gội nếu bạn đứng thứ ba hoặc thứ tư trong hàng chờ, nước lúc đó sẽ đục ngầu như bát nước luộc thịt. Trước khi những đứa khác kịp bước vào, tóc tôi đã được chải gọn gàng, diện chiếc váy trắng đi lễ Chủ Nhật, dải ruy-băng sau lưng thắt thành hình chiếc nơ ngay ngắn. Và dẫu cho tôi có hơi lớn tuổi và tay chân có hơi khẳng khiu, thì tôi chắc chắn vẫn thơm tho hơn con Dorella nhiều.</p>
+<p class="para-vi-sub">Ngay khi mụ Béo (Pripp) mở khóa cửa phòng đám con gái lớn vào sáng nay, tôi liền thoăn thoắt chạy xuống lầu và xách nước đổ đầy các xô cho bồn tắm ở ngoài hiên sau. Chẳng có ích gì khi phải tắm gội nếu bạn đứng thứ ba hoặc thứ tư trong hàng chờ, nước lúc đó sẽ đục ngầu như bát nước luộc thịt. Trước khi những đứa khác kịp bước vào, tóc tôi đã được chải gọn gàng, diện chiếc váy trắng đi lễ Chủ Nhật, dải ruy-băng sau lưng thắt thành hình chiếc nơ ngay ngắn. Và dẫu cho tôi có hơi lớn tuổi và tay chân có hơi khẳng khiu, thì tôi chắc chắn vẫn thơm tho hơn con Dorella nhiều.</p>
 
 <p class="para-en">My tummy hurts from waiting for the afternoon to commence. I worry Miss Garnett might decide I cannot attend. And even if she does let me join, in the end she can still tell them what she thinks of me and change their minds.</p>
 
@@ -56,7 +56,7 @@
 
 <p class="para-en">Today, the Asskisser totes my lunch slop in instead of Miss Mildred. Entirely overdressed in a navy-blue getup with a red-and-white scarf tied around her goose neck. She is smiling big. Like somebody paid her to do it.</p>
 
-<p class="para-vi-sub">Hôm nay, Frances lại là người bê phần thức ăn nhão nhoét của tôi vào thay cho bà Mildred. Frances diện nguyên một bộ đồ màu xanh hải quân quá mức trang trọng với chiếc khăn quàng cổ đỏ trắng thắt quanh cái cổ ngỗng của cô. Frances cười toét miệng, cứ như thể có ai trả tiền thuê cô làm vậy.</p>
+<p class="para-vi-sub">Hôm nay, Frances lại là người bê phần thức ăn nhão nhoét của tôi vào thay cho mụ Béo (Pripp). Frances diện nguyên một bộ đồ màu xanh hải quân quá mức trang trọng với chiếc khăn quàng cổ đỏ trắng thắt quanh cái cổ ngỗng của cô. Frances cười toét miệng, cứ như thể có ai trả tiền thuê cô làm vậy.</p>
 
 <p class="para-en">I hear we’re expecting more than usual at the View today, she says. Must be since Miss Garnett’s name’s been in all the papers for the charity award.</p>
 
@@ -96,7 +96,7 @@
 
 <p class="para-en">I heard that, Dorella, the Fatass says. You big girls better not be planning on throwing any fits today.</p>
 
-<p class="para-vi-sub">“Tao nghe thấy hết đấy, Dorella,” bà Mildred lên tiếng. “Tụi bay tốt nhất là đừng có giở trò làm loạn vào ngày hôm nay.”</p>
+<p class="para-vi-sub">“Tao nghe thấy hết đấy, Dorella,” mụ Béo (Pripp) lên tiếng. “Tụi bay tốt nhất là đừng có giở trò làm loạn vào ngày hôm nay.”</p>
 
 <p class="para-en">Dorella says, Maybe we are and maybe we ain’t.</p>
 
@@ -192,7 +192,7 @@
 
 <p class="para-en">I am eleven and a half, ma’am.</p>
 
-<p class="para-vi-sub">“Cháu mười tuổi rưỡi, thưa bác.”</p>
+<p class="para-vi-sub">“Cháu mười một tuổi rưỡi, thưa bác.”</p>
 
 <p class="para-en">Well, what pretty blue eyes you have, Meg, she says, staring so deep. I can near see clear to the other side. Under her gentle manner, I will say she looks bone-tired. Like she does not sleep much for worrying everybody else is.</p>
 
@@ -444,7 +444,7 @@
 
 <p class="para-en">But here comes Miss Mildred, bringing the inspector with her.</p>
 
-<p class="para-vi-sub">Nhưng đúng lúc đó bà Mildred đang bước tới, dẫn theo ông thanh tra.</p>
+<p class="para-vi-sub">Nhưng đúng lúc đó mụ Béo (Pripp) đang bước tới, dẫn theo ông thanh tra.</p>
 
 <p class="para-en">Garnett, it’s getting late, I better be getting on—oh! the inspector says. Didn’t see you folks walk in.</p>
 
@@ -460,7 +460,7 @@
 
 <p class="para-en">Miss Garnett looks at the door like she’d like to drag these folks through it. She steps in front of Miss Mildred. I’m so sorry, but I’m afraid this girl isn’t available for adoption. Perhaps you’d care to look at—</p>
 
-<p class="para-vi-sub">Garnett nhìn ra cửa như thể muốn lôi xềnh xệch những con người này ra ngoài. Bà ta bước lên chắn trước mặt bà Mildred: “Tôi rất tiếc, nhưng e là cô bé này không thể nhận nuôi được. Có lẽ hai người nên xem xét…”</p>
+<p class="para-vi-sub">Garnett nhìn ra cửa như thể muốn lôi xềnh xệch những con người này ra ngoài. Bà ta bước lên chắn trước mặt mụ Béo (Pripp): “Tôi rất tiếc, nhưng e là cô bé này không thể nhận nuôi được. Có lẽ hai người nên xem xét…”</p>
 
 <p class="para-en">Why not? the lady says.</p>
 
@@ -480,11 +480,11 @@
 
 <p class="para-en">Even so, Garnett, our main purpose here is adoption, Miss Mildred says.</p>
 
-<p class="para-vi-sub">“Dù vậy đi chăng nữa, Garnett, tôn chỉ hoạt động của chúng ta ở đây là tìm gia đình nhận nuôi cho các cháu,” bà Mildred cất tiếng.</p>
+<p class="para-vi-sub">“Dù vậy đi chăng nữa, Garnett, tôn chỉ hoạt động của chúng ta ở đây là tìm gia đình nhận nuôi cho các cháu,” mụ Béo (Pripp) cất tiếng.</p>
 
 <p class="para-en">Miss Garnett turns and looks square on at Miss Mildred. And your main purpose is to stay in the back with the nigra. Miss Mildred opens her mouth, but then just shakes her head and walks out.</p>
 
-<p class="para-vi-sub">Garnett quay ngoắt lại trừng mắt nhìn bà Mildred: “Và bổn phận chính của bà là ở trong bếp với người làm.” Bà Mildred há hốc miệng, nhưng rồi chỉ lắc đầu ngao ngán bước ra ngoài.</p>
+<p class="para-vi-sub">Garnett quay ngoắt lại trừng mắt nhìn mụ Béo (Pripp): “Và bổn phận chính của bà là ở trong bếp với người làm.” Bà Mildred há hốc miệng, nhưng rồi chỉ lắc đầu ngao ngán bước ra ngoài.</p>
 
 <p class="para-en">I feel like the floor is sinking under me. I look at Miss Frances, but she has lost her nerve. The toddler she is holding is crying harder and pulling on that red-and-white scarf.</p>
 
@@ -496,7 +496,7 @@
 
 <p class="para-en">But before Miss Garnett can do it, Miss Mildred is coming back in with a little red handbook in her wrinkled hand. She clears her throat and reads, Amended paragraph one: The priority of the Lafayette County Orphan Asylum is to place a girl with an appropriate family. If she cannot be placed, she may be enrolled in the work program.</p>
 
-<p class="para-vi-sub">Nhưng trước khi Garnett kịp làm điều đó, bà Mildred đã quay trở lại với một cuốn sổ tay nhỏ bìa đỏ trên bàn tay nhăn nheo. Bà hắng giọng đọc to: “Điều một sửa đổi: Ưu tiên hàng đầu của Viện Mồ côi Nữ sinh Hạt Lafayette là sắp xếp cho các bé gái vào một gia đình nhận nuôi phù hợp. Chỉ khi không thể tìm được gia đình, đứa trẻ mới được ghi danh vào chương trình lao động.”</p>
+<p class="para-vi-sub">Nhưng trước khi Garnett kịp làm điều đó, mụ Béo (Pripp) đã quay trở lại với một cuốn sổ tay nhỏ bìa đỏ trên bàn tay nhăn nheo. Bà hắng giọng đọc to: “Điều một sửa đổi: Ưu tiên hàng đầu của Viện Mồ côi Nữ sinh Hạt Lafayette là sắp xếp cho các bé gái vào một gia đình nhận nuôi phù hợp. Chỉ khi không thể tìm được gia đình, đứa trẻ mới được ghi danh vào chương trình lao động.”</p>
 
 <p class="para-en">Miss Pripp says, Huh, like this is news to her. I feel like I am teetering on a wire.</p>
 
@@ -504,7 +504,7 @@
 
 <p class="para-en">Well, I reckon I got to agree, Garnett. The girl is eligible, the inspector says.</p>
 
-<p class="para-vi-sub">“Chà, tôi nghĩ tôi phải đồng ý với bà Mildred thôi, Garnett. Con bé hoàn toàn đủ điều kiện,” ông thanh tra lên tiếng.</p>
+<p class="para-vi-sub">“Chà, tôi nghĩ tôi phải đồng ý với mụ Béo (Pripp) thôi, Garnett. Con bé hoàn toàn đủ điều kiện,” ông thanh tra lên tiếng.</p>
 
 <p class="para-en">Good, we’ll take her, the lady says, which is music to my ears. But I do not get too excited, Lord knows it is not done yet.</p>
 
@@ -596,7 +596,7 @@
 
 <p class="para-en">Just a few things from here. Poor girl showed up with nothing but the dress on her back, Miss Mildred says.</p>
 
-<p class="para-vi-sub">“Chỉ có vài món thôi ạ. Tội nghiệp con bé, lúc đến đây trên người chẳng có gì ngoài manh áo rách,” bà Mildred nói.</p>
+<p class="para-vi-sub">“Chỉ có vài món thôi ạ. Tội nghiệp con bé, lúc đến đây trên người chẳng có gì ngoài manh áo rách,” mụ Béo (Pripp) nói.</p>
 
 <p class="para-en">Miss Mildred walks me to the outhouse and I use that nasty thing for the last time in my life and on the way back, I dash in the office and grab my portrait collection to remember these ladies’ faces by so I can steer clear of them should I ever see them on the street. I stick them down in my underpants for safekeeping.</p>
 
@@ -604,7 +604,7 @@
 
 <p class="para-en">Then Miss Mildred is hugging me into her smelly armpit, saying, May the Lord bless you and keep you. To be honest, I can’t believe you made it out of here, Meg.</p>
 
-<p class="para-vi-sub">Sau đó, bà Mildred ôm chầm lấy tôi vào lòng, nghẹn ngào: “Chúa ban phước và che chở cho cháu. Thành thật mà nói, bà không dám tin là cháu lại thoát khỏi nơi này được đấy, Meg.”</p>
+<p class="para-vi-sub">Sau đó, mụ Béo (Pripp) ôm chầm lấy tôi vào lòng, nghẹn ngào: “Chúa ban phước và che chở cho cháu. Thành thật mà nói, bà không dám tin là cháu lại thoát khỏi nơi này được đấy, Meg.”</p>
 
 <p class="para-en">I tell her, You and me both, lady.</p>
 
@@ -616,7 +616,7 @@
 
 <p class="para-en">And like a dream the three of us are walking into the little front vestibule. I look over at that sign of rules that do not make a lick of sense. I sure wish you were here to see this, Ava, I whisper to myself. And Birdie too. I turn and see the leftover girls walking quiet up the stairs. Behind us, Miss Mildred says, Ain’t he gone be happy to hear the news about Meg?</p>
 
-<p class="para-vi-sub">Và tựa như trong một giấc mơ, cả ba chúng tôi bước ra sảnh trước. Tôi liếc nhìn tấm bảng nội quy kỳ quặc lần cuối cùng. <i>Ước gì</i> <i>cậu có ở đây để nhìn thấy cảnh này, Ava</i>, tôi thầm nhủ. <i>Cả chị Birdie nữa.</i> Tôi quay đầu lại và nhìn thấy những đứa trẻ lớn còn lại đang lặng lẽ lủi thủi bước lên cầu thang. Phía sau lưng họ, bà Mildred cất tiếng: “Không khéo ông ấy lại mừng rỡ lắm khi nghe tin về con bé Meg ấy chứ?”</p>
+<p class="para-vi-sub">Và tựa như trong một giấc mơ, cả ba chúng tôi bước ra sảnh trước. Tôi liếc nhìn tấm bảng nội quy kỳ quặc lần cuối cùng. <i>Ước gì</i> <i>cậu có ở đây để nhìn thấy cảnh này, Ava</i>, tôi thầm nhủ. <i>Cả chị Birdie nữa.</i> Tôi quay đầu lại và nhìn thấy những đứa trẻ lớn còn lại đang lặng lẽ lủi thủi bước lên cầu thang. Phía sau lưng họ, mụ Béo (Pripp) cất tiếng: “Không khéo ông ấy lại mừng rỡ lắm khi nghe tin về con bé Meg ấy chứ?”</p>
 
 <p class="para-en">And Miss Garnett spits out the word Who?</p>
 
@@ -640,4 +640,4 @@
 
 <p class="para-en">Then I watch it all slip away, the old Orphan, Miss Mildred, the Fatass, the Big Phony. Who knew the Asskisser would side up with ole Nutmeg after all. But as the blue house gets smaller, I start to lose my breath. I will be right back. I wrote that on the wall somewhere in case she showed up for me. But mamas do not come back, not ever, Meg. Ava is gone, and Birdie is gone. They are all gone. As we turn to leave Oxford, I can just see the clock hands on the top of the courthouse up and over the oak trees, until that is gone too.</p>
 
-<p class="para-vi-sub">Rồi tôi nhìn tất cả cứ thế lùi xa dần: viện mồ côi cũ, bà Mildred, con Dorella, Kẻ Đạo Đức Giả. Ai mà ngờ Frances bỗng nhiên lại đứng về phe tôi cơ chứ. Nhưng khi ngôi nhà màu xanh dần khuất xa, lồng ngực tôi bỗng nhiên thấy hụt hẫng đến nghẹn ngào. <i>Mẹ sẽ về ngay.</i> Tôi đã từng lấy mẩu phấn nắn nót viết câu đó lên tường phòng khi mẹ đến tìm tôi. Nhưng những người mẹ thì chẳng bao giờ quay lại, chưa từng có đâu, Meg à. Ava đã đi rồi, và Birdie cũng đi rồi. Tất cả bọn họ đều đã đi xa. Khi chiếc xe rẽ hướng để rời khỏi Oxford, tôi vẫn còn thoáng thấy hai kim đồng hồ trên đỉnh tháp tòa án nhô lên qua những tán cây sồi cổ thụ, cho đến khi hình ảnh đó cũng tan biến hoàn toàn.</p>
+<p class="para-vi-sub">Rồi tôi nhìn tất cả cứ thế lùi xa dần: viện mồ côi cũ, mụ Béo (Pripp), con Dorella, Kẻ Đạo Đức Giả. Ai mà ngờ Frances bỗng nhiên lại đứng về phe tôi cơ chứ. Nhưng khi ngôi nhà màu xanh dần khuất xa, lồng ngực tôi bỗng nhiên thấy hụt hẫng đến nghẹn ngào. <i>Con sẽ quay lại ngay.</i> Tôi đã từng lấy mẩu phấn nắn nót viết câu đó lên tường phòng khi mẹ đến tìm tôi. Nhưng những người mẹ thì chẳng bao giờ quay lại, chưa từng có đâu, Meg à. Ava đã đi rồi, và Birdie cũng đi rồi. Tất cả bọn họ đều đã đi xa. Khi chiếc xe rẽ hướng để rời khỏi Oxford, tôi vẫn còn thoáng thấy hai kim đồng hồ trên đỉnh tháp tòa án nhô lên qua những tán cây sồi cổ thụ, cho đến khi hình ảnh đó cũng tan biến hoàn toàn.</p>

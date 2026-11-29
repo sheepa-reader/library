@@ -84,7 +84,7 @@
 
 <p class="para-en">Frances nodded toward the exhausted woman sitting in the corner. “Miss Mildred sleeps here at night with the toddlers,” she said. The girl that Miss Mildred was rocking was dark headed and looked about three. Hearing Frances’s voice, the sleepy girl took one look at her and broke into tears. Scrambling down from the old woman’s lap, she ran over and wrapped herself around Frances’s shin, and I realized it was love.</p>
 
-<p class="para-vi-sub">Frances gật đầu về phía người phụ nữ già nua đang ngồi ở góc phòng: “Bà Mildred ngủ ở đây trông chừng lũ nhỏ vào ban đêm,” nó kể. Đứa bé mà bà Mildred đang bế có mái tóc đen và trạc ba tuổi. Nghe thấy tiếng Frances, con bé ngái ngủ ngước lên nhìn rồi òa khóc nức nở. Nó trèo tót khỏi đùi bà cụ, chạy bổ tới ôm chặt lấy cẳng chân Frances; tôi nhận ra ngay đó chính là sự gắn bó máu thịt.</p>
+<p class="para-vi-sub">Frances gật đầu về phía người phụ nữ già nua đang ngồi ở góc phòng: “Bà Mildred ngủ ở đây trông chừng lũ nhỏ vào ban đêm,” nó kể. Đứa bé mà bà Mildred đang bế có mái tóc đen và trạc ba tuổi. Nghe thấy tiếng Frances, con bé ngái ngủ ngước lên nhìn rồi òa khóc nức nở. Nó trèo tót khỏi đùi bà cụ, chạy bổ tới ôm chặt lấy cẳng chân Frances; tôi nhận ra ngay đó chính là tình yêu thương.</p>
 
 <p class="para-en">“Alright, Ella Jane, I’m here,” Frances said, picking her up. The girl sobbed, grinding her face down into Frances’s shoulder. Frances’s eyes glowed and she mouthed to me, Her mama died. House fire. I couldn’t say my sister looked very sorry about that.</p>
 
@@ -136,7 +136,7 @@
 
 <p class="para-en">Frances was still talking. “Garnett’s the one who came up with the work program, it’s a wonderful opportunity for girls who haven’t gotten adopted by age twelve. She gets to go work down on the Gulf Coast where she’ll learn a valuable skill and go to school and attend church on Sundays.”</p>
 
-<p class="para-vi-sub">Frances vẫn liến thoắng không dứt: “Chị Garnett là người đã nghĩ ra chương trình lao động, một cơ hội tuyệt vời cho những đứa trẻ chưa được nhận nuôi khi tròn mười tuổi. Bọn nó sẽ được đưa xuống làm việc ở vùng Duyên hải, nơi chúng sẽ được học nghề, được đi học chữ và đi nhà thờ vào ngày Chủ nhật.”</p>
+<p class="para-vi-sub">Frances vẫn liến thoắng không dứt: “Chị Garnett là người đã nghĩ ra chương trình lao động, một cơ hội tuyệt vời cho những đứa trẻ chưa được nhận nuôi khi tròn mười hai tuổi. Bọn nó sẽ được đưa xuống làm việc ở vùng Duyên hải, nơi chúng sẽ được học nghề, được đi học chữ và đi nhà thờ vào ngày Chủ nhật.”</p>
 
 <p class="para-en">“What kind of work do they do?”</p>
 
@@ -282,7 +282,7 @@
 
 <p class="para-en">After over an hour of this, the room had gotten downright hot, and when I looked up at the clock on the grimy wall—Oh my God. I’d started at eight thirty and it was only nine o’clock? I leaned back in my squeaky chair, blotting my forehead with a handkerchief, and really took a good look around. I’d gotten somewhat used to the smell, but wasn’t anybody concerned that this little girl had been sitting in here surrounded by mold and mildew for, I didn’t know how many days? Not to mention, I looked behind me at the boarded-up window. “Did something chew its way out of here?” There was a hole in the baseboard underneath it. And there was another one behind Meg’s chair. The dang rats couldn’t even stand to be in this hot little room.</p>
 
-<p class="para-vi-sub">Sau hơn một tiếng đồng hồ im ắng, căn phòng ngột ngạt đến phát điên, và khi tôi ngước nhìn chiếc đồng hồ trên bức tường bám bụi, trời đất quỷ thần ơi. Tôi bắt đầu làm việc từ lúc tám giờ rưỡi mà đến giờ mới có chín giờ kém mười lăm thôi sao? Tôi ngả người ra chiếc ghế kêu cót két, dùng khăn tay chấm mồ hôi trên trán và thực sự nhìn ngắm căn phòng một cách kỹ lưỡng. Tôi đã bắt đầu quen dần với mùi ẩm mốc, nhưng chẳng lẽ không một ai xót xa khi để một đứa trẻ phải ngồi chôn chân cả ngày giữa đám nấm mốc độc hại này suốt bao nhiêu tháng trời sao? Chưa kể, tôi nhìn ra sau lưng, nơi ô cửa sổ bị đóng ván kín mít. “Có con gì vừa gặm thủng chân tường để trốn ra ngoài à?” Có một lỗ thủng nham nhở ở tấm ván chân tường ngay phía dưới cửa sổ. Và một lỗ nữa nằm ngay sau lưng ghế của Meg. Đến lũ chuột cống còn chẳng chịu nổi cái phòng giam nóng bức này.</p>
+<p class="para-vi-sub">Sau hơn một tiếng đồng hồ im ắng, căn phòng ngột ngạt đến phát điên, và khi tôi ngước nhìn chiếc đồng hồ trên bức tường bám bụi, trời đất quỷ thần ơi. Tôi bắt đầu làm việc từ lúc tám giờ rưỡi mà đến giờ mới có chín giờ thôi sao? Tôi ngả người ra chiếc ghế kêu cót két, dùng khăn tay chấm mồ hôi trên trán và thực sự nhìn ngắm căn phòng một cách kỹ lưỡng. Tôi đã bắt đầu quen dần với mùi ẩm mốc, nhưng chẳng lẽ không một ai xót xa khi để một đứa trẻ phải ngồi chôn chân cả ngày giữa đám nấm mốc độc hại này suốt bao nhiêu tháng trời sao? Chưa kể, tôi nhìn ra sau lưng, nơi ô cửa sổ bị đóng ván kín mít. “Có con gì vừa gặm thủng chân tường để trốn ra ngoài à?” Có một lỗ thủng nham nhở ở tấm ván chân tường ngay phía dưới cửa sổ. Và một lỗ nữa nằm ngay sau lưng ghế của Meg. Đến lũ chuột cống còn chẳng chịu nổi cái phòng giam nóng bức này.</p>
 
 <p class="para-en">“Was this room this bad when the other bookkeeper worked here?”</p>
 
@@ -306,7 +306,7 @@
 
 <p class="para-en">“Well that’s what’s important here.” We served ourselves ham sandwiches and potato salad from a platter and sat on the sofa. There were six or seven other ladies in here and it was crowded. Garnett was right; there was no good place to work in here. “I asked the little girl, Meg, where her parents had gone to—”</p>
 
-<p class="para-vi-sub">“Chà, đó mới là điều quan trọng nhất ở đây nhỉ.” Chúng tôi tự lấy bánh mì ngô chiên và salad khoai tây từ một chiếc đĩa lớn rồi ngồi xuống ghế sô-pha. Có khoảng sáu hay bảy người phụ nữ khác đang có mặt ở đó, căn phòng chật ních. Garnett nói đúng; ở đây chẳng có nổi một chỗ yên tĩnh để làm việc. “Chị vừa hỏi con bé Meg xem bố mẹ nó lưu lạc phương nào…”</p>
+<p class="para-vi-sub">“Chà, đó mới là điều quan trọng nhất ở đây nhỉ.” Chúng tôi tự lấy bánh mì kẹp thịt nguội và salad khoai tây từ một chiếc đĩa lớn rồi ngồi xuống ghế sô-pha. Có khoảng sáu hay bảy người phụ nữ khác đang có mặt ở đó, căn phòng chật ních. Garnett nói đúng; ở đây chẳng có nổi một chỗ yên tĩnh để làm việc. “Chị vừa hỏi con bé Meg xem bố mẹ nó lưu lạc phương nào…”</p>
 
 <p class="para-en">“Birdie, you’re not supposed to ask that.”</p>
 

@@ -48,7 +48,7 @@ Frances trở mình, chống người lên bằng một khuỷu tay: “Em thự
 
 “Ý chị rốt cuộc là gì?” Frances hỏi.
 
-“Ý chị là…” Tôi chẳng biết ý mình là gì đằng sau tất cả những điều vừa nói nữa, nhưng có một điều tôi biết chắc chắn: “Chị muốn em ngừng tin sái cổ vào mọi lời Garnett Pittman nói đi, Franny ạ. Chị không nghĩ Garnett có thiện ý với Meg, và chị cũng chẳng tin bà ta có lòng tốt với những đứa trẻ lớn khác ở đó đâu. Bà Mildred cũng đã nói thế, và kết quả là bà ấy bị sa thải. Garnett đang tống những đứa trẻ mới mười tuổi đi làm việc trong nhà máy đóng hộp đấy, lạy Chúa tôi.”
+“Ý chị là…” Tôi chẳng biết ý mình là gì đằng sau tất cả những điều vừa nói nữa, nhưng có một điều tôi biết chắc chắn: “Chị muốn em ngừng tin sái cổ vào mọi lời Garnett Pittman nói đi, Franny ạ. Chị không nghĩ Garnett có thiện ý với Meg, và chị cũng chẳng tin bà ta có lòng tốt với những đứa trẻ lớn khác ở đó đâu. Bà Mildred cũng đã nói thế, và kết quả là bà ấy bị sa thải. Garnett đang tống những đứa trẻ mới mười hai tuổi đi làm việc trong nhà máy đóng hộp đấy, lạy Chúa tôi.”
 
 “Chị ấy đứng đầu <i>một tổ chức từ thiện</i> cơ mà, Birdie. Dành cho trẻ mồ côi, đương nhiên là chị ấy phải có thiện ý rồi chứ!”
 
@@ -60,7 +60,7 @@ Tôi phì cười trước câu nói ấy. Đời có người mộ đạo và c
 
 “Ừm, đó là ý kiến cá nhân của chị.” Tôi nghe thấy tiếng giày đi lễ nhà thờ của Rory đang lộc cộc bước lên lầu. Frances vùng đứng dậy, chống hai tay lên hông: “Và chị tốt nhất là đừng có lặp lại bất kỳ cái <i>ý kiến cá nhân nào</i> của chị ngoài căn phòng này, chị nghe rõ chưa? Không thì em sẽ mách mẹ chuyện chị uống say mèm vào sinh nhật em rồi nôn mửa trên sàn phòng vệ sinh đấy.”
 
-Tôi cũng đứng bật dậy, đặt hai tay lên vai Frances: “Em có thể vì chị mà suy nghĩ thấu đáo về chuyện này được không, Franny? Em có muốn Ella Jane phải làm việc trong một xưởng đóng hộp khi con bé tròn mười tuổi không? Bị giam hãm trong đó suốt phần đời thơ ấu còn lại chỉ vì Garnett nghĩ rằng con bé sinh ra đã mang mầm mống hư hỏng ư?”
+Tôi cũng đứng bật dậy, đặt hai tay lên vai Frances: “Em có thể vì chị mà suy nghĩ thấu đáo về chuyện này được không, Franny? Em có muốn Ella Jane phải làm việc trong một xưởng đóng hộp khi con bé tròn mười hai tuổi không? Bị giam hãm trong đó suốt phần đời thơ ấu còn lại chỉ vì Garnett nghĩ rằng con bé sinh ra đã mang mầm mống hư hỏng ư?”
 
 Frances quay mặt đi. Nó rất thông minh; ngặt một nỗi là khát khao danh vọng đôi khi lấn át cả lý trí của nó: “Đó là một cơ hội tuyệt vời,” nó nói, nhưng tôi nghe thấy một tiếng nghẹn ngào trong cổ họng khi nó thốt ra câu đó.
 

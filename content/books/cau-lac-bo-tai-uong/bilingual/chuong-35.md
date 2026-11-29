@@ -390,7 +390,7 @@
 
 <p class="para-en">I want this to stay between us, alright? If Tom or Lucille asks why I called you over, tell them you came to get fitted for school dresses. Now, you go on down to the parlor with the others before the seamstress goes home.</p>
 
-<p class="para-vi-sub">“Ta muốn chuyện trò chuyện này chỉ được giữ kín giữa hai chúng ta thôi, con hiểu chứ? Nếu Tom hay Lucille có gặng hỏi lý do ta gọi con sang đây, cứ nói là con sang để người ta đo may váy mới đi học. Giờ thì con đi xuống phòng khách với mọi người dưới nhà trước khi người thợ may ra về đi.”</p>
+<p class="para-vi-sub">“Ta muốn chuyện này chỉ được giữ kín giữa hai chúng ta thôi, con hiểu chứ? Nếu Tom hay Lucille có gặng hỏi lý do ta gọi con sang đây, cứ nói là con sang để người ta đo may váy mới đi học. Giờ thì con đi xuống phòng khách với mọi người dưới nhà trước khi người thợ may ra về đi.”</p>
 
 <p class="para-en">Yes ma’am. Thank you, ma’am.</p>
 

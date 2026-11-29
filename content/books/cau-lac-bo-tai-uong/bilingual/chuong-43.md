@@ -304,7 +304,7 @@
 
 <p class="para-en">I see Lucille look over at it. Besides liquor alcohol and a classic six on the park, money is Lucille’s favorite thing in life. Then she looks up at me on the stairs. I hold my breath. She is dead-eyed. And like that, she looks away. I’ll need a few days to get everything packed, Lucille says. I, she said, not we. What’re you going to do with her?</p>
 
-<p class="para-vi-sub">Tôi thấy ánh mắt Lucille lập tức liếc nhìn sang đống tiền. Ngoài men rượu và những cuộc vui thâu đêm suốt sáng, tiền bạc chính là thứ duy nhất mà Lucille tôn thờ trên cõi đời này. Rồi cô ta từ từ ngước mắt lên nhìn tôi đang ngồi chết lặng trên bậc cầu thang. Tôi nín thở. Đôi mắt cô ta lạnh tanh và vô hồn. Và chỉ trong một tích tắc tàn nhẫn, cô ta dứt khoát quay mặt đi chỗ khác: “Tôi cần vài ngày để thu dọn toàn bộ đồ đạc của mình,” Lucille lạnh lùng nói. Cô ta nói là <i>tôi</i>, chứ không phải là <i>hai mẹ con tôi</i> nữa rồi. “Thế bà định tống khứ con bé đi đâu?”</p>
+<p class="para-vi-sub">Tôi thấy ánh mắt Lucille lập tức liếc nhìn sang đống tiền. Ngoài men rượu và căn hộ sáu phòng nhìn ra công viên, tiền bạc chính là thứ duy nhất mà Lucille tôn thờ trên cõi đời này. Rồi cô ta từ từ ngước mắt lên nhìn tôi đang ngồi chết lặng trên bậc cầu thang. Tôi nín thở. Đôi mắt cô ta lạnh tanh và vô hồn. Và chỉ trong một tích tắc tàn nhẫn, cô ta dứt khoát quay mặt đi chỗ khác: “Tôi cần vài ngày để thu dọn toàn bộ đồ đạc của mình,” Lucille lạnh lùng nói. Cô ta nói là <i>tôi</i>, chứ không phải là <i>hai mẹ con tôi</i> nữa rồi. “Thế bà định tống khứ con bé đi đâu?”</p>
 
 <p class="para-en">I will make arrangements for her to go back to Oxford. She is bound to be better off there than she was with you.</p>
 

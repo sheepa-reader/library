@@ -42,7 +42,7 @@ Tôi không chắc câu tiếp theo thế nào, nhưng đại loại là: <i>Ng�
 
 Chẳng hiểu sao, bài thơ ấy lại gợi cho tôi nhớ đến mái tóc đen của mẹ tung bay ngoài cửa sổ chiếc xe cũ kỹ. Bàn tay mẹ vẫy vẫy và mái tóc bay phấp phới.
 
-Hôm ấy, Garnett tóm lấy cánh tay tôi và bảo tôi lẽo đẽo theo bà xuống phòng làm việc. Tôi thầm nghĩ: Chúa ơi, lại chuyện quái gì nữa đây. Tôi chưa từng thấy đứa con gái nào bước vào căn phòng làm việc nhỏ bé ấy trước đây, ngoại trừ người phụ nữ kế toán mà người ta đồn là đã cao chạy xa bay. Đi làm tình nguyện ở Liên minh Chống Tệ nạn Xã hội Mississippi gì đấy, ồ, các bà ấy làm rùm beng cả lên. Garnett bắt tôi ngồi xuống chiếc bàn làm việc của người lớn, đặt trước mặt tôi một túi xu từ hộp tiền quyên góp và bảo tôi: “Đếm đi.”
+Hôm ấy, Garnett tóm lấy cánh tay tôi và bảo tôi lẽo đẽo theo bà xuống phòng làm việc. Tôi thầm nghĩ: Chúa ơi, lại chuyện quái gì nữa đây. Tôi chưa từng thấy đứa con gái nào bước vào căn phòng làm việc nhỏ bé ấy trước đây, ngoại trừ người phụ nữ kế toán mà người ta đồn là đã cao chạy xa bay. Đi làm tình nguyện ở Câu lạc bộ Hoa gì đấy, ồ, các bà ấy làm rùm beng cả lên. Garnett bắt tôi ngồi xuống chiếc bàn làm việc của người lớn, đặt trước mặt tôi một túi xu từ hộp tiền quyên góp và bảo tôi: “Đếm đi.”
 
 Ngay cả khi Garnett đối xử tệ bạc với tôi, tôi vẫn tưởng bà chọn mình cho nhiệm vụ này vì tôi khôn ngoan lanh lẹ, và đó là thứ giúp con người ta tiến xa trong cuộc đời. Nhưng hóa ra là vì Garnett dành một sự quan tâm đặc biệt cho tôi. Sau này nghĩ lại, tôi thà rằng mình đừng nhận được sự quan tâm đặc biệt nào thì hơn.
 
@@ -76,7 +76,7 @@ Khi Garnett bước ra, trông bộ dạng phẳng lì của bà vô cùng mãn 
 
 Đêm sinh nhật lần thứ mười hai của Ava, chúng tôi giả vờ như đang ngủ say cho đến khi nghe thấy tiếng bà Mildred xoay ổ khóa cửa phòng mình. Bà là người đàn bà lớn tuổi ngủ ở tầng dưới vào ban đêm và mọi thứ trên cơ thể bà đều xập xệ, từ đôi mắt cho đến bộ ngực trễ hẳn xuống gần sát rốn. Bà chẳng buồn mặc bất kỳ loại áo ngực nào. Ngay khi nghe tiếng khóa cạch một cái, tôi và Ava liền nhích mấy chiếc giường xếp sát lại gần nhau hơn. Trên sàn nhà vẫn hằn rõ những vết cọ xát từ đủ thứ lần dịch chuyển giường của chúng tôi.
 
-Ava thì thầm: “Thịt xông khói chiên ăn cùng cháo bột ngô phô mai, bánh mì ngô chiên, kẹo sô-cô-la, kẹo cứng, mấy cái bánh nhỏ nhân kem ở bên trong.”
+Ava thì thầm: “Thịt giăm bông chiên ăn cùng cháo bột ngô phô mai, bánh mì ngô chiên, kẹo sô-cô-la, kẹo cứng, mấy cái bánh nhỏ nhân kem ở bên trong.”
 
 “Đầu tiên tao muốn ăn gà rán,” tôi nói, “cùng với nước sốt thịt và một hộp bỏng ngô Cracker Jack, và tao mặc kệ họ nói gì đi chăng nữa, tao sẽ chẳng thèm đụng đến rau củ đâu.”
 
@@ -94,7 +94,7 @@ Qua cách giọng nói ấy chùng xuống, tôi biết Ava đang buồn ngủ, 
 
 Chính Garnett là người đầu tiên nảy ra ý tưởng về chương trình lao động. Bà bảo nó dành cho những đứa trẻ lớn gặp phải vấn đề sắp xếp chỗ ở. Trước đó, chúng tôi thường bị tống khứ đến Trại tế bần ở Water Valley hoặc một cơ sở nào đó ở Jackson, nơi tôi nghe nói có quá nhiều đứa trẻ mồ côi bị nhồi nhét đến mức họ phải diễu hành chúng qua các con đường để cố gắng tìm người nhận nuôi.
 
-“Các cô bé, hãy đứng thẳng và nghiêm túc. Ta có một thông báo quan trọng đây,” Garnett cất lời vào một ngày khi tôi ở đây được chừng sáu tháng. “Với tư cách là Trưởng ban điều hành Ủy ban Trẻ em Mồ côi,” và bà chỉ vào chiếc huy hiệu vàng cài trên váy, “ta tự hào thông báo rằng những đứa trẻ chưa được nhận nuôi khi tròn mười tuổi và có vẻ như sẽ chẳng đời nào được nhận nuôi nữa,” đoạn bà liếc nhìn tôi và Ava một cái lạnh thấu xương, “sẽ được đưa xuống vùng bờ biển để làm việc cho Tập đoàn Đóng hộp Biloxi. Họ sẽ lo chỗ ở ngay tại khuôn viên cho các cháu, các cháu sẽ được đi học và học lấy một kỹ năng quý giá trong một môi trường Ki-tô giáo lành mạnh… ta đã bảo đứng <i>nghiêm túc</i> rồi cơ mà, Ava… và các cháu thậm chí còn nhận được tiền công cho sức lao động của mình nữa.”
+“Các cô bé, hãy đứng thẳng và nghiêm túc. Ta có một thông báo quan trọng đây,” Garnett cất lời vào một ngày khi tôi ở đây được chừng sáu tháng. “Với tư cách là Trưởng ban điều hành Ủy ban Trẻ em Mồ côi,” và bà chỉ vào chiếc huy hiệu vàng cài trên váy, “ta tự hào thông báo rằng những đứa trẻ chưa được nhận nuôi khi tròn mười hai tuổi và có vẻ như sẽ chẳng đời nào được nhận nuôi nữa,” đoạn bà liếc nhìn tôi và Ava một cái lạnh thấu xương, “sẽ được đưa xuống vùng bờ biển để làm việc cho Tập đoàn Đóng hộp Biloxi. Họ sẽ lo chỗ ở ngay tại khuôn viên cho các cháu, các cháu sẽ được đi học và học lấy một kỹ năng quý giá trong một môi trường Ki-tô giáo lành mạnh… ta đã bảo đứng <i>nghiêm túc</i> rồi cơ mà, Ava… và các cháu thậm chí còn nhận được tiền công cho sức lao động của mình nữa.”
 
 Chà, phải chi bạn được nhìn thấy nét mặt rạng rỡ của mấy phu nhân từ thiện khi Garnett đọc diễn văn. Họ bảo rằng: “Dạo này kiếm được việc làm mới khó làm sao!” Thậm chí có người còn vỗ tay như thể đang ở rạp xiếc, bởi vì quái quỷ thật, họ đến đây là để <b>Bế Trẻ Sơ Sinh</b> chứ đâu cần đám trẻ lớn chúng tôi chen vào làm gián đoạn <b>Giờ Bế Ru</b> của họ. Và lúc này Garnett lại đang đắc ý tột cùng, bàn về những người mẹ không hôn thú, về chuyện nó đã ngấm sâu vào máu thịt của họ ra sao, cái thứ bản chất thiểu năng trí tuệ ấy, và rằng tất cả những gì chúng ta phải chứng kiến là đám con gái của chúng ta rồi cũng sẽ trở thành một kẻ như thế, rồi bỏ mặc những đứa con của chính mình chết đói mà thôi.
 
@@ -118,7 +118,7 @@ Tôi đáp: “Mày còn thảm hại hơn tao ấy chứ.”
 
 Nó nói: “Mẹ mày sẽ chẳng thèm quay lại tìm mày đâu, Meg, thế nên mày cần phải nhét cái ý nghĩ ngu ngốc đó vào đầu đi.”
 
-“Sao mày lại biết được, mày có phải thầy bói đâu cơ chứ. Biết đâu mẹ đang phi ngựa đến đây ngay phút này không chừng. Biết đâu xe hơi của mẹ bị hỏng giữa đường. Biết đâu mẹ chỉ đang chờ một việc gì đó xong xuôi thôi.” Nhưng ngay cả tôi cũng có thể nghe thấy cái danh sách những lời bào chữa cũ kỹ ấy đang dần cạn kiệt.
+“Sao mày lại biết được, mày có phải thầy bói đâu cơ chứ. Biết đâu mẹ đang đi xe đến đây ngay phút này không chừng. Biết đâu xe hơi của mẹ bị hỏng giữa đường. Biết đâu mẹ chỉ đang chờ một việc gì đó xong xuôi thôi.” Nhưng ngay cả tôi cũng có thể nghe thấy cái danh sách những lời bào chữa cũ kỹ ấy đang dần cạn kiệt.
 
 “Khôn hồn thì sáng mắt ra đi, đồ ngốc. Mẹ mày bỏ rơi mày y hệt như mẹ tao vậy.”
 

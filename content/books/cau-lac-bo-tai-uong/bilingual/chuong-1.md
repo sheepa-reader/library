@@ -4,7 +4,7 @@
 
 <p class="para-en">Downtown Drugstore had a bell on the door that made a single tink sound when you opened it. Oxford Pharmacy had two bells on its door so it was more of a ta-tink, though nothing to startle over. But the Gathright-Reed Drug Co. door bore a foot-long strip of brass sleigh bells on its knob, which, when turned, sent metal balls clanging to announce somebody’s coming in the dang store so you better turn around and look see who it is. And if you did, you’d see me.</p>
 
-<p class="para-vi-sub"><span class="SANS_Helvetica_Neue_LT_Pro_35_Thin_11s">C</span>ánh cửa ở hiệu thuốc Downtown có gắn một chiếc chuông, chỉ vang lên một tiếng teng duy nhất khi tôi đẩy cửa bước vào. Oxford Pharmacy thì có tận hai chiếc chuông nên tiếng kêu sẽ là ta-teng, dẫu chẳng có gì đáng giật mình cho cam. Thế nhưng, cánh cửa của Gathright-Reed Drug Co. lại treo hẳn một dải chuông đồng dài tới cả thước trên tay nắm. Chỉ cần vặn nhẹ, những quả cầu kim loại sẽ xủng xoảng va vào nhau, thông báo có kẻ đang bén mảng bước vào cái tiệm khỉ gió này, tốt nhất là nên quay đầu lại xem đó là ai đi. Và nếu tôi làm vậy, tôi sẽ thấy chính mình.</p>
+<p class="para-vi-sub"><span class="SANS_Helvetica_Neue_LT_Pro_35_Thin_11s">C</span>ánh cửa ở hiệu thuốc Downtown có gắn một chiếc chuông, chỉ vang lên một tiếng teng duy nhất khi ai đó đẩy cửa bước vào. Oxford Pharmacy thì có tận hai chiếc chuông nên tiếng kêu sẽ là ta-teng, dẫu chẳng có gì đáng giật mình cho cam. Thế nhưng, cánh cửa của Gathright-Reed Drug Co. lại treo hẳn một dải chuông đồng dài tới cả thước trên tay nắm. Chỉ cần vặn nhẹ, những quả cầu kim loại sẽ xủng xoảng va vào nhau, thông báo có kẻ đang bén mảng bước vào cái tiệm khỉ gió này, tốt nhất là nên quay đầu lại xem đó là ai đi. Và khi quay lại, người đó sẽ thấy chính tôi.</p>
 
 <p class="para-en">At the pay counter to my right, a heavy woman was buying something. Pripp, the nosiest of my sister Frances’s many friends. Her blond bobbed hair headed more left and right than down on this humid September morning. “Birdie, hadn’t seen you in a while,” she said. She was paying for a pair of rayons sized, I’m sure, extra-know-it-all.</p>
 
@@ -44,7 +44,7 @@
 
 <p class="para-en">Pripp frowned, looking almost offended. “Well, she didn’t mention any traveling trip to me, and Chairlady Garnett needs to know who’s coming in the Orphan so she can adjust up the schedule, after so many little girls got adopted all we got are big girls now, not to mention—”</p>
 
-<p class="para-vi-sub">Bà Pripp nhíu mày, trông có vẻ phật ý ra mặt. “Ừ thì, cô ta có hé răng nửa lời với tôi về chuyện đi lại nào đâu, mà Trưởng ban Garnett thì cần phải nắm rõ ai đang nhận nuôi trẻ ở Viện mồ côi để còn điều chỉnh lại lịch trình chứ. Dạo này sau khi khối đứa trẻ được nhận nuôi thì ở đây toàn là các thiếu nữ lớn xác thôi, chưa kể là…”</p>
+<p class="para-vi-sub">Bà Pripp nhíu mày, trông có vẻ phật ý ra mặt. “Ừ thì, cô ta có hé răng nửa lời với tôi về chuyện đi lại nào đâu, mà Trưởng ban Garnett thì cần phải nắm rõ ai đang đến trực ở Viện mồ côi để còn điều chỉnh lại lịch trình chứ. Dạo này sau khi khối đứa trẻ được nhận nuôi thì ở đây toàn là các thiếu nữ lớn xác thôi, chưa kể là…”</p>
 
 <p class="para-en">“I got to do something, Pripp.” My heart felt like it was trying to hammer its way out of my chest. “I need to get somewhere.”</p>
 

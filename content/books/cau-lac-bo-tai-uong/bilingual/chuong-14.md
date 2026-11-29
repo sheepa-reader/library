@@ -8,7 +8,7 @@
 
 <p class="para-en">Ladies walk past the office and exclaim, Well look at that! like they had not ever noticed this little room before. Ask me, they are just glad it got done because it wasn’t them had to do it. Meanwhile the Asskisser looks to be all nerves, waiting to see if Miss Garnett comes in. The way she keeps touching the copper pin on her collar, she is wetting her pants hoping it will turn silver soon. I bet she thinks we girls do not notice things like that.</p>
 
-<p class="para-vi-sub">Mấy bà đi ngang qua văn phòng và trầm trồ thốt lên: “Ôi trời, nhìn kìa!” cứ như thể trước giờ các bà chưa từng để mắt tới căn phòng nhỏ này vậy. Nói cho mà biết, các bà chỉ mừng thầm vì có người làm hộ chứ chẳng phải tự tay các bà nhúng vào. Trong khi đó, Kẻ Nịnh Bợ trông có vẻ thấp thỏm đứng ngồi không yên, ngóng xem Garnett đã đến chưa. Nhìn cái cách cô ta cứ chà đi xát lại chiếc huy hiệu đồng trên cổ áo kìa, tôi cá là cô ta đang sốt sắng mong cái huy hiệu đó mau chuyển thành màu vàng. Chắc cô ta tưởng bọn tôi không nhận ra mấy cái trò đó.</p>
+<p class="para-vi-sub">Mấy bà đi ngang qua văn phòng và trầm trồ thốt lên: “Ôi trời, nhìn kìa!” cứ như thể trước giờ các bà chưa từng để mắt tới căn phòng nhỏ này vậy. Nói cho mà biết, các bà chỉ mừng thầm vì có người làm hộ chứ chẳng phải tự tay các bà nhúng vào. Trong khi đó, Kẻ Nịnh Bợ trông có vẻ thấp thỏm đứng ngồi không yên, ngóng xem Garnett đã đến chưa. Nhìn cái cách cô ta cứ chà đi xát lại chiếc huy hiệu đồng trên cổ áo kìa, tôi cá là cô ta đang sốt sắng mong cái huy hiệu đó mau chuyển thành màu bạc. Chắc cô ta tưởng bọn tôi không nhận ra mấy cái trò đó.</p>
 
 <p class="para-en">I pray to baby Jesus Miss Garnett is still sick as a dog. But the word around the place is she is on the mend.</p>
 
@@ -478,7 +478,7 @@
 
 <p class="para-en">She knew it but she plumb forgot to buy curling fluid and she had just as soon go on her own. She said Ophelia would sit me while she was gone. See now, my mama generally did not forget things ever. I remember she had on her nice yellow wool dress with the red rickrack on the collar and when she fooled with one of the buttons on the front, I knew something was up.</p>
 
-<p class="para-vi-sub">Mẹ thừa biết điều đó nhưng mẹ trót quên bẵng mất không mua lọ thuốc uốn tóc và muốn tự mình đi chuyến nữa cho xong chuyện. Mẹ bảo bà Ophelia sẽ trông chừng tôi trong lúc mẹ vắng nhà. Mà ngặt nỗi, mẹ tôi vốn là người chẳng bao giờ hay quên mấy chuyện thế này. Tôi còn nhớ hôm ấy mẹ mặc chiếc váy len màu vàng xinh xắn có viền đăng-ten đỏ ở cổ áo, và khi mẹ cứ tần ngần mân mê chiếc cúc áo trước ngực, tôi biết ngay là có điều gì đó chẳng lành.</p>
+<p class="para-vi-sub">Mẹ thừa biết điều đó nhưng mẹ trót quên bẵng mất không mua lọ thuốc uốn tóc và muốn tự mình đi chuyến nữa cho xong chuyện. Mẹ bảo bà Ophelia sẽ trông chừng tôi trong lúc mẹ vắng nhà. Mà ngặt nỗi, mẹ tôi vốn là người chẳng bao giờ hay quên mấy chuyện thế này. Tôi còn nhớ hôm ấy mẹ mặc chiếc váy len màu bạc xinh xắn có viền đăng-ten đỏ ở cổ áo, và khi mẹ cứ tần ngần mân mê chiếc cúc áo trước ngực, tôi biết ngay là có điều gì đó chẳng lành.</p>
 
 <p class="para-en">But I played along, smiling, and said, Alright. You just go on back to town, then.</p>
 
@@ -582,7 +582,7 @@
 
 <p class="para-en">I said, Who? Died?</p>
 
-<p class="para-vi-sub">Tôi nghẹn ngào: “Ai cơ? Chết á?”</p>
+<p class="para-vi-sub">Tôi nghẹn ngào: “Ophelia chết rồi ạ?”</p>
 
 <p class="para-en">He said, Now I got a dead nigga and a dead dog, and if that dumb nigga had the means to let the dog out, you’d a thought she’d a let her back in!</p>
 
@@ -664,7 +664,7 @@
 
 <p class="para-en">Finally the weather broke and it was not so cold. So I said, I will walk the twenty miles to town and beg for food like crazy Old Miss Rondo with the can. But somebody in my head said, You better think about that, Meg, because what if she comes back? And you are gone and then you keep on missing the other, back and forth and back? So I got me a red crayon and I wrote big on the wall: STAY HERE I WILL BE RIGHT BACK. I had burned up all the paper already. The whole time thinking how cross she would be with me for crayoning the wall.</p>
 
-<p class="para-vi-sub">Cuối cùng thì thời tiết cũng khá lên và trời đỡ lạnh. Thế là tôi bảo: “Ta sẽ đi bộ hai mươi dặm về thị trấn rồi đi xin ăn như bà già Rondo điên khẩn khoản cầm lon đi xin vậy.” Nhưng có tiếng ai đó trong đầu cẩn thận nhắc nhở: <i>Mày nên nghĩ kỹ lại đi, Meg, nhỡ đâu mẹ quay về thì sao? Mà mày thì lại đi vắng để rồi cứ thế lỡ dở nhau mãi, cứ đi đi lại lại hoài không gặp?</i> Thế là tôi bèn vớ lấy một mẩu phấn màu đỏ và viết nguệch ngoạc lên tường mấy chữ thật to: <b>MẸ SẼ VỀ NGAY</b>. Tôi đã đốt sạch sành sanh giấy vở từ đời nào rồi. Suốt khoảng thời gian ấy, trong đầu tôi cứ canh cánh nỗi lo không biết mẹ sẽ bực mình thế nào khi thấy tôi bôi phấn màu lên tường nhà cho mà xem.</p>
+<p class="para-vi-sub">Cuối cùng thì thời tiết cũng khá lên và trời đỡ lạnh. Thế là tôi bảo: “Ta sẽ đi bộ hai mươi dặm về thị trấn rồi đi xin ăn như bà già Rondo điên khẩn khoản cầm lon đi xin vậy.” Nhưng có tiếng ai đó trong đầu cẩn thận nhắc nhở: <i>Mày nên nghĩ kỹ lại đi, Meg, nhỡ đâu mẹ quay về thì sao? Mà mày thì lại đi vắng để rồi cứ thế lỡ dở nhau mãi, cứ đi đi lại lại hoài không gặp?</i> Thế là tôi bèn vớ lấy một mẩu phấn màu đỏ và viết nguệch ngoạc lên tường mấy chữ thật to: <b>Ở ĐÂY NHÉ CON SẼ QUAY LẠI NGAY</b>. Tôi đã đốt sạch sành sanh giấy vở từ đời nào rồi. Suốt khoảng thời gian ấy, trong đầu tôi cứ canh cánh nỗi lo không biết mẹ sẽ bực mình thế nào khi thấy tôi bôi phấn màu lên tường nhà cho mà xem.</p>
 
 <p class="para-en">If I had just stayed at Ophelia’s.</p>
 
@@ -796,7 +796,7 @@
 
 <p class="para-en">Because it said on the wall I WILL BE RIGHT BACK and you see, I was very confused.</p>
 
-<p class="para-vi-sub">Bởi vì trên tường có viết là <b>MẸ SẼ VỀ NGAY</b> và chú thấy đấy, tôi rất đỗi hoang mang.</p>
+<p class="para-vi-sub">Bởi vì trên tường có viết là <b>Ở ĐÂY NHÉ CON SẼ QUAY LẠI NGAY</b> và chú thấy đấy, tôi rất đỗi hoang mang.</p>
 
 <p class="para-en">He nodded and he was not scratching his nose or anything. He put me on the seat of his car next to him, and I asked him more questions about my mama, but he just shook his head. I was so tired, I could not stay awake. When I woke up, the car was in front of a blue house with a sign out front that said THE LAFAYETTE COUNTY ORPHAN ASYLUM FOR GIRLS.</p>
 

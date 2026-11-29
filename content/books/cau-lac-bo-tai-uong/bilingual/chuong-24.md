@@ -52,7 +52,7 @@
 
 <p class="para-en">Try for infantile.</p>
 
-<p class="para-vi-sub">“Càng giống một đứa trẻ mới lớn càng tốt.”</p>
+<p class="para-vi-sub">“Càng giống một đứa trẻ trẻ thơ càng tốt.”</p>
 
 <p class="para-en">After I pull on stockings and buckle the white shoes, I find Tom standing around in the front sitting room. He has got on a dark suit and a tie. He tells me, You look very nice, Meg. Don’t be nervous. Way he is gripping the back of the chair, I think he is the one with nerves.</p>
 
@@ -308,7 +308,7 @@
 
 <p class="para-en">I tell her, I am eleven and a half.</p>
 
-<p class="para-vi-sub">Tôi đáp: “Tớ mười tuổi rưỡi.”</p>
+<p class="para-vi-sub">Tôi đáp: “Tớ mười một tuổi rưỡi.”</p>
 
 <p class="para-en">I am eleven and three-quarters! she says with a big smile. That makes us twin first cousins, so we’ll be doing the same lessons and grades at school!</p>
 
@@ -340,4 +340,4 @@
 
 <p class="para-en">After a while, Marybeth says it is time to go. So we get behind the tree and put it all back on, which is not easy when you are hot. Stockings stick. Marybeth says she has got to go find that mama of hers, that she will talk at a party until the cows come home if you let her. I follow her inside and look through the remaining people. Then I rush over to Tom and Lucille. Soon as she sees me, Lucille says, Thank God, and that it is time to go. And the three of us walk to the car and ride home like we are a regular ole family.</p>
 
-<p class="para-vi-sub">Chơi thỏa thuê một lúc, Marybeth bảo đã đến giờ phải giải tán rồi. Thế là hai đứa lại lủi thủi chui ra sau gốc cây tròng lại đống váy lót nực nội, xỏ lại tất và giày vào chân, một công việc chẳng dễ chịu chút nào khi mồ hôi đang nhễ nhại khắp người. Đôi tất dính bết vào da thịt khó chịu vô cùng. Marybeth bảo nó phải chạy đi tìm mẹ nó ngay, kẻo nếu cứ để mặc thì mẹ nó có thể đứng buôn chuyện phiếm ở tiệc tùng cho đến tận nửa đêm chưa chịu về. Tôi lững thững theo chân con bé bước vào nhà, đưa mắt tìm kiếm những người thân của mình giữa đám khách khứa đang thưa dần. Tôi rảo bước tiến lại bên cạnh Tom và Lucille. Vừa nhác thấy bóng tôi, Lucille liền thở phào thốt lên một câu: “Tạ ơn Chúa,” rồi giục rằng đã đến lúc <i>phải về nhà</i> ngay rồi. Thế là cả ba chúng tôi cùng rảo bước ra xe hơi và trở về nhà, đàng hoàng và đường sữa cứ như thể chúng tôi đích thực là một gia đình êm ấm bình thường vậy.</p>
+<p class="para-vi-sub">Chơi thỏa thuê một lúc, Marybeth bảo đã đến giờ phải giải tán rồi. Thế là hai đứa lại lủi thủi chui ra sau gốc cây tròng lại đống váy lót nực nội, xỏ lại tất và giày vào chân, một công việc chẳng dễ chịu chút nào khi mồ hôi đang nhễ nhại khắp người. Đôi tất dính bết vào da thịt khó chịu vô cùng. Marybeth bảo nó phải chạy đi tìm mẹ nó ngay, kẻo nếu cứ để mặc thì mẹ nó có thể đứng buôn chuyện phiếm ở tiệc tùng cho đến tận nửa đêm chưa chịu về. Tôi lững thững theo chân con bé bước vào nhà, đưa mắt tìm kiếm những người thân của mình giữa đám khách khứa đang thưa dần. Tôi rảo bước tiến lại bên cạnh Tom và Lucille. Vừa nhác thấy bóng tôi, Lucille liền thở phào thốt lên một câu: “Tạ ơn Chúa,” rồi giục rằng đã đến lúc <i>phải về nhà</i> ngay rồi. Thế là cả ba chúng tôi cùng rảo bước ra xe hơi và trở về nhà, đàng hoàng và đường hoàng cứ như thể chúng tôi đích thực là một gia đình êm ấm bình thường vậy.</p>

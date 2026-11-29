@@ -528,7 +528,7 @@
 
 <p class="para-en">“It’s a brothel. We’re running a brothel,” I said quietly, kindly, actually. Now that it was out, a strange calm crept over me. The sun moved out from behind clouds and streamed into the dining room.</p>
 
-<p class="para-vi-sub">“Đó là một nhà thổ. Chúng tôi đang cùng nhau điều hành một nhà thổ hợp pháp trá hình,” tôi cất tiếng nói, giọng điệu nhỏ nhẹ, bình thản đến lạ kỳ. Giờ đây khi bức màn nhung dối trá đã bị xé toạc hoàn toàn, một sự thanh thản kỳ diệu bỗng bao trùm lấy tâm hồn tôi. Ánh nắng chiều rọi qua khung cửa sổ chiếu sáng gian phòng ăn.</p>
+<p class="para-vi-sub">“Đó là một nhà thổ. Chúng tôi đang cùng nhau điều hành một nhà thổ,” tôi cất tiếng nói, giọng điệu nhỏ nhẹ, bình thản đến lạ kỳ. Giờ đây khi bức màn nhung dối trá đã bị xé toạc hoàn toàn, một sự thanh thản kỳ diệu bỗng bao trùm lấy tâm hồn tôi. Ánh nắng chiều rọi qua khung cửa sổ chiếu sáng gian phòng ăn.</p>
 
 <p class="para-en">“Aim it back here, I ain’t done yet, doll.” Flossy pointed two fingers at Frances’s eyes, then her own. “To continue. We prostitutes get 50 percent, be it for the straight lay, the hand job, the snickety snack.” She chomped her teeth together. “The two-on-one in those little beds a your hubby’s—”</p>
 

@@ -80,7 +80,7 @@
 
 <p class="para-en">That afternoon at the kitchen table, Virginia cut cotton bandages she’d swiped from the hospital into long strips. She rolled them up, wrapped them in mesh, then tied them tight with a cotton string—the string trick she’d learned from some of the nurses. “Thirty-five hundred days is how long the average woman bleeds in a lifetime. Women have been making these for thousands of years and yet some man owns the patent for them.”</p>
 
-<p class="para-vi-sub">Chiều hôm đó bên chiếc bàn ăn, Virginia cặm cụi dùng kéo cắt những cuộn băng gạc bông y tế mà cô kiếm được từ bệnh viện thành từng dải dài. Cô cuộn tròn chúng lại thật khéo léo, bọc trong lớp vải lưới mỏng, rồi buộc chặt bằng một sợi dây sợi bông mềm, một mẹo làm băng vệ sinh tự chế mà cô học lỏm được từ các y tá lâu năm: “Ba mươi lăm nghìn ngày là khoảng thời gian trung bình mà một người phụ nữ phải chịu cảnh chảy máu trong suốt cuộc đời mình. Phụ nữ chúng ta đã tự tay làm ra những thứ này suốt hàng ngàn năm qua, vậy mà rốt cuộc lại có một gã đàn ông đứng tên ẵm trọn bằng sáng chế phát minh.”</p>
+<p class="para-vi-sub">Chiều hôm đó bên chiếc bàn ăn, Virginia cặm cụi dùng kéo cắt những cuộn băng gạc bông y tế mà cô kiếm được từ bệnh viện thành từng dải dài. Cô cuộn tròn chúng lại thật khéo léo, bọc trong lớp vải lưới mỏng, rồi buộc chặt bằng một sợi dây sợi bông mềm, một mẹo làm băng vệ sinh tự chế mà cô học lỏm được từ các y tá lâu năm: “Ba nghìn năm trăm ngày là khoảng thời gian trung bình mà một người phụ nữ phải chịu cảnh chảy máu trong suốt cuộc đời mình. Phụ nữ chúng ta đã tự tay làm ra những thứ này suốt hàng ngàn năm qua, vậy mà rốt cuộc lại có một gã đàn ông đứng tên ẵm trọn bằng sáng chế phát minh.”</p>
 
 <hr class="scene-break"/>
 
@@ -244,7 +244,7 @@
 
 <p class="para-en">“Law have mercy.”</p>
 
-<p class="para-vi-sub">“Chúa Phật lòng lành.”</p>
+<p class="para-vi-sub">“Chúa lòng lành.”</p>
 
 <p class="para-en">As though it were an afterthought, Charlie said, “Ropes run cheaper than anesthesia, I guess.”</p>
 
@@ -726,7 +726,7 @@
 
 <p class="para-en">Flossy nodded and smiled. “His name’s Daniel, he’s thirteen.” She looked at Esmeralda, across the table. “What’s your girl’s name again, Es?”</p>
 
-<p class="para-vi-sub">Flossy gật đầu, nở một nụ cười ấm áp: “Thằng bé tên là Daniel, năm nay nó tròn mười tuổi rồi.” Cô quay sang nhìn Esmeralda ở phía đối diện: “Thế con gái của cô tên là gì nhỉ, Esmeralda?”</p>
+<p class="para-vi-sub">Flossy gật đầu, nở một nụ cười ấm áp: “Thằng bé tên là Daniel, năm nay nó mười ba tuổi rồi.” Cô quay sang nhìn Esmeralda ở phía đối diện: “Thế con gái của cô tên là gì nhỉ, Esmeralda?”</p>
 
 <p class="para-en">“Cassandra Joy,” she said.</p>
 
@@ -918,7 +918,7 @@
 
 <p class="para-en">“Well I … guess you do, then,” was all I could manage to say, and I realized I was staring at the billy club on his desk, with its shiny black knob. A high note, ringing in my head, got higher.</p>
 
-<p class="para-vi-sub">“Chà… tôi đoán là ông đã nắm rõ mọi chuyện rồi,” đó là tất cả những gì tôi có thể thốt ra. Ánh mắt tôi bất giác dán chặt vào chiếc gậy chích điện bằng kim loại đặt trên bàn làm việc của hắn. Một tiếng vo ve vang lên chói tai trong đầu tôi, ngày càng dồn dập.</p>
+<p class="para-vi-sub">“Chà… tôi đoán là ông đã nắm rõ mọi chuyện rồi,” đó là tất cả những gì tôi có thể thốt ra. Ánh mắt tôi bất giác dán chặt vào chiếc dùi cui bằng kim loại đặt trên bàn làm việc của hắn. Một tiếng vo ve vang lên chói tai trong đầu tôi, ngày càng dồn dập.</p>
 
 <p class="para-en">He threw his feet up on the desk, so now I was looking at the dirty soles of his boots. Leaning back, he thatched his fingers behind his head. “Not but whites dancing out there now, m’I correct?” he asked.</p>
 

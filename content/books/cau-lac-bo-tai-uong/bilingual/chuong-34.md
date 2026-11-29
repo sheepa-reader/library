@@ -76,7 +76,7 @@
 
 <p class="para-en">“Tourists,” Flossy said. “Damn rubberneckers that don’t spend a dime.”</p>
 
-<p class="para-vi-sub">“Mấy kẻ đi hóng gió ấy mà,” Flossy tặc lưỡi: “Mấy tay tò mò chết tiệt chẳng đời nào chịu chi ra lấy một xu.”</p>
+<p class="para-vi-sub">“Mấy kẻ đi hóng gió ấy mà,” Flossy tặc lưỡi: “Mấy tay tò mò chết tiệt chẳng đời nào chịu chi ra lấy một hào.”</p>
 
 <p class="para-en">At seven thirty, the sun finally dipped below the fallow fields across the road. Charlie plugged in the gold lanterns strung up in the trees, and by eight it was dark and lightning bugs winked and flirted, soliciting sex themselves, I reckoned. At least something is. My eardrums ached, listening for a motor. We’d spent nearly every cent we had setting up the house. It was quiet except for the girls playing cards and chatting and the occasional slap at a mosquito.</p>
 
@@ -92,7 +92,7 @@
 
 <p class="para-en">“Hi,” I said and coughed. “Welcome to our dance club. Would you like to buy a dance token?”</p>
 
-<p class="para-vi-sub">“Xin chào,” tôi lên tiếng rồi húng hắng hắng giọng: “Chào mừng cậu đến với câu lạc bộ khiêu vũ của chúng tôi. Cậu có muốn mua một chiếc vé nhảy múa không?”</p>
+<p class="para-vi-sub">“Xin chào,” tôi lên tiếng rồi húng hắng giọng: “Chào mừng cậu đến với câu lạc bộ khiêu vũ của chúng tôi. Cậu có muốn mua một chiếc vé nhảy múa không?”</p>
 
 <p class="para-en">He stayed where he was, a safe five feet away under the trellis. He swallowed hard. His eyes on the girls in their chairs behind me.</p>
 
@@ -100,7 +100,7 @@
 
 <p class="para-en">“Girls get up,” Charlie hissed. “For God’s sake, Mr. Binny, play something.” There was a tap-tap on wood and Mr. Binny and his brothers started playing a slow, rickety waltz. “Come on in, it’s only one dime for a dance,” I said and winked at him—God knows why—and he looked at me, horrified, his head settling deep into his neck. He stepped backward and then turned around and all but ran to his taxi, which was already easing away. The boy chased after it until it stopped and he hopped in and the taxi disappeared into the dark.</p>
 
-<p class="para-vi-sub">“Mấy cô đứng <i>dậy</i> đi chứ,” Charlie rít khẽ qua kẽ răng: “Lạy Chúa tôi, ông Binny, <i>hãy tấu một bản nhạc lên đi chứ!</i>” Có tiếng gõ nhịp lách cách xuống sàn gỗ, rồi ông Binny cùng ban nhạc bắt đầu tấu lên một khúc valse chậm rãi, rời rạc. “Vào trong này đi cậu, chỉ có một xu cho một điệu nhảy thôi,” tôi cố mỉm cười rồi nháy mắt với cậu ta. Chúa mới biết tại sao lúc ấy tôi lại làm cái hành động quái gở đó. Cậu thiếu niên nhìn tôi bằng ánh mắt kinh hoàng tột độ, đầu thụt sâu vào cổ áo. Cậu ta lùi lại vài bước, rồi quay phắt người cắm cổ chạy thục mạng về phía chiếc taxi đang trôi chậm rãi ngoài đường. Cậu đuổi theo chiếc xe cho đến khi nó dừng hẳn rồi nhảy tót lên ghế sau, và chiếc taxi lập tức biến mất vào màn đêm đen kịt.</p>
+<p class="para-vi-sub">“Mấy cô đứng <i>dậy</i> đi chứ,” Charlie rít khẽ qua kẽ răng: “Lạy Chúa tôi, ông Binny, <i>hãy tấu một bản nhạc lên đi chứ!</i>” Có tiếng gõ nhịp lách cách xuống sàn gỗ, rồi ông Binny cùng ban nhạc bắt đầu tấu lên một khúc valse chậm rãi, rời rạc. “Vào trong này đi cậu, chỉ có một hào cho một điệu nhảy thôi,” tôi cố mỉm cười rồi nháy mắt với cậu ta. Chúa mới biết tại sao lúc ấy tôi lại làm cái hành động quái gở đó. Cậu thiếu niên nhìn tôi bằng ánh mắt kinh hoàng tột độ, đầu thụt sâu vào cổ áo. Cậu ta lùi lại vài bước, rồi quay phắt người cắm cổ chạy thục mạng về phía chiếc taxi đang trôi chậm rãi ngoài đường. Cậu đuổi theo chiếc xe cho đến khi nó dừng hẳn rồi nhảy tót lên ghế sau, và chiếc taxi lập tức biến mất vào màn đêm đen kịt.</p>
 
 <p class="para-en">And that, ladies and gentlemen, was the only customer of the night.</p>
 

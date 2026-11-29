@@ -68,7 +68,7 @@ Tôi không được phép đến dự đám tang của chú Tom. Ban đầu tô
 
 Lẽ ra người ta phải chôn cất chú ở nghĩa trang nhà thờ nhỏ gần thị trấn. Tôi không dám hình dung ra những ánh mắt sắc như dao cạo mà bà Heidelberg cùng gia tộc sẽ ném về phía Lucille tại buổi lễ tang.
 
-Tính đến nay, tôi mới chỉ có vỏn vẹn hai lần phải ở một mình trong căn nhà vắng lặng này: lần đầu là khi cô ta bỏ đi mua sắm ở Memphis và lần này là vì đám tang của chú Tom. Cảm giác phập phồng lo sợ về những biến cố quái gở tiếp theo cứ bủa vây lấy tâm trí tôi. Tôi nằm bệt xuống sàn phòng thư viện, giở cuốn bách khoa toàn thư chữ <i>Đ</i> để tra cứu từ <i>đám tang</i>. Ít ra là để xem tôi đang bỏ lỡ những nghi thức gì của người lớn.
+Tính đến nay, tôi mới chỉ có vỏn vẹn hai lần phải ở một mình trong căn nhà vắng lặng này: lần đầu là khi cô ta bỏ đi biệt tích và lần này là vì đám tang của chú Tom. Cảm giác phập phồng lo sợ về những biến cố quái gở tiếp theo cứ bủa vây lấy tâm trí tôi. Tôi nằm bệt xuống sàn phòng thư viện, giở cuốn bách khoa toàn thư chữ <i>Đ</i> để tra cứu từ <i>đám tang</i>. Ít ra là để xem tôi đang bỏ lỡ những nghi thức gì của người lớn.
 
 Sách viết rằng theo nghi thức tang lễ của gia tộc Heidelberg, những tín đồ Cơ Đốc giáo ngoan đạo, người ta sẽ cầu nguyện cho linh hồn của chú Tom, đặt thi hài chú vào một chiếc quan tài bằng gỗ sồi rồi hạ huyệt chôn sâu xuống lòng đất, cho đến khi tro bụi lại về với tro bụi, cát bụi lại hoàn về với cát bụi. So ra thì mọi chuyện cũng không quá đỗi rùng rợn.
 

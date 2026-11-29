@@ -8,7 +8,7 @@
 
 <p class="para-en">I dragged myself through an unlatched gate and up a brick path, past a carriage block chiseled with the name Tartt. I was not looking or feeling my best, nor was their yard. A limb had fallen in the azalea bushes that lined the front porch, I reckon from the storm that had just blown through here. At the time, it’d seemed wise just to walk from the train depot instead of spending twenty-five more cents on a taxicab ride. On the way, I’d gotten a glimpse of a big town square and quite a few nice houses big as this one, several with automobiles parked out front.</p>
 
-<p class="para-vi-sub">Ngoại hình lẫn tâm trạng của tôi lúc đó đều chẳng lấy gì làm đẹp đẽ, và bãi cỏ nhà họ cũng vậy. Một cành cây gãy đổ vào khóm đỗ quyên viền quanh hiên trước, tôi đoán là do trận bão vừa càn quét qua đây. Vào thời điểm đó, việc đi bộ từ nhà ga xe lửa có vẻ khôn ngoan hơn là tốn thêm hai mươi lăm xu tiền đi xe điện. Trên đường đi, tôi đã thoáng thấy một quảng trường thị trấn lớn và khá nhiều ngôi nhà đẹp đẽ to lớn chẳng kém gì căn nhà này, vài căn còn đậu cả ô tô ở phía trước.</p>
+<p class="para-vi-sub">Ngoại hình lẫn tâm trạng của tôi lúc đó đều chẳng lấy gì làm đẹp đẽ, và bãi cỏ nhà họ cũng vậy. Một cành cây gãy đổ vào khóm đỗ quyên viền quanh hiên trước, tôi đoán là do trận bão vừa càn quét qua đây. Vào thời điểm đó, việc đi bộ từ nhà ga xe lửa có vẻ khôn ngoan hơn là tốn thêm hai mươi lăm xu tiền đi xe taxi. Trên đường đi, tôi đã thoáng thấy một quảng trường thị trấn lớn và khá nhiều ngôi nhà đẹp đẽ to lớn chẳng kém gì căn nhà này, vài căn còn đậu cả ô tô ở phía trước.</p>
 
 <p class="para-en">After about ten minutes of walking, the paved road had turned to dirt and the houses had grown smaller and then into empty fields, at which time it’d started to rain. Hard. I trudged up my sister’s front steps, my good church dress stuck to my skin and my hair matted to my head. Least I’d saved my one good hat by tucking it in my bag. And while I was eager to see my sister, I was not just uncomfortable but also irritated at her all over again for not writing or calling us back, none of which made for a real good state of mind to arrive in, unannounced, especially when I really needed to use her water closet.</p>
 
@@ -134,7 +134,7 @@
 
 <p class="para-en">“You look good, Franny,” I said. She was wearing red lipstick and pearl earrings I’d never seen. A copper pin on her dress said Lafayette County Orphan Asylum and, under that, Junior Committee Member. “Looks like you put a little weight on,” I added, which was about the nicest compliment you could get in Footely.</p>
 
-<p class="para-vi-sub">“Em trông có da có thịt đấy chứ, Franny,” tôi nói. Frances đang tô son đỏ và đeo đôi khuyên tai ngọc trai mà tôi chưa từng thấy bao giờ. Một chiếc huy hiệu bằng đồng trên váy của Frances đề dòng chữ <b>Viện Mồ côi Hạt Lafayette</b> và ở bên dưới là <b>Thành viên Ban Thanh thiếu niên</b>. “Có vẻ như em tăng cân chút đỉnh rồi đấy,” tôi nói thêm, đó suýt chút nữa là lời khen ngợi tuyệt vời nhất mà một người có thể nhận được ở Footely.</p>
+<p class="para-vi-sub">“Em trông có da có thịt đấy chứ, Franny,” tôi nói. Frances đang tô son đỏ và đeo đôi khuyên tai ngọc trai mà tôi chưa từng thấy bao giờ. Một chiếc huy hiệu bằng đồng trên váy của Frances đề dòng chữ <b>Viện Mồ côi Hạt Lafayette</b> và ở bên dưới là <b>Thành viên Tiểu ban Dự bị</b>. “Có vẻ như em tăng cân chút đỉnh rồi đấy,” tôi nói thêm, đó suýt chút nữa là lời khen ngợi tuyệt vời nhất mà một người có thể nhận được ở Footely.</p>
 
 <p class="para-en">I guess not here. She flattened her lips. “I’m trying to reduce, but it’s just about impossible with all the luncheons and things I’ve got to attend.”</p>
 
@@ -612,7 +612,7 @@
 
 <p class="para-en">Back in the grand hall and into the golden-lit dining room, we sat down to supper. Frances and I sat across from Mrs. Tartt with an empty place at the head set for Rory. Picador, the tiny older maid, stood waiting with a perspiring silver pitcher. “Want you some ice, ma’am?” she asked after she poured water into my glass.</p>
 
-<p class="para-vi-sub">Trở lại sảnh lớn và bước vào phòng ăn ngập ánh vàng, họ ngồi xuống bàn ăn tối. Frances và tôi ngồi đối diện với bà Tartt cùng một chỗ ngồi trống ở đầu bàn dành cho Rory. Picador, người phụ nữ lớn tuổi có vóc dáng nhỏ nhắn, đứng chờ sẵn với một chiếc bình bạc đọng đầy những giọt nước mát lạnh. “Cô có muốn dùng chút đá không ạ, thưa cô?” bà hỏi sau khi rót nước vào ly của tôi.</p>
+<p class="para-vi-sub">Trở lại sảnh lớn và bước vào phòng ăn ngập ánh vàng, chúng tôi ngồi xuống bàn ăn tối. Frances và tôi ngồi đối diện với bà Tartt cùng một chỗ ngồi trống ở đầu bàn dành cho Rory. Picador, người phụ nữ lớn tuổi có vóc dáng nhỏ nhắn, đứng chờ sẵn với một chiếc bình bạc đọng đầy những giọt nước mát lạnh. “Cô có muốn dùng chút đá không ạ, thưa cô?” bà hỏi sau khi rót nước vào ly của tôi.</p>
 
 <p class="para-en">“Please,” I said, and with silver tongs, she clasped two cubes from a bowl on the table and dropped them in my water glass. Now that is luxury. Ice in your water that you didn’t have to stand over the sink and chop yourself.</p>
 

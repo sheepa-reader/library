@@ -96,7 +96,7 @@
 
 <p class="para-en">“The point is—” I didn’t know what my point was about everything I’d said, but I did know this: “I want you to stop believing every single thing Garnett Pittman says, Franny. I don’t think Garnett had good intentions for Meg, and I don’t believe she’s got them for the rest of the big girls either. Mildred said the same thing, and she got fired. Garnett’s sending twelve-year-olds to work in a cannery, for God’s sake.”</p>
 
-<p class="para-vi-sub">“Ý chị là…” Tôi chẳng biết ý mình là gì đằng sau tất cả những điều vừa nói nữa, nhưng có một điều tôi biết chắc chắn: “Chị muốn em ngừng tin sái cổ vào mọi lời Garnett Pittman nói đi, Franny ạ. Chị không nghĩ Garnett có thiện ý với Meg, và chị cũng chẳng tin bà ta có lòng tốt với những đứa trẻ lớn khác ở đó đâu. Bà Mildred cũng đã nói thế, và kết quả là bà ấy bị sa thải. Garnett đang tống những đứa trẻ mới mười tuổi đi làm việc trong nhà máy đóng hộp đấy, lạy Chúa tôi.”</p>
+<p class="para-vi-sub">“Ý chị là…” Tôi chẳng biết ý mình là gì đằng sau tất cả những điều vừa nói nữa, nhưng có một điều tôi biết chắc chắn: “Chị muốn em ngừng tin sái cổ vào mọi lời Garnett Pittman nói đi, Franny ạ. Chị không nghĩ Garnett có thiện ý với Meg, và chị cũng chẳng tin bà ta có lòng tốt với những đứa trẻ lớn khác ở đó đâu. Bà Mildred cũng đã nói thế, và kết quả là bà ấy bị sa thải. Garnett đang tống những đứa trẻ mới mười hai tuổi đi làm việc trong nhà máy đóng hộp đấy, lạy Chúa tôi.”</p>
 
 <p class="para-en">“She heads a charity, Birdie. For orphans—of course she’s got good intentions!”</p>
 
@@ -120,7 +120,7 @@
 
 <p class="para-en">I stood up too and set my hands on her shoulders. “Will you please just think about something for me, Franny? Would you want Ella Jane to be working in a canning factory when she turns twelve? Locked up in there for the rest of her childhood because Garnett thinks she was born a bad girl?”</p>
 
-<p class="para-vi-sub">Tôi cũng đứng bật dậy, đặt hai tay lên vai Frances: “Em có thể vì chị mà suy nghĩ thấu đáo về chuyện này được không, Franny? Em có muốn Ella Jane phải làm việc trong một xưởng đóng hộp khi con bé tròn mười tuổi không? Bị giam hãm trong đó suốt phần đời thơ ấu còn lại chỉ vì Garnett nghĩ rằng con bé sinh ra đã mang mầm mống hư hỏng ư?”</p>
+<p class="para-vi-sub">Tôi cũng đứng bật dậy, đặt hai tay lên vai Frances: “Em có thể vì chị mà suy nghĩ thấu đáo về chuyện này được không, Franny? Em có muốn Ella Jane phải làm việc trong một xưởng đóng hộp khi con bé tròn mười hai tuổi không? Bị giam hãm trong đó suốt phần đời thơ ấu còn lại chỉ vì Garnett nghĩ rằng con bé sinh ra đã mang mầm mống hư hỏng ư?”</p>
 
 <p class="para-en">Frances looked away. She was intelligent; the problem was her craving for status outsmarted her brain sometimes. “It’s a wonderful opportunity,” she said, but I heard a little catch in her throat when she said it.</p>
 

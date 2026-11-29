@@ -4,7 +4,7 @@
 
 <span class="SANS_Helvetica_Neue_LT_Pro_35_Thin_11s">S</span>au ba ngày tuyệt vời, mấy bà hội từ thiện lại lục đục quay trở lại. Tôi lại ngồi gọn trong chiếc tổ chim màu trứng sáo, tận hưởng khung cảnh bên ngoài. Ánh nắng chiếu rọi qua khung cửa sổ đã được gỡ bỏ mấy tấm ván che. Cây cối ngoài kia, mà Birdie bảo là cây quả sưa, đang xào xạc trong gió nhẹ. Birdie nói cuối cùng chị ấy cũng có thể nhìn rõ bàn tay của mình ở trong căn phòng này. Phương châm của chị ấy là đôi khi thà cứ làm rồi xin lỗi còn hơn là ngồi chờ xin phép.
 
-Mấy bà đi ngang qua văn phòng và trầm trồ thốt lên: “Ôi trời, nhìn kìa!” cứ như thể trước giờ các bà chưa từng để mắt tới căn phòng nhỏ này vậy. Nói cho mà biết, các bà chỉ mừng thầm vì có người làm hộ chứ chẳng phải tự tay các bà nhúng vào. Trong khi đó, Kẻ Nịnh Bợ trông có vẻ thấp thỏm đứng ngồi không yên, ngóng xem Garnett đã đến chưa. Nhìn cái cách cô ta cứ chà đi xát lại chiếc huy hiệu đồng trên cổ áo kìa, tôi cá là cô ta đang sốt sắng mong cái huy hiệu đó mau chuyển thành màu vàng. Chắc cô ta tưởng bọn tôi không nhận ra mấy cái trò đó.
+Mấy bà đi ngang qua văn phòng và trầm trồ thốt lên: “Ôi trời, nhìn kìa!” cứ như thể trước giờ các bà chưa từng để mắt tới căn phòng nhỏ này vậy. Nói cho mà biết, các bà chỉ mừng thầm vì có người làm hộ chứ chẳng phải tự tay các bà nhúng vào. Trong khi đó, Kẻ Nịnh Bợ trông có vẻ thấp thỏm đứng ngồi không yên, ngóng xem Garnett đã đến chưa. Nhìn cái cách cô ta cứ chà đi xát lại chiếc huy hiệu đồng trên cổ áo kìa, tôi cá là cô ta đang sốt sắng mong cái huy hiệu đó mau chuyển thành màu bạc. Chắc cô ta tưởng bọn tôi không nhận ra mấy cái trò đó.
 
 Tôi cầu xin Chúa rằng Garnett cứ ốm liệt giường luôn đi cho rồi. Nhưng nghe ngóng tình hình quanh đây thì hình như bà ta đang hồi phục dần.
 
@@ -242,7 +242,7 @@ Ngay chiều hôm sau, mẹ bảo mẹ phải ra thị trấn…
 
 “Nhưng tụi mình vừa mới đi ra đó mà!”
 
-Mẹ thừa biết điều đó nhưng mẹ trót quên bẵng mất không mua lọ thuốc uốn tóc và muốn tự mình đi chuyến nữa cho xong chuyện. Mẹ bảo bà Ophelia sẽ trông chừng tôi trong lúc mẹ vắng nhà. Mà ngặt nỗi, mẹ tôi vốn là người chẳng bao giờ hay quên mấy chuyện thế này. Tôi còn nhớ hôm ấy mẹ mặc chiếc váy len màu vàng xinh xắn có viền đăng-ten đỏ ở cổ áo, và khi mẹ cứ tần ngần mân mê chiếc cúc áo trước ngực, tôi biết ngay là có điều gì đó chẳng lành.
+Mẹ thừa biết điều đó nhưng mẹ trót quên bẵng mất không mua lọ thuốc uốn tóc và muốn tự mình đi chuyến nữa cho xong chuyện. Mẹ bảo bà Ophelia sẽ trông chừng tôi trong lúc mẹ vắng nhà. Mà ngặt nỗi, mẹ tôi vốn là người chẳng bao giờ hay quên mấy chuyện thế này. Tôi còn nhớ hôm ấy mẹ mặc chiếc váy len màu bạc xinh xắn có viền đăng-ten đỏ ở cổ áo, và khi mẹ cứ tần ngần mân mê chiếc cúc áo trước ngực, tôi biết ngay là có điều gì đó chẳng lành.
 
 Nhưng tôi vẫn vờ như không biết, nở nụ cười rồi bảo: “Dạ vâng. Thế thì mẹ cứ ra thị trấn đi ạ.”
 
@@ -294,7 +294,7 @@ Tôi hỏi: “Ai cơ ạ?”
 
 Ông ta cự nự: “Thì con Ophelia ấy chứ ai! Mày cứ tưởng nó sẽ có chút lương tâm mà lùa con chó khốn kiếp ấy vào nhà trước khi chết chứ lị!”
 
-Tôi nghẹn ngào: “Ai cơ? Chết á?”
+Tôi nghẹn ngào: “Ophelia chết rồi ạ?”
 
 Ông ta làu bàu: “Thì chết ngay trong lúc đang ngồi đọc cái cuốn tạp chí <i>Life</i> chết tiệt chứ còn ai vào đây nữa!”
 
@@ -336,7 +336,7 @@ Chắc là chừng năm sáu ngày gì đó rồi tôi bắt đầu nói năng h
 
 Tôi sẽ ngồi lên ghế và giả vờ làm mẹ. Tôi sẽ bảo: “Meg, con chải lại cái đầu tóc kia đi rồi đi rửa mặt đi, mẹ đâu có nuôi dạy con ra cái điều con lợn trong chuồng, sao lần này không chịu dùng xà phòng hả!” Đó là cách tôi ép mình phải rửa ráy và tự bảo ban giữ gìn bản thân cho nên hồn. Bạn sẽ chẳng thể ngờ nổi tôi đã bực bội ra sao mỗi khi tôi không chịu làm theo lời chính mình bảo đâu.
 
-Cuối cùng thì thời tiết cũng khá lên và trời đỡ lạnh. Thế là tôi bảo: “Ta sẽ đi bộ hai mươi dặm về thị trấn rồi đi xin ăn như bà già Rondo điên khẩn khoản cầm lon đi xin vậy.” Nhưng có tiếng ai đó trong đầu cẩn thận nhắc nhở: <i>Mày nên nghĩ kỹ lại đi, Meg, nhỡ đâu mẹ quay về thì sao? Mà mày thì lại đi vắng để rồi cứ thế lỡ dở nhau mãi, cứ đi đi lại lại hoài không gặp?</i> Thế là tôi bèn vớ lấy một mẩu phấn màu đỏ và viết nguệch ngoạc lên tường mấy chữ thật to: <b>MẸ SẼ VỀ NGAY</b>. Tôi đã đốt sạch sành sanh giấy vở từ đời nào rồi. Suốt khoảng thời gian ấy, trong đầu tôi cứ canh cánh nỗi lo không biết mẹ sẽ bực mình thế nào khi thấy tôi bôi phấn màu lên tường nhà cho mà xem.
+Cuối cùng thì thời tiết cũng khá lên và trời đỡ lạnh. Thế là tôi bảo: “Ta sẽ đi bộ hai mươi dặm về thị trấn rồi đi xin ăn như bà già Rondo điên khẩn khoản cầm lon đi xin vậy.” Nhưng có tiếng ai đó trong đầu cẩn thận nhắc nhở: <i>Mày nên nghĩ kỹ lại đi, Meg, nhỡ đâu mẹ quay về thì sao? Mà mày thì lại đi vắng để rồi cứ thế lỡ dở nhau mãi, cứ đi đi lại lại hoài không gặp?</i> Thế là tôi bèn vớ lấy một mẩu phấn màu đỏ và viết nguệch ngoạc lên tường mấy chữ thật to: <b>Ở ĐÂY NHÉ CON SẼ QUAY LẠI NGAY</b>. Tôi đã đốt sạch sành sanh giấy vở từ đời nào rồi. Suốt khoảng thời gian ấy, trong đầu tôi cứ canh cánh nỗi lo không biết mẹ sẽ bực mình thế nào khi thấy tôi bôi phấn màu lên tường nhà cho mà xem.
 
 Phải chi lúc trước tôi cứ ở lại nhà bà Ophelia.
 
@@ -402,6 +402,6 @@ Thế là lúc ấy tôi cuống cuồng hỏi dồn: “Mẹ cháu ở đâu? K
 
 Lạy Chúa, tôi chỉ muốn có đồ ăn thôi, nên tôi bảo: “Được rồi. Thế rồi chú sẽ chở cháu quay lại ngay chứ? Chú đưa cháu ra cửa hàng rồi chú sẽ đưa cháu quay lại ngay chứ?”
 
-Bởi vì trên tường có viết là <b>MẸ SẼ VỀ NGAY</b> và chú thấy đấy, tôi rất đỗi hoang mang.
+Bởi vì trên tường có viết là <b>Ở ĐÂY NHÉ CON SẼ QUAY LẠI NGAY</b> và chú thấy đấy, tôi rất đỗi hoang mang.
 
 Tôi gật đầu và không hề gãi mũi hay làm gì khác cả. Bác sĩ đỡ tôi ngồi vào ghế xe hơi bên cạnh mình, và tôi hỏi ông thêm nhiều câu hỏi về mẹ tôi, nhưng ông chỉ lắc đầu. Tôi mệt mỏi quá đỗi, chẳng tài nào giữ nổi mắt mở. Khi tôi tỉnh dậy, chiếc xe đang đậu trước một ngôi nhà màu xanh với tấm biển treo ở mặt tiền đề dòng chữ: <b>Viện Mồ côi Nữ sinh Hạt Lafayette</b>.

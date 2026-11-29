@@ -40,7 +40,7 @@ Những vết hằn đỏ trên cổ Flossy bỗng ửng lên gay gắt: “<i>N
 
 “Thôi được rồi. Nhưng tốt nhất là từ giờ trở đi đừng có thêm ai dính ‘đèn đỏ’ nữa đấy,” Charlie đành nhượng bộ.
 
-Chiều hôm đó bên chiếc bàn ăn, Virginia cặm cụi dùng kéo cắt những cuộn băng gạc bông y tế mà cô kiếm được từ bệnh viện thành từng dải dài. Cô cuộn tròn chúng lại thật khéo léo, bọc trong lớp vải lưới mỏng, rồi buộc chặt bằng một sợi dây sợi bông mềm, một mẹo làm băng vệ sinh tự chế mà cô học lỏm được từ các y tá lâu năm: “Ba mươi lăm nghìn ngày là khoảng thời gian trung bình mà một người phụ nữ phải chịu cảnh chảy máu trong suốt cuộc đời mình. Phụ nữ chúng ta đã tự tay làm ra những thứ này suốt hàng ngàn năm qua, vậy mà rốt cuộc lại có một gã đàn ông đứng tên ẵm trọn bằng sáng chế phát minh.”
+Chiều hôm đó bên chiếc bàn ăn, Virginia cặm cụi dùng kéo cắt những cuộn băng gạc bông y tế mà cô kiếm được từ bệnh viện thành từng dải dài. Cô cuộn tròn chúng lại thật khéo léo, bọc trong lớp vải lưới mỏng, rồi buộc chặt bằng một sợi dây sợi bông mềm, một mẹo làm băng vệ sinh tự chế mà cô học lỏm được từ các y tá lâu năm: “Ba nghìn năm trăm ngày là khoảng thời gian trung bình mà một người phụ nữ phải chịu cảnh chảy máu trong suốt cuộc đời mình. Phụ nữ chúng ta đã tự tay làm ra những thứ này suốt hàng ngàn năm qua, vậy mà rốt cuộc lại có một gã đàn ông đứng tên ẵm trọn bằng sáng chế phát minh.”
 
 <hr class="scene-break"/>
 
@@ -126,7 +126,7 @@ Vào một buổi chiều êm ả nọ, khi tôi đang ngồi tước đậu cô
 
 Charlie khẽ gật đầu, giọng bình thản đến lạnh lùng: “Ở trại giam bang Ellisville đấy bác.”
 
-“Chúa Phật lòng lành.”
+“Chúa lòng lành.”
 
 Tựa như một lời nhận xét bâng quơ trôi qua trong đầu, Charlie nói tiếp: “Chắc thời ấy bọn họ dùng dây thừng trói chặt cổ tay thì rẻ tiền hơn là dùng thuốc mê.”
 
@@ -370,7 +370,7 @@ Flossy buông một tiếng thở dài thấu hiểu: “Ở cái kiếp này th
 
 “Cô cũng từng có con sao?” Charlie quay sang hỏi Flossy.
 
-Flossy gật đầu, nở một nụ cười ấm áp: “Thằng bé tên là Daniel, năm nay nó tròn mười tuổi rồi.” Cô quay sang nhìn Esmeralda ở phía đối diện: “Thế con gái của cô tên là gì nhỉ, Esmeralda?”
+Flossy gật đầu, nở một nụ cười ấm áp: “Thằng bé tên là Daniel, năm nay nó mười ba tuổi rồi.” Cô quay sang nhìn Esmeralda ở phía đối diện: “Thế con gái của cô tên là gì nhỉ, Esmeralda?”
 
 “Cassandra Joy,” cô đáp khẽ.
 
@@ -468,7 +468,7 @@ Tôi hít sâu một hơi rồi tiếp tục: “Tôi đến đây là để th�
 
 Khóe miệng hắn nhếch lên thành một nụ cười tự đắc đến rợn người: “Ồ, tôi biết tỏng mọi chuyện diễn ra ở cái nơi đó rồi, cô Calhoun.” Cơ bụng tôi thắt lại nghẹn thở. Hắn từ tốn kéo ngăn kéo bàn làm việc ra, và với một tiếng tách sắc gọn, hắn đặt một tấm danh thiếp lên mặt bàn. Tôi rướn người tới trước nhìn, tim đập thình thịch: quả thực đó chính là một trong những tấm danh thiếp tận dụng của Frances, mặt sau ghi nắn nót khung giờ hoạt động và dòng chữ <i>chỉ dành riêng cho nam giới</i>. Tấm thiếp không ghi địa chỉ cụ thể và cũng chưa có số điện thoại riêng, chứng tỏ hắn đã thu giữ được nó từ trước khi chúng tôi lắp đường dây mới. Tôi bàng hoàng nhớ lại chiếc xe hơi khả nghi xuất hiện từ đêm mở màn đầu tiên: Liệu có phải chính hắn đã âm thầm theo dõi chúng tôi suốt bấy lâu nay?
 
-“Chà… tôi đoán là ông đã nắm rõ mọi chuyện rồi,” đó là tất cả những gì tôi có thể thốt ra. Ánh mắt tôi bất giác dán chặt vào chiếc gậy chích điện bằng kim loại đặt trên bàn làm việc của hắn. Một tiếng vo ve vang lên chói tai trong đầu tôi, ngày càng dồn dập.
+“Chà… tôi đoán là ông đã nắm rõ mọi chuyện rồi,” đó là tất cả những gì tôi có thể thốt ra. Ánh mắt tôi bất giác dán chặt vào chiếc dùi cui bằng kim loại đặt trên bàn làm việc của hắn. Một tiếng vo ve vang lên chói tai trong đầu tôi, ngày càng dồn dập.
 
 Hắn thản nhiên gác cả hai chiếc bốt da dơ bẩn lên mặt bàn làm việc, buộc tôi phải nhìn trân trân vào lớp bùn đất dưới đế giày của hắn. Ngả người ra sau, hắn đan các ngón tay lại sau gáy: “Tuyệt đối không có người da đen nào khiêu vũ chung với người da trắng ở ngoài đó chứ, tôi nói có đúng không?” hắn hỏi gằn từng tiếng.
 

@@ -42,7 +42,7 @@ Tôi đi theo Frances đến cánh cửa cuối cùng bên phía tay phải, ph�
 
 “Chúng tôi cách ly bọn trẻ tập đi khỏi đám lớn,” Garnett nói từ phía sau hai chúng tôi. “Vì lý do vệ sinh.”
 
-Frances gật đầu về phía người phụ nữ già nua đang ngồi ở góc phòng: “Bà Mildred ngủ ở đây trông chừng lũ nhỏ vào ban đêm,” nó kể. Đứa bé mà bà Mildred đang bế có mái tóc đen và trạc ba tuổi. Nghe thấy tiếng Frances, con bé ngái ngủ ngước lên nhìn rồi òa khóc nức nở. Nó trèo tót khỏi đùi bà cụ, chạy bổ tới ôm chặt lấy cẳng chân Frances; tôi nhận ra ngay đó chính là sự gắn bó máu thịt.
+Frances gật đầu về phía người phụ nữ già nua đang ngồi ở góc phòng: “Bà Mildred ngủ ở đây trông chừng lũ nhỏ vào ban đêm,” nó kể. Đứa bé mà bà Mildred đang bế có mái tóc đen và trạc ba tuổi. Nghe thấy tiếng Frances, con bé ngái ngủ ngước lên nhìn rồi òa khóc nức nở. Nó trèo tót khỏi đùi bà cụ, chạy bổ tới ôm chặt lấy cẳng chân Frances; tôi nhận ra ngay đó chính là tình yêu thương.
 
 “Thôi nào, Ella Jane, cô đây rồi,” Frances dỗ dành và bế xốc con bé lên. Đứa trẻ nấc nghẹn, vùi chặt mặt vào vai Frances. Đôi mắt Frances sáng rực lên và nó mấp máy khẩu hình với tôi: <i>Mẹ nó chết rồi. Cháy nhà.</i> Tôi không dám chắc em gái mình có thực lòng xót xa cho hoàn cảnh ấy hay không.
 
@@ -68,7 +68,7 @@ Tôi nhận ra ngay em gái mình chỉ đang nhai lại những lời nó nghe 
 
 Nó đặt Ella Jane xuống phòng trẻ tập đi, và tôi bước theo nó đến chỗ Garnett đang đứng ngoài hành lang. Bà ta đang nhìn chằm chằm vào thứ gì đó qua cánh cửa đầu tiên bên trái, cánh cửa cong vênh giờ mở toang, nơi bốc ra mùi ẩm mốc nồng nặc.
 
-Frances vẫn liến thoắng không dứt: “Chị Garnett là người đã nghĩ ra chương trình lao động, một cơ hội tuyệt vời cho những đứa trẻ chưa được nhận nuôi khi tròn mười tuổi. Bọn nó sẽ được đưa xuống làm việc ở vùng Duyên hải, nơi chúng sẽ được học nghề, được đi học chữ và đi nhà thờ vào ngày Chủ nhật.”
+Frances vẫn liến thoắng không dứt: “Chị Garnett là người đã nghĩ ra chương trình lao động, một cơ hội tuyệt vời cho những đứa trẻ chưa được nhận nuôi khi tròn mười hai tuổi. Bọn nó sẽ được đưa xuống làm việc ở vùng Duyên hải, nơi chúng sẽ được học nghề, được đi học chữ và đi nhà thờ vào ngày Chủ nhật.”
 
 “Chúng phải làm công việc gì?”
 
@@ -142,7 +142,7 @@ Tôi nhặt một trong những chiếc bút chì Meg đã xếp thẳng thớm.
 
 Tôi hỏi: “Cháu đang vẽ ai thế?” Nhìn qua tròng kính, tôi thấy giống hình một người phụ nữ đang khiêu vũ, chiếc váy xòe rộng bồng bềnh. Con bé chẳng buồn đáp lời tôi. Nó chỉ lẳng lặng lật mặt sau tấm thiệp và bắt đầu vẽ một hình thù khác.
 
-Sau hơn một tiếng đồng hồ im ắng, căn phòng ngột ngạt đến phát điên, và khi tôi ngước nhìn chiếc đồng hồ trên bức tường bám bụi, trời đất quỷ thần ơi. Tôi bắt đầu làm việc từ lúc tám giờ rưỡi mà đến giờ mới có chín giờ kém mười lăm thôi sao? Tôi ngả người ra chiếc ghế kêu cót két, dùng khăn tay chấm mồ hôi trên trán và thực sự nhìn ngắm căn phòng một cách kỹ lưỡng. Tôi đã bắt đầu quen dần với mùi ẩm mốc, nhưng chẳng lẽ không một ai xót xa khi để một đứa trẻ phải ngồi chôn chân cả ngày giữa đám nấm mốc độc hại này suốt bao nhiêu tháng trời sao? Chưa kể, tôi nhìn ra sau lưng, nơi ô cửa sổ bị đóng ván kín mít. “Có con gì vừa gặm thủng chân tường để trốn ra ngoài à?” Có một lỗ thủng nham nhở ở tấm ván chân tường ngay phía dưới cửa sổ. Và một lỗ nữa nằm ngay sau lưng ghế của Meg. Đến lũ chuột cống còn chẳng chịu nổi cái phòng giam nóng bức này.
+Sau hơn một tiếng đồng hồ im ắng, căn phòng ngột ngạt đến phát điên, và khi tôi ngước nhìn chiếc đồng hồ trên bức tường bám bụi, trời đất quỷ thần ơi. Tôi bắt đầu làm việc từ lúc tám giờ rưỡi mà đến giờ mới có chín giờ thôi sao? Tôi ngả người ra chiếc ghế kêu cót két, dùng khăn tay chấm mồ hôi trên trán và thực sự nhìn ngắm căn phòng một cách kỹ lưỡng. Tôi đã bắt đầu quen dần với mùi ẩm mốc, nhưng chẳng lẽ không một ai xót xa khi để một đứa trẻ phải ngồi chôn chân cả ngày giữa đám nấm mốc độc hại này suốt bao nhiêu tháng trời sao? Chưa kể, tôi nhìn ra sau lưng, nơi ô cửa sổ bị đóng ván kín mít. “Có con gì vừa gặm thủng chân tường để trốn ra ngoài à?” Có một lỗ thủng nham nhở ở tấm ván chân tường ngay phía dưới cửa sổ. Và một lỗ nữa nằm ngay sau lưng ghế của Meg. Đến lũ chuột cống còn chẳng chịu nổi cái phòng giam nóng bức này.
 
 “Căn phòng này có tồi tàn thế này hồi cô kế toán trước còn làm việc không?”
 
@@ -154,7 +154,7 @@ Meg đáp: “Thưa cô, không ạ. Dạo này nó mới xuống cấp dữ v�
 
 Frances nài nỉ: “Nhưng chị sẽ cố hết sức chứ? Nếu chị làm xong xuôi, Garnett sẽ hài lòng với em lắm đấy.”
 
-“Chà, đó mới là điều quan trọng nhất ở đây nhỉ.” Chúng tôi tự lấy bánh mì ngô chiên và salad khoai tây từ một chiếc đĩa lớn rồi ngồi xuống ghế sô-pha. Có khoảng sáu hay bảy người phụ nữ khác đang có mặt ở đó, căn phòng chật ních. Garnett nói đúng; ở đây chẳng có nổi một chỗ yên tĩnh để làm việc. “Chị vừa hỏi con bé Meg xem bố mẹ nó lưu lạc phương nào…”
+“Chà, đó mới là điều quan trọng nhất ở đây nhỉ.” Chúng tôi tự lấy bánh mì kẹp thịt nguội và salad khoai tây từ một chiếc đĩa lớn rồi ngồi xuống ghế sô-pha. Có khoảng sáu hay bảy người phụ nữ khác đang có mặt ở đó, căn phòng chật ních. Garnett nói đúng; ở đây chẳng có nổi một chỗ yên tĩnh để làm việc. “Chị vừa hỏi con bé Meg xem bố mẹ nó lưu lạc phương nào…”
 
 “Birdie, chị không được phép hỏi chuyện đó đâu!”
 

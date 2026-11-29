@@ -60,7 +60,7 @@ Birdie trân trân nhìn tôi từ đằng sau cặp kính gọng đen: “Và e
 
 “An phận thủ thường nghĩa là gì ạ?” tôi hỏi. Nghe chừng từ này chẳng có vẻ gì là hay ho cho cam.
 
-“An phận thủ thường nghĩa là…” Birdie khoanh tay trước ngực. “Là em cứ thấy thế là đủ hạnh phúc rồi. Em chẳng còn thấy thế giới này có gì kỳ diệu nữa. Nhìn này, mùa hè năm ngoái chị trồng được một quả cà chua nặng tận bảy cân, và để chị nói cho em nghe, nó thực sự kỳ diệu đấy chứ. Nhưng con bé lại nghĩ rằng chỉ vì chị không sống giống như nó, thì chắc là chị đã từ bỏ mọi hy vọng về một cuộc đời hào hứng hơn rồi. Hoặc đại loại thế.”
+“An phận thủ thường nghĩa là…” Birdie khoanh tay trước ngực. “Là em cứ thấy thế là đủ hạnh phúc rồi. Em chẳng còn thấy thế giới này có gì kỳ diệu nữa. Nhìn này, mùa hè năm ngoái chị trồng được một quả cà chua nặng tận bảy pound (khoảng 3 kg), và để chị nói cho em nghe, nó thực sự kỳ diệu đấy chứ. Nhưng con bé lại nghĩ rằng chỉ vì chị không sống giống như nó, thì chắc là chị đã từ bỏ mọi hy vọng về một cuộc đời hào hứng hơn rồi. Hoặc đại loại thế.”
 
 “<i>Hy vọng là sinh vật có cánh</i>,” tôi thản nhiên đáp lại chị ấy.
 
@@ -128,7 +128,7 @@ Tôi liếc nhìn ra hành lang, liệu mình có gặp rắc rối vì chuyện
 
 “Chúng ta đâu có được phép…” Frances liếc mắt nhìn sang tôi, “…mở chúng ra đâu.”
 
-“Bộ em sợ có đứa trẻ mồ côi nào trốn thoát chắc?” Birdie Calhoun lên tiếng và cả hai người họ cùng liếc nhìn tôi. “Khoảng hở này rộng năm phân đấy. Meg, thử xem em có chui qua nổi không nào.”
+“Bộ em sợ có đứa trẻ mồ côi nào trốn thoát chắc?” Birdie Calhoun lên tiếng và cả hai người họ cùng liếc nhìn tôi. “Khoảng hở này rộng năm inch (khoảng 12,7 cm) đấy. Meg, thử xem em có chui qua nổi không nào.”
 
 Tôi lủi thủi về chỗ ngồi của mình. Tôi xin phép đứng ngoài cuộc chuyện trò này nhé. Không biết Frances Tartt sẽ nghĩ sao nếu cô ta biết ngay dưới chiếc bàn này có dán một bức chân dung của mình mang cái tên <b>Kẻ Nịnh Bợ</b>.
 

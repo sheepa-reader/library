@@ -322,7 +322,7 @@
 
 <p class="para-en">I was lost—was the car stolen? But before I could ask, I heard rapid footsteps, and suddenly Frances rushed in in her nightgown. “She wants an aspirin tablet!”</p>
 
-<p class="para-vi-sub">Tôi bàng hoàng tự hỏi liệu chiếc xe hơi tiền tỷ ấy có phải là tài sản trộm cắp hay uẩn khúc gì không. Nhưng trước khi tôi kịp gặng hỏi thêm, tiếng bước chân thình thịch vội vã vang lên trên cầu thang, và Frances bất ngờ lao bổ vào bếp trong bộ váy ngủ màu hồng: “Bà Tartt kêu đau đầu, bà muốn xin một viên thuốc aspirin!”</p>
+<p class="para-vi-sub">Tôi bàng hoàng tự hỏi liệu chiếc xe hơi đắt tiền ấy có phải là tài sản trộm cắp hay uẩn khúc gì không. Nhưng trước khi tôi kịp gặng hỏi thêm, tiếng bước chân thình thịch vội vã vang lên trên cầu thang, và Frances bất ngờ lao bổ vào bếp trong bộ váy ngủ màu hồng: “Bà Tartt kêu đau đầu, bà muốn xin một viên thuốc aspirin!”</p>
 
 <p class="para-en">“It’s alright, I’ll get some,” Virginia said and went down to the cellar.</p>
 

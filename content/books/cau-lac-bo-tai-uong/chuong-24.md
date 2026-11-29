@@ -26,7 +26,7 @@ Tôi cố vớt vát thêm lần cuối: “Cô có chắc chắn không, cô Lu
 
 “Trẻ con cỡ nào ạ? Chúa chứng giám, mười một tuổi đầu mà người cháu đã bé như hạt tiêu rồi.”
 
-“Càng giống một đứa trẻ mới lớn càng tốt.”
+“Càng giống một đứa trẻ trẻ thơ càng tốt.”
 
 Sau khi kéo đôi tất trắng lên tận đầu gối và cài khuy quai đôi giày da trắng, tôi bước xuống lầu thì thấy Tom đang đứng bồn chồn thừ người ở phòng khách phía trước. Chú diện bộ com-lê sẫm màu là phẳng phiu và thắt cà vạt nghiêm trang. Nhác thấy tôi, chú gượng cười trấn an: “Trông cháu xinh xắn lắm, Meg. Đừng căng thẳng quá nhé.” Nhìn hai bàn tay chú bấu chặt lấy lưng chiếc ghế tựa đến trắng bệch các đầu ngón tay, tôi lại ngờ rằng chính chú mới là người đang run như cầy sấy.
 
@@ -154,7 +154,7 @@ Tôi gật đầu lia lịa.
 
 “Bố tớ với bố cậu ngày thường hòa thuận êm ấm lắm, miễn là đừng có ai dại dột khơi mào chuyện Đảng Dân chủ, chuyện đi lễ nhà thờ hay chuyện nô lệ thời chiến tranh ra cãi nhau. Nhưng mà mẹ cậu với mẹ tớ thì đúng là nước với lửa, ghét nhau ra mặt.” Marybeth phẩy phẩy bàn tay tròn lẳn về phía tôi đầy vẻ sành sỏi. “Đó là tớ còn chưa thèm kể cho cậu nghe về Bà Cả đâu nhé. Bà nội gần như không tài nào ưa nổi cái bản mặt đỏng đảnh của thím Lucille. Lát nữa ra ngoài tớ sẽ kể hết cho cậu nghe. Thế cậu năm nay mấy tuổi rồi?”
 
-Tôi đáp: “Tớ mười tuổi rưỡi.”
+Tôi đáp: “Tớ mười một tuổi rưỡi.”
 
 “Tớ mười tuổi ba quý đấy nhé!” Con bé cười toe toét khoe. “Thế thì chúng mình đích thị là một cặp chị em sinh đôi con chú con bác rồi, sang thu đi học kiểu gì tụi mình cũng được xếp chung một lớp cho mà xem!”
 
@@ -170,4 +170,4 @@ Khi đám trẻ con nhỏ tuổi được các vú em da màu lùa vào nhà đi
 
 Trong lúc hai đứa tôi đang bay lượn trên xích đu, có hai cô thiếu nữ lớn tuổi hơn đang đứng nép bên gốc cây thì thầm to nhỏ bàn tán về chúng tôi. Chắc hai cô ả tự cho rằng mình đã quá tuổi để chơi cái trò con nít đu bay này. Cả hai đều có mái tóc đen nhánh giống Marybeth và diện hai chiếc đầm màu đỏ thắm giống hệt nhau. Vừa xì xào to nhỏ vừa liếc mắt nhìn sang, họ đang tự đánh mất đi những niềm vui tuổi thơ quý giá chỉ vì cái thói thích học làm người lớn sớm đấy thôi.
 
-Chơi thỏa thuê một lúc, Marybeth bảo đã đến giờ phải giải tán rồi. Thế là hai đứa lại lủi thủi chui ra sau gốc cây tròng lại đống váy lót nực nội, xỏ lại tất và giày vào chân, một công việc chẳng dễ chịu chút nào khi mồ hôi đang nhễ nhại khắp người. Đôi tất dính bết vào da thịt khó chịu vô cùng. Marybeth bảo nó phải chạy đi tìm mẹ nó ngay, kẻo nếu cứ để mặc thì mẹ nó có thể đứng buôn chuyện phiếm ở tiệc tùng cho đến tận nửa đêm chưa chịu về. Tôi lững thững theo chân con bé bước vào nhà, đưa mắt tìm kiếm những người thân của mình giữa đám khách khứa đang thưa dần. Tôi rảo bước tiến lại bên cạnh Tom và Lucille. Vừa nhác thấy bóng tôi, Lucille liền thở phào thốt lên một câu: “Tạ ơn Chúa,” rồi giục rằng đã đến lúc <i>phải về nhà</i> ngay rồi. Thế là cả ba chúng tôi cùng rảo bước ra xe hơi và trở về nhà, đàng hoàng và đường sữa cứ như thể chúng tôi đích thực là một gia đình êm ấm bình thường vậy.
+Chơi thỏa thuê một lúc, Marybeth bảo đã đến giờ phải giải tán rồi. Thế là hai đứa lại lủi thủi chui ra sau gốc cây tròng lại đống váy lót nực nội, xỏ lại tất và giày vào chân, một công việc chẳng dễ chịu chút nào khi mồ hôi đang nhễ nhại khắp người. Đôi tất dính bết vào da thịt khó chịu vô cùng. Marybeth bảo nó phải chạy đi tìm mẹ nó ngay, kẻo nếu cứ để mặc thì mẹ nó có thể đứng buôn chuyện phiếm ở tiệc tùng cho đến tận nửa đêm chưa chịu về. Tôi lững thững theo chân con bé bước vào nhà, đưa mắt tìm kiếm những người thân của mình giữa đám khách khứa đang thưa dần. Tôi rảo bước tiến lại bên cạnh Tom và Lucille. Vừa nhác thấy bóng tôi, Lucille liền thở phào thốt lên một câu: “Tạ ơn Chúa,” rồi giục rằng đã đến lúc <i>phải về nhà</i> ngay rồi. Thế là cả ba chúng tôi cùng rảo bước ra xe hơi và trở về nhà, đàng hoàng và đường hoàng cứ như thể chúng tôi đích thực là một gia đình êm ấm bình thường vậy.

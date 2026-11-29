@@ -196,7 +196,7 @@ Tôi giữ cho cơ mặt không một gợn sóng khi cất tiếng đáp: “D�
 
 Bà đưa tay khẽ nâng cằm tôi lên. Môi dưới của tôi bắt đầu run lên nhè nhẹ. Những chiếc nhẫn nạm ngọc mát lạnh áp vào gò má đang nóng bừng của tôi. Đôi mắt sẫm màu của bà nheo lại, hằn lên những nếp nhăn từng trải nhưng vô cùng kiên định, cuốn hút người đối diện như thể bà đang đặt trọn vẹn niềm tin vào tôi, như thể tôi là người duy nhất trên thế gian này mà bà có thể tin cậy vào lúc này. Bà đứng dậy và khẽ gật đầu, dường như đã hoàn toàn hài lòng với những gì mình vừa thăm dò được.
 
-“Ta muốn chuyện trò chuyện này chỉ được giữ kín giữa hai chúng ta thôi, con hiểu chứ? Nếu Tom hay Lucille có gặng hỏi lý do ta gọi con sang đây, cứ nói là con sang để người ta đo may váy mới đi học. Giờ thì con đi xuống phòng khách với mọi người dưới nhà trước khi người thợ may ra về đi.”
+“Ta muốn chuyện này chỉ được giữ kín giữa hai chúng ta thôi, con hiểu chứ? Nếu Tom hay Lucille có gặng hỏi lý do ta gọi con sang đây, cứ nói là con sang để người ta đo may váy mới đi học. Giờ thì con đi xuống phòng khách với mọi người dưới nhà trước khi người thợ may ra về đi.”
 
 “Dạ vâng thưa bà. Cháu cảm ơn bà ạ.”
 

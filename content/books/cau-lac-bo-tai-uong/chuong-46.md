@@ -162,7 +162,7 @@ Esmeralda từng tâm sự với tôi rằng gia đình dòng họ cô sống ch
 
 Virginia nhìn tôi vẻ bối rối: “Đó chính là lý do vì sao Esmeralda ghét cay ghét đắng chiếc xe hơi Pierce-Arrow sang trọng kia đấy! Cô ấy sợ chiếc xe bóng loáng nổi bật đó sẽ làm lộ tung tích của mình cho gia đình đánh hơi thấy, hệt như những gì từng xảy ra khiến cô ấy phải tháo chạy khỏi nhà chứa của mụ Priscilla!”
 
-Tôi bàng hoàng tự hỏi liệu chiếc xe hơi tiền tỷ ấy có phải là tài sản trộm cắp hay uẩn khúc gì không. Nhưng trước khi tôi kịp gặng hỏi thêm, tiếng bước chân thình thịch vội vã vang lên trên cầu thang, và Frances bất ngờ lao bổ vào bếp trong bộ váy ngủ màu hồng: “Bà Tartt kêu đau đầu, bà muốn xin một viên thuốc aspirin!”
+Tôi bàng hoàng tự hỏi liệu chiếc xe hơi đắt tiền ấy có phải là tài sản trộm cắp hay uẩn khúc gì không. Nhưng trước khi tôi kịp gặng hỏi thêm, tiếng bước chân thình thịch vội vã vang lên trên cầu thang, và Frances bất ngờ lao bổ vào bếp trong bộ váy ngủ màu hồng: “Bà Tartt kêu đau đầu, bà muốn xin một viên thuốc aspirin!”
 
 “Để em chạy xuống tầng hầm lấy thuốc cho,” Virginia nói rồi nhanh chân đi xuống hầm.
 

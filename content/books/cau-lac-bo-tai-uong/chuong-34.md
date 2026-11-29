@@ -38,7 +38,7 @@ Suốt nửa tiếng đồng hồ trôi qua, không gian chỉ có tiếng gió 
 
 “Có người tới kìa!” Charlie gọi giật giọng. Lúc đó đã là bảy giờ kém mười lăm. Tôi nghe thấy tiếng động cơ xe hơi từ đằng xa vọng lại, và chỉ vài giây sau, một chiếc xe màu đen phủ đầy bụi đường từ từ lăn bánh trên Đại lộ North Lamar. Tôi nhoài người ra khỏi bàn để nhìn cho rõ. Đó là một chiếc Ford Model A; chiếc xe dừng lại ngay trước cổng chính rồi lùi lại, quay đầu trên mặt đường. Giống như cảnh tượng ở ga tàu, những cánh tay áo sơ mi thò cả ra ngoài cửa sổ xe. Tôi nghe thấy tiếng một gã đàn ông cười khanh khách the the như tiếng lừa hí, và tôi nghiến chặt quai hàm, nín thở chờ đợi xem họ có bước xuống không. Nhưng động cơ chỉ nổ cầm chừng trong chốc lát, rồi chiếc xe chồm lên phóng vút đi về phía trung tâm thị trấn, để lại sau lưng một đám bụi mờ mịt mù.
 
-“Mấy kẻ đi hóng gió ấy mà,” Flossy tặc lưỡi: “Mấy tay tò mò chết tiệt chẳng đời nào chịu chi ra lấy một xu.”
+“Mấy kẻ đi hóng gió ấy mà,” Flossy tặc lưỡi: “Mấy tay tò mò chết tiệt chẳng đời nào chịu chi ra lấy một hào.”
 
 Đến bảy giờ rưỡi, mặt trời cuối cùng cũng lặn hẳn sau những cánh đồng bỏ hoang phía đối diện. Charlie cắm phích điện cho mấy dải đèn lồng vàng giăng trên vòm cây, và đến tám giờ thì màn đêm đã bao trùm đặc quánh. Đám đom đóm lập lòe bay lượn tìm bạn tình, tôi thầm nghĩ: <i>Ít ra thì cũng có kẻ đang tìm kiếm được duyên phận của mình.</i> Màng nhĩ tôi nhức buốt vì căng tai ngóng đợi tiếng động cơ xe. Chúng tôi đã dốc sạch những đồng cắc cuối cùng để sửa soạn cho căn nhà này. Bầu không khí im ắng đến ngột ngạt, ngoại trừ tiếng mấy cô gái rủ rỉ chơi bài, tán gẫu và thỉnh thoảng lại nghe tiếng vỗ tay đét một cái bắt muỗi.
 
@@ -46,11 +46,11 @@ Tôi lại nghe thấy tiếng động cơ ì à ì ạch đang tiến lại g�
 
 Vài phút sau, một thanh niên trẻ, thực chất chỉ là một cậu thiếu niên mới lớn, bước xuống từ một chiếc taxi rồi rụt rè đi qua khoảng sân bên cạnh hướng về chiếc bàn đón khách của tôi. Cậu diện bộ com-lê tối màu, ống quần hơi ngắn cũn cỡn để lộ đôi tất trắng bên trong. Tóc cậu bôi quá nhiều sáp vuốt tóc Brylcreem nên bết dính sát vào da đầu. Cậu khựng lại cách bàn tôi chừng năm bước chân, tròng mắt đảo liên hồi sang trái, sang phải, rồi lại sang trái. Trông cậu ta tái mét, sợ hãi tột cùng, có lẽ mới chỉ tròn mười tám tuổi.
 
-“Xin chào,” tôi lên tiếng rồi húng hắng hắng giọng: “Chào mừng cậu đến với câu lạc bộ khiêu vũ của chúng tôi. Cậu có muốn mua một chiếc vé nhảy múa không?”
+“Xin chào,” tôi lên tiếng rồi húng hắng giọng: “Chào mừng cậu đến với câu lạc bộ khiêu vũ của chúng tôi. Cậu có muốn mua một chiếc vé nhảy múa không?”
 
 Cậu thiếu niên vẫn đứng chôn chân tại chỗ dưới giàn hoa leo, giữ khoảng cách an toàn chừng năm mét. Cậu nuốt khan đánh ực một cái, ánh mắt lấm lét nhìn về phía mấy cô gái đang ngồi trên ghế sau lưng tôi.
 
-“Mấy cô đứng <i>dậy</i> đi chứ,” Charlie rít khẽ qua kẽ răng: “Lạy Chúa tôi, ông Binny, <i>hãy tấu một bản nhạc lên đi chứ!</i>” Có tiếng gõ nhịp lách cách xuống sàn gỗ, rồi ông Binny cùng ban nhạc bắt đầu tấu lên một khúc valse chậm rãi, rời rạc. “Vào trong này đi cậu, chỉ có một xu cho một điệu nhảy thôi,” tôi cố mỉm cười rồi nháy mắt với cậu ta. Chúa mới biết tại sao lúc ấy tôi lại làm cái hành động quái gở đó. Cậu thiếu niên nhìn tôi bằng ánh mắt kinh hoàng tột độ, đầu thụt sâu vào cổ áo. Cậu ta lùi lại vài bước, rồi quay phắt người cắm cổ chạy thục mạng về phía chiếc taxi đang trôi chậm rãi ngoài đường. Cậu đuổi theo chiếc xe cho đến khi nó dừng hẳn rồi nhảy tót lên ghế sau, và chiếc taxi lập tức biến mất vào màn đêm đen kịt.
+“Mấy cô đứng <i>dậy</i> đi chứ,” Charlie rít khẽ qua kẽ răng: “Lạy Chúa tôi, ông Binny, <i>hãy tấu một bản nhạc lên đi chứ!</i>” Có tiếng gõ nhịp lách cách xuống sàn gỗ, rồi ông Binny cùng ban nhạc bắt đầu tấu lên một khúc valse chậm rãi, rời rạc. “Vào trong này đi cậu, chỉ có một hào cho một điệu nhảy thôi,” tôi cố mỉm cười rồi nháy mắt với cậu ta. Chúa mới biết tại sao lúc ấy tôi lại làm cái hành động quái gở đó. Cậu thiếu niên nhìn tôi bằng ánh mắt kinh hoàng tột độ, đầu thụt sâu vào cổ áo. Cậu ta lùi lại vài bước, rồi quay phắt người cắm cổ chạy thục mạng về phía chiếc taxi đang trôi chậm rãi ngoài đường. Cậu đuổi theo chiếc xe cho đến khi nó dừng hẳn rồi nhảy tót lên ghế sau, và chiếc taxi lập tức biến mất vào màn đêm đen kịt.
 
 Và thưa các quý vị, đó chính là vị khách duy nhất trong suốt cả đêm mở màn của chúng tôi.
 

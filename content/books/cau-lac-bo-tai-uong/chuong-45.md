@@ -268,7 +268,7 @@ Frances trừng trừng mắt nhìn Flossy, rồi quay sang nhìn tôi bàng ho�
 
 Frances chau mày lại như thể vừa nuốt phải một con giòi thối rữa: “Chị đang… Birdie ơi, rốt cuộc con mụ này đang nói cái thứ quái quỷ gì thế hả chị?”
 
-“Đó là một nhà thổ. Chúng tôi đang cùng nhau điều hành một nhà thổ hợp pháp trá hình,” tôi cất tiếng nói, giọng điệu nhỏ nhẹ, bình thản đến lạ kỳ. Giờ đây khi bức màn nhung dối trá đã bị xé toạc hoàn toàn, một sự thanh thản kỳ diệu bỗng bao trùm lấy tâm hồn tôi. Ánh nắng chiều rọi qua khung cửa sổ chiếu sáng gian phòng ăn.
+“Đó là một nhà thổ. Chúng tôi đang cùng nhau điều hành một nhà thổ,” tôi cất tiếng nói, giọng điệu nhỏ nhẹ, bình thản đến lạ kỳ. Giờ đây khi bức màn nhung dối trá đã bị xé toạc hoàn toàn, một sự thanh thản kỳ diệu bỗng bao trùm lấy tâm hồn tôi. Ánh nắng chiều rọi qua khung cửa sổ chiếu sáng gian phòng ăn.
 
 “Chĩa hai con mắt về phía này, tôi chưa nói hết đâu nhé, cưng!” Flossy chĩa hai ngón tay về phía mắt Frances rồi chỉ ngược vào mắt mình: “Nghe cho rõ đây: Đám kỹ nữ chúng tôi nhận được năm mươi phần trăm tiền công, dù là cho những cuốc quan hệ thông thường, phục vụ bằng tay, hay những màn ân ái chớp nhoáng.” Cô ta nghiến răng cười khẩy: “Kể cả những màn mây mưa ba người ngay trên chiếc giường cưới nhỏ xíu của chồng cô…”
 

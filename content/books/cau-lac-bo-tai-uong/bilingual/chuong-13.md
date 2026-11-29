@@ -120,7 +120,7 @@
 
 <p class="para-en">Content means … She crosses her arms over her chest. You’re just happy enough. You’re not amazed by the world anymore—look, I grew a seven-pound tomato this summer, and let me tell you, it was amazing. But she thinks just because I don’t live like she does, I must’ve given up hope for a more exciting life. Or something like that.</p>
 
-<p class="para-vi-sub">“An phận thủ thường nghĩa là…” Birdie khoanh tay trước ngực. “Là em cứ thấy thế là đủ hạnh phúc rồi. Em chẳng còn thấy thế giới này có gì kỳ diệu nữa. Nhìn này, mùa hè năm ngoái chị trồng được một quả cà chua nặng tận bảy cân, và để chị nói cho em nghe, nó thực sự kỳ diệu đấy chứ. Nhưng con bé lại nghĩ rằng chỉ vì chị không sống giống như nó, thì chắc là chị đã từ bỏ mọi hy vọng về một cuộc đời hào hứng hơn rồi. Hoặc đại loại thế.”</p>
+<p class="para-vi-sub">“An phận thủ thường nghĩa là…” Birdie khoanh tay trước ngực. “Là em cứ thấy thế là đủ hạnh phúc rồi. Em chẳng còn thấy thế giới này có gì kỳ diệu nữa. Nhìn này, mùa hè năm ngoái chị trồng được một quả cà chua nặng tận bảy pound (khoảng 3 kg), và để chị nói cho em nghe, nó thực sự kỳ diệu đấy chứ. Nhưng con bé lại nghĩ rằng chỉ vì chị không sống giống như nó, thì chắc là chị đã từ bỏ mọi hy vọng về một cuộc đời hào hứng hơn rồi. Hoặc đại loại thế.”</p>
 
 <p class="para-en">Hope is the thing with feathers, I say to her.</p>
 
@@ -256,7 +256,7 @@
 
 <p class="para-en">Why, you afraid an orphan might get out? Miss Birdie says and they both glance at me. It’s five inches. Meg, see can you squeeze through there.</p>
 
-<p class="para-vi-sub">“Bộ em sợ có đứa trẻ mồ côi nào trốn thoát chắc?” Birdie Calhoun lên tiếng và cả hai người họ cùng liếc nhìn tôi. “Khoảng hở này rộng năm phân đấy. Meg, thử xem em có chui qua nổi không nào.”</p>
+<p class="para-vi-sub">“Bộ em sợ có đứa trẻ mồ côi nào trốn thoát chắc?” Birdie Calhoun lên tiếng và cả hai người họ cùng liếc nhìn tôi. “Khoảng hở này rộng năm inch (khoảng 12,7 cm) đấy. Meg, thử xem em có chui qua nổi không nào.”</p>
 
 <p class="para-en">I go sit in my chair. I will be staying out of this, thank you. I wonder what Miss Frances would say if she knew there was a portrait of her under this desk called The Asskisser.</p>
 

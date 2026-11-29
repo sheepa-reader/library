@@ -2,7 +2,7 @@
 
 <em>Birdie - Tháng Chín năm 1933</em>
 
-<span class="SANS_Helvetica_Neue_LT_Pro_35_Thin_11s">C</span>ánh cửa ở hiệu thuốc Downtown có gắn một chiếc chuông, chỉ vang lên một tiếng teng duy nhất khi tôi đẩy cửa bước vào. Oxford Pharmacy thì có tận hai chiếc chuông nên tiếng kêu sẽ là ta-teng, dẫu chẳng có gì đáng giật mình cho cam. Thế nhưng, cánh cửa của Gathright-Reed Drug Co. lại treo hẳn một dải chuông đồng dài tới cả thước trên tay nắm. Chỉ cần vặn nhẹ, những quả cầu kim loại sẽ xủng xoảng va vào nhau, thông báo có kẻ đang bén mảng bước vào cái tiệm khỉ gió này, tốt nhất là nên quay đầu lại xem đó là ai đi. Và nếu tôi làm vậy, tôi sẽ thấy chính mình.
+<span class="SANS_Helvetica_Neue_LT_Pro_35_Thin_11s">C</span>ánh cửa ở hiệu thuốc Downtown có gắn một chiếc chuông, chỉ vang lên một tiếng teng duy nhất khi ai đó đẩy cửa bước vào. Oxford Pharmacy thì có tận hai chiếc chuông nên tiếng kêu sẽ là ta-teng, dẫu chẳng có gì đáng giật mình cho cam. Thế nhưng, cánh cửa của Gathright-Reed Drug Co. lại treo hẳn một dải chuông đồng dài tới cả thước trên tay nắm. Chỉ cần vặn nhẹ, những quả cầu kim loại sẽ xủng xoảng va vào nhau, thông báo có kẻ đang bén mảng bước vào cái tiệm khỉ gió này, tốt nhất là nên quay đầu lại xem đó là ai đi. Và khi quay lại, người đó sẽ thấy chính tôi.
 
 Tại quầy thanh toán bên phía tay phải, một người phụ nữ to béo đang mua thứ gì đó. Đó là bà Pripp, kẻ nhiều chuyện nhất trong số vô vàn bạn bè của cô em gái Frances. Mái tóc vàng cắt ngắn uốn cụp của bà ta chĩa lệch sang cả hai bên nhiều hơn là rủ xuống trong buổi sáng tháng Chín oi bức này. “Birdie, lâu lắm không thấy cô nhỉ,” bà ta lên tiếng. Bà ta đang trả tiền cho một đôi tất vải rayon mà tôi dám cá là cỡ ngoại cỡ.
 
@@ -22,7 +22,7 @@ Ngay tại quầy, bà Pripp xốc quai chiếc túi xách màu vàng lên vai, 
 
 “Em ấy có chuyến đi xa. Frances và bà Tartt đang đi vắng,” tôi đáp. Với bà Pripp thì mọi lời nói đều dính liền thành một câu dài dằng dặc, nên người ta buộc phải chêm lời vào bất cứ khi nào có cơ hội. “Họ xuống Jackson có chút việc gia đình.”
 
-Bà Pripp nhíu mày, trông có vẻ phật ý ra mặt. “Ừ thì, cô ta có hé răng nửa lời với tôi về chuyện đi lại nào đâu, mà Trưởng ban Garnett thì cần phải nắm rõ ai đang nhận nuôi trẻ ở Viện mồ côi để còn điều chỉnh lại lịch trình chứ. Dạo này sau khi khối đứa trẻ được nhận nuôi thì ở đây toàn là các thiếu nữ lớn xác thôi, chưa kể là…”
+Bà Pripp nhíu mày, trông có vẻ phật ý ra mặt. “Ừ thì, cô ta có hé răng nửa lời với tôi về chuyện đi lại nào đâu, mà Trưởng ban Garnett thì cần phải nắm rõ ai đang đến trực ở Viện mồ côi để còn điều chỉnh lại lịch trình chứ. Dạo này sau khi khối đứa trẻ được nhận nuôi thì ở đây toàn là các thiếu nữ lớn xác thôi, chưa kể là…”
 
 “Tôi có việc phải làm đây, bà Pripp.” Trái tim tôi lúc này đập thình thịch như muốn nhảy thốc cả ra ngoài lồng ngực. “Tôi phải đi có việc gấp.”
 

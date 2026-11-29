@@ -52,7 +52,7 @@ Frances và Rory đang ngồi bên bàn ăn, nơi đã được dọn sẵn cho 
 
 “Chào buổi sáng, Birdie,” Rory nói. Trông anh ta rất vui khi gặp lại tôi. Hoặc có lẽ anh ta mừng vì Frances buộc phải ngừng nói chuyện một giây.
 
-“Chào buổi sáng, Bird,” Frances nói. Tóc nó được uốn gợn sóng hoàn hảo, thoa son đỏ thắm, nhưng vẫn mặc chiếc áo choàng tắm màu hồng dài có viền nhún ở cổ. Tôi ngồi xuống bên cạnh nó. “Tụi em đang bàn về sinh nhật của em đấy. Chị có tin là ba tuần nữa em sẽ tròn hai mươi mốt tuổi không? Gần như là một bà già rồi còn gì,” nó nói. Sau đó nó vỗ nhẹ lên cánh tay tôi: “<i>Xin lỗi nhé.</i>”
+“Chào buổi sáng, Bird,” Frances nói. Tóc nó được uốn gợn sóng hoàn hảo, thoa son đỏ thắm, nhưng vẫn mặc chiếc áo choàng tắm màu hồng dài có viền nhún ở cổ. Tôi ngồi xuống bên cạnh nó. “Tụi em đang bàn về sinh nhật của em đấy. Chị có tin là ba tuần nữa em sẽ tròn hai mươi hai tuổi không? Gần như là một bà già rồi còn gì,” nó nói. Sau đó nó vỗ nhẹ lên cánh tay tôi: “<i>Xin lỗi nhé.</i>”
 
 Hôm nay Rory thắt chiếc cà-vạt màu xanh thẫm khiến khuôn mặt anh ta trông rất tròn trịa. Quầng thâm viền quanh đôi mắt như thể anh ta hầu như không ngủ, và dù sở hữu gương mặt trẻ con, tôi vẫn có thể nhận ra anh ta lớn hơn Frances vài tuổi.
 
@@ -298,7 +298,7 @@ Frances giật mình: “Nhiều <i>lắm</i> đấy.”
 
 “Tấm séc tiền trợ cấp của bố vẫn còn tám tháng nữa mới đến kỳ.”
 
-Frances hít một hơi thật sâu rồi thở ra, cân nhắc điều đó. Cho đến lúc ấy, tôi vẫn nghĩ về việc Frances từ chối giống như nghĩ về ngày tận thế vậy, luôn có khả năng xảy ra, nhưng tôi không tin nó thành thật. Việc Frances đang đắn đo này còn tệ hơn cả lúc nó mỉm cười. Bộ Frances thực sự phải <i>suy nghĩ</i> xem có nên giúp đỡ gia đình mình hay không ư? Frances có hiểu điều gì sẽ xảy ra nếu nó từ chối không? Ngoài chuyện người ta sẽ cắt điện và chúng tôi không có tiền mua xăng để đi làm, gia đình còn nợ tiền thuế đất quá hạn hai năm cộng thêm bốn mươi ba đô-la rưỡi. Họ sẽ tịch thu nhà của chúng tôi giống như cách họ đã tịch thu nhà Tate, điều mà tôi đã cố tình không nói ra vì muốn Frances đồng ý mà không cần đến sự thật cay đắng đó. Thế mà Frances vẫn đang <i>suy nghĩ</i>, và tôi muốn hỏi nó rằng: <i>Trái tim em thực sự vô cảm đến thế sao, Frances?</i>
+Frances hít một hơi thật sâu rồi thở ra, cân nhắc điều đó. Cho đến lúc ấy, tôi vẫn nghĩ về việc Frances từ chối giống như nghĩ về ngày tận thế vậy, luôn có khả năng xảy ra, nhưng tôi không tin nó thành thật. Việc Frances đang đắn đo này còn tệ hơn cả lúc nó mỉm cười. Bộ Frances thực sự phải <i>suy nghĩ</i> xem có nên giúp đỡ gia đình mình hay không ư? Frances có hiểu điều gì sẽ xảy ra nếu nó từ chối không? Ngoài chuyện người ta sẽ cắt điện và chúng tôi không có tiền mua xăng để đi làm, gia đình còn quá hạn hai năm và nợ bốn mươi ba đô-la năm mươi xu. Họ sẽ tịch thu nhà của chúng tôi giống như cách họ đã tịch thu nhà Tate, điều mà tôi đã cố tình không nói ra vì muốn Frances đồng ý mà không cần đến sự thật cay đắng đó. Thế mà Frances vẫn đang <i>suy nghĩ</i>, và tôi muốn hỏi nó rằng: <i>Trái tim em thực sự vô cảm đến thế sao, Frances?</i>
 
 Tôi lên tiếng: “Biết gì không, nếu khó quyết định thế, chị sẽ tự đi hỏi Rory.”
 
@@ -334,7 +334,7 @@ Frances thở dài: “Thôi được, chị cứ ở lại dự sinh nhật em 
 
 Ở lại chắc chắn là lựa chọn an toàn nhất, ông Parkins đành phải đợi vậy. “Tám giờ chị sẽ sẵn sàng để đến viện mồ côi.” Tôi rất vui vì có thể làm cho Frances một việc nhỏ để đáp lại chuyện này. Những món nợ cứ khiến tâm can tôi bứt rứt không yên.
 
-Khi ngôi nhà chìm vào yên lặng và tôi nghe thấy tất cả các cửa phòng ngủ đã đóng lại, tôi rón rén bước qua hành lang và nằm xuống chiếc giường lò xo kêu cót két ở hiên ngủ cũ. Tôi đã mang theo ga và gối từ căn phòng ngột ngạt ấy sang đây nhưng người vẫn nóng bừng, thế là tôi cởi luôn chiếc váy ngủ ra và nằm trên nệm. Da thịt tôi nổi gai ốc khi một làn gió mùa hè thổi qua những tấm lưới chắn.
+Khi ngôi nhà chìm vào yên lặng và tôi nghe thấy tất cả các cửa phòng ngủ đã đóng lại, tôi rón rén bước qua hành lang và nằm xuống chiếc giường lò xo kêu cót két ở hiên ngủ cũ. Tôi đã mang theo ga và gối từ căn phòng ngột ngạt ấy sang đây nhưng người vẫn nóng bừng, thế là tôi cởi luôn chiếc váy ngủ ra và nằm khỏa thân trên nệm. Da thịt tôi nổi gai ốc khi một làn gió mùa hè thổi qua những tấm lưới chắn.
 
 <i>Mày sẽ sống ở Footely đến hết đời cho mà xem, Birdie ạ. Mày thậm chí còn chẳng thể sinh con.</i>
 

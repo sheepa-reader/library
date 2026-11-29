@@ -8,7 +8,7 @@
 
 <p class="para-en">After I’d sealed it up, I felt surer than ever that Meg at least needed to know her mother hadn’t abandoned her. Charlie took the envelope from me and pressed it to her chest, beseeching Mother Mary to get the letter to them, though by the end, it sounded more like a threat than a prayer. I couldn’t blame her. The most depraved details from Charlie’s story kept sneaking in my ear, the colored man crying for his mother, no more imbecile babies, the stationmaster’s billy club.</p>
 
-<p class="para-vi-sub">Niêm phong bức thư lại cẩn thận, tôi càng thêm vững tin vào quyết định của mình: ít nhất con bé Meg cũng có quyền được biết sự thật rằng mẹ ruột không hề nhẫn tâm bỏ rơi nó. Charlie đón lấy chiếc phong bì từ tay tôi rồi áp chặt lên ngực, thiết tha khẩn cầu Đức Mẹ phù hộ cho bức thư đến được tận tay họ, dẫu đến cuối câu, lời nguyện ấy nghe chẳng khác nào một lời đe dọa nanh nọc hơn là một lời cầu kinh sùng đạo. Tôi chẳng nỡ trách cô ấy. Những tình tiết man rợ và cay đắng nhất trong câu chuyện tủi nhục đêm qua của Charlie cứ văng vẳng bên tai tôi: người đàn ông da màu gục khóc gọi mẹ trong vũng máu, lời tuyên bố diệt chủng không để những người đàn bà như cô sinh thêm những đứa trẻ đần độn nữa, và chiếc dùi cui điện tàn bạo trên tay tên trưởng ga.</p>
+<p class="para-vi-sub">Niêm phong bức thư lại cẩn thận, tôi càng thêm vững tin vào quyết định của mình: ít nhất con bé Meg cũng có quyền được biết sự thật rằng mẹ ruột không hề nhẫn tâm bỏ rơi nó. Charlie đón lấy chiếc phong bì từ tay tôi rồi áp chặt lên ngực, thiết tha khẩn cầu Đức Mẹ phù hộ cho bức thư đến được tận tay họ, dẫu đến cuối câu, lời nguyện ấy nghe chẳng khác nào một lời đe dọa nanh nọc hơn là một lời cầu kinh sùng đạo. Tôi chẳng nỡ trách cô ấy. Những tình tiết man rợ và cay đắng nhất trong câu chuyện tủi nhục đêm qua của Charlie cứ văng vẳng bên tai tôi: người đàn ông da màu gục khóc gọi mẹ trong vũng máu, lời tuyên bố diệt chủng không để những người đàn bà như cô sinh thêm những đứa trẻ đần độn nữa, và chiếc dùi cui tàn bạo trên tay tên trưởng ga.</p>
 
 <p class="para-en">He used it.</p>
 
@@ -864,7 +864,7 @@
 
 <p class="para-en">Charlie came up the hall, her apron already filthy from unloading the barn. I’d be riding to town with them to send a tenner to Mrs. Tartt’s sister to let her know they were coming.</p>
 
-<p class="para-vi-sub">Charlie từ phía sau vườn bước vào hành lang, chiếc tạp dề bám đầy bụi bặm vì vừa hì hục dỡ đống đồ đạc dưới chuồng ngựa. Tôi sẽ tháp tùng hai mẹ con họ ra ga thị trấn để tiện thể ghé bưu điện gửi mười đô la tiền điện chuyển tiền cho bà dì Lulu ở Jackson để báo tin cho người ta chuẩn bị đón tiếp.</p>
+<p class="para-vi-sub">Charlie từ phía sau vườn bước vào hành lang, chiếc tạp dề bám đầy bụi bặm vì vừa hì hục dỡ đống đồ đạc dưới chuồng ngựa. Tôi sẽ tháp tùng hai mẹ con họ ra ga thị trấn để tiện thể ghé bưu điện gửi bức điện mười từ cho bà dì Lulu ở Jackson để báo tin cho người ta chuẩn bị đón tiếp.</p>
 
 <p class="para-en">“If you don’t mind,” Charlie said, handing me a folded piece of paper, “could you send a telegram for me too? It’s to a friend who might be interested in boarding with us.”</p>
 

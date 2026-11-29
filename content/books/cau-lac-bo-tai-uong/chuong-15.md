@@ -2,7 +2,7 @@
 
 # CHƯƠNG 13
 
-<span class="SANS_Helvetica_Neue_LT_Pro_35_Thin_11s">V</span>ào ngày mùng bảy tháng Tám, tôi thức dậy trước tất cả mọi người. Ánh sáng hồng dịu dàng đang rọi qua những ô cửa sổ bám đầy bụi bẩn. Tôi ngước nhìn những vết ố nước, ông già Knox đáng thương, cùng bầy cún con đang trôi dạt trong dòng nước. Nhưng sáng nay tôi không để những câu chuyện cũ kỹ ấy cuốn mình đi đâu, không đời nào. Hôm nay là Ngày Xem Mắt. Và con bé Nutmeg này đã tự lên sẵn cho mình vài kế hoạch.
+<span class="SANS_Helvetica_Neue_LT_Pro_35_Thin_11s">V</span>ào ngày mùng bảy tháng Tám, tôi thức dậy trước tất cả mọi người. Ánh sáng hồng dịu dàng đang rọi qua những ô cửa sổ bám đầy bụi bẩn. Tôi ngước nhìn những vết ố nước, ông già Noel đáng thương, cùng bầy cún con đang trôi dạt trong dòng nước. Nhưng sáng nay tôi không để những câu chuyện cũ kỹ ấy cuốn mình đi đâu, không đời nào. Hôm nay là Ngày Xem Mắt. Và con bé Nutmeg này đã tự lên sẵn cho mình vài kế hoạch.
 
 Tôi đã vắt óc suy nghĩ đủ mọi cách để khiến cái thân hình nhỏ bé còi cọc của mình được người ta chú ý. Việc đầu tiên tôi làm là thêm vào những tấm thiệp Ngày Xem Mắt một nét đặc biệt. Tôi chẳng biết thư từ mất bao lâu mới tới nơi, nhưng ở chỗ đáng lẽ tôi phải điền <i>TRẺ SƠ SINH</i> <span class="ePub-I-U">2</span>, thì tôi lại sửa thành <span class="ePub-I-U">10</span>. Mười đứa trẻ sơ sinh, con số đó chắc chắn sẽ thu hút được một đám đông. Tôi cũng bắt đầu tập luyện những biểu cảm lấy lòng trên gương mặt mình, nghiêng đầu qua lại thật dễ thương. Hoặc nếu không thì tôi cố làm ra vẻ một đứa con gái cứng cỏi, ưỡn ngực lên, cứ như thể mình có thể hái bông hay bổ củi phăng phăng vậy. Kiểu biểu cảm nào sẽ tùy thuộc vào nhu cầu cụ thể của từng gia đình.
 
@@ -24,11 +24,11 @@ Sau đó tôi sẽ hạ nhiệt màn chào mời này xuống và khẽ bảo: �
 
 Đó là trường hợp có người đàng hoàng thực sự ghé qua chỗ tôi. Còn nếu đó là kẻ tồi tệ, đám con gái lớn chúng tôi có thừa ngón nghề để dọa chúng chạy mất dép. Và những kẻ như thế cũng xuất hiện ở đây đấy, những kẻ chỉ muốn tìm kiếm lao động ngoài đồng hay một đứa người ở trong nhà. Cứ giở chứng làm càn lên như một đứa lên cơn điên hoặc tè dầm ra quần là bọn chúng sẽ chuồn thẳng ngay tắp lự. Các bậc cha mẹ ghét cay ghét đắng đứa trẻ tè dầm, đó là sự thật trăm phần trăm.
 
-Ngay khi bà Mildred mở khóa cửa phòng đám con gái lớn vào sáng nay, tôi liền thoăn thoắt chạy xuống lầu và xách nước đổ đầy các xô cho bồn tắm ở ngoài hiên sau. Chẳng có ích gì khi phải tắm gội nếu bạn đứng thứ ba hoặc thứ tư trong hàng chờ, nước lúc đó sẽ đục ngầu như bát nước luộc thịt. Trước khi những đứa khác kịp bước vào, tóc tôi đã được chải gọn gàng, diện chiếc váy trắng đi lễ Chủ Nhật, dải ruy-băng sau lưng thắt thành hình chiếc nơ ngay ngắn. Và dẫu cho tôi có hơi lớn tuổi và tay chân có hơi khẳng khiu, thì tôi chắc chắn vẫn thơm tho hơn con Dorella nhiều.
+Ngay khi mụ Béo (Pripp) mở khóa cửa phòng đám con gái lớn vào sáng nay, tôi liền thoăn thoắt chạy xuống lầu và xách nước đổ đầy các xô cho bồn tắm ở ngoài hiên sau. Chẳng có ích gì khi phải tắm gội nếu bạn đứng thứ ba hoặc thứ tư trong hàng chờ, nước lúc đó sẽ đục ngầu như bát nước luộc thịt. Trước khi những đứa khác kịp bước vào, tóc tôi đã được chải gọn gàng, diện chiếc váy trắng đi lễ Chủ Nhật, dải ruy-băng sau lưng thắt thành hình chiếc nơ ngay ngắn. Và dẫu cho tôi có hơi lớn tuổi và tay chân có hơi khẳng khiu, thì tôi chắc chắn vẫn thơm tho hơn con Dorella nhiều.
 
 Bụng dạ tôi đau quặn thắt lại vì nôn nóng ngóng đợi buổi chiều bắt đầu. Tôi lo rằng Garnett có thể đổi ý không cho phép tôi tham gia. Và ngay cả khi Garnett có cho phép tôi tham gia đi chăng nữa, thì cuối cùng bà ta vẫn có thể rỉ tai những lời cay nghiệt về tôi cho họ biết và khiến họ đổi ý.
 
-Hôm nay, Frances lại là người bê phần thức ăn nhão nhoét của tôi vào thay cho bà Mildred. Frances diện nguyên một bộ đồ màu xanh hải quân quá mức trang trọng với chiếc khăn quàng cổ đỏ trắng thắt quanh cái cổ ngỗng của cô. Frances cười toét miệng, cứ như thể có ai trả tiền thuê cô làm vậy.
+Hôm nay, Frances lại là người bê phần thức ăn nhão nhoét của tôi vào thay cho mụ Béo (Pripp). Frances diện nguyên một bộ đồ màu xanh hải quân quá mức trang trọng với chiếc khăn quàng cổ đỏ trắng thắt quanh cái cổ ngỗng của cô. Frances cười toét miệng, cứ như thể có ai trả tiền thuê cô làm vậy.
 
 “Tôi nghe nói hôm nay chúng ta đón lượng khách đông hơn bình thường tại Ngày Xem Mắt đấy,” Frances nói. “Chắc là vì tên tuổi của Garnett xuất hiện trên khắp các mặt báo nhờ giải thưởng từ thiện đó mà.”
 
@@ -48,7 +48,7 @@ Tôi biết mình chẳng có chút cơ hội nào trước lũ trẻ tập đi 
 
 “Và nếu trông bọn họ quá gớm ghiếc,” tôi nghe thấy Dorella rỉ tai Fanny, con bé mới chân ướt chân ráo vào đây, “mày cứ hỏi xem họ có phiền nếu mày mang một nửa dòng máu da màu bên đằng mẹ không.”
 
-“Tao nghe thấy hết đấy, Dorella,” bà Mildred lên tiếng. “Tụi bay tốt nhất là đừng có giở trò làm loạn vào ngày hôm nay.”
+“Tao nghe thấy hết đấy, Dorella,” mụ Béo (Pripp) lên tiếng. “Tụi bay tốt nhất là đừng có giở trò làm loạn vào ngày hôm nay.”
 
 Dorella cãi lại: “Biết đâu tụi này làm mà cũng biết đâu tụi này không làm thì sao.”
 
@@ -96,7 +96,7 @@ Tôi nhìn người mẹ. Trái tim tôi đập thình thịch trong lồng ng�
 
 “Meg, cái tên nghe thật đáng yêu,” bà dịu dàng cất lời. Bà toát lên vẻ hiền từ và linh tính mách bảo tôi rằng bà nấu ăn rất ngon, chỉ bấy nhiêu thôi là quá đủ với tôi rồi. “Cháu bao nhiêu tuổi rồi, cô bé?”
 
-“Cháu mười tuổi rưỡi, thưa bác.”
+“Cháu mười một tuổi rưỡi, thưa bác.”
 
 “Ồ, đôi mắt xanh của cháu đẹp quá, Meg,” bà nói, nhìn sâu vào mắt tôi. “Mắt cháu trong veo như nhìn thấu tâm can người ta vậy.” Dù nét mặt dịu hiền, tôi nhận thấy bà trông rất mệt mỏi, dường như chẳng mấy khi được ngủ đủ giấc vì luôn phải lo toan cho người khác.
 
@@ -222,7 +222,7 @@ Garnett không hề lỡ một nhịp nào: “Mời hai người ra phòng khá
 
 “Tôi e đó là quy trình bắt buộc,” Garnett đáp. “Hai người cũng cần gặp thanh tra, và chỉ <i>khi đó</i> hai người mới có thể tiến hành Cuộc Nói Chuyện Đặc Biệt.”
 
-Nhưng đúng lúc đó bà Mildred đang bước tới, dẫn theo ông thanh tra.
+Nhưng đúng lúc đó mụ Béo (Pripp) đang bước tới, dẫn theo ông thanh tra.
 
 “Garnett, muộn rồi, tôi chuẩn bị về đây, ồ!” ông thanh tra cất lời. “Tôi không thấy hai vị bước vào.”
 
@@ -230,7 +230,7 @@ Người phụ nữ nhìn ông ta và mỉm cười theo một cách khác hẳn
 
 Ông thanh tra liếc nhìn vóc dáng kiều diễm của cô ta. Cứ tin là tôi đang theo dõi từng cử chỉ một đấy. “Vậy chúng ta tiến hành làm thủ tục cho hai người nhé,” ông ta nói. “Tôi chỉ cần hỏi hai vị vài câu ngắn gọn thôi.”
 
-Garnett nhìn ra cửa như thể muốn lôi xềnh xệch những con người này ra ngoài. Bà ta bước lên chắn trước mặt bà Mildred: “Tôi rất tiếc, nhưng e là cô bé này không thể nhận nuôi được. Có lẽ hai người nên xem xét…”
+Garnett nhìn ra cửa như thể muốn lôi xềnh xệch những con người này ra ngoài. Bà ta bước lên chắn trước mặt mụ Béo (Pripp): “Tôi rất tiếc, nhưng e là cô bé này không thể nhận nuôi được. Có lẽ hai người nên xem xét…”
 
 “Tại sao lại không?” người phụ nữ ngắt lời.
 
@@ -240,19 +240,19 @@ Garnett nhìn ra cửa như thể muốn lôi xềnh xệch những con người
 
 “Tôi e mọi chuyện đã được quyết định rồi,” Garnett lạnh lùng nói. “Chương trình lao động mới là lựa chọn tốt nhất cho một đứa trẻ như Meg.”
 
-“Dù vậy đi chăng nữa, Garnett, tôn chỉ hoạt động của chúng ta ở đây là tìm gia đình nhận nuôi cho các cháu,” bà Mildred cất tiếng.
+“Dù vậy đi chăng nữa, Garnett, tôn chỉ hoạt động của chúng ta ở đây là tìm gia đình nhận nuôi cho các cháu,” mụ Béo (Pripp) cất tiếng.
 
-Garnett quay ngoắt lại trừng mắt nhìn bà Mildred: “Và bổn phận chính của bà là ở trong bếp với người làm.” Bà Mildred há hốc miệng, nhưng rồi chỉ lắc đầu ngao ngán bước ra ngoài.
+Garnett quay ngoắt lại trừng mắt nhìn mụ Béo (Pripp): “Và bổn phận chính của bà là ở trong bếp với người làm.” Bà Mildred há hốc miệng, nhưng rồi chỉ lắc đầu ngao ngán bước ra ngoài.
 
 Tôi cảm thấy mặt đất như đang sụt lún dưới chân mình. Tôi nhìn Frances, nhưng cô ta đã mất hết dũng khí. Đứa bé trên tay cô ta càng khóc thét dữ dội hơn và giằng lấy chiếc khăn quàng cổ đỏ trắng.
 
 “Nào,” Garnett tiếp tục, “chúng tôi còn vài cô bé rất ngoan ngoãn khác để hai vị lựa chọn, chúng ta đi dọc theo hàng này nhé.”
 
-Nhưng trước khi Garnett kịp làm điều đó, bà Mildred đã quay trở lại với một cuốn sổ tay nhỏ bìa đỏ trên bàn tay nhăn nheo. Bà hắng giọng đọc to: “Điều một sửa đổi: Ưu tiên hàng đầu của Viện Mồ côi Nữ sinh Hạt Lafayette là sắp xếp cho các bé gái vào một gia đình nhận nuôi phù hợp. Chỉ khi không thể tìm được gia đình, đứa trẻ mới được ghi danh vào chương trình lao động.”
+Nhưng trước khi Garnett kịp làm điều đó, mụ Béo (Pripp) đã quay trở lại với một cuốn sổ tay nhỏ bìa đỏ trên bàn tay nhăn nheo. Bà hắng giọng đọc to: “Điều một sửa đổi: Ưu tiên hàng đầu của Viện Mồ côi Nữ sinh Hạt Lafayette là sắp xếp cho các bé gái vào một gia đình nhận nuôi phù hợp. Chỉ khi không thể tìm được gia đình, đứa trẻ mới được ghi danh vào chương trình lao động.”
 
 Bà Pripp thốt lên: “Ủa,” cứ như đây là điều khoản hoàn toàn mới mẻ với bà ta vậy. Tôi có cảm giác mình đang bước đi chênh vênh trên dây thừng.
 
-“Chà, tôi nghĩ tôi phải đồng ý với bà Mildred thôi, Garnett. Con bé hoàn toàn đủ điều kiện,” ông thanh tra lên tiếng.
+“Chà, tôi nghĩ tôi phải đồng ý với mụ Béo (Pripp) thôi, Garnett. Con bé hoàn toàn đủ điều kiện,” ông thanh tra lên tiếng.
 
 “Tốt quá, chúng tôi sẽ nhận nuôi con bé,” người phụ nữ nói, nghe êm tai làm sao. Nhưng tôi không dám mừng vội, Chúa biết là mọi chuyện vẫn chưa ngã ngũ đâu.
 
@@ -298,17 +298,17 @@ Garnett giật nảy mình: “Không, điều đó không bắt buộc, anh kh�
 
 Trong lúc họ ký giấy tờ, người phụ nữ hỏi tôi có đồ đạc gì cần thu dọn không.
 
-“Chỉ có vài món thôi ạ. Tội nghiệp con bé, lúc đến đây trên người chẳng có gì ngoài manh áo rách,” bà Mildred nói.
+“Chỉ có vài món thôi ạ. Tội nghiệp con bé, lúc đến đây trên người chẳng có gì ngoài manh áo rách,” mụ Béo (Pripp) nói.
 
 Bà Mildred dắt tôi ra nhà vệ sinh ngoài trời và tôi sử dụng cái nơi tồi tàn ấy lần cuối cùng trong đời. Trên đường quay lại, tôi tạt vào văn phòng chộp lấy tập tranh chân dung mấy người phụ nữ để nhớ mặt mà tránh xa nếu có tình cờ gặp lại trên phố. Tôi nhét chúng vào trong cạp quần lót để cất giấu cho an toàn.
 
-Sau đó, bà Mildred ôm chầm lấy tôi vào lòng, nghẹn ngào: “Chúa ban phước và che chở cho cháu. Thành thật mà nói, bà không dám tin là cháu lại thoát khỏi nơi này được đấy, Meg.”
+Sau đó, mụ Béo (Pripp) ôm chầm lấy tôi vào lòng, nghẹn ngào: “Chúa ban phước và che chở cho cháu. Thành thật mà nói, bà không dám tin là cháu lại thoát khỏi nơi này được đấy, Meg.”
 
 Tôi bảo bà: “Cháu cũng không tin nổi đâu ạ, thưa bà.”
 
 Frances đưa cho tôi một chiếc túi giấy đựng chiếc váy thường ngày và váy lót của tôi. Cô khẽ vỗ nhẹ lên tay tôi mà cố không chạm vào người tôi, chắc sợ bị trách phạt vì dính líu đến chuyện này: “Chúc may mắn nhé, Meg,” cô thì thầm. “Chị Birdie sẽ mừng lắm khi nghe tin này đấy.”
 
-Và tựa như trong một giấc mơ, cả ba chúng tôi bước ra sảnh trước. Tôi liếc nhìn tấm bảng nội quy kỳ quặc lần cuối cùng. <i>Ước gì</i> <i>cậu có ở đây để nhìn thấy cảnh này, Ava</i>, tôi thầm nhủ. <i>Cả chị Birdie nữa.</i> Tôi quay đầu lại và nhìn thấy những đứa trẻ lớn còn lại đang lặng lẽ lủi thủi bước lên cầu thang. Phía sau lưng họ, bà Mildred cất tiếng: “Không khéo ông ấy lại mừng rỡ lắm khi nghe tin về con bé Meg ấy chứ?”
+Và tựa như trong một giấc mơ, cả ba chúng tôi bước ra sảnh trước. Tôi liếc nhìn tấm bảng nội quy kỳ quặc lần cuối cùng. <i>Ước gì</i> <i>cậu có ở đây để nhìn thấy cảnh này, Ava</i>, tôi thầm nhủ. <i>Cả chị Birdie nữa.</i> Tôi quay đầu lại và nhìn thấy những đứa trẻ lớn còn lại đang lặng lẽ lủi thủi bước lên cầu thang. Phía sau lưng họ, mụ Béo (Pripp) cất tiếng: “Không khéo ông ấy lại mừng rỡ lắm khi nghe tin về con bé Meg ấy chứ?”
 
 Và Garnett hỏi cộc lốc: “Ai cơ?”
 
@@ -320,4 +320,4 @@ Chúng tôi bước ra hiên trước và tôi nhìn thấy mặt ngoài của c
 
 Rồi ông khởi động cỗ máy gầm lên êm ru, và tôi cảm nhận được những rung chuyển nhẹ nhàng bên dưới thân xe. Khi xe từ từ lăn bánh, tôi quỳ gối nhìn qua cửa sổ kính phía sau. Garnett đang đứng trơ trọi trên bậc thềm trước cửa, ánh mắt lạnh lẽo dán chặt vào chúng tôi. Cẩn thận để cha mẹ nuôi mới không nhìn thấy, tôi giơ cao ngón tay giữa lên thật dứt khoát đúng như những gì tôi từng toan tính trong đầu. Tôi mỉm cười và Garnett giật mình nhẹ một cái, cứ như thể tôi vừa giáng cho bà ta một cái tát cuối cùng vào mặt vậy.
 
-Rồi tôi nhìn tất cả cứ thế lùi xa dần: viện mồ côi cũ, bà Mildred, con Dorella, Kẻ Đạo Đức Giả. Ai mà ngờ Frances bỗng nhiên lại đứng về phe tôi cơ chứ. Nhưng khi ngôi nhà màu xanh dần khuất xa, lồng ngực tôi bỗng nhiên thấy hụt hẫng đến nghẹn ngào. <i>Mẹ sẽ về ngay.</i> Tôi đã từng lấy mẩu phấn nắn nót viết câu đó lên tường phòng khi mẹ đến tìm tôi. Nhưng những người mẹ thì chẳng bao giờ quay lại, chưa từng có đâu, Meg à. Ava đã đi rồi, và Birdie cũng đi rồi. Tất cả bọn họ đều đã đi xa. Khi chiếc xe rẽ hướng để rời khỏi Oxford, tôi vẫn còn thoáng thấy hai kim đồng hồ trên đỉnh tháp tòa án nhô lên qua những tán cây sồi cổ thụ, cho đến khi hình ảnh đó cũng tan biến hoàn toàn.
+Rồi tôi nhìn tất cả cứ thế lùi xa dần: viện mồ côi cũ, mụ Béo (Pripp), con Dorella, Kẻ Đạo Đức Giả. Ai mà ngờ Frances bỗng nhiên lại đứng về phe tôi cơ chứ. Nhưng khi ngôi nhà màu xanh dần khuất xa, lồng ngực tôi bỗng nhiên thấy hụt hẫng đến nghẹn ngào. <i>Con sẽ quay lại ngay.</i> Tôi đã từng lấy mẩu phấn nắn nót viết câu đó lên tường phòng khi mẹ đến tìm tôi. Nhưng những người mẹ thì chẳng bao giờ quay lại, chưa từng có đâu, Meg à. Ava đã đi rồi, và Birdie cũng đi rồi. Tất cả bọn họ đều đã đi xa. Khi chiếc xe rẽ hướng để rời khỏi Oxford, tôi vẫn còn thoáng thấy hai kim đồng hồ trên đỉnh tháp tòa án nhô lên qua những tán cây sồi cổ thụ, cho đến khi hình ảnh đó cũng tan biến hoàn toàn.

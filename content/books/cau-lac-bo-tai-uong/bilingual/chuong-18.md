@@ -272,7 +272,7 @@
 
 <p class="para-en">“Franny …” The room and the smell of something rotten shut me up. There were two twin beds with blue plaid bedspreads, the closest one unmade. Over each headboard was an illustration of a happy little boy fishing. This was the only thing that made sense. On the other bed, the bedside tables, a blue stuffed chair, a desk, and the floor sat dirty plates smeared with crusted gravy, corners of sandwiches, moldy soups, paper bags with greasy stains. Both windows were open, which I reckon was why we hadn’t smelled it in the hall, but the sills were lined with milk-ringed glasses and coffee cups and old juice glasses. On the desk in the far corner was a foot-tall pile of newspapers and piles of unopened mail and drippy inkpots. I wondered if some of those were from me or Mama. The doors of the wardrobe stood open. A single striped tie drooped off a hanger, and in the bottom was a pair of scuffed-up brown shoes.</p>
 
-<p class="para-vi-sub">“Franny…” Căn phòng và mùi gì đó ẩm mốc, chua loét xộc ra khiến tôi nghẹn lời. Có hai chiếc giường đơn trải ga ca-rô xanh, chiếc ở gần chưa được dọn dẹp. Phía trên đầu giường là bức tranh vẽ một cậu bé tươi cười đang câu cá. Đó là thứ duy nhất còn bình thường trong phòng. Trên chiếc giường kia, trên bàn cạnh giường, trên chiếc ghế vải xanh, trên bàn làm việc và vương vãi khắp sàn nhà là la liệt những chiếc đĩa bẩn bám đầy nước sốt đã khô cứng, những mẩu bánh mì khô khốc, súp mốc meo, những túi giấy dính dầu mỡ. Cả hai cửa sổ đều mở toang, có lẽ đó là lý do tại sao chúng tôi không ngửi thấy thứ mùi này ở ngoài hành lang, nhưng bệ cửa sổ thì chất đầy những cốc sữa cặn, tách cà phê và ly nước quả cũ. Trên chiếc bàn trong góc là một chồng báo cao cả thước cùng đống phong bì chưa bóc và những lọ mực bị chảy lem nhem. Tôi tự hỏi liệu có bức thư nào trong số đó là của gia đình tôi hay của Charlie Lefleur không. Cửa tủ quần áo mở toang hoác. Một chiếc cà-vạt kẻ sọc trơ trọi buông thõng từ chiếc móc áo, và dưới đáy tủ là một đôi giày da nâu sờn rách.</p>
+<p class="para-vi-sub">“Franny…” Căn phòng và mùi gì đó ẩm mốc, chua loét xộc ra khiến tôi nghẹn lời. Có hai chiếc giường đơn trải ga ca-rô xanh, chiếc ở gần chưa được dọn dẹp. Phía trên đầu giường là bức tranh vẽ một cậu bé tươi cười đang câu cá. Đó là thứ duy nhất còn bình thường trong phòng. Trên chiếc giường kia, trên bàn cạnh giường, trên chiếc ghế vải xanh, trên bàn làm việc và vương vãi khắp sàn nhà là la liệt những chiếc đĩa bẩn bám đầy nước sốt đã khô cứng, những mẩu bánh mì khô khốc, súp mốc meo, những túi giấy dính dầu mỡ. Cả hai cửa sổ đều mở toang, có lẽ đó là lý do tại sao chúng tôi không ngửi thấy thứ mùi này ở ngoài hành lang, nhưng bệ cửa sổ thì chất đầy những cốc sữa cặn, tách cà phê và ly nước quả cũ. Trên chiếc bàn trong góc là một chồng báo cao cả thước cùng đống phong bì chưa bóc và những lọ mực bị chảy lem nhem. Tôi tự hỏi liệu có bức thư nào trong số đó là của tôi hay của mẹ không. Cửa tủ quần áo mở toang hoác. Một chiếc cà-vạt kẻ sọc trơ trọi buông thõng từ chiếc móc áo, và dưới đáy tủ là một đôi giày da nâu sờn rách.</p>
 
 <p class="para-en">Frances looked back at me, her face still a splotchy red and white. I put my hand on her shoulder, wishing I could take away some of her hurt.</p>
 
@@ -414,7 +414,7 @@
 
 <p class="para-en">“Five,” she said. She sounded frustrated. “When he finally got home, his clothes plumb hung off him. He had marks up his arms from all the injections.” She wrung her hands. “He was so different. He didn’t smile or laugh anymore. He drew back if I tried to touch him. When he left for Baylor, he wouldn’t look either one of us in the eye. He’s never been able to forgive me for it.”</p>
 
-<p class="para-vi-sub">“Năm tháng,” bà đáp, giọng nghẹn lại: “Khi nó được về nhà, quần áo trên người nó rộng thùng thình. Hai cánh tay chi chít vết tích từ những mũi kim tiêm.” Bà vặn vẹo hai bàn tay vào nhau: “Nó <i>thay đổi hoàn toàn</i>. Nó chẳng còn cười đùa gì nữa. Nó giật tay lại mỗi khi bác toan chạm vào người nó. Khi nó lên học ở Baylor, nó thậm chí chẳng thèm nhìn thẳng vào mắt bố mẹ . Từ dạo đó đến nay, nó chưa từng tha thứ cho bác vì chuyện ấy.”</p>
+<p class="para-vi-sub">“Năm tháng,” bà đáp, giọng nghẹn lại: “Khi nó được về nhà, quần áo trên người nó rộng thùng thình. Hai cánh tay chi chít vết tích từ những mũi kim tiêm.” Bà vặn vẹo hai bàn tay vào nhau: “Nó <i>thay đổi hoàn toàn</i>. Nó chẳng còn cười đùa gì nữa. Nó giật tay lại mỗi khi bác toan chạm vào người nó. Khi nó lên học ở Baylor, nó thậm chí chẳng thèm nhìn thẳng vào mắt bố mẹ. Từ dạo đó đến nay, nó chưa từng tha thứ cho bác vì chuyện ấy.”</p>
 
 <p class="para-en">She offered me the bottle, but I waved it away. I thought about how trapped Rory had looked, but maybe I’d seen shame too. Despite everything that’d happened, I thought, Poor Rory.</p>
 
@@ -674,7 +674,7 @@
 
 <p class="para-en">“I like the store-bought kind better.”</p>
 
-<p class="para-vi-sub">“Con thích kem mua ở cửa hàng hơn mẹ ạ.”</p>
+<p class="para-vi-sub">“Con thích kem mua ở cửa hàng hơn chị ạ.”</p>
 
 <p class="para-en">“What are those?” I said, pointing to a thing.</p>
 

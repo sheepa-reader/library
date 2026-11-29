@@ -82,7 +82,7 @@
 
 <p class="para-en">That day, Miss Garnett caught me by the arm and told me to follow her down to the office. I thought, Lord, what now. I had never seen a girl go in the little office before, only that bookkeeper lady who they say flew the coop. Went to volunteer at the Flower Club or something, oh it was a big fuss with the ladies. Miss Garnett sat me down at the grown-person desk and set a bag of pennies from the donate box in front of me and told me to count.</p>
 
-<p class="para-vi-sub">Hôm ấy, Garnett tóm lấy cánh tay tôi và bảo tôi lẽo đẽo theo bà xuống phòng làm việc. Tôi thầm nghĩ: Chúa ơi, lại chuyện quái gì nữa đây. Tôi chưa từng thấy đứa con gái nào bước vào căn phòng làm việc nhỏ bé ấy trước đây, ngoại trừ người phụ nữ kế toán mà người ta đồn là đã cao chạy xa bay. Đi làm tình nguyện ở Liên minh Chống Tệ nạn Xã hội Mississippi gì đấy, ồ, các bà ấy làm rùm beng cả lên. Garnett bắt tôi ngồi xuống chiếc bàn làm việc của người lớn, đặt trước mặt tôi một túi xu từ hộp tiền quyên góp và bảo tôi: “Đếm đi.”</p>
+<p class="para-vi-sub">Hôm ấy, Garnett tóm lấy cánh tay tôi và bảo tôi lẽo đẽo theo bà xuống phòng làm việc. Tôi thầm nghĩ: Chúa ơi, lại chuyện quái gì nữa đây. Tôi chưa từng thấy đứa con gái nào bước vào căn phòng làm việc nhỏ bé ấy trước đây, ngoại trừ người phụ nữ kế toán mà người ta đồn là đã cao chạy xa bay. Đi làm tình nguyện ở Câu lạc bộ Hoa gì đấy, ồ, các bà ấy làm rùm beng cả lên. Garnett bắt tôi ngồi xuống chiếc bàn làm việc của người lớn, đặt trước mặt tôi một túi xu từ hộp tiền quyên góp và bảo tôi: “Đếm đi.”</p>
 
 <p class="para-en">Even if Miss Garnett treated me awful, I thought she picked me for the task because I have a good head on my shoulders and that is what gets you places in life, sister. But ended up it was because Miss Garnett takes a special interest in me. In the future I would prefer not to have a special interest taken in me.</p>
 
@@ -148,7 +148,7 @@
 
 <p class="para-en">Ava said, Fried ham with cheese grits, johnnycakes, chocolate bars, hard candies, them little pies with the cream inside.</p>
 
-<p class="para-vi-sub">Ava thì thầm: “Thịt xông khói chiên ăn cùng cháo bột ngô phô mai, bánh mì ngô chiên, kẹo sô-cô-la, kẹo cứng, mấy cái bánh nhỏ nhân kem ở bên trong.”</p>
+<p class="para-vi-sub">Ava thì thầm: “Thịt giăm bông chiên ăn cùng cháo bột ngô phô mai, bánh mì ngô chiên, kẹo sô-cô-la, kẹo cứng, mấy cái bánh nhỏ nhân kem ở bên trong.”</p>
 
 <p class="para-en">First thing I want is fried chicken, I said, with meat gravy and a box of Cracker Jack, and I don’t care what they say, I am not bothering with vegetables.</p>
 
@@ -184,7 +184,7 @@
 
 <p class="para-en">Girls, stand still and erect. I have an important announcement, Miss Garnett said one day when I had been here about six or so months. As chairlady of the Orphan Children Committee, and she pointed to a gold pin she wore on her dress, I am proud to announce that girls who have not been placed by their twelfth birthday and don’t seem likely to be, and here she gave me and Ava a look that could shave ice, will be sent to work for the Biloxi Canning Corporation down on the coast. They will provide your housing on premises and you will attend a school and learn a valuable skill in a good Christian environment—I said still and erect, Ava—and you will even receive a wage for your work.</p>
 
-<p class="para-vi-sub">“Các cô bé, hãy đứng thẳng và nghiêm túc. Ta có một thông báo quan trọng đây,” Garnett cất lời vào một ngày khi tôi ở đây được chừng sáu tháng. “Với tư cách là Trưởng ban điều hành Ủy ban Trẻ em Mồ côi,” và bà chỉ vào chiếc huy hiệu vàng cài trên váy, “ta tự hào thông báo rằng những đứa trẻ chưa được nhận nuôi khi tròn mười tuổi và có vẻ như sẽ chẳng đời nào được nhận nuôi nữa,” đoạn bà liếc nhìn tôi và Ava một cái lạnh thấu xương, “sẽ được đưa xuống vùng bờ biển để làm việc cho Tập đoàn Đóng hộp Biloxi. Họ sẽ lo chỗ ở ngay tại khuôn viên cho các cháu, các cháu sẽ được đi học và học lấy một kỹ năng quý giá trong một môi trường Ki-tô giáo lành mạnh… ta đã bảo đứng <i>nghiêm túc</i> rồi cơ mà, Ava… và các cháu thậm chí còn nhận được tiền công cho sức lao động của mình nữa.”</p>
+<p class="para-vi-sub">“Các cô bé, hãy đứng thẳng và nghiêm túc. Ta có một thông báo quan trọng đây,” Garnett cất lời vào một ngày khi tôi ở đây được chừng sáu tháng. “Với tư cách là Trưởng ban điều hành Ủy ban Trẻ em Mồ côi,” và bà chỉ vào chiếc huy hiệu vàng cài trên váy, “ta tự hào thông báo rằng những đứa trẻ chưa được nhận nuôi khi tròn mười hai tuổi và có vẻ như sẽ chẳng đời nào được nhận nuôi nữa,” đoạn bà liếc nhìn tôi và Ava một cái lạnh thấu xương, “sẽ được đưa xuống vùng bờ biển để làm việc cho Tập đoàn Đóng hộp Biloxi. Họ sẽ lo chỗ ở ngay tại khuôn viên cho các cháu, các cháu sẽ được đi học và học lấy một kỹ năng quý giá trong một môi trường Ki-tô giáo lành mạnh… ta đã bảo đứng <i>nghiêm túc</i> rồi cơ mà, Ava… và các cháu thậm chí còn nhận được tiền công cho sức lao động của mình nữa.”</p>
 
 <p class="para-en">Boy, you should have seen those charity ladies light up when Miss Garnett made her speech. They said, When jobs are so hard to come by these days! Some even clapped their hands like they were at a circus show because by damn they come here to Hold Babies and do not need us big girls interrupting their Baby-Rocking Time. And Miss Garnett was slicing good now, talking about the unwed mother, how it is bred into them, that feebleminded business, all we need is our girls turning into one themselves and leaving their own children to starve.</p>
 
@@ -230,7 +230,7 @@
 
 <p class="para-en">How do you know, you are no fortune teller. Maybe she’s riding here this very minute. Maybe her motorcar broke down. Maybe she has just been waiting on a thing to come in. But even I could hear the old list of excuses thinning.</p>
 
-<p class="para-vi-sub">“Sao mày lại biết được, mày có phải thầy bói đâu cơ chứ. Biết đâu mẹ đang phi ngựa đến đây ngay phút này không chừng. Biết đâu xe hơi của mẹ bị hỏng giữa đường. Biết đâu mẹ chỉ đang chờ một việc gì đó xong xuôi thôi.” Nhưng ngay cả tôi cũng có thể nghe thấy cái danh sách những lời bào chữa cũ kỹ ấy đang dần cạn kiệt.</p>
+<p class="para-vi-sub">“Sao mày lại biết được, mày có phải thầy bói đâu cơ chứ. Biết đâu mẹ đang đi xe đến đây ngay phút này không chừng. Biết đâu xe hơi của mẹ bị hỏng giữa đường. Biết đâu mẹ chỉ đang chờ một việc gì đó xong xuôi thôi.” Nhưng ngay cả tôi cũng có thể nghe thấy cái danh sách những lời bào chữa cũ kỹ ấy đang dần cạn kiệt.</p>
 
 <p class="para-en">Grow some sense, stupid. Your mama left you exact same as mine.</p>
 

@@ -136,7 +136,7 @@ Tôi không rõ Frances đã hiểu hết mức độ nghiêm trọng của số
 
 “Frances,” bà Tartt gọi với theo, nhưng Frances vẫn thoăn thoắt bước. Nó đi rất nhanh. Tôi bước theo nó lên cầu thang chính dẫn đến căn phòng thời thơ ấu của Rory ở phía bên phải, nơi nó dừng chân trước cánh cửa có ổ khóa bằng đồng. Nó nhìn quanh quất rồi vung tay <i>đập</i> mạnh một cái vào cánh cửa. Cửa bật tung ra ngay tức khắc.
 
-“Franny…” Căn phòng và mùi gì đó ẩm mốc, chua loét xộc ra khiến tôi nghẹn lời. Có hai chiếc giường đơn trải ga ca-rô xanh, chiếc ở gần chưa được dọn dẹp. Phía trên đầu giường là bức tranh vẽ một cậu bé tươi cười đang câu cá. Đó là thứ duy nhất còn bình thường trong phòng. Trên chiếc giường kia, trên bàn cạnh giường, trên chiếc ghế vải xanh, trên bàn làm việc và vương vãi khắp sàn nhà là la liệt những chiếc đĩa bẩn bám đầy nước sốt đã khô cứng, những mẩu bánh mì khô khốc, súp mốc meo, những túi giấy dính dầu mỡ. Cả hai cửa sổ đều mở toang, có lẽ đó là lý do tại sao chúng tôi không ngửi thấy thứ mùi này ở ngoài hành lang, nhưng bệ cửa sổ thì chất đầy những cốc sữa cặn, tách cà phê và ly nước quả cũ. Trên chiếc bàn trong góc là một chồng báo cao cả thước cùng đống phong bì chưa bóc và những lọ mực bị chảy lem nhem. Tôi tự hỏi liệu có bức thư nào trong số đó là của gia đình tôi hay của Charlie Lefleur không. Cửa tủ quần áo mở toang hoác. Một chiếc cà-vạt kẻ sọc trơ trọi buông thõng từ chiếc móc áo, và dưới đáy tủ là một đôi giày da nâu sờn rách.
+“Franny…” Căn phòng và mùi gì đó ẩm mốc, chua loét xộc ra khiến tôi nghẹn lời. Có hai chiếc giường đơn trải ga ca-rô xanh, chiếc ở gần chưa được dọn dẹp. Phía trên đầu giường là bức tranh vẽ một cậu bé tươi cười đang câu cá. Đó là thứ duy nhất còn bình thường trong phòng. Trên chiếc giường kia, trên bàn cạnh giường, trên chiếc ghế vải xanh, trên bàn làm việc và vương vãi khắp sàn nhà là la liệt những chiếc đĩa bẩn bám đầy nước sốt đã khô cứng, những mẩu bánh mì khô khốc, súp mốc meo, những túi giấy dính dầu mỡ. Cả hai cửa sổ đều mở toang, có lẽ đó là lý do tại sao chúng tôi không ngửi thấy thứ mùi này ở ngoài hành lang, nhưng bệ cửa sổ thì chất đầy những cốc sữa cặn, tách cà phê và ly nước quả cũ. Trên chiếc bàn trong góc là một chồng báo cao cả thước cùng đống phong bì chưa bóc và những lọ mực bị chảy lem nhem. Tôi tự hỏi liệu có bức thư nào trong số đó là của tôi hay của mẹ không. Cửa tủ quần áo mở toang hoác. Một chiếc cà-vạt kẻ sọc trơ trọi buông thõng từ chiếc móc áo, và dưới đáy tủ là một đôi giày da nâu sờn rách.
 
 Frances quay lại nhìn tôi, mặt mày vẫn loang lổ những vệt đỏ trắng. Tôi đặt tay lên vai nó, ước gì có thể gánh bớt nỗi đau đớn này cho nó.
 
@@ -208,7 +208,7 @@ Bà nhận thấy ánh nhìn bàng hoàng của tôi, rằng hai người họ �
 
 “Rory bị giữ ở đó bao lâu ạ?”
 
-“Năm tháng,” bà đáp, giọng nghẹn lại: “Khi nó được về nhà, quần áo trên người nó rộng thùng thình. Hai cánh tay chi chít vết tích từ những mũi kim tiêm.” Bà vặn vẹo hai bàn tay vào nhau: “Nó <i>thay đổi hoàn toàn</i>. Nó chẳng còn cười đùa gì nữa. Nó giật tay lại mỗi khi bác toan chạm vào người nó. Khi nó lên học ở Baylor, nó thậm chí chẳng thèm nhìn thẳng vào mắt bố mẹ . Từ dạo đó đến nay, nó chưa từng tha thứ cho bác vì chuyện ấy.”
+“Năm tháng,” bà đáp, giọng nghẹn lại: “Khi nó được về nhà, quần áo trên người nó rộng thùng thình. Hai cánh tay chi chít vết tích từ những mũi kim tiêm.” Bà vặn vẹo hai bàn tay vào nhau: “Nó <i>thay đổi hoàn toàn</i>. Nó chẳng còn cười đùa gì nữa. Nó giật tay lại mỗi khi bác toan chạm vào người nó. Khi nó lên học ở Baylor, nó thậm chí chẳng thèm nhìn thẳng vào mắt bố mẹ. Từ dạo đó đến nay, nó chưa từng tha thứ cho bác vì chuyện ấy.”
 
 Bà đưa chai rượu lại cho tôi, nhưng tôi xua tay từ chối. Tôi nghĩ về vẻ mặt bế tắc và tuyệt vọng của Rory, nhưng có lẽ ẩn sâu trong đó còn là sự sỉ nhục và tổn thương cùng cực. Bất chấp tất cả những gì vừa xảy ra, tôi thầm nghĩ: <i>Tội nghiệp Rory biết bao.</i>
 
@@ -340,7 +340,7 @@ Tôi quay lại trông nồi thịt hầm trong lò, và khi liếc nhìn qua va
 
 “Sao em lại phải tốn tiền mua kem tươi ngoài tiệm? Ngoài kia có cả một con bò sữa cơ mà.”
 
-“Con thích kem mua ở cửa hàng hơn mẹ ạ.”
+“Con thích kem mua ở cửa hàng hơn chị ạ.”
 
 “Thế cái này là món gì?” Tôi chỉ tay vào một dòng chữ.
 

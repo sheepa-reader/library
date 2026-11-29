@@ -154,7 +154,7 @@ Bà Heidelberg mở chiếc túi xách da đeo bên tay rồi đập phịch m�
 
 Bà Heidelberg thọc tay vào túi xách rút ra một xấp tiền giấy xanh rờn. Bà phất mạnh xấp tiền mặt đập thẳng lên trên tờ séc.
 
-Tôi thấy ánh mắt Lucille lập tức liếc nhìn sang đống tiền. Ngoài men rượu và những cuộc vui thâu đêm suốt sáng, tiền bạc chính là thứ duy nhất mà Lucille tôn thờ trên cõi đời này. Rồi cô ta từ từ ngước mắt lên nhìn tôi đang ngồi chết lặng trên bậc cầu thang. Tôi nín thở. Đôi mắt cô ta lạnh tanh và vô hồn. Và chỉ trong một tích tắc tàn nhẫn, cô ta dứt khoát quay mặt đi chỗ khác: “Tôi cần vài ngày để thu dọn toàn bộ đồ đạc của mình,” Lucille lạnh lùng nói. Cô ta nói là <i>tôi</i>, chứ không phải là <i>hai mẹ con tôi</i> nữa rồi. “Thế bà định tống khứ con bé đi đâu?”
+Tôi thấy ánh mắt Lucille lập tức liếc nhìn sang đống tiền. Ngoài men rượu và căn hộ sáu phòng nhìn ra công viên, tiền bạc chính là thứ duy nhất mà Lucille tôn thờ trên cõi đời này. Rồi cô ta từ từ ngước mắt lên nhìn tôi đang ngồi chết lặng trên bậc cầu thang. Tôi nín thở. Đôi mắt cô ta lạnh tanh và vô hồn. Và chỉ trong một tích tắc tàn nhẫn, cô ta dứt khoát quay mặt đi chỗ khác: “Tôi cần vài ngày để thu dọn toàn bộ đồ đạc của mình,” Lucille lạnh lùng nói. Cô ta nói là <i>tôi</i>, chứ không phải là <i>hai mẹ con tôi</i> nữa rồi. “Thế bà định tống khứ con bé đi đâu?”
 
 “Ta sẽ thu xếp để gửi trả nó quay về viện mồ côi ở Oxford. Ở đó chắc chắn con bé sẽ được nuôi dạy tử tế hơn là phải sống cùng một con sâu rượu như cô.”
 
