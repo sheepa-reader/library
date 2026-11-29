@@ -1,5 +1,27 @@
 [
   {
+    "id": "log-20261129-01",
+    "timestamp": "2026-11-29T10:35:00+07:00",
+    "bookId": "cau-lac-bo-tai-uong",
+    "bookTitle": "Câu Lạc Bộ Tai Ương",
+    "type": "audio_update",
+    "typeName": "Cập nhật Sách nói",
+    "badgeClass": "badge-audio",
+    "title": "Cập nhật sách nói & highlight đồng bộ 4 chương đầu tác phẩm Câu Lạc Bộ Tai Ương",
+    "description": "Chính thức phát hành 4 chương đầu bản sách nói (Audiobook) chuẩn tối ưu giọng đọc cho tác phẩm Câu Lạc Bộ Tai Ương (The Calamity Club - Kathryn Stockett). Toàn bộ hệ thống highlight từng câu chữ khi nghe audio đã được phân tích ngữ âm và đồng bộ chuẩn xác với giọng đọc truyền cảm của Sheepa Studio."
+  },
+  {
+    "id": "log-20261129-02",
+    "timestamp": "2026-11-29T10:35:00+07:00",
+    "bookId": "loi-ra-so-8",
+    "bookTitle": "Lối Ra Số 8",
+    "type": "video_update",
+    "typeName": "Phát hành Video Teaser",
+    "badgeClass": "badge-video",
+    "title": "Phát hành video Teaser / Giới thiệu tác phẩm Lối Ra Số 8 (Genki Kawamura)",
+    "description": "Chính thức ra mắt video Teaser giới thiệu không khí kịch tính, ngột ngạt và kỳ dị của hành lang vô tận trong tiểu thuyết Lối Ra Số 8 (The Exit 8 - Genki Kawamura). Độc giả có thể thưởng thức video trực tiếp ngay trên bìa sách và trang chi tiết tác phẩm."
+  },
+  {
     "id": "log-20261128-06",
     "timestamp": "2026-11-28T22:50:00+07:00",
     "bookId": "dua-con-cam-ky",

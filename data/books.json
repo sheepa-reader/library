@@ -210,7 +210,8 @@
       "Giật Gân",
       "Tâm Lý"
     ],
-    "hasBilingual": false
+    "hasBilingual": false,
+    "teaser": "https://pub-96fe040e00e641018903ac7208976e0f.r2.dev/content/books/loi-ra-so-8/video/teaser.mp4"
   },
   {
     "id": "tam-tru-noi-dia-nguc",
@@ -9713,25 +9714,29 @@
         "id": "chuong-2",
         "title": "Giới thiệu về viện mồ côi",
         "part": "",
-        "path": "content/books/cau-lac-bo-tai-uong/chuong-2.md"
+        "path": "content/books/cau-lac-bo-tai-uong/chuong-2.md",
+        "audio": "https://pub-96fe040e00e641018903ac7208976e0f.r2.dev/content/books/cau-lac-bo-tai-uong/audio/chapter1.mp3"
       },
       {
         "id": "chuong-3",
         "title": "Meg",
         "part": "Phần 1",
-        "path": "content/books/cau-lac-bo-tai-uong/chuong-3.md"
+        "path": "content/books/cau-lac-bo-tai-uong/chuong-3.md",
+        "audio": "https://pub-96fe040e00e641018903ac7208976e0f.r2.dev/content/books/cau-lac-bo-tai-uong/audio/chapter2.mp3"
       },
       {
         "id": "chuong-4",
         "title": "CHƯƠNG 2",
         "part": "Phần 1",
-        "path": "content/books/cau-lac-bo-tai-uong/chuong-4.md"
+        "path": "content/books/cau-lac-bo-tai-uong/chuong-4.md",
+        "audio": "https://pub-96fe040e00e641018903ac7208976e0f.r2.dev/content/books/cau-lac-bo-tai-uong/audio/chapter3.mp3"
       },
       {
         "id": "chuong-5",
         "title": "CHƯƠNG 3",
         "part": "Phần 1",
-        "path": "content/books/cau-lac-bo-tai-uong/chuong-5.md"
+        "path": "content/books/cau-lac-bo-tai-uong/chuong-5.md",
+        "audio": "https://pub-96fe040e00e641018903ac7208976e0f.r2.dev/content/books/cau-lac-bo-tai-uong/audio/chapter4.mp3"
       },
       {
         "id": "chuong-6",
@@ -10022,7 +10027,8 @@
       "Giật Gân",
       "Lịch Sử"
     ],
-    "teaser": "https://pub-96fe040e00e641018903ac7208976e0f.r2.dev/content/books/cau-lac-bo-tai-uong/video/teaser.mp4"
+    "teaser": "https://pub-96fe040e00e641018903ac7208976e0f.r2.dev/content/books/cau-lac-bo-tai-uong/video/teaser.mp4",
+    "hasAudio": true
   },
   {
     "id": "giua-hai-ngon-lua",
