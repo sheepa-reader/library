@@ -1,5 +1,16 @@
 [
   {
+    "id": "log-20261129-03",
+    "timestamp": "2026-11-29T11:10:00+07:00",
+    "bookId": "mr-yay",
+    "bookTitle": "Mr. Yay",
+    "type": "video_update",
+    "typeName": "Phát hành Video Teaser",
+    "badgeClass": "badge-video",
+    "title": "Phát hành video Teaser / Giới thiệu tác phẩm Mr. Yay (Emily Jane)",
+    "description": "Chính thức ra mắt video Teaser giới thiệu góc nhìn độc đáo, hài hước và giàu tính châm biếm sâu sắc của tác phẩm Mr. Yay (Emily Jane). Độc giả có thể thưởng thức video trực tiếp ngay trên bìa sách và trang chi tiết tác phẩm."
+  },
+  {
     "id": "log-20261129-01",
     "timestamp": "2026-11-29T10:35:00+07:00",
     "bookId": "cau-lac-bo-tai-uong",
