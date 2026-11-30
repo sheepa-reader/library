@@ -4,7 +4,7 @@
 
 <div class="epigraph">
   <p><i>F là viết tắt cho kẻ nịnh bợ, giả dối và dối trá, kẻ sống chỉ để được lòng những kẻ mà hắn căm ghét.</i></p>
-  <p class="attribution"><i>Bảng chữ cái bất hảo: Sách vỡ lòng cho thiếu nhi, Khuyết danh</i></p>
+  <p class="attribution">—<i>Bảng chữ cái bất hảo: Sách vỡ lòng cho thiếu nhi, Khuyết danh</i></p>
 </div>
 
 Byron cầm hờ đôi găng tay, không vo tròn trong nắm đấm mà kẹp chuẩn xác giữa ngón cái và ngón trỏ hệt như cách một độc giả cầm sách hay một tay gác cổng cầm vành mũ. Gã học thói quen này từ một nhân vật quyền thế: một vị đô đốc đến từ một Lãnh địa Vành Đai đầy tham vọng, kẻ từng đến yết kiến Nhân Sư để cầu xin một lợi thế quân sự mà hắn không bao giờ nhận được. Vị đô đốc khi ấy nhấn mạnh từng luận điểm bằng cách đập đôi găng vào lòng bàn tay, rồi trong một cơn tức giận bộc phát, quất mạnh nó vào bên đùi. Đó quả là một màn phô trương uy quyền và sự khinh miệt, chỉ hơi kém ấn tượng một chút bởi việc hắn bị tống cổ ra ngoài ngay sau đó.
@@ -13,35 +13,35 @@ Khổ nỗi, Byron chẳng bao giờ biết phải đặt đôi tay của mình 
 
 Quyết tâm cải thiện tình hình, gã bắt đầu sưu tầm một loạt các phong thái điệu bộ cho muôn vàn hoàn cảnh xã giao khác nhau.
 
-Sáng nay, gã đã hy vọng sẽ thể hiện được trọn vẹn uy quyền, sự điềm tĩnh tự chủ và phong thái kiên định đầy kiêu hãnh đặc trưng của những kẻ khoác lên mình bộ quân phục. Thế nhưng, trước cả khi gã kịp giũ mạnh đôi găng tay vào lòng bàn tay, Edith đã lạnh lùng thông báo rằng Adam đã biến mất.
+Sáng nay, gã đã hy vọng sẽ thể hiện được trọn vẹn uy quyền, sự điềm tĩnh tự chủ và phong thái kiên định đầy kiêu hãnh đặc trưng của những kẻ khoác lên mình bộ quân phục. Thế nhưng, trước cả khi gã kịp đeo găng vào tay, Edith đã lạnh lùng thông báo rằng Adam đã biến mất.
 
 “Ý cô là sao, <i>biến mất</i>?”
 
-“Đã trốn thoát. Chuồn mất. Đào tẩu rồi,” Edith nói. “Cậu ta đã rời khỏi dinh cơ này.” Cô nhận ra giọng mình có phần lâng lâng vì hơi men.
+“Đã trốn thoát. Chuồn mất. Đào tẩu rồi,” Edith nói. “Cậu ta đã rời khỏi nơi này.” Cô nhận ra giọng mình có phần lâng lâng vì hơi men.
 
 Byron nheo mắt nhìn cô. Trông cô thực sự tệ hại, ngay cả theo tiêu chuẩn xuề xòa thường ngày. Mái tóc màu xám đá chỉ cần thêm vài chú chim nữa là đủ làm thành một cái tổ hoàn hảo. Đôi mắt cô đỏ ngầu và thâm quầng vì thiếu ngủ. Đôi môi nứt nẻ; chiếc áo sơ mi thắt nút ở một bên tay áo đang khẩn thiết cần đến một tiệm giặt là, hoặc chí ít là một que diêm phóng hỏa. Gã thấy thật tiếc nuối, bởi gã ngờ rằng cô hoàn toàn có thể trở nên thu hút, thậm chí nổi bật, nếu chịu khó chăm chút cho diện mạo của mình đôi chút.
 
-“Cô lại uống rượu đấy à?” Gã hỏi bằng giọng châm chọc, dẫu nét mặt thì lộ vẻ kinh hoàng.
+“Cô lại uống rượu đấy à?” Gã hỏi bằng giọng vui thích, dẫu nét mặt thì lộ vẻ kinh hoàng.
 
 “Thực ra tôi đã dừng lại rồi, nhưng nếu anh đã tha thiết nài nỉ.” Edith nghiêng chiếc bình gốm lên trên chén trà của mình. “Tôi có thể rót cho anh một hớp đầy đấy. Hoặc, nếu anh muốn tiết kiệm thời gian, tôi có thể đổ thẳng nó xuống sàn cho anh. Anh thậm chí chẳng cần phải làm bẩn bộ lễ phục của mình đâu.”
 
 “Cô đã tiếp tay cho hắn trốn thoát,” Byron đanh giọng, hai tay lúc này đã quắp ra sau lưng — một tư thế lý tưởng để chỉnh đốn kẻ dưới và thể hiện sự phật ý, dẫu Edith trông chẳng mảy may bận tâm.
 
-“Cô đã lợi dụng lòng hiếu khách của chủ nhân, phụ bạc lòng tin của ngài, để lén đưa gã hoa tiêu của mình đào tẩu.”
+“Cô đã lợi dụng lòng hiếu khách của chủ nhân, phụ bạc lòng tin của ngài, để lén đưa anh thủy thủ của cô ra ngoài tình tứ âu yếm.”
 
 Edith kìm nén cơn giận đang bùng lên, đặt mạnh chén trà xuống bàn để ngăn bản thân không ném thẳng nó vào chiếc đầu hươu kiêu kỳ kia. “Tôi cấm anh buông lời vu khống thủy thủ đoàn của tôi.”
 
-“Đó không phải là vu khống, Edith. Đó là cáo buộc dựa trên những bằng chứng rành rành trước mắt. Hoặc là Adam đã lợi dụng sự lơ là của cô để bỏ trốn, hoặc chính cô là kẻ chủ mưu mở đường cho cậu ta đào tẩu.”
+“Đó không phải là vu khống, Edith. Đó là cáo buộc dựa trên những bằng chứng rành rành trước mắt. Hoặc là Adam đã lợi dụng cuộc tình lén lút của cô để hỗ trợ hắn trốn thoát, hoặc chính cô đã cố tình tiếp tay cho kẻ địch.”
 
 “<i>Kẻ địch</i> cơ đấy?” Voleta chen ngang vào cuộc đối thoại bằng một tiếng cười mang tính xoa dịu. “Cậu ấy là anh trai tôi mà, Byron. Thôi nào, việc gì phải nghiêm trọng hóa vấn đề lên thế…”
 
-“Cô Voleta,” Byron cất lời, quay sang cô bé với vẻ mặt điềm đạm và xa cách — một vẻ mặt nhằm xóa sạch mọi ký ức về việc cô bé từng bắt gặp gã không mang dây đeo quần đêm qua. “Cô đang tìm sai người để phân trần rồi. Tôi chỉ là một người truyền lệnh mà thôi. Cô sẽ phải tự mình giãi bày với Nhân Sư trong lần triệu kiến tiếp theo.”
+“Cô Voleta,” Byron cất lời, quay sang cô bé với vẻ mặt điềm đạm và xa cách — một vẻ mặt nhằm xóa sạch mọi ký ức về việc cô bé từng bắt gặp gã không mang dây đeo quần đêm qua. “Cô đang tìm sai người để phân trần rồi. Tôi chỉ là một người dự báo mà thôi. Cô sẽ phải tự mình giãi bày với Nhân Sư trong lần triệu kiến tiếp theo.”
 
 Dùng những ngón tay cào ngược mái tóc rối, Edith gom lại những lọn tóc xõa tung và vuốt phẳng phần còn lại sao cho gọn gàng nhất có thể. “Được rồi, tôi đã sẵn sàng,” cô nói. “Dẫn tôi đi gặp ngài ấy ngay đi.”
 
-Nếu nhìn kỹ, nếu thực sự quan sát tỉ mỉ lớp giấy dán tường màu hồng ấy, bạn sẽ nhận ra nó mang những họa tiết gân mảnh tinh xảo chẳng khác nào những đường vân tay. Edith chưa từng để ý đến chi tiết đó trước đây. Nhưng khi sải bước theo sau Byron cùng tiếng chuông cơ khí khua lủng lẳng từ cỗ máy Ferdinand phía sau, hành lang bỗng trở nên rõ mồn một đến tàn nhẫn. Những tấm thảm rách rưới phơi bày những đường viền điên cuồng, tiếng gầm gừ và lạch cạch dồn dập của cỗ thang máy hòa quyện cùng bước chân cỗ máy hộ pháp tạo thành một tràng âm thanh rợn ngợp. Cô cảm nhận rõ nhịp thở dồn dập, mạch máu đập thình thịch nơi đầu ngón tay — tất cả đều là những triệu chứng sống động của nỗi sợ hãi tột cùng trước ngưỡng cửa phán quyết. Cô có cảm giác mình chẳng khác nào một tử tù đang bước ra pháp trường.
+Nếu nhìn kỹ, nếu thực sự quan sát tỉ mỉ lớp giấy dán tường màu hồng ấy, bạn sẽ nhận ra nó mang những họa tiết gân mảnh tinh xảo chẳng khác nào những đường vân tay. Edith chưa từng để ý đến chi tiết đó trước đây. Nhưng khi sải bước theo sau Byron cùng tiếng chuông cơ khí khua lủng lẳng từ cỗ máy Ferdinand phía sau, hành lang bỗng trở nên rõ mồn một đến tàn nhẫn. Những tấm thảm rách rưới phơi bày những mê cung cuồng loạn, tiếng gầm gừ và lạch cạch dồn dập của cỗ thang máy hòa quyện cùng bước chân cỗ máy hộ pháp dường như hợp thành một bài hát. Cô cảm nhận rõ nhịp thở dồn dập, mạch máu đập thình thịch nơi đầu ngón tay — tất cả đều là những triệu chứng sống động của nỗi sợ hãi tột cùng trước ngưỡng cửa phán quyết. Cô có cảm giác mình chẳng khác nào một tử tù đang bước ra pháp trường.
 
-Cô nghĩ đến Tom Senlin, người đang đơn độc lặn ngụp qua những ngóc ngách sâu thẳm của Thư Viện Không Đáy. Cô và thủy thủ đoàn chí ít vẫn có một nếp sinh hoạt để phân tâm, có những chiếc giường êm ái để ngả lưng, và một gian bếp đầy ắp thực phẩm để duy trì thể lực. Còn anh thì có thứ gì bên mình cơ chứ? Một chiếc ba lô trĩu nặng cá hộp của mèo? Bóng ma dằn vặt của người vợ? Cơn vật vã vì ngộ độc thuốc? Hay những ký ức đau buồn? Cô chợt nhớ lại khoảnh khắc anh nắm chặt lấy tay cô bên trong buồng thang máy ở Vườn Thú Vàng, nhớ lại ánh nhìn căng thẳng mà cô dành cho anh — một ánh nhìn có lẽ trông có vẻ xa cách, kinh hãi hoặc đầy chối từ, dẫu cô không hề có ý ghẻ lạnh. Cô chỉ quá đỗi bất ngờ mà thôi. Anh đã làm điều đó một cách quá đỗi tự nhiên.
+Cô nghĩ đến Tom, người đang đơn độc lặn ngụp qua những ngóc ngách sâu thẳm của Thư Viện Không Đáy. Cô và thủy thủ đoàn chí ít vẫn có một nếp sinh hoạt để phân tâm, có những chiếc giường êm ái để ngả lưng, và một gian bếp đầy ắp thực phẩm để duy trì thể lực. Còn anh thì có thứ gì bên mình cơ chứ? Một chiếc ba lô trĩu nặng cá hộp của mèo? Bóng ma của anh? Thói nghiện của anh? Hay những ký ức đau buồn? Cô chợt nhớ lại khoảnh khắc anh nắm chặt lấy tay cô bên trong buồng thang máy ở Vườn Thú Vàng, nhớ lại ánh nhìn căng thẳng mà cô dành cho anh — một ánh nhìn có lẽ trông có vẻ xa cách, kinh hãi hoặc đầy chối từ, dẫu cô không hề có ý ghẻ lạnh. Cô chỉ quá đỗi bất ngờ mà thôi. Anh đã làm điều đó một cách quá đỗi tự nhiên.
 
 Byron bỗng vấp ngã dúi dụi ngay trước mặt cô.
 
@@ -49,9 +49,10 @@ Mũi ủng của gã vướng vào một lỗ rách trên mặt thảm mục, v�
 
 Edith lao tới bên gã không chút do dự, quỳ xuống đỡ lấy gã và luồn cánh tay gã qua vai mình trước khi gã kịp mở lời từ chối. Họ cùng nhau gượng đứng dậy rồi nhanh chóng buông tay ra.
 
-<hr class="scene-break"/>
 
-Byron không dám ngước nhìn cô khi cất tiếng cảm ơn bằng một giọng gượng gạo. Gã kéo mạnh cổ áo chiếc quân phục đỏ thẫm lên rồi tiếp tục sải bước như chưa có chuyện gì xảy ra.
+---
+
+Byron không dám ngước nhìn cô khi cất tiếng cảm ơn bằng một tiếng thì thầm nhấn mạnh. Gã kéo mạnh cổ áo chiếc quân phục đỏ thẫm lên rồi tiếp tục sải bước như chưa có chuyện gì xảy ra.
 
 Nhưng Edith không thể chịu đựng thêm sự im lặng ngột ngạt này nữa. Không phải vào lúc này, khi mọi thứ đã cận kề giờ định đoạt. “Tôi thành thật xin lỗi vì năm xưa đã chuốc anh say khướt.”
 
@@ -71,17 +72,17 @@ Edith sững sờ. Trong những ngày đầu hồi phục sau biến cố mất
 
 “Được trò chuyện bình đẳng với một ai đó… thực sự rất dễ chịu,” gã cất lời qua bờ vai, rồi khẽ bồi thêm sau một khoảng lặng ngập ngừng: “Và cô không phải là kẻ tồi tệ nhất trên cõi đời này.” Gã rảo bước đi thẳng trước khi cô kịp định thần xem mình nên đáp lại ra sao.
 
-Đó là một căn phòng mà Edith chưa từng đặt chân tới trước đây — điều tựu trung lại cũng chẳng có gì đáng ngạc nhiên, bởi dinh cơ của Nhân Sư vốn phần lớn vẫn là một ẩn số đối với cô. Thế nhưng, không gian căn phòng này toát lên vẻ kỳ dị đến rợn người.
+Đó là một căn phòng mà Edith chưa từng đặt chân tới trước đây — điều tựu trung lại cũng chẳng có gì đáng ngạc nhiên, bởi nhà của Nhân Sư vốn phần lớn vẫn là một ẩn số đối với cô. Thế nhưng, không gian căn phòng này toát lên vẻ kỳ dị đến rợn người.
 
 Phần lớn gian phòng bị chiếm trọn bởi một bồn chứa kim loại dài bằng đồng thau, trông hệt như một tháp ủ ngũ cốc khổng lồ bị đặt nằm ngang. Những đường ống dẫn nước rung lên bần bật và phát ra tiếng lách cách rền rĩ, chạy chằng chịt nối giữa bồn chứa và trần nhà cao vút. Sàn nhà lát gạch men trắng toát và bố trí các rãnh thoát nước sâu hoắm, trông chẳng khác nào quang cảnh bên trong một lò mổ gia súc. Không khí ấm nóng và đặc quánh hơi ẩm tựa làn sương mù mùa xuân. Hơi nước ngưng tụ thành từng giọt chảy ròng ròng trên cụm mặt đồng hồ đo áp suất lắp quanh khung cửa sổ tròn, nơi Nhân Sư đang đứng, tay thoăn thoắt xoay một chiếc cờ lê tròng lớn như thể đang lên dây cót cho một món đồ chơi cơ khí.
 
 Byron có vẻ đang phải gồng mình kìm nén bản năng muốn quay đầu tháo chạy.
 
-Edith tự nhủ bản thân tuyệt đối không được phép tỏ ra sợ hãi. Dù Nhân Sư có quở trách cô cay nghiệt đến đâu, dù ngài có đe dọa trừng phạt tàn khốc thế nào đi chăng nữa, cô cũng sẽ bình thản nhận lãnh trách nhiệm. Suy cho cùng, cô chỉ có thể hy vọng rằng ngài sẽ không vì một phút thịnh nộ mà thẳng tay vứt bỏ một cấp dưới hữu dụng. Cô sẽ đoạt lại cánh tay của mình, Senlin sẽ bình an trở về tiếp quản vị trí chỉ huy, và mọi trật tự rồi sẽ được vãn hồi.
+Edith tự nhủ bản thân tuyệt đối không được phép tỏ ra sợ hãi. Dù Nhân Sư có quở trách cô cay nghiệt đến đâu, dù ngài có đe dọa trừng phạt tàn khốc thế nào đi chăng nữa, cô cũng sẽ tỏ ra ăn năn. Suy cho cùng, cô chỉ có thể hy vọng rằng ngài sẽ không vì không muốn cho cô một cơ hội thứ hai mà thẳng tay vứt bỏ một cấp dưới hữu dụng. Cô sẽ đoạt lại cánh tay của mình, Senlin sẽ bình an trở về tiếp quản vị trí chỉ huy, và mọi trật tự rồi sẽ được vãn hồi.
 
 Cô còn có thể bấu víu vào niềm tin nào khác được nữa?
 
-“Trông cô có vẻ rất mực tự hào về chiến tích của bản thân nhỉ,” Nhân Sư cất lời mà không ngoái đầu lại. Ngài chuyển chiếc cờ lê sang một con ốc thép khác trên khung cửa sổ tròn. Edith nhận ra ngài đang mở nắp buồng chứa. Cô đã tiến đủ gần để cảm nhận luồng nhiệt nóng rực phả ra từ khối kim loại, nhìn thấy lớp hơi nước mờ đục đọng trên mặt kính cùng ánh sáng đỏ thẫm kỳ ảo rực cháy bên trong.
+“Trông cô có vẻ rất mực tự hào về chiến tích của bản thân nhỉ,” Nhân Sư cất lời mà không ngoái đầu lại. Ngài chuyển chiếc cờ lê sang một con ốc thép khác trên khung cửa sổ tròn. Edith nhận ra ngài đang mở nắp buồng chứa. Cô đã tiến đủ gần để cảm nhận luồng nhiệt nóng rực phả ra từ khối kim loại, nhìn thấy lớp hơi nước mờ đục đọng trên mặt kính cùng ánh sáng vàng bên trong.
 
 “Không, tôi vô cùng ân hận,” Edith đáp. “Tôi đã vi phạm giao ước, tôi…”
 
@@ -89,15 +90,15 @@ Cô còn có thể bấu víu vào niềm tin nào khác được nữa?
 
 “Đúng vậy,” Edith nói, ngẩng cao chiếc cằm cương nghị. Cô không hề ân hận về hành động giải cứu Adam, có chăng chỉ là thất vọng vì kết cục ngoài ý muốn, chứ tuyệt đối không bao giờ hổ thẹn vì đã bảo vệ đồng đội.
 
-“Thấy chưa, thế có phải dễ chịu hơn không. Sự thẳng thắn bao giờ cũng hợp với cô nhất. Và ta sẵn lòng bỏ qua cho cô món nợ về thằng bé. Con bé kia mới là nhân vật quan trọng hơn nhiều.”
+“Thấy chưa, thế có phải dễ chịu hơn không. Sự thẳng thắn bao giờ cũng hợp với cô nhất. Và ta sẵn lòng bỏ qua cho cô món nợ về thằng bé. Con bé kia là quá đủ rồi.”
 
 “Ý ngài là sao?” Edith giật thót mình gặng hỏi.
 
-“Con bé nhào lộn ấy. Ta đã chính thức thu nhận nó dưới trướng của ta.”
+“Con bé ấy. Ta đã nhận cô bé vào dưới cánh che chở của ta.”
 
 “Voleta ư?” Cô cảm thấy đất trời như quay cuồng dưới chân. Cô không phân biệt được cảm giác choáng váng ấy là do bầu không khí ngột ngạt của căn phòng hay vì nỗi bàng hoàng tột độ khi nhận ra: Trong lúc cô mải mê dốc sức bảo vệ Adam, thì cô em gái của cậu đã rơi thẳng vào móng vuốt thao túng của Nhân Sư.
 
-“Sao cô lại phải kinh ngạc đến thế? Vì nó còn quá trẻ ư? Vì nó nhỏ bé yếu ớt? Hay vì nó quá đỗi bướng bỉnh? Này Edith, đối với một kẻ luôn tự hào mang tư tưởng <i>phá vỡ truyền thống</i> như cô, sao cô lại có cái thói hẹp hòi hay phán xét năng lực của kẻ khác thế nhỉ.” Nhân Sư chuyển chiếc cờ lê sang mở con ốc tiếp theo.
+“Sao cô lại phải kinh ngạc đến thế? Vì cô bé còn quá trẻ ư? Vì cô bé nhỏ bé ư? Hay vì cô bé quá đỗi bướng bỉnh? Này Edith, đối với một kẻ luôn tự hào mang tư tưởng <i>phá vỡ truyền thống</i> như cô, sao cô lại có cái thói hẹp hòi hay phán xét năng lực của kẻ khác thế nhỉ.” Nhân Sư chuyển chiếc cờ lê sang mở con ốc tiếp theo.
 
 “Chính ngài là kẻ đã nhào nặn tôi thành ra nông nỗi này đấy chứ.”
 
@@ -115,9 +116,9 @@ Edith bắt đầu cảm thấy buồng phổi mình thắt nghẹn lại tựa 
 
 “Ta muốn cô tận mắt chiêm ngưỡng điều này. Lại đây nào, Edith. Lại gần đây mà nhìn cho rõ.”
 
-Khi Edith bước tới mép buồng chứa, Byron bồn chồn dậm mạnh một gót bốt xuống nền gạch trắng. Hình bóng đen ngòm của Nhân Sư sừng sững phủ bóng trùm lên người cô, cao vút và uốn éo tựa một con rắn hổ mang đang thôi miên con mồi. Ngài đẩy cánh cửa sổ tròn mở toang ra, một luồng hơi nước nóng rực xì mạnh làm mờ đi tấm gương lõm trên khuôn mặt ngài. Edith bước đi như một kẻ mộng du không còn ý thức. Cô đặt một chân lên thanh giằng kim loại bao quanh bồn chứa rồi rướn người kéo tầm mắt ngang bằng với ô kính mở.
+Khi Edith bước tới mép buồng chứa, Byron bồn chồn dậm mạnh một gót bốt xuống nền gạch trắng. Hình bóng đen ngòm của Nhân Sư sừng sững phủ bóng trùm lên người cô, cao vút tựa một con rắn bị mê hoặc. Ngài đẩy cánh cửa sổ tròn mở toang ra, một luồng hơi nước nóng rực xì mạnh làm mờ đi tấm gương lõm trên khuôn mặt ngài. Edith bước đi như một kẻ mộng du không còn ý thức. Cô đặt một chân lên thanh giằng kim loại bao quanh bồn chứa rồi rướn người kéo tầm mắt ngang bằng với ô kính mở.
 
-Bên trong bể dưỡng chất đỏ rực, một người đàn ông vạm vỡ đang nằm im lìm, phần thân dưới quấn một mảnh khố tối màu, tứ chi duỗi thẳng trong tư thế trang nghiêm lạnh lẽo của một xác ướp. Những đường mạch máu cơ khí nổi cộm chằng chịt dưới làn da trắng bệch tử khí, phát sáng đỏ rực tựa như những thỏi than hồng đang âm ỉ cháy.
+Bên trong bể dưỡng chất đỏ rực, một người đàn ông vạm vỡ đang nằm im lìm, phần thân dưới quấn một mảnh khố tối màu, tứ chi duỗi thẳng trong tư thế trang nghiêm lạnh lẽo của một thi thể. Những đường mạch máu nổi cộm chằng chịt dưới làn da trắng bệch tử khí, phát sáng đỏ rực tựa như những thỏi than hồng đang âm ỉ cháy.
 
 Đôi mi người đàn ông khẽ chớp động, chật vật mở ra, rồi hai con ngươi chuyển động khóa chặt lấy ánh mắt cô.
 

@@ -4,14 +4,14 @@
 
 <div class="epigraph">
   <p class="para-en">Had the Sphinx not existed, surely the mothers of the Tower would have had to invent him. Who better to encourage children in their studies than a ghoul who riddles you and eats you if you answer wrong? “Why should you study, my son? Because you never know what the Sphinx might ask!”</p>
-  <p class="para-vi-sub"><i>Nếu Nhân Sư không tồn tại, chắc chắn các bà mẹ ở trong Tháp sẽ phải tự sáng tạo ra ngài. Còn ai thích hợp hơn để khuyến khích trẻ nhỏ chăm chỉ học tập bằng một con quỷ chuyên ra câu đố và sẽ ăn thịt bạn nếu bạn trả lời sai? “Tại sao con phải học, hả con trai? Bởi vì con chẳng thể nào biết trước được Nhân Sư sẽ hỏi gì đâu!”</i></p>
+  <p class="para-vi-sub">Nếu Nhân Sư không tồn tại, chắc chắn các bà mẹ ở trong Tháp sẽ phải tự sáng tạo ra ngài. Còn ai thích hợp hơn để khuyến khích trẻ nhỏ chăm chỉ học tập bằng một con quỷ chuyên ra câu đố và sẽ ăn thịt bạn nếu bạn trả lời sai? “Tại sao con phải học, hả con trai? Bởi vì con chẳng thể nào biết trước được Nhân Sư sẽ hỏi gì đâu!”</p>
   <p class="para-en attribution">—<em>The Myth of the Sphinx: A Historical Analysis</em> by Saavedra</p>
-  <p class="para-vi-sub attribution"><i>Theo Huyền thoại về Nhân Sư: Khảo cứu Lịch sử, Saavedra</i></p>
+  <p class="para-vi-sub attribution">—<i>Huyền thoại về Nhân Sư: Khảo cứu Lịch sử</i> by Saavedra</p>
 </div>
 
 <p class="para-en">One drizzly Saturday morning many years before, Senlin had bought a ticket and boarded a train without any luggage. He had felt buoyant and impatient. He stared out the window but did not see the pleasant countryside flit by because he was too busy squinting at the future.</p>
 
-<p class="para-vi-sub">Một buổi sáng thứ Bảy mưa phùn nhiều năm trước, Thomas Senlin đã mua một chiếc vé và bước lên tàu hỏa mà không mang theo bất kỳ hành lý nào. Anh cảm thấy vô cùng phấn chấn và nôn nóng. Senlin dán mắt vào cửa sổ nhưng không hề để tâm đến phong cảnh điền viên tươi đẹp lướt qua, bởi vì anh quá bận rộn nheo mắt ngắm nghía tương lai.</p>
+<p class="para-vi-sub">Một buổi sáng thứ Bảy mưa phùn nhiều năm trước, Senlin đã mua một chiếc vé và bước lên tàu hỏa mà không mang theo bất kỳ hành lý nào. Anh cảm thấy vô cùng phấn chấn và nôn nóng. Senlin dán mắt vào cửa sổ nhưng không hề để tâm đến phong cảnh điền viên tươi đẹp lướt qua, bởi vì anh quá bận rộn nheo mắt ngắm nghía tương lai.</p>
 
 <p class="para-en">Two hours later, he debarked upon a rural station, which was little more than a few planks laid over a cow pasture, and joined the crowd of townsmen tearing up the pasture with their boots.</p>
 
@@ -35,7 +35,7 @@
 
 <p class="para-en">By late afternoon, it had devoured three hills and five hundred yards of emerald grass.</p>
 
-<p class="para-vi-sub">Đến chiều muộn, nó đã ngốn sạch ba ngọn đồi và năm trăm thước cỏ xanh ngọc bích.</p>
+<p class="para-vi-sub">Đến chiều muộn, nó đã ngốn sạch ba ngọn đồi và bốn trăm năm mươi mét cỏ xanh ngọc bích.</p>
 
 <p class="para-en">He was surprised by the tumultuous feelings the machine inspired. On one hand, he couldn’t look at such rapid industry without feeling optimistic for the future of human progress. On the other, he couldn’t help but feel irrelevant to the effort. If one machine could do the work of so many men, what would be left for those men to do? In a thousand years, when the last human work was taken over by an automatic engine, would it conclude the liberation or the enslavement of the race?</p>
 
@@ -47,11 +47,11 @@
 
 <p class="para-en">The machine that descended upon their ship under the cover of darkness dwarfed the steam shovel from Senlin’s former life. The immense engine resembled a leech. Its body was black and serpentine, its movements undulant. It curled down from the rafters to the unsuspecting <em>Stone Cloud</em> with terrifying grace.</p>
 
-<p class="para-vi-sub">Cỗ máy bất ngờ lao xuống con tàu của bọn họ dưới lớp màn đêm che phủ lúc này đã làm lu mờ hoàn toàn cỗ máy xúc hơi nước từ cuộc đời cũ của Senlin. Cỗ máy khổng lồ trông giống hệt một con đỉa sắt. Thân hình nó đen sì và uyển chuyển như loài rắn, những chuyển động uốn lượn nhịp nhàng. Nó trườn từ các xà vòm xuống con tàu Mây Đá không chút phòng bị với vẻ duyên dáng đến rợn ngợp.</p>
+<p class="para-vi-sub">Cỗ máy bất ngờ lao xuống con tàu của bọn họ dưới lớp màn đêm che phủ lúc này đã làm lu mờ hoàn toàn cỗ máy xúc hơi nước từ cuộc đời cũ của Senlin. Cỗ máy khổng lồ trông giống hệt một con đỉa sắt. Thân hình nó đen sì và uyển chuyển như loài rắn, những chuyển động uốn lượn nhịp nhàng. Nó trườn từ các xà vòm xuống con tàu <i>Stone Cloud</i> không chút phòng bị với vẻ duyên dáng đến rợn ngợp.</p>
 
 <p class="para-en">With a throat wide enough to swallow a carriage and have room left over for the horses, it reached for them. Its maw of jagged gears began to whirl all at once. The metallic din turned to a roar. When the mouth touched the ship’s envelope, it locked upon it and siphoned off the gas in an instant. It sucked up the empty silks as if they were noodles in a bowl. The leech severed the tethers and the umbilical, and the rigging rained down upon the crew, who stood stiff as belaying pins. They stared up at the furious mouth and its mill of teeth and waited to be devoured.</p>
 
-<p class="para-vi-sub">Với cái họng đủ rộng để nuốt trọn một cỗ xe ngựa mà vẫn thừa chỗ cho bầy ngựa kéo, nó vươn dài ra tóm lấy họ. Cái hàm chứa đầy hệ thống bánh răng sắc nhọn bắt đầu quay cuồng cùng lúc. Tiếng rền rĩ kim loại biến thành một tràng âm thanh gầm rú. Khi miệng nó chạm vào lớp vỏ khí cầu của con tàu, nó lập tức khóa chặt và hút sạch khí hydro chỉ trong chớp mắt. Nó nuốt chửng lớp lụa rỗng hệt như người ta húp mì trong bát. Con quái vật sắt cắt đứt dây chằng và ống dẫn nhiệt khí cầu, khiến các dây thừng rụng xuống như mưa rào đổ lên đội ngũ thủy thủ đang đứng sững sờ như những chiếc cọc buộc tàu. Họ ngước nhìn cái miệng hung hãn cùng cối nghiền bánh răng sắc lạnh và nín thở chờ đợi bị nghiền nát.</p>
+<p class="para-vi-sub">Với cái họng đủ rộng để nuốt trọn một cỗ xe ngựa mà vẫn thừa chỗ cho bầy ngựa kéo, nó vươn dài ra tóm lấy họ. Cái hàm chứa đầy hệ thống bánh răng sắc nhọn bắt đầu quay cuồng cùng lúc. Tiếng rền rĩ kim loại biến thành một tràng âm thanh gầm rú. Khi miệng nó chạm vào bầu khí của con tàu, nó lập tức khóa chặt và hút sạch khí hydro chỉ trong chớp mắt. Nó nuốt chửng lớp lụa rỗng hệt như người ta húp mì trong bát. Con quái vật sắt cắt đứt dây chằng và ống dẫn khí, khiến các dây thừng rụng xuống như mưa rào đổ lên đội ngũ thủy thủ đang đứng sững sờ như những chiếc cọc buộc tàu. Họ ngước nhìn cái miệng hung hãn cùng cối nghiền bánh răng sắc lạnh và nín thở chờ đợi bị nghiền nát.</p>
 
 <p class="para-en">Then the grinder slowed, and the shrieking metal groaned into silence. Sagging with the exhaustion of a glutton, the iron leech left behind a quiet that was filled by the drumming of blood in their ears.</p>
 
@@ -71,7 +71,7 @@
 
 <p class="para-en">They were inside some sort of hangar. A central trough connected a score of horseshoe berths, most of which held airships, hidden under immense white shrouds. The scene recalled a closed-up country manor: spacious and haunted with covered furniture.</p>
 
-<p class="para-vi-sub">Họ đang ở bên trong một nhà chứa phi thuyền khổng lồ. Một rãnh thoát nước trung tâm kết nối hàng loạt bến neo hình móng ngựa, phần lớn trong số đó chứa các khí cầu đang được giấu kín dưới những lớp bạt trắng mênh mông. Cảnh tượng gợi nhớ đến một dinh thự quý tộc bị bỏ hoang: rộng lớn và ma mị với những món đồ đạc được trùm kín.</p>
+<p class="para-vi-sub">Họ đang ở bên trong một nhà chứa phi thuyền khổng lồ. Một rãnh thoát nước trung tâm kết nối hai mươi bến neo hình móng ngựa, phần lớn trong số đó chứa các khí cầu đang được giấu kín dưới những lớp bạt trắng mênh mông. Cảnh tượng gợi nhớ đến một dinh thự quý tộc bị bỏ hoang: rộng lớn và ma mị với những món đồ đạc được trùm kín.</p>
 
 <p class="para-en">The bays and catwalks about them crawled with engines, great and small. Some resembled hermit crabs, with conical shells of iron twisting over hooked legs. Others seemed to have been inspired by centipedes and beetles, each armored in brass and puffing steam from mandibles and joints. Their eyes and abdomens glowed with a familiar red light. And indeed, they were beautiful in the way Edith’s arm was, and no less daunting.</p>
 
@@ -81,11 +81,12 @@
 
 <p class="para-vi-sub">Thế nhưng những cỗ máy bò lổm ngổm này, dẫu to lớn bằng cả cỗ xe ngựa, cũng chỉ là những món đồ chơi trẻ con so với cỗ máy quái vật đang nâng bổng con tàu của họ lơ lửng trên không trung.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Craning over the rail to see what had kept them from falling, Senlin spied the iron feet of a colossus. The elephantine pads filled the floor of the channel. Its arms were as large as boxcars, and its monstrous hands cupped the hull of the <em>Stone Cloud</em> as if it were no more burdensome than a loaf of bread. The colossus’s face was a blank, white dial, big and glowing as the clock of a city tower. Though it had no eyes with which to peer at him, Senlin was quite certain the giant was studying him and coming to some conclusion.</p>
 
-<p class="para-vi-sub">Nhoài người qua lan can để nhìn xem thứ gì đã cứu họ khỏi cú rơi tự do, Senlin phát hiện ra đôi bàn chân bằng sắt khổng lồ của một cỗ máy hộ pháp. Những chiếc đế to lớn tựa chân voi chiếm trọn phần sàn của máng trượt. Đôi tay của nó đồ sộ như những cỗ toa xe lửa, còn đôi bàn tay quái ác khum lại nâng trọn lấy phần thân tàu Mây Đá nhẹ bẫng tựa một ổ bánh mì. Gương mặt của gã khổng lồ là một mặt đồng hồ trắng xóa, khổng lồ và tỏa sáng rực rỡ như tháp đồng hồ của một thành phố lớn. Dù không có đôi mắt sinh học để nhìn anh, Senlin vẫn tin chắc rằng gã khổng lồ đang quan sát mình và ngầm đưa ra một phán đoán nào đó.</p>
+<p class="para-vi-sub">Nhoài người qua lan can để nhìn xem thứ gì đã cứu họ khỏi cú rơi tự do, Senlin phát hiện ra đôi bàn chân bằng sắt khổng lồ của một cỗ máy hộ pháp. Những chiếc đế to lớn tựa chân voi chiếm trọn phần sàn của máng trượt. Đôi tay của nó đồ sộ như những cỗ toa xe lửa, còn đôi bàn tay quái ác khum lại nâng trọn lấy phần thân tàu <i>Stone Cloud</i> nhẹ bẫng tựa một ổ bánh mì. Gương mặt của gã khổng lồ là một mặt đồng hồ trắng xóa, khổng lồ và tỏa sáng rực rỡ như tháp đồng hồ của một thành phố lớn. Dù không có đôi mắt sinh học để nhìn anh, Senlin vẫn tin chắc rằng gã khổng lồ đang quan sát mình và ngầm đưa ra một phán đoán nào đó.</p>
 
 <p class="para-en">The colossus began to stride.</p>
 
@@ -105,7 +106,7 @@
 
 <p class="para-en">He asked whether anyone was injured and was relieved to hear no one was, though it seemed quite possible that they were all concussed and bleeding into their guts, and only the indignation of being bowled out of their boat was keeping them from dying on the spot.</p>
 
-<p class="para-vi-sub">Anh vội vã hỏi xem có ai bị thương nặng không và vô cùng nhẹ nhõm khi nghe thấy tất cả đều bình an, dù rất có thể ai nấy đều đã bị ê ẩm khắp người, chỉ là nỗi bức xúc vì bị hất văng khỏi tàu mới ngăn họ nằm bẹp tại chỗ.</p>
+<p class="para-vi-sub">Anh vội vã hỏi xem có ai bị thương nặng không và vô cùng nhẹ nhõm khi nghe thấy tất cả đều bình an, dù rất có thể ai nấy đều đã bị chấn động não và chảy máu nội tạng, chỉ là nỗi bức xúc vì bị hất văng khỏi tàu mới ngăn họ chết ngay tại chỗ.</p>
 
 <p class="para-en">“So much for staying on the ship,” Voleta said as she squirmed her way out of the pile. Squit popped out the back of her shirt and ran around her neck twice before disappearing into her collar again.</p>
 
@@ -129,7 +130,7 @@
 
 <p class="para-en">“Already? That’s quick even by our standards.” Senlin helped Edith reset her arm in its sling. “The Sphinx has quite a doorman.”</p>
 
-<p class="para-vi-sub">“Ngay từ bước đầu tiên ư? Thật là nhanh kỷ lục, kể cả theo tiêu chuẩn xui xẻo của chúng ta.” Senlin giúp Edith chỉnh lại cánh tay vào chiếc đai treo bằng da. “Nhân Sư sở hữu một gã gác cổng thật ấn tượng.”</p>
+<p class="para-vi-sub">“Ngay từ bước đầu tiên ư? Thật là nhanh kỷ lục, kể cả theo tiêu chuẩn xui xẻo của chúng ta.” Senlin giúp Edith chỉnh lại cánh tay vào chiếc đai treo bằng vải thô màu đen. “Nhân Sư sở hữu một gã gác cổng thật ấn tượng.”</p>
 
 <p class="para-en">The short landing they stood upon offered a spectacular view of the hangar, the tantalizing and hidden armada, swarmed about with walking, crawling engines. Adam gaped at a copper-shelled crab firing a blinding spark from its mouth into a nearby joint. “Look, it’s welding. I wonder if someone is guiding it, or if it has some sort of clockwork mind.” Entranced, Adam edged nearer the automaton. Iren’s firm grip drew him back abruptly.</p>
 
@@ -149,7 +150,7 @@
 
 <p class="para-en">“Well, I definitely remember that.” She pointed to the green copper door that waited at the end of the platform. It was as round as a coin and tall as a house. An elaborate frieze raised the face of it. Figures walked heel to toe all the way around the wheel, each carrying a brick on its shoulder, or in the basket of its arms, or balanced upon its head. The blocks were gilded and stood out from the oxidized scene. Center to their labor, set in proud relief, were the words, <span class="small-caps">T<span class="small-caps1">HE</span> B<span class="small-caps1">RICK</span> L<span class="small-caps1">AYER</span></span>.</p>
 
-<p class="para-vi-sub">“À, tôi chắc chắn nhớ cánh cửa kia.” Cô chỉ vào cánh cửa bằng đồng màu xanh gỉ sét đang sừng sững ở cuối bệ đỡ. Nó tròn xoe như một đồng xu khổng lồ và cao ngang ngửa một tòa nhà. Một bức phù điêu tinh xảo nổi bật trên bề mặt kim loại: Những hình nhân bước đi nối đuôi nhau gót chạm mũi bao quanh toàn bộ chu vi cánh cửa, mỗi người mang theo một viên gạch trên vai, hoặc đặt trong chiếc sọt trên tay, hay giữ thăng bằng trên đỉnh đầu. Những khối gạch được dát vàng nổi bật rực rỡ giữa nền đồng phong hóa. Ngay chính giữa tác phẩm điêu khắc kỳ công ấy, được chạm nổi đầy kiêu hãnh, là dòng chữ: <span class="small-caps">T<span class="small-caps1">HỢ</span> Đ<span class="small-caps1">ẶT</span> G<span class="small-caps1">ẠCH</span></span> (<span class="small-caps">T<span class="small-caps1">HE</span> B<span class="small-caps1">RICK</span> L<span class="small-caps1">AYER</span></span>).</p>
+<p class="para-vi-sub">“À, tôi chắc chắn nhớ cánh cửa kia.” Cô chỉ vào cánh cửa bằng đồng màu xanh gỉ sét đang sừng sững ở cuối bệ đỡ. Nó tròn xoe như một đồng xu khổng lồ và cao ngang ngửa một tòa nhà. Một bức phù điêu tinh xảo nổi bật trên bề mặt kim loại: Những hình nhân bước đi nối đuôi nhau gót chạm mũi bao quanh toàn bộ chu vi cánh cửa, mỗi người mang theo một viên gạch trên vai, hoặc đặt trong chiếc sọt trên tay, hay giữ thăng bằng trên đỉnh đầu. Những khối gạch được dát vàng nổi bật rực rỡ giữa nền đồng phong hóa. Ngay chính giữa tác phẩm điêu khắc kỳ công ấy, được chạm nổi đầy kiêu hãnh, là dòng chữ: <span class="small-caps">T<span class="small-caps1">HE</span> B<span class="small-caps1">RICK</span> L<span class="small-caps1">AYER</span></span>.</p>
 
 <p class="para-en">Even as they studied them, the words tilted, and the frozen figures began to move. The door was rolling away, and someone waited behind it.</p>
 
@@ -177,7 +178,7 @@
 
 <p class="para-en">“I had completely forgotten you, Byron. It was a wonderful time in my life.”</p>
 
-<p class="para-vi-sub">“Tôi đã hoàn toàn quên bẵng anh rồi đấy, Byron. Đó từng là khoảng thời gian thanh thản nhất đời tôi.”</p>
+<p class="para-vi-sub">“Tôi đã hoàn toàn quên bẵng anh rồi đấy, Byron. Đó từng là khoảng thời gian tuyệt vời nhất đời tôi.”</p>
 
 <p class="para-en">“Yes, I hear that people who suffer from brain damage are quite happy. That’s what I always wanted for you, Edith: for you to be happy, no matter how many blows to the head it takes.”</p>
 
@@ -201,11 +202,11 @@
 
 <p class="para-en">“You’re horrible!” Voleta’s voice shook with laughter.</p>
 
-<p class="para-vi-sub">“Anh thật là một kẻ độc mồm độc miệng!” Giọng Voleta run lên vì phẫn nộ.</p>
+<p class="para-vi-sub">“Anh thật tệ!” Giọng Voleta run lên vì cười.</p>
 
 <p class="para-en">The stag raised the long, slender prow of his face in her direction and seemed to smile. He had such beautiful, curling eyelashes. “And you’re a little scrub brush.”</p>
 
-<p class="para-vi-sub">Gã người hươu hơi ngước phần mõm dài về phía cô bé, khóe miệng như đang mỉm cười giễu cợt. Gã sở hữu hàng lông mi dài cong vút tuyệt đẹp. “Còn cô chỉ là một cọng cỏ lau còi cọc mà thôi.”</p>
+<p class="para-vi-sub">Gã người hươu hơi ngước phần mõm dài về phía cô bé, khóe miệng như đang mỉm cười giễu cợt. Gã sở hữu hàng lông mi dài cong vút tuyệt đẹp. “Còn cô chỉ là một chiếc bàn chải cọ rửa nhỏ mà thôi.”</p>
 
 <p class="para-en">Senlin had been so surprised by the appearance of a talking woodland creature that he had momentarily been blinded to the environment. They stood before a cobbled street, fronted on either side by stone buildings. The facades and old slate shingles were wet from the persistent drip of plumbing overhead. Great jade-shelled snails clung to the pipes, their silvery trails visible everywhere under the shine of sooty streetlamps.</p>
 
@@ -217,7 +218,7 @@
 
 <p class="para-en">It took Senlin a moment to realize he stood on the cusp of the Basement, or at least however much of it fit inside a single, modest chamber. Unlike the Basement that was overcrowded with beggars and pilgrims, this model was uninhabited. Behind the buildings, which appeared to have been cut in half, rose the wall of the room itself. Ahead of them, at the end of the cobbled street, was a white door.</p>
 
-<p class="para-vi-sub">Senlin mất một thoáng mới nhận ra mình đang đứng ở rìa của Tầng Hầm — hoặc ít nhất là một phiên bản mô hình thu nhỏ được tái hiện vừa vặn trong một gian phòng rộng lớn. Khác với Tầng Hầm thực tế nêm chặt những kẻ tha hương và phu kiệu khổ sai, mô hình này hoàn toàn vắng lặng không một bóng người. Phía sau những dãy nhà trông như bị cắt đôi ấy chính là bức tường kim loại của căn phòng. Phía trước họ, ở cuối con đường lát đá cuội, là một cánh cửa màu trắng.</p>
+<p class="para-vi-sub">Senlin mất một thoáng mới nhận ra mình đang đứng ở rìa của Tầng Hầm — hoặc ít nhất là một phiên bản mô hình thu nhỏ được tái hiện vừa vặn trong một gian phòng rộng lớn. Khác với Tầng Hầm thực tế nêm chặt những kẻ ăn xin và khách hành hương, mô hình này hoàn toàn vắng lặng không một bóng người. Phía sau những dãy nhà trông như bị cắt đôi ấy chính là bức tường kim loại của căn phòng. Phía trước họ, ở cuối con đường lát đá cuội, là một cánh cửa màu trắng.</p>
 
 <p class="para-en">“Why did he take our ship?” Edith asked.</p>
 
@@ -285,7 +286,7 @@
 
 <p class="para-en">Senlin recalled his time in the Baths with a pang of embarrassment: He’d been such a naive and bumbling pawn, and yet, inexplicably, unfairly, he had escaped while Tarrou was made a hod and Ogier was assassinated. What an absurdity.</p>
 
-<p class="para-vi-sub">Senlin nhớ lại quãng thời gian ở Nhà Tắm với một nỗi chua xót nhói buốt: Khi ấy anh chỉ là một con tốt ngây thơ và vụng về, thế mà chẳng hiểu sao, một cách vô lý và trớ trêu, anh lại trốn thoát được trong khi Tarrou bị đày ải thành phu kiệu còn họa sĩ Ogier thì bị sát hại tàn nhẫn. Thật là bất công khôn cùng.</p>
+<p class="para-vi-sub">Senlin nhớ lại quãng thời gian ở Nhà Tắm với một nỗi chua xót nhói buốt: Khi ấy anh chỉ là một con tốt ngây thơ và vụng về, thế mà chẳng hiểu sao, một cách vô lý và trớ trêu, anh lại trốn thoát được trong khi Tarrou bị đày ải thành phu hồ còn họa sĩ Ogier thì bị sát hại tàn nhẫn. Thật là bất công khôn cùng.</p>
 
 <p class="para-en">“Will you stop showing off, Byron. They’re all very impressed, but nobody wants to tour the whole Tower.”</p>
 
@@ -293,7 +294,7 @@
 
 <p class="para-en">“I would like to,” Voleta piped up, but when Mister Winters lowered her brows at her, Voleta quickly recanted. “No, I wouldn’t. I shouldn’t like that at all.”</p>
 
-<p class="para-vi-sub">“Em thì thích đấy!” Voleta lanh chanh lên tiếng, nhưng khi Edith nheo mắt trừng nhìn, cô bé liền vội vàng rụt cổ lại. “À không, em không thích đâu. Em chẳng thích tí nào hết.”</p>
+<p class="para-vi-sub">“Em thì thích đấy!” Voleta lanh chanh lên tiếng, nhưng khi Mister Winters nheo mắt trừng nhìn, cô bé liền vội vàng rụt cổ lại. “À không, em không thích đâu. Em chẳng thích tí nào hết.”</p>
 
 <p class="para-en">“Is there a room done up for every ringdom?” Senlin asked.</p>
 
@@ -365,7 +366,7 @@
 
 <p class="para-en">“Don’t run! Don’t run! You’re tearing up the carpets again. Bad! Naughty Ferdinand! Why did the master think it wise to give a two-hundred-and-ninety-ton train legs to run on and the brain of a fourteen-pound dog to think with?”</p>
 
-<p class="para-vi-sub">“Đừng có chạy! Đã bảo đừng có chạy rồi mà! Mày lại cào rách hết thảm của tao rồi đấy. Đồ cỗ máy hư đốn! Sao chủ nhân lại nảy ra cái ý tưởng điên rồ là gắn cho một khối thép nặng hai trăm chín mươi tấn đôi chân để lăng xăng chạy nhảy cùng bộ não của một con chó nặng mười bốn cân để suy nghĩ cơ chứ?”</p>
+<p class="para-vi-sub">“Đừng có chạy! Đã bảo đừng có chạy rồi mà! Mày lại cào rách hết thảm của tao rồi đấy. Đồ cỗ máy hư đốn! Sao chủ nhân lại nảy ra cái ý tưởng điên rồ là gắn cho một khối thép nặng hai trăm chín mươi tấn đôi chân để lăng xăng chạy nhảy cùng bộ não của một con chó nặng 6,3 kg để suy nghĩ cơ chứ?”</p>
 
 <p class="para-en">“You shouldn’t say that about your brother,” Edith said.</p>
 
@@ -377,7 +378,7 @@
 
 <p class="para-en">“If you ever call him that again I will gore you.”</p>
 
-<p class="para-vi-sub">“Nếu cô còn dám dùng cái từ ngữ xúc phạm đó một lần nữa, tôi sẽ dùng gạc húc thủng bụng cô đấy.”</p>
+<p class="para-vi-sub">“Nếu cô còn dám gọi anh ấy như thế một lần nữa, tôi sẽ dùng gạc húc thủng bụng cô đấy.”</p>
 
 <p class="para-en">As they spoke, Ferdinand bent down to examine each of the crew separately. Adam could not resist touching the side of the giant’s face. The feel of cold steel was almost surprising; the thing seemed so full of life.</p>
 
@@ -413,7 +414,7 @@
 
 <p class="para-en">Following the first mate’s lead, captain and crew laid their pistols and sabers in Ferdinand’s waiting hand. The walking locomotive stowed their weapons in a cupboard inside his chest with all the reckless zest of an underpaid porter. They cringed to hear their beloved pieces clang and rattle inside his cavity.</p>
 
-<p class="para-vi-sub">Noi gương nữ thuyền phó, Senlin và thủy thủ đoàn lần lượt đặt súng ngắn và đoản kiếm vào lòng bàn tay thép đang chìa sẵn của Ferdinand. Cỗ máy đầu xe lửa mở một nắp tủ nằm ngay giữa lồng ngực và cất gọn toàn bộ vũ khí vào bên trong với sự hăng hái của một gã phu khuân vác mẫn cán. Họ xót xa nghe tiếng những món vũ khí thân thương va đập loảng xoảng bên trong khoang kim loại.</p>
+<p class="para-vi-sub">Noi gương nữ thuyền phó, Senlin và thủy thủ đoàn lần lượt đặt súng ngắn và đoản kiếm vào lòng bàn tay thép đang chìa sẵn của Ferdinand. Cỗ máy đầu xe lửa mở một nắp tủ nằm ngay giữa lồng ngực và cất gọn toàn bộ vũ khí vào bên trong với sự hăng hái của một gã phu khuân vác bị trả lương thấp. Họ xót xa nghe tiếng những món vũ khí thân thương va đập loảng xoảng bên trong khoang kim loại.</p>
 
 <p class="para-en">“And the chains, too,” Byron said without looking at Iren.</p>
 
@@ -465,7 +466,7 @@
 
 <p class="para-en">“You might not guess it to look at it now, but once upon a time, the Sphinx hosted hundreds of leaders, dignitaries, intellectuals, and artists. Since the Sphinx could not allow his guests free access to all his inventions and experiments, he constructed this hall to manage the flow of traffic.”</p>
 
-<p class="para-vi-sub">“Các người nhìn vào đống đổ nát này thì khó mà tưởng tượng nổi, nhưng từng có thời kỳ, Nhân Sư tiếp đón hàng trăm nguyên thủ quốc gia, sứ thần, yếu nhân, học giả và nghệ sĩ hàng đầu. Vì chủ nhân không thể để đám khách khứa tự do tọc mạch vào mọi phát minh và xưởng thí nghiệm cơ mật, ngài đã thiết kế nên hành lang này để kiểm soát chặt chẽ lộ trình di chuyển.”</p>
+<p class="para-vi-sub">“Các người nhìn vào đống đổ nát này thì khó mà tưởng tượng nổi, nhưng từng có thời kỳ, Nhân Sư tiếp đón hàng trăm nguyên thủ quốc gia, yếu nhân, học giả và nghệ sĩ hàng đầu. Vì chủ nhân không thể để đám khách khứa tự do tọc mạch vào mọi phát minh và xưởng thí nghiệm cơ mật, ngài đã thiết kế nên hành lang này để kiểm soát chặt chẽ lộ trình di chuyển.”</p>
 
 <p class="para-en">“What happens if you open the door and the hall’s not there?” Voleta asked, pulling at Iren’s arm as she tried to keep pace with the marching stag.</p>
 
@@ -481,7 +482,7 @@
 
 <p class="para-en">“You would fall into a hole, and no one would miss you.”</p>
 
-<p class="para-vi-sub">“Thì cô sẽ rơi thẳng xuống một cái hố không đáy sâu hàng nghìn thước, và chẳng có lấy một linh hồn nào nhớ đến cô đâu.”</p>
+<p class="para-vi-sub">“Thì cô sẽ rơi thẳng xuống một cái hố, và chẳng có lấy một linh hồn nào nhớ đến cô đâu.”</p>
 
 <p class="para-en">Their ascent halted just as they arrived at the end of the hall. The doors before them looked as if they belonged on a bank vault. Byron turned to deliver some final insult, but his fraternal engine spoiled his act. Ferdinand pushed the doors open.</p>
 

@@ -3,17 +3,17 @@
 # Chương Ba
 
 <div class="epigraph">
-  <p>So với cách Adam và Voleta thích nghi tài tình với hoàn cảnh mới, sự thích ứng của bản thân ta lại chậm chạp đến đau đớn. Nếu loài người có bao giờ toan tính khai hoang những hòn đảo giữa ngàn vì sao, chúng ta nên giao phó con tàu cho bọn trẻ và đặt những đứa bé bỏng nhất vào vị trí bánh lái.</p>
-  <p class="attribution">Nhật ký hải trình tàu <i>Mây Đá</i>, Thuyền trưởng Tom Mudd</p>
+  <p>So với cách Adam và Voleta thích nghi tài tình với hoàn cảnh mới, sự thích ứng của bản thân tôi lại chậm chạp đến đau đớn. Nếu loài người có bao giờ toan tính khai hoang những hòn đảo giữa ngàn vì sao, chúng ta nên giao phó con tàu cho bọn trẻ và đặt những đứa bé bỏng nhất vào vị trí bánh lái.</p>
+  <p class="attribution">—Nhật ký hải trình tàu <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 Sau cuộc đào thoát khỏi Cảng Goll, cả thủy thủ đoàn gần như đắm chìm trong niềm lạc quan khôn tả. Họ đã thoát khỏi bàn tay kìm kẹp của Finn Goll, Rodion và Billy Lee. Họ đã giành lại được tự do cho chính mình. Họ đã trốn chạy thành công khỏi Tháp Babel. Và vì thế, mọi điều tưởng chừng đều nằm trong tầm tay, dẫu đó là việc kiếm tìm một linh hồn cô độc đã bặt vô âm tín giữa lòng Tòa Tháp suốt gần một năm trời.
 
-Thomas Senlin nắm trong tay vài manh mối mong manh để định hướng cuộc tìm kiếm. Anh biết Marya đã bị một kẻ buôn vợ bán cho một nhà quý tộc Pelphia tên là W. H. Pell. Pell là dòng dõi cai trị Lãnh địa Pelphia, và vì thế W. H. chắc chắn phải là một nhân vật vô cùng quyền thế. Hắn ta còn có chân trong một hội kín thượng lưu mang tên Câu lạc bộ Coterie. Pelphia vốn nổi tiếng là nơi bất khả xâm phạm. Người ta buộc phải giàu nứt đố đổ vách, mang dòng máu quý tộc, hoặc là thương gia buôn bán những mặt hàng xa xỉ phẩm trứ danh. Những du khách lấm lem bụi đường và cánh thương buôn tầm thường đều bị thẳng tay gạt phăng sang một bên mà không cần chút nể nang.
+Senlin nắm trong tay vài manh mối mong manh để định hướng cuộc tìm kiếm. Anh biết Marya đã bị một kẻ buôn vợ bán cho một nhà quý tộc Pelphia tên là W. H. Pell. Pell là dòng dõi cai trị Lãnh địa Pelphia, và vì thế W. H. chắc chắn phải là một nhân vật vô cùng quyền thế. Hắn ta còn có chân trong Hội Tài năng. Pelphia vốn nổi tiếng là nơi bất khả xâm phạm. Người ta buộc phải giàu nứt đố đổ vách, mang dòng máu quý tộc, hoặc là thương gia buôn bán những mặt hàng xa xỉ phẩm trứ danh. Những du khách lấm lem bụi đường và cánh thương buôn tầm thường đều bị thẳng tay gạt phăng sang một bên mà không cần chút nể nang.
 
 Vấn đề làm sao để đặt chân vào Pelphia càng trở nên nan giải hơn bởi Senlin hiện đang là một kẻ đào tẩu bị truy nã gắt gao. Anh đã cả gan đánh cắp bức họa quý từ tay viên Cao ủy Nhà Tắm, một kẻ hiếu chiến tàn nhẫn tên là Emmanuel Pound, người chuyên thu thuế dưới quyền bảo hộ của gia tộc Pell. Lá cờ sắc vàng đen của Pelphia chính là thứ đang phần phật tung bay trên cột buồm chiếc chiến hạm <i>Ararat</i> của Pound.
 
-Để tránh bị tống giam ngay tức khắc khi vừa chạm ngõ Pelphia, Senlin đã dùng đến cái tên giả Tom Mudd, đồng thời vạch ra một kế hoạch liều lĩnh nhằm qua mặt đám lính canh bến cảng. Anh sẽ đóng vai một kẻ buôn vợ, còn Voleta đóng vai món hàng của anh: một người vợ chuẩn bị đem bán đấu giá.
+Để tránh bị tống giam ngay tức khắc khi vừa chạm ngõ Pelphia, Senlin đã dùng đến cái tên giả Tom Mudd, đồng thời vạch ra một kế hoạch liều lĩnh nhằm qua mặt đám lính canh bến cảng. Anh sẽ đóng vai một kẻ buôn vợ, còn Voleta đóng vai món hàng của anh: một người vợ đem bán.
 
 Trong một quyết định mà sau này khiến anh không khỏi dằn vặt những lúc cả đoàn đói lả và phát ngấy vì phải nuốt thịt chim bồ câu non, Senlin đã dốc sạch những đồng xu cắc cuối cùng để mua cho Voleta một chiếc váy đầm lộng lẫy. Anh mua nó từ một kẻ tự xưng là thương nhân nhưng tướng mạo chẳng khác nào một tên cướp biển khét tiếng. Senlin cố không nghĩ ngợi về số phận bi thảm của người chủ nhân trước đó của tấm áo.
 
@@ -27,9 +27,9 @@ Trong nỗ lực che đậy diện mạo rách nát phong trần của con tàu,
 
 Cảng Virtue, cửa ngõ phía bắc của Pelphia, vừa tráng lệ lại vừa được chăm chút sạch bong không một hạt bụi: Những cọc bích neo tàu đều được thếp vàng lộng lẫy; các cần trục hàng sơn trắng tinh khôi; những bốt gác lợp ngói đá phiến nhẵn bóng; và nửa tá cây cọ kiểng được trồng trong những chậu gốm khổng lồ xếp thành hàng dài dọc theo đại lộ dẫn vào đường hầm sâu hun hút nối thẳng tới thành phố của gia tộc Pell.
 
-Trấn giữ ở đầu mỗi cầu tàu là những tháp pháo bằng sắt cao tới tám thước, thứ mà Edith gọi là những người lính chì. Tháp pháo lính chì trông tựa như những chiếc quan tài sắt dựng đứng, nơi người ta có thể nhìn thấy một khuôn mặt người lạnh lùng đang ngó ra ngoài qua khe kính tròn trên chiếc đầu hình quả chuông. Thay vì cánh tay, những tháp pháo này giương cao một cặp súng hai mươi cân đen ngòm chết chóc.
+Trấn giữ ở đầu mỗi cầu tàu là những tháp pháo bằng sắt cao tới 2,4 mét, thứ mà Edith gọi là những người lính chì. Tháp pháo lính chì trông tựa như những chiếc quan tài sắt dựng đứng, nơi người ta có thể nhìn thấy một khuôn mặt người lạnh lùng đang ngó ra ngoài qua khe kính tròn trên chiếc đầu hình quả chuông. Thay vì cánh tay, những tháp pháo này giương cao một cặp súng 9 kg đen ngòm chết chóc.
 
-Senlin bắt đầu thấy chột dạ và hoài nghi quyết định của mình ngay khoảnh khắc đám phu bến cảng mặc đồng phục chỉnh tề tóm lấy dây neo của con tàu bọc khăn trải giường. Một khẩu súng lục giắt gọn bên hông mỗi công nhân, và họ di chuyển với tác phong chuẩn xác, điềm tĩnh chẳng khác nào lính bộ binh được huấn luyện bài bản. Cảng Virtue thực chất không phải là một bến đỗ thương mại mà là một pháo đài phòng thủ kiên cố. Nếu màn kịch vụng về của họ không tạo được ấn tượng, cả bọn sẽ bị tóm gọn chỉ trong chớp mắt. Nhưng giờ tháo lui thì đã quá muộn màng. Họ đành phải đánh cược một phen.
+Senlin bắt đầu thấy chột dạ và hoài nghi quyết định của mình ngay khoảnh khắc đám phu bến cảng mặc đồng phục chỉnh tề tóm lấy dây neo của con tàu bọc khăn trải giường. Một khẩu súng ngắn giắt gọn bên hông mỗi công nhân, và họ di chuyển với tác phong chuẩn xác, điềm tĩnh chẳng khác nào lính bộ binh được huấn luyện bài bản. Cảng Virtue thực chất không phải là một bến đỗ thương mại mà là một pháo đài phòng thủ kiên cố. Nếu màn kịch vụng về của họ không tạo được ấn tượng, cả bọn sẽ bị tóm gọn chỉ trong chớp mắt. Nhưng giờ tháo lui thì đã quá muộn màng. Họ đành phải đánh cược một phen.
 
 Không có chiếc cầu dẫn nào được bắc qua mạn tàu, và cũng chẳng một gã phu nào buồn đáp lại những lời chào hỏi nhã nhặn của Senlin. Anh bắt đầu cảm thấy mình bị cô lập như một tù nhân trên chính con tàu của mình khi thoáng thấy bóng một viên sĩ quan mang hàm trung úy bước ra khỏi trạm gác.
 
@@ -37,7 +37,7 @@ Viên trung úy ngước nhìn bầu trời ban mai, đội chiếc mũ kê-pi t
 
 “Các người tới đây có việc gì?” Hàng chân mày và bộ ria mép của viên trung úy được trau chuốt nhọn hoắt, khiến khuôn mặt y toát lên vẻ gai góc trịch thượng.
 
-“Tôi là Thuyền trưởng Tom Mudd. Tôi đến đây để dâng hiến một người dâu mới nhằm làm rạng danh cho một quý tộc danh giá nào đó,” Senlin nói, và để tăng sức thuyết phục cho lời tuyên bố, anh đưa tay ra hiệu về phía Voleta đang đứng ủ rũ cạnh lan can trong bộ đầm dạ hội màu vàng.
+“Tôi là Thuyền trưởng Tom Mudd. Tôi đến đây để giúp một quý tộc trở nên tốt hơn bằng cách thêm một người vợ,” Senlin nói, và để tăng sức thuyết phục cho lời tuyên bố, anh đưa tay ra hiệu về phía Voleta đang đứng ủ rũ cạnh lan can trong bộ đầm dạ hội màu vàng.
 
 “Nhà quý tộc nào?”
 
@@ -47,27 +47,27 @@ Viên trung úy ngước nhìn bầu trời ban mai, đội chiếc mũ kê-pi t
 
 “Không có.” Senlin cố nặn ra một nụ cười ngạo nghễ. “Những ngọn gió đã tiến cử tôi, và số phận đã mời gọi tôi đến đây.”
 
-“Thật là một sự <i>bất</i> hạnh,” viên trung úy chậm rãi buông lời, và cụm từ ấy dường như là một thứ mật lệnh, bởi đám phu bốc vác lập tức buông dây thừng của con tàu <i>Mây Đá</i> ra rồi bắt đầu bài rút lui một cách răm rắp kỳ lạ. Họ không hề dừng bước cho đến khi đã ẩn nấp an toàn phía sau hàng tháp pháo lính chì lừng lững.
+“Thật là một sự <i>bất</i> hạnh,” viên trung úy chậm rãi buông lời, và cụm từ ấy dường như là một thứ mật lệnh, bởi đám phu bốc vác lập tức buông dây thừng của con tàu <i>Stone Cloud</i> ra rồi bắt đầu bài rút lui một cách răm rắp kỳ lạ. Họ không hề dừng bước cho đến khi đã ẩn nấp an toàn phía sau hàng tháp pháo lính chì lừng lững.
 
-Senlin nhận ra đây là điềm chẳng lành. Viên sĩ quan tiếp tục giương mắt săm soi mớ khăn trải giường bọc quanh mạn tàu. “Vừa trốn ra từ một gánh hát rong đấy à?” Những nếp nhăn giễu cợt trên trán y khẽ nhếch lên vẻ thích thú.
+Senlin nhận ra đây là điềm chẳng lành. Viên sĩ quan tiếp tục giương mắt săm soi mớ khăn trải giường bọc quanh mạn tàu. “Vừa đi diễu hành về đấy à?” Những nếp nhăn giễu cợt trên trán y khẽ nhếch lên vẻ thích thú.
 
 “Chỉ là để tạo chút ấn tượng thôi,” Senlin đáp cụt lủn.
 
 Ánh mắt viên trung úy lúc này quét dọc từ tùng váy xòe rộng của Voleta, lướt qua vòng eo con kiến, rồi dừng lại trên bờ vai trần nõn nà ngời sáng dưới nắng mai. “Dĩ nhiên, nếu anh bằng lòng bàn giao món hàng đó lại cho tôi chăm sóc, tôi tin chắc chúng ta có thể tạo ra một ấn tượng vô cùng tốt đẹp thay mặt anh đấy.”
 
-Senlin hừ mũi khinh bỉ. “Tôi không rõ các người tuân theo thói tục nào ở cái xứ sở màu mè này, nhưng nơi tôi lớn lên, thương buôn không bao giờ có lệ đem hàng hóa ra làm quà biếu không. Hàng ở đâu, tôi theo ở đó.”
+Senlin hừ mũi khinh bỉ. “Tôi không rõ các người tuân theo thói tục nào ở cái xứ sở mộc mạc này, nhưng nơi tôi lớn lên, thương buôn không bao giờ có lệ đem hàng hóa ra làm quà biếu không. Hàng ở đâu, tôi theo ở đó.”
 
-“Anh chui từ cái xó xỉnh nào tới thế hả? Nơi đó hẳn phải giàu trí tưởng tượng lắm. Phải chăng là một Vương quốc tầng ngoài Vành Đai Thiên Đường? Hay là một tiền đồn trên mặt trăng?” Nét cợt nhả vụt biến mất khỏi gương mặt viên sĩ quan, thay vào đó là vẻ đe dọa lạnh tanh. “Để con bé đó lại, rồi tao sẽ tha mạng cho con tàu rách rưới của chúng mày.”
+“Anh chui từ cái xó xỉnh nào tới thế hả? Nơi đó hẳn phải giàu trí tưởng tượng lắm. Phải chăng là vành đai nằm ngoài Vành Đai Thiên Đường? Hay là một tiền đồn trên mặt trăng?” Nét cợt nhả vụt biến mất khỏi gương mặt viên sĩ quan, thay vào đó là vẻ đe dọa lạnh tanh. “Để con bé đó lại, rồi tao sẽ tha mạng cho con tàu rách rưới của chúng mày.”
 
-Chưa kịp để Senlin mở miệng đáp trả, Voleta đã thoăn thoắt nhảy tót lên thanh lan can, túm váy kéo ngược lên rồi bắt đầu làm trò trêu tức. Cô bé trụ vững trên một chân, chân kia vung vẩy quá đầu gối. Những lớp tùng váy lót xốp dày và trắng nhợt tựa như bắp cải xắt lát bay phần phật trong gió lộng. “Có mà hôn gót chân ta này, đồ mặt lợn hống hách!” cô bé lém lỉnh hét tướng lên.
+Chưa kịp để Senlin mở miệng đáp trả, Voleta đã thoăn thoắt nhảy tót lên thanh lan can, túm váy kéo ngược lên rồi bắt đầu làm trò trêu tức. Cô bé trụ vững trên một chân, chân kia vung vẩy quá đầu gối. Những lớp tùng váy lót xốp dày và trắng nhợt tựa như bắp cải xắt lát bay phần phật trong gió lộng. “Có mà hôn gót chân ta này, đồ ngốc mặt rỗ!” cô bé lém lỉnh hét tướng lên.
 
 Viên trung úy sững sờ chết trân như vừa lĩnh trọn một cái tát trời giáng giữa thanh thiên bạch nhật.
 
-Edith, người nãy giờ vẫn đứng quan sát tình thế hiểm nghèo từ trong góc khuất, lập tức nhận thấy đám lính trong tháp pháo đang bắt đầu chuyển hướng nòng súng về phía tàu <i>Mây Đá</i>. Cô kín đáo ra hiệu cảnh báo cho Adam, rồi nhân lúc đối phương còn chưa kịp hoàn hồn, cô nhanh tay chộp lấy gấu váy đang bay loạn xạ của Voleta.
+Edith, người nãy giờ vẫn đứng quan sát tình thế hiểm nghèo từ trong góc khuất, lập tức nhận thấy đám lính trong tháp pháo đang bắt đầu chuyển hướng nòng súng về phía tàu <i>Stone Cloud</i>. Cô kín đáo ra hiệu cảnh báo cho Adam, rồi nhân lúc đối phương còn chưa kịp hoàn hồn, cô nhanh tay chộp lấy gấu váy đang bay loạn xạ của Voleta.
 
 Ngay tại vị trí bánh lái, Adam gạt mạnh cần điều khiển van hơi về mức tối đa. Bể chứa nước dằn bật mở tanh tách, trút xuống một dòng thác cuồn cuộn ngập tràn khắp cầu cảng và suýt nữa đã cuốn phăng viên trung úy xuống vực thẳm không đáy. Lò sưởi gầm rú khi van khí bung xả, và con tàu chồm lên phía trước hệt như một con tuấn mã giật mình kinh sợ. Voleta suýt chút nữa đã bị hất văng xuống vực sâu nếu Edith không kịp nghiến răng tóm chặt lấy cổ áo kéo ngược trở lại, tiện tay giật rách toạc một mảng váy lớn của cô bé.
 
-Cú giật đột ngột hất ngã Senlin văng xuống sàn tàu. Con tàu lách mình vào một dòng khí lưu mới đẩy dạt họ sang bên. Hệ thống dây chằng rít lên từng hồi ken két nhức óc. Iren, người lúc bấy giờ đang đứng ở bậc thang mũi tàu, ngã nhào vào mạn phải, nơi thanh lan can bị rạn nứt dữ dội nhưng may mắn thay vẫn không gãy rời. Hàng loạt tiếng súng gầm vang dội khắp vách đá chỉ một khoảnh khắc trước khi một quả đạn pháo xuyên thủng sàn boong, làm rung chuyển long óc và găm đầy dăm gỗ sắc nhọn vào da thịt họ. Lớp vỏ lụa của khí cầu bắt đầu nhăn nhúm và xẹp dần ở phần đáy, một dấu hiệu chí mạng báo rằng họ đã bị thủng túi khí.
+Cú giật đột ngột hất ngã Senlin văng xuống sàn tàu. Con tàu lách mình vào một dòng khí lưu mới đẩy dạt họ sang bên. Hệ thống dây chằng rít lên từng hồi ken két nhức óc. Iren, người lúc bấy giờ đang đứng ở bậc thang mũi tàu, ngã nhào vào mạn phải, nơi thanh lan can bị rạn nứt dữ dội nhưng may mắn thay vẫn không gãy rời. Hàng loạt tiếng súng gầm vang dội khắp vách đá chỉ một khoảnh khắc trước khi một quả đạn pháo xuyên thủng sàn boong, làm rung chuyển long óc và găm đầy dăm gỗ sắc nhọn vào da thịt họ. Bầu khí lụa bắt đầu nhăn nhúm và xẹp dần ở phần đáy, một dấu hiệu chí mạng báo rằng họ đã bị thủng túi khí.
 
 Nhìn thấy lỗ thủng toác hoác trên thân khí cầu, Senlin trải qua một cơn kinh hoàng tột độ đến mức tưởng chừng như đang rơi vào một trạng thái hưng phấn điên dại. Họ sắp sửa rơi thẳng từ tầng mây xuống đáy vực sâu như một con chim trúng đạn.
 
@@ -81,7 +81,7 @@ Họ bay vút lên nhờ một luồng gió nâng êm ả. Bầu trời bỗng c
 
 “Không đời nào,” Edith đáp, quỳ gối xem xét cái lỗ nham nhở vừa bị xé toạc bên mạn phải con tàu. “Voleta, Iren, ra tháo hết mớ giẻ rách gớm ghiếc này vứt đi ngay lập tức.”
 
-Senlin ngước nhìn lớp vỏ khí cầu màu xám xịt bên trên với ánh mắt hoàn toàn kinh ngạc. “Một chiếc vỏ khí cầu tự vá. Quả là một cơ chế phi thường đối với một con thuyền cũ kỹ thế này.”
+Senlin ngước nhìn lớp bầu khí màu xám xịt bên trên với ánh mắt hoàn toàn kinh ngạc. “Một chiếc bầu khí tự vá. Quả là một cơ chế phi thường đối với một con thuyền cũ kỹ thế này.”
 
 “Một trong những tuyệt tác cơ khí của Nhân Sư đấy. Billy Lee đã dùng hàng để đổi lấy nó.” Edith đứng thẳng dậy, tiện chân đá văng một mảnh ván vỡ xuống khoảng không thăm thẳm.
 
@@ -93,7 +93,7 @@ Kể từ thất bại ê chề ấy, họ dường như không còn sự lựa 
 
 Senlin nhấp một ngụm rượu rum, mắt nheo lại nhìn về dĩ vãng. “Chúng ta đã trở nên vô cùng thiện nghệ trong việc chạy trốn,” anh trầm ngâm.
 
-“Chúng ta đã trở nên vô cùng thạo nghề <i>bắt buộc phải</i> chạy trốn thì đúng hơn,” Edith sửa lại. “Anh biết đấy, chúng ta hoàn toàn có thể cướp lấy một con tàu mới, một khí hạm thực thụ với những khẩu đại bác uy lực và lớp vỏ giáp kiên cố hơn nhiều,” cô vừa nói vừa xoay tròn chiếc cốc thiếc trong tay. “Giá như chúng ta không phải là những tên cướp biển dở hơi còn vương vấn lương tâm, chúng ta đã có thể...”
+“Chúng ta đã trở nên vô cùng thạo nghề <i>bắt buộc phải</i> chạy trốn thì đúng hơn,” Edith sửa lại. “Anh biết đấy, chúng ta hoàn toàn có thể cướp lấy một con tàu mới, một khí hạm thực thụ với những khẩu đại bác uy lực và lớp vỏ giáp kiên cố hơn nhiều,” cô vừa nói vừa xoay tròn chiếc cốc thiếc trong tay. “Giá như chúng ta không phải là những tên cướp biển còn vương vấn lương tâm, chúng ta đã có thể...”
 
 “Edith, tôi không muốn tranh cãi về chuyện này thêm lần nào nữa. Chúng ta không thể hủy hoại cuộc đời của những phi hành gia vô tội chỉ để giải quyết mớ rắc rối của riêng mình. Nếu chúng ta có đủ hỏa lực để đối đầu trực diện với một chiến hạm của Pelphia hay một tàu hải tặc khác, có lẽ tôi đã làm. Nhưng chúng ta không có thực lực đó, và tôi tuyệt đối không bao giờ biến những con người lương thiện thành nạn nhân. Đó không phải là bản chất con người chúng ta.”
 
@@ -113,7 +113,7 @@ Edith, người vừa ngả lưng ra sau ghế, nay lại chống khuỷu tay l�
 
 Cô đưa tay lần dọc theo cánh tay máy, miết theo những đường chạm trổ tinh xảo để tìm chốt mở bí mật. Móng tay cô bật nhẹ lẫy khóa, và một ngăn trượt nhỏ đẩy ra, đưa một ống thủy tinh thon dài vào lòng bàn tay cô. Cánh tay máy xì ra một luồng hơi nước mỏng manh rồi đổ sụp xuống mặt bàn nặng trịch. Cô giơ ống thuốc lên ngang tầm mắt kiểm tra; dung dịch màu đỏ phát sáng bên trong vẫn còn đầy một nửa. Lấy làm an tâm, cô lắp lại ống năng lượng vào vị trí cũ.
 
-Senlin đã chứng kiến nghi thức đêm nào cũng diễn ra này không biết bao nhiêu lần, nhưng anh đủ tế nhị để không bao giờ gặng hỏi. Mọi thắc mắc về cánh tay máy, về thứ tinh chất Huyết Thời Gian duy trì sự sống cho nó, hay về Nhân Sư bí ẩn đã tạo tác ra nó đều sẽ chỉ nhận lại sự im lặng lạnh lùng đầy gai góc từ Edith.
+Senlin đã chứng kiến nghi thức đêm nào cũng diễn ra này không biết bao nhiêu lần, nhưng anh đủ tế nhị để không bao giờ gặng hỏi. Mọi thắc mắc về cánh tay máy, về nhiên liệu của nó, hay về Nhân Sư bí ẩn đã tạo tác ra nó đều sẽ chỉ nhận lại sự im lặng lạnh lùng đầy gai góc từ Edith.
 
 Cô uống cạn ngụm rum cuối cùng rồi trao cho Senlin một nụ cười ấm áp hiếm hoi. “Này Tom, đã bao giờ anh tự hỏi liệu chúng ta có đang gõ nhầm cửa không? Chúng ta có dám chắc Marya thực sự đang ở Pelphia không?”
 
@@ -139,6 +139,6 @@ Siết chặt chiếc cốc rượu rum đã cạn khô, anh mở mắt ra. Ảo
 
 Marya đặt chiếc lược sang một bên rồi áp hai bàn tay lên đầu gối như thể sắp sửa thuyết giảng cho một đứa trẻ cứng đầu. Ả cất giọng mỉa mai: “Ôi, Tom. Tom yêu dấu, bé bỏng của em. Anh chẳng biết mình đang làm cái trò gì đâu. Anh chẳng có lấy một manh mối nào trong đầu cả.”
 
-Cố gạt bỏ ảo ảnh sang một bên, Senlin ngả lưng xuống giường rồi cẩn thận rút bức tranh vẽ Marya từ trong ngực áo ra. Trong bức chân dung, cô ngồi dịu dàng giữa những chùm phong lan rủ bóng bên hiên xưởng vẽ của Ogier. Ánh sáng lân tinh đom đóm của tầng Nhà Tắm khẽ mơn man trên làn da trần của cô. Nét mặt Marya vừa đoan trang lại vừa cương nghị. Senlin ước ao giá như mình có thể tan biến vào trong bức họa, được cuốn vào khung cảnh bình yên của ngày hôm ấy. Anh nâng bức tranh lên môi, khẽ đặt một nụ hôn lên những nếp gấp nhăn nhúm và lớp sơn dầu gồ ghề dưới nét cọ của người họa sĩ.
+Cố gạt bỏ ảo ảnh sang một bên, Senlin ngả lưng xuống giường rồi cẩn thận rút bức tranh vẽ Marya từ trong ngực áo ra. Trong bức chân dung, cô ngồi dịu dàng giữa những chùm phong lan rủ bóng bên hiên xưởng vẽ của Ogier. Ánh sáng lân tinh đom đóm của Nhà Tắm khẽ mơn man trên làn da trần của cô. Nét mặt Marya vừa đoan trang lại vừa cương nghị. Senlin ước ao giá như mình có thể tan biến vào trong bức họa, được cuốn vào khung cảnh bình yên của ngày hôm ấy. Anh nâng bức tranh lên môi, khẽ đặt một nụ hôn lên những nếp gấp nhăn nhúm và lớp sơn dầu gồ ghề dưới nét cọ của người họa sĩ.
 
-Ảo ảnh của Marya nhếch mép cười khẩy từ phía cuối giường. Ả buông lời châm chọc: “Anh cũng đang lạc lối hệt như em mà thôi. Và rồi khi đám thủy thủ thân yêu của anh nhận ra sự thật, họ sẽ biết bộ mặt thật của anh là cái thá gì.”
+Ảo ảnh của Marya nhếch mép cười khẩy từ phía cuối giường. Ả buông lời châm chọc: “Anh cũng đang lạc lối hệt như em mà thôi. Và rồi khi đám thủy thủ thân yêu của anh nhận ra sự thật, họ sẽ thấy anh là con chim cừ khôi đến mức nào.”

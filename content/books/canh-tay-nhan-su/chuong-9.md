@@ -3,17 +3,17 @@
 # Chương Tám
 
 <div class="epigraph">
-  <p><i>Tôi từng quen một cậu bạn cùng trường lăn khỏi giường tầng trong lúc ngủ, đập đầu và không bao giờ tỉnh lại nữa. Tôi tự an ủi mình bằng ký ức kinh hoàng ấy mỗi khi nhìn xuống vực thẳm đang bám theo tôi như một cái bóng. Tất cả chúng ta, ai nấy đều đang sống ở một độ cao chết người.</i></p>
-  <p class="attribution"><i>Nhật ký hải trình tàu Mây Đá, Thuyền trưởng Tom Mudd</i></p>
+  <p>Tôi từng quen một cậu bạn cùng trường lăn khỏi giường tầng trong lúc ngủ, đập đầu và không bao giờ tỉnh lại nữa. Tôi tự an ủi mình bằng ký ức kinh hoàng ấy mỗi khi nhìn xuống vực thẳm đang bám theo tôi như một cái bóng. Tất cả chúng ta, ai nấy đều đang sống ở một độ cao chết người.</p>
+  <p class="attribution">—Nhật ký hải trình tàu <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 Dây chằng của con tàu truyền cảm chẳng khác nào một cây vĩ cầm. Những sợi đay cùng khối ròng rọc có khả năng tấu lên những khúc minuet rộn rã khi thủy thủ đoàn hân hoan, những khúc mộng tưởng khi họ trầm tư, và những bản dạ khúc khi họ u sầu.
 
-Lúc này, đối với thủy thủ đoàn tàu Mây Đá, dường như dây chằng đang cưa vào những hợp âm thứ của một khúc ca ai điếu.
+Lúc này, đối với thủy thủ đoàn tàu <i>Stone Cloud</i>, dường như dây chằng đang cưa vào những hợp âm thứ của một khúc ca ai điếu.
 
 Họ đứng cúi đầu dưới ánh rực lửa của vầng thái dương ban chiều. Thuyền trưởng của họ sải bước trước mặt họ trong nỗi thất vọng tột cùng. Bất chấp tâm trạng u ám của anh, họ không thể không chăm chú nhìn anh và tự hỏi chiếc mũ ba sừng trên đầu anh từ đâu mà có.
 
-“Chỉ vì một con chuột thôi ư?” Thomas Senlin nói, dừng bước trước mặt Voleta.
+“Chỉ vì một con chuột thôi ư?” Senlin nói, dừng bước trước mặt Voleta.
 
 “Một con sóc,” cô bé đính chính, tóc vẫn xõa xượi che mặt, giơ con vật nhỏ trong lòng bàn tay khum lại để thuyền trưởng kiểm tra. Sinh vật vừa hoàn hồn sau cú ngã nhào xuống sàn nhà chớp chớp đôi mắt đen nhìn anh với vẻ tinh khôn lặng lẽ.
 
@@ -77,9 +77,9 @@ Senlin có thể thấy vẻ mặt cô bắt đầu đanh lại như mặt hồ 
 
 Ngay khi cô rời đi, Senlin ngẫm nghĩ về lời thú tội của cô với sự nhẹ nhõm lẫn lo âu đan xen. Việc Voleta có sức ảnh hưởng quá lớn đối với Adam và Iren có thể một ngày nào đó sẽ gây ra rắc rối. Con bé có thể làm rạn nứt thủy thủ đoàn. Ngược lại, nếu có lúc những hoàn cảnh khắc nghiệt làm mòn mỏi tinh thần họ, con bé có thể là sợi dây gắn kết tất cả lại với nhau.
 
-Cảm thấy bất an, anh chuyển sang việc nghiên cứu để khuây khỏa nếu không muốn nói là để tìm sự an ủi. Anh giở phần khung của Gậy định hướng khí lưu và bắt đầu nghiên cứu một vương quốc vành đai mà trước đây anh từng gạt đi như một cảng biển đã tàn lụi và không thể tiếp cận: Rạn Lụa.
+Cảm thấy bất an, anh chuyển sang việc nghiên cứu để khuây khỏa nếu không muốn nói là để tìm sự an ủi. Anh giở phần khung của Gậy định hướng khí lưu và bắt đầu nghiên cứu một Lãnh địa Vành Đai mà trước đây anh từng gạt đi như một cảng biển đã tàn lụi và không thể tiếp cận: Rạn Lụa.
 
-Theo các tài liệu trong thư viện êm đềm của Billy Lee, Rạn Lụa từng là một công viên tuyệt mỹ và là một trại nuôi tằm. Trước khi sự suy tàn và những lời đồn đại đổi tên nó thành Rạn Lụa, nơi đây từng được biết đến với tên gọi Vườn Lụa. Lụa sản xuất ở đó có độ bền và độ nhẹ vô song, là chất liệu được các nhà chế tạo lớp vỏ phi thuyền ưu tiên lựa chọn…
+Theo các tài liệu trong thư viện khiêm tốn của Billy Lee, Rạn Lụa từng là một công viên tuyệt mỹ và là một trại nuôi tằm. Trước khi sự suy tàn và những lời đồn đại đổi tên nó thành Rạn Lụa, nơi đây từng được biết đến với tên gọi Vườn Lụa. Lụa sản xuất ở đó có độ bền và độ nhẹ vô song, là chất liệu được các nhà chế tạo lớp vỏ phi thuyền ưu tiên lựa chọn…
 
 Tiếng đập cửa thình thịch bạo lực giật cục kéo anh ra khỏi sự nghiên cứu. Chưa kịp để tiếng lách cách rời khỏi bản lề, Edith đã xồng xộc lao vào phòng. Anh đứng phắt dậy, sẵn sàng đón nhận tin tức về một thảm họa mới nào đó, nhưng cô chẳng đưa ra thông báo nào. Thực ra, cô hầu như chẳng thèm nhìn anh. Cô dậm chân vòng quanh như đang tìm chỗ để khạc nhổ.
 
@@ -91,7 +91,7 @@ Cố gắng kìm nén cơn giận lạc chỗ, cô hắng giọng và nói: “A
 
 Senlin không thể tưởng tượng nổi một câu hỏi nào kỳ quặc hơn thế. Việc xông vào phòng, mặt đỏ bừng và sôi sục, chỉ để đề xuất một câu chuyện phiếm nhạt nhẽo dường như là đỉnh cao của sự phi lý. Anh phì cười, và điều đó đã chạm đến giới hạn chịu đựng cuối cùng của cô.
 
-Cô tuôn ra một tràng tức giận: “Tại sao anh lại giấu giếm chuyện anh đang nhìn thấy những ảo ảnh? Không chỉ là những thứ vớ vẩn, mà là người vợ đã mất của anh cơ mà. Hèn chi anh chẳng thể trò chuyện hay suy nghĩ thấu đáo. Anh bị mụ mị rồi! Anh giả vờ ở đây cùng chúng tôi, nhưng thực chất không phải vậy. Anh đang bận tâm trí với cô ta. Và có lẽ anh không kìm được, có lẽ đó vẫn là do độc dược từ bánh Crumb hành hạ, nhưng đáng lẽ anh không nên giấu tôi chuyện đó.”
+Cô tuôn ra một tràng tức giận: “Tại sao anh lại giấu giếm chuyện anh đang nhìn thấy những ảo ảnh? Không chỉ là những thứ vớ vẩn, mà là người vợ đã mất của anh cơ mà. Hèn chi anh chẳng thể trò chuyện hay suy nghĩ thấu đáo. Anh bị mụ mị rồi! Anh giả vờ ở đây cùng chúng tôi, nhưng thực chất không phải vậy. Anh đang bận tâm trí với cô ta. Và có lẽ anh không kìm được, có lẽ đó vẫn là do độc dược từ bột Crumb hành hạ, nhưng đáng lẽ anh không nên giấu tôi chuyện đó.”
 
 Ban đầu, ánh mắt Senlin láo liên như một kẻ vừa rơi vào ổ phục kích. Bản tính tội lỗi suýt chút nữa đẩy anh vào một tràng xin lỗi ỉ ôi, nhưng anh nhanh chóng bị chuyển hướng bởi một phát hiện khác. “Cô đọc nhật ký của tôi à.”
 
@@ -101,7 +101,7 @@ Ban đầu, ánh mắt Senlin láo liên như một kẻ vừa rơi vào ổ ph�
 
 “Cô ta có đang ở đây lúc này không? Cô ta có đang ở trong căn phòng này với chúng ta không?”
 
-“Đúng vậy.” Vẻ mặt anh bí hiểm như mực nhòe. “Cô ấy không phải lúc nào cũng ở bên tôi. Sự giày vò lúc vơi lúc đầy.” Anh liếc nhìn Marya đang ngồi đối diện bên kia bàn. Marya đội chiếc mũ chống nắng màu đỏ, vẫy tay đầy vẻ điệu đà. “Hiện tại thì nó đang đầy.”
+“Đúng vậy.” Vẻ mặt anh bí hiểm như mực nhòe. “Cô ấy không phải lúc nào cũng ở bên tôi. Sự giày vò lúc vơi lúc đầy.” Anh liếc nhìn Marya đang ngồi đối diện bên kia bàn. Marya đội mũ cối đỏ, vẫy tay đầy vẻ điệu đà. “Hiện tại thì nó đang đầy.”
 
 Edith nhai và nuốt xuống những lời giận dữ đang chực trào. Cô tự nhắc nhở bản thân rằng anh không chỉ là thuyền trưởng. Anh là bạn cô. Và với tư cách là bạn cô, anh đang phải chịu đựng đau khổ. Việc trách móc có thể gác lại lúc này.
 
@@ -115,7 +115,7 @@ Cô hít một hơi thật sâu để lấy lại bình tĩnh. “Cô ấy đang
 
 “Tôi không muốn nói lại.”
 
-“Cô ta thường thế hả, vợ của anh ấy?”
+“Cô ta thường thế hả, vợ của anh?”
 
 “Không, hoàn toàn không.”
 
@@ -131,7 +131,7 @@ Anh không hề tránh ánh mắt cô. “Không, vẫn thế thôi. Tôi vẫn 
 
 “Hy vọng,” cô nói với giọng điệu có vẻ phản đối từ này. Cô không phải không có sự đồng cảm, nhưng sự giấu giếm của anh khiến cô cảm thấy hơi bị phản bội.
 
-Cô cố nghĩ ra một câu hỏi có thể mang lại cho cô cái nhìn rõ ràng hơn về trạng thái tinh thần của anh mà không làm cho nó giống như một cuộc thẩm vấn. “Anh có nói chuyện với cô ấy không, với bóng ma của anh ấy?”
+Cô cố nghĩ ra một câu hỏi có thể mang lại cho cô cái nhìn rõ ràng hơn về trạng thái tinh thần của anh mà không làm cho nó giống như một cuộc thẩm vấn. “Anh có nói chuyện với cô ấy không, với bóng ma của anh?”
 
 “Không, tôi đã nỗ lực hết sức để không trò chuyện với sản phẩm của trí tưởng tượng.”
 
@@ -155,7 +155,7 @@ Sự thương hại bản thân trong viễn cảnh này vừa đáng ghét vừ
 
 “Và đó sẽ là tôi. Tôi đã tìm ra lối vào Pelphia. Tôi biết chúng ta phải đi đâu và phải làm gì. Những ngày lang thang qua sa mạc của chúng ta sắp kết thúc rồi.”
 
-Anh kể lại những gì mình đã biết từ phu nhân Bhata về Rạn Lụa và tên cuồng tín đạo hạnh Luc Marat. Anh kể cho cô nghe lời khuyên của Bhata rằng có thể đến Pelphia thông qua những đường hầm mà những phu kiệu khổ sai đã dùng, và rằng họ chỉ cần sách để hối lộ Marat chỉ đường cho họ.
+Anh kể lại những gì mình đã biết từ phu nhân Bhata về Rạn Lụa và tên cuồng tín thần bí Luc Marat. Anh kể cho cô nghe lời khuyên của Bhata rằng có thể đến Pelphia thông qua những đường hầm mà những phu hồ khổ sai đã dùng, và rằng họ chỉ cần sách để hối lộ Marat chỉ đường cho họ.
 
 “Anh định đưa cho hắn những cuốn sách của chúng ta sao?”
 

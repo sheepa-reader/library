@@ -4,9 +4,9 @@
 
 <div class="epigraph">
   <p class="para-en">Gentle reader, do not make yourself an arbor under which other pedestrians must pass. Move your embraces and glad reunions to the shoulder. Even a great romance is but a stumbling block when it happens upon the road.</p>
-  <p class="para-vi-sub"><i>Hỡi bạn đọc hiền từ, đừng tự tạo cho mình một cái giàn leo để những người đi bộ khác phải bước qua. Hãy dời những cái ôm và cuộc đoàn tụ vui vẻ của bạn ra lề đường. Ngay cả một mối tình vĩ đại cũng chỉ là hòn đá ngáng đường khi nó xuất hiện trên lối đi.</i></p>
+  <p class="para-vi-sub">Hỡi độc giả hiền lành, đừng tự tạo cho mình một cái giàn leo để những người đi bộ khác phải bước qua. Hãy dời những cái ôm và cuộc đoàn tụ vui vẻ của bạn ra lề đường. Ngay cả một mối tình vĩ đại cũng chỉ là hòn đá ngáng đường khi nó xuất hiện trên lối đi.</p>
   <p class="para-en attribution">—<em>Folkways and Right of Ways in the Silk Gardens</em>, Anon.</p>
-  <p class="para-vi-sub attribution"><i>Phong tục và Lối đi trong Vườn Lụa, Khuyết danh.</i></p>
+  <p class="para-vi-sub attribution">—<i>Phong tục và Lối đi trong Vườn Lụa</i>, Khuyết danh.</p>
 </div>
 
 <p class="para-en">If there were forests on the moon, Senlin imagined they might well resemble the eerie landscape of the Silk Gardens.</p>
@@ -15,7 +15,7 @@
 
 <p class="para-en">The trees were hard, barkless, and pale as mushrooms. Glowing moss bearded the sandy ground between the disheveled cobblestones of the winding trails. Everything seemed to be pressing up and crowding in. Spider silk laced between branches and swooped over their heads, growing so dense in the high bowers that the fine threads merged into a single, unbroken canopy. The air was parched and cold, and it tickled their nostrils with minerals as pungent as potpourri. Very quickly, the ship and crew seemed far behind them, and they felt quite alone.</p>
 
-<p class="para-vi-sub">Những cái cây cứng cáp, không có vỏ, nhợt nhạt tựa như nấm. Rêu lân quang phát sáng bám đầy vùng đất cát giữa những viên đá cuội lộn xộn của các lối mòn quanh co. Mọi thứ dường như đang dồn ép và chen chúc vào nhau. Tơ nhện giăng mắc giữa các cành cây và sà qua đầu họ, mọc dày đặc ở những vòm cao đến mức những sợi tơ mảnh mai hòa quyện thành một tán lá đơn độc, liền mạch. Không khí khô khốc và lạnh lẽo, đánh thức lỗ mũi họ bằng những khoáng chất nồng nàn như túi thơm. Rất nhanh chóng, con tàu và thủy thủ đoàn dường như đã lùi lại rất xa phía sau, và họ cảm thấy khá cô đơn.</p>
+<p class="para-vi-sub">Những cái cây cứng cáp, không có vỏ, nhợt nhạt tựa như nấm. Rêu lân quang phát sáng bám đầy vùng đất cát giữa những viên đá cuội lộn xộn của các lối mòn quanh co. Mọi thứ dường như đang dồn ép và chen chúc vào nhau. Tơ nhện giăng mắc giữa các cành cây và sà qua đầu họ, mọc dày đặc ở những vòm cao đến mức những sợi tơ mảnh mai hòa quyện thành một tán lá duy nhất, liền mạch. Không khí khô khốc và lạnh lẽo, đánh thức lỗ mũi họ bằng những khoáng chất nồng nàn như túi thơm. Rất nhanh chóng, con tàu và thủy thủ đoàn dường như đã lùi lại rất xa phía sau, và họ cảm thấy khá cô đơn.</p>
 
 <p class="para-en">It was strange to think that such a wilderness had been allowed to grow inside the vital Tower. The dissolving relics of the abandoned park only made the scene more surreal. They passed smashed bowers, empty signposts, and booths that had once been filled with edibles and mementos that now bowed under mats of shining lichen.</p>
 
@@ -27,11 +27,11 @@
 
 <p class="para-en">“It looks like a bird,” Senlin said. “An ostrich, I think. It’s drawn very small.” He squinted at the map. “I suppose it might be a chicken.”</p>
 
-<p class="para-vi-sub">“Trông nó giống chim,” Senlin đáp. “Một con đà điểu châu Phi, tôi nghĩ vậy. Nó được vẽ rất nhỏ.” Anh nheo mắt nhìn bản đồ. “Tôi đoán đó có thể là một con gà.”</p>
+<p class="para-vi-sub">“Trông nó giống chim,” Senlin đáp. “Một con đà điểu, tôi nghĩ vậy. Nó được vẽ rất nhỏ.” Anh nheo mắt nhìn bản đồ. “Tôi đoán đó có thể là một con gà.”</p>
 
 <p class="para-en">“Here, let me look. I can’t imagine why you thought this map would be reliable.” She had a point. Even after a century, the map had acquired none of the dignity of an antique. It was garishly colored and crowded with animal caricatures. It was the sort of thing that cried out to be folded into a hat and given to a child. “Your giraffe turned out to be a llama, and I’m still not sure what that last landmark was,” she said, referring to the rusty beast they’d passed earlier. “A large dog? A small bear? This map is hopeless.”</p>
 
-<p class="para-vi-sub">“Đưa đây, để tôi xem nào. Tôi không thể hiểu tại sao anh lại nghĩ tấm bản đồ này có thể tin tưởng được cơ chứ.” Cô có lý. Thậm chí sau một thế kỷ, tấm bản đồ vẫn chẳng có được chút vẻ trang nghiêm nào của một cổ vật. Nó được tô màu một cách lòe loẹt và nhồi nhét những hình vẽ động vật biếm họa. Đó là loại thứ khiến người ta muốn gấp lại thành một chiếc mũ rồi đưa cho trẻ con chơi. “Con hươu cao cổ của anh hóa ra lại là một con lạc đà không bướu, và tôi vẫn chưa chắc cột mốc vừa rồi là thứ gì,” cô nói, nhắc đến cỗ máy gỉ sét mà họ vừa đi qua lúc trước. “Một con chó lớn? Một con gấu nhỏ? Tấm bản đồ này vô vọng thật rồi.”</p>
+<p class="para-vi-sub">“Đưa đây, để tôi xem nào. Tôi không thể hiểu tại sao anh lại nghĩ tấm bản đồ này có thể tin tưởng được cơ chứ.” Cô có lý. Thậm chí sau một thế kỷ, tấm bản đồ vẫn chẳng có được chút vẻ trang nghiêm nào của một cổ vật. Nó được tô màu một cách lòe loẹt và nhồi nhét những hình vẽ động vật biếm họa. Đó là loại thứ khiến người ta muốn gấp lại thành một chiếc mũ rồi đưa cho trẻ con chơi. “Con hươu cao cổ của anh hóa ra lại là một con lạc đà cừu, và tôi vẫn chưa chắc cột mốc vừa rồi là thứ gì,” cô nói, nhắc đến cỗ máy gỉ sét mà họ vừa đi qua lúc trước. “Một con chó lớn? Một con gấu nhỏ? Tấm bản đồ này vô vọng thật rồi.”</p>
 
 <p class="para-en">“It has gotten us this far,” Senlin said, taking the map back before she could horribly misfold it. He wasn’t blind to its flaws, but he’d already invested too much hope to give up on it now. “If you overlook the general aesthetic, which is admittedly silly, it does have all the marks of a map: There’s a compass rose, a scale, a legend …”</p>
 
@@ -67,7 +67,7 @@
 
 <p class="para-en">When they first entered the woods, after snaking through the abysmal graveyard of airships, she had been able to forge a path with relative ease. The brittle, white branches shattered under her cutlass like fine china. But the work quickly turned difficult. The saplings grew thicker, their growth denser the farther they went. Worse, the shattered wood proved to be as sharp as quills, and it wasn’t long before they began to feel like a pair of pincushions. Her efforts also disturbed the gloamine, which fell on them as a fine, luminous powder. The silt clung to their clothes and hair as stubbornly as pollen and soon turned them into a pair of glowing ghosts thrashing through the undergrowth.</p>
 
-<p class="para-vi-sub">Khi họ mới bước vào rừng, sau khi luồn lách qua nghĩa địa phi thuyền hoang tàn, cô đã có thể mở đường với mức độ tương đối dễ dàng. Những cành cây trắng giòn vỡ vụn dưới thanh kiếm ngắn của cô giống như đồ sứ mỹ nghệ. Nhưng công việc nhanh chóng trở nên khó khăn. Những cây non mọc dày hơn, sự phát triển của chúng càng lúc càng dày đặc hơn khi họ tiến sâu hơn. Tệ hơn nữa, phần gỗ vỡ vụn tỏ ra sắc nhọn như gai nhím, và chẳng mấy chốc họ bắt đầu cảm thấy mình giống như một cặp gối cắm kim. Những nỗ lực của cô cũng làm xáo trộn lớp bụi rêu lân quang, thứ rơi xuống người họ như một lớp bột mịn màng phát sáng. Lớp cặn bám chặt vào quần áo và tóc họ ngoan cố như phấn hoa và chẳng mấy chốc biến họ thành một đôi bóng ma phát sáng đang chật vật lao qua bụi rậm.</p>
+<p class="para-vi-sub">Khi họ mới bước vào rừng, sau khi luồn lách qua nghĩa địa phi thuyền hoang tàn, cô đã có thể mở đường với mức độ tương đối dễ dàng. Những cành cây trắng giòn vỡ vụn dưới thanh kiếm ngắn của cô giống như đồ sứ mỹ nghệ. Nhưng công việc nhanh chóng trở nên khó khăn. Những cây non mọc dày hơn, sự phát triển của chúng càng lúc càng dày đặc hơn khi họ tiến sâu hơn. Tệ hơn nữa, phần gỗ vỡ vụn tỏ ra sắc nhọn như lông chim, và chẳng mấy chốc họ bắt đầu cảm thấy mình giống như một cặp gối cắm kim. Những nỗ lực của cô cũng làm xáo trộn lớp bụi rêu lân quang, thứ rơi xuống người họ như một lớp bột mịn màng phát sáng. Lớp cặn bám chặt vào quần áo và tóc họ ngoan cố như phấn hoa và chẳng mấy chốc biến họ thành một đôi bóng ma phát sáng đang chật vật lao qua bụi rậm.</p>
 
 <p class="para-en">And that was when she had agreed to give the map a try.</p>
 
@@ -83,7 +83,7 @@
 
 <p class="para-en">Senlin scuffed aside a clump of moss so she could see the machine’s planted feet. “See, it has three toes. An ostrich only has two.”</p>
 
-<p class="para-vi-sub">Senlin gạt một cụm rêu sang một bên để cô có thể nhìn thấy bàn chân được cắm chặt của cỗ máy. “Thấy không, nó có ba ngón. Đà điểu châu Phi chỉ có hai ngón thôi.”</p>
+<p class="para-vi-sub">Senlin gạt một cụm rêu sang một bên để cô có thể nhìn thấy bàn chân được cắm chặt của cỗ máy. “Thấy không, nó có ba ngón. Đà điểu chỉ có hai ngón thôi.”</p>
 
 <p class="para-en">“How in the world would you know that?”</p>
 
@@ -107,7 +107,7 @@
 
 <p class="para-en">“It is. Don’t you see what this means? When I was in the Basement, I rode a machine called something like … like … the Many-Handled Pump of the Sphinx.”</p>
 
-<p class="para-vi-sub">“Đúng vậy. Cô không thấy điều này có ý nghĩa gì sao? Khi tôi ở Tầng Hầm, tôi đã đi một cỗ máy được gọi là… Máy Bơm Mười Hai Tay quay của Nhân Sư.”</p>
+<p class="para-vi-sub">“Đúng vậy. Cô không thấy điều này có ý nghĩa gì sao? Khi tôi ở Tầng Hầm, tôi đã đi một cỗ máy được gọi là… Máy Bơm Nhiều Tay quay của Nhân Sư.”</p>
 
 <p class="para-en">“The beer-me-go-round.”</p>
 
@@ -159,7 +159,7 @@
 
 <p class="para-en">“Come on, Tom. You promised Voleta breakfast.”</p>
 
-<p class="para-vi-sub">“Nào, Tom. Anh đã hứa một trăm phần trăm là sẽ cho Voleta ăn sáng rồi cơ mà.”</p>
+<p class="para-vi-sub">“Nào, Tom. Anh đã hứa là sẽ cho Voleta ăn sáng rồi cơ mà.”</p>
 
 <p class="para-en">After an hour of slow, meandering progress, they came upon a small clearing with a collapsed bench and a perfectly round pond at its center. The pond held the gloomy light like a mirror.</p>
 
@@ -195,11 +195,11 @@
 
 <p class="para-en">She stood up and slapped the grit from her palms; that light clapping resounded like applause through the silent grove. “You blew out my room, Tom. I know you had to do it. Perhaps I would’ve done the same thing. But that stupid little chart house, with all its stupid drafts and splinters, meant a lot to me. I lost everything with it.”</p>
 
-<p class="para-vi-sub">Cô đứng dậy và phủi sạch lớp bụi cát bám trên lòng bàn tay; tiếng vỗ tay nhẹ nhàng đó vang lên như một tràng pháo tay trong khu rừng im lìm. “Anh đã thổi bay căn phòng của tôi rồi đấy, Tom. Tôi biết anh buộc phải làm thế. Có lẽ tôi cũng sẽ làm điều tương tự. Nhưng cái nhà trạm hải đồ ngốc nghếch đó, với tất cả những luồng gió lùa và mảnh gỗ vụn ngớ ngẩn, có ý nghĩa rất lớn đối với tôi. Tôi đã mất tất cả mọi thứ cùng với nó.”</p>
+<p class="para-vi-sub">Cô đứng dậy và phủi sạch lớp bụi cát bám trên lòng bàn tay; tiếng vỗ tay nhẹ nhàng đó vang lên như một tràng pháo tay trong khu rừng im lìm. “Anh đã thổi bay căn phòng của tôi rồi đấy, Tom. Tôi biết anh buộc phải làm thế. Có lẽ tôi cũng sẽ làm điều tương tự. Nhưng cái phòng hải đồ ngốc nghếch đó, với tất cả những luồng gió lùa và mảnh gỗ vụn ngớ ngẩn, có ý nghĩa rất lớn đối với tôi. Tôi đã mất tất cả mọi thứ cùng với nó.”</p>
 
 <p class="para-en">Senlin crossed the glade and took her by the shoulders. “Edith. You have every reason to be upset. This is the trouble with running for your life—it’s easy to lose perspective of what accounts for a life.” He gave her a reassuring shake, a sort of telegraphed embrace. “As soon as we’re out of this, we’ll rebuild the chart house. You can be the foreman, and Adam and I will be your carpenters. I promise.”</p>
 
-<p class="para-vi-sub">Senlin bước qua bãi đất trống và giữ lấy đôi vai cô. “Edith. Cô hoàn toàn có lý do để buồn bực. Đây chính là bi kịch của việc chạy trốn để giữ lấy mạng sống, chúng ta rất dễ đánh mất đi cái nhìn toàn diện về những điều thực sự làm nên một cuộc đời.” Anh vỗ nhẹ vào vai cô để trấn an, một cử chỉ an ủi mang tính đồng đội thân thiết. “Ngay khi chúng ta thoát khỏi chốn này, chúng ta sẽ dựng lại nhà trạm hải đồ. Cô có thể làm đội trưởng công trình, còn Adam và tôi sẽ là thợ mộc của cô. Tôi hứa đấy.”</p>
+<p class="para-vi-sub">Senlin bước qua bãi đất trống và giữ lấy đôi vai cô. “Edith. Cô hoàn toàn có lý do để buồn bực. Đây chính là bi kịch của việc chạy trốn để giữ lấy mạng sống, chúng ta rất dễ đánh mất đi cái nhìn toàn diện về những điều thực sự làm nên một cuộc đời.” Anh vỗ nhẹ vào vai cô để trấn an, một cử chỉ an ủi mang tính đồng đội thân thiết. “Ngay khi chúng ta thoát khỏi chốn này, chúng ta sẽ dựng lại phòng hải đồ. Cô có thể làm đội trưởng công trình, còn Adam và tôi sẽ là thợ mộc của cô. Tôi hứa đấy.”</p>
 
 <p class="para-en">“I lost my vials,” she said, shrugging under his hold. “Every last one. They flew out the back with the rest of my things.”</p>
 
@@ -207,7 +207,7 @@
 
 <p class="para-en">Now Senlin understood. When the Sphinx first fitted her with the engine nearly a year earlier, he had given her a stock of the mysterious batteries for her arm. She had jealously guarded these because there was only one source for replacements. He knew she had no desire to hurry back to the Sphinx. She could hardly stand to hear him mentioned.</p>
 
-<p class="para-vi-sub">Lúc này Senlin đã hiểu ra. Khi Nhân Sư lần đầu tiên trang bị cánh tay cơ khí cho cô vào gần một năm trước, ngài đã trao cho cô một nguồn dự trữ những ống tinh chất đỏ bí ẩn dành cho cánh tay ấy. Cô đã vô cùng cẩn trọng gìn giữ chúng bởi vì chỉ có duy nhất một nguồn cung cấp các linh kiện thay thế. Anh biết cô chẳng hề muốn vội vã quay trở lại gặp Nhân Sư. Cô thậm chí còn chẳng chịu nổi khi nghe ai nhắc đến tên ngài.</p>
+<p class="para-vi-sub">Lúc này Senlin đã hiểu ra. Khi Nhân Sư lần đầu tiên trang bị cánh tay cơ khí cho cô vào gần một năm trước, ngài đã trao cho cô một nguồn dự trữ những ống tinh chất bí ẩn dành cho cánh tay ấy. Cô đã vô cùng cẩn trọng gìn giữ chúng bởi vì chỉ có duy nhất một nguồn cung cấp các linh kiện thay thế. Anh biết cô chẳng hề muốn vội vã quay trở lại gặp Nhân Sư. Cô thậm chí còn chẳng chịu nổi khi nghe ai nhắc đến tên ngài.</p>
 
 <p class="para-en">“How long will your arm last?” he asked in a thin voice.</p>
 

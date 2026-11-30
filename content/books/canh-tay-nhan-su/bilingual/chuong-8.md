@@ -6,7 +6,7 @@
   <p class="para-en">I find myself in the unenviable position of having to rely upon another man’s impression of my wife to correct my recollection of her. I don’t know what I would do without Ogier’s portrait of Marya to clear my muddled head.</p>
   <p class="para-vi-sub">Tôi thấy mình rơi vào một tình thế oái oăm khi phải dựa vào ấn tượng của người đàn ông khác về vợ mình để định hình lại ký ức của bản thân về cô ấy. Tôi chẳng biết tâm trí mình sẽ trôi dạt về đâu nếu thiếu đi bức chân dung Marya do Ogier vẽ để thanh lọc cái đầu mụ mẫm này.</p>
   <p class="para-en attribution">—The <em>Stone Cloud</em>’s Logbook, Captain Tom Mudd</p>
-  <p class="para-vi-sub attribution">Nhật ký hải trình tàu <i>Mây Đá</i>, Thuyền trưởng Tom Mudd</p>
+  <p class="para-vi-sub attribution">—Nhật ký hải trình tàu <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 <p class="para-en">He felt like a marionette tangled in its string. It was difficult to move without getting a boot heel caught or snagging a button. The yarn was at once constricting and entirely insufficient; he was just as afraid of getting stuck as he was of tearing a hole in the fragile net. Looking down was an absurdity. The ground seemed as far off as the moon.</p>
@@ -19,7 +19,7 @@
 
 <p class="para-en">Soon, he was close enough to see that she was a striking woman, though not in any fashionable way. Her features were shapely but strong to an almost masculine degree. She hardly seemed old enough to be a man’s mother. Her bald head reminded him of a perfect hazelnut. She made no attempt to hide or adorn it. What might have proved a fatal blemish on another woman only made her more handsome.</p>
 
-<p class="para-vi-sub">Chẳng mấy chốc, anh đã xuống đủ gần để nhận ra bà là một người phụ nữ mang nét đẹp dị thường, dẫu không theo bất kỳ khuôn mẫu thời thượng nào. Các đường nét trên gương mặt bà cân đối nhưng sắc sảo đến mức toát lên vẻ nam tính cương nghị. Trông bà dường như chưa đủ già để làm mẹ của một người đàn ông trưởng thành. Cái đầu cạo trọc lốc, bóng loáng của bà gợi anh liên tưởng đến một hạt dẻ cười hoàn hảo. Bà chẳng buồn che đậy hay trang điểm cho chiếc đầu trần ấy. Thứ vốn dĩ có thể là khuyết điểm chết người trên dung nhan của những người phụ nữ khác lại càng tôn thêm nét cuốn hút uy nghiêm nơi bà.</p>
+<p class="para-vi-sub">Chẳng mấy chốc, anh đã xuống đủ gần để nhận ra bà là một người phụ nữ mang nét đẹp dị thường, dẫu không theo bất kỳ khuôn mẫu thời thượng nào. Các đường nét trên gương mặt bà cân đối nhưng sắc sảo đến mức toát lên vẻ nam tính cương nghị. Trông bà dường như chưa đủ già để làm mẹ của một người đàn ông trưởng thành. Cái đầu cạo trọc lốc, bóng loáng của bà gợi anh liên tưởng đến một hạt phỉ hoàn hảo. Bà chẳng buồn che đậy hay trang điểm cho chiếc đầu trần ấy. Thứ vốn dĩ có thể là khuyết điểm chết người trên dung nhan của những người phụ nữ khác lại càng tôn thêm nét cuốn hút uy nghiêm nơi bà.</p>
 
 <p class="para-en">She tamped the weft with a bone beater, adjusted the batten, and began weaving the next color, pulling yarn from an indistinguishable tangle that surrounded her. She gave no indication that she had noticed his approach or heard his hellos until he was nearly at the bottom of her prismatic funnel. Then, without looking up from her work, she said, “What is your name?” Her voice was light but impersonal, like a nurse in a busy hospital.</p>
 
@@ -71,7 +71,7 @@
 
 <p class="para-en">“No, he was—<em>I</em> was the headmaster of a small village school.”</p>
 
-<p class="para-vi-sub">“Không, anh ấy là... tôi từng là hiệu trưởng của một trường làng nhỏ.”</p>
+<p class="para-vi-sub">“Không, anh ấy là... <i>tôi</i> từng là hiệu trưởng của một trường làng nhỏ.”</p>
 
 <p class="para-en">“A teacher?” She seemed to find him more interesting now. When two new beads emerged from the pipe in the ceiling and slid down to her nest of yarn, she let them collect at her feet, unopened. “What did you teach?”</p>
 
@@ -99,7 +99,7 @@
 
 <p class="para-en">“—of births and deaths, losses and sales, seasons and storms, debts, oaths, black scotches, marriages, adventures, songs, even jokes. Everything that is important to us.”</p>
 
-<p class="para-vi-sub">“...ghi chép về những ca sinh nở và những cái chết, về sự mất mát cùng những cuộc giao thương, về mùa màng và giông bão, nợ nần, huyết thệ, Luật Rượu Đen, hôn nhân, những chuyến phiêu lưu mạo hiểm, những câu hát, và thậm chí cả những lời bông đùa. Mọi thứ có ý nghĩa sống còn đối với chúng ta nơi này.”</p>
+<p class="para-vi-sub">“...ghi chép về những ca sinh nở và những cái chết, về sự mất mát cùng những cuộc giao thương, về mùa màng và giông bão, nợ nần, huyết thệ, Đen scotch, hôn nhân, những chuyến phiêu lưu mạo hiểm, những câu hát, và thậm chí cả những lời bông đùa. Mọi thứ có ý nghĩa sống còn đối với chúng ta nơi này.”</p>
 
 <p class="para-en">“Incredible, incredible. You catch all of that with your thread?”</p>
 
@@ -113,7 +113,8 @@
 
 <p class="para-vi-sub">“Giờ thì tôi đã hiểu vì sao tấm thảm chỉ toàn biểu tượng, tranh vẽ thu nhỏ và những vạch khía thay vì chữ viết hay con số. Đó là để dân cư bản địa ai nấy đều có thể đọc hiểu, để nó thực sự phụng sự cho đời sống của họ. Bà chính là một sử gia của họ.”</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">“I am not!” she said sharply. She wagged her bone comb at him. “I am a recorder. A recorder takes things down. A historian makes things up.”</p>
 
@@ -153,7 +154,7 @@
 
 <p class="para-en">It was a revelation, and as is so often the case with revelations, the thrill of discovery was quickly followed by embarrassment. Why had he not come to this conclusion earlier? The <em>Everyman’s Guide</em>, which duped and flattered and dribbled out just enough truth to be convincing, was no nobler than an advertisement. He had been fooled into coming to the Tower and giving up what riches he had, and someone had profited from it.</p>
 
-<p class="para-vi-sub">Đó quả là một sự bừng tỉnh thấu suốt, và như mọi lần thức tỉnh khác, sự kích thích của nhận thức mới nhanh chóng bị lấn át bởi nỗi hổ thẹn ê chề. Tại sao anh lại không nhận ra chân tướng ấy sớm hơn cơ chứ? Cuốn <i>Cẩm nang Everyman</i>, thứ ấn phẩm từng mê hoặc, phỉnh phờ và rỉ ra vừa vặn đôi chút sự thật để trở nên thuyết phục, chung quy lại chẳng cao quý hơn một tấm biển quảng cáo câu khách hạ đẳng. Anh đã bị dẫn dụ vào Tháp để rồi dâng trọn gia sản ít ỏi của mình, và đã có những kẻ ngồi rung đùi trục lợi trên sự ngây thơ ấy.</p>
+<p class="para-vi-sub">Đó quả là một sự bừng tỉnh thấu suốt, và như mọi lần thức tỉnh khác, sự kích thích của nhận thức mới nhanh chóng bị lấn át bởi nỗi hổ thẹn ê chề. Tại sao anh lại không nhận ra chân tướng ấy sớm hơn cơ chứ? Cuốn <i>Cẩm nang</i>, thứ ấn phẩm từng mê hoặc, phỉnh phờ và rỉ ra vừa vặn đôi chút sự thật để trở nên thuyết phục, chung quy lại chẳng cao quý hơn một tấm biển quảng cáo câu khách hạ đẳng. Anh đã bị dẫn dụ vào Tháp để rồi dâng trọn gia sản ít ỏi của mình, và đã có những kẻ ngồi rung đùi trục lợi trên sự ngây thơ ấy.</p>
 
 <p class="para-en">“You are right, Madame Bhata. I have lost more than I can afford.”</p>
 
@@ -209,7 +210,7 @@
 
 <p class="para-en">“What did I tell you about believing those histories? They are so full of holes! Did your book say anything about the trail of the hods? Nothing? Of course, nothing! Listen. At the heart of the Silk Gardens is the Golden Zoo. It is a relic of the world before the war.”</p>
 
-<p class="para-vi-sub">“Ta vừa nói với cậu điều gì về thói nhẹ dạ cả tin vào những trang sử sách nhỉ? Chúng đầy rẫy những lỗ hổng dối trá! Cuốn sử của cậu có dòng nào đả động đến những con đường mòn bí mật của đám phu kiệu khổ sai không? Không chứ gì? Dĩ nhiên là không rồi! Nghe cho kỹ đây: Ngay tại trung tâm của Vườn Lụa có một nơi gọi là Vườn Thú Hoàng Kim. Đó là tàn tích sót lại từ thời trước chiến tranh.”</p>
+<p class="para-vi-sub">“Ta vừa nói với cậu điều gì về thói nhẹ dạ cả tin vào những trang sử sách nhỉ? Chúng đầy rẫy những lỗ hổng dối trá! Cuốn sử của cậu có dòng nào đả động đến những con đường mòn bí mật của đám phu hồ khổ sai không? Không chứ gì? Dĩ nhiên là không rồi! Nghe cho kỹ đây: Ngay tại trung tâm của Vườn Lụa có một nơi gọi là Vườn Thú Hoàng Kim. Đó là tàn tích sót lại từ thời trước chiến tranh.”</p>
 
 <p class="para-en">“A zoo? Are there animals there?”</p>
 
@@ -217,7 +218,7 @@
 
 <p class="para-en">“Perhaps. I’m not sure. But there is a man there who may help you. His name is Luc Marat. He is in charge of what little there is to be in charge of. He rescues hods, I’ve been told, and has turned the zoo into a kind of mission. He knows the trail of the hods very well. He can show you a way into Pelphia.”</p>
 
-<p class="para-vi-sub">“Có thể, ta không dám chắc. Nhưng ở đó có một người có thể giúp được cậu. Tên ông ta là Luc Marat. Ông ta đang cai quản mảnh đất hoang phế đó. Ta nghe đồn ông ta đứng ra cưu mang những phu kiệu đào tẩu, và biến khu vườn thú thành một giáo đoàn bí mật. Ông ta thông thạo mọi ngóc ngách của mạng lưới phu kiệu. Ông ta có thể chỉ cho cậu con đường bí mật dẫn thẳng vào lòng Pelphia.”</p>
+<p class="para-vi-sub">“Có thể, ta không dám chắc. Nhưng ở đó có một người có thể giúp được cậu. Tên ông ta là Luc Marat. Ông ta đang cai quản mảnh đất hoang phế đó. Ta nghe đồn ông ta đứng ra cưu mang những phu hồ đào tẩu, và biến khu vườn thú thành một giáo đoàn bí mật. Ông ta thông thạo mọi ngóc ngách của mạng lưới phu hồ. Ông ta có thể chỉ cho cậu con đường bí mật dẫn thẳng vào lòng Pelphia.”</p>
 
 <p class="para-en">“Is he dangerous, this Marat?”</p>
 
@@ -229,7 +230,7 @@
 
 <p class="para-en">The information sounded plausible: a hideout, an outlaw of some compassion and influence, and an overlooked entrance into Pelphia. It might be tricky to navigate the portals of the hods, but could it really be any more difficult than piracy?</p>
 
-<p class="para-vi-sub">Mọi manh mối nghe ra vô cùng thuyết phục: một cứ điểm ẩn dật, một thủ lĩnh ngoài vòng pháp luật giàu lòng trắc ẩn lại nắm trong tay thực quyền, cùng một lối ngách vào Pelphia bị lịch sử bỏ quên. Luồn lách qua các hầm ngục của phu kiệu hẳn sẽ muôn vàn trắc trở, nhưng liệu nó có gian truân hiểm nghèo hơn kiếp cướp trời mà anh đang dấn thân vào?</p>
+<p class="para-vi-sub">Mọi manh mối nghe ra vô cùng thuyết phục: một cứ điểm ẩn dật, một thủ lĩnh ngoài vòng pháp luật giàu lòng trắc ẩn lại nắm trong tay thực quyền, cùng một lối ngách vào Pelphia bị lịch sử bỏ quên. Luồn lách qua các lối vào của phu hồ hẳn sẽ muôn vàn trắc trở, nhưng liệu nó có gian truân hiểm nghèo hơn kiếp cướp trời mà anh đang dấn thân vào?</p>
 
 <p class="para-en">Senlin’s heart began to pile hope upon the possibility, consecrating the rumor, until it seemed to him a virtual certainty: This mystic, this Luc Marat, would lead him into Pelphia.</p>
 
@@ -245,7 +246,7 @@
 
 <p class="para-en">Senlin was surprised. His time in New Babel had shown him how relatively rare literacy was among the Tower’s working populations. A mission that had a need for books could only mean one thing: Marat was trying to educate the hods. It was a noble aspiration, and Senlin wondered if he might not find a kindred spirit in the zealot Marat.</p>
 
-<p class="para-vi-sub">Senlin không khỏi sững sờ. Quãng thời gian lưu lạc ở New Babel đã dạy cho anh hiểu con chữ là thứ xa xỉ phẩm hiếm hoi đến nhường nào đối với tầng lớp lao động cùng đinh của ngọn Tháp. Một giáo đoàn thèm khát sách vở chỉ có thể mang một ý nghĩa duy nhất: Marat đang dốc lòng khai sáng văn hóa cho đám phu kiệu khổ sai. Đó quả là một sứ mệnh cao cả phi thường, và Senlin thầm tự hỏi liệu mình có thể tìm thấy một tâm hồn đồng điệu nơi con người cuồng tín ấy hay không.</p>
+<p class="para-vi-sub">Senlin không khỏi sững sờ. Quãng thời gian lưu lạc ở New Babel đã dạy cho anh hiểu con chữ là thứ xa xỉ phẩm hiếm hoi đến nhường nào đối với tầng lớp lao động cùng đinh của ngọn Tháp. Một giáo đoàn thèm khát sách vở chỉ có thể mang một ý nghĩa duy nhất: Marat đang dốc lòng khai sáng văn hóa cho đám phu hồ khổ sai. Đó quả là một sứ mệnh cao cả phi thường, và Senlin thầm tự hỏi liệu mình có thể tìm thấy một tâm hồn đồng điệu nơi con người cuồng tín ấy hay không.</p>
 
 <p class="para-en">His reverie was interrupted by what he mistook for the cawing of a crow. He turned in time to see a shrieking man plunge past the naked frame of the cove. The spectacle was not sufficient to rouse Madame Bhata’s interest. Her shuttle swam on, cutting through the weft like a fish through reeds.</p>
 

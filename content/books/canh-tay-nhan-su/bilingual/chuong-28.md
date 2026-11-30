@@ -4,9 +4,9 @@
 
 <div class="epigraph">
   <p class="para-en">The origin of a myth is like that of a river. It begins in obscurity as a collection of tentative, unassociated flows. It streams downhill along the path of least resistance, seeking consensus. Other fables join it, and the myth broadens and sets. We build cities on the banks of myth.</p>
-  <p class="para-vi-sub"><i>Nguồn gốc của một huyền thoại cũng giống như nguồn gốc của một con sông. Nó khởi nguồn trong sự mơ hồ như một tập hợp những dòng chảy thăm dò và rời rạc. Nó chảy xuôi theo con đường ít kháng cự nhất, tìm kiếm sự đồng thuận. Những giai thoại khác hòa vào, và huyền thoại mở rộng rồi định hình. Chúng ta xây dựng những thành phố trên bờ của huyền thoại.</i></p>
+  <p class="para-vi-sub">Nguồn gốc của một huyền thoại cũng giống như nguồn gốc của một con sông. Nó khởi nguồn trong sự mơ hồ như một tập hợp những dòng chảy thăm dò và rời rạc. Nó chảy xuôi theo con đường ít kháng cự nhất, tìm kiếm sự đồng thuận. Những giai thoại khác hòa vào, và huyền thoại mở rộng rồi định hình. Chúng ta xây dựng những thành phố trên bờ của huyền thoại.</p>
   <p class="para-en attribution">—<em>The Myth of the Sphinx: A Historical Analysis</em> by Saavedra</p>
-  <p class="para-vi-sub attribution"><i>Theo Huyền thoại về Nhân Sư: Khảo cứu Lịch sử, Saavedra</i></p>
+  <p class="para-vi-sub attribution">—<i>Huyền thoại về Nhân Sư: Khảo cứu Lịch sử</i> by Saavedra</p>
 </div>
 
 <p class="para-en">Edith lay on the quarterdeck, a rapier jutting from her bloody back, her arms thrown out in an attitude of mortal surprise. Black smoke streamed and scattered in the wind.</p>
@@ -31,15 +31,15 @@
 
 <p class="para-en">In months past, they had been careful to keep to the big, open theater of blue sky over the Valley of Babel. The traffic was thinner there, the visibility wider, and the winds tamer. It was not safe to sail close to the Tower, and it only grew more treacherous the higher one climbed. Frigates flying under the colors of powerful ringdoms patrolled the shipping lanes. Suspected pirates were not boarded and arrested; they were shot down. Airpower aside, the upper ports were so stoutly fortified, they resembled citadels, their guns so numerous, they stood together like the teeth of a comb.</p>
 
-<p class="para-vi-sub">Trong suốt những tháng qua, họ đã vô cùng cẩn trọng nép mình ở khoảng không gian rộng lớn và quang đãng của bầu trời xanh phía trên Thung lũng Babel. Giao thông ở đó thưa thớt hơn, tầm nhìn thoáng đãng và gió cũng hiền hòa hơn. Sơ sẩy bay sát vách Tháp là một canh bạc nguy hiểm, và càng lên cao thì mức độ hiểm nghèo càng tăng tiến. Những chiến hạm tuần tra mang cờ hiệu của các vương quốc hùng mạnh lượn lờ khắp các luồng vận chuyển. Những con tàu bị tình nghi là cướp biển sẽ không bao giờ được tiếp cận để khám xét hay bắt giữ; chúng sẽ bị bắn hạ không thương tiếc. Bỏ qua ưu thế áp đảo về không lực, các bến cảng tầng trên được kiên cố hóa vững chắc đến mức trông chẳng khác nào những pháo đài thành lũy, với những hàng đại bác dày đặc san sát nhau tựa như răng lược.</p>
+<p class="para-vi-sub">Trong suốt những tháng qua, họ đã vô cùng cẩn trọng nép mình ở khoảng không gian rộng lớn và quang đãng của bầu trời xanh phía trên Thung lũng Babel. Giao thông ở đó thưa thớt hơn, tầm nhìn thoáng đãng và gió cũng hiền hòa hơn. Sơ sẩy bay sát vách Tháp là một canh bạc nguy hiểm, và càng lên cao thì mức độ hiểm nghèo càng tăng tiến. Những chiến hạm tuần tra mang cờ hiệu của các Lãnh địa Vành Đai hùng mạnh lượn lờ khắp các luồng vận chuyển. Những con tàu bị tình nghi là cướp biển sẽ không bao giờ được tiếp cận để khám xét hay bắt giữ; chúng sẽ bị bắn hạ không thương tiếc. Bỏ qua ưu thế áp đảo về không lực, các bến cảng tầng trên được kiên cố hóa vững chắc đến mức trông chẳng khác nào những pháo đài thành lũy, với những hàng đại bác dày đặc san sát nhau tựa như răng lược.</p>
 
 <p class="para-en">And yet it was through these contentious lanes and past these menacing forts that the <em>Stone Cloud</em> now rose, unpiloted, undefended, turning like a cinder rising from a fire. The envelope was a whiffling malformation of rags. The hull was so ravaged it resembled a carved bird.</p>
 
-<p class="para-vi-sub">Vậy mà, chính qua những hành lang phong áp đầy tranh chấp này và vượt qua những pháo đài đe dọa ấy, tàu Mây Đá giờ đây đang trôi nổi bay lên, không người lái, không người phòng vệ, chao đảo như một mẩu than hồng bay lên từ tàn lửa. Vỏ khí cầu là một mớ dị dạng tả tơi gồm những mảnh giẻ chắp vá. Thân tàu bị tàn phá nặng nề đến mức trông chỉ còn trơ trọi như một xác chim bằng gỗ gãy vụn.</p>
+<p class="para-vi-sub">Vậy mà, chính qua những hành lang phong áp đầy tranh chấp này và vượt qua những pháo đài đe dọa ấy, <i>Stone Cloud</i> giờ đây đang trôi nổi bay lên, không người lái, không người phòng vệ, chao đảo như một mẩu than hồng bay lên từ tàn lửa. Bầu khí là một mớ dị dạng tả tơi gồm những mảnh giẻ chắp vá. Thân tàu bị tàn phá nặng nề đến mức trông chỉ còn trơ trọi như một xác chim bằng gỗ gãy vụn.</p>
 
 <p class="para-en">A shadow slipped across the deck. The passing galleon stirred the air with long, tapered wings that moved as languidly as oars. The handsome, three-decked warship was enrobed in gold leaf and green silk. Half of the thirty gun ports stood open. The noses of cannons protruded from the dark of the gun deck. A rifleman, bored by his commander’s decision not to waste a barrage on a harmless ghost ship, reloaded his gun and took aim again at a corpse on the quarterdeck.</p>
 
-<p class="para-vi-sub">Một bóng đen khổng lồ lướt qua boong tàu. Chiếc chiến hạm rẽ gió đi qua, khuấy động không khí bằng đôi cánh dài thon nhọn chuyển động nhịp nhàng tựa mái chèo. Đó là một thiết giáp hạm ba tầng tráng lệ được dát vàng lá và bọc lụa xanh biếc. Một nửa trong số ba mươi ô pháo mở toang. Những nòng đại bác đen ngòm thò ra từ bóng tối của boong pháo. Một tay xạ thủ súng trường, cảm thấy tiếc rẻ trước quyết định của chỉ huy khi không thèm lãng phí một loạt đạn vào một con tàu ma vô hại, bèn nạp đạn và nhắm bắn lần nữa vào cái xác nằm bất động trên sàn lái.</p>
+<p class="para-vi-sub">Một bóng đen khổng lồ lướt qua boong tàu. Chiếc chiến hạm rẽ gió đi qua, khuấy động không khí bằng đôi cánh dài thon nhọn chuyển động nhịp nhàng tựa mái chèo. Đó là một thiết giáp hạm ba tầng tráng lệ được dát vàng lá và bọc lụa xanh biếc. Một nửa trong số ba mươi ô pháo mở toang. Những nòng đại bác đen ngòm thò ra từ bóng tối của boong pháo. Một tay xạ thủ súng trường, chán chường trước quyết định của chỉ huy khi không thèm lãng phí một loạt đạn vào một con tàu ma vô hại, bèn nạp đạn và nhắm bắn lần nữa vào cái xác nằm bất động trên sàn lái.</p>
 
 <p class="para-en">His second shot thudded into the wood by Edith’s hand.</p>
 
@@ -59,7 +59,7 @@
 
 <p class="para-en">At first, she hadn’t particularly liked the idea of lying out in the open, but Senlin had made a good argument for it. A military mind might see an empty deck and imagine a galley full of armed brutes, waiting to leap out and take advantage of a careless commander. A battered derelict littered with corpses, however, would inspire little concern.</p>
 
-<p class="para-vi-sub">Ban đầu, cô không mấy mặn mà với ý tưởng nằm phơi thân trên boong mở, nhưng Senlin đã đưa ra một lập luận rất thuyết phục: Một bộ óc quân sự cảnh giác khi nhìn thấy một boong tàu trống trơn sẽ lập tức liên tưởng đến một chiến thuyền đầy rẫy những kẻ phục kích vũ trang đang chực chờ chớp thời cơ từ một sĩ quan bất cẩn. Trái lại, một con tàu nát tươm trôi dạt vô định rải rác những xác chết sẽ chẳng khơi gợi chút hoài nghi hay giá trị cướp phá nào.</p>
+<p class="para-vi-sub">Ban đầu, cô không mấy mặn mà với ý tưởng nằm phơi thân trên boong mở, nhưng Senlin đã đưa ra một lập luận rất thuyết phục: Một bộ óc quân sự cảnh giác khi nhìn thấy một boong tàu trống trơn sẽ lập tức liên tưởng đến một chiến thuyền đầy rẫy những kẻ phục kích vũ trang đang chực chờ chớp thời cơ từ một sĩ quan bất cẩn. Trái lại, một con tàu nát tươm trôi dạt vô định rải rác những xác chết sẽ chẳng khơi gợi chút hoài nghi nào.</p>
 
 <p class="para-en">Iren, Voleta, and Adam finished off the tableau of corpses on the main deck. Voleta had taken particular delight in choosing her pose, and after experimenting with several positions, she had decided that dangling from the rigging like a tangled marionette would be the most dramatic. Adam, lacking any talent for the game, just sprawled out like a starfish.</p>
 
@@ -71,15 +71,15 @@
 
 <p class="para-en">Adam only shushed her, but he wanted to say that the old amazon could sleep for a week if she felt like it after the work she’d put in yesterday. And where had Voleta been during all that wearisome lifting and towing? Out swinging from the trees.</p>
 
-<p class="para-vi-sub">Adam khẽ suỵt một tiếng, nhưng trong bụng cậu thầm nghĩ người nữ chiến binh khổng lồ kia hoàn toàn xứng đáng được ngủ liền một tuần nếu cô muốn, sau tất cả những công sức dốc cạn ngày hôm qua. Còn Voleta đã ở đâu trong suốt khoảng thời gian khuân vác vắt kiệt sức đó? Ra ngoài chuyền cành nhảy nhót rồi.</p>
+<p class="para-vi-sub">Adam khẽ suỵt một tiếng, nhưng cậu muốn nói rằng người nữ chiến binh khổng lồ kia hoàn toàn xứng đáng được ngủ liền một tuần nếu cô muốn, sau tất cả những công sức dốc cạn ngày hôm qua. Còn Voleta đã ở đâu trong suốt khoảng thời gian khuân vác vắt kiệt sức đó? Ra ngoài chuyền cành nhảy nhót rồi.</p>
 
 <p class="para-en">A moment more, and the shadow of the passing galleon slipped from the deck, and the bored rifleman lost his line of sight. The crew of the <em>Stone Cloud</em> shared a sigh, except for Iren, who snorted and rolled onto her side.</p>
 
-<p class="para-vi-sub">Thêm một khoảnh khắc nghẹt thở nữa, cái bóng của chiếc chiến hạm trượt khỏi boong tàu, và tay súng trường chán chường đành mất dấu mục tiêu. Thủy thủ đoàn của tàu Mây Đá đồng loạt thở phào nhẹ nhõm, ngoại trừ Iren, người chỉ khẽ khịt mũi một tiếng rồi trở mình lăn sang bên kia.</p>
+<p class="para-vi-sub">Thêm một khoảnh khắc nghẹt thở nữa, cái bóng của chiếc chiến hạm trượt khỏi boong tàu, và tay súng trường chán chường đành mất dấu mục tiêu. Thủy thủ đoàn của <i>Stone Cloud</i> đồng loạt thở phào nhẹ nhõm, ngoại trừ Iren, người chỉ khẽ khịt mũi một tiếng rồi trở mình lăn sang bên kia.</p>
 
 <p class="para-en">A new exotic view spooled by as the ship’s lazing ascent continued. Senlin thought it a shame he could not savor these sights, but the pitch of the hull and his slanted view afforded him only tantalizing glances. He saw an onion dome tiled in lapis and turquoise that caught the sun like a gem; he saw a pillared coliseum, with tier upon tier of empty stands and cheery banners. He glimpsed the statue of a rearing horse that must’ve been a hundred feet tall. The top of the horse’s head accommodated an observation deck. If it had been raised anywhere else, the monument would’ve been considered a wonder of the world, but here on the Tower of Babel, it was just another embellishment.</p>
 
-<p class="para-vi-sub">Một khung cảnh kỳ vĩ mới lại hiện ra khi con tàu tiếp tục hành trình bay lên chầm chậm. Senlin nghĩ thật đáng tiếc khi anh không thể thảnh thơi chiêm ngưỡng trọn vẹn cảnh tượng này, bởi độ nghiêng của thân tàu và tư thế giả chết chỉ cho phép anh nhìn lướt qua những góc nhìn xéo đầy mê hoặc. Anh nhìn thấy một mái vòm củ hành được lát gạch ngọc lưu ly và ngọc lam bắt ánh mặt trời rực rỡ như một viên bảo ngọc; anh nhìn thấy một đấu trường vòng quanh bằng những hàng cột đá, với từng tầng khán đài trống trải và những dải cờ phướn bay phần phật. Anh thoáng thấy pho tượng một con tuấn mã đang lồng lên cao tới cả trăm bộ. Đỉnh đầu con ngựa được thiết kế thành một đài quan sát thiên văn. Nếu được dựng lên ở bất kỳ nơi nào khác dưới hạ giới, công trình ấy chắc chắn sẽ được tôn vinh là một kỳ quan thế giới, nhưng ở đây, trên sườn Tháp Babel, nó chỉ là một nét trang trí bình thường trong muôn vàn chi tiết.</p>
+<p class="para-vi-sub">Một khung cảnh kỳ vĩ mới lại hiện ra khi con tàu tiếp tục hành trình bay lên chầm chậm. Senlin nghĩ thật đáng tiếc khi anh không thể thảnh thơi chiêm ngưỡng trọn vẹn cảnh tượng này, bởi độ nghiêng của thân tàu và tư thế giả chết chỉ cho phép anh nhìn lướt qua những góc nhìn xéo đầy mê hoặc. Anh nhìn thấy một mái vòm củ hành được lát gạch ngọc lưu ly và ngọc lam bắt ánh mặt trời rực rỡ như một viên bảo ngọc; anh nhìn thấy một đấu trường vòng quanh bằng những hàng cột đá, với từng tầng khán đài trống trải và những dải cờ phướn bay phần phật. Anh thoáng thấy pho tượng một con tuấn mã đang lồng lên cao tới 30 mét. Đỉnh đầu con ngựa được thiết kế thành một đài quan sát thiên văn. Nếu được dựng lên ở bất kỳ nơi nào khác dưới hạ giới, công trình ấy chắc chắn sẽ được tôn vinh là một kỳ quan thế giới, nhưng ở đây, trên sườn Tháp Babel, nó chỉ là một nét trang trí bình thường trong muôn vàn chi tiết.</p>
 
 <p class="para-en">It never ceased to amaze him how densely built and varied the Tower was at these heights. Balconies and friezes, galleys and porticoes pressed together so tightly they became one great glittering mottle.</p>
 
@@ -111,11 +111,11 @@
 
 <p class="para-en">She blew into her hand to warm it, then cinched her coat’s collar to her neck. “I’m not going to be able to talk you out of this, am I?”</p>
 
-<p class="para-vi-sub">Cô hà hơi vào lòng bàn tay để tìm chút hơi ấm, kéo chặt cổ áo len sát cằm. “Anh vẫn nhất quyết không chịu từ bỏ kế hoạch này đấy à?”</p>
+<p class="para-vi-sub">Cô hà hơi vào lòng bàn tay để tìm chút hơi ấm, kéo chặt cổ áo len sát cằm. “Tôi sẽ không thuyết phục được anh từ bỏ chuyện này, phải không?”</p>
 
 <p class="para-en">“I’m being decisive.” He squinted at the book, shuffling between pages.</p>
 
-<p class="para-vi-sub">“Tôi đang học cách tỏ ra quyết đoán.” Senlin nheo mắt nhìn những dòng chữ nguệch ngoạc, cẩn thận lật giở từng trang.</p>
+<p class="para-vi-sub">“Tôi đang tỏ ra quyết đoán.” Senlin nheo mắt nhìn những dòng chữ nguệch ngoạc, cẩn thận lật giở từng trang.</p>
 
 <p class="para-en">“I wish I’d been awake for this part last time,” she said.</p>
 
@@ -135,7 +135,7 @@
 
 <p class="para-en">“To find the Sphinx, rise to Collar edge at 210° from NW. Wind 5 to 10 knots. Gate is one thousand hands tall. Flash signal. Run at it hard. Come kissing close to death.”</p>
 
-<p class="para-vi-sub"><i>“Để tìm Nhân Sư, bay lên rìa Vành Đai Thiên Đường ở góc 210 độ từ hướng Tây Bắc. Gió từ 5 đến 10 hải lý. Cổng cao một nghìn sải. Phát tín hiệu. Lao thẳng vào nó. Tiến sát ở cự ly cận kề cái chết.”</i></p>
+<p class="para-vi-sub">“Để tìm Nhân Sư, bay lên rìa Vành Đai Thiên Đường ở góc 210 độ từ hướng Tây Bắc. Gió từ 5 đến 10 hải lý/giờ. Cổng cao 100 mét. Phát tín hiệu. Lao thẳng vào nó. Tiến sát ở cự ly cận kề cái chết.”</p>
 
 <p class="para-en">“Well, that’s obscure,” she said.</p>
 
@@ -155,7 +155,7 @@
 
 <p class="para-en">Voleta climbed around the underbelly of the envelope, clinging to the rigging as confidently as her squirrel. As soon as she was in shouting distance, she called down, “We’re right under the Collar, Captain. If we climb another fifty feet, we’ll be in the soup.”</p>
 
-<p class="para-vi-sub">Voleta lúc này đang leo thoăn thoắt quanh phần bụng dưới của vỏ khí cầu, bám vào giàn dây chằng tự tin chẳng kém gì chú sóc cưng. Ngay khi vào khoảng cách có thể nghe thấy, cô bé gọi với xuống: “Chúng ta đang ở ngay sát dưới Vành Đai Thiên Đường rồi, Thuyền trưởng! Nếu bay lên thêm năm mươi bộ nữa, chúng ta sẽ lọt thỏm vào trong nồi súp đặc quánh đấy.”</p>
+<p class="para-vi-sub">Voleta lúc này đang leo thoăn thoắt quanh phần bụng dưới của bầu khí, bám vào giàn dây chằng tự tin chẳng kém gì chú sóc cưng. Ngay khi vào khoảng cách có thể nghe thấy, cô bé gọi với xuống: “Chúng ta đang ở ngay sát dưới Vành Đai Thiên Đường rồi, Thuyền trưởng! Nếu bay lên thêm 15 mét nữa, chúng ta sẽ lọt thỏm vào trong nồi súp đặc quánh đấy.”</p>
 
 <p class="para-en">“Thank you, Voleta,” Senlin called back and then turned to Edith. “We’re in the right place, but I don’t see a port. Are we sure Lee’s records are credible?”</p>
 
@@ -187,11 +187,11 @@
 
 <p class="para-en">“That was not a heavy hand, Tom. That was as gentle a spank as I know how to give. I’m used to barking at cutthroats. They were easy to command. There was no pretense of loyalty or friendship. I knew they didn’t like me, and half of them would strangle me in my sleep if they had the chance. But I could always speak to their sense of self-preservation and greed. When I did, they’d fall into line. But Voleta doesn’t give a fig about survival or reward. It’s just one big lark to her.” Edith paused, apparently to conclude the topic but ostensibly to keep from admitting that a part of her understood the girl’s attitude. Theirs was often a tangled trajectory. “Have you had any visitors recently?”</p>
 
-<p class="para-vi-sub">“Đó không phải là cứng rắn đâu, Tom. Đó là bài học nhẹ nhàng nhất mà tôi biết cách áp dụng đấy. Tôi đã quá quen với việc quát tháo lũ hải tặc liều mạng. Đám người đó rất dễ điều khiển. Chẳng có chút giả tạo nào về lòng trung thành hay tình nghĩa. Tôi biết chúng căm ghét tôi, và một nửa trong số chúng sẵn sàng bóp cổ tôi trong lúc ngủ nếu có cơ hội. Nhưng tôi luôn biết cách đánh thẳng vào bản năng sinh tồn và lòng tham của chúng. Khi làm vậy, chúng sẽ lập tức vào khuôn khổ. Nhưng Voleta thì chẳng màng đến chuyện sống còn hay tiền tài. Với con bé, mọi thứ chỉ là một trò chơi lớn.” Edith khựng lại, vừa để khép lại câu chuyện vừa ngầm thừa nhận rằng trong sâu thẳm, cô đồng cảm với sự hồn nhiên của cô bé. “Gần đây anh có vị khách nào ghé thăm nữa không?”</p>
+<p class="para-vi-sub">“Đó không phải là cứng rắn đâu, Tom. Đó là bài học nhẹ nhàng nhất mà tôi biết cách áp dụng đấy. Tôi đã quá quen với việc quát tháo lũ côn đồ giết người. Đám người đó rất dễ điều khiển. Chẳng có chút giả tạo nào về lòng trung thành hay tình nghĩa. Tôi biết chúng căm ghét tôi, và một nửa trong số chúng sẵn sàng bóp cổ tôi trong lúc ngủ nếu có cơ hội. Nhưng tôi luôn biết cách đánh thẳng vào bản năng sinh tồn và lòng tham của chúng. Khi làm vậy, chúng sẽ lập tức vào khuôn khổ. Nhưng Voleta thì chẳng màng đến chuyện sống còn hay tiền tài. Với con bé, mọi thứ chỉ là một trò chơi lớn.” Edith khựng lại, vừa để khép lại câu chuyện vừa ngầm thừa nhận rằng trong sâu thẳm, cô đồng cảm với sự hồn nhiên của cô bé. “Gần đây anh có vị khách nào ghé thăm nữa không?”</p>
 
 <p class="para-en">Senlin smiled tartly. “Marya was playing jacks by your side through the entire ascent.”</p>
 
-<p class="para-vi-sub">Senlin khẽ cười khổ. “Marya cứ luẩn quẩn bên cạnh cô suốt cả chuyến bay đấy thôi.”</p>
+<p class="para-vi-sub">Senlin khẽ cười khổ. “Marya đã chơi trò tung bi bên cạnh cô suốt cả chuyến bay đấy thôi.”</p>
 
 <p class="para-en">“Still doesn’t care for me?”</p>
 
@@ -203,11 +203,11 @@
 
 <p class="para-en">“You’d think she’d tire of it,” she said, and Senlin understood what Edith was really saying: <em>When will it end?</em> When would the overdose run its course? How long until they would have to assume his condition was permanent? They studiously avoided voicing the alternative: that his ghost was not a specter of the Crumb, but was in reality a native of his subconscious, which only a violent expulsion of brain matter could hope to evict.</p>
 
-<p class="para-vi-sub">“Cứ ngỡ là cô ta phải chán ngấy rồi chứ,” cô nói, và Senlin thừa hiểu điều Edith thực sự muốn hỏi: <i>Đến bao giờ chuyện này mới chấm dứt?</i> Khi nào thì dư độc của bánh Crumb mới tan biến hoàn toàn? Mất bao lâu nữa thì họ mới buộc phải chấp nhận rằng tình trạng của anh là một thương tổn vĩnh viễn? Cả hai đều cố tình né tránh khả năng tồi tệ nhất: rằng bóng ma của anh không phải là một ảo giác từ Miền Vụn, mà bắt nguồn từ chính tiềm thức rạn nứt bên trong, thứ mà có lẽ chỉ một sang chấn chí mạng mới mong xóa bỏ được.</p>
+<p class="para-vi-sub">“Cứ ngỡ là cô ta phải chán ngấy rồi chứ,” cô nói, và Senlin thừa hiểu điều Edith thực sự muốn hỏi: <i>Đến bao giờ chuyện này mới chấm dứt?</i> Khi nào thì dư độc của Crumb mới tan biến hoàn toàn? Mất bao lâu nữa thì họ mới buộc phải chấp nhận rằng tình trạng của anh là một thương tổn vĩnh viễn? Cả hai đều cố tình né tránh khả năng tồi tệ nhất: rằng bóng ma của anh không phải là một ảo giác từ Miền Vụn, mà bắt nguồn từ chính tiềm thức rạn nứt bên trong, thứ mà có lẽ chỉ một vụ não văng tung tóe mới mong xóa bỏ được.</p>
 
 <p class="para-en">It was such a grim thought, Senlin felt compelled to confess to something lighter, though no less absurd. “I’ve taken to winking at her.”</p>
 
-<p class="para-vi-sub">Đó là một suy nghĩ quá đỗi nặng nề, khiến Senlin cảm thấy cần phải nói điều gì đó nhẹ nhàng hơn. “Tôi đã bắt đầu biết cách nháy mắt với cô ấy rồi đấy.”</p>
+<p class="para-vi-sub">Đó là một suy nghĩ quá đỗi nặng nề, khiến Senlin cảm thấy cần phải nói điều gì đó nhẹ nhàng hơn, dù cũng không kém phần phi lý. “Tôi đã bắt đầu biết cách nháy mắt với cô ấy rồi đấy.”</p>
 
 <p class="para-en">“Flirting with your ghost now, are you?”</p>
 
@@ -219,7 +219,7 @@
 
 <p class="para-en">Edith scrutinized his expression. “Do you enjoy her company, Tom?”</p>
 
-<p class="para-vi-sub">Edith quan sát nét mặt anh. “Anh cảm thấy được an ủi khi có cô ta bên cạnh, phải không Tom?”</p>
+<p class="para-vi-sub">Edith quan sát nét mặt anh. “Anh thích ở bên cô ta, phải không Tom?”</p>
 
 <p class="para-en">“Don’t be absurd,” he said with a buck of his head. “But what good does it do to be a martyr about it?”</p>
 
@@ -227,7 +227,7 @@
 
 <p class="para-en">“Captain,” Adam called from the quarterdeck. “We’re being blown into the Tower. We need to get out of this current.”</p>
 
-<p class="para-vi-sub">“Thuyền trưởng!” Adam gọi lớn từ đài chỉ huy. “Gió đang ép chúng ta dạt sát vào vách Tháp. Chúng ta phải bẻ lái thoát khỏi luồng hải lưu này thôi.”</p>
+<p class="para-vi-sub">“Thuyền trưởng!” Adam gọi lớn từ đài chỉ huy. “Gió đang ép chúng ta dạt sát vào vách Tháp. Chúng ta phải bẻ lái thoát khỏi luồng gió này thôi.”</p>
 
 <p class="para-en">Straightening his neck, Senlin cupped his hand to his mouth. “Stay the course!” Then in a more intimate tone: “I’ll call it off if you think I’m wrong.”</p>
 
@@ -255,7 +255,7 @@
 
 <p class="para-en">The tale told by Joram Brahe, captain of the <em>Natchez King</em>, was compelling, not least of all because it showed a resilience and determination that Adam suspected he was capable of, though he wondered whether he had squandered too much of his resolve on a sister who did not need or want it.</p>
 
-<p class="para-vi-sub">Câu chuyện do Joram Brahe, thuyền trưởng tàu <i>Natchez King</i> ghi lại thực sự có sức mê hoặc kỳ lạ, không chỉ bởi nó thể hiện sự kiên cường và quyết tâm sắt đá mà Adam tin bản thân cũng sở hữu, dẫu cậu tự hỏi liệu mình có đang phung phí quá nhiều sự bao bọc cho một cô em gái vốn không cần đến điều đó nữa hay không.</p>
+<p class="para-vi-sub">Câu chuyện do Joram Brahe, thuyền trưởng tàu <i>Natchez King</i> ghi lại thực sự có sức mê hoặc kỳ lạ, không chỉ bởi nó thể hiện sự kiên cường và quyết tâm sắt đá mà Adam tin bản thân cũng sở hữu, dẫu cậu tự hỏi liệu mình có đang phung phí quá nhiều quyết tâm cho một cô em gái vốn không cần đến điều đó nữa hay không.</p>
 
 <p class="para-en">The ascent had given him time to think, time to decide. He would slip away when the opportunity arose and go see for himself what hid behind the fog. He would climb the Tower, hand over hand if he had to, and he would bring the captain back a fine plum. He would change the course of their fate, and his old betrayals would be forgotten.</p>
 
@@ -275,7 +275,7 @@
 
 <p class="para-en">She felt the same bewildering regret she had while fleeing the spider-eater, and with that regret came a sudden and, she knew, unreasonable resentment of the captain. But hadn’t he taught her dissatisfaction? He had taught her to read, and that had only revealed how little she knew and how much she had not experienced, and would never experience now. He had taken her away from her home, which though admittedly grim, afforded a few pleasures: She had been feared; she had been certain.</p>
 
-<p class="para-vi-sub">Cô cảm thấy một nỗi ân hận mơ hồ tương tự như khoảnh khắc tháo chạy trước bầy quái thú xơi nhện, và đi kèm với sự ân hận ấy là một thoáng oán giận bột phát đối với vị thuyền trưởng. Nhưng chẳng phải chính anh là người đã gieo vào lòng cô sự bất mãn đó sao? Anh đã dạy cô biết đọc chữ, và điều đó chỉ phơi bày ra sự thật rằng cô biết quá ít ỏi và có biết bao điều kỳ diệu cô chưa từng được trải nghiệm, để rồi giờ đây sẽ vĩnh viễn không bao giờ có cơ hội chạm tới nữa. Anh đã đưa cô rời xa cuộc sống cũ ở Tân Babel, nơi dẫu có tăm tối nhưng vẫn cho cô sự an phận: Cô từng được người đời kính sợ; cô từng có sự chắc chắn về ngày mai.</p>
+<p class="para-vi-sub">Cô cảm thấy một nỗi ân hận mơ hồ tương tự như khoảnh khắc tháo chạy trước quái thú xơi nhện, và đi kèm với sự ân hận ấy là một thoáng oán giận bột phát đối với vị thuyền trưởng. Nhưng chẳng phải chính anh là người đã gieo vào lòng cô sự bất mãn đó sao? Anh đã dạy cô biết đọc chữ, và điều đó chỉ phơi bày ra sự thật rằng cô biết quá ít ỏi và có biết bao điều kỳ diệu cô chưa từng được trải nghiệm, để rồi giờ đây sẽ vĩnh viễn không bao giờ có cơ hội chạm tới nữa. Anh đã đưa cô rời xa cuộc sống cũ ở New Babel, nơi dẫu có tăm tối nhưng vẫn cho cô sự an phận: Cô từng được người đời kính sợ; cô từng có sự chắc chắn về ngày mai.</p>
 
 <p class="para-en">The captain had done what no man before him had managed: He had made her feel weak. And she didn’t know what to do with this frustrating thought. They were moments away from crashing. The end was here. And after a lifetime of stoic readiness, she felt absolutely unprepared.</p>
 
@@ -287,7 +287,7 @@
 
 <p class="para-en">The wind at their back freshened, and the ship surged at the slight fissure in the masonry. Iren and Adam gripped each other, bracing for the moment when the ship’s envelope would bunch against the rock and be torn to shreds.</p>
 
-<p class="para-vi-sub">Gió thốc mạnh hơn sau lưng, và con tàu chồm thẳng về phía khe nứt mảnh mai trên bức tường đá hoa cương. Iren và Adam ôm chặt lấy nhau, gồng mình chờ đợi khoảnh khắc lớp vỏ khí cầu va sầm vào vách đá và nổ tung thành trăm mảnh vụn.</p>
+<p class="para-vi-sub">Gió thốc mạnh hơn sau lưng, và con tàu chồm thẳng về phía khe nứt mảnh mai trên khối xây. Iren và Adam ôm chặt lấy nhau, gồng mình chờ đợi khoảnh khắc bầu khí dồn ép vào vách đá và nổ tung thành trăm mảnh vụn.</p>
 
 <p class="para-en">Then the fissure widened. The Tower began to crack.</p>
 
@@ -295,11 +295,11 @@
 
 <p class="para-en">Incredible as it was, the miracle was happening too slowly. The darkness behind the opening gates was not growing fast enough. The ship would be squeezed; their balloon would burst just shy of salvation.</p>
 
-<p class="para-vi-sub">Dù điều kỳ diệu đó thật khó tin, nó lại diễn ra quá đỗi chậm chạp. Khoảng tối đằng sau cánh cổng đá đang mở ra không kịp lớn nhanh theo tốc độ lao tới của con tàu. Tàu Mây Đá sẽ bị nghiền nát; khinh khí cầu sẽ nổ tung ngay trước ngưỡng cửa thiên đường.</p>
+<p class="para-vi-sub">Dù điều kỳ diệu đó thật khó tin, nó lại diễn ra quá đỗi chậm chạp. Khoảng tối đằng sau cánh cổng đá đang mở ra không kịp lớn nhanh theo tốc độ lao tới của con tàu. Con tàu sẽ bị nghiền nát; khinh khí cầu sẽ nổ tung khi chỉ còn cách sự cứu rỗi trong gang tấc.</p>
 
 <p class="para-en">Voleta scuttled down from the rigging, cheering with excitement, her cheeks aflame with fear and joy. At the fore, the captain and Mister Winters held her engine over their heads as if in offering. The Tower showed its unlit heart.</p>
 
-<p class="para-vi-sub">Voleta tụt nhanh xuống từ giàn dây chằng, hò reo phấn khích, đôi má ửng hồng vì sợ hãi lẫn phấn chấn tột cùng. Ở đầu mũi tàu, Senlin và Edith cùng nâng cánh tay cơ khí lên cao tựa như một vật phẩm hiến tế. Lòng Tòa Tháp hiện ra với một khoảng không tối thui hun hút.</p>
+<p class="para-vi-sub">Voleta tụt nhanh xuống từ giàn dây chằng, hò reo phấn khích, đôi má ửng hồng vì sợ hãi lẫn phấn chấn tột cùng. Ở đầu mũi tàu, Senlin và Mister Winters cùng nâng cánh tay cơ khí lên cao tựa như một vật phẩm hiến tế. Lòng Tòa Tháp hiện ra với một khoảng không tối thui hun hút.</p>
 
 <p class="para-en">The ship’s silks passed through the gates as narrowly as a cat darts through a cracked door. The wind perished at once, and before their eyes could adjust to the gloom or anyone could think to find a match, the gates closed again, snuffing out the living world like a coffin lid.</p>
 

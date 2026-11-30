@@ -4,7 +4,7 @@
 
 <div class="epigraph">
   <p>Những điều bỏ sót sẽ biến thành lời dối trá, v.v.</p>
-  <p class="attribution">Nhật ký hải trình tàu <i>Mây Đá</i>, Thuyền trưởng Tom Mudd</p>
+  <p class="attribution">—Nhật ký hải trình tàu <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 Chân cầu thang mở ra dưới bước chân Senlin là cả một khoảng không sâu hun hút, mặt sàn phía dưới chẳng còn lại bao lăm.
@@ -35,7 +35,8 @@ Sáu chiếc áo bỏ trống: sáu linh hồn đã rơi xuống cõi diệt von
 
 “Đến đây quay đầu là vừa đẹp đấy,” Marya cất tiếng, bước vòng qua khuỷu tay anh rồi nghếch nhìn xuống đáy vực. “Thành thật với nhau đi, Tom; chuyện này quá đỗi điên rồ, ngay cả với anh. Hãy nghĩ xem anh đang làm cái trò gì: đánh đổi mạng sống chỉ để xin lời khuyên từ một mụ nhện hầm tối trong sào huyệt cướp biển. Một nguồn tin đáng tin cậy làm sao! Bà ta có thể phán được điều gì để thay đổi cục diện cơ chứ? Cho dù bà ta biết điều anh muốn biết, biết cách đột nhập vào Pelphia bằng mấy mẹo vặt nực cười nào đó, thì đã sao? Anh định lang thang trên đường phố rồi gào thét tên em trong vô vọng đấy à?”
 
-<hr class="scene-break"/>
+
+---
 
 Ả vạch các sợi len trên mạng lưới và toan chui qua. “Em thậm chí còn chẳng có ở đó! Em đã trốn thoát từ lâu rồi. Em đã trở về quê nhà. Em đang đón tiếp các quý ông sang trọng đến tán tỉnh đây này. Em đang lau bụi chiếc ghế đàn piano ngay lúc chúng ta nói chuyện đây!” Ả lách người tiến lên một đoạn ngắn rồi bất thần trượt chân ngã sụp vào một khoảng hổng giữa những sợi chỉ. Trong một khoảnh khắc thót tim, ả treo lơ lửng trước mặt anh trong tư thế dốc ngược đầu. Trông ả giống hệt ngày nào trèo lên cây để gỡ chiếc diều anh làm tặng cô. Rồi khi trọng tâm dịch chuyển, ả tuột tay, lao thẳng xuống đáy vực sâu hun hút mà không thốt thêm một lời nào...
 
@@ -45,13 +46,14 @@ Có lẽ anh nên quay đầu. Có lẽ việc này thực sự quá đỗi nôn
 
 Anh vươn đôi bàn tay còn đang run rẩy nắm chặt lấy những sợi len bền chắc, rồi thận trọng trèo lên mạng lưới của người dệt vải.
 
-Edith ngồi trong bồn tắm, lặng lẽ ngắm nhìn một đám mây cô độc lững lờ trôi qua rặng thung lũng. Thơ thẩn, cô tự hỏi đám mây ấy bốc lên từ mặt nước nào, đã gieo bóng mát xuống những vùng đất nào, và đã tưới tắm cho những mùa màng bội thu nào. Dòng suy tưởng đưa cô trở về với trang trại thân thương của gia đình. Cô nhớ nếp sống thuận theo mùa vụ cùng những kỳ thu hoạch rộn rã. Cô nhớ cả những trận lũ lụt từng cuốn phăng một vụ mùa nhưng lại bồi đắp lớp phù sa màu mỡ cho những mùa sau. Giờ đây, toàn bộ quãng đời êm đềm ấy dường như đã lùi xa xăm và vĩnh viễn không thể lấy lại, hệt như cánh tay phải đã mất của cô. Ngay trước mắt cô, đám mây quạnh quẽ mỏng dần rồi tan biến vào cõi hư không.
+Edith ngồi trong bồn tắm, lặng lẽ ngắm nhìn một đám mây cô độc lững lờ trôi qua rặng thung lũng. Thơ thẩn, cô tự hỏi đám mây ấy bốc lên từ mặt nước nào, đã gieo bóng mát xuống những vùng đất nào, và đã tưới tắm cho những mùa màng bội thu nào. Dòng suy tưởng đưa cô trở về với trang trại thân thương của gia đình. Cô nhớ nếp sống thuận theo mùa vụ cùng những kỳ thu hoạch rộn rã. Cô nhớ cả những trận lũ lụt từng cuốn phăng một vụ mùa nhưng lại bồi đắp lớp phù sa màu mỡ cho những mùa sau. Giờ đây, toàn bộ quãng đời êm đềm ấy dường như đã lùi xa xăm và vĩnh viễn không thể lấy lại, hệt như cánh tay đã mất của cô. Ngay trước mắt cô, đám mây quạnh quẽ mỏng dần rồi tan biến vào cõi hư không.
 
 Bể nước dằn của tàu, nơi người ta có thể tiếp cận bằng cách dỡ vài tấm ván trên boong trước, được tận dụng làm bồn tắm cho cả thủy thủ đoàn. Nước ở đây dẫu không uống được nhưng để tắm gội thì hoàn toàn ổn nếu người ta chịu được cái lạnh thấu xương. Đối với cô, dù phải run cầm cập nhưng đây vẫn là một điều xa xỉ tuyệt vời. Trong một khoảnh khắc ngắn ngủi hiếm hoi, cô được trút bỏ mọi gánh nặng trách nhiệm.
 
-<hr class="scene-break"/>
 
-Cô ngồi trên boong tàu, hai cánh tay thả lỏng: Cánh tay trái thon gọn, săn chắc với làn da màu nâu nhạt, bờ vai điểm xuyết những nốt tàn nhang lấm tấm có từ thời thiếu nữ. Cánh tay còn lại là một khối cồng kềnh ráp nối từ vô số mảnh kim loại, bu-lông, van xả cùng vô vàn linh kiện cơ khí mà cô thậm chí chẳng thể gọi tên. Nhưng cô biết cách chăm sóc nó tỉ mỉ: Ngày nào cô cũng phải châm đầy nước vào bình chứa, tra dầu vào các khớp truyền động mỗi tuần, và thay ống dung dịch Huyết Thời Gian một tháng một lần từ nguồn dự trữ quý giá ít ỏi. Dù nghe có vẻ kỳ dị, cỗ máy này đã hòa làm một với cơ thể cô. Cô không thể hình dung nổi cuộc đời mình sẽ ra sao nếu thiếu đi cánh tay ấy.
+---
+
+Cô ngồi trên boong tàu, hai cánh tay thả lỏng: Cánh tay trái thon gọn, săn chắc với làn da màu nâu nhạt, bờ vai điểm xuyết những nốt tàn nhang lấm tấm có từ thời thiếu nữ. Cánh tay còn lại là một khối cồng kềnh ráp nối từ vô số mảnh kim loại, bu-lông, van xả cùng vô vàn linh kiện cơ khí mà cô thậm chí chẳng thể gọi tên. Nhưng cô biết cách chăm sóc nó tỉ mỉ: Ngày nào cô cũng phải châm đầy nước vào bình chứa, tra dầu vào các khớp truyền động mỗi tuần, và thay pin lỏng một tháng một lần từ nguồn dự trữ quý giá ít ỏi. Dù nghe có vẻ kỳ dị, cỗ máy này đã hòa làm một với cơ thể cô. Cô không thể hình dung nổi cuộc đời mình sẽ ra sao nếu thiếu đi cánh tay ấy.
 
 Có những công việc mà cánh tay cơ khí này phát huy sức mạnh vượt trội: Bẩy tung nắp thùng gỗ, vác kiện hàng nặng hay đấm vỡ quai hàm kẻ thù đều được khối máy móc trên vai cô giải quyết gọn gàng. Nhưng với những việc khác, thường là những việc vụn vặt thường nhật, nó lại trở thành một gánh nặng đến thắt ruột. Mặc hay cởi quần áo ngốn thời gian gấp đôi ngày trước. Thắt một nút dây thừng cũng khiến trán cô rịn đầy mồ hôi hột. Ngay cả việc gội đầu, thứ từng mang lại cảm giác thư thái dễ chịu, giờ đây lại trở nên phiền toái và lắm lúc đau đớn khôn cùng.
 

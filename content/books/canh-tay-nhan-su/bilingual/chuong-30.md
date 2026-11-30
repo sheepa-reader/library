@@ -4,9 +4,9 @@
 
 <div class="epigraph">
   <p class="para-en">The Sphinx could never reveal himself without losing his essential mystique. To be the Sphinx is to be unknown. If, however, he were a myth, he would be just as unknowable. We can only hope that one day he will emerge and prove once and for all that he does not exist.</p>
-  <p class="para-vi-sub"><i>Nhân Sư không bao giờ có thể tự bộc lộ bản thân mà không đánh mất đi vẻ huyền bí cốt lõi của mình. Trở thành Nhân Sư nghĩa là mãi mãi vô danh. Tuy nhiên, giả sử ngài ấy chỉ là một huyền thoại thì ngài ấy cũng sẽ bất khả tri như vậy. Chúng ta chỉ có thể hy vọng rằng một ngày nào đó ngài ấy sẽ xuất hiện và chứng minh một lần cho tất cả rằng ngài ấy không hề tồn tại.</i></p>
+  <p class="para-vi-sub">Nhân Sư không bao giờ có thể tự bộc lộ bản thân mà không đánh mất đi vẻ huyền bí cốt lõi của mình. Trở thành Nhân Sư nghĩa là mãi mãi vô danh. Tuy nhiên, giả sử ngài ấy chỉ là một huyền thoại thì ngài ấy cũng sẽ bất khả tri như vậy. Chúng ta chỉ có thể hy vọng rằng một ngày nào đó ngài ấy sẽ xuất hiện và chứng minh một lần cho tất cả rằng ngài ấy không hề tồn tại.</p>
   <p class="para-en attribution">—<em>The Myth of the Sphinx: A Historical Analysis</em> by Saavedra</p>
-  <p class="para-vi-sub attribution"><i>Theo Huyền thoại về Nhân Sư: Khảo cứu Lịch sử, Saavedra</i></p>
+  <p class="para-vi-sub attribution">—<i>Huyền thoại về Nhân Sư: Khảo cứu Lịch sử</i> by Saavedra</p>
 </div>
 
 <p class="para-en">Butterflies colored the air with bodies bright as a woman’s brooch and wings as fine as vellum. Separately, they ticked like a pocket watch; together, the fluttering kaleidoscope raised a mechanical drone.</p>
@@ -23,7 +23,7 @@
 
 <p class="para-en">Voleta tried to catch one of the larger wafers, but the moment the black flake lighted upon her hand, it crumbled into soot. “What a waste! They were so pretty. Why did you do that?”</p>
 
-<p class="para-vi-sub">Voleta vội chìa tay đón lấy một mảnh cánh rơi xuống, nhưng ngay khoảnh khắc mảnh vảy đen chạm vào da thịt, nó liền vụn tan thành muội than. “Thật lãng phí quá! Chúng đẹp đẽ đến thế cơ mà. Tại sao ông lại nỡ phá hủy chúng chứ?”</p>
+<p class="para-vi-sub">Voleta vội chìa tay đón lấy một mảnh tro lớn rơi xuống, nhưng ngay khoảnh khắc mảnh vảy đen chạm vào da thịt, nó liền vụn tan thành muội than. “Thật lãng phí quá! Chúng đẹp đẽ đến thế cơ mà. Tại sao ông lại nỡ phá hủy chúng chứ?”</p>
 
 <p class="para-en">The Sphinx’s voice sounded as if it were being blown through an old trumpet. “To keep their secrets, my dear,” he said.</p>
 
@@ -39,19 +39,19 @@
 
 <p class="para-en">Senlin was not oblivious to the strain his friends were under. First, the essential bond of the ship had been taken from them, and now they stood in the presence of a myth. It was all a little much to digest at once. He knew they would look to him for composure. Whatever came, he had to hold himself together.</p>
 
-<p class="para-vi-sub">Senlin cảm nhận rõ áp lực nghẹt thở đang đè nặng lên vai những người đồng hành. Đầu tiên, con tàu vốn là mái nhà che chở đã bị tước đoạt mất, và giờ đây họ đang phải đối diện trực tiếp với một thực thể huyền thoại sống động. Quá nhiều cú sốc ập đến cùng lúc để tâm trí có thể tiếp nhận êm thấm. Anh hiểu các thuyền viên đang trông cậy vào sự vững vàng của mình. Dù tình huống có diễn biến ra sao, anh bắt buộc phải giữ trọn sự điềm tĩnh kiên định.</p>
+<p class="para-vi-sub">Senlin cảm nhận rõ áp lực nghẹt thở đang đè nặng lên vai những người đồng hành. Đầu tiên, con tàu vốn là mái nhà che chở đã bị tước đoạt mất, và giờ đây họ đang phải đối diện trực tiếp với một thực thể huyền thoại sống động. Quá nhiều cú sốc ập đến cùng lúc để tâm trí có thể tiếp nhận êm thấm. Anh hiểu các thuyền viên đang trông cậy vào sự vững vàng của mình. Dù tình huống có diễn biến ra sao, anh cũng phải giữ vững sự tỉnh táo của mình.</p>
 
 <p class="para-en">The room recalled a gentleman’s study, albeit an opulent one. A vast desk dominated much of the lacquered floor, its top bearing the trappings of industry. Books and papers were stacked and strewn amid a variety of tools and equipment, from a jeweler’s tweezers to a sewing machine, from a rack of test tubes to a ball-peen hammer. Engines lay in states of assembly or disassembly; it was impossible to tell which. Some of the machines resembled an animal’s limb, and one, alarmingly, a humanoid head.</p>
 
-<p class="para-vi-sub">Căn phòng mang dáng dấp xưởng nghiên cứu của một học giả quý tộc, dù độ xa hoa thì vượt xa mọi chuẩn mực thông thường. Một chiếc bàn làm việc đồ sộ chiếm trọn phần lớn mặt sàn gỗ bóng loáng, trên mặt bàn ngổn ngang đủ loại dụng cụ của ngành chế tác cơ khí và giải phẫu học. Sách vở và bản vẽ chất đống lẫn lộn giữa vô số thiết bị tinh vi, từ chiếc nhíp gắp của thợ kim hoàn cho đến máy khâu bàn đạp, từ giá đỡ ống nghiệm thủy tinh cho đến búa đầu bi bằng thép. Những bộ phận máy móc nằm rải rác ở đủ mọi trạng thái: có thứ đã hoàn thiện, có thứ đang tháo rời dở dang; thật khó lòng phân biệt được công năng thực sự của chúng. Một số cỗ máy mô phỏng chi trước của động vật hoang dã, và có một khối cơ khí khiến người ta phải rùng mình kinh hãi khi mang trọn vẹn đường nét của một chiếc đầu lâu người.</p>
+<p class="para-vi-sub">Căn phòng mang dáng dấp xưởng nghiên cứu của một học giả quý tộc, dù độ xa hoa thì vượt xa mọi chuẩn mực thông thường. Một chiếc bàn làm việc đồ sộ chiếm trọn phần lớn mặt sàn gỗ bóng loáng, trên mặt bàn ngổn ngang đủ loại dụng cụ của ngành chế tác cơ khí. Sách vở và bản vẽ chất đống lẫn lộn giữa vô số thiết bị tinh vi, từ chiếc nhíp gắp của thợ kim hoàn cho đến máy khâu bàn đạp, từ giá đỡ ống nghiệm thủy tinh cho đến búa đầu bi bằng thép. Những bộ phận máy móc nằm rải rác ở đủ mọi trạng thái: có thứ đã hoàn thiện, có thứ đang tháo rời dở dang; thật khó lòng phân biệt được công năng thực sự của chúng. Một số cỗ máy mô phỏng chi trước của động vật hoang dã, và có một khối cơ khí khiến người ta phải rùng mình kinh hãi khi mang trọn vẹn đường nét của một cái đầu hình người.</p>
 
 <p class="para-en">The shelves behind the desk banked enough books, artifacts, and pottery to stock a museum. The miscellany encompassed the room, rising up to the lip of the copper dome. Senlin noted the absence of a ladder or stairs, leaving him to wonder whether the display was for show, or if the Sphinx, when no one was looking, climbed his shelves like a spider monkey.</p>
 
-<p class="para-vi-sub">Những chiếc kệ sách khổng lồ phía sau bàn làm việc chứa đủ lượng thư tịch cổ, cổ vật và đồ gốm sứ để thành lập cả một viện bảo tàng quốc gia. Hàng ngàn món đồ kỳ trần dị bảo xếp la liệt khắp không gian, cao vút chạm tới tận đường gờ của mái vòm đồng thau. Senlin để ý thấy căn phòng hoàn toàn không có thang trèo hay bậc thềm lên cao, khiến anh thầm tự hỏi liệu đống hiện vật kia chỉ để trưng bày cho đẹp mắt, hay khi không có ai dòm ngó, Nhân Sư sẽ thoăn thoắt leo trèo lên các giá sách như một con vượn khổng lồ.</p>
+<p class="para-vi-sub">Những chiếc kệ sách khổng lồ phía sau bàn làm việc chứa đủ lượng thư tịch cổ, cổ vật và đồ gốm sứ để thành lập cả một viện bảo tàng. Hàng ngàn món đồ kỳ trần dị bảo xếp la liệt khắp không gian, cao vút chạm tới tận đường gờ của mái vòm đồng thau. Senlin để ý thấy căn phòng hoàn toàn không có thang trèo hay bậc thềm lên cao, khiến anh thầm tự hỏi liệu đống hiện vật kia chỉ để trưng bày cho đẹp mắt, hay khi không có ai dòm ngó, Nhân Sư sẽ thoăn thoắt leo trèo lên các giá sách như một con khỉ nhện.</p>
 
 <p class="para-en">Marya waved to him from a high alcove where she sat swinging her legs. She plucked an emu’s egg from a gold eggcup and began to bobble it playfully, pretending that she might drop it. Senlin winked at her.</p>
 
-<p class="para-vi-sub">Bóng ma Marya khẽ vẫy tay chào anh từ một hốc tường cao vút, nơi cô đang ngồi đung đưa đôi chân trần. Cô với tay lấy một quả trứng đà điểu từ chiếc ly vàng đựng trứng rồi bắt đầu tung hứng đầy nghịch ngợm, vờ như sắp trượt tay làm rơi xuống đầu mọi người. Senlin kín đáo nháy mắt ra hiệu với cô.</p>
+<p class="para-vi-sub">Marya khẽ vẫy tay chào anh từ một hốc tường cao vút, nơi cô đang ngồi đung đưa đôi chân trần. Cô với tay lấy một quả trứng đà điểu từ chiếc ly vàng đựng trứng rồi bắt đầu tung hứng đầy nghịch ngợm, vờ như sắp trượt tay làm rơi xuống đầu mọi người. Senlin kín đáo nháy mắt ra hiệu với cô.</p>
 
 <p class="para-en">Whatever came, he had to hold himself together.</p>
 
@@ -67,7 +67,7 @@
 
 <p class="para-en">“Nothing. It’s run out of fuel, and my stock was lost. The engine is fine.” She had just gotten the arm out of its sling when the Sphinx glommed to it.</p>
 
-<p class="para-vi-sub">“Tôi không làm gì cả. Nó chỉ cạn kiệt tinh chất, và nguồn dự trữ của tôi thì đã mất sạch. Bộ khớp truyền động vẫn nguyên vẹn.” Cô vừa gỡ cánh tay cơ khí ra khỏi chiếc đai treo thì Nhân Sư đã nhào tới chụp lấy.</p>
+<p class="para-vi-sub">“Tôi không làm gì cả. Nó chỉ cạn kiệt tinh chất, và nguồn dự trữ của tôi thì đã mất sạch. Động cơ vẫn ổn.” Cô vừa gỡ cánh tay cơ khí ra khỏi chiếc đai treo thì Nhân Sư đã nhào tới chụp lấy.</p>
 
 <p class="para-en">“Fine? Fine?” The Sphinx’s gloved hands ran all about the arm, caressing it, peeling back its many panels like the petals of an artichoke. “Where did this dent come from? Is this rust? You’ve soaked it. And you haven’t been oiling it, have you? Look at this: The radius is sheared. What have you done?”</p>
 
@@ -83,7 +83,7 @@
 
 <p class="para-en">“Ferdinand, if he speaks again, tighten his lips for me, please,” the Sphinx said without interrupting his inspection of Edith’s arm. “Where’s Captain Lee?”</p>
 
-<p class="para-vi-sub">“Ferdinand, nếu gã đó còn dám mở miệng thốt thêm nửa lời, hãy khâu chặt môi gã lại hộ ta,” Nhân Sư lạnh lùng ra lệnh mà không hề ngẩng đầu rời mắt khỏi cánh tay của Edith. “Thuyền trưởng Lee đâu rồi?”</p>
+<p class="para-vi-sub">“Ferdinand, nếu gã đó còn dám mở miệng thốt thêm nửa lời, hãy mím chặt môi gã lại hộ ta,” Nhân Sư lạnh lùng ra lệnh mà không hề ngẩng đầu rời mắt khỏi cánh tay của Edith. “Thuyền trưởng Lee đâu rồi?”</p>
 
 <p class="para-en">“Dead,” Edith said.</p>
 
@@ -99,7 +99,7 @@
 
 <p class="para-en">“No, I’m sure the thought never crossed your mind.” The Sphinx stepped back from the limb and emitted an unnerving, reverberating <em>tsk-tsk</em>. He produced an eggbeater drill from some recess of his robe and began unscrewing bolts in Edith’s shoulder. “It’ll take a few days to repair, and then maybe a few days more to decide whether you deserve to have it back or not. Now, tell me who you’ve brought me.”</p>
 
-<p class="para-vi-sub">“Dĩ nhiên rồi, ta tin chắc ý nghĩ táo bạo ấy chưa từng có cơ hội bén rễ trong đầu ngươi.” Nhân Sư lùi lại một bước khỏi khối kim loại và phát ra tiếng tặc lưỡi rợn người, âm vang như tiếng kim khí cọ xát. Ngài rút ra một chiếc khoan vặn ốc từ nếp gấp chiếc áo choàng đen và bắt đầu tháo các chốt vít định vị trên vai Edith. “Sẽ phải mất vài ngày để đại tu sửa chữa, rồi sau đó ta sẽ cân nhắc xem ngươi có còn xứng đáng để được trao lại nó hay không. Giờ thì, hãy khai báo cho ta biết các ngươi đã mang những ai đến nạp mạng đây.”</p>
+<p class="para-vi-sub">“Dĩ nhiên rồi, ta tin chắc ý nghĩ táo bạo ấy chưa từng có cơ hội bén rễ trong đầu ngươi.” Nhân Sư lùi lại một bước khỏi khối kim loại và phát ra tiếng tặc lưỡi rợn người, âm vang như tiếng kim khí cọ xát. Ngài rút ra một chiếc khoan vặn ốc từ nếp gấp chiếc áo choàng đen và bắt đầu tháo các chốt vít định vị trên vai Edith. “Sẽ phải mất vài ngày để đại tu sửa chữa, rồi sau đó ta sẽ cân nhắc xem ngươi có còn xứng đáng để được trao lại nó hay không. Giờ thì, hãy khai báo cho ta biết các ngươi đã mang những ai đến đây.”</p>
 
 <p class="para-en">Though jostled and disturbed by it, Edith tried not to look as the Sphinx worked upon her arm. “These aren’t recruits, sir. These are my captain and crew.”</p>
 
@@ -107,7 +107,7 @@
 
 <p class="para-en">“A cyclops, an addict, a hod, and an old woman who seems to have lost her belt. Quite the crew.”</p>
 
-<p class="para-vi-sub">“Một gã khổng lồ một mắt, một kẻ mang tâm bệnh hoang tưởng, một con nhóc phu kiệu, và một người phụ nữ lực lưỡng dường như vừa đánh mất chiếc thắt lưng của mình. Quả là một đám tàn quân đáng thương.”</p>
+<p class="para-vi-sub">“Một gã khổng lồ một mắt, một kẻ nghiện, một phu hồ, và một bà già dường như vừa đánh mất chiếc thắt lưng của mình. Quả là một đám tàn quân đáng thương.”</p>
 
 <p class="para-en">Iren pulled and twisted the waist of her pants, wringing their hem rather than the Sphinx’s neck. Voleta petted the amazon’s arm to calm her.</p>
 
@@ -115,7 +115,7 @@
 
 <p class="para-en">“The boy seems like a fine candidate for an eye. I have just such a thing, a perfectly good ocular engine that was ejected by its last host.”</p>
 
-<p class="para-vi-sub">“Cậu nhóc này trông có vẻ là một ứng viên sáng giá cho một con mắt cơ khí mới. Ta đang có sẵn một mẫu tuyệt phẩm trắc địa sinh học bọ hung vừa được chủ nhân trước đó đào thải.”</p>
+<p class="para-vi-sub">“Cậu nhóc này trông có vẻ là một ứng viên sáng giá cho một con mắt cơ khí mới. Ta đang có sẵn một cỗ máy thị giác hoàn hảo vừa bị chủ nhân trước đó đào thải.”</p>
 
 <p class="para-en">“Ejected?” Adam said, surprised that the conversation had wheeled so quickly around to him.</p>
 
@@ -143,7 +143,7 @@
 
 <p class="para-en">“What about the hod girl? Is she ill at all?”</p>
 
-<p class="para-vi-sub">“Thế còn con bé phu kiệu kia thì sao? Nó có mang dị tật hay tật bệnh gì không?”</p>
+<p class="para-vi-sub">“Thế còn con bé phu hồ kia thì sao? Nó có mang dị tật hay tật bệnh gì không?”</p>
 
 <p class="para-en">“Absolutely healthy, except for her conscience, which was stillborn, I’m afraid. We nearly left her on a ledge this morning.”</p>
 
@@ -163,15 +163,15 @@
 
 <p class="para-en">“So I could waltz with a man and punch him in the kidneys at the same time.” She put a manic smirk on. “That’d be grand. He’d say, ‘Oh, darling, someone is pummeling my guts!’ And I’d say, ‘I can’t imagine who!’”</p>
 
-<p class="para-vi-sub">“Để cháu có thể vừa khiêu vũ vòng quanh với một gã đàn ông vừa thụi thẳng vào thận hắn ta cùng một lúc.” Cô bé nở một nụ cười nửa miệng đầy tinh quái. “Cảnh tượng ấy ắt hẳn vui nhộn lắm. Hắn sẽ gào lên: ‘Ôi cưng ơi, có kẻ nào đang đấm nát ruột gan anh kìa!’ Và cháu sẽ ngây thơ đáp lại: ‘Em chịu thôi, chẳng biết tay của ai vào với ai đâu!’”</p>
+<p class="para-vi-sub">“Để cháu có thể vừa khiêu vũ vòng quanh với một gã đàn ông vừa thụi thẳng vào thận hắn ta cùng một lúc.” Cô bé nở một nụ cười nửa miệng đầy tinh quái. “Cảnh tượng ấy ắt hẳn vui nhộn lắm. Hắn sẽ gào lên: ‘Ôi cưng ơi, có kẻ nào đang đấm nát ruột gan anh kìa!’ Và cháu sẽ ngây thơ đáp lại: ‘Em chịu thôi, chẳng biết là ai đâu!’”</p>
 
 <p class="para-en">“See, she’s ruthless,” Edith said.</p>
 
-<p class="para-vi-sub">“Ngài thấy chưa, con bé này hoàn toàn vô phương cứu chữa,” Edith nói chêm vào.</p>
+<p class="para-vi-sub">“Ngài thấy chưa, con bé này tàn nhẫn lắm,” Edith nói chêm vào.</p>
 
 <p class="para-en">“Why are you being so defensive?” the Sphinx said, churning his drill into her arm. “You’re obviously fond of them, Edith; you needn’t pretend. You act as if my gifts would be a punishment. But you know I am nothing if not fair in my terms and explicit in my expectations.”</p>
 
-<p class="para-vi-sub">“Sao cô lại phải gồng mình phòng thủ quyết liệt đến thế?” Nhân Sư thong thả nói, tay vẫn thoăn thoắt vặn chiếc khoan tháo ốc. “Rõ ràng là cô rất mực yêu quý bọn họ, Edith; cô không cần phải diễn trò vụng về trước mặt ta. Cô làm ra vẻ như những ân huệ của ta là một bản án lưu đày vậy. Nhưng cô thừa hiểu ta là một người luôn sòng phẳng trong các điều khoản và minh bạch trong mọi kỳ vọng mà.”</p>
+<p class="para-vi-sub">“Sao cô lại phải gồng mình phòng thủ quyết liệt đến thế?” Nhân Sư thong thả nói, tay vẫn thoăn thoắt vặn chiếc khoan tháo ốc. “Rõ ràng là cô rất mực yêu quý bọn họ, Edith; cô không cần phải diễn trò vụng về trước mặt ta. Cô làm ra vẻ như những ân huệ của ta là một hình phạt vậy. Nhưng cô thừa hiểu ta là một người luôn sòng phẳng trong các điều khoản và minh bạch trong mọi kỳ vọng mà.”</p>
 
 <p class="para-en">Having loosened the final bolt, the Sphinx pulled the engine from her shoulder and handed it to Byron, whose demeanor had turned quite servile.</p>
 
@@ -179,7 +179,7 @@
 
 <p class="para-en">Pale faced and with brightened eyes, Edith touched her shoulder where the scarred and purpled skin puckered about four empty bores. She had not believed, had not wanted to believe, that her arm would be so summarily removed. It was too essential a thing to be just unscrewed and walked away with. There wasn’t even blood to mark the loss, just a sense of unbalance and a terrible lightness.</p>
 
-<p class="para-vi-sub">Với khuôn mặt tái mét không còn một giọt máu và đôi mắt trừng trừng, Edith đưa bàn tay lành lặn chạm vào khớp vai trần, nơi phần da thịt sẹo hóa tím bầm đang co rút lại quanh bốn miệng lỗ bu-lông kim loại rỗng toác. Cô từng không tin, không dám tin, rằng cánh tay gắn bó với mình bấy lâu lại có thể bị tước đoạt một cách chóng vánh và phũ phàng đến nhường này. Nó là một phần máu thịt quá đỗi quan trọng để có thể bị vặn ốc tháo rời như một món đồ chơi. Thậm chí chẳng có lấy một giọt máu rỉ ra để đánh dấu sự mất mát thể xác, chỉ còn lại cảm giác mất thăng bằng chới với và một nỗi trống rỗng rợn ngợp tâm can.</p>
+<p class="para-vi-sub">Với khuôn mặt tái mét không còn một giọt máu và đôi mắt sáng lên, Edith đưa bàn tay lành lặn chạm vào khớp vai trần, nơi phần da thịt sẹo hóa tím bầm đang co rút lại quanh bốn miệng lỗ bu-lông kim loại rỗng toác. Cô từng không tin, không dám tin, rằng cánh tay gắn bó với mình bấy lâu lại có thể bị tước đoạt một cách chóng vánh và phũ phàng đến nhường này. Nó là một phần máu thịt quá đỗi quan trọng để có thể bị vặn ốc tháo rời như một món đồ chơi. Thậm chí chẳng có lấy một giọt máu rỉ ra để đánh dấu sự mất mát thể xác, chỉ còn lại cảm giác mất thăng bằng chới với và một nỗi trống rỗng rợn ngợp tâm can.</p>
 
 <p class="para-en">Byron carried her crooked, lifeless arm to the Sphinx’s desk and laid it down as reverently as a mourner sets flowers on a grave.</p>
 
@@ -187,7 +187,7 @@
 
 <p class="para-en">“You are very disappointing.” Senlin’s voice, clear and loud, startled them all. Remembering his charge, Ferdinand clomped over to Senlin, who was barreling on. “I’ve walked through your Tower and seen your mighty works. But I never dreamed that their fruits would be squandered upon such vanity!” He shouted the final word into the milky glass of Ferdinand’s face. The walking locomotive’s hands parted on either side of Senlin’s head as it prepared to applaud the man’s brains out.</p>
 
-<p class="para-vi-sub">“Ông thật là một kẻ đáng khinh bỉ.” Giọng nói của Senlin vang lên, dõng dạc và đanh thép, khiến tất cả mọi người trong phòng đều giật mình sửng sốt. Nhận thấy có biến, cỗ máy Ferdinand nặng nề sải bước đe dọa về phía Senlin, người vẫn đang trút cơn phẫn nộ không chút run sợ. “Tôi đã đi qua Tòa Tháp của ông và tận mắt chứng kiến những công trình kỹ nghệ vĩ đại của ông. Nhưng tôi chưa bao giờ tưởng tượng nổi toàn bộ thành quả kỳ vĩ ấy lại bị đem phục vụ cho thói tự phụ ích kỷ và ngông cuồng đến mức này!” Anh gằn từng tiếng thẳng vào mặt đồng hồ mờ đục của Ferdinand. Đôi bàn tay thép của cỗ máy hộ pháp dang rộng sang hai bên đầu Senlin, sẵn sàng vỗ mạnh vào nhau để nghiền nát hộp sọ của anh.</p>
+<p class="para-vi-sub">“Ông thật là đáng thất vọng.” Giọng nói của Senlin vang lên, dõng dạc và đanh thép, khiến tất cả mọi người trong phòng đều giật mình sửng sốt. Nhận thấy có biến, cỗ máy Ferdinand nặng nề sải bước đe dọa về phía Senlin, người vẫn đang trút cơn phẫn nộ không chút run sợ. “Tôi đã đi qua Tòa Tháp của ông và tận mắt chứng kiến những công trình kỹ nghệ vĩ đại của ông. Nhưng tôi chưa bao giờ tưởng tượng nổi toàn bộ thành quả kỳ vĩ ấy lại bị đem phục vụ cho thói tự phụ ích kỷ và ngông cuồng đến mức này!” Anh gằn từng tiếng thẳng vào mặt đồng hồ mờ đục của Ferdinand. Đôi bàn tay thép của cỗ máy hộ pháp dang rộng sang hai bên đầu Senlin, sẵn sàng vỗ mạnh vào nhau để nghiền nát hộp sọ của anh.</p>
 
 <p class="para-en">Only after Ferdinand had begun to drive its hands together did the Sphinx intervene with a small signal. The palms of the machine, each broad as a washboard, stopped within a whisper of Senlin’s ears. “It is not my Tower. But, please, do go on,” the Sphinx said.</p>
 
@@ -195,7 +195,7 @@
 
 <p class="para-en">“The Tower is an electrical generator. The Basement pulls the water, the Parlor fires it, the Baths move the steam, and the turbine of New Babel turns out the current. I’m sure other ringdoms contribute to the process. Your machines make this possible, but much of the work is done by men and women, some of them slaves, some of them free but throwing all their health and wealth at this useless industry. Because what becomes of the electric current? Why, it drains out upon your doorstep. All those lamps burning away in your corridor, burning away in empty rooms—is that how you spend their sacrifice? How noble. How worthwhile.”</p>
 
-<p class="para-vi-sub">“Tòa Tháp này thực chất là một cỗ máy phát điện khổng lồ. Tầng Hầm khai thác và bơm nước, Phòng Khách cung cấp nhiệt lượng sưởi ấm, Nhà Tắm tạo ra áp suất hơi nước, và tuabin của Tân Babel chuyển hóa toàn bộ thành dòng điện năng. Tôi tin chắc các Lãnh địa Vành Đai khác cũng đóng góp những mắt xích trọng yếu vào chu trình ấy. Kỹ nghệ cơ khí của ông biến điều đó thành hiện thực, nhưng xương máu và sức lực vận hành lại do hàng triệu sinh mạng con người gánh vác — một số là phu kiệu khổ sai, một số là cư dân tự do nhưng đều đã dâng hiến trọn vẹn sức khỏe và tài sản cho guồng máy vô tận này. Và toàn bộ dòng năng lượng vĩ đại ấy chảy về đâu? Chà, nó tiêu biến ngay trước ngưỡng cửa căn phòng này của ông! Hàng ngàn ngọn đèn hồ quang thắp sáng rực rỡ dọc các hành lang hoang phế, thắp sáng những gian phòng mô hình trống trơn không bóng người, đó là cách ông đền đáp sự hy sinh của nhân loại sao? Thật cao thượng. Thật đáng tự hào làm sao!”</p>
+<p class="para-vi-sub">“Tòa Tháp này thực chất là một cỗ máy phát điện khổng lồ. Tầng Hầm khai thác và bơm nước, Phòng Khách cung cấp nhiệt lượng sưởi ấm, Nhà Tắm tạo ra áp suất hơi nước, và tuabin của New Babel chuyển hóa toàn bộ thành dòng điện năng. Tôi tin chắc các Lãnh địa Vành Đai khác cũng đóng góp những mắt xích trọng yếu vào chu trình ấy. Kỹ nghệ cơ khí của ông biến điều đó thành hiện thực, nhưng xương máu và sức lực vận hành lại do hàng triệu sinh mạng con người gánh vác — một số là nô lệ, một số là cư dân tự do nhưng đều đã dâng hiến trọn vẹn sức khỏe và tài sản cho ngành công nghiệp vô dụng này. Và toàn bộ dòng năng lượng vĩ đại ấy chảy về đâu? Chà, nó tiêu biến ngay trước ngưỡng cửa căn phòng này của ông! Hàng ngàn ngọn đèn hồ quang thắp sáng rực rỡ dọc các hành lang hoang phế, thắp sáng những gian phòng mô hình trống trơn không bóng người, đó là cách ông đền đáp sự hy sinh của nhân loại sao? Thật cao thượng. Thật đáng tự hào làm sao!”</p>
 
 <p class="para-en">“I agree,” the Sphinx said.</p>
 
@@ -211,11 +211,11 @@
 
 <p class="para-en">Ducking past the looming engine, Senlin approached the Sphinx. Byron raised huffing objections, but Senlin was undeterred. “You have these machines, these powerful, autonomous locomotives capable, I’m sure, of incredible feats of strength.” Narrowing the gap, his own upside-down reflection grew in the Sphinx’s mocking bowl of a face. “Take that colossus in your port, for example. I bet he and a few more like him could replace all the hods in the Tower. You could free men from their drudgery if you just released your valets.”</p>
 
-<p class="para-vi-sub">Lách qua thân hình sừng sững của cỗ máy bảo vệ, Senlin dứt khoát bước thẳng tới đối diện với Nhân Sư. Byron toan buông lời quát tháo ngăn cản, nhưng Senlin không hề lùi bước. “Ông sở hữu những cỗ máy cơ khí này, những cỗ máy tự hành dũng mãnh, thừa sức thực hiện những kỳ công vượt quá giới hạn thể chất của con người.” Khoảng cách thu hẹp lại, hình ảnh phản chiếu lộn ngược của chính Senlin phóng to trên bề mặt chiếc mặt nạ gương lõm quái dị. “Lấy cỗ máy hộ pháp khổng lồ ngoài bến đỗ làm ví dụ: Tôi dám đánh cược rằng chỉ cần gã đó cùng vài cỗ máy tương tự là đủ sức thay thế toàn bộ lực lượng phu kiệu đang còng lưng lao dịch trong lòng Tháp. Ông hoàn toàn có quyền năng giải phóng con người khỏi kiếp đày ải khổ sai nếu ông chịu buông tay giải phóng đàn tôi tớ máy móc của mình.”</p>
+<p class="para-vi-sub">Lách qua thân hình sừng sững của cỗ máy bảo vệ, Senlin dứt khoát bước thẳng tới đối diện với Nhân Sư. Byron toan buông lời quát tháo ngăn cản, nhưng Senlin không hề lùi bước. “Ông sở hữu những cỗ máy cơ khí này, những cỗ máy tự hành dũng mãnh, thừa sức thực hiện những kỳ công vượt quá giới hạn thể chất của con người.” Khoảng cách thu hẹp lại, hình ảnh phản chiếu lộn ngược của chính Senlin phóng to trên bề mặt chiếc mặt nạ gương lõm quái dị. “Lấy cỗ máy hộ pháp khổng lồ ngoài bến đỗ làm ví dụ: Tôi dám đánh cược rằng chỉ cần gã đó cùng vài cỗ máy tương tự là đủ sức thay thế toàn bộ lực lượng phu hồ đang còng lưng lao dịch trong lòng Tháp. Ông hoàn toàn có quyền năng giải phóng con người khỏi kiếp đày ải khổ sai nếu ông chịu buông tay giải phóng đàn tôi tớ máy móc của mình.”</p>
 
 <p class="para-en">“Oh, please, let’s not pretend,” the Sphinx said and leaned down, drawing so close that Senlin observed his upside-down face swell, twist into ribbons, and then coalesce again, enlarged and right-side up. It was strange to be menaced by his reflection. “You don’t care. Not about the hods or the masses pedaling for beer and stoking for a show. You don’t care about anyone really, not even this supposed crew of yours.”</p>
 
-<p class="para-vi-sub">“Ồ, làm ơn đi, đừng diễn trò đạo đức giả trước mặt ta nữa,” Nhân Sư cúi thấp người xuống, tiến sát đến mức Senlin thấy hình ảnh phản chiếu của chính mình bị kéo giãn, méo mó rồi xoắn vặn lại thành những vệt sáng quái đản trước khi định hình trở lại. Cảm giác bị đe dọa bởi chính gương mặt phản chiếu của bản thân thật quái dị khôn tả. “Anh chẳng bận tâm đâu. Anh chẳng hề mảy may thương xót đám phu kiệu hay những kẻ đang đạp xe mua vui và cào than kiếm sống. Anh thực chất chẳng hề quan tâm đến bất kỳ ai trên cõi đời này, kể cả đám tàn quân tự xưng là thủy thủ đoàn trung thành này của anh.”</p>
+<p class="para-vi-sub">“Ồ, làm ơn đi, đừng diễn trò đạo đức giả trước mặt ta nữa,” Nhân Sư cúi thấp người xuống, tiến sát đến mức Senlin thấy hình ảnh phản chiếu của chính mình bị kéo giãn, méo mó rồi xoắn vặn lại thành những vệt sáng quái đản trước khi định hình trở lại. Cảm giác bị đe dọa bởi chính gương mặt phản chiếu của bản thân thật quái dị khôn tả. “Anh chẳng bận tâm đâu. Anh chẳng hề mảy may thương xót đám phu hồ hay những kẻ đang đạp xe để đổi lấy bia và cào than để đổi lấy một buổi biểu diễn. Anh thực chất chẳng hề quan tâm đến bất kỳ ai trên cõi đời này, kể cả đám tàn quân tự xưng là thủy thủ đoàn trung thành này của anh.”</p>
 
 <p class="para-en">“Really?” Senlin said, and refused to look away from the shaking saucers of his own eyes.</p>
 
@@ -239,7 +239,7 @@
 
 <p class="para-en">The hill of soil that held the tree lay upon the floor like the sweepings of a broom. A fishbowl lens in the ceiling cast a pale, orange light. Almond-shaped leaves adorned the bowers and dried upon the tile floor all about the twisted trunk. Most curiously of all, a scattering of piano keys erupted like mushrooms from the soil.</p>
 
-<p class="para-vi-sub">Gò đất nuôi dưỡng cái cây nằm trồi lên mặt sàn tựa như một đống rác quét vội. Thấu kính hình lòng máng trên trần nhà hắt xuống một luồng ánh sáng màu cam nhợt nhạt u hoài. Những chiếc lá hình hạnh nhân rụng khô giòn rải rác trên nền gạch bao quanh gốc cây vặn xoắn kỳ dị. Nhưng điều quái đản nhất là sự xuất hiện của những phím đàn piano bằng ngà voi mọc tua tủa trồi lên từ lòng đất tựa như những tai nấm.</p>
+<p class="para-vi-sub">Gò đất nuôi dưỡng cái cây nằm trồi lên mặt sàn tựa như một đống rác quét vội. Thấu kính hình bể cá trên trần nhà hắt xuống một luồng ánh sáng màu cam nhợt nhạt u hoài. Những chiếc lá hình hạnh nhân rụng khô giòn rải rác trên nền gạch bao quanh gốc cây vặn xoắn kỳ dị. Nhưng điều quái đản nhất là sự xuất hiện của những phím đàn piano bằng ngà voi mọc tua tủa trồi lên từ lòng đất tựa như những tai nấm.</p>
 
 <p class="para-en">Voleta ventured over to pluck one from the dirt. “It’s a piano tree?”</p>
 
@@ -263,7 +263,7 @@
 
 <p class="para-en">“Now, I was about to prove to you that you don’t care about the hods, your fellow tourists, or even your crew.”</p>
 
-<p class="para-vi-sub">“Bây giờ, ta sẽ chứng minh cho ngươi thấy rằng ngươi chẳng hề mảy may bận tâm đến phong trào Vua Phu Kiệu cùng Con Đường Đen, không quan tâm đến những kẻ đồng hành trong chuyến đi, và thậm chí cũng chẳng hề tha thiết gì với đám thủy thủ đoàn của ngươi.”</p>
+<p class="para-vi-sub">“Bây giờ, ta sẽ chứng minh cho ngươi thấy rằng ngươi chẳng hề mảy may bận tâm đến các phu hồ, những du khách đồng hành cùng ngươi, hay thậm chí cả thủy thủ đoàn của ngươi.”</p>
 
 <p class="para-en">“Yes, please, enlighten me.”</p>
 
@@ -295,7 +295,7 @@
 
 <p class="para-en">“She still has the red sun helmet. She keeps it hidden inside a wardrobe and only pulls it out occasionally at night when she thinks no one is watching. But my eyes are everywhere.”</p>
 
-<p class="para-vi-sub">“Cô ấy vẫn nâng niu cất giữ chiếc mũ chống nắng màu đỏ ngày nào. Cô ấy giấu nó kỹ lưỡng bên trong đáy tủ quần áo và chỉ thỉnh thoảng lén lút lấy ra ngắm nghía trong đêm tối khi đinh ninh rằng không một ai nhìn thấy. Nhưng tai mắt của ta thì ngự trị ở khắp mọi nơi trên Tòa Tháp này.”</p>
+<p class="para-vi-sub">“Cô ấy vẫn nâng niu cất giữ mũ cối đỏ ngày nào. Cô ấy giấu nó kỹ lưỡng bên trong đáy tủ quần áo và chỉ thỉnh thoảng lén lút lấy ra ngắm nghía trong đêm tối khi đinh ninh rằng không một ai nhìn thấy. Nhưng tai mắt của ta thì ngự trị ở khắp mọi nơi trên Tòa Tháp này.”</p>
 
 <p class="para-en">“Where is she?”</p>
 

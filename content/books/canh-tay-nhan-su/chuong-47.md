@@ -3,8 +3,8 @@
 # Chương Hai Mốt
 
 <div class="epigraph">
-  <p><i>Bài học cốt lõi của kính vạn hoa là thế này: Chuyển động, thực chất là mọi sự tiến bộ, thậm chí cả sự trôi qua của thời gian, chỉ là một ảo ảnh. Cuộc sống là sự lặp lại của tĩnh lặng.</i></p>
-  <p class="attribution"><i>Theo Kính Vạn Hoa và Đèn Chiếu Phép: Nhập Môn Về Những Khung Hình Tĩnh Chuyển Động</i></p>
+  <p>Bài học cốt lõi của thiết bị nghiệm ảnh động là thế này: Chuyển động, thực chất là mọi sự tiến bộ, thậm chí cả sự trôi qua của thời gian, chỉ là một ảo ảnh. Cuộc sống là sự lặp lại của tĩnh lặng.</p>
+  <p class="attribution">—<i>Thiết Bị Nghiệm Ảnh Động và Đèn Chiếu Phép: Nhập Môn Về Những Khung Hình Tĩnh Chuyển Động</i></p>
 </div>
 
 Cuộc đào bới của Senlin biến thành hành động trườn lủi, rồi sự trườn lủi ấy hóa thành một vụ chôn sống khi đường hầm sách oằn mình đổ sụp.
@@ -27,7 +27,7 @@ Một đôi bốt da thuộc sờn rách, gập nếp ở cổ chân và phủ �
 
 Senlin phát ra một tiếng “À” kéo dài đầy ngập ngừng. Anh đưa mắt nhìn quanh tìm kiếm chú mèo thủ thư, không phải để trách cứ gã, mà với chút hy vọng mong manh rằng con vật sẽ lên tiếng bênh vực mình.
 
-Anh thấy chú mèo mướp to lớn đang điềm nhiên ngồi liếm lông, hai bàn chân trước trắng muốt đặt vững chãi lên một trong những cuốn sách dày vừa rơi xuống cùng họ. Senlin cúi xuống nhặt lấy cuốn sách và đọc to nhan đề: “<i>Kính Vạn Hoa và Đèn Chiếu Phép: Nhập Môn Về Những Khung Hình Tĩnh Chuyển Động.</i> Lạy Chúa tôi… ngài đã tìm thấy nó thật rồi,” Senlin thốt lên với vẻ kinh ngạc chân thành. Chú mèo mướp khẽ chớp đôi mắt xanh nhìn anh đầy vẻ trìu mến.
+Anh thấy chú mèo mướp to lớn đang ngồi, hai bàn chân trước trắng muốt đặt vững chãi lên một trong những cuốn sách dày vừa rơi xuống cùng họ. Senlin cúi xuống nhặt lấy cuốn sách và đọc to nhan đề: “<i>Thiết Bị Nghiệm Ảnh Động và Đèn Chiếu Phép: Nhập Môn Về Những Khung Hình Tĩnh Chuyển Động.</i> Lạy Chúa tôi… ngài đã tìm thấy nó thật rồi,” Senlin thốt lên với vẻ kinh ngạc chân thành. Chú mèo mướp khẽ chớp đôi mắt xanh lục nhìn anh đầy vẻ trìu mến.
 
 “Gã thực sự là một người thủ thư xuất chúng,” Nhân Sư nói, đón lấy cuốn sách từ bàn tay đang chìa ra của Senlin.
 
@@ -35,7 +35,7 @@ Sự kinh ngạc của anh lập tức chuyển từ chú mèo sang cuộc hội
 
 “Bằng thang máy cơ học, dĩ nhiên rồi,” Nhân Sư thản nhiên đáp, cất cuốn sách vào sâu trong nếp áo choàng đen. “Ta đâu phải kẻ rỗi hơi cần đi dạo, Tom ạ. Ta đâu phải người cần phải cuốc bộ để thanh lọc tâm trí. Nhưng đừng vội để tâm trí bay về với đám bạn bè của cậu vội. Cậu sẽ sớm được đoàn tụ với họ thôi. Có một vài chuyện hệ trọng chúng ta bắt buộc phải bàn định trước đã.”
 
-Thật không công bằng khi một thực thể bí ẩn lại gọi thẳng tên cúng cơm của mình một cách thân mật, dẫu cho Senlin khó lòng lên tiếng cự nự. “Nếu là chuyện về bột thuốc Crumb, tôi đã hoàn toàn khỏi bệnh rồi. Những cơn ảo ảnh đã chấm dứt dứt điểm.”
+Thật không công bằng khi một thực thể bí ẩn lại gọi thẳng tên cúng cơm của mình một cách thân mật, dẫu cho Senlin khó lòng lên tiếng cự nự. “Nếu là chuyện về thuốc Crumb, tôi đã hoàn toàn khỏi bệnh rồi. Những cơn ảo ảnh đã chấm dứt dứt điểm.”
 
 “Rất đáng khen. Nhưng không, đó không phải là điều ta cất công đến đây để nói với cậu. Ta muốn…” Nhân Sư chợt bắt gặp ánh mắt Senlin đang chăm chú hướng về bức chân dung treo phía sau lưng mình. “Cậu thích bức tranh đó chứ?”
 
@@ -45,7 +45,7 @@ Thật không công bằng khi một thực thể bí ẩn lại gọi thẳng t
 
 Bức chân dung mang phong cách tạo hình trang trọng nhưng chủ đề lại vô cùng mộc mạc: Một người đàn ông ăn vận giản dị ngồi trên chiếc ghế đẩu trước một đống rơm vàng khổng lồ, được đóng khung hài hòa bởi một bầu trời phẳng lặng. Thoạt nhìn, đó chỉ là một khung cảnh mục đồng quen thuộc: người lao động nông thôn được thi vị hóa để chiều chuộng thị hiếu của giới điền chủ thành thị. Nhưng Senlin càng ngắm nghía, nhân vật khiêm nhường ấy lại càng trở nên phức tạp và sâu sắc hơn.
 
-“Người này sở hữu một vầng trán kiên nghị và phi thường bậc nhất mà tôi từng thấy. Thật đáng kinh ngạc, vầng trán ấy vững chãi tựa như một chiếc mai rùa vậy.” Senlin khum bàn tay quanh cằm rồi vuốt dọc xuống cổ. Mọi thứ diễn ra có phần hơi kỳ ảo: Mới một thoáng trước anh còn đang nghẹt thở giành giật sự sống với tử thần; giờ đây anh lại đang đóng vai một nhà phê bình hội họa đĩnh đạc. Dù sao thì việc giả vờ điềm tĩnh vẫn dễ chịu hơn nhiều so với việc phải phơi bày nỗi hoảng loạn vẫn còn vương vấn trong lòng. “Tôi phỏng đoán người này khoảng sáu mươi tuổi, dù rất khó để đoán định niên đại chính xác. Chẳng có chút gì phô trương hay kiểu cách ở con người này: Cổ áo, áo sơ mi thô và đôi bốt da đều mang tính thực dụng lao động rõ rệt. Ông ấy trông giống kiểu người sẽ tự tay dùng kéo cắt tóc cho mình.” Senlin rướn người lại gần hơn, săm soi những lớp màu ẩn sâu dưới nét cọ. “Tôi nhận ra phong cách quen thuộc này. Người mẫu này là một phu kiệu phải không?”
+“Người này sở hữu một vầng trán kiên nghị và phi thường bậc nhất mà tôi từng thấy. Thật đáng kinh ngạc, vầng trán ấy vững chãi tựa như một chiếc mai rùa vậy.” Senlin khum bàn tay quanh cằm rồi vuốt dọc xuống cổ. Mọi thứ diễn ra có phần hơi kỳ ảo: Mới một thoáng trước anh còn đang nghẹt thở giành giật sự sống với tử thần; giờ đây anh lại đang đóng vai một nhà phê bình hội họa đĩnh đạc. Dù sao thì việc giả vờ điềm tĩnh vẫn dễ chịu hơn nhiều so với việc phải phơi bày nỗi hoảng loạn vẫn còn vương vấn trong lòng. “Tôi phỏng đoán người này khoảng sáu mươi tuổi, dù rất khó để đoán định niên đại chính xác. Chẳng có chút gì phô trương hay kiểu cách ở con người này: Cổ áo, áo sơ mi thô và đôi bốt da đều mang tính thực dụng lao động rõ rệt. Ông ấy trông giống kiểu người sẽ tự tay dùng kéo cắt tóc cho mình.” Senlin rướn người lại gần hơn, săm soi những lớp màu ẩn sâu dưới nét cọ. “Tôi nhận ra phong cách quen thuộc này. Đây có phải là tác phẩm của Ogier không?”
 
 “Chính xác.” Senlin có thể cảm nhận rõ ánh mắt Nhân Sư đang chăm chú dõi theo từng cử chỉ của mình.
 
@@ -59,7 +59,7 @@ Bức chân dung mang phong cách tạo hình trang trọng nhưng chủ đề l
 
 “Đó chính là Người Đặt Gạch ư?” Senlin ngước mắt nhìn lại bức chân dung một lần nữa, cố gắng dung hòa hình bóng người đàn ông mộc mạc khiêm nhường này với sự kỳ vĩ đồ sộ của Tháp Babel. Đó dường như là một sự đối nghịch bất khả dung hòa.
 
-“Cậu không nhận ra chiếc ghế đẩu kia sao?” Nhân Sư khẽ chạm bàn tay đeo găng vào chiếc ghế gỗ mộc đặt cạnh bàn làm việc. Senlin nhận thấy sự tôn kính thiêng liêng trong cử chỉ ấy. Rốt cuộc nơi đây không phải là một gian bảo tàng; đây là một ngôi điện thờ lưu niệm. “Ngài ấy luôn luôn di chuyển trên các công trường. Đó là lý do vì sao ngài có rất ít vật dụng cá nhân. Tất cả những gì ngài sở hữu, tất cả những gì cậu đang nhìn thấy trong căn phòng này, đều có thể chất gọn gàng lên lưng một con la chỉ trong chớp mắt. Ngài ấy ngủ ở nơi đám phu kiệu ngả lưng, và khi các tầng tháp dần nâng cao theo tiến độ xây dựng, chỗ ngả lưng của ngài cũng dâng cao theo.”
+“Cậu không nhận ra chiếc ghế đẩu kia sao?” Nhân Sư khẽ chạm bàn tay vào chiếc ghế gỗ mộc đặt cạnh bàn làm việc. Senlin nhận thấy sự tôn kính thiêng liêng trong cử chỉ ấy. Rốt cuộc nơi đây không phải là một gian bảo tàng; đây là một ngôi điện thờ lưu niệm. “Ngài ấy luôn luôn di chuyển trên các công trường. Đó là lý do vì sao ngài có rất ít vật dụng cá nhân. Tất cả những gì ngài sở hữu, tất cả những gì cậu đang nhìn thấy trong căn phòng này, đều có thể chất gọn gàng lên lưng một con la chỉ trong chớp mắt. Ngài ấy ngủ ở nơi đám phu hồ ngả lưng, và khi các tầng tháp dần nâng cao theo tiến độ xây dựng, chỗ ngả lưng của ngài cũng dâng cao theo.”
 
 “Ông ấy mang theo bức chân dung của chính mình rong ruổi khắp nơi sao?” Senlin buột miệng nói đùa, dù anh nhận ra ngay lập tức sự châm chọc ấy không được hoan nghênh.
 
@@ -93,7 +93,7 @@ Senlin cay đắng lắc đầu: “Ngay cả khi cô ấy trốn chạy bằng 
 
 “Có lẽ là không đến mức bi thảm như thế. Ta có cơ sở để tin rằng nhìn chung cô ấy vẫn bình an vô sự và được chăm sóc chu đáo.”
 
-“Dựa vào đâu mà ngài lại dám phỏng đoán một điều lạc quan vô căn cứ đến vậy? Mọi số phận con người mà tôi từng giáp mặt trong Tòa Tháp này nếu không bị đày ải thành phu kiệu, thành kẻ lưu vong rách rưới, thì cũng đã biến thành một cái xác khô lạnh ngắt! Việc đinh ninh rằng một ai đó vẫn đang ‘khỏe mạnh và được chăm sóc chu đáo’ giữa cái địa ngục này thực chất chỉ là một ảo tưởng hoang đường!”
+“Dựa vào đâu mà ngài lại dám phỏng đoán một điều lạc quan vô căn cứ đến vậy? Mọi số phận con người mà tôi từng giáp mặt trong Tòa Tháp này nếu không bị đày ải thành phu hồ, thành kẻ lưu vong rách rưới, thì cũng đã biến thành một cái xác khô lạnh ngắt! Việc đinh ninh rằng một ai đó vẫn đang ‘khỏe mạnh và được chăm sóc chu đáo’ giữa cái địa ngục này thực chất chỉ là một ảo tưởng hoang đường!”
 
 Nhân Sư đứng vụt dậy, thân hình vươn cao lênh khênh như đang kiễng trên đầu mũi chân. Thanh âm thoa bằng bạc — thứ vũ khí từng phóng sét thiêu rụi đàn bướm cơ khí — lập tức xuất hiện sáng lóa trên tay ngài. “Đừng có lớn tiếng gắt gỏng vào mặt ta, Thomas Senlin! Ta hoàn toàn có thể búng tay làm trái tim cậu ngừng đập ngay tức khắc đấy.”
 
@@ -117,7 +117,7 @@ Căn phòng thông liền dường như là sự đối lập hoàn toàn với 
 
 “Lũ ngốc ư!” Senlin thoáng cảm thấy tự ái.
 
-“Đừng có quá mức nhạy cảm như thế, Tom. Hãy mở lòng tận hưởng khoảnh khắc lịch sử này đi. Đang sừng sững trước mặt cậu chính là một kỳ quan đích thực của thế giới: Cỗ máy zoetrope cơ học của họa sĩ Ogier. Cậu khó lòng mường tượng nổi tầm vóc thiên tài cần có để kiến tạo nên một tuyệt tác như thế này đâu. Sáu mươi bốn bức tranh sơn dầu vẽ tay hoàn toàn độc bản, mà từng nét cọ, từng sắc độ chuyển màu đều được tính toán và căn chỉnh hoàn hảo để khớp nối trơn tru với khung hình tiếp theo trong chuỗi chuyển động.”
+“Đừng có quá mức nhạy cảm như thế, Tom. Hãy mở lòng tận hưởng khoảnh khắc lịch sử này đi. Đang sừng sững trước mặt cậu chính là một kỳ quan đích thực của thế giới: thiết bị nghiệm ảnh động của họa sĩ Ogier. Cậu khó lòng mường tượng nổi tầm vóc thiên tài cần có để kiến tạo nên một tuyệt tác như thế này đâu. Sáu mươi bốn bức tranh sơn dầu vẽ tay hoàn toàn độc bản, mà từng nét cọ, từng sắc độ chuyển màu đều được tính toán và căn chỉnh hoàn hảo để khớp nối trơn tru với khung hình tiếp theo trong chuỗi chuyển động.”
 
 Cơ mặt Senlin căng lên khi anh cố hình dung khối lượng lao động nghệ thuật phi thường ấy. “Tôi có thể được chiêm ngưỡng nó vận hành không?”
 
@@ -125,7 +125,7 @@ Cơ mặt Senlin căng lên khi anh cố hình dung khối lượng lao động 
 
 Senlin cẩn thận rút cuộn vải canvas ra khỏi túi áo ngực. Bức tranh đã bị gập nếp và bắt đầu sờn nhẹ ở các mép viền. Anh cảm thấy có chút hổ thẹn vì đã đối xử thô bạo với một bảo vật vô giá nhường này suốt chặng đường qua.
 
-Một đai sắt khổng lồ chia cỗ máy zoetrope thành hai nửa bán cầu: Nửa trên bố trí các khe hở quan sát thẳng đứng san sát nhau tựa hàng rào gỗ; nửa dưới chứa một chuỗi các cánh cửa tủ nhỏ, mỗi cánh đều được gắn một tấm biển số bằng đồng, đánh số tuần tự từ một đến sáu mươi bốn. Nhân Sư dùng tay quay chiếc bánh đà kim loại cho đến khi cánh cửa mang con số ba hiện ra trước mặt. Ngài mở nắp tủ, rút chiếc khung gỗ rỗng ra và bắt đầu tỉ mỉ thực hiện thao tác căng bức họa vào giá kẹp.
+Một đai sắt khổng lồ chia thiết bị nghiệm ảnh động thành hai nửa bán cầu: Nửa trên bố trí các khe hở quan sát thẳng đứng san sát nhau tựa hàng rào gỗ; nửa dưới chứa một chuỗi các cánh cửa tủ nhỏ, mỗi cánh đều được gắn một tấm biển số bằng đồng, đánh số tuần tự từ một đến sáu mươi bốn. Nhân Sư dùng tay quay chiếc bánh đà kim loại cho đến khi cánh cửa mang con số ba hiện ra trước mặt. Ngài mở nắp tủ, rút chiếc khung gỗ rỗng ra và bắt đầu tỉ mỉ thực hiện thao tác căng bức họa vào giá kẹp.
 
 “Chỉ cần xuất hiện một vết nhăn nhỏ li ti thôi, toàn bộ ảo ảnh chuyển động sẽ lập tức bị phá vỡ,” Nhân Sư nhắc nhở trong lúc siết chặt các chốt căng.
 
@@ -177,7 +177,7 @@ Senlin khẽ nhíu mày trước lời thử thách nhưng vẫn ngoan ngoãn đ
 
 “Thế còn hình bóng cô bé thì sao?”
 
-“Tôi từng ngẫm nghĩ rất nhiều về chi tiết này. Tôi luôn cảm thấy việc để cô bé quay lưng lại với người xem là một dụng ý nghệ thuật đượm buồn. Tôi tự hỏi vì sao Ogier lại lựa chọn góc nhìn ấy. Rõ ràng cô bé chỉ là một đứa trẻ ngây thơ, vậy mà nhìn bóng lưng ấy xem, trông cô bé mới mệt mỏi và cô độc làm sao trước cuộc đời. Có điều gì đó trống trải đến nhói lòng nơi đứa trẻ ấy, phải vậy không? Tất nhiên, tôi hoàn toàn có thể cảm nhận sai lầm. Nhưng một điều tôi đúc rút được sau bao năm làm thầy giáo: trẻ con thường trầm ngâm và mang nhiều tâm sự sâu kín hơn những gì người lớn hời hợt vẫn tưởng. Chúng ta thường hiểu lầm tâm hồn chúng một cách trầm trọng.”
+“Tôi từng ngẫm nghĩ rất nhiều về chi tiết này. Tôi luôn cảm thấy việc để cô bé quay lưng lại với người xem là một dụng ý nghệ thuật đượm buồn. Tôi tự hỏi vì sao Ogier lại lựa chọn góc nhìn ấy. Rõ ràng cô bé chỉ là một đứa trẻ ngây thơ, vậy mà nhìn bóng lưng ấy xem, trông cô bé mới mệt mỏi và cô độc làm sao trước cuộc đời. Có điều gì đó <i>trống trải</i> đến nhói lòng nơi đứa trẻ ấy, phải vậy không? Tất nhiên, tôi hoàn toàn có thể cảm nhận sai lầm. Nhưng một điều tôi đúc rút được sau bao năm làm thầy giáo: trẻ con thường trầm ngâm và mang nhiều tâm sự sâu kín hơn những gì người lớn hời hợt vẫn tưởng. Chúng ta thường hiểu lầm tâm hồn chúng một cách trầm trọng.”
 
 “Đúng vậy,” Nhân Sư khẽ thốt lên một tiếng đồng tình trầm thấp.
 
@@ -199,9 +199,10 @@ Senlin mở mắt, căng tầm nhìn săm soi điểm sáng nằm ngay bên dư�
 
 “Mật mã để mở lối dẫn lên thiên đàng chứ thứ gì nữa,” Nhân Sư thản nhiên đáp. Đoạn phim chuyển động đột ngột dừng lại và hệ thống đèn chùm trên trần khán phòng đồng loạt bừng sáng trở lại. Senlin cảm thấy hơi mất phương hướng khi những hàng ghế nhung trắng muốt trống trải xung quanh hiện rõ trở lại. “Nào, bước theo ta, ta sẽ cho cậu chứng kiến tận mắt.”
 
-<hr class="scene-break"/>
 
-Trong cuộc đời cũ trước đây, có rất ít không gian mà Senlin căm ghét hơn khu vực sảnh chờ của các nhà hát kịch nghệ. Những chiếc chuồng quây ngột ngạt ấy lúc nào cũng nêm chặt những vị khách sang trọng ra vào với dáng vẻ đạo mạo giả tạo, chẳng khác nào một cuộc hỗn chiến quân sự hỗn loạn. Và mặc dù ai nấy đều quá bận rộn huých cùi chỏ vào nhau để chen lấn tới hàng rào chắn đến mức chẳng thèm bận tâm dù chỉ một cái liếc nhìn tới diện mạo của kẻ bên cạnh, điều đó chưa từng ngăn cản họ ra sức khoe mẽ địa vị xã hội thông qua việc phô trương gậy ba-toong bịt bạc, khăn choàng lụa, trâm cài ngọc, những bộ đầm dạ hội khoét sâu, tay áo viền lông thú, dây xích đồng hồ vàng, mùi nước hoa nồng nặc và giọng điệu quý tộc đã qua rèn giũa kiểu cách.
+---
+
+Trong cuộc đời cũ trước đây, có rất ít không gian mà Senlin căm ghét hơn khu vực sảnh chờ của các nhà hát kịch nghệ. Những chiếc chuồng quây ngột ngạt ấy lúc nào cũng nêm chặt những vị khách sang trọng ra vào với dáng vẻ đạo mạo giả tạo, chẳng khác nào một cuộc hỗn chiến quân sự hỗn loạn. Và mặc dù ai nấy đều quá bận rộn huých cùi chỏ vào nhau để chen lấn tới hàng rào chắn đến mức chẳng thèm bận tâm dù chỉ một cái liếc nhìn tới diện mạo của kẻ bên cạnh, điều đó chưa từng ngăn cản họ ra sức khoe mẽ địa vị xã hội thông qua việc phô trương gậy ba-toong bịt bạc, khăn choàng lụa, trâm cài ngọc, những bộ đầm dạ hội khoét sâu, ống giữ ấm tay bằng lông thú, dây xích đồng hồ vàng, mùi nước hoa nồng nặc và giọng điệu quý tộc đã qua rèn giũa kiểu cách.
 
 Thế nên, thật kỳ lạ làm sao khi lúc này anh đang đứng giữa một sảnh chờ nhà hát mà lại cảm thấy vô cùng thư thái và tĩnh tại.
 
@@ -219,7 +220,7 @@ Senlin ngỡ ngàng trước câu trả lời thẳng thắn của Nhân Sư: �
 
 “Thế còn ý niệm về một cây cầu… điều đó mang ý nghĩa gì?”
 
-Nhân Sư khẽ đặt một bàn tay đeo găng lên bờ vai Senlin. Cú chạm cơ khí ấy khiến anh thoáng rùng mình ớn lạnh. Senlin quay đầu lại để nhìn chằm chằm vào chính gương mặt biến dạng của mình đang phản chiếu trên chiếc mặt nạ gương lõm. Anh có thể nghe rất rõ tiếng thở khò khè của Nhân Sư phát ra từ phía sau lớp kim loại: “Tom, ta chuẩn bị yêu cầu cậu tiếp nhận một cách nhìn nhận hoàn toàn mới về thế giới này. Thoạt đầu, cậu sẽ thấy nó thật khôi hài nực cười; rồi nó sẽ khiến cậu nổi trận lôi đình; và sau đó cậu sẽ cảm thấy khiếp sợ tột cùng. Tất cả những phản ứng ấy đều hoàn toàn tự nhiên. Đó chính là bản chất của sự khai sáng, và cảm giác ấy càng trở nên đáng sợ hơn khi chúng ta già đi. Ta muốn cậu hãy kiên nhẫn lắng nghe.”
+Nhân Sư khẽ đặt một bàn tay lên bờ vai Senlin. Cú chạm ấy khiến anh thoáng rùng mình ớn lạnh. Senlin quay đầu lại để nhìn chằm chằm vào chính gương mặt biến dạng của mình đang phản chiếu trên chiếc mặt nạ gương lõm. Anh có thể nghe rất rõ tiếng thở khò khè của Nhân Sư phát ra từ phía sau lớp kim loại: “Tom, ta chuẩn bị yêu cầu cậu tiếp nhận một cách nhìn nhận hoàn toàn mới về thế giới này. Thoạt đầu, cậu sẽ thấy nó thật khôi hài nực cười; rồi nó sẽ khiến cậu nổi trận lôi đình; và sau đó cậu sẽ cảm thấy khiếp sợ tột cùng. Tất cả những phản ứng ấy đều hoàn toàn tự nhiên. Đó chính là bản chất của sự khai sáng, và cảm giác ấy càng trở nên đáng sợ hơn khi chúng ta già đi. Ta muốn cậu hãy kiên nhẫn lắng nghe.”
 
 Senlin ưỡn thẳng ngực, hai vai giữ vững thế đứng: “Được rồi. Xin ngài cứ việc khai sáng cho tôi.”
 
@@ -243,11 +244,11 @@ Lần đầu tiên trong đời, Senlin chợt nảy sinh suy nghĩ rằng Nhân
 
 Senlin đưa tay xoa nhẹ vầng trán đang nhức nhối: “Tôi sẽ không buồn tranh cãi với những lời miêu tả xác đáng đó của ngài.”
 
-“Cậu vẫn chưa chịu hiểu ra đại cục. Nơi này thuở ban đầu không hề được định hình để trở thành một ngọn tháp tù túng — một xã hội phân tầng của sự cạnh tranh đẫm máu và áp bức nô dịch vô nghĩa, một cấu trúc quái thai đòi hỏi phải có chiến tranh tàn sát để tự làm mới mình hệt như một cánh rừng già cần hỏa hoạn để tái sinh. Thật là một sự man rợ tột cùng! Người Đặt Gạch năm xưa đã khao khát những lý tưởng cao đẹp hơn thế gấp ngàn lần. Ngài ấy thấu hiểu sâu sắc rằng sự hòa hợp xã hội không phải là kết quả tự nhiên của sự sung túc vật chất, càng không phải do các thể chế chính trị ban phát, hay thậm chí là trạng thái bế tắc nghiền nát lẫn nhau mà đám vua chúa hạ giới các người vẫn trơ trẽn gọi là <i>hòa bình</i>. Sự hòa hợp đích thực là kết tinh của một mục đích chung vĩ đại. Thế nên ý niệm về Cây Cầu đã được thai nghén trong tâm tưởng, và đại công trình xây dựng đã chính thức bắt đầu.”
+“Cậu không thể cãi được. Nơi này thuở ban đầu không hề được định hình để trở thành một ngọn tháp tù túng — một xã hội phân tầng của sự cạnh tranh đẫm máu và áp bức nô dịch vô nghĩa, một cấu trúc quái thai đòi hỏi phải có chiến tranh tàn sát để tự làm mới mình hệt như một cánh rừng già cần hỏa hoạn để tái sinh. Thật là một sự man rợ tột cùng! Người Đặt Gạch năm xưa đã khao khát những lý tưởng cao đẹp hơn thế gấp ngàn lần. Ngài ấy thấu hiểu sâu sắc rằng sự hòa hợp xã hội không phải là kết quả tự nhiên của sự sung túc vật chất, càng không phải do các thể chế chính trị ban phát, hay thậm chí là trạng thái bế tắc nghiền nát lẫn nhau mà đám vua chúa hạ giới các người vẫn trơ trẽn gọi là <i>hòa bình</i>. Sự hòa hợp đích thực là kết tinh của một mục đích chung vĩ đại. Thế nên ý niệm về Cây Cầu đã được thai nghén trong tâm tưởng, và đại công trình xây dựng đã chính thức bắt đầu.”
 
 “Nhưng biến cố gì đã xảy ra? Nếu nơi đây thực sự là một cây cầu dẫn tới các vì sao, tại sao ngài ấy lại bỏ dở giữa chừng không chịu hoàn thành nó?”
 
-Nhân Sư lặng lẽ quay mặt đi hướng khác: “Bởi vì ngài ấy đã chạm tới giới hạn công nghệ của thời đại mình. Và ngài ấy đã chạm tới giới hạn hữu hạn của một kiếp người. Ngài ấy nhận thức được rằng nhân loại sẽ cần đến nhiều năm, thậm chí nhiều thập kỷ đằng đẵng, để phát triển tri thức, tích lũy sự thấu suốt và trình độ chuyên môn — những điều kiện tiên quyết bắt buộc phải có để tiếp tục nâng cao nhịp cầu. Khoảng lặng dừng lại ấy lẽ ra chỉ mang tính tạm thời, là quãng thời gian thiêng liêng dành cho các phát minh, nghiên cứu khoa học và chuẩn bị nguồn lực. Thế nhưng, con người phàm tục lại chớp lấy cơ hội ngưng trệ ấy để cắm cọc phân chia lãnh thổ, để củng cố quyền lực độc tài của các dòng tộc, và để ra sức đày đọa hạ nhục đám phu kiệu khổ sai. Cứ như thế qua bao thế hệ, một cây cầu thiên hà dở dang đã bị biến chất thành một ngọn tháp hoàn thiện nhưng ô uế và suy đồi.”
+Nhân Sư lặng lẽ quay mặt đi hướng khác: “Bởi vì ngài ấy đã chạm tới giới hạn công nghệ của thời đại mình. Và ngài ấy đã chạm tới giới hạn hữu hạn của một kiếp người. Ngài ấy nhận thức được rằng nhân loại sẽ cần đến nhiều năm, thậm chí nhiều thập kỷ đằng đẵng, để phát triển tri thức, tích lũy sự thấu suốt và trình độ chuyên môn — những điều kiện tiên quyết bắt buộc phải có để tiếp tục nâng cao nhịp cầu. Khoảng lặng dừng lại ấy lẽ ra chỉ mang tính tạm thời, là quãng thời gian thiêng liêng dành cho các phát minh, nghiên cứu khoa học và chuẩn bị nguồn lực. Thế nhưng, con người phàm tục lại chớp lấy cơ hội ngưng trệ ấy để cắm cọc phân chia lãnh thổ, để củng cố quyền lực độc tài của các dòng tộc, và để ra sức đày đọa hạ nhục đám phu hồ khổ sai. Cứ như thế qua bao thế hệ, một cây cầu thiên hà dở dang đã bị biến chất thành một ngọn tháp hoàn thiện nhưng ô uế và suy đồi.”
 
 Senlin cắn chặt môi kìm chế, nhưng trong thâm tâm anh muốn gào lên rằng: Việc Người Đặt Gạch năm xưa từng mơ mộng điều gì chẳng còn mang chút ý nghĩa thực tế nào nữa; điều duy nhất thực sự tồn tại là những gì ngài ấy đã để lại cho hậu thế. Và đó chính là Tòa Tháp quái đản này: thứ cấu trúc mà Nhân Sư liên tục đổ vấy tội lỗi nhưng lại trốn tránh trách nhiệm cai quản.
 
@@ -261,7 +262,7 @@ Anh bỗng cảm nhận được một chuyển động khẽ khàng dưới ch�
 
 “Nếu sự đồng thuận hợp tác mang tính sống còn đến vậy, tại sao ngài lại âm thầm tự mình cử người đi thu gom và cướp đoạt các bức tranh?”
 
-“Nhiều thế hệ chiến tranh tàn phá và hỗn loạn đẫm máu đã xóa sạch ký ức thiêng liêng của nhân loại. Các Lãnh địa Vành Đai đã sớm bội ước và lãng quên lời minh thệ tổ tiên. Trong suốt hàng thế kỷ qua, ta đã kiên nhẫn quan sát, và ta chỉ đích thân ra tay can thiệp mỗi khi một bức tranh đứng trước nguy cơ bị thiêu rụi trong sự ngu muội hoặc bị chôn vùi trong quên lãng.”
+“Nhiều thế hệ chiến tranh tàn phá và hỗn loạn đẫm máu đã xóa sạch ký ức thiêng liêng của nhân loại. Các Lãnh địa Vành Đai đã sớm bội ước và lãng quên lời minh thệ tổ tiên. Trong nhiều năm qua, ta đã cẩn thận quan sát, và ta chỉ đích thân ra tay can thiệp mỗi khi một bức tranh đứng trước nguy cơ bị thiêu rụi trong sự ngu muội hoặc bị chôn vùi trong quên lãng.”
 
 “Vậy là ngài mưu toan sẽ tự mình giải mã và mở tung cánh cửa căn hầm này sao? Bất kể thứ ẩn giấu bên trong là gì, bất kể chất xúc tác ấy mang quyền năng ra sao, ngài định độc quyền kích hoạt nó ư?”
 
@@ -269,19 +270,19 @@ Anh bỗng cảm nhận được một chuyển động khẽ khàng dưới ch�
 
 “Ý ngài là muốn nói đến Luc Marat,” Senlin trầm giọng.
 
-“Cậu ngây thơ tưởng rằng mình đã nhìn thấu tim đen của hắn, nhưng thực chất cậu chẳng hiểu gì về dã tâm của con người đó cả! Hắn rắp tâm đánh sập trật tự của chúng ta, chặn đứng vĩnh viễn đại công trình tiến lên các vì sao. Cuộc bạo loạn mà hắn đang kích động hoàn toàn không phải vì mưu cầu hạnh phúc cho đám phu kiệu hay những kẻ lưu đày trên Con Đường Đen. Hắn chẳng hề đoái hoài gì đến sinh mạng của họ đâu! Hắn chỉ là một kẻ hoài nghi bệnh hoạn, thà chấp nhận làm bạo chúa cai trị một đống tro tàn đổ nát còn hơn là chứng kiến giống loài này vươn mình bay lên giải thoát.”
+“Cậu ngây thơ tưởng rằng mình đã nhìn thấu tim đen của hắn, nhưng thực chất cậu chẳng hiểu gì về dã tâm của con người đó cả! Hắn muốn khóa chúng ta ở ngoài, ngăn không cho đại công trình tiếp tục. Cuộc bạo loạn mà hắn đang kích động hoàn toàn không phải vì mưu cầu hạnh phúc cho đám phu hồ. Hắn chẳng hề đoái hoài gì đến sinh mạng của họ đâu! Hắn chỉ là một kẻ hoài nghi bệnh hoạn, thà chấp nhận làm bạo chúa cai trị một đống tro tàn đổ nát còn hơn là chứng kiến giống loài này vươn mình bay lên giải thoát.”
 
 “Hắn cũng chẳng dành chút lời lẽ tốt đẹp nào cho ngài đâu.”
 
 “Nhưng bản thân cậu nghĩ gì về hắn? Cậu đã bị những luận điệu mị dân của hắn mê hoặc rồi đúng không?”
 
-“Tôi có phần đồng cảm với nỗi thống khổ và sự phẫn uất của tầng lớp dưới đáy mà hắn đại diện, nhưng phương thức tàn bạo của hắn thì hoàn toàn đê hèn và ghê tởm! Hắn đã nhẫn tâm tìm cách sát hại những người bạn của tôi; hắn đã lạnh lùng mưu toan đoạt mạng tôi. Hắn tự phong cho mình quyền năng làm quan tòa kiêm đao phủ của đám phu kiệu và chẳng hề mảy may cắn rứt lương tâm khi ban phát những án tử hình tàn khốc. Lạy Chúa tôi, hắn thậm chí còn đào tạo cả một đội ngũ tín đồ chỉ để ngày đêm cạo xóa và tiêu hủy tri thức trong những cuốn sách vô giá! Không, tôi tuyệt đối chưa từng bị hắn làm cho mê muội!”
+“Tôi có phần đồng cảm với nỗi thống khổ và sự phẫn uất của tầng lớp dưới đáy mà hắn đại diện, nhưng phương thức tàn bạo của hắn thì hoàn toàn đê hèn và ghê tởm! Hắn đã nhẫn tâm tìm cách sát hại những người bạn của tôi; hắn đã lạnh lùng mưu toan đoạt mạng tôi. Hắn tự phong cho mình quyền năng làm quan tòa kiêm đao phủ của đám phu hồ và chẳng hề mảy may cắn rứt lương tâm khi ban phát những án tử hình tàn khốc. Lạy Chúa tôi, hắn thậm chí còn đào tạo cả một đội ngũ tín đồ chỉ để ngày đêm cạo xóa và tiêu hủy tri thức trong những cuốn sách vô giá! Không, tôi tuyệt đối chưa từng bị hắn làm cho mê muội!”
 
 “Hắn gọi hành vi hủy diệt tri thức man rợ ấy bằng cái tên mỹ miều là sự thiền định thanh tẩy tâm trí. Hắn ép bọn họ chép ngược từng con chữ từ sau ra trước cốt để không bao giờ vô tình đọc hiểu được ngữ nghĩa, cho đến khi các từ ngữ hoàn toàn mất đi linh hồn và biến thành những nét vẽ trừu tượng vô tri. Hắn muốn những kẻ đi theo mình vĩnh viễn lãng quên khả năng đọc hiểu và năng lực tư duy độc lập.”
 
 “Thật là một tội ác đáng nguyền rủa,” Senlin thốt lên với sự ghê tởm chân thành, dẫu cho nỗi căm phẫn đối với dã tâm của Marat không hề khiến anh cảm thấy bớt cảnh giác trước những học thuyết hoang đường của Nhân Sư về Tòa Tháp.
 
-“Thời kỳ ta có thể an phận ẩn mình làm một huyền thoại vô hình đã chấm dứt rồi. Ta bắt buộc phải tái khẳng định quyền năng và tầm ảnh hưởng tối thượng của mình lên thế giới này. Chúng ta phải hành động quyết liệt. Chúng ta phải nuôi dưỡng khát vọng lớn lao. Đã đến lúc cậu phải lên đường đến Pelphia và thâm nhập sâu vào hàng ngũ của đám phu kiệu.”
+“Thời kỳ ta có thể an phận ẩn mình làm một huyền thoại vô hình đã chấm dứt rồi. Ta bắt buộc phải tái khẳng định quyền năng và tầm ảnh hưởng tối thượng của mình lên thế giới này. Chúng ta phải hành động quyết liệt. Chúng ta phải nuôi dưỡng khát vọng lớn lao. Đã đến lúc cậu phải lên đường đến Pelphia và thâm nhập sâu vào hàng ngũ của đám phu hồ.”
 
 “Nhưng tại sao nhất thiết phải là tôi? Ngài từng đánh giá tôi chỉ là một kẻ thư sinh bất tài vô dụng cơ mà.”
 

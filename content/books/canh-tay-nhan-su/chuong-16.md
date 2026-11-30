@@ -3,25 +3,25 @@
 # Chương Bốn
 
 <div class="epigraph">
-  <p><i>Thưa ngài, thần xin thú nhận rằng thần từng có những mối hoài nghi về việc đưa nhện và loài ăn nhện vào chung một công viên công cộng. Trong trí tưởng tượng có phần nghèo nàn của thần, việc ấy chẳng khác nào rước lũ chuột vào nhà rồi lại nuôi thêm hổ để kiểm soát chúng.</i></p>
-  <p class="attribution"><i>Lễ khánh thành Vườn Lụa, Salo</i></p>
+  <p>Thưa ngài, thần xin thú nhận rằng thần từng có những mối hoài nghi về việc đưa nhện và loài ăn nhện vào chung một công viên công cộng. Trong trí tưởng tượng có phần nghèo nàn của thần, việc ấy chẳng khác nào rước lũ chuột vào nhà rồi lại nuôi thêm hổ để kiểm soát chúng.</p>
+  <p class="attribution">—<i>Lễ khánh thành Vườn Lụa</i>, Salo</p>
 </div>
 
-Trong vũng nước của những xác tàu đắm, một tiếng rít ghê rợn vang dội khắp phần trần hình vòm rồi dội ngược qua những ngõ ngách của các con tàu đang vặn xoắn vào nhau. Adam thầm nghĩ, âm thanh ấy nghe giống như lời than vãn tuyệt vọng của một con thú bị thương, và xét theo nhiều khía cạnh, quả thật đúng là như vậy.
+Trong vịnh nhỏ của những xác tàu đắm, một tiếng rít ghê rợn vang dội khắp phần trần hình vòm rồi dội ngược qua những ngõ ngách của các con tàu đang vặn xoắn vào nhau. Adam thầm nghĩ, âm thanh ấy nghe giống như lời than vãn tuyệt vọng của một con thú bị thương, và xét theo nhiều khía cạnh, quả thật đúng là như vậy.
 
 Quỳ một chân xuống đất, Iren dùng xà beng nạy những chiếc đinh khỏi các tấm ván đã gãy nát. Những chiếc đinh bật ra chậm chạp kèm theo một tiếng rít nhức óc. Cô thả đám đinh vào một cái xô kẽm, khiến mỗi âm thanh chát chúa kết thúc bằng tiếng lộp bộp như tiếng trống lẫy. Công việc diễn ra vô cùng chậm chạp vì cô đang cố gắng không làm chúng cong vênh. Họ sẽ cần những chiếc đinh thẳng thớm để tái thiết lại con tàu.
 
-Adam co rúm người lại trước thứ âm thanh đó và cố gắng tập trung vào chiếc xe trượt mà cậu đang đóng dở. Khi nhận ra rằng họ cần một lượng lớn vật liệu trục vớt, cậu đã quyết định rằng một chiếc xe trượt tuyết là lựa chọn thực tế duy nhất. Cửa sập phía trước tạo thành phần đế, và những thanh trụ giường của thuyền trưởng làm thành phần càng trượt.
+Adam co rúm người lại trước thứ âm thanh đó và cố gắng tập trung vào chiếc xe trượt mà cậu đang đóng dở. Khi nhận ra rằng họ cần một lượng lớn vật liệu trục vớt, cậu đã quyết định rằng một chiếc xe trượt là lựa chọn thực tế duy nhất. Cửa sập phía trước tạo thành phần đế, và những thanh trụ giường của thuyền trưởng làm thành phần càng trượt.
 
-“Đã xong cái danh sách của cậu chưa?” Iren hỏi, dùng lòng bàn tay lau mồ hôi trên trán. Công việc nặng nhọc đã làm hằn rõ những vết sẹo cũ trên cánh tay và khuôn mặt cô. Trông cô cũng tơi tả chẳng kém gì tàu Mây Đá.
+“Đã xong cái danh sách của cậu chưa?” Iren hỏi, dùng lòng bàn tay lau mồ hôi trên trán. Công việc nặng nhọc đã làm hằn rõ những vết sẹo cũ trên cánh tay và khuôn mặt cô. Trông cô cũng tơi tả chẳng kém gì con tàu.
 
-“Vừa xong. Chúng ta đã mất một phần tư số dây chằng. Thật là một phép màu khi chúng ta không rơi thẳng từ trên trời xuống. Vì vậy, chúng ta cần dây thừng… rất nhiều dây thừng. Tất nhiên là cả cáp kết nối, và chúng ta có thể cần thêm một ít khí đốt. Xúc thêm dằn tàu chắc sẽ dễ dàng thôi. Nếu tìm được bao tải, chúng ta có thể xúc cát nhét vào ngay tại đây.” Adam đứng dậy, khẽ đá nhẹ vào chiếc xe trượt. “Thế là ổn. Voleta đâu rồi?”
+“Vừa xong. Chúng ta đã mất một phần tư số dây chằng. Thật là một phép màu khi chúng ta không rơi thẳng từ trên trời xuống. Vì vậy, chúng ta cần dây thừng… rất nhiều dây thừng. Tất nhiên là cả ống dẫn, và chúng ta có thể cần thêm một ít khí nâng. Xúc thêm dằn tàu chắc sẽ dễ dàng thôi. Nếu tìm được bao tải, chúng ta có thể xúc cát nhét vào ngay tại đây.” Adam đứng dậy, khẽ đá nhẹ vào chiếc xe trượt. “Thế là ổn. Voleta đâu rồi?”
 
 “Ở dưới hầm tàu,” Iren đáp.
 
-“Vẫn đang đếm từng mẩu vụn bánh mì sao? Tôi sẽ bảo con bé rằng nó phải chịu trách nhiệm trông coi con tàu trong lúc chúng ta đi thám thính. Con bé chắc sẽ thích điều đó cho mà xem.”
+“Vẫn đang đếm từng mẩu vụn sao? Tôi sẽ bảo con bé rằng nó phải chịu trách nhiệm trông coi con tàu trong lúc chúng ta đi cướp. Con bé chắc sẽ thích điều đó cho mà xem.”
 
-Adam đi xuống khoang dưới để tìm em gái mình. Bị bỏ lại một mình, suy nghĩ của Iren lại quay về với những câu hỏi về bạo lực, như thường lệ trong những khoảnh khắc tĩnh lặng. Cô suy tính về khả năng xảy ra một cuộc tấn công, mà cô thấy ở mức trung bình, và khả năng phòng thủ của vị trí họ đang đứng, vốn dĩ rất tồi tệ. Họ bị bao quanh bởi một bãi cát trống trải. Nếu chiến hạm <i>Ararat</i> lướt đến phía sau họ, sẽ chẳng còn cách nào khác ngoài việc nhảy tàu và chạy tìm chỗ ẩn nấp. Nếu một cuộc tấn công xuất phát từ khu rừng, cô sẽ nhìn thấy chúng tiến tới, nhưng không có lấy một hạt thuốc súng nào trong tay, cô sẽ chẳng thể làm gì để ngăn chặn. Sống đáy của con tàu treo cách mặt đất chừng sáu bộ, đủ cao để ngăn kẻ thù tràn lên boong, nhưng lại đủ thấp để chúng có thể trèo lên hoặc, nếu lực lượng tấn công quá đông đảo, chúng hoàn toàn có thể kéo sập xuống.
+Adam đi xuống khoang dưới để tìm em gái mình. Bị bỏ lại một mình, suy nghĩ của Iren lại quay về với những câu hỏi về bạo lực, như thường lệ trong những khoảnh khắc tĩnh lặng. Cô suy tính về khả năng xảy ra một cuộc tấn công, mà cô thấy ở mức trung bình, và khả năng phòng thủ của vị trí họ đang đứng, vốn dĩ rất tồi tệ. Họ bị bao quanh bởi một bãi cát trống trải. Nếu chiến hạm <i>Ararat</i> lướt đến phía sau họ, sẽ chẳng còn cách nào khác ngoài việc nhảy tàu và chạy tìm chỗ ẩn nấp. Nếu một cuộc tấn công xuất phát từ khu rừng, cô sẽ nhìn thấy chúng tiến tới, nhưng không có lấy một hạt thuốc súng nào trong tay, cô sẽ chẳng thể làm gì để ngăn chặn. Sống đáy của con tàu treo cách mặt đất chừng 2 mét, đủ cao để ngăn kẻ thù tràn lên boong, nhưng lại đủ thấp để chúng có thể trèo lên hoặc, nếu lực lượng tấn công quá đông đảo, chúng hoàn toàn có thể kéo sập xuống.
 
 Cô tưởng tượng ra cảnh boong tàu nhung nhúc những tên thô bỉ có vũ trang. Đây thường là phần cô yêu thích nhất trong những giấc mơ ban ngày, bởi lúc này cô có thể quan sát chính mình tung ra những nhát chí mạng, hạ gục lũ ác ôn từng mạng một. Cô đắm chìm trong viễn cảnh đó bởi nó luôn hoàn hảo đến từng chi tiết: Mọi pha gạt đòn của cô đều thành công và mọi nhát chém đều chuẩn xác.
 
@@ -51,15 +51,17 @@ Tại sao cậu lại có thể tưởng tượng, dù chỉ là một giây, r�
 
 “Tôi biết chứ! Tôi chỉ cần một lát để tìm con bé và kéo nó về…”
 
-<hr class="scene-break"/>
+
+---
 
 Nắm lấy hai nách Adam, Iren nhấc bổng cậu lên không trung. Cô kéo cậu lại gần cho đến khi chóp mũi hai người chạm vào nhau, cọ xát vào nhau trong gang tấc. Người cô nồng mùi của những sợi xích sắt và mồ hôi. Khi cô nói, hơi thở nặng nhọc phả thẳng lên mặt cậu. “Cậu muốn được tin tưởng chứ? Cậu muốn cứu em gái mình chứ? Cậu muốn tôi đặt cậu đứng vững trên đôi chân thay vì cắm đầu xuống đất chứ? Hãy làm những gì cậu đã hứa với Thuyền trưởng. Sửa con tàu đi.”
 
 Dù lòng lo lắng dành cho em gái đang giằng xé với lý trí, Adam thừa nhận Iren đã đúng. Voleta vốn dĩ bốc đồng, lại một lần nữa để cậu phải sắm vai người thận trọng. Cậu hồi tưởng lại những ngày tháng thực tế ở bến cảng và nhớ ra rằng việc cứu nạn đôi khi đòi hỏi sự chuẩn bị kỹ lưỡng hơn là hành động bộc phát. Dù chuyện gì xảy ra tiếp theo đi chăng nữa, họ vẫn sẽ cần đến con tàu.
 
-Adam gật đầu, chóp mũi vẫn chạm vào mũi Iren, nhưng cô không hề nới lỏng tay. Cậu hiểu rằng khoảnh khắc này đòi hỏi nhiều hơn một sự đồng tình thầm lặng; cậu biết cô đang chờ đợi điều gì, và thế là cậu cất lời bằng giọng điệu quả quyết nhất mà bản thân có thể có được: “Tôi sẽ sửa con tàu.”
+Adam gật đầu, cọ xát mũi mình vào mũi Iren, nhưng cô không hề nới lỏng tay. Cậu hiểu rằng khoảnh khắc này đòi hỏi nhiều hơn một sự đồng tình thầm lặng; cậu biết cô đang chờ đợi điều gì, và thế là cậu cất lời bằng giọng điệu quả quyết nhất mà bản thân có thể có được: “Tôi sẽ sửa con tàu.”
 
-<hr class="scene-break"/>
+
+---
 
 Voleta luồn lách qua những cành cao của loài cây sứ ngọc dưới một tán mây tơ nhện. Những thân cây rẽ nhánh, tỏa sáng bên dưới trông giống như những tia chớp bị đóng băng giữa không trung. Đó là một khung cảnh kỳ vĩ. Cô thấy thật may mắn vì đã không bỏ lỡ nó. Cô uyển chuyển nhảy sang một cành cây mới, rồi nhón chân bước ra một cành khác, di chuyển với tốc độ nhanh nhẹn vốn dĩ là điều bất khả thi khi ở dưới mặt đất, nơi lớp thảm thực vật dày đặc như bụi gai.
 
@@ -71,7 +73,7 @@ Trước khi rời đi, cô đã lục lọi những chiếc tủ sâu trong ph�
 
 Trong cơn buồn chán, cô bắt đầu ngân nga một giai điệu ngớ ngẩn, dai dẳng. Giai điệu ấy bỗng chốc xuất hiện trong đầu và nhất quyết không chịu rời đi. Cô cứ ngân nga mãi, ngân nga mãi, cho đến khi khúc ca từ từ khơi gợi lại một ký ức trồi lên bề mặt suy nghĩ của cô, và cô nhìn thấy bóng dáng của một nghệ sĩ chơi đại phong cầm, khoác chiếc áo choàng kịch tính và liếc qua vai trong lúc đôi bàn tay lướt lên lướt xuống bàn phím một cách thuần thục.
 
-Trong một thoáng, cô nhận ra bài hát đang phát ra từ cổ họng chính mình. Đó là bản nhạc đệm quen thuộc của cô trên sân khấu rạp Ống Hơi trong rất nhiều, rất nhiều đêm. Đó là giai điệu được viết và đặt tên riêng cho cô: “Voleta, Cô Gái Bay Lượn.”
+Trong một thoáng, cô nhận ra bài hát đang phát ra từ cổ họng chính mình. Đó là bản nhạc đệm quen thuộc của cô trên sân khấu quán Steam Pipe trong rất nhiều, rất nhiều đêm. Đó là giai điệu được viết và đặt tên riêng cho cô: “Voleta, Cô Gái Bay Lượn.”
 
 Ngay sau đó, cô rời khỏi con tàu.
 
@@ -93,11 +95,12 @@ Cô cứ nghĩ mình sẽ bị cắn cho đến chết. Nhưng hóa ra lũ nhệ
 
 Cảm giác đó phần nào gợi lại một ký ức, và vì đang cần một thứ gì đó để phân tâm, cô thả hồn vào nỗi hoài niệm đưa cô quay trở về nơi chốn cũ.
 
-<hr class="scene-break"/>
 
-Tại Trạm trung chuyển Sumer, nơi cô sinh ra và lớn lên cùng sự liều lĩnh, có một thanh xà hẹp bắc ngang qua một đoạn đường ray có mật độ tàu bè qua lại tấp nập. Người lớn không bao giờ nghĩ đến việc bước qua thanh xà đó, và nếu họ ngờ rằng nó có sức cám dỗ lũ trẻ, chắc chắn họ đã tháo dỡ nó đi từ lâu. Thanh xà ấy từng là một phần của máng dẫn ngũ cốc dùng để đổ đầy các toa xe phễu để ngỏ, mặc dù giờ đây nó chỉ còn là phần sót lại của cỗ máy đã bị tháo rỡ.
+---
 
-Lũ trẻ ở nhà ga, ít nhất là những đứa gan góc, thường khoe khoang về việc bước qua thanh xà sắt, dẫu rằng chẳng ai từng chứng kiến tận mắt điều đó. Thanh sắt rộng tầm bốn mươi phân, bề ngang chỉ nhỉnh hơn gót giày và đã rỉ sét thành màu cam. Ngay cả khi thanh xà chịu được trọng lượng, luồng hơi nước từ đoàn tàu chạy qua cũng có thể làm bỏng rát hoặc thổi bay người xuống dưới.
+Tại nhà ga Sumer, nơi cô sinh ra và lớn lên cùng sự liều lĩnh, có một thanh xà hẹp bắc ngang qua một đoạn đường ray có mật độ tàu bè qua lại tấp nập. Người lớn không bao giờ nghĩ đến việc bước qua thanh xà đó, và nếu họ ngờ rằng nó có sức cám dỗ lũ trẻ, chắc chắn họ đã tháo dỡ nó đi từ lâu. Thanh xà ấy từng là một phần của máng dẫn ngũ cốc dùng để đổ đầy các toa xe phễu để ngỏ, mặc dù giờ đây nó chỉ còn là phần sót lại của cỗ máy đã bị tháo rỡ.
+
+Lũ trẻ ở nhà ga, ít nhất là những đứa gan góc, thường khoe khoang về việc bước qua thanh xà sắt, dẫu rằng chẳng ai từng chứng kiến tận mắt điều đó. Thanh sắt dài khoảng 12 mét, bề ngang chỉ nhỉnh hơn gót giày và đã rỉ sét thành màu cam. Ngay cả khi thanh xà chịu được trọng lượng, luồng hơi nước từ đoàn tàu chạy qua cũng có thể làm bỏng rát hoặc thổi bay người xuống dưới.
 
 Voleta, người vẫn thường tìm đủ mọi cách để chứng minh sự can trường của mình trước đám con trai nhà ga đầy kiêu ngạo, bắt đầu coi thanh xà rỉ sét bình thường này là thử thách lòng dũng cảm lớn nhất ở toàn vùng Sumer, và có lẽ là trên toàn cõi đời.
 
@@ -107,7 +110,7 @@ Các cạnh của thanh sắt đã mục rữa đến mức vụn ra dưới đ�
 
 Cô phải thật nhanh chóng để chạm tới điểm giữa của thanh xà trước khi đoàn tàu lao qua. Ống khói dường như đang nghẹn lại. Hơi nước phì phò, rít lên rồi lại phì phò. Cô quay người đối diện với nó. Cô nhắm nghiền mắt lại và dang rộng đôi cánh tay gầy gò, trần trụi.
 
-Dưới tiếng gầm rú của động cơ, cô nghe thấy tiếng người lớn vang lên đầy kinh hãi. Nhưng họ không có thời gian để dừng đoàn tàu lại, và họ cũng quá sợ hãi không dám mạo hiểm bước ra cứu vì sợ thanh xà sẽ gãy dưới sức nặng của mình. Đầu tiên họ gào thét ra lệnh cho cô quay lại, rồi sau đó họ nguyền rủa vì thấy <i>cô bé ấy đang mỉm cười</i>.
+Dưới tiếng gầm rú của động cơ, cô nghe thấy tiếng người lớn vang lên đầy kinh hãi. Nhưng họ không có thời gian để dừng đoàn tàu lại, và họ cũng quá sợ hãi không dám mạo hiểm bước ra cứu vì sợ thanh xà sẽ gãy dưới sức nặng của mình. Đầu tiên họ gào thét ra lệnh cho cô quay lại, rồi sau đó họ nguyền rủa vì thấy <i>gái lẳng lơ ấy đang mỉm cười</i>.
 
 Đầu máy hỏa xa lướt qua, ầm ĩ như một cơn cuồng phong, và ống khói thổi vào người cô thứ sức nóng bạo liệt đến mức khiến tóc cô dựng ngược lên và quần áo phần phật như cánh buồm. Cô lập tức ướt sũng, làn da gần như bị bỏng rát bởi luồng khí hầm hập. Thế nhưng khi đoàn tàu qua đi, cô không hề bị luộc chín, và cô cũng không bị đánh văng khỏi thanh xà.
 
@@ -115,13 +118,14 @@ Cô quay trở lại lối đi lát ván, vẫn mỉm cười dẫu làn da đ�
 
 Khi mẹ cuối cùng cũng cho phép cô ra ngoài chơi trở lại, cô phát hiện ra một điều kỳ lạ. Khu nhà ga bỗng trở nên nhỏ bé, an toàn và tẻ nhạt hơn. Thanh xà hẹp từng chiếm ngự trí tưởng tượng của cô suốt bao nhiêu tháng trời giờ đây trông chẳng khác nào một thanh sắt cũ kỹ tầm thường. Chẳng mấy chốc, cô không thể nhớ nổi đâu mới là thanh xà từng là nỗi ám ảnh của mình. Cô bước qua tất cả, bước qua tận hai lần chỉ để cho chắc chắn, và nhận ra chúng hoàn toàn giống nhau. Khi ấy, cô biết rằng mình sẽ phải rời khỏi nhà ga và đi đến một nơi nào đó có những đường dây cao hơn và hơi nước nóng bỏng hơn…
 
-<hr class="scene-break"/>
+
+---
 
 Khi Voleta mở mắt ra giữa những cành lá của Rạn Lụa, làn sóng nhện đã đi qua.
 
 Bầy đàn trốn chạy trước mắt cô lướt nhanh như bóng của một đám mây bay vội. Trước sự ngạc nhiên của chính mình, cô nhận ra bản thân chưa hề bị cắn thêm một lần nào. Dù đám nhện đang chạy đi đâu chăng nữa, chúng cũng chẳng có thời gian để bận tâm đến cô.
 
-Cô cúi xuống và lập tức nhìn thấy nguyên nhân gây ra sự hoảng loạn của bầy nhện. Một đàn quái thú khổng lồ, lông lá rậm rạp đang chen chúc vượt qua lớp thảm thực vật dưới tán rừng. Đây chắc chắn là loài quái thú xơi nhện mà thuyền trưởng đã nhắc đến. Chúng đang dồn lũ nhện thành một khối lớn.
+Cô cúi xuống và lập tức nhìn thấy nguyên nhân gây ra sự hoảng loạn của bầy nhện. Một đàn quái thú khổng lồ, lông lá rậm rạp đang chen chúc vượt qua lớp thảm thực vật dưới tán rừng. Đây chắc chắn là loài ăn thịt nhện mà thuyền trưởng đã nhắc đến. Chúng đang dồn lũ nhện thành một khối lớn.
 
 Một con quái thú cất lên tiếng kêu chói tai, và những con khác nhanh chóng rống lên đáp lại. Voleta đếm được tổng cộng có tám con. Rồi một con, một con to lớn đi lạc với chiếc bờm xám ấn tượng, khựng lại và quay đầu như thể đang lắng nghe một tiếng gọi khác. Cô nghe thấy từ phía xa mờ ảo tiếng réo rắt chói tai. Con thú có chòm lông xám để mặc cả đàn đi tiếp. Nó đánh hơi bầu không khí rồi chậm chạp bước đi.
 
@@ -129,4 +133,4 @@ Nó đang hướng về phía con tàu.
 
 Voleta do dự. Cô nghĩ về người anh trai của mình. Cậu có Iren và con tàu bảo vệ trước một con quái vật. Còn thuyền trưởng và Mister Winters sắp bị bầy nhện cùng bầy quái thú săn đuổi chúng tràn tới nghiền nát.
 
-Cô không hề hoài nghi về việc Adam sẽ làm gì nếu đổi ngược vị trí và chính cô mới là người đang chờ đợi trên con tàu. Cô yêu thương cậu biết bao, nhưng đôi khi người anh trai của cô thật là một kẻ cứng đầu đến phát bực.
+Cô không hề hoài nghi về việc Adam sẽ làm gì nếu đổi ngược vị trí và chính cô mới là người đang chờ đợi trên con tàu. Cô yêu thương cậu biết bao, nhưng đôi khi người anh trai của cô thật là một bà giáo khó tính đến phát bực.

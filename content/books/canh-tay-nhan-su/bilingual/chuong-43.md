@@ -6,7 +6,7 @@
   <p class="para-en"><em>P</em> is for prankster, picador, and peeve, or the young lad who keeps tricks up his sleeve.</p>
   <p class="para-vi-sub"><i>P là kẻ chơi khăm, đấu sĩ bò tót và điều phiền toái, hay là cậu thiếu niên luôn giấu những trò mánh khóe trong tay áo.</i></p>
   <p class="para-en attribution">—<em>The Unlikable Alphabet, a Primer for Children</em> by Anon.</p>
-  <p class="para-vi-sub attribution"><i>Bảng chữ cái bất hảo: Sách vỡ lòng cho thiếu nhi, Khuyết danh</i></p>
+  <p class="para-vi-sub attribution">—<i>Bảng chữ cái bất hảo: Sách vỡ lòng cho thiếu nhi, Khuyết danh</i></p>
 </div>
 
 <p class="para-en">Iren and Voleta had agreed the moment they set eyes on the felt-topped monstrosity, with its fussy braided pockets and big claw feet, that billiards was furniture masquerading as sport. It was absurd. Iren found the cue sticks impossibly fragile, and Voleta couldn’t understand the game’s obsession with knocking the pretty candy-colored balls into the pockets, as if that was the only interesting thing to be done with them. Wasn’t it more fun to watch them ricochet about, pop over the rails, and roll across the floor? Why was juggling not allowed?</p>
@@ -35,7 +35,7 @@
 
 <p class="para-en">Iren watched the cue ball bounce between her hands and return to Voleta. “Byron said, ‘on your next visit.’ You’ve been seeing the Sphinx. Why didn’t you tell me?”</p>
 
-<p class="para-vi-sub">Iren nhìn quả bóng cái chạm nhẹ vào tay mình rồi đổi hướng lăn ngược về phía Voleta: “Byron vừa buột miệng nói rằng cháu sẽ phải tự mình giãi bày với Nhân Sư vào chuyến diện kiến tiếp theo. Cháu đã lén lút đi gặp Nhân Sư, đúng không? Sao cháu không hề hé răng nửa lời với tôi?”</p>
+<p class="para-vi-sub">Iren nhìn quả bóng cái chạm nhẹ vào tay mình rồi đổi hướng lăn ngược về phía Voleta: “Byron đã nói, ‘vào chuyến thăm tới của cháu.’ Cháu đã lén lút đi gặp Nhân Sư, đúng không? Sao cháu không hề hé răng nửa lời với tôi?”</p>
 
 <p class="para-en">Voleta rolled the ball again, with more feeling. “Because I don’t like being told what to do.”</p>
 
@@ -67,15 +67,15 @@
 
 <p class="para-en">Iren’s expression seemed more appropriate to a toothache than a compliment. “How can you say that? I used to scare you out the door.”</p>
 
-<p class="para-vi-sub">Nét mặt Iren co lại, trông giống như một người vừa bị một cơn đau răng hành hạ hơn là vừa đón nhận một lời tán tụng chân thành: “Sao cháu có thể thốt ra những lời ấm áp ấy chứ? Tôi từng là kẻ hung bạo dọa cho cháu sợ khiếp vía phải cắm đầu chạy tháo thân ở Tân Babel cơ mà.”</p>
+<p class="para-vi-sub">Nét mặt Iren co lại, trông giống như một người vừa bị một cơn đau răng hành hạ hơn là vừa đón nhận một lời tán tụng chân thành: “Sao cháu có thể thốt ra những lời ấm áp ấy chứ? Tôi từng là kẻ hung bạo dọa cho cháu sợ khiếp vía phải cắm đầu chạy tháo thân ở New Babel cơ mà.”</p>
 
 <p class="para-en">“In New Babel, you mean? Oh, none of us were ourselves there. That’s the trouble with prisons; they’re full of prisoners, people who have forgotten or surrendered their character. I don’t think of who I was with any pride, and I certainly don’t blame you for being scary. I would’ve loved to be scary. Besides, you’re so reliable now. I depend upon you. You know that.”</p>
 
-<p class="para-vi-sub">“Ở cảng Windsock ấy ạ? Ồ, ở chốn ngột ngạt đó chẳng có ai được sống đúng với bản chất của mình cả. Đó chính là bi kịch của những chốn ngục tù: chúng nêm chặt những tù nhân đã sớm lãng quên hoặc buộc phải chôn vùi nhân cách lương thiện. Cháu chẳng lấy làm tự hào gì về con người bất hảo trước kia của mình, và cháu tuyệt đối không bao giờ oán trách cô vì từng tỏ ra đáng sợ. Cháu thậm chí còn ước ao mình có thể trở nên đáng sợ như cô để tự vệ cơ đấy! Hơn nữa, giờ đây cô là chỗ dựa đáng tin cậy nhất của cháu. Cháu hoàn toàn nương tựa vào cô. Cô thừa hiểu điều đó mà.”</p>
+<p class="para-vi-sub">“Ở New Babel ấy ạ? Ồ, ở chốn ngột ngạt đó chẳng có ai được sống đúng với bản chất của mình cả. Đó chính là bi kịch của những chốn ngục tù: chúng nêm chặt những tù nhân đã sớm lãng quên hoặc buộc phải chôn vùi nhân cách lương thiện. Cháu chẳng lấy làm tự hào gì về con người bất hảo trước kia của mình, và cháu tuyệt đối không bao giờ oán trách cô vì từng tỏ ra đáng sợ. Cháu thậm chí còn ước ao mình có thể trở nên đáng sợ như cô để tự vệ cơ đấy! Hơn nữa, giờ đây cô là chỗ dựa đáng tin cậy nhất của cháu. Cháu hoàn toàn nương tựa vào cô. Cô thừa hiểu điều đó mà.”</p>
 
 <p class="para-en">Iren did know it, and it only made her more certain that she could not afford to ignore the injury that plagued her: the anxiety, the dreams, the great vacillations of her temper and courage. Something inside of her was broken. Something needed replacement, and she owed it to Voleta to take care of it.</p>
 
-<p class="para-vi-sub">Iren thực sự thấu suốt điều đó, và nhận thức ấy chỉ càng củng cố thêm quyết tâm rằng cô tuyệt đối không thể xem nhẹ những thương tổn đang cắn xé thể xác và tinh thần mình: nỗi âu lo thường trực, những cơn ác mộng rợn người, sự dao động thất thường của tính khí cùng cơn đau thắt lưng dai dẳng. Có điều gì đó bên trong cơ thể cô đã rạn vỡ. Có điều gì đó cần phải được thay thế và hàn gắn, và cô nợ Voleta một lời hứa phải chăm sóc bản thân thật vững vàng để bảo bọc con bé.</p>
+<p class="para-vi-sub">Iren thực sự thấu suốt điều đó, và nhận thức ấy chỉ càng củng cố thêm quyết tâm rằng cô tuyệt đối không thể xem nhẹ những thương tổn đang cắn xé thể xác và tinh thần mình: nỗi âu lo thường trực, những cơn ác mộng rợn người, sự dao động thất thường của tính khí và lòng dũng cảm. Có điều gì đó bên trong cơ thể cô đã rạn vỡ. Có điều gì đó cần phải được thay thế và hàn gắn, và cô nợ Voleta một lời hứa phải chăm sóc bản thân thật vững vàng để bảo bọc con bé.</p>
 
 <p class="para-en">“Do you consider the Sphinx a friend?” Iren asked.</p>
 
@@ -97,7 +97,8 @@
 
 <p class="para-vi-sub">“Tôi có một việc hệ trọng cần thỉnh cầu.”</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Now Voleta was very curious. She held the cue ball on one palm and squinted at it like a fortune-teller. “What sort of favor?”</p>
 
@@ -109,7 +110,7 @@
 
 <p class="para-en">“I know what you’re thinking,” the Sphinx said, bolting the pane back in place. Edith, still humbled upon the floor, stared back in slack-jawed shock. “How in the world did he survive the fall? The succinct answer is, <em>barely</em>. He was quite broken and drained by the time my engines found him and brought him to me. But he had just enough of the battery medium in his veins to preserve him. He’s made remarkable progress in recent months.”</p>
 
-<p class="para-vi-sub">“Ta thừa biết các ngươi đang toan tính điều gì trong đầu,” Nhân Sư cất lời, tay thoăn thoắt lắp lại tấm kính bảo vệ vào khung cửa sổ tròn. Edith — lúc này vẫn đang bàng hoàng ngồi bệt dưới sàn gạch men lạnh ngắt — ngước mắt nhìn lên, miệng há hốc vì cơn chấn động tâm lý quá lớn. “Làm sao trên cõi đời này hắn ta có thể sống sót sau cú rơi tự do từ độ cao nghìn thước ấy, phải vậy không? Câu trả lời thẳng thắn là: <i>suýt chút nữa thì hắn đã thịt nát xương tan</i>. Hắn gần như đã vỡ vụn và cạn kiệt toàn bộ sinh lực vào thời điểm các cỗ máy cơ khí của ta tìm thấy xác hắn và mang về đây cho ta. Nhưng may mắn thay, hắn vẫn giữ lại được chút ít dung môi Huyết Thời Gian trong hệ thống tuần hoàn để duy trì hơi thở thoi thóp. Hắn đã có những bước hồi phục đáng kinh ngạc trong suốt những tháng ngày qua.”</p>
+<p class="para-vi-sub">“Ta thừa biết cô đang nghĩ gì trong đầu,” Nhân Sư cất lời, tay thoăn thoắt lắp lại tấm kính bảo vệ vào khung cửa sổ tròn. Edith — lúc này vẫn đang bàng hoàng ngồi bệt dưới sàn gạch men lạnh ngắt — ngước mắt nhìn lên, miệng há hốc vì cơn chấn động tâm lý quá lớn. “Làm sao trên cõi đời này hắn ta có thể sống sót sau cú rơi ấy, phải vậy không? Câu trả lời thẳng thắn là: <i>suýt chút nữa thì hắn đã thịt nát xương tan</i>. Hắn gần như đã vỡ vụn và cạn kiệt toàn bộ sinh lực vào thời điểm các cỗ máy cơ khí của ta tìm thấy xác hắn và mang về đây cho ta. Nhưng may mắn thay, hắn vẫn giữ lại được chút ít dung môi pin trong mạch máu để duy trì hơi thở thoi thóp. Hắn đã có những bước hồi phục đáng kinh ngạc trong suốt những tháng ngày qua.”</p>
 
 <p class="para-en">Byron helped Edith to her feet, and as he did, he whispered in her ear, “Don’t be afraid. He’s paralyzed.”</p>
 
@@ -139,19 +140,20 @@
 
 <p class="para-vi-sub">“Hắn ta tỉnh dậy và kể với ngài như thế à?” Edith ngẩng cao cằm, cố nuốt khan một ngụm nước bọt để lấy lại sự bình tĩnh. Cổ họng cô chưa bao giờ nghẹn đắng đến nhường này. “Tôi nhớ diễn biến sự việc hoàn toàn không phải như vậy.”</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">“Stop it. How can I trust you if you insist upon lying to me? Do you want me to put you somewhere awful? Somewhere far from your friends? Yes, Tom, too. Really, Edith, did you think I could make a Wakeman out of him? Out of that?”</p>
 
-<p class="para-vi-sub">“Dừng màn kịch ấy lại đi, Edith! Làm sao ta có thể đặt trọn niềm tin vào cô nếu cô cứ khăng khăng dối trá trước mặt ta? Chẳng lẽ cô muốn ta đày ải cô đến một pháo đài cô độc tàn khốc nào đó sao? Một xó xỉnh biệt lập cách xa vạn dặm khỏi đám bạn bè của cô? Phải, cách xa cả Tom Senlin nữa. Thật đấy, Edith, cô thực sự ngây thơ tin rằng ta sẽ biến anh ta thành một Người Thức Tỉnh sao? Biến cái bản thể ấy thành Người Thức Tỉnh ư?”</p>
+<p class="para-vi-sub">“Dừng màn kịch ấy lại đi, Edith! Làm sao ta có thể đặt trọn niềm tin vào cô nếu cô cứ khăng khăng dối trá trước mặt ta? Chẳng lẽ cô muốn ta đày ải cô đến một pháo đài cô độc tàn khốc nào đó sao? Một xó xỉnh biệt lập cách xa vạn dặm khỏi đám bạn bè của cô? Phải, cả Tom nữa. Thật đấy, Edith, cô thực sự ngây thơ tin rằng ta sẽ biến anh ta thành một Người Canh Gác sao? Biến cái bản thể ấy thành Người Canh Gác ư?”</p>
 
 <p class="para-en">“That’s not what I thought at all.”</p>
 
-<p class="para-vi-sub">“Ý tôi chưa từng mong muốn điều đó.”</p>
+<p class="para-vi-sub">“Ý tôi hoàn toàn không phải như vậy.”</p>
 
 <p class="para-en">“Because it’s absurd. He’s another lost soul on a hopeless errand, which, if he ever sees the end of it, will just be replaced by another hopeless errand, and on and on till the end. But you—you are not like him. You have a litigious mind. You broke your contract in spirit, but not in letter. That’s very clever. You get to keep your word and still do what you want.</p>
 
-<p class="para-vi-sub">“Bởi vì ý niệm đó hoàn toàn phi lý! Anh ta chỉ là một kẻ tha hương lạc lối khác đang mù quáng dấn thân vào một sứ mệnh vô vọng, mà dẫu cho anh ta có chạm tay tới hồi kết của nó đi chăng nữa, thì nó cũng sẽ lập tức được thay thế bằng một chuỗi những ảo tưởng vô vọng khác, cứ thế dằn vặt cho đến tận lúc trút hơi thở cuối cùng. Nhưng cô thì khác biệt hoàn toàn, cô không hề giống anh ta. Cô sở hữu một bộ óc sắc sảo, thực tế và biết luồn lách qua các khe hở pháp lý. Cô đã phá vỡ bản khế ước về mặt tinh thần, nhưng lại không hề vi phạm nửa chữ trong câu từ cam kết. Thật là một nước cờ khôn ngoan! Cô vừa vẹn toàn giữ vững lời thề danh dự lại vừa đạt được mục đích của riêng mình.”</p>
+<p class="para-vi-sub">“Bởi vì ý niệm đó hoàn toàn phi lý! Anh ta chỉ là một kẻ tha hương lạc lối khác đang mù quáng dấn thân vào một sứ mệnh vô vọng, mà dẫu cho anh ta có chạm tay tới hồi kết của nó đi chăng nữa, thì nó cũng sẽ lập tức được thay thế bằng một nhiệm vụ vô vọng khác, cứ thế dằn vặt cho đến tận lúc trút hơi thở cuối cùng. Nhưng cô thì khác biệt hoàn toàn, cô không hề giống anh ta. Cô sở hữu một bộ óc sắc sảo, thực tế và biết luồn lách qua các khe hở pháp lý. Cô đã phá vỡ bản khế ước về mặt tinh thần, nhưng lại không hề vi phạm nửa chữ trong câu từ cam kết. Thật là một nước cờ khôn ngoan! Cô vừa vẹn toàn giữ vững lời thề danh dự lại vừa đạt được mục đích của riêng mình.”</p>
 
 <p class="para-en">“No, don’t interrupt, Edith. Listen. I can improve a lot of things. I can replace lost limbs. I can give a body more might. But I cannot improve upon a mind. Believe me, I have tried. Any fiddling around in here”—the Sphinx pointed at his shrouded head—“and the lights do not come back on.”</p>
 
@@ -163,11 +165,11 @@
 
 <p class="para-en">“The trouble is, the Wakemen need to be clever. They must be,” the Sphinx said, vanishing the wrench key in the recesses of his robes. “Can you imagine giving an imbecile a tool such as your arm? It would be a nightmare. The trouble with intelligent people is that they always think they could do a better job if they were in charge. But intelligence is not the same thing as vision or shrewdness. What a prime example your captain is. Privately clever, perhaps even smart, but give him a smidgen of power, and his incompetence is revealed.</p>
 
-<p class="para-vi-sub">“Vấn đề cốt tử là: Những Người Thức Tỉnh bắt buộc phải sở hữu trí tuệ sắc sảo. Họ buộc phải thông minh,” Nhân Sư cất chiếc cờ lê vào sâu trong các nếp áo choàng đen. “Cô có tưởng tượng nổi thảm họa sẽ kinh hoàng ra sao nếu trao một vũ khí hủy diệt như cánh tay cơ khí của cô vào tay một kẻ ngu xuẩn không? Đó sẽ là một cơn ác mộng đẫm máu. Nhưng nghịch lý nghiệt ngã của những kẻ thông minh là họ luôn ảo tưởng rằng mình có thể cai trị thế giới tốt hơn nếu họ là người nắm quyền bính tối cao. Dẫu vậy, trí thông minh đơn thuần không đồng nghĩa với tầm nhìn vĩ mô hay sự sáng suốt chiến lược. Vị thuyền trưởng của cô chính là một minh chứng sống động cho bi kịch đó. Có thể anh ta sở hữu trí tuệ uyên bác, thậm chí là sự khôn lanh ngầm, nhưng chỉ cần trao vào tay anh ta một chút quyền lực chỉ huy là sự bất lực và yếu hèn của anh ta sẽ lập tức bị phơi bày trần trụi.”</p>
+<p class="para-vi-sub">“Vấn đề cốt tử là: Những Người Canh Gác bắt buộc phải sở hữu trí tuệ sắc sảo. Họ buộc phải thông minh,” Nhân Sư cất chiếc cờ lê vào sâu trong các nếp áo choàng đen. “Cô có tưởng tượng nổi thảm họa sẽ kinh hoàng ra sao nếu trao một vũ khí hủy diệt như cánh tay cơ khí của cô vào tay một kẻ ngu xuẩn không? Đó sẽ là một cơn ác mộng đẫm máu. Nhưng nghịch lý nghiệt ngã của những kẻ thông minh là họ luôn ảo tưởng rằng mình có thể cai trị thế giới tốt hơn nếu họ là người nắm quyền bính tối cao. Dẫu vậy, trí thông minh đơn thuần không đồng nghĩa với tầm nhìn vĩ mô hay sự sáng suốt chiến lược. Vị thuyền trưởng của cô chính là một minh chứng sống động cho bi kịch đó. Có thể anh ta sở hữu trí tuệ uyên bác, thậm chí là sự khôn lanh ngầm, nhưng chỉ cần trao vào tay anh ta một chút quyền lực chỉ huy là sự bất lực và yếu hèn của anh ta sẽ lập tức bị phơi bày trần trụi.”</p>
 
 <p class="para-en">“I cannot trust the Wakemen for similar reasons. They’re generally obedient but not truly loyal. They might try to overthrow me if they thought they could do it. Who do you think Ferdinand and all my engines are protecting me from? It is you, Edith. It is your kind. Among others.</p>
 
-<p class="para-vi-sub">“Ta không bao giờ có thể đặt trọn niềm tin vào đám Người Thức Tỉnh cũng chính vì lý do tương tự. Nhìn chung bọn họ phục tùng mệnh lệnh nhưng sâu thẳm trong lòng chưa từng tồn tại sự trung thành tuyệt đối. Bọn họ sẵn sàng tìm cách lật đổ ta ngay khoảnh khắc họ ngỡ rằng mình có cơ hội thành công. Cô nghĩ Ferdinand cùng toàn bộ đội quân cơ khí của ta đang ngày đêm tuần tra để bảo vệ ta khỏi ai? Chính là để phòng ngừa cô đấy, Edith! Là để canh chừng những kẻ mang bản chất như cô! Cùng với những kẻ phản trắc khác ngoài kia.”</p>
+<p class="para-vi-sub">“Ta không bao giờ có thể đặt trọn niềm tin vào đám Người Canh Gác cũng chính vì lý do tương tự. Nhìn chung bọn họ phục tùng mệnh lệnh nhưng sâu thẳm trong lòng chưa từng tồn tại sự trung thành tuyệt đối. Bọn họ sẵn sàng tìm cách lật đổ ta ngay khoảnh khắc họ ngỡ rằng mình có cơ hội thành công. Cô nghĩ Ferdinand cùng toàn bộ đội quân cơ khí của ta đang ngày đêm tuần tra để bảo vệ ta khỏi ai? Chính là để phòng ngừa cô đấy, Edith! Là để canh chừng những kẻ mang bản chất như cô! Cùng với những kẻ phản trắc khác ngoài kia.”</p>
 
 <p class="para-en">“But I want to trust you. Do you know why? It’s very simple: because you let me take my arm back.”</p>
 
@@ -183,7 +185,7 @@
 
 <p class="para-en">“I’ve been lying to you since I got here.”</p>
 
-<p class="para-vi-sub">“Tôi đã liên tục dối trá trước mặt ngài kể từ khoảnh khắc tôi đặt chân bước vào dinh cơ này.”</p>
+<p class="para-vi-sub">“Tôi đã liên tục dối trá trước mặt ngài kể từ khi tôi đến đây.”</p>
 
 <p class="para-en">“Only to protect your friends. So, you are smart, honest, and loyal,” the Sphinx said, counting the qualities on his gloved fingers. “I need someone like you. Now, it doesn’t have to be you. Feel free to say no, my dear. I can always put my favor elsewhere.”</p>
 
@@ -195,7 +197,7 @@
 
 <p class="para-en">“You become more than a Wakeman, more than a counterweight to keep the Tower from leaning toward one power or another. I want you to become my arm, Edith. Not just wear it, but become it. Because I think I am about to need a very strong and loyal arm.”</p>
 
-<p class="para-vi-sub">“Ta muốn cô trở thành một thực thể vượt xa danh phận của một Người Thức Tỉnh thông thường — không chỉ đơn thuần là một quả cân đối trọng để giữ cho cán cân quyền lực của Tòa Tháp không bị nghiêng ngả về phe phái này hay gia tộc nọ. Ta muốn cô trở thành cánh tay đắc lực thực thi ý chí của ta, Edith! Không chỉ mang trên mình tạo tác kim loại, mà toàn bộ con người cô phải thực sự trở thành hiện thân cho quyền năng của ta. Bởi vì ta linh cảm rằng ngày tàn đang cận kề, và ta sắp sửa cần đến một cánh tay vô cùng dũng mãnh và tuyệt đối trung thành.”</p>
+<p class="para-vi-sub">“Ta muốn cô trở thành một thực thể vượt xa danh phận của một Người Canh Gác thông thường — không chỉ đơn thuần là một quả cân đối trọng để giữ cho cán cân quyền lực của Tòa Tháp không bị nghiêng ngả về phe phái này hay gia tộc nọ. Ta muốn cô trở thành cánh tay đắc lực thực thi ý chí của ta, Edith! Không chỉ mang trên mình tạo tác kim loại, mà toàn bộ con người cô phải thực sự trở thành hiện thân cho quyền năng của ta. Bởi vì ta linh cảm rằng ngày tàn đang cận kề, và ta sắp sửa cần đến một cánh tay vô cùng dũng mãnh và tuyệt đối trung thành.”</p>
 
 <p class="para-en">“I would like it back,” she said in a dazed voice.</p>
 
@@ -203,7 +205,7 @@
 
 <p class="para-en">“Of course you would, but how long do you want to keep it? How long do you want it to work? How long would you like access to fresh batteries?”</p>
 
-<p class="para-vi-sub">“Dĩ nhiên là cô muốn lấy lại nó rồi, nhưng cô muốn sở hữu nó trong bao lâu? Cô muốn nó vận hành uy lực trong bao lâu? Và cô muốn duy trì quyền tiếp cận nguồn tinh chất Huyết Thời Gian vô tận này trong bao lâu nữa?”</p>
+<p class="para-vi-sub">“Dĩ nhiên là cô muốn lấy lại nó rồi, nhưng cô muốn sở hữu nó trong bao lâu? Cô muốn nó vận hành uy lực trong bao lâu? Và cô muốn được dùng những viên pin mới trong bao lâu nữa?”</p>
 
 <p class="para-en">“A long time.” This was not the direction she had thought the conversation would go. She realized with some despair she was a little drunk. She wondered how long it would be before he started talking about contracts.</p>
 
@@ -219,7 +221,7 @@
 
 <p class="para-en">“Don’t contradict me. Not only is it possible, it’s simple. I could tip us on our ear just by fiddling with the plumbing. The ringdoms are all so busy squabbling with one another, they’ve lost sight of what they were meant to protect: the system! The system! The Tower is susceptible to sabotage. If some rogue, someone like Luc Marat, were to begin to coordinate an attack on a few vital joints, the whole Tower might be brought down. Millions would die; the world would lose its lighthouse. Civilization would degenerate and an epoch of darkness would dawn. What do I need to say to you to get you to understand? I am not the villain. I am trying to keep this swaying pile of humanity upright!”</p>
 
-<p class="para-vi-sub">“Đừng có mù quáng phản bác ta! Không những hoàn toàn có thể, mà việc đó còn dễ dàng đến mức đáng sợ! Ta chỉ cần táy máy can thiệp vào hệ thống van áp suất và đường ống nước ngầm là thừa sức khiến toàn bộ cấu trúc cự thạch này lật nhào xuống vực sâu! Tất cả các Lãnh địa Vành Đai ngoài kia đều mải mê đấu đá, tranh giành những mối lợi vụn vặt và địa vị hão huyền, đến mức chúng đã lãng quên hoàn toàn thứ cốt lõi mà chúng có nghĩa vụ thiêng liêng phải bảo vệ: toàn bộ hệ thống vận hành! Hệ thống duy trì sự sống của Tháp! Tòa Tháp này mong manh và dễ tổn thương hơn bất cứ ai tưởng tượng. Nếu một kẻ bạo loạn mang tư tưởng hủy diệt — một kẻ cuồng tín như Luc Marat — kích động một cuộc tấn công đồng loạt vào vài mắt xích trọng yếu, toàn bộ Tháp Babel sẽ đổ sụp thành tro bụi. Hàng triệu sinh mạng sẽ bị chôn vùi; thế giới văn minh sẽ vĩnh viễn mất đi ngọn hải đăng duy nhất soi đường. Nhân loại sẽ thoái hóa suy đồi và một kỷ nguyên tăm tối man rợ sẽ lập tức mở màn. Ta phải nói những lời thế nào để cô chịu thấu hiểu đây hả? Ta không phải là một con quái vật bạo tàn! Ta đang gồng mình giữ cho đống hỗn độn nhân loại đang chao đảo nghiêng ngả này tiếp tục đứng vững trước bờ vực diệt vong!”</p>
+<p class="para-vi-sub">“Đừng có mù quáng phản bác ta! Không những hoàn toàn có thể, mà việc đó còn dễ dàng đến mức đáng sợ! Ta chỉ cần táy máy can thiệp vào hệ thống van áp suất và đường ống nước ngầm là thừa sức khiến toàn bộ cấu trúc cự thạch này lật nhào xuống vực sâu! Tất cả các Lãnh địa Vành Đai ngoài kia đều mải mê đấu đá, tranh giành những mối lợi vụn vặt và địa vị hão huyền, đến mức chúng đã lãng quên hoàn toàn thứ cốt lõi mà chúng có nghĩa vụ thiêng liêng phải bảo vệ: toàn bộ hệ thống vận hành! Hệ thống duy trì sự sống của Tháp! Tòa Tháp này dễ bị phá hoại. Nếu một kẻ bạo loạn mang tư tưởng hủy diệt — một kẻ cuồng tín như Luc Marat — kích động một cuộc tấn công đồng loạt vào vài mắt xích trọng yếu, toàn bộ Tháp Babel sẽ đổ sụp thành tro bụi. Hàng triệu sinh mạng sẽ bị chôn vùi; thế giới văn minh sẽ vĩnh viễn mất đi ngọn hải đăng duy nhất soi đường. Nhân loại sẽ thoái hóa suy đồi và một kỷ nguyên tăm tối man rợ sẽ lập tức mở màn. Ta phải nói những lời thế nào để cô chịu thấu hiểu đây hả? Ta không phải là một con quái vật bạo tàn! Ta đang gồng mình giữ cho đống hỗn độn nhân loại đang chao đảo nghiêng ngả này tiếp tục đứng vững trước bờ vực diệt vong!”</p>
 
 <p class="para-en">“But what do you want me to do?”</p>
 
@@ -227,7 +229,7 @@
 
 <p class="para-en">“The age of subtlety and diplomacy has passed. The Tower is infested, and you will intervene on my account. You will dispel the myths and remind the ringdoms of my power and their responsibilities. You will confront the threat of the hods. I have removed from your contract the restriction regarding other Wakemen.”</p>
 
-<p class="para-vi-sub">“Thời kỳ của sự kiềm chế ngoại giao và cân bằng hòa hoãn đã chính thức khép lại. Tòa Tháp đang bị đục khoét từ bên trong, và cô sẽ là lưỡi gươm nhân danh ý chí của ta đứng ra can thiệp trừng phạt. Cô sẽ xua tan những ảo tưởng tự phụ và nhắc nhở các Lãnh địa Vành Đai về quyền năng tối thượng của ta cũng như bổn phận sống còn của chúng. Cô sẽ đích thân dập tắt mầm mống nổi loạn từ phong trào phu kiệu cùng Con Đường Đen. Ta đã chính thức hủy bỏ điều khoản kiêng kỵ trong bản khế ước cũ của cô — điều khoản cấm Người Thức Tỉnh được phép triệt hạ lẫn nhau.”</p>
+<p class="para-vi-sub">“Thời kỳ của sự kiềm chế ngoại giao và cân bằng hòa hoãn đã chính thức khép lại. Tòa Tháp đang bị đục khoét từ bên trong, và cô sẽ là lưỡi gươm nhân danh ý chí của ta đứng ra can thiệp trừng phạt. Cô sẽ xua tan những ảo tưởng tự phụ và nhắc nhở các Lãnh địa Vành Đai về quyền năng tối thượng của ta cũng như bổn phận sống còn của chúng. Cô sẽ đối mặt với mối đe dọa từ đám phu hồ. Ta đã chính thức hủy bỏ điều khoản kiêng kỵ trong bản khế ước cũ của cô — điều khoản cấm các Người Canh Gác được phép triệt hạ lẫn nhau.”</p>
 
 <p class="para-en">“You’re saying I can kill my kin?”</p>
 
@@ -235,9 +237,10 @@
 
 <p class="para-en">“I’m saying you will probably have to. One Wakeman in particular. But don’t fret, my dear, I am going to make you the most formidable proponent of my will. I am going to give you the sky.” The Sphinx raised a finger at the stag, standing nervously by the chamber door. “Get your typewriter, Byron. I think we are ready to begin.”</p>
 
-<p class="para-vi-sub">“Ý ta là tình thế bắt buộc cô sẽ phải ra tay kết liễu bọn chúng. Cụ thể là một Người Thức Tỉnh phản trắc. Nhưng đừng lo lắng, Edith, ta sẽ nâng cấp cô thành chiến binh bất khả chiến bại, một hiện thân đáng gờm nhất cho ý chí sắt đá của ta. Ta sẽ ban tặng cho cô toàn bộ bầu trời bao la.” Nhân Sư khẽ giơ một ngón tay đeo găng về phía gã người hươu đang đứng bồn chồn cạnh ngưỡng cửa: “Mang cỗ máy đánh chữ của anh vào đây, Byron. Ta tin rằng chúng ta đã sẵn sàng đặt bút cho một trang sử mới.”</p>
+<p class="para-vi-sub">“Ý ta là tình thế bắt buộc cô sẽ phải ra tay kết liễu bọn chúng. Cụ thể là một Người Canh Gác phản trắc. Nhưng đừng lo lắng, Edith, ta sẽ khiến cô trở thành người đại diện đáng gờm nhất cho ý chí của ta. Ta sẽ ban tặng cho cô toàn bộ bầu trời bao la.” Nhân Sư khẽ giơ một ngón tay đeo găng về phía gã người hươu đang đứng bồn chồn cạnh ngưỡng cửa: “Mang cỗ máy đánh chữ của anh vào đây, Byron. Ta tin rằng chúng ta đã sẵn sàng đặt bút cho một trang sử mới.”</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Despite her absence, Voleta and Iren dutifully followed Mister Winters’s schedule. They languished in the billiard room until the lunch hour, though Adam wasn’t there to prepare it. Neither of them had an appetite anyway, so they shifted to the reading room and resumed languishing until dinner. They were convinced she would be back. She would not miss dinner. Not if she could help it.</p>
 
@@ -245,7 +248,7 @@
 
 <p class="para-en">They found Ferdinand in the elevating corridor. He waited outside their apartment door, steaming softly and playing sad music. He hardly looked at them as they squeezed past the iron trusses of his legs to their door. Hoping his presence heralded Edith’s return, they entered in a rush, Voleta already calling to her, boasting about how good they’d been while she was away.</p>
 
-<p class="para-vi-sub">Họ bắt gặp Ferdinand đang đứng sừng sững ở sảnh hành lang thang máy. Cỗ máy hộ pháp đứng đợi ngay ngoài cửa căn hộ của họ, từng làn hơi nước phả ra nhè nhẹ từ các van áp suất, lồng ngực đang tấu lên một bản dạ khúc u sầu. Nó hầu như không buồn liếc nhìn khi hai người lách qua những thanh giằng thép đồ sộ ở chân nó để tiến vào cửa phòng. Hy vọng rằng sự hiện diện của người lính gác báo hiệu sự trở về an toàn của Edith, họ vội vã đẩy cửa bước vào, Voleta cất tiếng gọi lớn tên cô và hào hứng khoe về việc hai người đã ngoan ngoãn giữ đúng kỷ luật thế nào trong suốt thời gian cô vắng nhà.</p>
+<p class="para-vi-sub">Họ bắt gặp Ferdinand đang đứng sừng sững ở sảnh hành lang thang máy. Hắn đứng đợi ngay ngoài cửa căn hộ của họ, từng làn hơi nước phả ra nhè nhẹ từ các van áp suất, lồng ngực đang tấu lên một bản dạ khúc u sầu. Hắn hầu như không buồn liếc nhìn khi hai người lách qua những thanh giằng thép đồ sộ ở chân hắn để tiến vào cửa phòng. Hy vọng rằng sự hiện diện của người lính gác báo hiệu sự trở về an toàn của Edith, họ vội vã đẩy cửa bước vào, Voleta cất tiếng gọi lớn tên cô và hào hứng khoe về việc hai người đã ngoan ngoãn giữ đúng kỷ luật thế nào trong suốt thời gian cô vắng nhà.</p>
 
 <p class="para-en">Byron sat at their table in front of a teapot and three teacups. “Let’s all sit down and have some tea,” the stag said.</p>
 
@@ -269,7 +272,7 @@
 
 <p class="para-en">Voleta stopped. The stag opened the sugar bowl with his lithe, polished hands, and using the set of delicate silver tongs, extracted a cube.</p>
 
-<p class="para-vi-sub">Voleta khựng lại chết sững. Gã người hươu dùng những ngón tay kim loại sáng bóng mở nắp âu đường bằng bạc, dùng chiếc kẹp gắp ra một viên đường phèn.</p>
+<p class="para-vi-sub">Voleta khựng lại chết sững. Gã người hươu dùng những ngón tay kim loại sáng bóng mở nắp âu đường bằng bạc, dùng chiếc kẹp gắp ra một viên đường.</p>
 
 <p class="para-en">“One lump or two?”</p>
 
@@ -297,7 +300,7 @@
 
 <p class="para-en">“The Sphinx had to amend some of the internal supports in her shoulder.”</p>
 
-<p class="para-vi-sub">“Nhân Sư đã buộc phải gia cố và chỉnh sửa lại toàn bộ hệ thống khung xương giá đỡ bên trong khớp vai của cô ấy.”</p>
+<p class="para-vi-sub">“Nhân Sư đã buộc phải sửa lại một số giá đỡ bên trong khớp vai của cô ấy.”</p>
 
 <p class="para-en">“Internal supports?”</p>
 
@@ -325,7 +328,7 @@
 
 <p class="para-en">“I won’t keep any secrets,” Iren said. “I don’t like lying to my friends.” She gave Voleta a pointed look. The girl squirmed in her seat.</p>
 
-<p class="para-vi-sub">Iren lạnh lùng lên tiếng: “Tôi không muốn nghe thêm bất kỳ bí mật mờ ám nào nữa. Tôi ghét cay ghét đắng việc phải che giấu và dối trá với bạn bè mình.” Cô liếc xéo Voleta một cái đầy ẩn ý. Cô bé bối rối cựa quậy trên ghế.</p>
+<p class="para-vi-sub">Iren lạnh lùng lên tiếng: “Tôi sẽ không giữ bất kỳ bí mật nào, Tôi ghét cay ghét đắng việc phải che giấu và dối trá với bạn bè mình.” Cô liếc xéo Voleta một cái đầy ẩn ý. Cô bé bối rối cựa quậy trên ghế.</p>
 
 <p class="para-en">“Well, flog it if you have to: I’m still going to speak my mind. Do you know who the Red Hand is?”</p>
 
@@ -333,7 +336,7 @@
 
 <p class="para-en">“Of course,” Voleta said. “He’s the lunatic that tried to kill the captain. He turned on the commissioner like a rabid dog. I’d never seen such mad violence. Three cheers for Mister Winters for tossing that monster off the Tower.”</p>
 
-<p class="para-vi-sub">Voleta đáp ngay: “Dĩ nhiên là biết quá rõ rồi! Hắn ta là tên sát thủ điên loạn đã từng mưu sát Thuyền trưởng Senlin. Hắn quay sang cắn xé cả Cao ủy Pound chẳng khác nào một con chó dại. Cháu chưa từng chứng kiến thứ bạo lực khát máu nào kinh hoàng đến thế trong đời. Hoan hô Mister Winters vì đã thẳng tay ném phăng con quái vật man rợ đó khỏi đỉnh Tòa Tháp!”</p>
+<p class="para-vi-sub">Voleta đáp ngay: “Dĩ nhiên là biết quá rõ rồi! Hắn ta là tên sát thủ điên loạn đã từng mưu sát thuyền trưởng. Hắn quay sang tấn công cả Cao ủy chẳng khác nào một con chó dại. Cháu chưa từng chứng kiến thứ bạo lực khát máu nào kinh hoàng đến thế trong đời. Hoan hô Mister Winters vì đã thẳng tay ném phăng con quái vật man rợ đó khỏi đỉnh Tòa Tháp!”</p>
 
 <p class="para-en">“Don’t say that to the Sphinx. He considers the Red Hand one of his greatest feats: He is the man with lightning in his veins.”</p>
 
@@ -341,7 +344,7 @@
 
 <p class="para-en">“Is? <em>Was</em>, surely,” Voleta said.</p>
 
-<p class="para-vi-sub">Voleta ngơ ngác: “Là kiệt tác ư? Phải là <i>đã từng</i> là kiệt tác chứ! Hắn chết rấp dưới vực sâu rồi cơ mà!”</p>
+<p class="para-vi-sub">Voleta ngơ ngác: “Còn sống ư? Phải là <i>đã từng</i> còn sống chứ!”</p>
 
 <p class="para-en">“He’s very much alive.”</p>
 
@@ -369,4 +372,4 @@
 
 <p class="para-en">Byron made another production of sipping his tea, and after reseating the cup on the saucer without ringing the porcelain, he said, “Because the Sphinx is preparing for war, and he needs all the help he can get.”</p>
 
-<p class="para-vi-sub">Byron lại thực hiện màn nhấp trà kiểu cách của mình, và sau khi đặt chiếc tách sứ xuống đĩa lót mà không phát ra bất kỳ tiếng va chạm va đập nào, gã khẽ thở dài cất lời: “Bởi vì Nhân Sư đang ráo riết chuẩn bị cho một cuộc chiến tranh hủy diệt, và ngài cần đến mọi vũ khí tàn bạo nhất trong tay.”</p>
+<p class="para-vi-sub">Byron lại thực hiện màn nhấp trà kiểu cách của mình, và sau khi đặt chiếc tách sứ xuống đĩa lót mà không phát ra bất kỳ tiếng va chạm va đập nào, gã khẽ thở dài cất lời: “Bởi vì Nhân Sư đang ráo riết chuẩn bị cho một cuộc chiến tranh hủy diệt, và ngài cần đến mọi sự giúp đỡ có thể có được.”</p>

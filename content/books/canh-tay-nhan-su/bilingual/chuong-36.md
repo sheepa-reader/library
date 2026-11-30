@@ -4,14 +4,14 @@
 
 <div class="epigraph">
   <p class="para-en">Outings are essential to the health of a wife’s self-esteem. How else can she learn if her things are in fashion, or if she has become the subject of gossip? As a rule, never air your linens more often than yourself.</p>
-  <p class="para-vi-sub"><i>Những chuyến du ngoạn là điều tối quan trọng đối với sức khỏe tinh thần và lòng tự trọng của một người vợ. Bằng cách nào khác cô có thể biết được trang phục của mình có còn hợp mốt hay bản thân đã trở thành đề tài bàn tán? Theo nguyên tắc chung, tuyệt đối đừng phơi bày đồ lót của mình thường xuyên hơn chính bản thân bạn.</i></p>
+  <p class="para-vi-sub">Những chuyến du ngoạn là điều tối quan trọng đối với sức khỏe tinh thần và lòng tự trọng của một người vợ. Bằng cách nào khác cô có thể biết được trang phục của mình có còn hợp mốt hay bản thân đã trở thành đề tài bàn tán? Theo nguyên tắc chung, tuyệt đối đừng phơi bày đồ vải của mình thường xuyên hơn chính bản thân bạn.</p>
   <p class="para-en attribution">—<em>The Wifely Way</em> by the Duchess K. A. Pell</p>
-  <p class="para-vi-sub attribution"><i>Theo Bổn phận làm vợ, Nữ công tước K. A. Pell</i></p>
+  <p class="para-vi-sub attribution">—<i>Bổn phận làm vợ</i> by Nữ công tước K. A. Pell</p>
 </div>
 
 <p class="para-en">They were like ants in a nest. The shaft before them split and converged, then forked again. Red cells beamed from the heads and engines of other machines, laboring through the gloom. Sallow bulbs illuminated the irregularities of the tunnels, the pockmarks left by chiseling arms, the evidence of an ancient industry.</p>
 
-<p class="para-vi-sub">Họ giống như những con kiến trong một tổ ấm. Trục đường hầm trước mặt họ tách ra rồi chập lại, sau đó lại rẽ nhánh lần nữa. Những đốm sáng đỏ phát ra từ đầu và khối động cơ của những cỗ máy tự hành khác đang nhọc nhằn lê bước giữa bóng tối. Những bóng đèn vàng vọt chiếu rọi lên sự gồ ghề của các đường hầm, những vết rỗ do mũi đục để lại, minh chứng cho một công trường khai khoáng cổ xưa.</p>
+<p class="para-vi-sub">Họ giống như những con kiến trong một tổ ấm. Trục đường hầm trước mặt họ tách ra rồi chập lại, sau đó lại rẽ nhánh lần nữa. Những đốm sáng đỏ phát ra từ đầu và khối động cơ của những cỗ máy tự hành khác đang nhọc nhằn lê bước giữa bóng tối. Những bóng đèn vàng vọt chiếu rọi lên sự gồ ghề của các đường hầm, những vết rỗ do mũi đục để lại, minh chứng cho một ngành công nghiệp cổ xưa.</p>
 
 <p class="para-en">Adam had no sense of place, no sense of what direction the surface lay or how distant it was, and yet he felt neither confined nor confused. He felt as one floating on a river, a thing carried without effort or attention. He was a contented part of this rattling, plodding accord.</p>
 
@@ -23,7 +23,7 @@
 
 <p class="para-en">The wall-walker squeezed through the opening in the Tower face so abruptly, Adam felt as if he had been thrown into the night sky. Then the engine crested the rocky sill and began to climb.</p>
 
-<p class="para-vi-sub">Chiếc xe bò vách Tháp đột ngột lách qua khe hở trên bề mặt Tòa Tháp, khiến Adam có cảm giác như thể mình vừa bị ném thẳng vào bầu trời đêm bao la. Sau đó, cỗ máy vượt qua gờ đá ngoài vách núi và bắt đầu hành trình leo ngược dốc đứng.</p>
+<p class="para-vi-sub">Cỗ máy leo vách Tháp đột ngột lách qua khe hở trên bề mặt Tòa Tháp, khiến Adam có cảm giác như thể mình vừa bị ném thẳng vào bầu trời đêm bao la. Sau đó, cỗ máy vượt qua gờ đá ngoài vách núi và bắt đầu hành trình leo ngược dốc đứng.</p>
 
 <p class="para-en">Adam let out an exuberant whoop that made Mister Winters laugh.</p>
 
@@ -31,7 +31,7 @@
 
 <p class="para-en">It was such a novel view he could hardly stop himself from craning all about. He looked over the back of the bench, downward at the foreshortened face of the Tower, and out at the gaudy crescent of the Market, that great morass of aspirations, shining with the light of campfires, torches, and helpless vigils. Beyond that, the cosmos dazzled like a new pitch roof over the gables of the mountain range. When he could stand it no longer, Adam turned his beaming face to Edith. She looked more content than he’d seen her in weeks.</p>
 
-<p class="para-vi-sub">Đó là một khung cảnh kỳ vĩ đến mức cậu khó lòng ngăn bản thân đưa mắt nhìn khắp nơi. Cậu ngó qua lưng ghế tựa, cúi nhìn phần mặt Tháp đang ngắn dần bên dưới, rồi phóng tầm mắt ra khoảng không gian hình lưỡi liềm rực rỡ của khu Chợ Vành Đai và Vạt Tháp — vùng đầm lầy khổng lồ chứa đầy những hoài bão phù du, đang lấp lánh ánh lửa trại, đuốc sáng và những đêm canh chừng bất lực. Xa hơn nữa, vũ trụ tỏa sáng rực rỡ tựa như một mái nhà lợp hắc ín hoàn toàn mới phủ trên những đầu hồi của dãy núi tuyết. Khi không thể kiềm chế thêm được nữa, Adam quay lại nhìn Edith với khuôn mặt rạng rỡ. Trông cô có vẻ mãn nguyện hơn bất cứ khoảnh khắc nào trong suốt mấy tuần qua.</p>
+<p class="para-vi-sub">Đó là một khung cảnh kỳ vĩ đến mức cậu khó lòng ngăn bản thân đưa mắt nhìn khắp nơi. Cậu ngó qua lưng ghế tựa, cúi nhìn phần mặt Tháp đang ngắn dần bên dưới, rồi phóng tầm mắt ra khoảng không gian hình lưỡi liềm rực rỡ của Chợ Vành Đai — vùng đầm lầy khổng lồ chứa đầy những hoài bão phù du, đang lấp lánh ánh lửa trại, đuốc sáng và những đêm canh chừng bất lực. Xa hơn nữa, vũ trụ tỏa sáng rực rỡ tựa như một mái nhà lợp hắc ín hoàn toàn mới phủ trên những đầu hồi của dãy núi tuyết. Khi không thể kiềm chế thêm được nữa, Adam quay lại nhìn Edith với khuôn mặt rạng rỡ. Trông cô có vẻ mãn nguyện hơn bất cứ khoảnh khắc nào trong suốt mấy tuần qua.</p>
 
 <p class="para-en">“Incredible,” he said. “We should’ve done this ages ago.”</p>
 
@@ -59,7 +59,7 @@
 
 <p class="para-en">It was strange to consider the cloudbank from this angle and range; from here, it seemed a common fog rather than the Tower’s perpetual cowl. When newcomers first saw the Tower, the fact that it had no discernable pinnacle made a profound, though conflicted impression upon them. The Collar of Heaven seemed to suggest that either the Tower soared without end, or conversely that it had, in its great ambition, knocked upon some natural limit, like a houseplant grown to the ceiling. Because the truth was uncertain, it was left to the individual’s imagination to either cap the Tower or build it ever on. Both beliefs had the odd effect of making observers feel as though they had contributed in some way to the raising of the monolith, and that gave them the confidence necessary to approach the Tower and be absorbed by it.</p>
 
-<p class="para-vi-sub">Thật kỳ lạ khi ngắm nhìn dải mây mù từ góc độ và khoảng cách này; từ đây, nó trông giống một lớp sương mù thông thường hơn là chiếc mũ trùm vĩnh cửu của Tháp Babel. Khi những kẻ tha hương lần đầu nhìn thấy Tòa Tháp, việc nó không có đỉnh chóp rõ ràng đã để lại một ấn tượng sâu sắc nhưng đầy mâu thuẫn trong lòng họ. Vành Đai Thiên Đường dường như ám chỉ rằng hoặc là Tháp vươn cao mãi không có điểm dừng, hoặc ngược lại, do quá tham vọng nên nó đã chạm phải một giới hạn tự nhiên nào đó của tạo hóa, giống như một chậu cây cảnh mọc chạm đến tận trần nhà. Vì chân tướng vẫn còn là ẩn số, trí tưởng tượng của mỗi người sẽ tự quyết định xem nên đậy nắp cho Tháp hay cứ tiếp tục xây cao mãi trong tâm tưởng. Cả hai niềm tin ấy đều mang lại một hiệu ứng kỳ lạ: khiến người quan sát cảm thấy như thể họ đã góp phần nào đó vào việc dựng lên tòa cự thạch, và điều đó tiếp cho họ sự tự tin cần thiết để tiếp cận Tòa Tháp rồi bị nó nuốt chửng.</p>
+<p class="para-vi-sub">Thật kỳ lạ khi ngắm nhìn dải mây mù từ góc độ và khoảng cách này; từ đây, nó trông giống một lớp sương mù thông thường hơn là chiếc mũ trùm vĩnh cửu của Tháp Babel. Khi những người mới đến lần đầu nhìn thấy Tòa Tháp, việc nó không có đỉnh chóp rõ ràng đã để lại một ấn tượng sâu sắc nhưng đầy mâu thuẫn trong lòng họ. Vành Đai Thiên Đường dường như ám chỉ rằng hoặc là Tháp vươn cao mãi không có điểm dừng, hoặc ngược lại, do quá tham vọng nên nó đã chạm phải một giới hạn tự nhiên nào đó của tạo hóa, giống như một chậu cây cảnh mọc chạm đến tận trần nhà. Vì chân tướng vẫn còn là ẩn số, trí tưởng tượng của mỗi người sẽ tự quyết định xem nên đậy nắp cho Tháp hay cứ tiếp tục xây cao mãi trong tâm tưởng. Cả hai niềm tin ấy đều mang lại một hiệu ứng kỳ lạ: khiến người quan sát cảm thấy như thể họ đã góp phần nào đó vào việc dựng lên tòa cự thạch, và điều đó tiếp cho họ sự tự tin cần thiết để tiếp cận Tòa Tháp rồi bị nó nuốt chửng.</p>
 
 <p class="para-en">Both Edith and Adam felt they had outgrown such amateur ideas, though in fact neither was as enlightened as they liked to believe.</p>
 
@@ -107,17 +107,18 @@
 
 <p class="para-en">As they spoke, the wall-walker continued its pitching approach of the cottony air, and the closer they came to it, the more navigable it seemed: The mist churned and parted and showed a little ground. It was navigable, if not a touch foreboding.</p>
 
-<p class="para-vi-sub">Trong lúc họ trò chuyện, chiếc xe bò vách Tháp vẫn tiếp tục tiến về phía lớp không khí đặc quánh như bông gòn với những nhịp tròng trành nhịp nhàng, và càng đến gần, màn sương càng trông có vẻ dễ vượt qua hơn: Lớp sương mù cuộn xoáy tách ra và hé lộ một khoảng vách đá bằng phẳng. Nơi đó hoàn toàn có thể di chuyển qua được, dù mang chút ít điềm gở.</p>
+<p class="para-vi-sub">Trong lúc họ trò chuyện, cỗ máy leo vách Tháp vẫn tiếp tục tiến về phía lớp không khí đặc quánh như bông gòn với những nhịp tròng trành nhịp nhàng, và càng đến gần, màn sương càng trông có vẻ dễ vượt qua hơn: Lớp sương mù cuộn xoáy tách ra và hé lộ một khoảng vách đá bằng phẳng. Nơi đó hoàn toàn có thể di chuyển qua được, dù mang chút ít điềm gở.</p>
 
 <p class="para-en">“All right,” she said, depressing a switch by her foot. Twin headlamps came on at the engine’s fore. “We’ll go to the top.”</p>
 
-<p class="para-vi-sub">“Được thôi,” cô nói, ấn mạnh chiếc công tắc dưới chân. Đôi đèn pha đôi bật sáng rực rỡ ở phần đầu cỗ máy. “Chúng ta sẽ lên đỉnh.”</p>
+<p class="para-vi-sub">“Được thôi,” cô nói, ấn mạnh chiếc công tắc dưới chân. Đôi đèn pha bật sáng rực rỡ ở phần đầu cỗ máy. “Chúng ta sẽ lên đỉnh.”</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">The fog was warm as rising dough. And though its density and presence vacillated, little more than the immediate ground was ever visible. The sandstone glistened like a tide line in the wall-walker’s lamps. The low thrum that permeated the Sphinx’s lair could be heard here, too, though more mutedly.</p>
 
-<p class="para-vi-sub">Lớp sương mù ấm áp tựa khối bột đang nở phồng. Dù mật độ và sự bao phủ của nó biến ảo khôn lường, hiếm khi người ta nhìn thấy thứ gì ngoài mặt đá ngay dưới chân xe. Mép vách đá sa thạch lấp lánh như vết ngấn thủy triều trong luồng ánh sáng đèn pha của chiếc xe bò vách Tháp. Tiếng vo ve trầm đục lan tỏa từ sào huyệt của Nhân Sư cũng văng vẳng bên tai nơi này, dù có phần âm u và nghẹt hơn.</p>
+<p class="para-vi-sub">Lớp sương mù ấm áp tựa khối bột đang nở phồng. Dù mật độ và sự bao phủ của nó biến ảo khôn lường, hiếm khi người ta nhìn thấy thứ gì ngoài mặt đá ngay dưới chân xe. Mép vách đá sa thạch lấp lánh như vết ngấn thủy triều trong luồng ánh sáng đèn pha của cỗ máy leo vách Tháp. Tiếng vo ve trầm đục lan tỏa từ sào huyệt của Nhân Sư cũng văng vẳng bên tai nơi này, dù có phần âm u và nghẹt hơn.</p>
 
 <p class="para-en">There is no stranger privacy than the one supplied by a cloud. It is as containing as a room and as open as the sky. A cloud is intimate and exposed at once. A cloud puts a soul in a confiding mood, which is why old aeronauts stand apart when their ship hits a cloud: to keep from spilling their secrets.</p>
 
@@ -137,11 +138,11 @@
 
 <p class="para-en">“Just like that? Swap secrets like two diners at a table: white meat for dark, butter for jam, that sort of thing?” She didn’t add that he had nothing to trade, regardless. The secret he was so gleefully keeping from her would inevitably include rivers of gold and trees of silver. Or was it the other way around? She had heard both. Many times. There was only one reason anyone ever wanted to go to the top of the Tower.</p>
 
-<p class="para-vi-sub">“Cứ thế sao? Mặc cả bí mật như hai thực khách ngồi chia phần trên bàn ăn: thịt nạc đổi thịt mỡ, bơ đổi mứt, kiểu vậy à?” Cô không thèm nói thêm rằng dù thế nào thì cậu cũng chẳng có gì đáng giá để đem ra trao đổi. Bí mật mà cậu đang hí hửng giấu giếm kia thế nào chẳng dính dáng đến những dòng sông bằng vàng và những khu rừng bằng bạc. Hoặc ngược lại chăng? Cô đã nghe đến phát ngấy rồi. Rất nhiều lần là đằng khác. Chỉ có một ảo tưởng duy nhất khiến người ta sống chết muốn leo lên đỉnh Tháp Babel.</p>
+<p class="para-vi-sub">“Cứ thế sao? Mặc cả bí mật như hai thực khách ngồi chia phần trên bàn ăn: thịt nạc đổi thịt mỡ, bơ đổi mứt, kiểu vậy à?” Cô không thèm nói thêm rằng dù thế nào thì cậu cũng chẳng có gì đáng giá để đem ra trao đổi. Bí mật mà cậu đang hí hửng giấu giếm kia thế nào chẳng dính dáng đến những dòng sông bằng vàng và những cây bằng bạc. Hoặc ngược lại chăng? Cô đã nghe đến phát ngấy rồi. Rất nhiều lần là đằng khác. Chỉ có một ảo tưởng duy nhất khiến người ta sống chết muốn leo lên đỉnh Tháp Babel.</p>
 
 <p class="para-en">But she felt sorry for him, sorry for the disappointment they were hurrying toward even now, so she decided to give him part of an answer he wasn’t owed. “I’ll say this: The experience left me suspicious of the kindness of strangers.”</p>
 
-<p class="para-vi-sub">Nhưng cô cảm thấy chạnh lòng thay cho cậu, ái ngại cho sự hụt hẫng mà họ đang lao đến ngay lúc này, thế nên cô quyết định hé lộ một phần sự thật mà cậu chưa từng ngờ tới. “Tôi chỉ nói thế này: Trải nghiệm đó khiến tôi trở nên đa nghi trước lòng tốt của những kẻ qua đường.”</p>
+<p class="para-vi-sub">Nhưng cô cảm thấy chạnh lòng thay cho cậu, ái ngại cho sự hụt hẫng mà họ đang lao đến ngay lúc này, thế nên cô quyết định hé lộ một phần câu trả lời mà cậu không đáng được nghe. “Tôi chỉ nói thế này: Trải nghiệm đó khiến tôi trở nên đa nghi trước lòng tốt của những kẻ qua đường.”</p>
 
 <p class="para-en">The bench jostled beneath them as the walker got down to three anchored feet in the midst of stepping over a crack in the edifice. They held their breath as the engine beneath them began to pull away from the wall. Then the fourth foot caught again, and cinched them back to the bosom of the Tower.</p>
 
@@ -149,7 +150,7 @@
 
 <p class="para-en">“I learned that lesson, too,” Adam said, loosening his grip of the rail. “I learned it so well, I taught everyone I met to be distrustful of strangers. And I was very convincing, that is, at least until the captain came along.” He mulled over the memory. “That’s the trouble. I still owe the man. His flaws don’t absolve me of my debt.” Snapping his mouth closed, his jaw began to work as if he were sucking the stone of a fruit. Edith could see he was trying to force himself to say more. “But it’s hard to have absolute faith in a man who has given in to Crumb. I am”—he searched for the most diplomatic word—“ <em>concerned</em>.”</p>
 
-<p class="para-vi-sub">“Tôi cũng học được bài học đó,” Adam nói, nới lỏng bàn tay đang bấu chặt lấy thanh vịn kim loại. “Tôi học kỹ đến mức căn dặn tất cả những ai gặp mặt phải luôn đề phòng người lạ. Và tôi đã rất kiên định, cho đến khi Thuyền trưởng Senlin xuất hiện.” Cậu nghiền ngẫm lại ký ức ấy. “Đó mới là rắc rối lớn. Tôi vẫn còn mang nợ con người đó. Những khuyết điểm của anh ấy không xóa sạch được món nợ ân tình của tôi.” Ngậm chặt miệng, hàm cậu cử động như thể đang cắn một hạt quả cứng. Edith nhận ra cậu đang cố gượng ép bản thân giãi bày thêm. “Nhưng thật khó để đặt trọn niềm tin vào một kẻ đã khuất phục trước thuốc Crumb. Tôi… cô dùng từ nào cho ngoại giao nhất nhỉ… <i>lo lắng</i>.”</p>
+<p class="para-vi-sub">“Tôi cũng học được bài học đó,” Adam nói, nới lỏng bàn tay đang bấu chặt lấy thanh vịn kim loại. “Tôi học kỹ đến mức căn dặn tất cả những ai gặp mặt phải luôn đề phòng người lạ. Và tôi đã rất thuyết phục, cho đến khi Thuyền trưởng xuất hiện.” Cậu nghiền ngẫm lại ký ức ấy. “Đó mới là rắc rối lớn. Tôi vẫn còn mang nợ con người đó. Những khuyết điểm của anh ấy không xóa sạch được món nợ ân tình của tôi.” Ngậm chặt miệng, hàm cậu cử động như thể đang mút hột quả. Edith nhận ra cậu đang cố gượng ép bản thân giãi bày thêm. “Nhưng thật khó để đặt trọn niềm tin vào một kẻ đã khuất phục trước thuốc Crumb. Tôi…” — cậu tìm từ ngoại giao nhất — “<i>lo lắng</i>.”</p>
 
 <p class="para-en">The internal hum of the Tower, which had been little more than a muffled thrum a moment before, was discernably louder. Soon, it drowned out the rattle of the engine beneath them. The air, warm before, was now nearly steaming. Into the sphere of their frail lamplight came a new feature, a vertical curb. Edith steered a little nearer, and they saw the iron slats of an immense vent. They could only guess its size by the torrent of hot air and the roar it made. It seemed a vast gill in the neck of the Tower.</p>
 
@@ -161,7 +162,7 @@
 
 <p class="para-en">Edith returned to his last statement as if some minutes had not passed. “It’s perfectly reasonable to be concerned. If you find you can’t have faith in the captain right now, then have faith in me. I am determined to help and support the man, but if it becomes apparent that his responsibilities are making things worse for him, then I’ll help and support him by intervening. And that’s all we’re going to say on that subject.”</p>
 
-<p class="para-vi-sub">Edith quay lại câu nói trước đó của cậu như thể mấy phút vừa qua chưa hề gián đoạn: “Việc cậu thấy lo lắng là hoàn toàn chính đáng. Nếu hiện tại cậu thấy khó lòng đặt trọn niềm tin vào Thuyền trưởng, thì hãy đặt niềm tin vào tôi. Tôi quyết tâm sát cánh và phò tá anh ấy, nhưng nếu nhận thấy gánh nặng chỉ huy đang làm mọi thứ tồi tệ hơn đối với anh ấy, thì tôi sẽ can thiệp để bảo vệ con tàu. Và chúng ta sẽ không bàn thêm lời nào về vấn đề này nữa.”</p>
+<p class="para-vi-sub">Edith quay lại câu nói trước đó của cậu như thể mấy phút vừa qua chưa hề gián đoạn: “Việc cậu thấy lo lắng là hoàn toàn chính đáng. Nếu hiện tại cậu thấy khó lòng đặt trọn niềm tin vào Thuyền trưởng, thì hãy đặt niềm tin vào tôi. Tôi quyết tâm sát cánh và phò tá anh ấy, nhưng nếu nhận thấy gánh nặng chỉ huy đang làm mọi thứ tồi tệ hơn đối với anh ấy, thì tôi sẽ can thiệp để giúp đỡ và hỗ trợ anh ấy. Và chúng ta sẽ không bàn thêm lời nào về vấn đề này nữa.”</p>
 
 <p class="para-en">“Aye, sir. Thank you,” he said, feeling satisfied for the moment.</p>
 
@@ -177,7 +178,7 @@
 
 <p class="para-en">“No, I haven’t,” she said, rolling her head in exasperation. “And that was far too easy, Adam. If someone asks you about your treasure map, the only answer is ‘what treasure map?’”</p>
 
-<p class="para-vi-sub">“Không, tôi chưa từng làm trò đó,” cô nói, lắc đầu bực dọc. “Và cậu phản ứng quá lộ liễu, Adam. Nếu ai đó hỏi cậu về bản đồ kho báu, câu trả lời duy nhất phải là: bản đồ kho báu nào cơ chứ?”</p>
+<p class="para-vi-sub">“Không, tôi chưa từng làm trò đó,” cô nói, lắc đầu bực dọc. “Và điều đó quá dễ dàng, Adam. Nếu ai đó hỏi cậu về bản đồ kho báu, câu trả lời duy nhất phải là: bản đồ kho báu nào cơ chứ?”</p>
 
 <p class="para-en">“It’s a diary, not a map,” he said sulkily. “And how did you know?”</p>
 
@@ -185,7 +186,7 @@
 
 <p class="para-en">“No one wants to just have a gander around the roof. As for the map, I’ve seen dozens of them, and diaries, and divining rods, special goggles that sooth a hidden path, even an astrolabe that funnels the wisdom of the stars and points the way to gold. Wherever there are aging air wolves trying to stuff their brains into a bottle, there are treasure maps for sale. Everyone has heard of the treasure atop the Tower.”</p>
 
-<p class="para-vi-sub">“Chẳng ai rỗi hơi đi dạo ngắm cảnh quanh nóc nhà làm gì. Còn về chuyện bản đồ kho báu, tôi đã thấy hàng tá loại: nhật ký thuyền trưởng, gậy tầm long, kính viễn vọng soi đường ẩn, thậm chí cả chiếc la bàn chiêm tinh gom nhặt ánh sáng tinh tú để chỉ lối đến kho báu. Cứ ở đâu có những gã hoa tiêu già cỗi muốn vứt bỏ lý trí vào đáy chai rượu, là ở đó có bản đồ kho báu được đem bán. Ai trên đời mà chẳng từng nghe đồn đại về kho báu trên đỉnh Tháp cơ chứ.”</p>
+<p class="para-vi-sub">“Chẳng ai rỗi hơi đi dạo ngắm cảnh quanh nóc nhà làm gì. Còn về chuyện bản đồ kho báu, tôi đã thấy hàng tá loại: nhật ký thuyền trưởng, gậy dò, kính bảo hộ đặc biệt soi ra lối đi ẩn, thậm chí cả chiếc la bàn chiêm tinh gom nhặt ánh sáng tinh tú để chỉ lối đến kho báu. Cứ ở đâu có những gã hoa tiêu già cỗi muốn vứt bỏ lý trí vào đáy chai rượu, là ở đó có bản đồ kho báu được đem bán. Ai trên đời mà chẳng từng nghe đồn đại về kho báu trên đỉnh Tháp cơ chứ.”</p>
 
 <p class="para-en">“Well, if it’s so famous, why hasn’t anyone claimed it?”</p>
 
@@ -193,11 +194,11 @@
 
 <p class="para-en">“Because it’s not there! The summit is just a roof, shrouded in an inconvenient cloud. That’s the real culprit of the ill-fated crews: They ran afoul of the fog. They were dashed to bits.”</p>
 
-<p class="para-vi-sub">“Vì làm gì có thứ gì ngự trị trên đó! Đỉnh Tháp chỉ là một mái nhà đá, bị bao phủ bởi một đám mây độc chết tiệt. Đó mới là thủ phạm thực sự chôn vùi những chuyến thám hiểm đoản mệnh của các đoàn tàu: Họ đâm đầu vào sương mù dày đặc và bị xé xác thành trăm mảnh vụn.”</p>
+<p class="para-vi-sub">“Vì làm gì có thứ gì ngự trị trên đó! Đỉnh Tháp chỉ là một mái nhà đá, bị bao phủ bởi một đám mây bất tiện. Đó mới là thủ phạm thực sự chôn vùi những chuyến thám hiểm đoản mệnh của các đoàn tàu: Họ đâm đầu vào sương mù dày đặc và bị xé xác thành trăm mảnh vụn.”</p>
 
 <p class="para-en">“But have you never heard of the sparking men?”</p>
 
-<p class="para-vi-sub">“Thế cô chưa từng nghe nói về đội Vệ binh Ánh sáng sao?”</p>
+<p class="para-vi-sub">“Thế cô chưa từng nghe nói về những người đàn ông phóng tia lửa sao?”</p>
 
 <p class="para-en">“You mean lightning?”</p>
 
@@ -205,7 +206,7 @@
 
 <p class="para-en">He gave a frustrated grunt. “But the trees of silver—”</p>
 
-<p class="para-vi-sub">Cậu bực bội hừ mũi một tiếng. “Nhưng những khu rừng bằng bạc…”</p>
+<p class="para-vi-sub">Cậu bực bội hừ mũi một tiếng. “Nhưng những cây bằng bạc…”</p>
 
 <p class="para-en">“—and the rivers of gold,” she finished. “Adam, I don’t enjoy ruining your plans, but there is absolutely nothing there.”</p>
 
@@ -237,7 +238,7 @@
 
 <p class="para-en">“I’m very curious to know, did you have a romance with Captain Lee?”</p>
 
-<p class="para-vi-sub">“Tôi cực kỳ tò mò muốn biết: Cô từng có mối tình sâu đậm nào với Thuyền trưởng Billy Lee phải không?”</p>
+<p class="para-vi-sub">“Tôi cực kỳ tò mò muốn biết: Cô từng có mối tình sâu đậm nào với Thuyền trưởng Lee phải không?”</p>
 
 <p class="para-en">“This is your parting favor? To stick your nose into my business?” Edith huffed but privately felt a little flattered by the young man’s curiosity. Still, she wasn’t prepared to indulge his cheek. “I can’t believe you don’t have a message for your sister. That’s what you’re supposed to ask for with a last request. ‘Tell my family I love them,’ that sort of thing.”</p>
 
@@ -257,15 +258,15 @@
 
 <p class="para-en">“After the Sphinx gave me my arm, while I was recovering, Lee started paying a little attention to me,” she said with some difficulty. “You have to understand, it had been a long few weeks.”</p>
 
-<p class="para-vi-sub">“Sau khi Nhân Sư cấy ghép cánh tay này cho tôi, trong suốt quãng thời gian tôi nằm liệt giường hồi phục, Billy Lee bắt đầu để mắt chăm sóc tôi đôi chút,” cô nói với giọng trầm xuống, có phần khó nhọc. “Cậu phải hiểu rằng, đó là một chuỗi tuần lễ dài dằng dặc trong cô độc.”</p>
+<p class="para-vi-sub">“Sau khi Nhân Sư cấy ghép cánh tay này cho tôi, trong suốt quãng thời gian tôi nằm liệt giường hồi phục, Lee bắt đầu để mắt chăm sóc tôi đôi chút,” cô nói với giọng trầm xuống, có phần khó nhọc. “Cậu phải hiểu rằng, đó là một chuỗi tuần lễ dài dằng dặc trong cô độc.”</p>
 
 <p class="para-en">“Were you in love with him?”</p>
 
-<p class="para-vi-sub">“Gã ta có thật lòng yêu cô không?”</p>
+<p class="para-vi-sub">“Cô có yêu gã ta không?”</p>
 
 <p class="para-en">“That is the most repulsive word you could have chosen for it, Adam. No. It wasn’t a romance; it wasn’t love. That’s the captain rubbing off on you. I was—” She stumbled on the word, and that sent her eyes rolling at her own awkwardness. “I was recently disfigured and feeling unattractive. No, that’s not the word. I was feeling ruined. I wondered who was ever going to see past this.” She nodded at her empty sleeve. “Lee just had good timing. And Tom”—her voice cracked—“the captain had been so kind to me in the Parlor, it made me think there might be other kind men in the Tower. And perhaps there are. Lee wasn’t one.”</p>
 
-<p class="para-vi-sub">“Đó là từ ngữ nực cười nhất mà cậu có thể chọn để miêu tả đấy, Adam. Không. Đó không phải là một mối tình lãng mạn; cũng chẳng có bóng dáng tình yêu nào ở đây cả. Câu chuyện tình cảm thi vị ấy chỉ là do gã hoa tiêu tiêm nhiễm vào đầu cậu thôi. Khi ấy tôi…” Cô ngập ngừng giữa câu, khẽ đảo mắt tự giễu trước sự ngập ngừng của chính mình. “Tôi vừa mới biến thành một kẻ tàn phế và cảm thấy bản thân mình thật thảm hại. Không, không chỉ là thảm hại. Tôi cảm thấy cuộc đời mình đã hoàn toàn tan nát. Tôi tự hỏi liệu có ai trên cõi đời này còn có thể nhìn xuyên qua vẻ ngoài quái dị thế này nữa không.” Cô khẽ hất cằm về phía ống tay áo trống trơn đang buộc trước ngực. “Billy Lee chỉ đơn giản là kẻ nắm bắt đúng thời điểm yếu lòng nhất của tôi mà thôi. Và Thomas Senlin…” Giọng cô khẽ nghẹn lại, “…anh ấy đã đối xử với tôi bằng sự tôn trọng và tử tế ở Phòng Khách, điều đó từng khiến tôi ngây thơ tin rằng vẫn còn những người đàn ông đàng hoàng khác tồn tại trong Tòa Tháp này. Và có lẽ ngoài kia vẫn có thật. Chỉ là Billy Lee tuyệt đối không nằm trong số đó.”</p>
+<p class="para-vi-sub">“Đó là từ ngữ ghê tởm nhất mà cậu có thể chọn để miêu tả đấy, Adam. Không. Đó không phải là một mối tình lãng mạn; cũng chẳng có bóng dáng tình yêu nào ở đây cả. Đó chỉ là do thuyền trưởng ảnh hưởng đến cậu thôi. Khi ấy tôi…” Cô ngập ngừng giữa câu, khẽ đảo mắt tự giễu trước sự ngập ngừng của chính mình. “Tôi vừa mới bị biến dạng và cảm thấy bản thân mình thật thảm hại. Không, không chỉ là thảm hại. Tôi cảm thấy cuộc đời mình đã hoàn toàn tan nát. Tôi tự hỏi liệu có ai trên cõi đời này còn có thể nhìn xuyên qua vẻ ngoài quái dị thế này nữa không.” Cô khẽ hất cằm về phía ống tay áo trống trơn đang buộc trước ngực. “Lee chỉ đơn giản là kẻ nắm bắt đúng thời điểm yếu lòng nhất của tôi mà thôi. Và Tom…” Giọng cô khẽ nghẹn lại, “…anh ấy đã đối xử với tôi bằng sự tôn trọng và tử tế ở Phòng Khách, điều đó từng khiến tôi ngây thơ tin rằng vẫn còn những người đàn ông đàng hoàng khác tồn tại trong Tòa Tháp này. Và có lẽ ngoài kia vẫn có thật. Chỉ là Lee tuyệt đối không nằm trong số đó.”</p>
 
 <p class="para-en">“Did he hurt you?”</p>
 
@@ -289,7 +290,7 @@
 
 <p class="para-en">Edith jerked back on the stick. The engine staggered for footing in the pocked and weathered stone, and then fell quiet when she released the throttle. The walker stood upon a sheer edge.</p>
 
-<p class="para-vi-sub">Edith giật mạnh chiếc cần điều khiển. Khối động cơ cơ khí khựng lại, các móng vuốt thép tìm điểm tì bám chắc trên lớp sa thạch phong hóa gồ ghề, rồi im bặt khi cô nhả tay ga. Chiếc xe bò vách Tháp dừng sững lại ngay sát mép gờ đá dựng đứng.</p>
+<p class="para-vi-sub">Edith giật mạnh chiếc cần điều khiển. Khối động cơ cơ khí khựng lại, các móng vuốt thép tìm điểm tì bám chắc trên lớp sa thạch phong hóa gồ ghề, rồi im bặt khi cô nhả tay ga. Cỗ máy leo vách Tháp dừng sững lại ngay sát mép gờ đá dựng đứng.</p>
 
 <p class="para-en">They had run out of Tower to climb.</p>
 

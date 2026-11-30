@@ -4,9 +4,9 @@
 
 <div class="epigraph">
   <p class="para-en">I knew a boy in school who rolled out of his bunk in his sleep, struck his head, and never woke again. I console myself with this terrible memory whenever I look down at the chasm that follows me like a shadow. We are, all of us, living at a deadly height.</p>
-  <p class="para-vi-sub"><i>Tôi từng quen một cậu bạn cùng trường lăn khỏi giường tầng trong lúc ngủ, đập đầu và không bao giờ tỉnh lại nữa. Tôi tự an ủi mình bằng ký ức kinh hoàng ấy mỗi khi nhìn xuống vực thẳm đang bám theo tôi như một cái bóng. Tất cả chúng ta, ai nấy đều đang sống ở một độ cao chết người.</i></p>
+  <p class="para-vi-sub">Tôi từng quen một cậu bạn cùng trường lăn khỏi giường tầng trong lúc ngủ, đập đầu và không bao giờ tỉnh lại nữa. Tôi tự an ủi mình bằng ký ức kinh hoàng ấy mỗi khi nhìn xuống vực thẳm đang bám theo tôi như một cái bóng. Tất cả chúng ta, ai nấy đều đang sống ở một độ cao chết người.</p>
   <p class="para-en attribution">—The <em>Stone Cloud</em>’s Logbook, Captain Tom Mudd</p>
-  <p class="para-vi-sub attribution"><i>Nhật ký hải trình tàu Mây Đá, Thuyền trưởng Tom Mudd</i></p>
+  <p class="para-vi-sub attribution">—Nhật ký hải trình tàu <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 <p class="para-en">A ship’s rigging is as expressive as a violin. The jute and block instruments are capable of performing happy minuets when the crew is glad, reveries when they are contemplative, and nocturnes when they are melancholy.</p>
@@ -15,7 +15,7 @@
 
 <p class="para-en">Presently, it seemed to the crew of the <em>Stone Cloud</em>, the rigging sawed at the minor chords of a funeral dirge.</p>
 
-<p class="para-vi-sub">Lúc này, đối với thủy thủ đoàn tàu Mây Đá, dường như dây chằng đang cưa vào những hợp âm thứ của một khúc ca ai điếu.</p>
+<p class="para-vi-sub">Lúc này, đối với thủy thủ đoàn tàu <i>Stone Cloud</i>, dường như dây chằng đang cưa vào những hợp âm thứ của một khúc ca ai điếu.</p>
 
 <p class="para-en">They stood with heads hanging in the furnace glow of the afternoon sun. Their captain paced before them in a state of great frustration. Despite his black mood, they could not help but wonder where the tricorne hat on his head had come from.</p>
 
@@ -23,7 +23,7 @@
 
 <p class="para-en">“Over a rat?” Senlin said, coming to a halt before Voleta.</p>
 
-<p class="para-vi-sub">“Chỉ vì một con chuột thôi ư?” Thomas Senlin nói, dừng bước trước mặt Voleta.</p>
+<p class="para-vi-sub">“Chỉ vì một con chuột thôi ư?” Senlin nói, dừng bước trước mặt Voleta.</p>
 
 <p class="para-en">“A squirrel,” she corrected, and with her hair still over her face, raised the little animal in a cupped hand for her captain’s inspection. The creature, which had recovered from being bounced upon the floor, blinked its black eyes at him with a quiet sentience.</p>
 
@@ -151,11 +151,11 @@
 
 <p class="para-en">Feeling disquieted, he turned to his research for distraction if not comfort. He consulted the ribs of his aerorod and began to study a ringdom he’d dismissed in the past as a defunct and unapproachable port: the Silk Reef.</p>
 
-<p class="para-vi-sub">Cảm thấy bất an, anh chuyển sang việc nghiên cứu để khuây khỏa nếu không muốn nói là để tìm sự an ủi. Anh giở phần khung của Gậy định hướng khí lưu và bắt đầu nghiên cứu một vương quốc vành đai mà trước đây anh từng gạt đi như một cảng biển đã tàn lụi và không thể tiếp cận: Rạn Lụa.</p>
+<p class="para-vi-sub">Cảm thấy bất an, anh chuyển sang việc nghiên cứu để khuây khỏa nếu không muốn nói là để tìm sự an ủi. Anh giở phần khung của Gậy định hướng khí lưu và bắt đầu nghiên cứu một Lãnh địa Vành Đai mà trước đây anh từng gạt đi như một cảng biển đã tàn lụi và không thể tiếp cận: Rạn Lụa.</p>
 
 <p class="para-en">According to the works in Billy Lee’s modest library, the Silk Reef was once a splendid park and silk farm. Before decay and rumor had rechristened it the Silk Reef, it had been known as the Silk Gardens. The silk it produced was unparalleled in strength and lightness and was the preferred material among the elite makers of airship envelopes—</p>
 
-<p class="para-vi-sub">Theo các tài liệu trong thư viện êm đềm của Billy Lee, Rạn Lụa từng là một công viên tuyệt mỹ và là một trại nuôi tằm. Trước khi sự suy tàn và những lời đồn đại đổi tên nó thành Rạn Lụa, nơi đây từng được biết đến với tên gọi Vườn Lụa. Lụa sản xuất ở đó có độ bền và độ nhẹ vô song, là chất liệu được các nhà chế tạo lớp vỏ phi thuyền ưu tiên lựa chọn…</p>
+<p class="para-vi-sub">Theo các tài liệu trong thư viện khiêm tốn của Billy Lee, Rạn Lụa từng là một công viên tuyệt mỹ và là một trại nuôi tằm. Trước khi sự suy tàn và những lời đồn đại đổi tên nó thành Rạn Lụa, nơi đây từng được biết đến với tên gọi Vườn Lụa. Lụa sản xuất ở đó có độ bền và độ nhẹ vô song, là chất liệu được các nhà chế tạo lớp vỏ phi thuyền ưu tiên lựa chọn…</p>
 
 <p class="para-en">A violent drumming on the cabin door startled him from his research. Before the rattle had left the hinges, Edith charged into the room. He came to his feet, readying himself for news of some new calamity, but she made no announcement. In fact, she hardly looked at him. She stamped about in a circle as if looking for somewhere to spit.</p>
 
@@ -179,7 +179,7 @@
 
 <p class="para-en">She spoke in a furious rush: “Why would you hide the fact that you’re seeing things? Not just things, but your lost wife. No wonder you can’t hold a conversation or finish a thought. You’re addled! You pretend to be with us, but you are not. You’re off with her. And perhaps you can’t help it, perhaps it is the Crumb poisoning you still, but you should not have hidden it from me.”</p>
 
-<p class="para-vi-sub">Cô tuôn ra một tràng tức giận: “Tại sao anh lại giấu giếm chuyện anh đang nhìn thấy những ảo ảnh? Không chỉ là những thứ vớ vẩn, mà là người vợ đã mất của anh cơ mà. Hèn chi anh chẳng thể trò chuyện hay suy nghĩ thấu đáo. Anh bị mụ mị rồi! Anh giả vờ ở đây cùng chúng tôi, nhưng thực chất không phải vậy. Anh đang bận tâm trí với cô ta. Và có lẽ anh không kìm được, có lẽ đó vẫn là do độc dược từ bánh Crumb hành hạ, nhưng đáng lẽ anh không nên giấu tôi chuyện đó.”</p>
+<p class="para-vi-sub">Cô tuôn ra một tràng tức giận: “Tại sao anh lại giấu giếm chuyện anh đang nhìn thấy những ảo ảnh? Không chỉ là những thứ vớ vẩn, mà là người vợ đã mất của anh cơ mà. Hèn chi anh chẳng thể trò chuyện hay suy nghĩ thấu đáo. Anh bị mụ mị rồi! Anh giả vờ ở đây cùng chúng tôi, nhưng thực chất không phải vậy. Anh đang bận tâm trí với cô ta. Và có lẽ anh không kìm được, có lẽ đó vẫn là do độc dược từ bột Crumb hành hạ, nhưng đáng lẽ anh không nên giấu tôi chuyện đó.”</p>
 
 <p class="para-en">At first, Senlin’s gaze darted about like a man absorbing an ambush. His natural guilt nearly propelled him into a blubbering apology, but he was momentarily diverted by a different revelation. “You read my journal.”</p>
 
@@ -199,7 +199,7 @@
 
 <p class="para-en">“Yes.” His expression was as inscrutable as spilled ink. “She is not always with me. The torment ebbs and flows.” He glanced at Marya seated across the table from him. Marya, donning her red sun helmet, gave a coquettish wave. “Presently it flows.”</p>
 
-<p class="para-vi-sub">“Đúng vậy.” Vẻ mặt anh bí hiểm như mực nhòe. “Cô ấy không phải lúc nào cũng ở bên tôi. Sự giày vò lúc vơi lúc đầy.” Anh liếc nhìn Marya đang ngồi đối diện bên kia bàn. Marya đội chiếc mũ chống nắng màu đỏ, vẫy tay đầy vẻ điệu đà. “Hiện tại thì nó đang đầy.”</p>
+<p class="para-vi-sub">“Đúng vậy.” Vẻ mặt anh bí hiểm như mực nhòe. “Cô ấy không phải lúc nào cũng ở bên tôi. Sự giày vò lúc vơi lúc đầy.” Anh liếc nhìn Marya đang ngồi đối diện bên kia bàn. Marya đội mũ cối đỏ, vẫy tay đầy vẻ điệu đà. “Hiện tại thì nó đang đầy.”</p>
 
 <p class="para-en">Edith chewed and swallowed a few passionate words. She reminded herself that he was not just the captain. He was her friend. And as her friend, he was suffering. The recriminations could wait for the moment.</p>
 
@@ -227,7 +227,7 @@
 
 <p class="para-en">“Is she usually like that, your wife?”</p>
 
-<p class="para-vi-sub">“Cô ta thường thế hả, vợ của anh ấy?”</p>
+<p class="para-vi-sub">“Cô ta thường thế hả, vợ của anh?”</p>
 
 <p class="para-en">“No, not at all.”</p>
 
@@ -259,7 +259,7 @@
 
 <p class="para-en">She tried to think of a question that would give her some clearer sense of his state of mind without making it seem like an inquisition. “Do you talk to her, to your ghost?”</p>
 
-<p class="para-vi-sub">Cô cố nghĩ ra một câu hỏi có thể mang lại cho cô cái nhìn rõ ràng hơn về trạng thái tinh thần của anh mà không làm cho nó giống như một cuộc thẩm vấn. “Anh có nói chuyện với cô ấy không, với bóng ma của anh ấy?”</p>
+<p class="para-vi-sub">Cô cố nghĩ ra một câu hỏi có thể mang lại cho cô cái nhìn rõ ràng hơn về trạng thái tinh thần của anh mà không làm cho nó giống như một cuộc thẩm vấn. “Anh có nói chuyện với cô ấy không, với bóng ma của anh?”</p>
 
 <p class="para-en">“No, I’ve made a concerted effort not to converse with the figment.”</p>
 
@@ -307,7 +307,7 @@
 
 <p class="para-en">He related what he’d learned from Madame Bhata about the Silk Reef and the mystic-zealot, Luc Marat. He told her of Bhata’s advice that Pelphia could be reached through the tunnels the hods used, and that they only needed books to bribe Marat into showing them the way.</p>
 
-<p class="para-vi-sub">Anh kể lại những gì mình đã biết từ phu nhân Bhata về Rạn Lụa và tên cuồng tín đạo hạnh Luc Marat. Anh kể cho cô nghe lời khuyên của Bhata rằng có thể đến Pelphia thông qua những đường hầm mà những phu kiệu khổ sai đã dùng, và rằng họ chỉ cần sách để hối lộ Marat chỉ đường cho họ.</p>
+<p class="para-vi-sub">Anh kể lại những gì mình đã biết từ phu nhân Bhata về Rạn Lụa và tên cuồng tín thần bí Luc Marat. Anh kể cho cô nghe lời khuyên của Bhata rằng có thể đến Pelphia thông qua những đường hầm mà những phu hồ khổ sai đã dùng, và rằng họ chỉ cần sách để hối lộ Marat chỉ đường cho họ.</p>
 
 <p class="para-en">“You’re going to give him our books?”</p>
 

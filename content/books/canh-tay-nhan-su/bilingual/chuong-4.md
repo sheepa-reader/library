@@ -4,9 +4,9 @@
 
 <div class="epigraph">
   <p class="para-en">Compared to how ably Adam and Voleta adapted to our new life, my own acclimation was painfully slow. If mankind ever attempts to colonize the islands of the stars, we should crew the ships with children and put the youngest at the wheel.</p>
-  <p class="para-vi-sub">So với cách Adam và Voleta thích nghi tài tình với hoàn cảnh mới, sự thích ứng của bản thân ta lại chậm chạp đến đau đớn. Nếu loài người có bao giờ toan tính khai hoang những hòn đảo giữa ngàn vì sao, chúng ta nên giao phó con tàu cho bọn trẻ và đặt những đứa bé bỏng nhất vào vị trí bánh lái.</p>
+  <p class="para-vi-sub">So với cách Adam và Voleta thích nghi tài tình với hoàn cảnh mới, sự thích ứng của bản thân tôi lại chậm chạp đến đau đớn. Nếu loài người có bao giờ toan tính khai hoang những hòn đảo giữa ngàn vì sao, chúng ta nên giao phó con tàu cho bọn trẻ và đặt những đứa bé bỏng nhất vào vị trí bánh lái.</p>
   <p class="para-en attribution">—The <em>Stone Cloud</em>’s Logbook, Captain Tom Mudd</p>
-  <p class="para-vi-sub attribution">Nhật ký hải trình tàu <i>Mây Đá</i>, Thuyền trưởng Tom Mudd</p>
+  <p class="para-vi-sub attribution">—Nhật ký hải trình tàu <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 <p class="para-en">After their escape from the Port of Goll, the crew had been almost delirious with optimism. They had slipped out from under the thumbs of Finn Goll, Rodion, and Billy Lee. They had reclaimed their liberty. They had escaped the Tower. And so anything seemed possible, even finding a single soul who’d been lost in the Tower for the better part of a year.</p>
@@ -15,7 +15,7 @@
 
 <p class="para-en">Senlin had a few clues to direct his search. He knew that Marya had been sold by a wifemonger to a nobleman from Pelphia named W. H. Pell. Pell was the surname of the ruling family of Pelphia, and so, presumably W. H. was a man of influence. He was also associated with some sort of club called the Coterie of Talents. Pelphia was notoriously difficult to get into. One had to be wealthy, gentry, or a trader in luxuries. Muddy tourists and common merchants were rebuffed without ceremony.</p>
 
-<p class="para-vi-sub">Thomas Senlin nắm trong tay vài manh mối mong manh để định hướng cuộc tìm kiếm. Anh biết Marya đã bị một kẻ buôn vợ bán cho một nhà quý tộc Pelphia tên là W. H. Pell. Pell là dòng dõi cai trị Lãnh địa Pelphia, và vì thế W. H. chắc chắn phải là một nhân vật vô cùng quyền thế. Hắn ta còn có chân trong một hội kín thượng lưu mang tên Câu lạc bộ Coterie. Pelphia vốn nổi tiếng là nơi bất khả xâm phạm. Người ta buộc phải giàu nứt đố đổ vách, mang dòng máu quý tộc, hoặc là thương gia buôn bán những mặt hàng xa xỉ phẩm trứ danh. Những du khách lấm lem bụi đường và cánh thương buôn tầm thường đều bị thẳng tay gạt phăng sang một bên mà không cần chút nể nang.</p>
+<p class="para-vi-sub">Senlin nắm trong tay vài manh mối mong manh để định hướng cuộc tìm kiếm. Anh biết Marya đã bị một kẻ buôn vợ bán cho một nhà quý tộc Pelphia tên là W. H. Pell. Pell là dòng dõi cai trị Lãnh địa Pelphia, và vì thế W. H. chắc chắn phải là một nhân vật vô cùng quyền thế. Hắn ta còn có chân trong Hội Tài năng. Pelphia vốn nổi tiếng là nơi bất khả xâm phạm. Người ta buộc phải giàu nứt đố đổ vách, mang dòng máu quý tộc, hoặc là thương gia buôn bán những mặt hàng xa xỉ phẩm trứ danh. Những du khách lấm lem bụi đường và cánh thương buôn tầm thường đều bị thẳng tay gạt phăng sang một bên mà không cần chút nể nang.</p>
 
 <p class="para-en">The matter of how to approach Pelphia was further complicated by the fact that Senlin was a wanted man. He’d stolen a painting from the commissioner of the Baths, a pugnacious man named Emmanuel Pound, who collected taxes under the authority of the Pells. It was Pelphia’s black-and-gold banner that flew over Pound’s warship, the <em>Ararat</em>.</p>
 
@@ -23,7 +23,7 @@
 
 <p class="para-en">To prevent immediate arrest upon landing in Pelphia, Senlin adopted a pseudonym, Tom Mudd, and concocted a plan for getting past the port guards. He would play a wifemonger. Voleta would play his charge, his wife-for-sale.</p>
 
-<p class="para-vi-sub">Để tránh bị tống giam ngay tức khắc khi vừa chạm ngõ Pelphia, Senlin đã dùng đến cái tên giả Tom Mudd, đồng thời vạch ra một kế hoạch liều lĩnh nhằm qua mặt đám lính canh bến cảng. Anh sẽ đóng vai một kẻ buôn vợ, còn Voleta đóng vai món hàng của anh: một người vợ chuẩn bị đem bán đấu giá.</p>
+<p class="para-vi-sub">Để tránh bị tống giam ngay tức khắc khi vừa chạm ngõ Pelphia, Senlin đã dùng đến cái tên giả Tom Mudd, đồng thời vạch ra một kế hoạch liều lĩnh nhằm qua mặt đám lính canh bến cảng. Anh sẽ đóng vai một kẻ buôn vợ, còn Voleta đóng vai món hàng của anh: một người vợ đem bán.</p>
 
 <p class="para-en">In a move that would later haunt him when they were famished and sick of eating squab, Senlin spent every last penny they had on a dress for Voleta. He bought it from a man who claimed he was a merchant but looked every inch a pirate. Senlin tried not to think about the fate of the gown’s previous owner.</p>
 
@@ -51,11 +51,11 @@
 
 <p class="para-en">Stationed at the end of each berth were eight-foot-tall iron turrets, which Edith called “lead soldiers.” The lead soldiers looked like standing sarcophagi, and one could see a human face peering through the circular porthole in the bell-shaped head. Instead of arms, the lead soldiers raised a pair of twenty-pound guns.</p>
 
-<p class="para-vi-sub">Trấn giữ ở đầu mỗi cầu tàu là những tháp pháo bằng sắt cao tới tám thước, thứ mà Edith gọi là những người lính chì. Tháp pháo lính chì trông tựa như những chiếc quan tài sắt dựng đứng, nơi người ta có thể nhìn thấy một khuôn mặt người lạnh lùng đang ngó ra ngoài qua khe kính tròn trên chiếc đầu hình quả chuông. Thay vì cánh tay, những tháp pháo này giương cao một cặp súng hai mươi cân đen ngòm chết chóc.</p>
+<p class="para-vi-sub">Trấn giữ ở đầu mỗi cầu tàu là những tháp pháo bằng sắt cao tới 2,4 mét, thứ mà Edith gọi là những người lính chì. Tháp pháo lính chì trông tựa như những chiếc quan tài sắt dựng đứng, nơi người ta có thể nhìn thấy một khuôn mặt người lạnh lùng đang ngó ra ngoài qua khe kính tròn trên chiếc đầu hình quả chuông. Thay vì cánh tay, những tháp pháo này giương cao một cặp súng 9 kg đen ngòm chết chóc.</p>
 
 <p class="para-en">Senlin began to have second thoughts the moment the smartly uniformed stevedores caught the tethers of his sheet-wrapped ship. A pistol wagged at the hip of each dockworker, and they moved with the practiced poise of an infantry. Port Virtue was not so much a port as a fortress. If their little charade failed to impress, they’d be captured in a second. But it was too late to bolt now. They had to forge ahead with the gambit.</p>
 
-<p class="para-vi-sub">Senlin bắt đầu thấy chột dạ và hoài nghi quyết định của mình ngay khoảnh khắc đám phu bến cảng mặc đồng phục chỉnh tề tóm lấy dây neo của con tàu bọc khăn trải giường. Một khẩu súng lục giắt gọn bên hông mỗi công nhân, và họ di chuyển với tác phong chuẩn xác, điềm tĩnh chẳng khác nào lính bộ binh được huấn luyện bài bản. Cảng Virtue thực chất không phải là một bến đỗ thương mại mà là một pháo đài phòng thủ kiên cố. Nếu màn kịch vụng về của họ không tạo được ấn tượng, cả bọn sẽ bị tóm gọn chỉ trong chớp mắt. Nhưng giờ tháo lui thì đã quá muộn màng. Họ đành phải đánh cược một phen.</p>
+<p class="para-vi-sub">Senlin bắt đầu thấy chột dạ và hoài nghi quyết định của mình ngay khoảnh khắc đám phu bến cảng mặc đồng phục chỉnh tề tóm lấy dây neo của con tàu bọc khăn trải giường. Một khẩu súng ngắn giắt gọn bên hông mỗi công nhân, và họ di chuyển với tác phong chuẩn xác, điềm tĩnh chẳng khác nào lính bộ binh được huấn luyện bài bản. Cảng Virtue thực chất không phải là một bến đỗ thương mại mà là một pháo đài phòng thủ kiên cố. Nếu màn kịch vụng về của họ không tạo được ấn tượng, cả bọn sẽ bị tóm gọn chỉ trong chớp mắt. Nhưng giờ tháo lui thì đã quá muộn màng. Họ đành phải đánh cược một phen.</p>
 
 <p class="para-en">No gangplank was offered to them, and none of the port workers responded to Senlin’s lighthearted hellos. He had begun to feel stranded on his own ship when he spied a man in a lieutenant’s uniform emerging from a guardhouse.</p>
 
@@ -71,7 +71,7 @@
 
 <p class="para-en">“I’m Captain Tom Mudd. I’ve come to improve a nobleman with the addition of a wife,” Senlin said, and to bolster his claim, he swept an arm toward Voleta standing at his hip, sullen in her yellow frock.</p>
 
-<p class="para-vi-sub">“Tôi là Thuyền trưởng Tom Mudd. Tôi đến đây để dâng hiến một người dâu mới nhằm làm rạng danh cho một quý tộc danh giá nào đó,” Senlin nói, và để tăng sức thuyết phục cho lời tuyên bố, anh đưa tay ra hiệu về phía Voleta đang đứng ủ rũ cạnh lan can trong bộ đầm dạ hội màu vàng.</p>
+<p class="para-vi-sub">“Tôi là Thuyền trưởng Tom Mudd. Tôi đến đây để giúp một quý tộc trở nên tốt hơn bằng cách thêm một người vợ,” Senlin nói, và để tăng sức thuyết phục cho lời tuyên bố, anh đưa tay ra hiệu về phía Voleta đang đứng ủ rũ cạnh lan can trong bộ đầm dạ hội màu vàng.</p>
 
 <p class="para-en">“Which nobleman?”</p>
 
@@ -91,11 +91,11 @@
 
 <p class="para-en">“That is <em>un</em>fortunate,” the lieutenant said, and the word seemed some sort of code because the stevedores dropped the <em>Stone Cloud</em>’s lines and began an eerily ordered retreat. They didn’t stop until they were behind the line of hulking lead soldiers.</p>
 
-<p class="para-vi-sub">“Thật là một sự <i>bất</i> hạnh,” viên trung úy chậm rãi buông lời, và cụm từ ấy dường như là một thứ mật lệnh, bởi đám phu bốc vác lập tức buông dây thừng của con tàu <i>Mây Đá</i> ra rồi bắt đầu bài rút lui một cách răm rắp kỳ lạ. Họ không hề dừng bước cho đến khi đã ẩn nấp an toàn phía sau hàng tháp pháo lính chì lừng lững.</p>
+<p class="para-vi-sub">“Thật là một sự <i>bất</i> hạnh,” viên trung úy chậm rãi buông lời, và cụm từ ấy dường như là một thứ mật lệnh, bởi đám phu bốc vác lập tức buông dây thừng của con tàu <i>Stone Cloud</i> ra rồi bắt đầu bài rút lui một cách răm rắp kỳ lạ. Họ không hề dừng bước cho đến khi đã ẩn nấp an toàn phía sau hàng tháp pháo lính chì lừng lững.</p>
 
 <p class="para-en">Senlin took this as a bad sign. The lieutenant made a show of inspecting the ship’s decoration. “Coming from a parade, are we?” The barbs of his brow lifted in amusement.</p>
 
-<p class="para-vi-sub">Senlin nhận ra đây là điềm chẳng lành. Viên sĩ quan tiếp tục giương mắt săm soi mớ khăn trải giường bọc quanh mạn tàu. “Vừa trốn ra từ một gánh hát rong đấy à?” Những nếp nhăn giễu cợt trên trán y khẽ nhếch lên vẻ thích thú.</p>
+<p class="para-vi-sub">Senlin nhận ra đây là điềm chẳng lành. Viên sĩ quan tiếp tục giương mắt săm soi mớ khăn trải giường bọc quanh mạn tàu. “Vừa đi diễu hành về đấy à?” Những nếp nhăn giễu cợt trên trán y khẽ nhếch lên vẻ thích thú.</p>
 
 <p class="para-en">“Just making an impression,” Senlin said.</p>
 
@@ -107,15 +107,15 @@
 
 <p class="para-en">Senlin sniffed. “I don’t know what sort of custom you’re used to in this rustic ringdom, but where I come from, businessmen aren’t expected to make a gift of their wares. I go where my charge goes.”</p>
 
-<p class="para-vi-sub">Senlin hừ mũi khinh bỉ. “Tôi không rõ các người tuân theo thói tục nào ở cái xứ sở màu mè này, nhưng nơi tôi lớn lên, thương buôn không bao giờ có lệ đem hàng hóa ra làm quà biếu không. Hàng ở đâu, tôi theo ở đó.”</p>
+<p class="para-vi-sub">Senlin hừ mũi khinh bỉ. “Tôi không rõ các người tuân theo thói tục nào ở cái xứ sở mộc mạc này, nhưng nơi tôi lớn lên, thương buôn không bao giờ có lệ đem hàng hóa ra làm quà biếu không. Hàng ở đâu, tôi theo ở đó.”</p>
 
 <p class="para-en">“Where are you from? It must be a very imaginative country. The ring beyond the Collar of Heaven, perhaps? A lunar colony?” All trace of amusement fled from the officer’s face. “Leave the girl, and I’ll let you keep your ship.”</p>
 
-<p class="para-vi-sub">“Anh chui từ cái xó xỉnh nào tới thế hả? Nơi đó hẳn phải giàu trí tưởng tượng lắm. Phải chăng là một Vương quốc tầng ngoài Vành Đai Thiên Đường? Hay là một tiền đồn trên mặt trăng?” Nét cợt nhả vụt biến mất khỏi gương mặt viên sĩ quan, thay vào đó là vẻ đe dọa lạnh tanh. “Để con bé đó lại, rồi tao sẽ tha mạng cho con tàu rách rưới của chúng mày.”</p>
+<p class="para-vi-sub">“Anh chui từ cái xó xỉnh nào tới thế hả? Nơi đó hẳn phải giàu trí tưởng tượng lắm. Phải chăng là vành đai nằm ngoài Vành Đai Thiên Đường? Hay là một tiền đồn trên mặt trăng?” Nét cợt nhả vụt biến mất khỏi gương mặt viên sĩ quan, thay vào đó là vẻ đe dọa lạnh tanh. “Để con bé đó lại, rồi tao sẽ tha mạng cho con tàu rách rưới của chúng mày.”</p>
 
 <p class="para-en">Before Senlin could form a retort, Voleta leapt onto the balustrade, hiked up her skirts, and began to dance. She balanced on one foot and swung her other leg at the knee. Her petticoats, thick and pale as cut cabbage, flapped wildly. “Kiss my foot, you pocky twit!” she crowed.</p>
 
-<p class="para-vi-sub">Chưa kịp để Senlin mở miệng đáp trả, Voleta đã thoăn thoắt nhảy tót lên thanh lan can, túm váy kéo ngược lên rồi bắt đầu làm trò trêu tức. Cô bé trụ vững trên một chân, chân kia vung vẩy quá đầu gối. Những lớp tùng váy lót xốp dày và trắng nhợt tựa như bắp cải xắt lát bay phần phật trong gió lộng. “Có mà hôn gót chân ta này, đồ mặt lợn hống hách!” cô bé lém lỉnh hét tướng lên.</p>
+<p class="para-vi-sub">Chưa kịp để Senlin mở miệng đáp trả, Voleta đã thoăn thoắt nhảy tót lên thanh lan can, túm váy kéo ngược lên rồi bắt đầu làm trò trêu tức. Cô bé trụ vững trên một chân, chân kia vung vẩy quá đầu gối. Những lớp tùng váy lót xốp dày và trắng nhợt tựa như bắp cải xắt lát bay phần phật trong gió lộng. “Có mà hôn gót chân ta này, đồ ngốc mặt rỗ!” cô bé lém lỉnh hét tướng lên.</p>
 
 <p class="para-en">The lieutenant looked as if he’d been slapped.</p>
 
@@ -123,7 +123,7 @@
 
 <p class="para-en">Edith, who’d been watching the situation devolve from the periphery, marked the lead soldiers as they swiveled their guns toward the <em>Stone Cloud</em>. She gave Adam a discreet throat-cutting signal, and casually as she could, took a fistful of Voleta’s wagging skirts.</p>
 
-<p class="para-vi-sub">Edith, người nãy giờ vẫn đứng quan sát tình thế hiểm nghèo từ trong góc khuất, lập tức nhận thấy đám lính trong tháp pháo đang bắt đầu chuyển hướng nòng súng về phía tàu <i>Mây Đá</i>. Cô kín đáo ra hiệu cảnh báo cho Adam, rồi nhân lúc đối phương còn chưa kịp hoàn hồn, cô nhanh tay chộp lấy gấu váy đang bay loạn xạ của Voleta.</p>
+<p class="para-vi-sub">Edith, người nãy giờ vẫn đứng quan sát tình thế hiểm nghèo từ trong góc khuất, lập tức nhận thấy đám lính trong tháp pháo đang bắt đầu chuyển hướng nòng súng về phía tàu <i>Stone Cloud</i>. Cô kín đáo ra hiệu cảnh báo cho Adam, rồi nhân lúc đối phương còn chưa kịp hoàn hồn, cô nhanh tay chộp lấy gấu váy đang bay loạn xạ của Voleta.</p>
 
 <p class="para-en">At the helm, Adam straight-armed the throttles. The ballast tank burst open, releasing a torrent of water that swamped the port and nearly swept the lieutenant over the edge. The furnace whooped as the coil valve opened, and the ship bucked like a startled horse. Voleta would have been thrown overboard if Edith hadn’t yanked her back, ripping her skirt in the doing.</p>
 
@@ -131,7 +131,7 @@
 
 <p class="para-en">Senlin was driven to his knees by the surge. The ship breached a new current that shoved them to one side. The rigging squealed. Iren, who’d been on the forecastle stair, tumbled against the starboard rail, which cracked but miraculously didn’t fail. The sound of gunfire reverberated off the Tower a scant second before a cannonball burst through a corner of the deck, rattling their teeth and pecking their skin with splinters. The silk envelope began to deform at the base, a sure sign they were bleeding gas.</p>
 
-<p class="para-vi-sub">Cú giật đột ngột hất ngã Senlin văng xuống sàn tàu. Con tàu lách mình vào một dòng khí lưu mới đẩy dạt họ sang bên. Hệ thống dây chằng rít lên từng hồi ken két nhức óc. Iren, người lúc bấy giờ đang đứng ở bậc thang mũi tàu, ngã nhào vào mạn phải, nơi thanh lan can bị rạn nứt dữ dội nhưng may mắn thay vẫn không gãy rời. Hàng loạt tiếng súng gầm vang dội khắp vách đá chỉ một khoảnh khắc trước khi một quả đạn pháo xuyên thủng sàn boong, làm rung chuyển long óc và găm đầy dăm gỗ sắc nhọn vào da thịt họ. Lớp vỏ lụa của khí cầu bắt đầu nhăn nhúm và xẹp dần ở phần đáy, một dấu hiệu chí mạng báo rằng họ đã bị thủng túi khí.</p>
+<p class="para-vi-sub">Cú giật đột ngột hất ngã Senlin văng xuống sàn tàu. Con tàu lách mình vào một dòng khí lưu mới đẩy dạt họ sang bên. Hệ thống dây chằng rít lên từng hồi ken két nhức óc. Iren, người lúc bấy giờ đang đứng ở bậc thang mũi tàu, ngã nhào vào mạn phải, nơi thanh lan can bị rạn nứt dữ dội nhưng may mắn thay vẫn không gãy rời. Hàng loạt tiếng súng gầm vang dội khắp vách đá chỉ một khoảnh khắc trước khi một quả đạn pháo xuyên thủng sàn boong, làm rung chuyển long óc và găm đầy dăm gỗ sắc nhọn vào da thịt họ. Bầu khí lụa bắt đầu nhăn nhúm và xẹp dần ở phần đáy, một dấu hiệu chí mạng báo rằng họ đã bị thủng túi khí.</p>
 
 <p class="para-en">Senlin saw the hole in the balloon and experienced a moment of terror so intense it felt like euphoria. They were going to drop from the sky like a shot bird.</p>
 
@@ -159,7 +159,7 @@
 
 <p class="para-en">Senlin inspected the drab-colored balloon overhead with a fresh eye. “A self-sealing envelope. It seems a remarkable fixture for a barge like this.”</p>
 
-<p class="para-vi-sub">Senlin ngước nhìn lớp vỏ khí cầu màu xám xịt bên trên với ánh mắt hoàn toàn kinh ngạc. “Một chiếc vỏ khí cầu tự vá. Quả là một cơ chế phi thường đối với một con thuyền cũ kỹ thế này.”</p>
+<p class="para-vi-sub">Senlin ngước nhìn lớp bầu khí màu xám xịt bên trên với ánh mắt hoàn toàn kinh ngạc. “Một chiếc bầu khí tự vá. Quả là một cơ chế phi thường đối với một con thuyền cũ kỹ thế này.”</p>
 
 <p class="para-en">“One of the Sphinx’s inventions. Billy Lee traded for it.” Edith stood and kicked a portion of the broken deck into the abyss.</p>
 
@@ -183,7 +183,7 @@
 
 <p class="para-en">“We’ve gotten very good at <em>having</em> to,” Edith corrected. “You know, we could take a new ship, one with real guns and maybe a thicker hull,” she said, turning the cup in her hand. “If we weren’t such conscientious pirates, we could—”</p>
 
-<p class="para-vi-sub">“Chúng ta đã trở nên vô cùng thạo nghề <i>bắt buộc phải</i> chạy trốn thì đúng hơn,” Edith sửa lại. “Anh biết đấy, chúng ta hoàn toàn có thể cướp lấy một con tàu mới, một khí hạm thực thụ với những khẩu đại bác uy lực và lớp vỏ giáp kiên cố hơn nhiều,” cô vừa nói vừa xoay tròn chiếc cốc thiếc trong tay. “Giá như chúng ta không phải là những tên cướp biển dở hơi còn vương vấn lương tâm, chúng ta đã có thể...”</p>
+<p class="para-vi-sub">“Chúng ta đã trở nên vô cùng thạo nghề <i>bắt buộc phải</i> chạy trốn thì đúng hơn,” Edith sửa lại. “Anh biết đấy, chúng ta hoàn toàn có thể cướp lấy một con tàu mới, một khí hạm thực thụ với những khẩu đại bác uy lực và lớp vỏ giáp kiên cố hơn nhiều,” cô vừa nói vừa xoay tròn chiếc cốc thiếc trong tay. “Giá như chúng ta không phải là những tên cướp biển còn vương vấn lương tâm, chúng ta đã có thể...”</p>
 
 <p class="para-en">“Edith, I don’t want to argue about this again. We can’t ruin some innocent aeronaut just to solve our problems. If we were equipped to take on one of the Pell’s warships or another pirate ship, I might do it. But we aren’t equipped, and we won’t make victims of honest men. That’s not who we are.”</p>
 
@@ -223,7 +223,7 @@
 
 <p class="para-en">Senlin had observed this evening ritual many times but knew better than to comment upon it. Any reference to her arm, its fuel, or the mysterious Sphinx who made it was always met with a bristling silence.</p>
 
-<p class="para-vi-sub">Senlin đã chứng kiến nghi thức đêm nào cũng diễn ra này không biết bao nhiêu lần, nhưng anh đủ tế nhị để không bao giờ gặng hỏi. Mọi thắc mắc về cánh tay máy, về thứ tinh chất Huyết Thời Gian duy trì sự sống cho nó, hay về Nhân Sư bí ẩn đã tạo tác ra nó đều sẽ chỉ nhận lại sự im lặng lạnh lùng đầy gai góc từ Edith.</p>
+<p class="para-vi-sub">Senlin đã chứng kiến nghi thức đêm nào cũng diễn ra này không biết bao nhiêu lần, nhưng anh đủ tế nhị để không bao giờ gặng hỏi. Mọi thắc mắc về cánh tay máy, về nhiên liệu của nó, hay về Nhân Sư bí ẩn đã tạo tác ra nó đều sẽ chỉ nhận lại sự im lặng lạnh lùng đầy gai góc từ Edith.</p>
 
 <p class="para-en">She drained her rum and gave Senlin a frank smile. “Tom, don’t you wonder if we’re even knocking on the right door? Are we sure your wife is in Pelphia?”</p>
 
@@ -275,8 +275,8 @@
 
 <p class="para-en">Ignoring the vision, Senlin lay upon the bed and took out the painted study of Marya. In the image, she sat surrounded by orchids on Ogier’s terrace studio. The firefly light of the Baths dappled her bare skin. Her expression seemed gentle and bold all at once. Senlin wished he could sink into the painting, could be drawn into that scene. He brought the icon to his lips and kissed the wrinkles and peaks the artist’s brush had made.</p>
 
-<p class="para-vi-sub">Cố gạt bỏ ảo ảnh sang một bên, Senlin ngả lưng xuống giường rồi cẩn thận rút bức tranh vẽ Marya từ trong ngực áo ra. Trong bức chân dung, cô ngồi dịu dàng giữa những chùm phong lan rủ bóng bên hiên xưởng vẽ của Ogier. Ánh sáng lân tinh đom đóm của tầng Nhà Tắm khẽ mơn man trên làn da trần của cô. Nét mặt Marya vừa đoan trang lại vừa cương nghị. Senlin ước ao giá như mình có thể tan biến vào trong bức họa, được cuốn vào khung cảnh bình yên của ngày hôm ấy. Anh nâng bức tranh lên môi, khẽ đặt một nụ hôn lên những nếp gấp nhăn nhúm và lớp sơn dầu gồ ghề dưới nét cọ của người họa sĩ.</p>
+<p class="para-vi-sub">Cố gạt bỏ ảo ảnh sang một bên, Senlin ngả lưng xuống giường rồi cẩn thận rút bức tranh vẽ Marya từ trong ngực áo ra. Trong bức chân dung, cô ngồi dịu dàng giữa những chùm phong lan rủ bóng bên hiên xưởng vẽ của Ogier. Ánh sáng lân tinh đom đóm của Nhà Tắm khẽ mơn man trên làn da trần của cô. Nét mặt Marya vừa đoan trang lại vừa cương nghị. Senlin ước ao giá như mình có thể tan biến vào trong bức họa, được cuốn vào khung cảnh bình yên của ngày hôm ấy. Anh nâng bức tranh lên môi, khẽ đặt một nụ hôn lên những nếp gấp nhăn nhúm và lớp sơn dầu gồ ghề dưới nét cọ của người họa sĩ.</p>
 
 <p class="para-en">The vision of Marya smirked at him from the foot of the bed. She said, “You’re as lost as I am. And when your darling little crew finds out, they’re going to see how good a bird you are.”</p>
 
-<p class="para-vi-sub">Ảo ảnh của Marya nhếch mép cười khẩy từ phía cuối giường. Ả buông lời châm chọc: “Anh cũng đang lạc lối hệt như em mà thôi. Và rồi khi đám thủy thủ thân yêu của anh nhận ra sự thật, họ sẽ biết bộ mặt thật của anh là cái thá gì.”</p>
+<p class="para-vi-sub">Ảo ảnh của Marya nhếch mép cười khẩy từ phía cuối giường. Ả buông lời châm chọc: “Anh cũng đang lạc lối hệt như em mà thôi. Và rồi khi đám thủy thủ thân yêu của anh nhận ra sự thật, họ sẽ thấy anh là con chim cừ khôi đến mức nào.”</p>

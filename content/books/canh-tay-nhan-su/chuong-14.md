@@ -3,13 +3,13 @@
 # Chương Hai
 
 <div class="epigraph">
-  <p><i>Nền văn minh ra đời lần đầu tiên khi hai tổ tiên của chúng ta va vào nhau ở cửa hang, và một kẻ thô lỗ này hay kẻ thô lỗ khác đã thốt lên câu nói bất hủ: “Không, không, tôi xin phép, xin mời đi trước.”</i></p>
-  <p class="attribution"><i>Phong tục và Lối đi trong Vườn Lụa, Khuyết danh.</i></p>
+  <p>Nền văn minh ra đời lần đầu tiên khi hai tổ tiên của chúng ta va vào nhau ở cửa hang, và một kẻ thô lỗ này hay kẻ thô lỗ khác đã thốt lên câu nói bất hủ: “Không, không, tôi xin phép, xin mời đi trước.”</p>
+  <p class="attribution">—<i>Phong tục và Lối đi trong Vườn Lụa</i>, Khuyết danh.</p>
 </div>
 
-Đèn cảng hiện lên trên bề mặt che khuất của ngọn Tháp giống như đôi mắt sáng rực của một vùng đầm lầy. Hàng trăm ngọn đèn vàng, trắng và xanh lục, chiếc lấp lánh, chiếc lạnh lẽo, ẩn giấu những sức mạnh dã thú bị cô lập trong bóng tối. Đèn cảng dường như đang dõi theo tàu Mây Đá, dường như đang tính toán xem liệu có đáng công ngoi lên từ chốn u tối để chộp lấy con chim sẻ bị thương giữa không trung hay không.
+Đèn cảng hiện lên trên bề mặt che khuất của ngọn Tháp giống như đôi mắt sáng rực của một vùng đầm lầy. Hàng trăm ngọn đèn vàng, trắng và xanh lục, chiếc lấp lánh, chiếc lạnh lẽo, ẩn giấu những sức mạnh dã thú bị cô lập trong bóng tối. Đèn cảng dường như đang dõi theo tàu <i>Cloud</i>, dường như đang tính toán xem liệu có đáng công ngoi lên từ chốn u tối để chộp lấy con chim sẻ bị thương giữa không trung hay không.
 
-Đứng một mình trên đài chỉ huy, Edith ngắm nhìn vũng lầy quái dị của đá và sự giàu có rồi cảm thấy cần phải cất lời xin lỗi. Đầu tiên ngọn Tháp đã cướp đi sự hào hứng cuối cùng của tuổi trẻ cô, rồi đến cánh tay, sau đó là sự tự do, và giờ thì nó quay lại để tước đoạt cả con tàu của cô. Dù cô có dâng hiến cho nó bao nhiêu đi chăng nữa, sự thèm khát khổ đau của ngọn Tháp dường như vẫn là vô tận.
+Đứng một mình trên boong sau, Edith ngắm nhìn vũng lầy quái dị của đá và sự giàu có rồi cảm thấy cần phải cất lời xin lỗi. Đầu tiên ngọn Tháp đã cướp đi sự hào hứng cuối cùng của tuổi trẻ cô, rồi đến cánh tay, sau đó là sự tự do, và giờ thì nó quay lại để tước đoạt cả con tàu của cô. Dù cô có dâng hiến cho nó bao nhiêu đi chăng nữa, sự thèm khát khổ đau của ngọn Tháp dường như vẫn là vô tận.
 
 Cô có thể nghe thấy Tom và Voleta ở khoang tàu bên dưới đang bàn tán về Rạn Lụa. Giọng họ có vẻ hào hứng, ngây ngất, những kẻ ngốc tội nghiệp. Sự đồng thuận về Rạn Lụa là hoàn toàn và đầy bi thảm. Hải tặc đều tránh xa nơi đó, và điều đó là đủ bằng chứng đối với cô rằng chỉ có rắc rối ngự trị ở chốn ấy.
 
@@ -35,17 +35,17 @@ Họ chen chúc lên boong chính và vươn người bám lấy hệ thống d�
 
 Chẳng mấy chốc, cửa khẩu hiện ra sừng sững trước mặt họ. Lối vào từng một thời tráng lệ của Vườn Lụa giờ đây chỉ còn là một phế tích, dù không phải loại phế tích do sự xói mòn chậm chạp của gió mưa mang lại. Không, cửa khẩu đã già cỗi bởi những vết cào xé của chiến tranh. Những sườn cẩm thạch cháy xém của khung vòm đã bị nứt vỡ và chi chít vết đạn đại bác. Vết rỉ sét chảy dài từ những vết thương cũ ấy giống như máu khô. Trong số sáu cột trụ từng đứng xếp hàng xung quanh lối vào, chỉ còn lại một trụ duy nhất, và nó trông giống như một khúc xương bị gặm nham nhở.
 
-Tàu Mây Đá lướt đi bên dưới khung vòm cao vút, rách rưới để tiến vào bóng tối.
+Tàu <i>Stone Cloud</i> lướt đi bên dưới khung vòm cao vút, rách rưới để tiến vào bóng tối.
 
 Đây không phải là điều Senlin từng ngờ tới sẽ có ngày mình làm. Cảm giác thật bất thường, giống như việc cưỡi ngựa đi thẳng vào trong nhà vậy. Thế mà, anh lại đang ở đây: lái một con tàu bay đi vào Tháp Babel.
 
 Đó là một màn sương mù u ám trói buộc, và sự tĩnh lặng dường như bóp nghẹt lấy họ. Senlin phải hắng giọng trước khi có thể cất cao giọng đủ để đưa ra mệnh lệnh thắp sáng các ngọn đèn. Anh vốn biết Lãnh địa Vành Đai đã bị bỏ hoang, Vườn Lụa đã bị lãng quên từ nhiều thập kỷ trước, thế nhưng anh vẫn cảm thấy bất an khi tìm thấy một khoảng trống chết chóc như vậy bên trong ngọn Tháp đầy sức sống.
 
-Tàu Mây Đá lơ lửng phía trên phần sàn cát của đường hầm, sát rạt như một con chuồn chuồn lướt mặt nước. Ở hai bên mạn tàu, đèn của họ hắt những chiếc bóng dài từ đôi chân của các bức tượng khổng lồ, được xếp cách đều nhau như những cột trụ trong một dãy hiên.
+Tàu <i>Stone Cloud</i> lơ lửng phía trên phần sàn cát của đường hầm, sát rạt như một con chuồn chuồn lướt mặt nước. Ở hai bên mạn tàu, đèn của họ hắt những chiếc bóng dài từ đôi chân của các bức tượng khổng lồ, được xếp cách đều nhau như những cột trụ trong một dãy hiên.
 
-Salo đã dùng đến vài trang trong cuốn <i>Lễ khánh thành Vườn Lụa</i> để mô tả gian phòng trưng bày tượng đài này và lập danh mục những bậc quý tộc được thể hiện trong đó. Hiệp ước giữa Pelphia và Algez quy định rằng cả hai vương quốc phải được đại diện bình đẳng trong mọi chi tiết trang trí, thế nhưng Salo khoe khoang rằng vị này đã tốn không ít công sức để đo chiều cao bức tượng của công tước và bức tượng của đối thủ đáng sợ là hầu tước xứ Algez. Salo vui mừng thông báo rằng phần vinh danh dành cho công tước có phần tinh tế nhưng không thể chối cãi là cao hơn.
+Salo đã dùng đến vài trang trong cuốn <i>Lễ khánh thành Vườn Lụa</i> để mô tả gian phòng trưng bày tượng đài này và lập danh mục những bậc quý tộc được thể hiện trong đó. Hiệp ước giữa Pelphia và Algez quy định rằng cả hai Lãnh địa Vành Đai phải được đại diện bình đẳng trong mọi chi tiết trang trí, thế nhưng Salo khoe khoang rằng vị này đã tốn không ít công sức để đo chiều cao bức tượng của công tước và bức tượng của đối thủ đáng sợ là hầu tước xứ Algez. Salo vui mừng thông báo rằng phần vinh danh dành cho công tước có phần tinh tế nhưng không thể chối cãi là cao hơn.
 
-Tất cả những gì Senlin và thủy thủ đoàn có thể thấy về các vị chúa tể khổng lồ chỉ là đầu gối, ống chân và bàn chân của họ. Phần còn lại bị che khuất bởi vỏ khí cầu của con tàu, vốn lấp đầy khoảng không của đường hầm. Điều mà Salo gọi là một sự tôn vinh xứng đáng dành cho giới quý tộc của chúng ta lại trông giống như một sự bóp méo kiến trúc trong mắt Senlin. Các bức tượng quá lớn để những con tàu qua lại có thể quan sát, và từ đầu gối trở xuống, tất cả các công tước và hầu tước đó đều không thể phân biệt nổi và chỉ cao quý đến ngang ngón chân.
+Tất cả những gì Senlin và thủy thủ đoàn có thể thấy về các vị chúa tể khổng lồ chỉ là đầu gối, ống chân và bàn chân của họ. Phần còn lại bị che khuất bởi bầu khí của con tàu, vốn lấp đầy khoảng không của đường hầm. Điều mà Salo gọi là một sự tôn vinh xứng đáng dành cho giới quý tộc của chúng ta lại trông giống như một sự bóp méo kiến trúc trong mắt Senlin. Các bức tượng quá lớn để những con tàu qua lại có thể quan sát, và từ đầu gối trở xuống, tất cả các công tước và hầu tước đó đều không thể phân biệt nổi và chỉ cao quý đến ngang ngón chân.
 
 Một luồng sáng xanh nhạt chiếu rọi phía trước họ ở cuối đường hầm.
 
@@ -57,7 +57,8 @@ Voleta nói: “Đẹp thật đấy.”
 
 Họ chen chúc trên phần mũi tàu đã hư hại và phóng tầm mắt nhìn vào luồng ánh sáng đang lớn dần. Sau đó, dãy cột trụ chấm dứt, Vườn Lụa mở ra trước mắt họ, và họ nhận ra rằng bất chấp mọi thứ đã chứng kiến, họ vẫn chưa cạn kiệt nỗi kinh ngạc.
 
-<hr class="scene-break"/>
+
+---
 
 Trong cuốn <i>Lễ khánh thành Vườn Lụa</i>, Salo đã mô tả nơi cập bến này giống như một bãi biển trắng như đường được bao bọc bởi một khu rừng phát sáng. Những đám đông náo nhiệt hò reo chào đón sự đến nơi của các con tàu uy nghi. Các nhạc công và vũ công tràn ngập trong những chiếc lầu vọng cảnh trắng như hoa huệ. Những cô gái bán hoa reo lên rằng: “Cẩm chướng cho cổ áo của bạn; hoa hồng cho bó hoa của bạn!”, đồng thời tung những bó hoa lên đầu họ, làm ngập tràn không gian bằng những cánh hoa và hương thơm. Các đám cưới phổ biến đến mức trong những ngày đầu đó, người ta có thể băng qua bãi biển bằng cách nhảy từ tà váy cô dâu này sang tà váy cô dâu khác mà không hề chạm chân xuống cát.
 
@@ -65,13 +66,13 @@ Trong cuốn <i>Lễ khánh thành Vườn Lụa</i>, Salo đã mô tả nơi c�
 
 Nhưng đó là thế giới của quá khứ.
 
-Bãi biển trước mặt họ đầy rẫy những xác tàu đắm. Có tới hàng tá chiếc, đủ mọi kiểu dáng và kích cỡ. Những xác tàu nằm giữa những khán đài bị tàn phá và những chiếc lầu vọng cảnh sụp đổ. Chúng bị bao bọc trong lớp lụa xẹp lép giống như những thây ma trong nhà xác. Những chiếc tàu bỏ hoang và mảnh vỡ đã bị đẩy dạt ra rìa bãi biển bởi sức mạnh của những cơn bão gầm rú qua đường hầm vài lần một năm. Phía sau rặng đá ngầm gồm những mảnh vỡ này, khu rừng gai góc trông giống như một bụi cây gai không thể xuyên thủng vươn cao gần một trăm bộ tới mái vòm lớn của hang động. Những con đường tỏa sáng rực rỡ như một chiếc bếp cồn với thứ ánh sáng kỳ lạ.
+Bãi biển trước mặt họ đầy rẫy những xác tàu đắm. Có tới hàng tá chiếc, đủ mọi kiểu dáng và kích cỡ. Những xác tàu nằm giữa những khán đài bị tàn phá và những chiếc lầu vọng cảnh sụp đổ. Chúng bị bao bọc trong lớp lụa xẹp lép giống như những thây ma trong nhà xác. Những chiếc tàu bỏ hoang và mảnh vỡ đã bị đẩy dạt ra rìa bãi biển bởi sức mạnh của những cơn bão gầm rú qua đường hầm vài lần một năm. Phía sau rặng đá ngầm gồm những mảnh vỡ này, khu rừng gai góc trông giống như một bụi cây gai không thể xuyên thủng vươn cao gần 30 mét tới mái vòm lớn của hang động. Những con đường tỏa sáng rực rỡ như một chiếc bếp cồn với thứ ánh sáng kỳ lạ.
 
 Iren lên tiếng khi nhận thấy tất cả những cơ hội tiềm ẩn cho một cuộc phục kích: “Tôi không thích nơi này chút nào.”
 
 Voleta hỏi: “Adam nghĩ tất cả những xác tàu đó có ý nghĩa gì?”
 
-Adam đáp: “Chúng có nghĩa là phụ tùng. Đồ trục vớt. Chúng ta có thể sửa chữa tàu Mây Đá.”
+Adam đáp: “Chúng có nghĩa là phụ tùng. Đồ trục vớt. Chúng ta có thể sửa chữa tàu <i>Cloud</i>.”
 
 Senlin gật đầu, cố gắng xua đi cảm giác rằng con tàu của họ có điểm tương đồng nổi bật với những chiếc tàu hoang tàn trước mắt: “Chà, ít nhất đó cũng là một điều may mắn.”
 
@@ -83,13 +84,13 @@ Iren khịt mũi khinh bỉ.
 
 Senlin cố gắng tỏ ra tự tin: “Chuyện gì xảy ra với họ không quan trọng. Điều quan trọng là điều gì sẽ xảy ra với chúng ta.”
 
-Senlin chen qua nhóm thủy thủ đoàn, bước xuống đài chỉ huy và rút lui về cabin của mình. Khi quay trở lại, anh mang theo hai bao sách, mỗi bên vai một chiếc. Senlin đặt chúng xuống mép tàu nơi chiếc thang dây được cuộn tròn trong hộp của nó. Anh thực hiện chuyến đi thứ hai đến phòng riêng và ra ngoài trong lúc đang thắt đai kiếm, mang theo một thanh kiếm rapier đã bị tịch thu từ một trong những mật vụ của Cao ủy. Cây gậy định hướng khí lưu, thứ mà anh đã quá nhiều lần dùng làm gậy chiến đấu, sẽ được giữ lại trên tàu.
+Senlin chen qua nhóm thủy thủ đoàn, bước xuống boong trước và rút lui về cabin của mình. Khi quay trở lại, anh mang theo hai bao sách, mỗi bên vai một chiếc. Senlin đặt chúng xuống mép tàu nơi chiếc thang dây được cuộn tròn trong hộp của nó. Anh thực hiện chuyến đi thứ hai đến phòng riêng và ra ngoài trong lúc đang thắt đai kiếm, mang theo một thanh kiếm rapier đã bị tịch thu từ một trong những mật vụ của Cao ủy. Cây gậy định hướng khí lưu, thứ mà anh đã quá nhiều lần dùng làm gậy chiến đấu, sẽ được giữ lại trên tàu.
 
-Khi đội chiếc mũ ba sừng lên đầu, Senlin nói: “Tôi không cần phải nói cho mọi người biết chúng ta đang gặp rắc rối cỡ nào. Chúng ta có rất ít nước, không có thức ăn và một con tàu què quặt. Chúng ta phải chia ra để hành động. Tôi sẽ đi bộ đến Vườn Thú Vàng. Hy vọng là tôi có thể thuyết phục Marat chia sẻ một số thông tin về lối đi của các phu kiệu khổ sai và một ít nguồn dự trữ của ông ta.”
+Khi đội chiếc mũ ba sừng lên đầu, Senlin nói: “Tôi không cần phải nói cho mọi người biết chúng ta đang gặp rắc rối cỡ nào. Chúng ta có rất ít nước, không có thức ăn và một con tàu què quặt. Chúng ta phải chia ra để hành động. Tôi sẽ đi bộ đến Vườn Thú Vàng. Hy vọng là tôi có thể thuyết phục Marat chia sẻ một số thông tin về lối đi của các phu hồ và một ít nguồn dự trữ của ông ta.”
 
 Edith cắn chặt từ <i>điên rồ</i> trước khi nó thốt ra: “Hỏi đường là một chuyện. Nhưng ngửa tay xin sự bố thí thì chỉ là… Có vẻ hơi lạc quan quá đấy, Thuyền trưởng.”
 
-“Đúng là từ <i>lạc quan</i> đấy, Edith. Theo chiều hướng lạc quan, Marat sẽ pha trà cho chúng ta, lấp đầy phòng đựng thức ăn của chúng ta và mở rộng cánh cửa dẫn đến Pelphia. Tôi hy vọng là như vậy. Nhưng tôi cũng có một phương án bi quan. Nếu tình thế bắt buộc, tôi sẽ tự tay thúc đẩy sự hào phóng của ông ta hướng về phía chúng ta.”
+“Đúng là từ <i>lạc quan</i> đấy, Mister Winters. Theo chiều hướng lạc quan, Marat sẽ pha trà cho chúng ta, lấp đầy phòng đựng thức ăn của chúng ta và mở rộng cánh cửa dẫn đến Pelphia. Tôi hy vọng là như vậy. Nhưng tôi cũng có một phương án bi quan. Nếu tình thế bắt buộc, tôi sẽ tự tay thúc đẩy sự hào phóng của ông ta hướng về phía chúng ta.”
 
 Voleta chen vào với một sự hào hứng khiến Senlin cảm thấy chán nản: “Thuyền trưởng định cướp một nhà truyền giáo sao?”
 
@@ -107,12 +108,12 @@ Senlin nhìn thấy sự quyết tâm trong biểu cảm của Edith mà anh bi�
 
 “Chúng ta chẳng có chút thuốc súng nào cả,” cô nói.
 
-“Nhưng trông nó cũng tạo được ấn tượng tốt đấy chứ, cô thấy sao?” anh nói, rồi quay sang Adam trong lúc Edith đi lấy khẩu súng ngắn của mình. “Adam, tôi giao tàu Mây Đá cho đôi bàn tay tháo vát của cậu đấy. Sửa nó giúp tôi nhé, được chứ? Iren, tôi dám cá là cô sẽ có nhiều việc nặng nhọc phải làm đấy. Voleta, cô bé là chú cú nhỏ của tôi. Nếu rắc rối ập đến, và rất có thể tôi sẽ mang rắc rối về theo, tôi trông cậy vào việc em sẽ nhìn thấy nó từ đằng xa. Hãy để mắt đến mọi người nhé.”
+“Nhưng trông nó cũng tạo được ấn tượng tốt đấy chứ, cô thấy sao?” anh nói, rồi quay sang Adam trong lúc Edith đi lấy khẩu súng ngắn của mình. “Adam, tôi giao tàu <i>Stone Cloud</i> cho đôi bàn tay tháo vát của cậu đấy. Sửa nó giúp tôi nhé, được chứ? Iren, tôi dám cá là cô sẽ có nhiều việc nặng nhọc phải làm đấy. Voleta, cô bé là chú cú nhỏ của tôi. Nếu rắc rối ập đến, và rất có thể tôi sẽ mang rắc rối về theo, tôi trông cậy vào việc em sẽ nhìn thấy nó từ đằng xa. Hãy để mắt đến mọi người nhé.”
 
 Thủy thủ đoàn hứa hẹn sẽ làm tất cả những gì có thể trong lúc Senlin khui thùng và giăng chiếc thang dây. Edith quay lại với một thanh kiếm đeo bên hông và một khẩu súng ngắn ở hông bên kia. Cô cũng buộc một chiếc khăn màu vàng quanh cổ, cách cô ăn diện cho một buổi gặp mặt xã giao.
 
 “Mister Winters và tôi sẽ trở lại vào sáng mai cùng bữa sáng,” anh thông báo với sự tự tin có phần hơi quá mức so với hoàn cảnh hiện tại. Thế nhưng Voleta không phải là kiểu người bỏ lỡ cơ hội hô vang cổ vũ, và cô bé đã làm vậy trong lúc thúc khuỷu tay vào sườn anh trai cho đến khi cậu cuối cùng cũng chịu nhượng bộ và giúp hoàn thành tiếng hô mừng.
 
-Senlin ra hiệu cho Edith dẫn đường đi xuống bãi biển mờ tối phía dưới. Trước khi đi theo, anh nghiêng người về phía Iren và nói với vẻ mặt bình thản để tránh làm dấy lên sự nghi ngờ của Adam hay Voleta. “Nếu viên cao ủy tìm thấy cô, và tôi cầu mong là hắn ta không tìm thấy, hãy phản bội tôi ngay lập tức. Hãy bảo hắn rằng tôi đang giữ bức tranh của hắn,” Senlin nói, vỗ nhẹ vào ngực áo khoác. “Hãy bảo rằng các cô là những kẻ phá hoại bị bỏ lại vì tội ác của mình. Hãy nói bất cứ điều gì cô buộc phải nói để sống sót. Và nếu chúng tôi không trở lại trong vòng một ngày, hãy lấy con tàu ngay khi nó có thể bay được và rời đi. Bán nó đi để lấy sắt vụn nếu cô buộc phải làm thế. Đừng để họ chết đói.”
+Senlin ra hiệu cho Edith dẫn đường đi xuống bãi biển mờ tối phía dưới. Trước khi đi theo, anh nghiêng người về phía Iren và nói với vẻ mặt bình thản để tránh làm dấy lên sự nghi ngờ của Adam hay Voleta. “Nếu Cao ủy tìm thấy cô, và tôi cầu mong là hắn ta không tìm thấy, hãy phản bội tôi ngay lập tức. Hãy bảo hắn rằng tôi đang giữ bức tranh của hắn,” Senlin nói, vỗ nhẹ vào ngực áo khoác. “Hãy bảo rằng các cô là những kẻ phá hoại bị bỏ lại vì tội ác của mình. Hãy nói bất cứ điều gì cô buộc phải nói để sống sót. Và nếu chúng tôi không trở lại trong vòng một ngày, hãy lấy con tàu ngay khi nó có thể bay được và rời đi. Bán nó đi để lấy sắt vụn nếu cô buộc phải làm thế. Đừng để họ chết đói.”
 
-“Thưa vâng, thưa Thuyền trưởng,” Iren đáp, khuôn mặt bệu bạo căng cứng như mặt trống.
+“Thưa vâng, thưa Thuyền trưởng,” Iren đáp, khuôn mặt vuông vức căng cứng như mặt trống.

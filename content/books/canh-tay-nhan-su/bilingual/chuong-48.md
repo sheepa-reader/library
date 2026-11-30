@@ -4,9 +4,9 @@
 
 <div class="epigraph">
   <p class="para-en">Do not allow small people to make large impressions. Do not fritter your beauty upon mirrors. Do not make wishes, for wishes only curse the life you have. Never forget, you stand at the end of a long line of short lives.</p>
-  <p class="para-vi-sub"><i>Đừng cho phép những kẻ nhỏ nhen tạo nên những ấn tượng vĩ đại. Đừng phung phí vẻ đẹp của mình vào những tấm gương. Đừng ước nguyện điều gì, bởi ước nguyện chỉ mang lại lời nguyền cho cuộc sống mà các ngươi đang có. Đừng bao giờ quên rằng, các ngươi đang đứng ở đoạn cuối của một chuỗi dài những sinh mạng ngắn ngủi.</i></p>
+  <p class="para-vi-sub">Đừng cho phép những kẻ nhỏ nhen tạo nên những ấn tượng vĩ đại. Đừng phung phí vẻ đẹp của mình vào những tấm gương. Đừng ước nguyện điều gì, bởi ước nguyện chỉ mang lại lời nguyền cho cuộc sống mà các ngươi đang có. Đừng bao giờ quên rằng, các ngươi đang đứng ở đoạn cuối của một chuỗi dài những sinh mạng ngắn ngủi.</p>
   <p class="para-en attribution">—<em>The Wifely Way</em> by the Duchess K. A. Pell</p>
-  <p class="para-vi-sub attribution"><i>Theo Bổn phận làm vợ, Nữ công tước K. A. Pell</i></p>
+  <p class="para-vi-sub attribution">—<i>Bổn phận làm vợ</i>, Nữ công tước K. A. Pell</p>
 </div>
 
 <p class="para-en">Edith felt like a new moon slowly filling up with light.</p>
@@ -39,7 +39,7 @@
 
 <p class="para-en">Edith wondered whether the nurse knew she was awake. She tried to ask her why she was sitting on her, but the noise she made was only sufficient to draw the nurse’s attention. The nurse smiled and patted her hand. Edith didn’t like her. She could feel the hairs rise on her skin, could feel the blood throb in her fingers. She could feel the whole sensitive bulk of the limb, and for a reason she could not exactly recall, the sensation filled her with sorrow.</p>
 
-<p class="para-vi-sub">Edith tự hỏi không biết người phụ nữ kỳ quái ấy có nhận ra cô đã tỉnh giấc hay không. Cô cố mở miệng hỏi tại sao người đó lại ngồi đè lên người mình, nhưng âm thanh phát ra chỉ là một tiếng thở thều thào yếu ớt. Người phụ nữ mỉm cười quay sang, khẽ vỗ nhẹ lên mu bàn tay cô. Edith cảm thấy rợn ngợp căm ghét người này. Cô cảm nhận rõ từng sợi lông tơ trên cánh tay mình dựng đứng cả dậy, nghe thấy tiếng mạch máu đang đập thình thịch nhức nhối nơi đầu ngón tay. Cô cảm nhận được toàn bộ sức nặng cơ khí nhạy cảm của cánh tay ấy, và vì một lý do mơ hồ mà cô không thể nhớ ra, cảm giác ấy ngập tràn trong cô một nỗi đau đớn thấu xương.</p>
+<p class="para-vi-sub">Edith tự hỏi không biết người phụ nữ kỳ quái ấy có nhận ra cô đã tỉnh giấc hay không. Cô cố mở miệng hỏi tại sao người đó lại ngồi đè lên người mình, nhưng âm thanh phát ra chỉ là một tiếng thở thều thào yếu ớt. Người phụ nữ mỉm cười quay sang, khẽ vỗ nhẹ lên mu bàn tay cô. Edith cảm thấy rợn ngợp căm ghét người này. Cô cảm nhận rõ từng sợi lông tơ trên cánh tay mình dựng đứng cả dậy, nghe thấy tiếng mạch máu đang đập thình thịch nhức nhối nơi đầu ngón tay. Cô cảm nhận được toàn bộ sức nặng nhạy cảm của cánh tay ấy, và vì một lý do mơ hồ mà cô không thể nhớ ra, cảm giác ấy ngập tràn trong cô một nỗi đau đớn thấu xương.</p>
 
 <p class="para-en">“To the count of three,” the nurse said, and then pressed the brand into the soft skin of her arm.</p>
 
@@ -67,7 +67,7 @@
 
 <p class="para-en">“A little before midnight. You’ve been drifting in and out for two days. I don’t know what the Sphinx dosed you with, but it was stronger than rum.”</p>
 
-<p class="para-vi-sub">“Gần nửa đêm rồi, Mister Winters. Cô cứ mê man li bì suốt hai ngày đêm qua đấy. Cháu chẳng biết Nhân Sư đã cho cô uống thứ độc dược gì, nhưng tác dụng an thần của nó còn nặng đô hơn cả rượu rum hạ cống.”</p>
+<p class="para-vi-sub">“Gần nửa đêm rồi, Mister Winters. Cô cứ mê man li bì suốt hai ngày đêm qua đấy. Cháu chẳng biết Nhân Sư đã cho cô uống thứ thuốc gì, nhưng nó còn mạnh hơn cả rượu rum.”</p>
 
 <p class="para-en">Edith rubbed her face. “Is the captain back?”</p>
 
@@ -103,17 +103,18 @@
 
 <p class="para-en">Examining herself in the mirror, Edith felt disassociated from what she saw. Her new arm was as drab as a washtub. All the finery and flourishes were gone, replaced by bulky plates and a pauldron that would never fit in a sleeve. It was larger than her previous engine almost by half.</p>
 
-<p class="para-vi-sub">Soi bóng mình trong gương soi, Edith cảm thấy hoàn toàn xa lạ trước hình ảnh phản chiếu. Cánh tay cơ khí mới của cô trông thô kệch và đồ sộ chẳng khác nào một chiếc bệ gang xám xịt. Toàn bộ những đường nét uốn lượn tinh xảo cùng hoa văn chạm trổ thanh nhã của cánh tay cũ đều đã biến mất, thay thế vào đó là những tấm giáp thép góc cạnh cồng kềnh và một khớp đệm vai kim loại đồ sộ — thứ vĩnh viễn không bao giờ có thể nhét vừa bất kỳ ống tay áo sơ mi thông thường nào. Khối cơ khí này to lớn hơn cánh tay cũ của cô gần như gấp rưỡi.</p>
+<p class="para-vi-sub">Soi bóng mình trong gương soi, Edith cảm thấy hoàn toàn xa lạ trước hình ảnh phản chiếu. Cánh tay cơ khí mới của cô ảm đạm chẳng khác nào một chiếc chậu giặt. Toàn bộ những đường nét uốn lượn tinh xảo cùng hoa văn chạm trổ thanh nhã của cánh tay cũ đều đã biến mất, thay thế vào đó là những tấm giáp thép góc cạnh cồng kềnh và một khớp đệm vai kim loại đồ sộ — thứ vĩnh viễn không bao giờ có thể nhét vừa bất kỳ ống tay áo sơ mi thông thường nào. Khối cơ khí này to lớn hơn cánh tay cũ của cô gần như gấp rưỡi.</p>
 
 <p class="para-en">“It’s different, isn’t it?” Voleta said, her image appearing in the mirror behind Edith.</p>
 
 <p class="para-vi-sub">“Trông nó khác biệt hoàn toàn, phải không cô?” Voleta khẽ lên tiếng, bóng dáng cô bé xuất hiện trong tấm gương phía sau lưng Edith.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">“He said my old arm was built for diplomacy and only light bludgeoning. It wasn’t designed for the constant abuse I put it through. This is more of a field model,” she said, knocking at the arm. It rang softly and deeply like a cast iron pan. “I’ve never once in my life looked forward to wearing a dress, so it’s nothing I’ll miss. But I wonder if anyone will ever look me in the eye again, or if they’ll be too busy gawking at this—<em>tractor</em>.”</p>
 
-<p class="para-vi-sub">“Nhân Sư bảo rằng cánh tay cũ của tôi vốn chỉ được thiết kế cho mục đích nghi lễ ngoại giao và vài màn tự vệ nhẹ nhàng. Nó không được cấu tạo để chịu đựng cường độ tác chiến khốc liệt mà tôi bắt nó phải gánh vác. Cánh tay mới này là một tạo tác chuyên dụng cho chiến trận thực thụ,” cô nói rồi đưa ngón tay gõ nhẹ vào lớp vỏ kim loại. Nó phát ra tiếng kêu <i>coong</i> đanh gọn và nặng trịch tựa như gõ vào một chiếc chảo gang dày. “Chưa một lần nào trong đời tôi cảm thấy tha thiết việc được xúng xính mặc váy dạ hội, thế nên tôi sẽ chẳng mảy may tiếc nuối khi phải vĩnh biệt những bộ đầm lộng lẫy. Nhưng tôi tự hỏi liệu sau này ra ngoài kia, có ai còn đủ can đảm nhìn thẳng vào mắt tôi nữa không, hay ánh nhìn của họ sẽ mãi mãi chỉ dán chặt vào cái cỗ máy… <i>đầu kéo</i> gớm ghiếc này.”</p>
+<p class="para-vi-sub">“Nhân Sư bảo rằng cánh tay cũ của tôi vốn chỉ được thiết kế cho mục đích nghi lễ ngoại giao và vài màn tự vệ nhẹ nhàng. Nó không được cấu tạo để chịu đựng cường độ tác chiến khốc liệt mà tôi bắt nó phải gánh vác. Cánh tay mới này là một tạo tác chuyên dụng cho chiến trận thực thụ,” cô nói rồi đưa ngón tay gõ nhẹ vào lớp vỏ kim loại. Nó vang lên khẽ khàng và trầm sâu tựa như một chiếc chảo gang. “Chưa một lần nào trong đời tôi cảm thấy tha thiết việc được xúng xính mặc váy dạ hội, thế nên tôi sẽ chẳng mảy may tiếc nuối khi phải vĩnh biệt những bộ đầm lộng lẫy. Nhưng tôi tự hỏi liệu sau này ra ngoài kia, có ai còn đủ can đảm nhìn thẳng vào mắt tôi nữa không, hay ánh nhìn của họ sẽ mãi mãi chỉ dán chặt vào cái cỗ máy… <i>đầu kéo</i> gớm ghiếc này.”</p>
 
 <p class="para-en">“Nonsense. It’s nothing a nice scarf can’t fix.” The girl tugged at the mate’s nightshirt, adjusting the collar. One sleeve of the shirt had been cut off to make room for the engine, and it made the rest of the gown hang lopsided about her neck and chest. “Perhaps you can ask the Sphinx to update your wardrobe.”</p>
 
@@ -129,7 +130,7 @@
 
 <p class="para-en">“Why do you keep calling me <em>sir</em> if you aren’t going to do anything that I ask?”</p>
 
-<p class="para-vi-sub">“Thế sao cô bé cứ một điều thưa cô, hai điều thưa thuyền phó, trong khi chẳng bao giờ chịu phục tùng bất kỳ mệnh lệnh nào tôi đưa ra vậy hả?”</p>
+<p class="para-vi-sub">“Thế sao cô bé cứ gọi tôi là <i>thưa ngài</i> mãi trong khi chẳng bao giờ chịu làm bất kỳ điều gì tôi yêu cầu vậy hả?”</p>
 
 <p class="para-en">Voleta shifted her gaze from the mate’s hair to her face in the mirror. “I know it’s a conflict of interest, but I think we’ve handled it very well so far. You’re a superb first mate, and I look forward to following most of your orders for a very long time.”</p>
 
@@ -171,7 +172,8 @@
 
 <p class="para-vi-sub">Edith đưa tay lên ngửi lọn tóc mình, làm vẻ mặt nhăn nhó ghê tởm, rồi với chút tinh thần sảng khoái quen thuộc trỗi dậy, cô xua tay: “Được rồi, tất cả ra ngoài hết đi cho tôi nhờ.”</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Iren had not gone to sleep, though she had briefly collapsed on top of the bedding. She hadn’t even the energy to take off her clothes.</p>
 
@@ -183,11 +185,11 @@
 
 <p class="para-en">After two days of this, Iren nearly regretted discouraging Voleta from taking her exercise with the Sphinx. At least she knew the girl was safe.</p>
 
-<p class="para-vi-sub">Sau hai ngày ròng rã chịu đựng màn náo loạn ấy, Iren suýt nữa đã cảm thấy hối hận vì không để mặc cho Voleta ra ngoài leo trèo mạo hiểm cùng Nhân Sư. Ít nhất khi ấy cô còn biết chắc con bé không phá nát căn phòng này.</p>
+<p class="para-vi-sub">Sau hai ngày ròng rã chịu đựng màn náo loạn ấy, Iren suýt nữa đã cảm thấy hối hận vì không để mặc cho Voleta ra ngoài leo trèo mạo hiểm cùng Nhân Sư. Ít nhất khi ấy cô còn biết chắc con bé được an toàn.</p>
 
 <p class="para-en">Iren had just nodded off when she was awoken by the certainty that someone else was in her room. Calm as an early riser, she sat up and switched on the lamp at her bedside.</p>
 
-<p class="para-vi-sub">Iren vừa mới thiu thiu chìm vào trạng thái lơ mơ thì lập tức bị đánh thức bởi một linh cảm sắc lạnh: có một kẻ lạ mặt đang hiện diện ngay trong phòng ngủ của mình. Giữ trọn sự điềm tĩnh của một chiến binh dày dạn kinh nghiệm, cô từ từ ngồi dậy và vươn tay bật chiếc đèn ngủ đầu giường lên.</p>
+<p class="para-vi-sub">Iren vừa mới thiu thiu chìm vào trạng thái lơ mơ thì lập tức bị đánh thức bởi một linh cảm sắc lạnh: có một kẻ lạ mặt đang hiện diện ngay trong phòng ngủ của mình. Điềm tĩnh như một người dậy sớm, cô ngồi dậy và vươn tay bật chiếc đèn ngủ đầu giường lên.</p>
 
 <p class="para-en">The Sphinx stood by the chamber door: a long shadow under a little spur of reflected light. “What do you want?” The Sphinx’s voice was a tinny whisper.</p>
 
@@ -203,11 +205,11 @@
 
 <p class="para-en">Iren did her utmost to appear neither imposing nor unhappy, which was difficult given the preference of her features. The resulting expression was not quite civil, but it was as close as she would ever come. “Something’s wrong with me. I’d like you to fix it.”</p>
 
-<p class="para-vi-sub">Iren cố gắng điều chỉnh nét mặt để trông mình bớt phần hung dữ và đe dọa — một nỗ lực vô cùng khó khăn đối với cấu trúc gương mặt góc cạnh bẩm sinh của cô. Biểu cảm tạo thành tuy không mấy mềm mại, nhưng đó đã là mức độ nhã nhặn tối đa mà cô có thể thể hiện ra ngoài: “Bản thân tôi đang gặp phải một vấn đề bất ổn nghiêm trọng. Tôi muốn ngài ra tay sửa chữa nó giúp tôi.”</p>
+<p class="para-vi-sub">Iren cố gắng điều chỉnh nét mặt để trông mình bớt phần hung dữ và buồn bã — một nỗ lực vô cùng khó khăn đối với cấu trúc gương mặt góc cạnh bẩm sinh của cô. Biểu cảm tạo thành tuy không mấy mềm mại, nhưng đó đã là mức độ nhã nhặn tối đa mà cô có thể thể hiện ra ngoài: “Bản thân tôi đang gặp phải một vấn đề bất ổn nghiêm trọng. Tôi muốn ngài ra tay sửa chữa nó giúp tôi.”</p>
 
 <p class="para-en">“Sit down on the bed, please.” The amazon complied, and the Sphinx stood so close his cloak brushed her knees. “Now,” he continued, feeling the glands under her jaw. Iren found the hands disturbing. They were too small, almost childish, and yet hard as rock. “Tell me what needs <em>fixing</em>, as you say.”</p>
 
-<p class="para-vi-sub">“Làm ơn ngồi xuống mép giường đi.” Người nữ chiến binh ngoan ngoãn làm theo, và Nhân Sư tiến sát đến mức tà áo choàng của ngài chạm vào đầu gối cô. “Nào,” ngài tiếp tục, đôi bàn tay đeo găng vươn ra nắn nhẹ các hạch dưới xương hàm cô. Iren cảm thấy những cú chạm ấy vô cùng kỳ quặc: Đôi bàn tay ấy nhỏ nhắn đến lạ lùng, gần như kích thước tay của một đứa trẻ, nhưng các ngón tay lại cứng đanh như đá tảng. “Hãy nói rõ cho ta biết bộ phận nào trên cơ thể cô cần được <i>sửa chữa</i>, như lời cô vừa thốt ra?”</p>
+<p class="para-vi-sub">“Làm ơn ngồi xuống mép giường đi.” Người nữ chiến binh ngoan ngoãn làm theo, và Nhân Sư tiến sát đến mức tà áo choàng của ngài chạm vào đầu gối cô. “Nào,” ngài tiếp tục, đôi bàn tay vươn ra nắn nhẹ các hạch dưới xương hàm cô. Iren cảm thấy những cú chạm ấy vô cùng kỳ quặc: Đôi bàn tay ấy nhỏ nhắn đến lạ lùng, gần như kích thước tay của một đứa trẻ, nhưng các ngón tay lại cứng đanh như đá tảng. “Hãy nói rõ cho ta biết bộ phận nào trên cơ thể cô cần được <i>sửa chữa</i>, như lời cô vừa thốt ra?”</p>
 
 <p class="para-en">Iren squinted at her own face stretched across the mirror mask. “Are you a doctor?”</p>
 
@@ -295,7 +297,7 @@
 
 <p class="para-en">“I suppose. All right, I have a diagnosis for you. This is not like a stab wound: a local injury with radiating effects. It is almost the opposite of that, in fact. I think you are experiencing the onset of the cessation.”</p>
 
-<p class="para-vi-sub">“Ta đoán vậy. Được rồi, ta đã có chẩn đoán chính xác dành cho tình trạng của cô. Bệnh lý này hoàn toàn không giống như một vết thương do dao kiếm: một thương tổn thể xác cục bộ gây ra những phản ứng lan tỏa. Thực ra, cơ chế của nó gần như đối lập hoàn toàn. Ta kết luận rằng cô đang chính thức bước vào giai đoạn khởi đầu của thời kỳ tiền mãn kinh.”</p>
+<p class="para-vi-sub">“Ta đoán vậy. Được rồi, ta đã có chẩn đoán chính xác dành cho tình trạng của cô. Bệnh lý này hoàn toàn không giống như một vết thương do dao kiếm: một thương tổn thể xác cục bộ gây ra những phản ứng lan tỏa. Thực ra, cơ chế của nó gần như đối lập hoàn toàn. Ta kết luận rằng cô đang chính thức bước vào giai đoạn khởi đầu của thời kỳ mãn kinh.”</p>
 
 <p class="para-en">Iren blinked, thinking for a moment that the Sphinx had said <em>assassination</em>, but that wasn’t what he had said. “What’s that?”</p>
 
@@ -337,7 +339,8 @@
 
 <p class="para-vi-sub">“Ngẩng cao đầu lên đi, Iren. Cô vẫn còn một trọng trách vô cùng lớn lao phải gánh vác, và đó sẽ là một thử thách tâm lý đầy thú vị dành cho cô đấy: Bớt dùng búa đập phá lại, và mở rộng thêm lòng trắc ẩn bao dung ra.”</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Voleta found Iren sitting on the edge of her bed, her elbows on her knees, her face pointed at the carpet. She looked as still and pensive as a statue in a park.</p>
 
@@ -361,7 +364,7 @@
 
 <p class="para-en">“Oh, no, Iren. No, please don’t say that. You poor thing.” Voleta put her arms around Iren’s mountainous shoulders. “I love you. The captain loves you, Winters loves you, and you know how much Adam admired you. He followed you around like a puppy. I’m sure he’s going to miss you terribly. But I promise you, I’m not going anywhere. Me and you are as thick as thieves.”</p>
 
-<p class="para-vi-sub">“Ồ không, cô Iren! Xin cô đừng bao giờ thốt ra những lời bi quan như thế! Tội nghiệp cô quá!” Voleta lập tức lao tới, vòng hai cánh tay nhỏ nhắn ôm chặt lấy bờ vai vạm vỡ của người nữ chiến binh. “Cháu yêu quý cô vô cùng! Thuyền trưởng kính trọng cô, Mister Winters trân quý cô, và cô thừa biết Adam ngưỡng mộ cô đến nhường nào mà! Anh ấy lúc nào cũng lẽo đẽo đi theo sau cô như một chú cún con trung thành. Cháu tin chắc anh ấy đang nhớ cô khủng khiếp ngoài kia. Nhưng cháu xin thề với cô, cháu sẽ tuyệt đối không bao giờ rời bỏ cô đâu! Hai chúng ta sẽ mãi mãi gắn bó keo sơn như hình với bóng!”</p>
+<p class="para-vi-sub">“Ồ không, cô Iren! Xin cô đừng bao giờ thốt ra những lời bi quan như thế! Tội nghiệp cô quá!” Voleta lập tức lao tới, vòng hai cánh tay nhỏ nhắn ôm chặt lấy bờ vai vạm vỡ của người nữ chiến binh. “Cháu yêu quý cô vô cùng! Thuyền trưởng yêu quý cô, Mister Winters yêu quý cô, và cô thừa biết Adam ngưỡng mộ cô đến nhường nào mà! Anh ấy lúc nào cũng lẽo đẽo đi theo sau cô như một chú cún con trung thành. Cháu tin chắc anh ấy đang nhớ cô khủng khiếp ngoài kia. Nhưng cháu xin thề với cô, cháu sẽ tuyệt đối không bao giờ rời bỏ cô đâu! Hai chúng ta sẽ mãi mãi gắn bó keo sơn như hình với bóng!”</p>
 
 <p class="para-en">The amazon took a breath so deep it carried Voleta from her feet. She exhaled in a long, weakening stream and said, “I love you, too.”</p>
 

@@ -4,9 +4,9 @@
 
 <div class="epigraph">
   <p class="para-en">The essential lesson of the zoetrope is this: Movement, indeed all progress, even the passage of time, is an illusion. Life is the repetition of stillness.</p>
-  <p class="para-vi-sub"><i>Bài học cốt lõi của kính vạn hoa là thế này: Chuyển động, thực chất là mọi sự tiến bộ, thậm chí cả sự trôi qua của thời gian, chỉ là một ảo ảnh. Cuộc sống là sự lặp lại của tĩnh lặng.</i></p>
+  <p class="para-vi-sub">Bài học cốt lõi của thiết bị nghiệm ảnh động là thế này: Chuyển động, thực chất là mọi sự tiến bộ, thậm chí cả sự trôi qua của thời gian, chỉ là một ảo ảnh. Cuộc sống là sự lặp lại của tĩnh lặng.</p>
   <p class="para-en attribution">—<em>Zoetropes and Magic Lanterns: An Introduction to Moving Stills</em></p>
-  <p class="para-vi-sub attribution"><i>Theo Kính Vạn Hoa và Đèn Chiếu Phép: Nhập Môn Về Những Khung Hình Tĩnh Chuyển Động</i></p>
+  <p class="para-vi-sub attribution">—<i>Thiết Bị Nghiệm Ảnh Động và Đèn Chiếu Phép: Nhập Môn Về Những Khung Hình Tĩnh Chuyển Động</i></p>
 </div>
 
 <p class="para-en">Senlin’s excavation became a worming, and the worming became a burial as the tunnel buckled and collapsed.</p>
@@ -51,7 +51,7 @@
 
 <p class="para-en">He found the big tabby sitting with his white paws perched upon one of the volumes that had followed them down. Senlin retrieved it and read the title. “<em>Zoetropes and Magic Lanterns: An Introduction to Moving Stills.</em> My word. You found it,” Senlin said with unvarnished awe. The tabby blinked at him affectionately.</p>
 
-<p class="para-vi-sub">Anh thấy chú mèo mướp to lớn đang điềm nhiên ngồi liếm lông, hai bàn chân trước trắng muốt đặt vững chãi lên một trong những cuốn sách dày vừa rơi xuống cùng họ. Senlin cúi xuống nhặt lấy cuốn sách và đọc to nhan đề: “<i>Kính Vạn Hoa và Đèn Chiếu Phép: Nhập Môn Về Những Khung Hình Tĩnh Chuyển Động.</i> Lạy Chúa tôi… ngài đã tìm thấy nó thật rồi,” Senlin thốt lên với vẻ kinh ngạc chân thành. Chú mèo mướp khẽ chớp đôi mắt xanh nhìn anh đầy vẻ trìu mến.</p>
+<p class="para-vi-sub">Anh thấy chú mèo mướp to lớn đang ngồi, hai bàn chân trước trắng muốt đặt vững chãi lên một trong những cuốn sách dày vừa rơi xuống cùng họ. Senlin cúi xuống nhặt lấy cuốn sách và đọc to nhan đề: “<i>Thiết Bị Nghiệm Ảnh Động và Đèn Chiếu Phép: Nhập Môn Về Những Khung Hình Tĩnh Chuyển Động.</i> Lạy Chúa tôi… ngài đã tìm thấy nó thật rồi,” Senlin thốt lên với vẻ kinh ngạc chân thành. Chú mèo mướp khẽ chớp đôi mắt xanh lục nhìn anh đầy vẻ trìu mến.</p>
 
 <p class="para-en">“He really is a wonderful librarian,” the Sphinx said, taking the volume from Senlin’s suspended hand.</p>
 
@@ -67,7 +67,7 @@
 
 <p class="para-en">It felt unfair to have someone so enigmatic call him by his first name, though Senlin could hardly protest. “If it’s about the Crumb, I am cured of it. The visions have stopped.”</p>
 
-<p class="para-vi-sub">Thật không công bằng khi một thực thể bí ẩn lại gọi thẳng tên cúng cơm của mình một cách thân mật, dẫu cho Senlin khó lòng lên tiếng cự nự. “Nếu là chuyện về bột thuốc Crumb, tôi đã hoàn toàn khỏi bệnh rồi. Những cơn ảo ảnh đã chấm dứt dứt điểm.”</p>
+<p class="para-vi-sub">Thật không công bằng khi một thực thể bí ẩn lại gọi thẳng tên cúng cơm của mình một cách thân mật, dẫu cho Senlin khó lòng lên tiếng cự nự. “Nếu là chuyện về thuốc Crumb, tôi đã hoàn toàn khỏi bệnh rồi. Những cơn ảo ảnh đã chấm dứt dứt điểm.”</p>
 
 <p class="para-en">“Bravo. But, no, that’s not what I’ve come to talk to you about. I want to—” The Sphinx saw Senlin’s gaze flit to the portrait behind him. “Do you like it?”</p>
 
@@ -87,7 +87,7 @@
 
 <p class="para-en">“He has one of the strongest brows I’ve ever seen. It’s incredible, almost a turtle shell.” Senlin cupped his mouth and drew his hand down to his chin. It all felt a little surreal. A moment before he had been grappling with his mortality; now he was playing the art critic. Somehow it was easier to feign composure than to express his lingering distress. “I suppose he’s about sixty years old, though it’s difficult to tell. There’s nothing ostentatious about him: His collar, shirt, and boots are all quite practical. He looks the sort of fellow who would trim his own hair.” Senlin leaned nearer, studying the undertones of the skin. “I recognize the style. Is it an Ogier?”</p>
 
-<p class="para-vi-sub">“Người này sở hữu một vầng trán kiên nghị và phi thường bậc nhất mà tôi từng thấy. Thật đáng kinh ngạc, vầng trán ấy vững chãi tựa như một chiếc mai rùa vậy.” Senlin khum bàn tay quanh cằm rồi vuốt dọc xuống cổ. Mọi thứ diễn ra có phần hơi kỳ ảo: Mới một thoáng trước anh còn đang nghẹt thở giành giật sự sống với tử thần; giờ đây anh lại đang đóng vai một nhà phê bình hội họa đĩnh đạc. Dù sao thì việc giả vờ điềm tĩnh vẫn dễ chịu hơn nhiều so với việc phải phơi bày nỗi hoảng loạn vẫn còn vương vấn trong lòng. “Tôi phỏng đoán người này khoảng sáu mươi tuổi, dù rất khó để đoán định niên đại chính xác. Chẳng có chút gì phô trương hay kiểu cách ở con người này: Cổ áo, áo sơ mi thô và đôi bốt da đều mang tính thực dụng lao động rõ rệt. Ông ấy trông giống kiểu người sẽ tự tay dùng kéo cắt tóc cho mình.” Senlin rướn người lại gần hơn, săm soi những lớp màu ẩn sâu dưới nét cọ. “Tôi nhận ra phong cách quen thuộc này. Người mẫu này là một phu kiệu phải không?”</p>
+<p class="para-vi-sub">“Người này sở hữu một vầng trán kiên nghị và phi thường bậc nhất mà tôi từng thấy. Thật đáng kinh ngạc, vầng trán ấy vững chãi tựa như một chiếc mai rùa vậy.” Senlin khum bàn tay quanh cằm rồi vuốt dọc xuống cổ. Mọi thứ diễn ra có phần hơi kỳ ảo: Mới một thoáng trước anh còn đang nghẹt thở giành giật sự sống với tử thần; giờ đây anh lại đang đóng vai một nhà phê bình hội họa đĩnh đạc. Dù sao thì việc giả vờ điềm tĩnh vẫn dễ chịu hơn nhiều so với việc phải phơi bày nỗi hoảng loạn vẫn còn vương vấn trong lòng. “Tôi phỏng đoán người này khoảng sáu mươi tuổi, dù rất khó để đoán định niên đại chính xác. Chẳng có chút gì phô trương hay kiểu cách ở con người này: Cổ áo, áo sơ mi thô và đôi bốt da đều mang tính thực dụng lao động rõ rệt. Ông ấy trông giống kiểu người sẽ tự tay dùng kéo cắt tóc cho mình.” Senlin rướn người lại gần hơn, săm soi những lớp màu ẩn sâu dưới nét cọ. “Tôi nhận ra phong cách quen thuộc này. Đây có phải là tác phẩm của Ogier không?”</p>
 
 <p class="para-en">“It is.” Senlin could feel the Sphinx watching him closely.</p>
 
@@ -115,7 +115,7 @@
 
 <p class="para-en">“Don’t you recognize the stool?” the Sphinx said, touching the modest seat that stood by the desk. Senlin saw veneration in the act. This was not a museum after all; it was a shrine. “He was always moving. That’s why he had so few things. Everything he owned, everything you see here could be packed on a mule at a moment’s notice. He slept where the hods slept, and since their beds rose with the work, his did as well.”</p>
 
-<p class="para-vi-sub">“Cậu không nhận ra chiếc ghế đẩu kia sao?” Nhân Sư khẽ chạm bàn tay đeo găng vào chiếc ghế gỗ mộc đặt cạnh bàn làm việc. Senlin nhận thấy sự tôn kính thiêng liêng trong cử chỉ ấy. Rốt cuộc nơi đây không phải là một gian bảo tàng; đây là một ngôi điện thờ lưu niệm. “Ngài ấy luôn luôn di chuyển trên các công trường. Đó là lý do vì sao ngài có rất ít vật dụng cá nhân. Tất cả những gì ngài sở hữu, tất cả những gì cậu đang nhìn thấy trong căn phòng này, đều có thể chất gọn gàng lên lưng một con la chỉ trong chớp mắt. Ngài ấy ngủ ở nơi đám phu kiệu ngả lưng, và khi các tầng tháp dần nâng cao theo tiến độ xây dựng, chỗ ngả lưng của ngài cũng dâng cao theo.”</p>
+<p class="para-vi-sub">“Cậu không nhận ra chiếc ghế đẩu kia sao?” Nhân Sư khẽ chạm bàn tay vào chiếc ghế gỗ mộc đặt cạnh bàn làm việc. Senlin nhận thấy sự tôn kính thiêng liêng trong cử chỉ ấy. Rốt cuộc nơi đây không phải là một gian bảo tàng; đây là một ngôi điện thờ lưu niệm. “Ngài ấy luôn luôn di chuyển trên các công trường. Đó là lý do vì sao ngài có rất ít vật dụng cá nhân. Tất cả những gì ngài sở hữu, tất cả những gì cậu đang nhìn thấy trong căn phòng này, đều có thể chất gọn gàng lên lưng một con la chỉ trong chớp mắt. Ngài ấy ngủ ở nơi đám phu hồ ngả lưng, và khi các tầng tháp dần nâng cao theo tiến độ xây dựng, chỗ ngả lưng của ngài cũng dâng cao theo.”</p>
 
 <p class="para-en">“He toted around a portrait of himself?” Senlin said with a touch of levity, though he saw at once it was not appreciated.</p>
 
@@ -183,7 +183,7 @@
 
 <p class="para-en">“Why would you assume such a thing? Everyone I have met here has either become a hod, an outcast, or a corpse. Assuming anyone is well and looked after is just delusional!”</p>
 
-<p class="para-vi-sub">“Dựa vào đâu mà ngài lại dám phỏng đoán một điều lạc quan vô căn cứ đến vậy? Mọi số phận con người mà tôi từng giáp mặt trong Tòa Tháp này nếu không bị đày ải thành phu kiệu, thành kẻ lưu vong rách rưới, thì cũng đã biến thành một cái xác khô lạnh ngắt! Việc đinh ninh rằng một ai đó vẫn đang ‘khỏe mạnh và được chăm sóc chu đáo’ giữa cái địa ngục này thực chất chỉ là một ảo tưởng hoang đường!”</p>
+<p class="para-vi-sub">“Dựa vào đâu mà ngài lại dám phỏng đoán một điều lạc quan vô căn cứ đến vậy? Mọi số phận con người mà tôi từng giáp mặt trong Tòa Tháp này nếu không bị đày ải thành phu hồ, thành kẻ lưu vong rách rưới, thì cũng đã biến thành một cái xác khô lạnh ngắt! Việc đinh ninh rằng một ai đó vẫn đang ‘khỏe mạnh và được chăm sóc chu đáo’ giữa cái địa ngục này thực chất chỉ là một ảo tưởng hoang đường!”</p>
 
 <p class="para-en">The Sphinx rose up until he seemed to stand en pointe. The silver tuning fork he’d once used to smite a swarm of butterflies appeared in his hand. “Do not bark at me, Thomas Senlin. I will stop your heart.”</p>
 
@@ -231,7 +231,7 @@
 
 <p class="para-en">“Don’t be so sensitive, Tom. Enjoy the moment. Before you stands a wonder of the world: Ogier’s Zoetrope. You cannot fathom the kind of genius required to create such a thing. Sixty-four painted panels on which every touch of the brush, every tint of paint is exactly tuned to the next image in the sequence.”</p>
 
-<p class="para-vi-sub">“Đừng có quá mức nhạy cảm như thế, Tom. Hãy mở lòng tận hưởng khoảnh khắc lịch sử này đi. Đang sừng sững trước mặt cậu chính là một kỳ quan đích thực của thế giới: Cỗ máy zoetrope cơ học của họa sĩ Ogier. Cậu khó lòng mường tượng nổi tầm vóc thiên tài cần có để kiến tạo nên một tuyệt tác như thế này đâu. Sáu mươi bốn bức tranh sơn dầu vẽ tay hoàn toàn độc bản, mà từng nét cọ, từng sắc độ chuyển màu đều được tính toán và căn chỉnh hoàn hảo để khớp nối trơn tru với khung hình tiếp theo trong chuỗi chuyển động.”</p>
+<p class="para-vi-sub">“Đừng có quá mức nhạy cảm như thế, Tom. Hãy mở lòng tận hưởng khoảnh khắc lịch sử này đi. Đang sừng sững trước mặt cậu chính là một kỳ quan đích thực của thế giới: thiết bị nghiệm ảnh động của họa sĩ Ogier. Cậu khó lòng mường tượng nổi tầm vóc thiên tài cần có để kiến tạo nên một tuyệt tác như thế này đâu. Sáu mươi bốn bức tranh sơn dầu vẽ tay hoàn toàn độc bản, mà từng nét cọ, từng sắc độ chuyển màu đều được tính toán và căn chỉnh hoàn hảo để khớp nối trơn tru với khung hình tiếp theo trong chuỗi chuyển động.”</p>
 
 <p class="para-en">Senlin’s face tightened as he tried to imagine such a thing. “May I see it spin?”</p>
 
@@ -247,7 +247,7 @@
 
 <p class="para-en">An iron band divided the zoetrope into two hemispheres: The top half was slatted like a fence; the bottom contained a succession of cabinet doors, each emblazoned with a number plate, one to sixty-four. The Sphinx turned the wheel by hand until the number three stood before him. He opened the cabinet, extracted an empty wooden frame, and began the delicate work of mounting the masterpiece.</p>
 
-<p class="para-vi-sub">Một đai sắt khổng lồ chia cỗ máy zoetrope thành hai nửa bán cầu: Nửa trên bố trí các khe hở quan sát thẳng đứng san sát nhau tựa hàng rào gỗ; nửa dưới chứa một chuỗi các cánh cửa tủ nhỏ, mỗi cánh đều được gắn một tấm biển số bằng đồng, đánh số tuần tự từ một đến sáu mươi bốn. Nhân Sư dùng tay quay chiếc bánh đà kim loại cho đến khi cánh cửa mang con số ba hiện ra trước mặt. Ngài mở nắp tủ, rút chiếc khung gỗ rỗng ra và bắt đầu tỉ mỉ thực hiện thao tác căng bức họa vào giá kẹp.</p>
+<p class="para-vi-sub">Một đai sắt khổng lồ chia thiết bị nghiệm ảnh động thành hai nửa bán cầu: Nửa trên bố trí các khe hở quan sát thẳng đứng san sát nhau tựa hàng rào gỗ; nửa dưới chứa một chuỗi các cánh cửa tủ nhỏ, mỗi cánh đều được gắn một tấm biển số bằng đồng, đánh số tuần tự từ một đến sáu mươi bốn. Nhân Sư dùng tay quay chiếc bánh đà kim loại cho đến khi cánh cửa mang con số ba hiện ra trước mặt. Ngài mở nắp tủ, rút chiếc khung gỗ rỗng ra và bắt đầu tỉ mỉ thực hiện thao tác căng bức họa vào giá kẹp.</p>
 
 <p class="para-en">“If there’s even a single crease, it will spoil the effect,” the Sphinx said as he tightened the stretcher.</p>
 
@@ -351,7 +351,7 @@
 
 <p class="para-en">“I have wondered about her. It’s always struck me as a melancholy choice to have posed her facing away. I wonder why Ogier did it. She’s obviously just a child, and yet look how world-weary she seems. There’s something—<em>bereft</em> about her, isn’t there? Of course, I could be completely wrong. One thing I know about children: They’re more pensive than adults give them credit for. We often misread them badly.”</p>
 
-<p class="para-vi-sub">“Tôi từng ngẫm nghĩ rất nhiều về chi tiết này. Tôi luôn cảm thấy việc để cô bé quay lưng lại với người xem là một dụng ý nghệ thuật đượm buồn. Tôi tự hỏi vì sao Ogier lại lựa chọn góc nhìn ấy. Rõ ràng cô bé chỉ là một đứa trẻ ngây thơ, vậy mà nhìn bóng lưng ấy xem, trông cô bé mới mệt mỏi và cô độc làm sao trước cuộc đời. Có điều gì đó trống trải đến nhói lòng nơi đứa trẻ ấy, phải vậy không? Tất nhiên, tôi hoàn toàn có thể cảm nhận sai lầm. Nhưng một điều tôi đúc rút được sau bao năm làm thầy giáo: trẻ con thường trầm ngâm và mang nhiều tâm sự sâu kín hơn những gì người lớn hời hợt vẫn tưởng. Chúng ta thường hiểu lầm tâm hồn chúng một cách trầm trọng.”</p>
+<p class="para-vi-sub">“Tôi từng ngẫm nghĩ rất nhiều về chi tiết này. Tôi luôn cảm thấy việc để cô bé quay lưng lại với người xem là một dụng ý nghệ thuật đượm buồn. Tôi tự hỏi vì sao Ogier lại lựa chọn góc nhìn ấy. Rõ ràng cô bé chỉ là một đứa trẻ ngây thơ, vậy mà nhìn bóng lưng ấy xem, trông cô bé mới mệt mỏi và cô độc làm sao trước cuộc đời. Có điều gì đó <i>trống trải</i> đến nhói lòng nơi đứa trẻ ấy, phải vậy không? Tất nhiên, tôi hoàn toàn có thể cảm nhận sai lầm. Nhưng một điều tôi đúc rút được sau bao năm làm thầy giáo: trẻ con thường trầm ngâm và mang nhiều tâm sự sâu kín hơn những gì người lớn hời hợt vẫn tưởng. Chúng ta thường hiểu lầm tâm hồn chúng một cách trầm trọng.”</p>
 
 <p class="para-en">“True.”</p>
 
@@ -393,11 +393,12 @@
 
 <p class="para-vi-sub">“Mật mã để mở lối dẫn lên thiên đàng chứ thứ gì nữa,” Nhân Sư thản nhiên đáp. Đoạn phim chuyển động đột ngột dừng lại và hệ thống đèn chùm trên trần khán phòng đồng loạt bừng sáng trở lại. Senlin cảm thấy hơi mất phương hướng khi những hàng ghế nhung trắng muốt trống trải xung quanh hiện rõ trở lại. “Nào, bước theo ta, ta sẽ cho cậu chứng kiến tận mắt.”</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">In his former life, there had been little in the world Senlin loathed more than a theater lobby. The charmless corrals were filled with patrons who came and went with all the poise of a general panic. And though everyone was too busy elbowing one another into stanchions to pay anyone else’s appearance the slightest attention, this never stopped one and all from flaunting their station in life through the display of canes, cravats, brooches, décolletages, muffs, watch chains, perfumes, and professionally coached accents.</p>
 
-<p class="para-vi-sub">Trong cuộc đời cũ trước đây, có rất ít không gian mà Senlin căm ghét hơn khu vực sảnh chờ của các nhà hát kịch nghệ. Những chiếc chuồng quây ngột ngạt ấy lúc nào cũng nêm chặt những vị khách sang trọng ra vào với dáng vẻ đạo mạo giả tạo, chẳng khác nào một cuộc hỗn chiến quân sự hỗn loạn. Và mặc dù ai nấy đều quá bận rộn huých cùi chỏ vào nhau để chen lấn tới hàng rào chắn đến mức chẳng thèm bận tâm dù chỉ một cái liếc nhìn tới diện mạo của kẻ bên cạnh, điều đó chưa từng ngăn cản họ ra sức khoe mẽ địa vị xã hội thông qua việc phô trương gậy ba-toong bịt bạc, khăn choàng lụa, trâm cài ngọc, những bộ đầm dạ hội khoét sâu, tay áo viền lông thú, dây xích đồng hồ vàng, mùi nước hoa nồng nặc và giọng điệu quý tộc đã qua rèn giũa kiểu cách.</p>
+<p class="para-vi-sub">Trong cuộc đời cũ trước đây, có rất ít không gian mà Senlin căm ghét hơn khu vực sảnh chờ của các nhà hát kịch nghệ. Những chiếc chuồng quây ngột ngạt ấy lúc nào cũng nêm chặt những vị khách sang trọng ra vào với dáng vẻ đạo mạo giả tạo, chẳng khác nào một cuộc hỗn chiến quân sự hỗn loạn. Và mặc dù ai nấy đều quá bận rộn huých cùi chỏ vào nhau để chen lấn tới hàng rào chắn đến mức chẳng thèm bận tâm dù chỉ một cái liếc nhìn tới diện mạo của kẻ bên cạnh, điều đó chưa từng ngăn cản họ ra sức khoe mẽ địa vị xã hội thông qua việc phô trương gậy ba-toong bịt bạc, khăn choàng lụa, trâm cài ngọc, những bộ đầm dạ hội khoét sâu, ống giữ ấm tay bằng lông thú, dây xích đồng hồ vàng, mùi nước hoa nồng nặc và giọng điệu quý tộc đã qua rèn giũa kiểu cách.</p>
 
 <p class="para-en">So it was strange for him to stand in a lobby and feel so at ease.</p>
 
@@ -433,7 +434,7 @@
 
 <p class="para-en">The Sphinx laid his hand on Senlin’s shoulder. The contact made him shiver. Senlin turned to stare into his own distorted reflection. He could hear the Sphinx’s raspy breathing behind the mirror. “Tom, I am going to ask you to entertain an alternative view of the world. First, you’ll find it funny; then it will make you angry; then you’ll be frightened. It’s all perfectly natural. It is the feeling of discovery, and it grows more unsettling the older we get. I want you to persevere.”</p>
 
-<p class="para-vi-sub">Nhân Sư khẽ đặt một bàn tay đeo găng lên bờ vai Senlin. Cú chạm cơ khí ấy khiến anh thoáng rùng mình ớn lạnh. Senlin quay đầu lại để nhìn chằm chằm vào chính gương mặt biến dạng của mình đang phản chiếu trên chiếc mặt nạ gương lõm. Anh có thể nghe rất rõ tiếng thở khò khè của Nhân Sư phát ra từ phía sau lớp kim loại: “Tom, ta chuẩn bị yêu cầu cậu tiếp nhận một cách nhìn nhận hoàn toàn mới về thế giới này. Thoạt đầu, cậu sẽ thấy nó thật khôi hài nực cười; rồi nó sẽ khiến cậu nổi trận lôi đình; và sau đó cậu sẽ cảm thấy khiếp sợ tột cùng. Tất cả những phản ứng ấy đều hoàn toàn tự nhiên. Đó chính là bản chất của sự khai sáng, và cảm giác ấy càng trở nên đáng sợ hơn khi chúng ta già đi. Ta muốn cậu hãy kiên nhẫn lắng nghe.”</p>
+<p class="para-vi-sub">Nhân Sư khẽ đặt một bàn tay lên bờ vai Senlin. Cú chạm ấy khiến anh thoáng rùng mình ớn lạnh. Senlin quay đầu lại để nhìn chằm chằm vào chính gương mặt biến dạng của mình đang phản chiếu trên chiếc mặt nạ gương lõm. Anh có thể nghe rất rõ tiếng thở khò khè của Nhân Sư phát ra từ phía sau lớp kim loại: “Tom, ta chuẩn bị yêu cầu cậu tiếp nhận một cách nhìn nhận hoàn toàn mới về thế giới này. Thoạt đầu, cậu sẽ thấy nó thật khôi hài nực cười; rồi nó sẽ khiến cậu nổi trận lôi đình; và sau đó cậu sẽ cảm thấy khiếp sợ tột cùng. Tất cả những phản ứng ấy đều hoàn toàn tự nhiên. Đó chính là bản chất của sự khai sáng, và cảm giác ấy càng trở nên đáng sợ hơn khi chúng ta già đi. Ta muốn cậu hãy kiên nhẫn lắng nghe.”</p>
 
 <p class="para-en">Senlin squared his shoulders. “All right. Enlighten me.”</p>
 
@@ -481,7 +482,7 @@
 
 <p class="para-en">“You cannot. It was not meant to be a tower, a stratum of senseless competition and oppression, a structure that requires war to renew it like a forest needs fire to prosper. What a barbaric thing! The Brick Layer aspired to better. He knew harmony was not a symptom of plenty, or political climate, or even that crushing stalemate your kings call <em>peace</em>. Harmony is the result of purpose. So the bridge was imagined, and construction begun.”</p>
 
-<p class="para-vi-sub">“Cậu vẫn chưa chịu hiểu ra đại cục. Nơi này thuở ban đầu không hề được định hình để trở thành một ngọn tháp tù túng — một xã hội phân tầng của sự cạnh tranh đẫm máu và áp bức nô dịch vô nghĩa, một cấu trúc quái thai đòi hỏi phải có chiến tranh tàn sát để tự làm mới mình hệt như một cánh rừng già cần hỏa hoạn để tái sinh. Thật là một sự man rợ tột cùng! Người Đặt Gạch năm xưa đã khao khát những lý tưởng cao đẹp hơn thế gấp ngàn lần. Ngài ấy thấu hiểu sâu sắc rằng sự hòa hợp xã hội không phải là kết quả tự nhiên của sự sung túc vật chất, càng không phải do các thể chế chính trị ban phát, hay thậm chí là trạng thái bế tắc nghiền nát lẫn nhau mà đám vua chúa hạ giới các người vẫn trơ trẽn gọi là <i>hòa bình</i>. Sự hòa hợp đích thực là kết tinh của một mục đích chung vĩ đại. Thế nên ý niệm về Cây Cầu đã được thai nghén trong tâm tưởng, và đại công trình xây dựng đã chính thức bắt đầu.”</p>
+<p class="para-vi-sub">“Cậu không thể cãi được. Nơi này thuở ban đầu không hề được định hình để trở thành một ngọn tháp tù túng — một xã hội phân tầng của sự cạnh tranh đẫm máu và áp bức nô dịch vô nghĩa, một cấu trúc quái thai đòi hỏi phải có chiến tranh tàn sát để tự làm mới mình hệt như một cánh rừng già cần hỏa hoạn để tái sinh. Thật là một sự man rợ tột cùng! Người Đặt Gạch năm xưa đã khao khát những lý tưởng cao đẹp hơn thế gấp ngàn lần. Ngài ấy thấu hiểu sâu sắc rằng sự hòa hợp xã hội không phải là kết quả tự nhiên của sự sung túc vật chất, càng không phải do các thể chế chính trị ban phát, hay thậm chí là trạng thái bế tắc nghiền nát lẫn nhau mà đám vua chúa hạ giới các người vẫn trơ trẽn gọi là <i>hòa bình</i>. Sự hòa hợp đích thực là kết tinh của một mục đích chung vĩ đại. Thế nên ý niệm về Cây Cầu đã được thai nghén trong tâm tưởng, và đại công trình xây dựng đã chính thức bắt đầu.”</p>
 
 <p class="para-en">“But what happened? If this is truly a bridge, why didn’t he finish it?”</p>
 
@@ -489,7 +490,7 @@
 
 <p class="para-en">The Sphinx turned his face away. “He came to the limit of his day’s technology. He came to the limit of his life. He realized that years—decades—would be required to develop the understanding, the expertise, necessary to continue the work. The halt was supposed to be temporary, a time of invention, research, and preparation. Instead, men took the opportunity to lay their stakes, to shore up their power, and to demean the hod. Thus, the unfinished bridge became a finished but unworthy tower.”</p>
 
-<p class="para-vi-sub">Nhân Sư lặng lẽ quay mặt đi hướng khác: “Bởi vì ngài ấy đã chạm tới giới hạn công nghệ của thời đại mình. Và ngài ấy đã chạm tới giới hạn hữu hạn của một kiếp người. Ngài ấy nhận thức được rằng nhân loại sẽ cần đến nhiều năm, thậm chí nhiều thập kỷ đằng đẵng, để phát triển tri thức, tích lũy sự thấu suốt và trình độ chuyên môn — những điều kiện tiên quyết bắt buộc phải có để tiếp tục nâng cao nhịp cầu. Khoảng lặng dừng lại ấy lẽ ra chỉ mang tính tạm thời, là quãng thời gian thiêng liêng dành cho các phát minh, nghiên cứu khoa học và chuẩn bị nguồn lực. Thế nhưng, con người phàm tục lại chớp lấy cơ hội ngưng trệ ấy để cắm cọc phân chia lãnh thổ, để củng cố quyền lực độc tài của các dòng tộc, và để ra sức đày đọa hạ nhục đám phu kiệu khổ sai. Cứ như thế qua bao thế hệ, một cây cầu thiên hà dở dang đã bị biến chất thành một ngọn tháp hoàn thiện nhưng ô uế và suy đồi.”</p>
+<p class="para-vi-sub">Nhân Sư lặng lẽ quay mặt đi hướng khác: “Bởi vì ngài ấy đã chạm tới giới hạn công nghệ của thời đại mình. Và ngài ấy đã chạm tới giới hạn hữu hạn của một kiếp người. Ngài ấy nhận thức được rằng nhân loại sẽ cần đến nhiều năm, thậm chí nhiều thập kỷ đằng đẵng, để phát triển tri thức, tích lũy sự thấu suốt và trình độ chuyên môn — những điều kiện tiên quyết bắt buộc phải có để tiếp tục nâng cao nhịp cầu. Khoảng lặng dừng lại ấy lẽ ra chỉ mang tính tạm thời, là quãng thời gian thiêng liêng dành cho các phát minh, nghiên cứu khoa học và chuẩn bị nguồn lực. Thế nhưng, con người phàm tục lại chớp lấy cơ hội ngưng trệ ấy để cắm cọc phân chia lãnh thổ, để củng cố quyền lực độc tài của các dòng tộc, và để ra sức đày đọa hạ nhục đám phu hồ khổ sai. Cứ như thế qua bao thế hệ, một cây cầu thiên hà dở dang đã bị biến chất thành một ngọn tháp hoàn thiện nhưng ô uế và suy đồi.”</p>
 
 <p class="para-en">Senlin bit his tongue, but he wanted to say it didn’t matter what the Brick Layer had envisioned; it only mattered what he had built. And that was the Tower: the very thing the Sphinx blamed but refused to take responsibility for.</p>
 
@@ -517,7 +518,7 @@
 
 <p class="para-en">“Generations of war and turmoil have dimmed the memories of many men. The ringdoms have forgotten their promise. For years, I have watched carefully, and I have only intervened when a panel was threatened by obscurity or neglect.”</p>
 
-<p class="para-vi-sub">“Nhiều thế hệ chiến tranh tàn phá và hỗn loạn đẫm máu đã xóa sạch ký ức thiêng liêng của nhân loại. Các Lãnh địa Vành Đai đã sớm bội ước và lãng quên lời minh thệ tổ tiên. Trong suốt hàng thế kỷ qua, ta đã kiên nhẫn quan sát, và ta chỉ đích thân ra tay can thiệp mỗi khi một bức tranh đứng trước nguy cơ bị thiêu rụi trong sự ngu muội hoặc bị chôn vùi trong quên lãng.”</p>
+<p class="para-vi-sub">“Nhiều thế hệ chiến tranh tàn phá và hỗn loạn đẫm máu đã xóa sạch ký ức thiêng liêng của nhân loại. Các Lãnh địa Vành Đai đã sớm bội ước và lãng quên lời minh thệ tổ tiên. Trong nhiều năm qua, ta đã cẩn thận quan sát, và ta chỉ đích thân ra tay can thiệp mỗi khi một bức tranh đứng trước nguy cơ bị thiêu rụi trong sự ngu muội hoặc bị chôn vùi trong quên lãng.”</p>
 
 <p class="para-en">“Then you would open the vault yourself? Whatever is in there, whatever the catalyst is, you would unbox it on your own?”</p>
 
@@ -533,7 +534,7 @@
 
 <p class="para-en">“You may think you know him, but you do not. He means to lock us out, to keep the work from continuing. This rebellion he stirs is not for the good of the hod. He doesn’t care about them, not really. He is a cynic who would rather preside over ruin than see our race ascend.”</p>
 
-<p class="para-vi-sub">“Cậu ngây thơ tưởng rằng mình đã nhìn thấu tim đen của hắn, nhưng thực chất cậu chẳng hiểu gì về dã tâm của con người đó cả! Hắn rắp tâm đánh sập trật tự của chúng ta, chặn đứng vĩnh viễn đại công trình tiến lên các vì sao. Cuộc bạo loạn mà hắn đang kích động hoàn toàn không phải vì mưu cầu hạnh phúc cho đám phu kiệu hay những kẻ lưu đày trên Con Đường Đen. Hắn chẳng hề đoái hoài gì đến sinh mạng của họ đâu! Hắn chỉ là một kẻ hoài nghi bệnh hoạn, thà chấp nhận làm bạo chúa cai trị một đống tro tàn đổ nát còn hơn là chứng kiến giống loài này vươn mình bay lên giải thoát.”</p>
+<p class="para-vi-sub">“Cậu ngây thơ tưởng rằng mình đã nhìn thấu tim đen của hắn, nhưng thực chất cậu chẳng hiểu gì về dã tâm của con người đó cả! Hắn muốn khóa chúng ta ở ngoài, ngăn không cho đại công trình tiếp tục. Cuộc bạo loạn mà hắn đang kích động hoàn toàn không phải vì mưu cầu hạnh phúc cho đám phu hồ. Hắn chẳng hề đoái hoài gì đến sinh mạng của họ đâu! Hắn chỉ là một kẻ hoài nghi bệnh hoạn, thà chấp nhận làm bạo chúa cai trị một đống tro tàn đổ nát còn hơn là chứng kiến giống loài này vươn mình bay lên giải thoát.”</p>
 
 <p class="para-en">“He doesn’t think much better of you.”</p>
 
@@ -545,7 +546,7 @@
 
 <p class="para-en">“I sympathize with some of his sentiments, but his methods are wicked. He tried to kill my friends; he tried to kill me. He appointed himself judge and jury of the hods and apparently hasn’t any conscience against capital punishment. He’s trained his followers to systematically blot out perfectly good books, for heaven’s sake. No, I wasn’t charmed!”</p>
 
-<p class="para-vi-sub">“Tôi có phần đồng cảm với nỗi thống khổ và sự phẫn uất của tầng lớp dưới đáy mà hắn đại diện, nhưng phương thức tàn bạo của hắn thì hoàn toàn đê hèn và ghê tởm! Hắn đã nhẫn tâm tìm cách sát hại những người bạn của tôi; hắn đã lạnh lùng mưu toan đoạt mạng tôi. Hắn tự phong cho mình quyền năng làm quan tòa kiêm đao phủ của đám phu kiệu và chẳng hề mảy may cắn rứt lương tâm khi ban phát những án tử hình tàn khốc. Lạy Chúa tôi, hắn thậm chí còn đào tạo cả một đội ngũ tín đồ chỉ để ngày đêm cạo xóa và tiêu hủy tri thức trong những cuốn sách vô giá! Không, tôi tuyệt đối chưa từng bị hắn làm cho mê muội!”</p>
+<p class="para-vi-sub">“Tôi có phần đồng cảm với nỗi thống khổ và sự phẫn uất của tầng lớp dưới đáy mà hắn đại diện, nhưng phương thức tàn bạo của hắn thì hoàn toàn đê hèn và ghê tởm! Hắn đã nhẫn tâm tìm cách sát hại những người bạn của tôi; hắn đã lạnh lùng mưu toan đoạt mạng tôi. Hắn tự phong cho mình quyền năng làm quan tòa kiêm đao phủ của đám phu hồ và chẳng hề mảy may cắn rứt lương tâm khi ban phát những án tử hình tàn khốc. Lạy Chúa tôi, hắn thậm chí còn đào tạo cả một đội ngũ tín đồ chỉ để ngày đêm cạo xóa và tiêu hủy tri thức trong những cuốn sách vô giá! Không, tôi tuyệt đối chưa từng bị hắn làm cho mê muội!”</p>
 
 <p class="para-en">“He calls it meditation, all that scribbling. Back to front so they never accidentally read a word, until after a while, the words start to lose their meaning; they become abstract shapes. He wants his followers to unlearn the act of reading and thought.”</p>
 
@@ -557,7 +558,7 @@
 
 <p class="para-en">“I cannot afford to be a myth any longer. I must reassert my influence. We must act. We must aspire. The time has come for you to go to Pelphia and infiltrate the ranks of the hods.”</p>
 
-<p class="para-vi-sub">“Thời kỳ ta có thể an phận ẩn mình làm một huyền thoại vô hình đã chấm dứt rồi. Ta bắt buộc phải tái khẳng định quyền năng và tầm ảnh hưởng tối thượng của mình lên thế giới này. Chúng ta phải hành động quyết liệt. Chúng ta phải nuôi dưỡng khát vọng lớn lao. Đã đến lúc cậu phải lên đường đến Pelphia và thâm nhập sâu vào hàng ngũ của đám phu kiệu.”</p>
+<p class="para-vi-sub">“Thời kỳ ta có thể an phận ẩn mình làm một huyền thoại vô hình đã chấm dứt rồi. Ta bắt buộc phải tái khẳng định quyền năng và tầm ảnh hưởng tối thượng của mình lên thế giới này. Chúng ta phải hành động quyết liệt. Chúng ta phải nuôi dưỡng khát vọng lớn lao. Đã đến lúc cậu phải lên đường đến Pelphia và thâm nhập sâu vào hàng ngũ của đám phu hồ.”</p>
 
 <p class="para-en">“But why me? You think me an incompetent dupe.”</p>
 

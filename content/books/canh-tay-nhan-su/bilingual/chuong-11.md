@@ -3,12 +3,10 @@
 # Chương Mười
 
 <div class="epigraph">
-  <p class="para-en">In the natural world there are two varieties of awe: the carnal awe associated with reproduction, and the hypnotic awe experienced by the prey of certain predators, such as the stoat.</p>
-  <p class="para-vi-sub"><i>Trong thế giới tự nhiên có hai dạng thức kinh ngạc: nỗi kinh ngạc xác thịt gắn liền với sự sinh sản, và nỗi kinh ngạc mang tính thôi miên mà con mồi của một số loài săn mồi, chẳng hạn như chồn ác, phải trải qua.</i></p>
-  <p class="para-en">After years of observation, I am still not sure which variety of awe the Tower inspires.</p>
-  <p class="para-vi-sub"><i>Sau nhiều năm quan sát, tôi vẫn chưa chắc chắn Tháp khơi gợi dạng thức kinh ngạc nào.</i></p>
+  <p class="para-en">In the natural world there are two varieties of awe: the carnal awe associated with reproduction, and the hypnotic awe experienced by the prey of certain predators, such as the stoat. After years of observation, I am still not sure which variety of awe the Tower inspires.</p>
+  <p class="para-vi-sub">Trong thế giới tự nhiên có hai dạng thức kinh ngạc: nỗi kinh ngạc xác thịt gắn liền với sự sinh sản, và nỗi kinh ngạc mang tính thôi miên mà con mồi của một số loài săn mồi, chẳng hạn như chồn ác, phải trải qua. Sau nhiều năm quan sát, tôi vẫn chưa chắc chắn Tháp khơi gợi dạng thức kinh ngạc nào.</p>
   <p class="para-en attribution">—<em>Reflections on a Pillar</em>, John Clark</p>
-  <p class="para-vi-sub attribution"><i>Suy ngẫm về một trụ cột, John Clark</i></p>
+  <p class="para-vi-sub attribution">—<i>Suy ngẫm về một trụ cột</i>, John Clark</p>
 </div>
 
 <p class="para-en">Voleta Boreas had never been one for daydreams or idle reflection. Why anyone would pretend to be elsewhere when there was so much of the present to experience was an absolute mystery to her. She disliked sleep, too, for similar reasons. Sleep was like an eclipse: an unsettling interruption of a perfectly good day. She did nap, but only in precarious spots, on rails, prows, and in the rigging, because it was impossible to sleep deeply while balanced on an edge. She was vigilant, tireless, and constantly seeking novelty.</p>
@@ -21,11 +19,11 @@
 
 <p class="para-en">From the moment they had alighted from the Port of Goll, she had made it her business to keep the crew of the <em>Stone Cloud</em> safe from ambush. She possessed a singular talent for peering into the gnat swarm of merchants, cruisers, warships, and tourists and identifying trouble while it was still distant and evadable.</p>
 
-<p class="para-vi-sub">Từ khoảnh khắc họ rời khỏi Cảng Goll, cô đã coi việc bảo vệ thủy thủ đoàn tàu Mây Đá khỏi các cuộc phục kích là nhiệm vụ của riêng mình. Cô sở hữu một tài năng kỳ lạ trong việc nhìn thấu đám đông nhung nhúc các thương gia, tàu tuần dương, tàu chiến và du khách, để rồi nhận diện ra rắc rối khi nó vẫn còn ở khoảng cách xa và có thể né tránh được.</p>
+<p class="para-vi-sub">Từ khoảnh khắc họ rời khỏi Cảng Goll, cô đã coi việc bảo vệ thủy thủ đoàn tàu <i>Stone Cloud</i> khỏi các cuộc phục kích là nhiệm vụ của riêng mình. Cô sở hữu một tài năng kỳ lạ trong việc nhìn thấu đám đông nhung nhúc các thương gia, tàu tuần dương, tàu chiến và du khách, để rồi nhận diện ra rắc rối khi nó vẫn còn ở khoảng cách xa và có thể né tránh được.</p>
 
 <p class="para-en">Spotting pirates was an art. Just as any shell could be home to a hermit crab, any ship could be a pirate ship. (They were proof enough of that!) Despite the insistence of countless adventure stories, pirates never flew black banners or bony flags. They often looked quite innocent. The only reliable way to separate the pirates from the law-abiding public was to mark their course. Ships that prowled in circles, or shadowed other ships, or leapt rapidly between currents made her suspicious. If such a vessel ever veered to intercept the <em>Cloud</em>, Voleta would call for a course change, and they would escape before the trap could be sprung.</p>
 
-<p class="para-vi-sub">Phát hiện cướp biển là một nghệ thuật. Cũng giống như bất kỳ chiếc vỏ ốc nào cũng có thể là nhà của một con cua ẩn sĩ, bất kỳ con tàu nào cũng có thể là một con tàu cướp biển. Bản thân họ là minh chứng quá đủ cho điều đó! Bất chấp sự khẳng định của vô số câu chuyện phiêu lưu, cướp biển không bao giờ treo cờ đen hay cờ hình xương xẩu. Trông chúng thường hết sức vô hại. Cách duy nhất đáng tin cậy để tách biệt bọn cướp biển khỏi những công dân tuân thủ luật pháp là đánh dấu hải trình của chúng. Những con tàu lảng vảng theo hình vòng tròn, hoặc bám theo các con tàu khác, hoặc lao nhanh qua các luồng gió khiến cô nghi ngờ. Nếu một chiếc tàu như vậy bẻ lái để chặn tàu Mây Đá, Voleta sẽ yêu cầu đổi hướng, và họ sẽ trốn thoát trước khi cái bẫy kịp sập xuống.</p>
+<p class="para-vi-sub">Phát hiện cướp biển là một nghệ thuật. Cũng giống như bất kỳ chiếc vỏ ốc nào cũng có thể là nhà của một con cua ẩn sĩ, bất kỳ con tàu nào cũng có thể là một con tàu cướp biển. Bản thân họ là minh chứng quá đủ cho điều đó! Bất chấp sự khẳng định của vô số câu chuyện phiêu lưu, cướp biển không bao giờ treo cờ đen hay cờ hình xương xẩu. Trông chúng thường hết sức vô hại. Cách duy nhất đáng tin cậy để tách biệt bọn cướp biển khỏi những công dân tuân thủ luật pháp là đánh dấu hải trình của chúng. Những con tàu lảng vảng theo hình vòng tròn, hoặc bám theo các con tàu khác, hoặc lao nhanh qua các luồng gió khiến cô nghi ngờ. Nếu một chiếc tàu như vậy bẻ lái để chặn tàu <i>Stone Cloud</i>, Voleta sẽ yêu cầu đổi hướng, và họ sẽ trốn thoát trước khi cái bẫy kịp sập xuống.</p>
 
 <p class="para-en">Though it wasn’t just pirates she had to worry about.</p>
 
@@ -45,13 +43,14 @@
 
 <p class="para-en">Fortunately for them, the <em>Ararat</em> cast a unique silhouette—like a pillbox hanging from three black plums—which made it easy to identify. The <em>Stone Cloud</em>, on the other hand, was innocuous and easily overlooked. Voleta had spent many hours on the soft crown of the ship’s envelope seated in a dimple of warm silk, watching the skies for that awful profile. She had spotted the <em>Ararat</em> in the distance on several occasions, and they had taken the precaution of ducking inside a cloud for a few hours. The evasions had become almost routine.</p>
 
-<p class="para-vi-sub">May mắn cho họ, chiếc <i>Ararat</i> có một hình bóng độc nhất vô nhị, giống như một chiếc hộp đựng thuốc treo lủng lẳng từ ba quả mận đen, giúp việc nhận diện trở nên dễ dàng. Ngược lại, tàu Mây Đá lại vô hại và rất dễ bị bỏ qua. Voleta đã dành nhiều giờ liền trên phần đỉnh mềm mại của lớp vỏ bọc khí cầu, ngồi trong một chỗ lõm bằng lụa ấm áp, quan sát bầu trời để tìm kiếm dáng hình khủng khiếp đó. Cô đã phát hiện ra chiếc <i>Ararat</i> ở đằng xa trong vài dịp, và họ đã cẩn thận luồn lách vào bên trong một đám mây trong vài giờ đồng hồ. Những cuộc né tránh ấy dần trở thành một thói quen.</p>
+<p class="para-vi-sub">May mắn cho họ, chiếc <i>Ararat</i> có một hình bóng độc nhất vô nhị, giống như một chiếc hộp đựng thuốc treo lủng lẳng từ ba quả mận đen, giúp việc nhận diện trở nên dễ dàng. Ngược lại, tàu <i>Stone Cloud</i> lại vô hại và rất dễ bị bỏ qua. Voleta đã dành nhiều giờ liền trên phần đỉnh mềm mại của bầu khí, ngồi trong một chỗ lõm bằng lụa ấm áp, quan sát bầu trời để tìm kiếm dáng hình khủng khiếp đó. Cô đã phát hiện ra chiếc <i>Ararat</i> ở đằng xa trong vài dịp, và họ đã cẩn thận luồn lách vào bên trong một đám mây trong vài giờ đồng hồ. Những cuộc né tránh ấy dần trở thành một thói quen.</p>
 
 <p class="para-en">Yet, today was far from routine. Today, for the first time in memory, Voleta daydreamed.</p>
 
 <p class="para-vi-sub">Thế nhưng, ngày hôm nay lại chẳng hề quen thuộc chút nào. Hôm nay, lần đầu tiên trong ký ức, Voleta lại mơ mộng.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">It was Squit’s fault. The squirrel loved to be chased, and Voleta loved to oblige her, especially when everyone else aboard was in a foul mood, which they inexplicably had been since returning with sacks of books from the flying cottage. While the rest of the crew grumped below, Voleta pursued the flying squirrel through the rigging.</p>
 
@@ -59,7 +58,7 @@
 
 <p class="para-en">For nearly a half hour, Squit eluded her with ease. After a great deal of effort, Voleta managed to herd the wily thing onto the top of the envelope. The squirrel’s paws drummed across the balloon like fingers on a tabletop. Voleta reached for her, but rather than retreat, Squit darted forward, ran up her sleeve, popped out her collar, and tickled up her neck into her hair. It felt like an electric jolt had run up her arm and out the top of her head.</p>
 
-<p class="para-vi-sub">Suốt gần nửa giờ đồng hồ, Squit dễ dàng tránh né cô. Sau rất nhiều nỗ lực, Voleta cuối cùng cũng dồn được sinh vật ranh mãnh ấy lên đỉnh của lớp vỏ khí cầu. Những chiếc chân của con sóc khua lộc cộc trên vỏ khí cầu giống như ngón tay gõ trên mặt bàn. Voleta với tay bắt nó, nhưng thay vì lùi lại, Squit lao vút về phía trước, chạy ngược lên ống tay áo của cô, chui tót ra ở cổ áo và ngoe nguẩy lên cổ rồi luồn vào mái tóc cô. Cảm giác giống như có một luồng điện chạy dọc cánh tay rồi phóng lên đỉnh đầu.</p>
+<p class="para-vi-sub">Suốt gần nửa giờ đồng hồ, Squit dễ dàng tránh né cô. Sau rất nhiều nỗ lực, Voleta cuối cùng cũng dồn được sinh vật ranh mãnh ấy lên đỉnh của bầu khí. Những chiếc chân của con sóc khua lộc cộc trên bầu khí giống như ngón tay gõ trên mặt bàn. Voleta với tay bắt nó, nhưng thay vì lùi lại, Squit lao vút về phía trước, chạy ngược lên ống tay áo của cô, chui tót ra ở cổ áo và ngoe nguẩy lên cổ rồi luồn vào mái tóc cô. Cảm giác giống như có một luồng điện chạy dọc cánh tay rồi phóng lên đỉnh đầu.</p>
 
 <p class="para-en">Exhausted and exhilarated, she threw herself down onto the voluminous mattress. Squit curled into a ball inside her tresses and quickly fell asleep. Voleta lay in a daze, staring up at the naked sky.</p>
 
@@ -71,7 +70,7 @@
 
 <p class="para-en">She saw Rodion, her old ringmaster and pimp, standing over her in the dark while she pretended to sleep in her cot. The other girls slept in big, plush beds with fine linen sheets, but they had to share them with horrible men who seemed to be digging at the floors of their own hidden cages. She did not envy those girls. Her own cot, tucked in a corner of her changing room backstage at the Steam Pipe, was a privilege of her stardom. But her fame did not protect her from Rodion’s lust. She knew what he was thinking as he lurked in her room because he had often told her of his vile dilemma. He’d say, “I can’t decide if I should sell you or spend you myself.”</p>
 
-<p class="para-vi-sub">Cô nhìn thấy Rodion, lão chủ gánh xiếc kiêm bảo kê cũ của mình, đang đứng lù lù trên đầu trong bóng tối trong lúc cô vờ như đang ngủ trên chiếc giường vải. Những cô gái khác ngủ trên những chiếc giường lớn, êm ái với ga trải giường bằng vải lanh thượng hạng, nhưng họ lại phải chia sẻ chúng với những người đàn ông gớm ghiếc, trông như thể đang đào bới những tầng sâu trong chính lồng giam giấu kín của họ. Cô không hề ghen tị với những cô gái đó. Chiếc giường vải của riêng cô, nằm khuất trong một góc phòng thay đồ phía sau sân khấu tại rạp Ống Hơi, là một đặc quyền nhờ sự nổi tiếng của cô. Nhưng danh tiếng lại chẳng thể bảo vệ cô khỏi dục vọng của Rodion. Cô biết lão đang nghĩ gì khi cứ lảng vảng trong phòng cô, bởi lão từng nhiều lần kể cho cô nghe về tình thế tiến thoái lưỡng nan đê tiện của mình. Lão hay nói rằng: “Ta không thể quyết định nên bán em hay tự mình thưởng thức em nữa.”</p>
+<p class="para-vi-sub">Cô nhìn thấy Rodion, lão chủ gánh xiếc kiêm bảo kê cũ của mình, đang đứng lù lù trên đầu trong bóng tối trong lúc cô vờ như đang ngủ trên chiếc giường vải. Những cô gái khác ngủ trên những chiếc giường lớn, êm ái với ga trải giường bằng vải lanh thượng hạng, nhưng họ lại phải chia sẻ chúng với những người đàn ông gớm ghiếc, trông như thể đang đào bới những tầng sâu trong chính lồng giam giấu kín của họ. Cô không hề ghen tị với những cô gái đó. Chiếc giường vải của riêng cô, nằm khuất trong một góc phòng thay đồ phía sau sân khấu tại quán Steam Pipe, là một đặc quyền nhờ sự nổi tiếng của cô. Nhưng danh tiếng lại chẳng thể bảo vệ cô khỏi dục vọng của Rodion. Cô biết lão đang nghĩ gì khi cứ lảng vảng trong phòng cô, bởi lão từng nhiều lần kể cho cô nghe về tình thế tiến thoái lưỡng nan đê tiện của mình. Lão hay nói rằng: “Ta không thể quyết định nên bán em hay tự mình thưởng thức em nữa.”</p>
 
 <p class="para-en">She had lain listening to him pant for hours.</p>
 
@@ -83,7 +82,7 @@
 
 <p class="para-en">She could not believe it. She stuck out her arm, blocking the fortress-like gondola with her thumb, and then blinked her eyes back and forth, calculating the distance: half a league. Impossible. The rim of the ship sparkled where helmets, guns, and grappling hooks refracted the sunlight.</p>
 
-<p class="para-vi-sub">Cô không thể tin nổi vào mắt mình. Cô giơ thẳng cánh tay, dùng ngón cái che khuất chiếc thuyền bay tựa pháo đài ấy, rồi chớp mắt liên hồi để ước tính khoảng cách: nửa dặm địa. Thật không thể tin được. Vành tàu lấp lánh thứ ánh sáng khúc xạ từ những chiếc mũ giáp, súng ống và móc sắt dưới ánh mặt trời.</p>
+<p class="para-vi-sub">Cô không thể tin nổi vào mắt mình. Cô giơ thẳng cánh tay, dùng ngón cái che khuất chiếc thuyền bay tựa pháo đài ấy, rồi chớp mắt liên hồi để ước tính khoảng cách: nửa dặm Anh cổ. Thật không thể tin được. Vành tàu lấp lánh thứ ánh sáng khúc xạ từ những chiếc mũ giáp, súng ống và móc sắt dưới ánh mặt trời.</p>
 
 <p class="para-en">The <em>Ararat</em> was preparing for battle.</p>
 
@@ -95,11 +94,11 @@
 
 <p class="para-en">Knowing that the <em>Ararat</em> would not immediately blow them from the sky was cold comfort. The crew of the <em>Stone Cloud</em> would be spared a guttering meteoric death only because Pound meant to cripple and board their ship.</p>
 
-<p class="para-vi-sub">Việc biết rằng chiếc <i>Ararat</i> sẽ không lập tức thổi bay họ khỏi bầu trời chỉ là một sự an ủi vô nghĩa. Thủy thủ đoàn của tàu Mây Đá chỉ có thể thoát khỏi một cái chết bi thảm rơi rụng như sao băng, đơn giản là vì Cao ủy Pound muốn làm tê liệt rồi đổ bộ chiếm tàu của họ.</p>
+<p class="para-vi-sub">Việc biết rằng chiếc <i>Ararat</i> sẽ không lập tức thổi bay họ khỏi bầu trời chỉ là một sự an ủi vô nghĩa. Thủy thủ đoàn của tàu <i>Stone Cloud</i> chỉ có thể thoát khỏi một cái chết bi thảm rơi rụng như sao băng, đơn giản là vì Cao ủy Pound muốn làm tê liệt rồi đổ bộ chiếm tàu của họ.</p>
 
 <p class="para-en">Senlin knew the commissioner was a vindictive sort. Pound had taken great personal satisfaction in seeing Tarrou, a once beloved fixture of his galas, publicly shamed, beaten, and condemned to the life of a hod. And Tarrou had just been a little tardy on his bills. Senlin had burgled and humiliated the tyrant. Their fate would be far worse than slavery, of that he was certain.</p>
 
-<p class="para-vi-sub">Senlin thừa biết viên cao ủy là kẻ thù dai dẳng và thích trả thù. Pound từng lấy làm vô cùng mãn nguyện khi chứng kiến Tarrou, một nhân vật từng được mến mộ trong các buổi dạ tiệc của lão, bị bêu riếu công khai, đánh đập và đày đọa làm một phu kiệu khổ sai. Và Tarrou khi ấy chỉ chậm trễ một chút trong việc thanh toán hóa đơn. Senlin từng đột nhập và hạ nhục tên bạo chúa đó. Số phận của họ chắc chắn sẽ còn tồi tệ hơn cả cảnh nô lệ, điều đó anh hoàn toàn đoan chắc.</p>
+<p class="para-vi-sub">Senlin thừa biết viên cao ủy là kẻ thù dai dẳng và thích trả thù. Pound từng lấy làm vô cùng mãn nguyện khi chứng kiến Tarrou, một nhân vật từng được mến mộ trong các buổi dạ tiệc của lão, bị bêu riếu công khai, đánh đập và đày đọa làm một phu hồ khổ sai. Và Tarrou khi ấy chỉ chậm trễ một chút trong việc thanh toán hóa đơn. Senlin từng đột nhập và hạ nhục tên bạo chúa đó. Số phận của họ chắc chắn sẽ còn tồi tệ hơn cả cảnh nô lệ, điều đó anh hoàn toàn đoan chắc.</p>
 
 <p class="para-en">Senlin was resolved to preserve his crew from capture and torture at the hands of the commissioner. If that meant scuttling the ship and killing all aboard, he would. He couldn’t say whether this determination was cowardly or merciful. He tried not to dwell on it.</p>
 
@@ -107,7 +106,7 @@
 
 <p class="para-en">“It’s coming on us fast,” Edith said, shielding her eyes. The <em>Ararat</em> had the sun behind it. The <em>Stone Cloud</em> hung unprotected in the glare. “Up or down, Captain?”</p>
 
-<p class="para-vi-sub">“Nó đang tiến đến rất nhanh,” Edith nói, đưa tay che mắt. Chiếc <i>Ararat</i> đang nương theo chiều ánh mặt trời rọi tới. Tàu Mây Đá treo mình không tấc sắt che chắn giữa chói chang ánh sáng. “Lên hay xuống đây, Thuyền trưởng?”</p>
+<p class="para-vi-sub">“Nó đang tiến đến rất nhanh,” Edith nói, đưa tay che mắt. Chiếc <i>Ararat</i> đang nương theo chiều ánh mặt trời rọi tới. Tàu <i>Stone Cloud</i> treo mình không tấc sắt che chắn giữa chói chang ánh sáng. “Lên hay xuống đây, Thuyền trưởng?”</p>
 
 <p class="para-en">He finished buttoning his coat and straightened his tricorne as if it were the rudder of his thoughts. The sky was spotless. It was the sort of crystalline day that precedes summer, the sort of day that would’ve once transfixed his students, ruining even his best lesson. Now, as then, he would’ve paid any sum for a cloud.</p>
 
@@ -115,11 +114,11 @@
 
 <p class="para-en">There was nowhere to hide, except the pinnacle shroud of the Tower, the so-called Collar of Heaven, which was by all reports a lethal fog. It was far too distant for them to reach in time anyway. No, they had to descend. The <em>Ararat</em> could keep pace with them in a descent, of course, but Senlin suspected the big warship would not be able to rebound and climb again as swiftly. If he could get the <em>Ararat</em> to pursue them to a shallow enough altitude, the commissioner’s dreadnaught might even be driven into the ground. The <em>Stone Cloud</em> would play the matador’s cape.</p>
 
-<p class="para-vi-sub">Chẳng còn nơi nào để trốn, ngoại trừ chỏm màn sương trên đỉnh Tháp, nơi được gọi là Vành Đai Thiên Đường, mà theo mọi lời đồn đại thì đó là một lớp sương mù chết chóc. Dù sao thì khoảng cách cũng quá xa để họ có thể bay đến kịp lúc. Không, họ bắt buộc phải hạ độ cao. Tất nhiên, chiếc <i>Ararat</i> hoàn toàn có thể bám đuổi theo họ trong một pha hạ độ cao, nhưng Senlin nghi ngờ rằng chiếc chiến hạm khổng lồ kia sẽ không thể xoay chuyển và leo cao trở lại nhanh chóng như vậy. Nếu anh có thể nhử chiếc <i>Ararat</i> đuổi theo họ xuống một cao độ thấp vừa đủ, chiến hạm của viên cao ủy thậm chí có thể bị ép đâm xuống mặt đất. Tàu Mây Đá khi ấy sẽ đóng vai trò như tấm vải đỏ của võ sĩ đấu bò.</p>
+<p class="para-vi-sub">Chẳng còn nơi nào để trốn, ngoại trừ chỏm màn sương trên đỉnh Tháp, nơi được gọi là Vành Đai Thiên Đường, mà theo mọi lời đồn đại thì đó là một lớp sương mù chết chóc. Dù sao thì khoảng cách cũng quá xa để họ có thể bay đến kịp lúc. Không, họ bắt buộc phải hạ độ cao. Tất nhiên, chiếc <i>Ararat</i> hoàn toàn có thể bám đuổi theo họ trong một pha hạ độ cao, nhưng Senlin nghi ngờ rằng chiếc chiến hạm khổng lồ kia sẽ không thể xoay chuyển và leo cao trở lại nhanh chóng như vậy. Nếu anh có thể nhử chiếc <i>Ararat</i> đuổi theo họ xuống một cao độ thấp vừa đủ, chiến hạm của viên cao ủy thậm chí có thể bị ép đâm xuống mặt đất. Tàu <i>Stone Cloud</i> khi ấy sẽ đóng vai trò như tấm vải đỏ của võ sĩ đấu bò.</p>
 
 <p class="para-en">“Mr. Boreas, close the flue and open the vents. We’re going down. How much ballast can we spare?”</p>
 
-<p class="para-vi-sub">“Adam, hãy đóng ống khói và mở các lỗ thông khí. Chúng ta hạ độ cao. Chúng ta có thể xả bớt bao nhiêu trọng tải dằn tàu?”</p>
+<p class="para-vi-sub">“Ngài Boreas, hãy đóng ống khói và mở các lỗ thông khí. Chúng ta hạ độ cao. Chúng ta có thể xả bớt bao nhiêu trọng tải dằn tàu?”</p>
 
 <p class="para-en">“The tank is full,” Edith said. “Otherwise, we’re running light. We may have to jettison the furniture.”</p>
 
@@ -135,11 +134,11 @@
 
 <p class="para-en">The <em>Ararat</em> shared one thing in common with the ships of tourists: It looked nothing like a boat. The ship’s designers had rejected any fanciful homage to a nautical cousin in favor of a more utilitarian and fearsome design. It was a castle: crenellated, hatched for gunners, and possessed of a drawbridge door. It was as black as tar, but beneath that lacquer stood the bones of a forest—hundreds of trees had been stripped and bent and banded together into a hull so toughened it could rebuff a five-pound cannonball. Its belligerent size made it capable of driving another ship into a wall or hammering it to the ground. It couldn’t be fended off, and once seized by its hooks, it could not be escaped.</p>
 
-<p class="para-vi-sub">Chiếc <i>Ararat</i> có điểm chung duy nhất với những con tàu chở khách du lịch: Trông nó chẳng có chút nào giống một chiếc thuyền cả. Các nhà thiết kế của con tàu đã bác bỏ mọi sự cách điệu hoa mỹ mô phỏng theo họ hàng tàu thủy, thay vào đó là một thiết kế mang tính thực dụng và đáng sợ hơn nhiều. Nó là một pháo đài: có tường chắn mái răng cưa, có các ô cửa dành cho pháo thủ, và sở hữu cả một cửa sập dạng cầu kéo. Nó đen nhánh như hắc ín, nhưng ẩn dưới lớp sơn mài đó là xương cốt của cả một khu rừng, hàng trăm thân cây đã được lột vỏ, uốn cong và nẹp chặt lại với nhau để tạo thành một lớp vỏ tàu kiên cố đến mức có thể đẩy lùi một quả đạn đại bác năm cân. Kích thước hung hãn của nó đủ sức ủi một con tàu khác vào vách tường hoặc nện bẹp nó xuống mặt đất. Không thể chống đỡ nổi nó, và một khi đã bị những chiếc móc của nó tóm lấy, thì sẽ chẳng thể nào trốn thoát.</p>
+<p class="para-vi-sub">Chiếc <i>Ararat</i> có điểm chung duy nhất với những con tàu chở khách du lịch: Trông nó chẳng có chút nào giống một chiếc thuyền cả. Các nhà thiết kế của con tàu đã bác bỏ mọi sự cách điệu hoa mỹ mô phỏng theo họ hàng tàu thủy, thay vào đó là một thiết kế mang tính thực dụng và đáng sợ hơn nhiều. Nó là một pháo đài: có tường chắn mái răng cưa, có các ô cửa dành cho pháo thủ, và sở hữu cả một cửa sập dạng cầu kéo. Nó đen nhánh như hắc ín, nhưng ẩn dưới lớp sơn mài đó là xương cốt của cả một khu rừng, hàng trăm thân cây đã được lột vỏ, uốn cong và nẹp chặt lại với nhau để tạo thành một lớp vỏ tàu kiên cố đến mức có thể đẩy lùi một quả đạn đại bác 2,25 kg. Kích thước hung hãn của nó đủ sức ủi một con tàu khác vào vách tường hoặc nện bẹp nó xuống mặt đất. Không thể chống đỡ nổi nó, và một khi đã bị những chiếc móc của nó tóm lấy, thì sẽ chẳng thể nào trốn thoát.</p>
 
 <p class="para-en">Senlin stamped the deck with his aerorod. His sometimes map, sometimes club rang like a gavel. Everyone startled at the noise.</p>
 
-<p class="para-vi-sub">Senlin dậm mạnh cây trượng khí động học xuống sàn tàu. Cây gậy định hướng khí lưu lúc thì là bản đồ, lúc lại là dùi cui của anh vang lên đanh gọn như tiếng búa của quan tòa. Tất cả giật mình vì tiếng động đó.</p>
+<p class="para-vi-sub">Senlin dậm mạnh cây gậy định hướng khí lưu xuống sàn tàu. Cây gậy định hướng khí lưu lúc thì là bản đồ, lúc lại là dùi cui của anh vang lên đanh gọn như tiếng búa của quan tòa. Tất cả giật mình vì tiếng động đó.</p>
 
 <p class="para-en">“Where is my crew?” he said, searching their eyes that turned and shied and blinked. “Where are the brave souls who once drove off the <em>Ararat</em> without a ship or a single cannon to assist them? Where is that audacious gang who shrugged off their masters and reclaimed their right to pursue their will and whim? This company of mercenaries we face today fight for nothing. They stand for a wage. They stand for ambition, for promotion, for medals on their breast. They fight for a man who commands no respect, a man who must wear a mask because he is allergic to the world. He hides because he is afraid—afraid of us, and well he should be! We fight to be free, and we war for one another. Our friendship makes us dangerous; we take courage in our fidelity. So, I ask again: Where is my crew? Where is my crew?”</p>
 
@@ -147,7 +146,7 @@
 
 <p class="para-en">His speech broke the plaster of fear that had hardened about their hearts and limbs. They sprang to the helm and the rails. Iren uncrated their motley collection of weapons, their cutlasses and sabers, pistols and muskets. Voleta fetched the line axes and refilled the coal pail, while her brother studied the barometer and anemometer at his station, divining from those antique instruments how far they could fall before the ground would catch them. Edith sealed the hatches and locked the great cabin, and then set about helping Iren load the guns with swift and steady hands.</p>
 
-<p class="para-vi-sub">Lời nói của anh đã phá vỡ lớp vỏ thạch cao của sự sợ hãi vốn đã đóng cặn quanh trái tim và tay chân họ. Họ lao tới chỗ bánh lái và mạn tàu. Iren khui thùng chứa bộ sưu tập vũ khí đủ mọi thể loại của họ, gồm dao găm và kiếm cong, súng ngắn và súng hỏa mai. Voleta với lấy những chiếc rìu cắt dây và châm thêm than vào xô, trong khi Adam nghiên cứu khí áp kế và phong vũ biểu ở vị trí của mình, dùng những dụng cụ cổ kính đó để phán đoán xem họ có thể rơi xuống bao nhiêu nữa trước khi mặt đất tóm lấy họ. Edith niêm phong các cửa sập và khóa kín khoang lớn, rồi bắt đầu giúp Iren nạp đạn vào súng bằng những đôi tay thoăn thoắt và vững vàng.</p>
+<p class="para-vi-sub">Lời nói của anh đã phá vỡ lớp vỏ thạch cao của sự sợ hãi vốn đã đóng cặn quanh trái tim và tay chân họ. Họ lao tới chỗ bánh lái và mạn tàu. Iren khui thùng chứa bộ sưu tập vũ khí đủ mọi thể loại của họ, gồm dao găm và kiếm cong, súng ngắn và súng hỏa mai. Voleta với lấy những chiếc rìu cắt dây và châm thêm than vào xô, trong khi Adam nghiên cứu khí áp kế và phong tốc kế ở vị trí của mình, dùng những dụng cụ cổ kính đó để phán đoán xem họ có thể rơi xuống bao nhiêu nữa trước khi mặt đất tóm lấy họ. Edith niêm phong các cửa sập và khóa kín khoang lớn, rồi bắt đầu giúp Iren nạp đạn vào súng bằng những đôi tay thoăn thoắt và vững vàng.</p>
 
 <p class="para-en">There was a fluttering sensation in Senlin’s stomach as the ship began the aggressive descent. The wind whistled up about them and the lines groaned with the lightened load. Adam was a reliable pilot, but even so the drop felt a little too precipitous. Senlin hoped he hadn’t cheered the young man into recklessness.</p>
 
@@ -163,7 +162,7 @@
 
 <p class="para-en">He was disturbed to see she had begun to saw at one of the thick jute cords that tethered the ship to the hydrogen envelope. He recognized the knife. It belonged in a drawer in the kitchen of his cottage; it was his knife, a knife that he’d used to scale fish and slice fruit. The jute frayed as she worked. “You promised you’d keep them from falling into the commissioner’s lap. Keep your promise. Grab a knife, Tommy, and start sawing. We’re running out of sky.”</p>
 
-<p class="para-vi-sub">Anh hoảng hốt khi thấy cô đã bắt đầu dùng cưa để cắt một trong những sợi dây đay dày buộc con tàu vào vỏ khí cầu hydro. Anh nhận ra con dao đó. Nó nằm trong một ngăn kéo ở nhà bếp ngôi nhà tranh của anh; đó là con dao của anh, một con dao mà anh từng dùng để cạo vảy cá và thái trái cây. Sợi đay tưa ra khi cô cưa. “Anh đã hứa sẽ ngăn họ rơi vào tay viên cao ủy cơ mà. Hãy giữ lời hứa đi. Cầm lấy một con dao, Tommy, và bắt đầu cưa đi. Chúng ta sắp hết bầu trời để rơi rồi đấy.”</p>
+<p class="para-vi-sub">Anh hoảng hốt khi thấy cô đã bắt đầu dùng cưa để cắt một trong những sợi dây đay dày buộc con tàu vào bầu khí hydro. Anh nhận ra con dao đó. Nó nằm trong một ngăn kéo ở nhà bếp ngôi nhà tranh của anh; đó là con dao của anh, một con dao mà anh từng dùng để cạo vảy cá và thái trái cây. Sợi đay tưa ra khi cô cưa. “Anh đã hứa sẽ ngăn họ rơi vào tay viên cao ủy cơ mà. Hãy giữ lời hứa đi. Cầm lấy một con dao, Tommy, và bắt đầu cưa đi. Chúng ta sắp hết bầu trời để rơi rồi đấy.”</p>
 
 <p class="para-en">“Please. Please leave me alone. I can’t—” Senlin said in a strangled whisper.</p>
 
@@ -191,11 +190,11 @@
 
 <p class="para-en">“They’re getting over us, Captain!” Voleta repeated. The black <em>Ararat</em> had nearly passed from view, hidden behind the ship’s envelope.</p>
 
-<p class="para-vi-sub">“Họ đang đè lên trên chúng ta kìa, Thuyền trưởng!” Voleta nhắc lại. Con tàu <i>Ararat</i> màu đen hầu như đã khuất tầm nhìn, bị che khuất sau lớp vỏ của khí cầu.</p>
+<p class="para-vi-sub">“Họ đang đè lên trên chúng ta kìa, Thuyền trưởng!” Voleta nhắc lại. Con tàu <i>Ararat</i> màu đen hầu như đã khuất tầm nhìn, bị che khuất sau bầu khí của con tàu.</p>
 
 <p class="para-en">Senlin peered down. They were perhaps a thousand feet from the floor and still descending too quickly. “Fire the element, Mr. Boreas. Slow us down.”</p>
 
-<p class="para-vi-sub">Senlin đăm đăm nhìn xuống. Họ cách mặt đất có lẽ khoảng một nghìn bộ và vẫn đang hạ độ cao quá nhanh. “Kích hoạt lò nhiệt đi, Adam. Hãm tốc độ của chúng ta lại.”</p>
+<p class="para-vi-sub">Senlin đăm đăm nhìn xuống. Họ cách mặt đất có lẽ khoảng 300 mét và vẫn đang hạ độ cao quá nhanh. “Kích hoạt lò nhiệt đi, Ngài Boreas. Hãm tốc độ của chúng ta lại.”</p>
 
 <p class="para-en">“Aye,” Adam called back.</p>
 
@@ -247,7 +246,7 @@
 
 <p class="para-en">“I can’t see them anymore, Captain,” Voleta said, sliding down a line back to the deck. She ran from the port to the starboard rail and back again. She pointed at the ground to the east. The shadow of the <em>Stone Cloud</em> swelled and drew nearer, marking their descent. The silhouette raced toward them across the canopies of the Market. The much larger shadow of the <em>Ararat</em> was directly over theirs. The two shadows closed, pinching the narrow crack of light that separated them until they finally merged.</p>
 
-<p class="para-vi-sub">“Em không thấy họ nữa rồi, Thuyền trưởng,” Voleta nói, trượt theo một sợi dây để đáp xuống boong tàu. Cô bé chạy từ mạn trái sang mạn phải rồi lại chạy ngược lại. Cô chỉ xuống mặt đất ở phía đông. Cái bóng của con tàu Mây Đá phình to và tiến lại gần hơn, đánh dấu quá trình hạ độ cao của họ. Hình bóng ấy lao nhanh về phía họ xuyên qua các tán lều của khu Chợ. Cái bóng lớn hơn rất nhiều của con tàu <i>Ararat</i> nằm đè ngay lên trên bóng của họ. Hai chiếc bóng khép lại, bóp nghẹt khe sáng hẹp vốn chia tách chúng cho đến khi chúng hòa nhập vào làm một.</p>
+<p class="para-vi-sub">“Em không thấy họ nữa rồi, Thuyền trưởng,” Voleta nói, trượt theo một sợi dây để đáp xuống boong tàu. Cô bé chạy từ mạn trái sang mạn phải rồi lại chạy ngược lại. Cô chỉ xuống mặt đất ở phía đông. Cái bóng của con tàu <i>Stone Cloud</i> phình to và tiến lại gần hơn, đánh dấu quá trình hạ độ cao của họ. Hình bóng ấy lao nhanh về phía họ xuyên qua các tán lều của khu Chợ. Cái bóng lớn hơn rất nhiều của con tàu <i>Ararat</i> nằm đè ngay lên trên bóng của họ. Hai chiếc bóng khép lại, bóp nghẹt khe sáng hẹp vốn chia tách chúng cho đến khi chúng hòa nhập vào làm một.</p>
 
 <p class="para-en">The planks bounced beneath them and the rigging leapt. The hull twisted and bucked like the board of an unevenly pushed swing.</p>
 
@@ -259,4 +258,4 @@
 
 <p class="para-en">A rope uncoiled out of the sky. A second line followed, and then more on every side. The ends of the ropes began to strain and bounce like snakes held up by their tails. Men were climbing down. In a moment, the commissioner’s agents would begin swinging onto the ship. A moment more, and the crew of the <em>Stone Cloud</em> would be overrun.</p>
 
-<p class="para-vi-sub">Một sợi dây thừng từ trên trời buông thõng xuống. Sợi thứ hai nối tiếp theo, rồi đến vô số sợi khác ở mọi phía. Đầu của những sợi dây bắt đầu căng cứng và nảy tưng tưng như những con rắn bị túm lấy đuôi. Đang có những kẻ leo xuống. Chỉ một thoáng nữa thôi, đám mật thám của viên cao ủy sẽ bắt đầu đu mình bám lên boong tàu. Thêm một thoáng nữa, và thủy thủ đoàn tàu Mây Đá sẽ bị tràn ngập.</p>
+<p class="para-vi-sub">Một sợi dây thừng từ trên trời buông thõng xuống. Sợi thứ hai nối tiếp theo, rồi đến vô số sợi khác ở mọi phía. Đầu của những sợi dây bắt đầu căng cứng và nảy tưng tưng như những con rắn bị túm lấy đuôi. Đang có những kẻ leo xuống. Chỉ một thoáng nữa thôi, đám mật thám của viên cao ủy sẽ bắt đầu đu mình bám lên boong tàu. Thêm một thoáng nữa, và thủy thủ đoàn tàu <i>Stone Cloud</i> sẽ bị tràn ngập.</p>

@@ -4,14 +4,14 @@
 
 <div class="epigraph">
   <p class="para-en">I admit, your lordship, to having had my doubts about boarding spiders and spider-eaters in a public park. It seemed to my admittedly meager imagination a bit like inviting rats into your home and then adopting tigers to keep them in check.</p>
-  <p class="para-vi-sub"><i>Thưa ngài, thần xin thú nhận rằng thần từng có những mối hoài nghi về việc đưa nhện và loài ăn nhện vào chung một công viên công cộng. Trong trí tưởng tượng có phần nghèo nàn của thần, việc ấy chẳng khác nào rước lũ chuột vào nhà rồi lại nuôi thêm hổ để kiểm soát chúng.</i></p>
+  <p class="para-vi-sub">Thưa ngài, thần xin thú nhận rằng thần từng có những mối hoài nghi về việc đưa nhện và loài ăn nhện vào chung một công viên công cộng. Trong trí tưởng tượng có phần nghèo nàn của thần, việc ấy chẳng khác nào rước lũ chuột vào nhà rồi lại nuôi thêm hổ để kiểm soát chúng.</p>
   <p class="para-en attribution">—<em>Inaugurations of the Silk Gardens</em>, Salo</p>
-  <p class="para-vi-sub attribution"><i>Lễ khánh thành Vườn Lụa, Salo</i></p>
+  <p class="para-vi-sub attribution">—<i>Lễ khánh thành Vườn Lụa</i>, Salo</p>
 </div>
 
 <p class="para-en">In the cove of shipwrecks, a terrible squeal echoed across the domed ceiling and bounced through the alleys of wrapped ships. It sounded like the desperate complaint of a wounded animal, Adam thought, and in many ways, it was.</p>
 
-<p class="para-vi-sub">Trong vũng nước của những xác tàu đắm, một tiếng rít ghê rợn vang dội khắp phần trần hình vòm rồi dội ngược qua những ngõ ngách của các con tàu đang vặn xoắn vào nhau. Adam thầm nghĩ, âm thanh ấy nghe giống như lời than vãn tuyệt vọng của một con thú bị thương, và xét theo nhiều khía cạnh, quả thật đúng là như vậy.</p>
+<p class="para-vi-sub">Trong vịnh nhỏ của những xác tàu đắm, một tiếng rít ghê rợn vang dội khắp phần trần hình vòm rồi dội ngược qua những ngõ ngách của các con tàu đang vặn xoắn vào nhau. Adam thầm nghĩ, âm thanh ấy nghe giống như lời than vãn tuyệt vọng của một con thú bị thương, và xét theo nhiều khía cạnh, quả thật đúng là như vậy.</p>
 
 <p class="para-en">Down on one knee, Iren pried nails from broken boards with a crowbar. The spikes emerged slowly and with a piercing squeal. She dropped the nails into a zinc bucket, so each scream concluded with the rat-a-tat of a snare drum. It was slow going because she was trying not to bend them. They would need straight nails to rebuild the ship.</p>
 
@@ -19,15 +19,15 @@
 
 <p class="para-en">Adam cringed at the noise and tried to focus on the sled he was building. When he realized that they needed a fair amount of salvage, he had decided that a sled was only practical. The forward hatch formed the base, and the captain’s bedposts formed the runners.</p>
 
-<p class="para-vi-sub">Adam co rúm người lại trước thứ âm thanh đó và cố gắng tập trung vào chiếc xe trượt mà cậu đang đóng dở. Khi nhận ra rằng họ cần một lượng lớn vật liệu trục vớt, cậu đã quyết định rằng một chiếc xe trượt tuyết là lựa chọn thực tế duy nhất. Cửa sập phía trước tạo thành phần đế, và những thanh trụ giường của thuyền trưởng làm thành phần càng trượt.</p>
+<p class="para-vi-sub">Adam co rúm người lại trước thứ âm thanh đó và cố gắng tập trung vào chiếc xe trượt mà cậu đang đóng dở. Khi nhận ra rằng họ cần một lượng lớn vật liệu trục vớt, cậu đã quyết định rằng một chiếc xe trượt là lựa chọn thực tế duy nhất. Cửa sập phía trước tạo thành phần đế, và những thanh trụ giường của thuyền trưởng làm thành phần càng trượt.</p>
 
 <p class="para-en">“Done with your list?” Iren asked, palming sweat from her brow. The work had invigorated old scars on her arms and face. She looked nearly as battered as the ship.</p>
 
-<p class="para-vi-sub">“Đã xong cái danh sách của cậu chưa?” Iren hỏi, dùng lòng bàn tay lau mồ hôi trên trán. Công việc nặng nhọc đã làm hằn rõ những vết sẹo cũ trên cánh tay và khuôn mặt cô. Trông cô cũng tơi tả chẳng kém gì tàu Mây Đá.</p>
+<p class="para-vi-sub">“Đã xong cái danh sách của cậu chưa?” Iren hỏi, dùng lòng bàn tay lau mồ hôi trên trán. Công việc nặng nhọc đã làm hằn rõ những vết sẹo cũ trên cánh tay và khuôn mặt cô. Trông cô cũng tơi tả chẳng kém gì con tàu.</p>
 
 <p class="para-en">“Just. We lost a quarter of our tethers. It’s a miracle we didn’t fall from the sky. So, we need rope—a lot of it. There’s the umbilical, of course, and we could use some gas. Ballast should be easy enough. If we can find sacks, we can fill them with sand right here.” Adam stood up from his work and gave the sled a soft kick. “That’ll do. Where’s Voleta?”</p>
 
-<p class="para-vi-sub">“Vừa xong. Chúng ta đã mất một phần tư số dây chằng. Thật là một phép màu khi chúng ta không rơi thẳng từ trên trời xuống. Vì vậy, chúng ta cần dây thừng… rất nhiều dây thừng. Tất nhiên là cả cáp kết nối, và chúng ta có thể cần thêm một ít khí đốt. Xúc thêm dằn tàu chắc sẽ dễ dàng thôi. Nếu tìm được bao tải, chúng ta có thể xúc cát nhét vào ngay tại đây.” Adam đứng dậy, khẽ đá nhẹ vào chiếc xe trượt. “Thế là ổn. Voleta đâu rồi?”</p>
+<p class="para-vi-sub">“Vừa xong. Chúng ta đã mất một phần tư số dây chằng. Thật là một phép màu khi chúng ta không rơi thẳng từ trên trời xuống. Vì vậy, chúng ta cần dây thừng… rất nhiều dây thừng. Tất nhiên là cả ống dẫn, và chúng ta có thể cần thêm một ít khí nâng. Xúc thêm dằn tàu chắc sẽ dễ dàng thôi. Nếu tìm được bao tải, chúng ta có thể xúc cát nhét vào ngay tại đây.” Adam đứng dậy, khẽ đá nhẹ vào chiếc xe trượt. “Thế là ổn. Voleta đâu rồi?”</p>
 
 <p class="para-en">“In the galley,” Iren said.</p>
 
@@ -35,11 +35,11 @@
 
 <p class="para-en">“Still counting crumbs, hmm? I’ll tell her she’s in charge of the ship while we’re on our raid. She’ll like that.”</p>
 
-<p class="para-vi-sub">“Vẫn đang đếm từng mẩu vụn bánh mì sao? Tôi sẽ bảo con bé rằng nó phải chịu trách nhiệm trông coi con tàu trong lúc chúng ta đi thám thính. Con bé chắc sẽ thích điều đó cho mà xem.”</p>
+<p class="para-vi-sub">“Vẫn đang đếm từng mẩu vụn sao? Tôi sẽ bảo con bé rằng nó phải chịu trách nhiệm trông coi con tàu trong lúc chúng ta đi cướp. Con bé chắc sẽ thích điều đó cho mà xem.”</p>
 
 <p class="para-en">Adam went below to find his sister. Left alone, Iren’s thoughts turned to questions of violence, as they often did in moments of quiet. She thought about the likelihood of an attack, which seemed middling, and the defensibility of their position, which was poor. They were surrounded by open beach. If the <em>Ararat</em> cruised in behind them, there would be nothing to do but jump ship and run for cover. If an attack came from the forest, she’d see them coming, but without any gunpowder, there’d be nothing she could do to discourage them. The ship’s keel hung about six feet off the ground, which was high enough to keep an enemy from swarming the ship, but low enough to be scaled or, if their attackers were sufficiently numerous, pulled down.</p>
 
-<p class="para-vi-sub">Adam đi xuống khoang dưới để tìm em gái mình. Bị bỏ lại một mình, suy nghĩ của Iren lại quay về với những câu hỏi về bạo lực, như thường lệ trong những khoảnh khắc tĩnh lặng. Cô suy tính về khả năng xảy ra một cuộc tấn công, mà cô thấy ở mức trung bình, và khả năng phòng thủ của vị trí họ đang đứng, vốn dĩ rất tồi tệ. Họ bị bao quanh bởi một bãi cát trống trải. Nếu chiến hạm <i>Ararat</i> lướt đến phía sau họ, sẽ chẳng còn cách nào khác ngoài việc nhảy tàu và chạy tìm chỗ ẩn nấp. Nếu một cuộc tấn công xuất phát từ khu rừng, cô sẽ nhìn thấy chúng tiến tới, nhưng không có lấy một hạt thuốc súng nào trong tay, cô sẽ chẳng thể làm gì để ngăn chặn. Sống đáy của con tàu treo cách mặt đất chừng sáu bộ, đủ cao để ngăn kẻ thù tràn lên boong, nhưng lại đủ thấp để chúng có thể trèo lên hoặc, nếu lực lượng tấn công quá đông đảo, chúng hoàn toàn có thể kéo sập xuống.</p>
+<p class="para-vi-sub">Adam đi xuống khoang dưới để tìm em gái mình. Bị bỏ lại một mình, suy nghĩ của Iren lại quay về với những câu hỏi về bạo lực, như thường lệ trong những khoảnh khắc tĩnh lặng. Cô suy tính về khả năng xảy ra một cuộc tấn công, mà cô thấy ở mức trung bình, và khả năng phòng thủ của vị trí họ đang đứng, vốn dĩ rất tồi tệ. Họ bị bao quanh bởi một bãi cát trống trải. Nếu chiến hạm <i>Ararat</i> lướt đến phía sau họ, sẽ chẳng còn cách nào khác ngoài việc nhảy tàu và chạy tìm chỗ ẩn nấp. Nếu một cuộc tấn công xuất phát từ khu rừng, cô sẽ nhìn thấy chúng tiến tới, nhưng không có lấy một hạt thuốc súng nào trong tay, cô sẽ chẳng thể làm gì để ngăn chặn. Sống đáy của con tàu treo cách mặt đất chừng 2 mét, đủ cao để ngăn kẻ thù tràn lên boong, nhưng lại đủ thấp để chúng có thể trèo lên hoặc, nếu lực lượng tấn công quá đông đảo, chúng hoàn toàn có thể kéo sập xuống.</p>
 
 <p class="para-en">She imagined the ship’s deck swarming with armed brutes. This was usually her favorite part of the daydream because now she could watch as she dealt out mortal blows, dismembering the horde one soul at a time. She reveled in the vision because it was always immaculate: Every one of her parries was successful and every attack was true.</p>
 
@@ -97,7 +97,8 @@
 
 <p class="para-vi-sub">“Tôi biết chứ! Tôi chỉ cần một lát để tìm con bé và kéo nó về…”</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Grabbing him under the arms, Iren lifted Adam into the air. She brought him in until their noses touched, then smashed, then rolled together. She smelled like iron chains and sweat. When she spoke, her foul breath warmed his face. “You want to be trusted? You want to save your sister? You want me to set you down on your feet and not your head? Do what you promised the captain you’d do. Fix the ship.”</p>
 
@@ -109,9 +110,10 @@
 
 <p class="para-en">Adam nodded, grinding their noses together, but Iren did not loosen her hold. He understood the moment required more than a tacit agreement; he knew what she was waiting for, and so he delivered the words in as firm a tone as he could muster: “I will fix the ship.”</p>
 
-<p class="para-vi-sub">Adam gật đầu, chóp mũi vẫn chạm vào mũi Iren, nhưng cô không hề nới lỏng tay. Cậu hiểu rằng khoảnh khắc này đòi hỏi nhiều hơn một sự đồng tình thầm lặng; cậu biết cô đang chờ đợi điều gì, và thế là cậu cất lời bằng giọng điệu quả quyết nhất mà bản thân có thể có được: “Tôi sẽ sửa con tàu.”</p>
+<p class="para-vi-sub">Adam gật đầu, cọ xát mũi mình vào mũi Iren, nhưng cô không hề nới lỏng tay. Cậu hiểu rằng khoảnh khắc này đòi hỏi nhiều hơn một sự đồng tình thầm lặng; cậu biết cô đang chờ đợi điều gì, và thế là cậu cất lời bằng giọng điệu quả quyết nhất mà bản thân có thể có được: “Tôi sẽ sửa con tàu.”</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Voleta moved through the high branches of the porcelmores under a cloud of webs. The forking, glowing trunks below resembled lightning, frozen midstrike. It was an astonishing view. She was glad not to have missed it. She leapt to a new limb, then walked out to another on tiptoe, crossing with a swiftness impossible on the ground where the undergrowth was as thick as a bramble.</p>
 
@@ -135,7 +137,7 @@
 
 <p class="para-en">In a flash, she recognized the song coming out of her own throat. It had been her musical accompaniment on the stage of the Steam Pipe for many, many nights. It was a tune written and named just for her: “Voleta the Flying Girl.”</p>
 
-<p class="para-vi-sub">Trong một thoáng, cô nhận ra bài hát đang phát ra từ cổ họng chính mình. Đó là bản nhạc đệm quen thuộc của cô trên sân khấu rạp Ống Hơi trong rất nhiều, rất nhiều đêm. Đó là giai điệu được viết và đặt tên riêng cho cô: “Voleta, Cô Gái Bay Lượn.”</p>
+<p class="para-vi-sub">Trong một thoáng, cô nhận ra bài hát đang phát ra từ cổ họng chính mình. Đó là bản nhạc đệm quen thuộc của cô trên sân khấu quán Steam Pipe trong rất nhiều, rất nhiều đêm. Đó là giai điệu được viết và đặt tên riêng cho cô: “Voleta, Cô Gái Bay Lượn.”</p>
 
 <p class="para-en">She struck out from the ship shortly thereafter.</p>
 
@@ -177,15 +179,16 @@
 
 <p class="para-vi-sub">Cảm giác đó phần nào gợi lại một ký ức, và vì đang cần một thứ gì đó để phân tâm, cô thả hồn vào nỗi hoài niệm đưa cô quay trở về nơi chốn cũ.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">In the Depot of Sumer, where she had been born and grown intrepid, there was a narrow beam that crossed a particularly active portion of track. Adults would never think to cross the beam, and if they had suspected that it tempted children, they would have surely taken it down. The beam had once been part of a grain chute that filled open hopper cars, though it was all that remained of the dismantled machine.</p>
 
-<p class="para-vi-sub">Tại Trạm trung chuyển Sumer, nơi cô sinh ra và lớn lên cùng sự liều lĩnh, có một thanh xà hẹp bắc ngang qua một đoạn đường ray có mật độ tàu bè qua lại tấp nập. Người lớn không bao giờ nghĩ đến việc bước qua thanh xà đó, và nếu họ ngờ rằng nó có sức cám dỗ lũ trẻ, chắc chắn họ đã tháo dỡ nó đi từ lâu. Thanh xà ấy từng là một phần của máng dẫn ngũ cốc dùng để đổ đầy các toa xe phễu để ngỏ, mặc dù giờ đây nó chỉ còn là phần sót lại của cỗ máy đã bị tháo rỡ.</p>
+<p class="para-vi-sub">Tại nhà ga Sumer, nơi cô sinh ra và lớn lên cùng sự liều lĩnh, có một thanh xà hẹp bắc ngang qua một đoạn đường ray có mật độ tàu bè qua lại tấp nập. Người lớn không bao giờ nghĩ đến việc bước qua thanh xà đó, và nếu họ ngờ rằng nó có sức cám dỗ lũ trẻ, chắc chắn họ đã tháo dỡ nó đi từ lâu. Thanh xà ấy từng là một phần của máng dẫn ngũ cốc dùng để đổ đầy các toa xe phễu để ngỏ, mặc dù giờ đây nó chỉ còn là phần sót lại của cỗ máy đã bị tháo rỡ.</p>
 
 <p class="para-en">The depot children, the rough ones at least, bragged about crossing the beam, though of course no one had seen anyone do it. The bar was forty feet across, about as broad as a boot heel, and rusted orange. Even if the beam held, the steam of a passing train might cook you or blow you off.</p>
 
-<p class="para-vi-sub">Lũ trẻ ở nhà ga, ít nhất là những đứa gan góc, thường khoe khoang về việc bước qua thanh xà sắt, dẫu rằng chẳng ai từng chứng kiến tận mắt điều đó. Thanh sắt rộng tầm bốn mươi phân, bề ngang chỉ nhỉnh hơn gót giày và đã rỉ sét thành màu cam. Ngay cả khi thanh xà chịu được trọng lượng, luồng hơi nước từ đoàn tàu chạy qua cũng có thể làm bỏng rát hoặc thổi bay người xuống dưới.</p>
+<p class="para-vi-sub">Lũ trẻ ở nhà ga, ít nhất là những đứa gan góc, thường khoe khoang về việc bước qua thanh xà sắt, dẫu rằng chẳng ai từng chứng kiến tận mắt điều đó. Thanh sắt dài khoảng 12 mét, bề ngang chỉ nhỉnh hơn gót giày và đã rỉ sét thành màu cam. Ngay cả khi thanh xà chịu được trọng lượng, luồng hơi nước từ đoàn tàu chạy qua cũng có thể làm bỏng rát hoặc thổi bay người xuống dưới.</p>
 
 <p class="para-en">Voleta, who often took pains to prove her fearlessness to the condescending depot boys, began to think of this unremarkable rusty beam as the single greatest test of courage in all of Sumer and perhaps the world.</p>
 
@@ -205,7 +208,7 @@
 
 <p class="para-en">Under the bellow of the engine, she heard the voices of adults rise in alarm. But they hadn’t time to stop the train, and they were afraid to venture out after her and break the beam with their weight. First they commanded her to come in, and then they cursed her because they saw <em>the little tart was smiling</em>.</p>
 
-<p class="para-vi-sub">Dưới tiếng gầm rú của động cơ, cô nghe thấy tiếng người lớn vang lên đầy kinh hãi. Nhưng họ không có thời gian để dừng đoàn tàu lại, và họ cũng quá sợ hãi không dám mạo hiểm bước ra cứu vì sợ thanh xà sẽ gãy dưới sức nặng của mình. Đầu tiên họ gào thét ra lệnh cho cô quay lại, rồi sau đó họ nguyền rủa vì thấy <i>cô bé ấy đang mỉm cười</i>.</p>
+<p class="para-vi-sub">Dưới tiếng gầm rú của động cơ, cô nghe thấy tiếng người lớn vang lên đầy kinh hãi. Nhưng họ không có thời gian để dừng đoàn tàu lại, và họ cũng quá sợ hãi không dám mạo hiểm bước ra cứu vì sợ thanh xà sẽ gãy dưới sức nặng của mình. Đầu tiên họ gào thét ra lệnh cho cô quay lại, rồi sau đó họ nguyền rủa vì thấy <i>gái lẳng lơ ấy đang mỉm cười</i>.</p>
 
 <p class="para-en">The indifferent engine passed, loud as a gale, and the smokestack blew at her with such hot violence it made her hair stand straight up and her clothes pull at her like a sail. She was instantly soaked, her skin nearly poached by the blast of boiled air. But when the train passed, she had not been cooked, and she had not been knocked off her beam.</p>
 
@@ -219,7 +222,8 @@
 
 <p class="para-vi-sub">Khi mẹ cuối cùng cũng cho phép cô ra ngoài chơi trở lại, cô phát hiện ra một điều kỳ lạ. Khu nhà ga bỗng trở nên nhỏ bé, an toàn và tẻ nhạt hơn. Thanh xà hẹp từng chiếm ngự trí tưởng tượng của cô suốt bao nhiêu tháng trời giờ đây trông chẳng khác nào một thanh sắt cũ kỹ tầm thường. Chẳng mấy chốc, cô không thể nhớ nổi đâu mới là thanh xà từng là nỗi ám ảnh của mình. Cô bước qua tất cả, bước qua tận hai lần chỉ để cho chắc chắn, và nhận ra chúng hoàn toàn giống nhau. Khi ấy, cô biết rằng mình sẽ phải rời khỏi nhà ga và đi đến một nơi nào đó có những đường dây cao hơn và hơi nước nóng bỏng hơn…</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">When Voleta opened her eyes in the boughs of the Silk Reef, the wave of spiders had passed.</p>
 
@@ -231,7 +235,7 @@
 
 <p class="para-en">She looked down and saw the cause of the spiders’ agitation at once. A herd of enormous, shaggy beasts were pressing through the undergrowth. These had to be the spider-eaters the captain had spoken of. They were driving the spiders into a swarm.</p>
 
-<p class="para-vi-sub">Cô cúi xuống và lập tức nhìn thấy nguyên nhân gây ra sự hoảng loạn của bầy nhện. Một đàn quái thú khổng lồ, lông lá rậm rạp đang chen chúc vượt qua lớp thảm thực vật dưới tán rừng. Đây chắc chắn là loài quái thú xơi nhện mà thuyền trưởng đã nhắc đến. Chúng đang dồn lũ nhện thành một khối lớn.</p>
+<p class="para-vi-sub">Cô cúi xuống và lập tức nhìn thấy nguyên nhân gây ra sự hoảng loạn của bầy nhện. Một đàn quái thú khổng lồ, lông lá rậm rạp đang chen chúc vượt qua lớp thảm thực vật dưới tán rừng. Đây chắc chắn là loài ăn thịt nhện mà thuyền trưởng đã nhắc đến. Chúng đang dồn lũ nhện thành một khối lớn.</p>
 
 <p class="para-en">One of the beasts raised an earsplitting cry, and the others soon trumpeted back. Voleta counted eight in all. Then one, a big straggler with an impressive gray mane, stopped and turned around as if harkening to some other call. She heard in the faint distance a shrill squeal. The gray-crested beast let the pack go on without it. He sniffed the air and lumbered away.</p>
 
@@ -247,4 +251,4 @@
 
 <p class="para-en">She hadn’t any doubt what Adam would do if their positions were reversed and it was she who was waiting on the ship. She loved him dearly, but he could be such a marm sometimes.</p>
 
-<p class="para-vi-sub">Cô không hề hoài nghi về việc Adam sẽ làm gì nếu đổi ngược vị trí và chính cô mới là người đang chờ đợi trên con tàu. Cô yêu thương cậu biết bao, nhưng đôi khi người anh trai của cô thật là một kẻ cứng đầu đến phát bực.</p>
+<p class="para-vi-sub">Cô không hề hoài nghi về việc Adam sẽ làm gì nếu đổi ngược vị trí và chính cô mới là người đang chờ đợi trên con tàu. Cô yêu thương cậu biết bao, nhưng đôi khi người anh trai của cô thật là một bà giáo khó tính đến phát bực.</p>

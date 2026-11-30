@@ -6,12 +6,12 @@
   <p class="para-en">One can’t turn around in a pirate’s cove without being accosted by some charlatan selling the promise of treasure. Though I suppose it is comforting to think that there is a reliable wage to be made drawing and selling treasure maps. The same could be said of writing travel guides.</p>
   <p class="para-vi-sub">Người ta chẳng thể cựa mình chốn hang ổ hải tặc mà không bị quấy rầy bởi kẻ bịp bợm nào đó đang rao bán những lời hứa hẹn về kho báu. Dẫu vậy, tôi nghĩ vẫn có chút an ủi khi tin rằng người ta luôn có thể kiếm được một khoản thù lao đáng tin cậy từ việc vẽ và bán bản đồ kho báu. Điều tương tự cũng đúng với việc viết sách hướng dẫn du lịch.</p>
   <p class="para-en attribution">—The <em>Stone Cloud</em>’s Logbook, Captain Tom Mudd</p>
-  <p class="para-vi-sub attribution">Nhật ký hải trình tàu <i>Mây Đá</i>, Thuyền trưởng Tom Mudd</p>
+  <p class="para-vi-sub attribution">—Nhật ký hải trình tàu <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 <p class="para-en">Adamos Boreas had never been in a restaurant, or a quaint country tavern, or a city café before. Such institutions, in addition to serving unclouded beer and hot food, had storied and evocative names, names like the Prancing Minerva, or Lord Wimbley’s Gilded Spigot, or some similarly noble jumble. The pubs that would serve him had crude, descriptive names or only pictures drawn upon a shingle that were easily identified by the illiterate masses.</p>
 
-<p class="para-vi-sub">Adam Boreas chưa từng đặt chân vào một nhà hàng sang trọng, một quán rượu cổ kính chốn thôn quê, hay bất kỳ tiệm cà phê thanh nhã nơi thành thị nào trước đây. Những nơi chốn như thế, ngoài việc phục vụ bia vàng trong vắt và thức ăn nóng hổi, còn sở hữu những cái tên đầy điển tích thi vị, kiểu như <i>Nữ Thần Minerva Khiêu Vũ</i>, <i>Vòi Rượu Dát Vàng Của Lãnh Chúa Wimbley</i>, hay một mỹ danh kiêu kỳ tương tự. Còn những quán rượu chấp nhận đón tiếp cậu lại chỉ mang các cái tên thô thiển, nặng tính mô tả trần trụi, hoặc vỏn vẹn vài nét vẽ nguệch ngoạc trên tấm biển gỗ treo trước cửa để đám đông mù chữ dễ bề nhận diện.</p>
+<p class="para-vi-sub">Adam Boreas chưa từng đặt chân vào một nhà hàng sang trọng, một quán rượu cổ kính chốn thôn quê, hay bất kỳ tiệm cà phê thanh nhã nơi thành thị nào trước đây. Những nơi chốn như thế, ngoài việc phục vụ bia vàng trong vắt và thức ăn nóng hổi, còn sở hữu những cái tên đầy điển tích thi vị, kiểu như Nữ Thần Minerva Khiêu Vũ, Vòi Rượu Dát Vàng Của Lãnh Chúa Wimbley, hay một mỹ danh kiêu kỳ tương tự. Còn những quán rượu chấp nhận đón tiếp cậu lại chỉ mang các cái tên thô thiển, nặng tính mô tả trần trụi, hoặc vỏn vẹn vài nét vẽ nguệch ngoạc trên tấm biển gỗ treo trước cửa để đám đông mù chữ dễ bề nhận diện.</p>
 
 <p class="para-en">And so, though it was dim, rank, and furnished with uneven benches, Adam felt at home in the Ugly Rug. The eponymous rug lay under his feet, collecting tobacco burns and beer stains. A constant draft bled through the tapestry walls, endlessly stirring a layer of red dust that had been blown up from the valley and now clung to everything.</p>
 
@@ -19,11 +19,11 @@
 
 <p class="para-en">Whenever a new patron entered the pub, the publican barked the house rules with mechanical emphasis: “<em>Black</em> scotch for killing; <em>black</em> scotch for bailing on yer bill.” If the crowd was feeling lively, they’d join in the chorus: “<em>Black</em> scotch for killing! <em>Black</em> scotch for bailing on yer bill!” Anyone who was black-scotched could expect to be mobbed and strung up by the neck if they were ever foolhardy enough to visit the Windsock again. The black scotch was the only law, and even the hardened criminals respected it.</p>
 
-<p class="para-vi-sub">Mỗi khi có một vị khách mới bước chân vào cửa, lão chủ quán lại gầm lên quy tắc thép của nơi này bằng một giọng đều đều như máy móc: “<i>Luật Rượu Đen</i> cho kẻ giết người! <i>Luật Rượu Đen</i> cho kẻ quỵt tiền!” Nếu đám đông đang phấn khích, họ sẽ đồng thanh gầm rống hưởng ứng: “<i>Luật Rượu Đen</i> cho kẻ giết người! <i>Luật Rượu Đen</i> cho kẻ quỵt tiền!” Bất kỳ ai dính phải bản án Luật Rượu Đen coi như cầm chắc cái chết dưới tay đám đông hung hãn và sẽ bị treo cổ lập tức nếu còn cả gan bén mảng tới Cảng Ống Tiêu Gió thêm một lần nào nữa. Đây là luật lệ duy nhất tồn tại nơi đây, thứ thiết chế sắt đá mà ngay cả những tên tội phạm chai sạn nhất cũng phải kiêng dè kinh sợ.</p>
+<p class="para-vi-sub">Mỗi khi có một vị khách mới bước chân vào cửa, lão chủ quán lại gầm lên quy tắc thép của nơi này bằng một giọng đều đều như máy móc: “<i>Đen</i> scotch cho kẻ giết người! <i>Đen</i> scotch cho kẻ quỵt tiền!” Nếu đám đông đang phấn khích, họ sẽ đồng thanh gầm rống hưởng ứng: “<i>Đen</i> scotch cho kẻ giết người! <i>Đen</i> scotch cho kẻ quỵt tiền!” Bất kỳ ai dính phải án Đen scotch coi như cầm chắc cái chết dưới tay đám đông hung hãn và sẽ bị treo cổ lập tức nếu còn cả gan bén mảng tới Cảng Ống Tiêu Gió thêm một lần nào nữa. Đây là luật lệ duy nhất tồn tại nơi đây, thứ thiết chế sắt đá mà ngay cả những tên tội phạm chai sạn nhất cũng phải kiêng dè kinh sợ.</p>
 
 <p class="para-en">The shopping hadn’t taken long. Their money went quick, and the port hadn’t much to offer. The groceries sat in two crates on the table. Lentils, potatoes, onions, carrots, and apples lay in one, and in the other a can of cooking oil and paper sacks of sugar, salt, and rice. In a moment of indulgence, Iren had bought a little sachet of dried chilies, and Adam had purchased a tin of cinnamon sticks. It was a modest pantry, but it seemed a great treasure to them after many days of eating desert birds and a gelatinous blue-gray buckwheat porridge, which they all hated and which Voleta had dubbed Stone Pudding.</p>
 
-<p class="para-vi-sub">Chuyến đi chợ mua sắm không ngốn quá nhiều thời gian. Mấy đồng tiền lẻ trong túi vơi đi nhanh chóng, vả lại bến cảng cũng chẳng có mấy thức ngon lành để bày bán. Nhu yếu phẩm vừa sắm nằm gọn trong hai chiếc hòm gỗ đặt trên mặt bàn. Đậu lăng, khoai tây, hành củ, cà rốt cùng vài quả táo xếp chen chúc trong chiếc hòm thứ nhất; chiếc hòm còn lại đựng một can dầu ăn cùng mấy túi giấy chứa đường, muối và gạo. Trong một phút nuông chiều bản thân hiếm hoi, Iren đã mua thêm một túi nhỏ ớt khô cay nồng, còn Adam thì tậu được một hộp thiếc đựng những thanh quế thơm phức. Đó quả là một kho lương thực khiêm tốn, nhưng đối với họ lúc này lại chẳng khác nào một kho báu vĩ đại sau bao ngày dài phải nuốt thịt chim sa mạc dai nhách cùng món cháo kiều mạch xanh xám quánh đặc như hồ dán mà ai nấy đều ghét cay ghét đắng, thứ mà Voleta từng đặt cho cái tên mỉa mai là Bột Lười Mây Đá.</p>
+<p class="para-vi-sub">Chuyến đi chợ mua sắm không ngốn quá nhiều thời gian. Mấy đồng tiền lẻ trong túi vơi đi nhanh chóng, vả lại bến cảng cũng chẳng có mấy thức ngon lành để bày bán. Nhu yếu phẩm vừa sắm nằm gọn trong hai chiếc hòm gỗ đặt trên mặt bàn. Đậu lăng, khoai tây, hành củ, cà rốt cùng vài quả táo xếp chen chúc trong chiếc hòm thứ nhất; chiếc hòm còn lại đựng một can dầu ăn cùng mấy túi giấy chứa đường, muối và gạo. Trong một phút nuông chiều bản thân hiếm hoi, Iren đã mua thêm một túi nhỏ ớt khô cay nồng, còn Adam thì tậu được một hộp thiếc đựng những thanh quế thơm phức. Đó quả là một kho lương thực khiêm tốn, nhưng đối với họ lúc này lại chẳng khác nào một kho báu vĩ đại sau bao ngày dài phải nuốt thịt chim sa mạc dai nhách cùng món cháo kiều mạch xanh xám quánh đặc như hồ dán mà ai nấy đều ghét cay ghét đắng, thứ mà Voleta từng đặt cho cái tên mỉa mai là cháo đá.</p>
 
 <p class="para-en">“Captain doesn’t trust me,” Adam said to Iren.</p>
 
@@ -49,11 +49,12 @@
 
 <p class="para-vi-sub">“Cậu đã được trao một cơ hội rồi đấy thôi,” Iren lạnh lùng đáp. Một mắt xích trên sợi xích sắt quấn quanh hông cô bị lệch vị trí, và cô liền nắn lại khiến các mắt xích va vào nhau lách cách khô khốc.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">“Mmm, maybe. But he doesn’t understand the position I was in. Rodion possessed power, men, influence. He had my sister!” Adam jabbed at the air between them. Iren was distracted by a fly that had taken up orbit about her head. “A deal with Rodion was worth something. At least, I thought it was. All the captain could offer then was a dream. It was a betrayal, yes, but a reasonable one. And only one. The robbery in the Basement doesn’t count. I was under orders, and if I hadn’t—”</p>
 
-<p class="para-vi-sub">“Ừ thì, có lẽ vậy. Nhưng anh ấy không hiểu tình cảnh ngặt nghèo của tôi lúc đó! Rodion nắm trọn quyền sinh sát, quân lính và tai mắt khắp nơi. Mụ ta đã bắt giữ em gái tôi làm con tin!” Adam vung tay phân trần giữa khoảng không. Iren lúc này lại đang bị phân tâm bởi một con ruồi vo ve quanh đầu. “Một thỏa thuận ngầm với Rodion là cứu cánh duy nhất lúc ấy. Ít nhất, tôi từng nghĩ như vậy. Tất cả những gì Thuyền trưởng có thể mang ra hứa hẹn khi đó chỉ là một giấc mộng hão huyền. Đó là một sự phản bội, phải, tôi thừa nhận, nhưng là một sự phản bội bất khả kháng! Và cũng chỉ xảy ra duy nhất lần đó thôi. Vụ trộm ở Tầng Hầm đâu có thể tính được. Khi ấy tôi chỉ hành động theo lệnh của Goll, và nếu tôi không làm...”</p>
+<p class="para-vi-sub">“Ừ thì, có lẽ vậy. Nhưng anh ấy không hiểu tình cảnh ngặt nghèo của tôi lúc đó! Rodion nắm trọn quyền sinh sát, quân lính và tai mắt khắp nơi. Hắn ta đã bắt giữ em gái tôi làm con tin!” Adam vung tay phân trần giữa khoảng không. Iren lúc này lại đang bị phân tâm bởi một con ruồi vo ve quanh đầu. “Một thỏa thuận ngầm với Rodion là cứu cánh duy nhất lúc ấy. Ít nhất, tôi từng nghĩ như vậy. Tất cả những gì Thuyền trưởng có thể mang ra hứa hẹn khi đó chỉ là một giấc mộng hão huyền. Đó là một sự phản bội, phải, tôi thừa nhận, nhưng là một sự phản bội bất khả kháng! Và cũng chỉ xảy ra duy nhất lần đó thôi. Vụ trộm ở Tầng Hầm đâu có thể tính được. Khi ấy tôi chỉ hành động theo lệnh của Goll, và nếu tôi không làm...”</p>
 
 <p class="para-en">“I don’t trust you either,” Iren said. “I’ll tell you why. You’re still making excuses. You won’t own what you did, which means either you’re a coward, and I don’t trust cowards, or you don’t think you did anything wrong. So you’ll do it again.” Iren made a darting grab at the fly, closed her fist, then opened it for inspection. It was empty. The fly resumed its orbit around her scowling head.</p>
 
@@ -67,7 +68,8 @@
 
 <p class="para-vi-sub">“Chúng ta đang ở đây,” Iren gật đầu xác nhận.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">“I don’t want to be the leper on the boat, Iren. I want to be part of the crew. I want to be trusted.” He had been gritting his teeth but stopped as he suffered a moment of clarity amid the thickening swamp of drink. “You’re right. Of course you’re right. I can’t expect him to trust me a third time when he has never gotten anything for it. I am in his debt. I have to repay him.” Adam clutched Iren’s wrist where it lay on the table; she made a sour face. “I must buy his trust back. I must <em>give</em> him something. What does he need?”</p>
 
@@ -107,7 +109,7 @@
 
 <p class="para-en">“Because it’s somebody else’s treasure. There are things up there not like us. Beings so far beyond us mudbugs, their daily doings look like magic. Every once in a while, a sky-boy like you takes a peek up there. It never goes well. You end up with your insides spread across the Skirts, feeding the vultures.”</p>
 
-<p class="para-vi-sub">“Bởi vì đó là đất trời của giống loài khác! Trên đó là nơi ngự trị của những sinh thể hoàn toàn dị biệt với lũ sâu bọ chúng ta. Họ siêu phàm đến mức những kẻ lê lết dưới bùn lầy này nhìn vào việc làm hằng ngày của họ cứ ngỡ là phép thuật nhiệm màu. Thỉnh thoảng vẫn có mấy thằng nhãi phi công tập sự ngựa non háu đá như cậu tò mò ngước mắt nhìn lên chốn ấy. Nhưng chẳng đứa nào có được kết cục lành lặn trở về đâu! Ruột gan cậu sẽ bị phơi trắng hếu khắp khu Chợ Vành Đai và Vạt Tháp cho lũ kền kền rỉa thịt mà thôi!”</p>
+<p class="para-vi-sub">“Bởi vì đó là đất trời của giống loài khác! Trên đó là nơi ngự trị của những sinh thể hoàn toàn dị biệt với lũ sâu bọ chúng ta. Họ siêu phàm đến mức những kẻ lê lết dưới bùn lầy này nhìn vào việc làm hằng ngày của họ cứ ngỡ là phép thuật nhiệm màu. Thỉnh thoảng vẫn có mấy thằng nhãi phi công tập sự ngựa non háu đá như cậu tò mò ngước mắt nhìn lên chốn ấy. Nhưng chẳng đứa nào có được kết cục lành lặn trở về đâu! Ruột gan cậu sẽ bị phơi trắng hếu khắp Vạt Tháp cho lũ kền kền rỉa thịt mà thôi!”</p>
 
 <p class="para-en">Adam gave Iren a surmising look, trying to tell whether she was convinced by any part of the man’s yarn. She jabbed a finger in her ear, worked it around, and then examined the result.</p>
 
@@ -123,7 +125,7 @@
 
 <p class="para-en">“<em>Black</em> scotch for killing! <em>Black</em> scotch for bailing on yer bill!” the publican called.</p>
 
-<p class="para-vi-sub">“<i>Luật Rượu Đen</i> cho kẻ gây họa! <i>Luật Rượu Đen</i> cho kẻ quỵt tiền!” Lão chủ quán lại rống lên điệp khúc quen thuộc từ quầy pha chế.</p>
+<p class="para-vi-sub">“<i>Đen</i> scotch cho kẻ giết người! <i>Đen</i> scotch cho kẻ quỵt tiền!” Lão chủ quán lại rống lên điệp khúc quen thuộc từ quầy pha chế.</p>
 
 <p class="para-en">Voleta appeared at the end of their table, and Iren made room for her on the bench. Iren’s preference for Voleta was plain only to those who knew the subtleties of the amazon’s expressions. Where others saw irresponsibility and caprice in the young woman, Iren saw a reflection of herself: Voleta’s rebelliousness, her preference for solitude, her daring, all recalled a youth Iren had packed away long ago. She’d grown quite fond of Voleta.</p>
 
@@ -167,7 +169,7 @@
 
 <p class="para-en">“<em>Black</em> scotch for killing! <em>Black</em> scotch for bailing on yer bill!” the publican called.</p>
 
-<p class="para-vi-sub">“<i>Luật Rượu Đen</i> cho kẻ gây họa! <i>Luật Rượu Đen</i> cho kẻ quỵt tiền!” Lão chủ quán lại tiếp tục bài ca muôn thuở.</p>
+<p class="para-vi-sub">“<i>Đen</i> scotch cho kẻ giết người! <i>Đen</i> scotch cho kẻ quỵt tiền!” Lão chủ quán lại tiếp tục bài ca muôn thuở.</p>
 
 <p class="para-en">“You stole her,” Adam said.</p>
 
@@ -187,11 +189,11 @@
 
 <p class="para-en">Iren and Adam did not sit dumbly by. Adam discreetly extricated his pistol, unreliable though it was, and held it at the ready under the table. But Iren intuitively found the barrel and turned it to the floor. Her gaze reassured him that she would not let anything happen to the girl. Adam glared hotly back at her but did not raise the gun a second time.</p>
 
-<p class="para-vi-sub">Cả Iren lẫn Adam đều không ngồi im chịu trận. Adam kín đáo thò tay rút khẩu súng lục giắt hông ra, dẫu khẩu súng cà tàng chẳng mấy khi điểm hỏa chuẩn xác, rồi lăm lăm chĩa nòng súng dưới gầm bàn. Nhưng bàn tay hộ pháp của Iren đã nhanh như cắt ghì chặt lấy nòng súng, ấn dí nó xuống sàn nhà. Ánh mắt đanh thép của cô trấn an cậu rằng cô sẽ không để bất kỳ ai làm hại đến cô bé. Adam trừng mắt nhìn lại cô đầy giận dữ nhưng không dám manh động nâng súng lên lần thứ hai.</p>
+<p class="para-vi-sub">Cả Iren lẫn Adam đều không ngồi im chịu trận. Adam kín đáo thò tay rút khẩu súng ngắn giắt hông ra, dẫu khẩu súng cà tàng chẳng mấy khi điểm hỏa chuẩn xác, rồi lăm lăm chĩa nòng súng dưới gầm bàn. Nhưng bàn tay hộ pháp của Iren đã nhanh như cắt ghì chặt lấy nòng súng, ấn dí nó xuống sàn nhà. Ánh mắt đanh thép của cô trấn an cậu rằng cô sẽ không để bất kỳ ai làm hại đến cô bé. Adam trừng mắt nhìn lại cô đầy giận dữ nhưng không dám manh động nâng súng lên lần thứ hai.</p>
 
 <p class="para-en">“Oh, doxy,” the leopard said. “I’ll squeeze whatever I like.” He raised the squirrel in his fist, its little gray head craning to and fro in alarm. “You owe me six shekels and one more for having to chase you. You can pay with your purse or, if you’d rather, with your skirts.” When he leered at her, his gums were thick and black as a dog’s. “I can tell you which I’d prefer.”</p>
 
-<p class="para-vi-sub">“Ồ, con nhãi ranh lẳng lơ ạ,” gã mặt đốm gầm gừ đắc thắng. “Tao thích bóp nát cái gì mà chẳng được!” Hắn giơ cao con sóc trong nắm đấm hộ pháp, cái đầu nhỏ xíu màu xám ngoét của nó lắc qua lắc lại trong cơn ngạt thở kinh hoàng. “Mày nợ tao sáu xu bạc tiền mua sóc, cộng thêm một xu bạc tiền công tao phải cuốc bộ đuổi theo mày. Mày có thể thanh toán bằng túi tiền của mày, hoặc nếu thích, bằng chính tà váy của mày đấy!” Khi ánh mắt thèm thuồng của hắn quét dọc người cô bé, nụ cười nhăn nhở để lộ bờ lợi đen sì dơ dáy như mõm chó. “Tao có thể nói trước cho mày hay tao đang thèm thứ nào hơn đấy.”</p>
+<p class="para-vi-sub">“Ồ, con nhãi ranh lẳng lơ ạ,” gã mặt đốm gầm gừ đắc thắng. “Tao thích bóp nát cái gì mà chẳng được!” Hắn giơ cao con sóc trong nắm đấm hộ pháp, cái đầu nhỏ xíu màu xám ngoét của nó lắc qua lắc lại trong cơn ngạt thở kinh hoàng. “Mày nợ tao sáu đồng shekel tiền mua sóc, cộng thêm một đồng shekel tiền công tao phải cuốc bộ đuổi theo mày. Mày có thể thanh toán bằng túi tiền của mày, hoặc nếu thích, bằng chính tà váy của mày đấy!” Khi ánh mắt thèm thuồng của hắn quét dọc người cô bé, nụ cười nhăn nhở để lộ bờ lợi đen sì dơ dáy như mõm chó. “Tao có thể nói trước cho mày hay tao đang thèm thứ nào hơn đấy.”</p>
 
 <p class="para-en">Iren stood to face the cancer-spotted man and said, “I’ll pay for the squirrel.”</p>
 
@@ -203,11 +205,11 @@
 
 <p class="para-en">“Two shekels.”</p>
 
-<p class="para-vi-sub">“Hai xu bạc.”</p>
+<p class="para-vi-sub">“Hai đồng shekel.”</p>
 
 <p class="para-en">“I said it’d be seven. Seven, or no squirrel,” he said, raising the clenched animal above his head. When Iren neither flinched nor revised her offer, the leopard gave an apathetic shrug. “All right. No squirrel.”</p>
 
-<p class="para-vi-sub">“Tao đã ra giá là bảy! Bảy xu bạc, hoặc không có sóc xiếc gì sất!” Hắn gào lên, giơ bổng con vật đang giãy giụa lên quá đầu. Thấy Iren không hề chớp mắt hay có ý định nhượng bộ nâng giá, gã mặt đốm nhún vai thờ ơ: “Được thôi. Khỏi mua bán gì nữa!”</p>
+<p class="para-vi-sub">“Tao đã ra giá là bảy! Bảy đồng shekel, hoặc không có sóc xiếc gì sất!” Hắn gào lên, giơ bổng con vật đang giãy giụa lên quá đầu. Thấy Iren không hề chớp mắt hay có ý định nhượng bộ nâng giá, gã mặt đốm nhún vai thờ ơ: “Được thôi. Khỏi mua bán gì nữa!”</p>
 
 <p class="para-en">He threw the pitiful creature to the floor with such violence that it bounced upon the yellow rug. The squirrel lay dazed or dead on its back even as the villain raised his boot over it.</p>
 
@@ -215,7 +217,7 @@
 
 <p class="para-en">Despite these antics, the leopard was not a reckless man. In fact, he was quite calculating. Unlike most of the denizens of the Windsock, he was not a fool for numbers, not a counter of fingers, or a simple tallyman. He was artful with an abacus. He could perform elaborate computations with ease, which allowed him to access the mysterious forces that turned men’s pockets in and out, made fortunes and fallow fields, the force that lesser minds called <em>luck</em>.</p>
 
-<p class="para-vi-sub">Bất chấp những hành vi côn đồ hung hãn ấy, gã mặt đốm hoàn toàn không phải là một kẻ liều mạng thiếu não. Trên thực tế, hắn là một tay lọc lõi vô cùng ranh mãnh. Khác với phần lớn cư dân mù chữ nơi Cảng Ống Tiêu Gió, hắn không hề dốt nát về những con số; hắn chẳng phải loại phu phen đếm đốt ngón tay hay mấy gã thủ kho tính nhẩm cước phí hạng xoàng. Hắn là một bậc thầy gẩy bàn tính. Hắn có thể thực hiện những phép tính xác suất phức tạp một cách dễ dàng, điều đó cho phép hắn chạm tay vào những quy luật vô hình chuyên lột sạch túi tiền của đàn ông, tạo dựng nên những cơ đồ bạc triệu lẫn những cánh đồng hoang phế tàn tạ, thứ quyền năng bí ẩn mà những bộ óc tầm thường vẫn hay gọi bằng cái tên <i>vận may</i>.</p>
+<p class="para-vi-sub">Bất chấp những hành vi côn đồ hung hãn ấy, gã mặt đốm hoàn toàn không phải là một kẻ liều mạng thiếu não. Trên thực tế, hắn là một tay lọc lõi vô cùng ranh mãnh. Khác với phần lớn cư dân nơi Cảng Ống Tiêu Gió, hắn không hề dốt nát về những con số; hắn chẳng phải loại phu phen đếm đốt ngón tay hay mấy gã thủ kho tính nhẩm cước phí hạng xoàng. Hắn là một bậc thầy gẩy bàn tính. Hắn có thể thực hiện những phép tính xác suất phức tạp một cách dễ dàng, điều đó cho phép hắn chạm tay vào những quy luật vô hình chuyên lột sạch túi tiền của đàn ông, tạo dựng nên những cơ đồ bạc triệu lẫn những cánh đồng hoang phế tàn tạ, thứ quyền năng bí ẩn mà những bộ óc tầm thường vẫn hay gọi bằng cái tên <i>vận may</i>.</p>
 
 <p class="para-en">The leopard was a devotee of the odds.</p>
 
@@ -223,7 +225,7 @@
 
 <p class="para-en">He could’ve just reported the little tart when he saw her snatch the squirrel from its cage, but there was no profit in a black scotch. So, he followed her, squeezed her for money in front of her friends, proposed a lurid alternative to invigorate the haggling, which he expected would resolve at four shekels, two pence. He’d rejected the hulking woman’s first bid and tweaked the urgency of the negotiation by dazing the rat and threatening it with his boot. He had no intention of stamping his own enterprise to death.</p>
 
-<p class="para-vi-sub">Lẽ ra hắn đã có thể tri hô tố cáo con nhãi ranh kia ngay khi thấy cô bé thó con sóc khỏi lồng, nhưng làm thế thì chẳng xơ múi được đồng cắc nào dưới sự phán xét của Luật Rượu Đen cả. Vì vậy, hắn bám đuôi cô bé tới tận đây, dồn ép tống tiền cô bé trước mặt đồng bọn, tung ra một lời gạ gẫm dâm ô để kích thích cuộc mặc cả, thứ mà hắn tính toán chắc mẩm sẽ chốt lại ở mức bốn xu bạc kèm hai đồng xu đồng. Hắn gạt phăng mức giá trả rẻ mạt đầu tiên của người phụ nữ hộ pháp nhằm đẩy tính kịch tính của cuộc đàm phán lên đến đỉnh điểm bằng cách ném con sóc choáng váng rồi đe dọa giẫm nát nó dưới gót ủng. Hắn đời nào lại ngu ngốc tự tay bóp chết mối làm ăn béo bở của mình.</p>
+<p class="para-vi-sub">Lẽ ra hắn đã có thể tri hô tố cáo con nhãi ranh kia ngay khi thấy cô bé thó con sóc khỏi lồng, nhưng làm thế thì chẳng xơ múi được đồng cắc nào dưới sự phán xét của Đen scotch cả. Vì vậy, hắn bám đuôi cô bé tới tận đây, dồn ép tống tiền cô bé trước mặt đồng bọn, tung ra một lời gạ gẫm dâm ô để kích thích cuộc mặc cả, thứ mà hắn tính toán chắc mẩm sẽ chốt lại ở mức bốn đồng shekel kèm hai đồng xu đồng. Hắn gạt phăng mức giá trả rẻ mạt đầu tiên của người phụ nữ hộ pháp nhằm đẩy tính kịch tính của cuộc đàm phán lên đến đỉnh điểm bằng cách ném con sóc choáng váng rồi đe dọa giẫm nát nó dưới gót ủng. Hắn đời nào lại ngu ngốc tự tay bóp chết mối làm ăn béo bở của mình.</p>
 
 <p class="para-en">Unfortunately for the leopard, Iren was not a follower of odds.</p>
 
@@ -251,4 +253,4 @@
 
 <p class="para-en">The publican sighed and said, “Black scotch for killing …”</p>
 
-<p class="para-vi-sub">Lão chủ quán thở dài thườn thượt, đoạn buông một tiếng lẩm bẩm thê lương: “Luật Rượu Đen cho tội giết người...”</p>
+<p class="para-vi-sub">Lão chủ quán thở dài thườn thượt, đoạn buông một tiếng lẩm bẩm thê lương: “Đen scotch cho kẻ giết người...”</p>

@@ -4,14 +4,14 @@
 
 <div class="epigraph">
   <p class="para-en">Myth is the story of what we do not understand in ourselves.</p>
-  <p class="para-vi-sub"><i>Thần thoại chính là câu chuyện về những gì chúng ta chưa thể thấu hiểu ở chính mình.</i></p>
+  <p class="para-vi-sub">Thần thoại chính là câu chuyện về những gì chúng ta chưa thể thấu hiểu ở chính mình.</p>
   <p class="para-en attribution">—<em>The Myth of the Sphinx: A Historical Analysis</em> by Saavedra</p>
-  <p class="para-vi-sub attribution"><i>Theo Huyền thoại về Nhân Sư: Khảo cứu Lịch sử, Saavedra</i></p>
+  <p class="para-vi-sub attribution">—<i>Huyền thoại về Nhân Sư: Khảo cứu Lịch sử</i>, Saavedra</p>
 </div>
 
 <p class="para-en">There was no way around it. The reunion would be awkward. For one thing, the event would take place in the pink canyon, amid its agoraphobic sprawl and numbing repetitions, which was not an especially warm or auspicious spot. For another, Byron and the crew arrived several minutes before the captain’s car arrived. They waited uncomfortably before a door that opened upon a closed elevator.</p>
 
-<p class="para-vi-sub">Không còn cách nào khác: Cuộc hội ngộ này thế nào cũng sẽ ngượng ngùng. Một phần vì sự kiện diễn ra ngay giữa hẻm núi dán giấy hồng, giữa không gian trải rộng đến rợn ngợp và những khối kiến trúc lặp đi lặp lại đến tê dại — một nơi chẳng lấy gì làm ấm áp hay mang lại điềm lành. Phần khác, Byron cùng cả đoàn đã có mặt trước cửa thang máy của vị thuyền trưởng từ vài phút trước. Họ bồn chồn đứng chờ trước cánh cửa đang mở sững dẫn vào buồng thang máy nâng.</p>
+<p class="para-vi-sub">Không còn cách nào khác: Cuộc hội ngộ này thế nào cũng sẽ ngượng ngùng. Một phần vì sự kiện diễn ra ngay giữa hẻm núi dán giấy hồng, giữa không gian trải rộng đến rợn ngợp và những khối kiến trúc lặp đi lặp lại đến tê dại — một nơi chẳng lấy gì làm ấm áp hay mang lại điềm lành. Phần khác, Byron cùng cả đoàn đã đến trước vài phút, trước cả khi buồng thang máy của vị thuyền trưởng đến. Họ bồn chồn đứng chờ trước cánh cửa đang mở sững dẫn vào buồng thang máy nâng.</p>
 
 <p class="para-en">They had not, as a crew, really broached the subject of the captain’s habit or whether he was fit to lead, and now it seemed they never would unless he broke the uneasy silence. They hoped this would be the case, but of course, it all depended upon what version of the man emerged from the bowels of the Sphinx’s library.</p>
 
@@ -19,7 +19,7 @@
 
 <p class="para-en">The captain’s state of mind was not their only worry. Edith found the idea of having to explain where Adam was absolutely nauseating. Never mind the fact that the Sphinx was keeping the Red Hand alive. Never mind her monstrous arm, which had already torn one shirt and gouged two doorways. She half expected the elevator doors to open and for Tom to shriek at the sight of her.</p>
 
-<p class="para-vi-sub">Tâm trạng của thuyền trưởng không phải là mối bận tâm duy nhất. Edith cảm thấy việc phải đứng ra giải thích về sự biến mất của Adam quả thực là một cực hình nhức nhối. Chưa cần nhắc đến chuyện kinh hoàng rằng Nhân Sư đang bí mật duy trì sự sống cho tên sát nhân Bàn Tay Đỏ. Càng chưa cần bận tâm đến cánh tay cơ khí thô kệch mới toanh của cô — thứ vừa xé toạc một chiếc áo sơ mi và làm sứt mẻ hai bên khung cửa phòng ngủ. Cô thầm mường tượng rằng ngay khoảnh khắc cửa thang máy trượt mở, Tom Senlin sẽ hét toáng lên vì kinh hãi khi trông thấy diện mạo mới của cô.</p>
+<p class="para-vi-sub">Tâm trạng của thuyền trưởng không phải là mối bận tâm duy nhất. Edith cảm thấy việc phải đứng ra giải thích về sự biến mất của Adam quả thực khiến cô buồn nôn. Chưa cần nhắc đến chuyện kinh hoàng rằng Nhân Sư đang bí mật duy trì sự sống cho tên sát nhân Bàn Tay Đỏ. Càng chưa cần bận tâm đến cánh tay cơ khí thô kệch mới toanh của cô — thứ vừa xé toạc một chiếc áo sơ mi và làm sứt mẻ hai bên khung cửa phòng ngủ. Cô thầm mường tượng rằng ngay khoảnh khắc cửa thang máy trượt mở, Tom Senlin sẽ hét toáng lên vì kinh hãi khi trông thấy diện mạo mới của cô.</p>
 
 <p class="para-en">Though she knew he wouldn’t. As much as she dreaded the inevitable conversations, she was looking forward to seeing him. Befuddled or not, he had always been on her side.</p>
 
@@ -27,7 +27,7 @@
 
 <p class="para-en">By the time the elevator pinged and the doors slid back, they were all huddled in and staring like a family of owls.</p>
 
-<p class="para-vi-sub">Đến khi buồng thang máy phát ra một tiếng <i>ting</i> thanh mảnh và cánh cửa kim loại trượt mở, tất cả đã vô thức chụm lại một chỗ, trân trân dán mắt nhìn chăm chú tựa như một gia đình chim cú cảnh giác.</p>
+<p class="para-vi-sub">Đến khi buồng thang máy phát ra một tiếng ting thanh mảnh và cánh cửa kim loại trượt mở, tất cả đã vô thức chụm lại một chỗ, trân trân dán mắt nhìn chăm chú tựa như một gia đình chim cú cảnh giác.</p>
 
 <p class="para-en">To their relief, the captain was smiling and demonstrative, embracing each of them in turn, even the scandalized stag, whom Senlin shook by the shoulders and told, “Thank you for the chocolate!”</p>
 
@@ -35,15 +35,15 @@
 
 <p class="para-en">He looked like a castaway: His trousers were shredded, his coat was in tatters, and his chin and cheeks were buried under half an inch of whiskers. He seemed thinner, almost gaunt, but his spirits were high and his eyes were clear and bright.</p>
 
-<p class="para-vi-sub">Trông anh chẳng khác nào một người sống sót sau vụ đắm tàu vừa trôi dạt vào hoang đảo: Quần tả tơi rách gối, áo khoác sờn rách bám bụi tro, cằm và má phủ một lớp râu quai nón lởm chởm. Anh gầy rộc đi trông thấy, gần như hốc hác, nhưng thần sắc lại vô cùng phấn chấn, đôi mắt sáng rực và trong veo lạ thường.</p>
+<p class="para-vi-sub">Trông anh chẳng khác nào một người sống sót sau vụ đắm tàu vừa trôi dạt vào hoang đảo: Quần tả tơi rách gối, áo khoác sờn rách bám bụi tro, cằm và má phủ một lớp râu quai nón dày chừng 1,3 cm. Anh gầy rộc đi trông thấy, gần như hốc hác, nhưng thần sắc lại vô cùng phấn chấn, đôi mắt sáng rực và trong veo lạ thường.</p>
 
 <p class="para-en">Their joy was only half expressed before he asked where Adam was. His shock at the answer was tempered by Voleta’s assurance that Adam was, even as they spoke, conning the cloudy men right out of their cloudy houses. When Senlin raised the question of a rescue, Edith shook her head and stammered negatives. He retracted the idea at once, saying he was sure there was more to the story and there would be time enough for full explanations later. For now, he was just pleased to see them and to know Adam was safe, at least to the satisfaction of his sister.</p>
 
-<p class="para-vi-sub">Niềm vui hội ngộ chưa kịp bày tỏ hết thì anh đã sốt sắng cất tiếng hỏi tung tích của Adam. Nỗi bàng hoàng của anh trước câu trả lời đã được xoa dịu đôi phần nhờ lời khẳng định chắc nịch từ Voleta rằng vào chính giây phút này, Adam đang dùng mưu trí lừa phỉnh đám người ngự trị trên mây ngay tại sào huyệt của bọn chúng. Khi Senlin nghiêm túc đặt vấn đề về một kế hoạch giải cứu mạo hiểm, Edith liền khẽ lắc đầu ngập ngừng xua tay. Anh lập tức thấu hiểu và gác lại ý định đó, nói rằng anh tin câu chuyện còn nhiều uẩn khúc phức tạp phía sau và cả đoàn sẽ có đủ thời gian để giải thích tường tận. Còn bây giờ, anh chỉ cảm thấy ngập tràn hạnh phúc khi được tái ngộ mọi người và biết rằng Adam vẫn bình an vô sự, ít nhất là theo sự quả quyết của cô em gái.</p>
+<p class="para-vi-sub">Niềm vui hội ngộ chưa kịp bày tỏ hết thì anh đã sốt sắng cất tiếng hỏi tung tích của Adam. Nỗi bàng hoàng của anh trước câu trả lời đã được xoa dịu đôi phần nhờ lời khẳng định chắc nịch từ Voleta rằng vào chính giây phút này, Adam đang dùng mưu trí lừa đám người ngự trị trên mây ra khỏi những ngôi nhà trên mây của bọn chúng. Khi Senlin nghiêm túc đặt vấn đề về một kế hoạch giải cứu mạo hiểm, Edith liền khẽ lắc đầu ngập ngừng xua tay. Anh lập tức thấu hiểu và gác lại ý định đó, nói rằng anh tin câu chuyện còn nhiều uẩn khúc phức tạp phía sau và cả đoàn sẽ có đủ thời gian để giải thích tường tận. Còn bây giờ, anh chỉ cảm thấy ngập tràn hạnh phúc khi được tái ngộ mọi người và biết rằng Adam vẫn bình an vô sự, ít nhất là theo sự quả quyết của cô em gái.</p>
 
 <p class="para-en">Senlin of course noticed Edith’s new arm at once, but he saw in her bearing, the way she held it a little apart from her side, that she did not like it, and so he only briefly remarked that it was good to see her whole again. She looked, he said, very well, indeed.</p>
 
-<p class="para-vi-sub">Senlin tất nhiên nhận ra cánh tay cơ khí đồ sộ mới toanh của Edith ngay tức khắc, nhưng anh tinh ý nhận thấy qua dáng điệu gượng gạo của cô — cách cô khẽ giữ cánh tay máy hơi tách rời khỏi thân người — rằng cô không hề thoải mái với nó, thế nên anh chỉ nhẹ nhàng nhận xét rằng thật tuyệt vời khi thấy cô đã lành lặn trở lại. Trông cô, anh chân thành thốt lên, thực sự vô cùng kiên cường và cuốn hút.</p>
+<p class="para-vi-sub">Senlin tất nhiên nhận ra cánh tay cơ khí đồ sộ mới toanh của Edith ngay tức khắc, nhưng anh tinh ý nhận thấy qua dáng điệu gượng gạo của cô — cách cô khẽ giữ cánh tay máy hơi tách rời khỏi thân người — rằng cô không hề thoải mái với nó, thế nên anh chỉ nhẹ nhàng nhận xét rằng thật tuyệt vời khi thấy cô đã lành lặn trở lại. Trông cô, anh nói, thực sự trông rất khỏe.</p>
 
 <p class="para-en">As they waited for the elevating hall to carry them back to the apartment, Voleta boasted that she’d been playing with the Sphinx at night, which surprised Senlin, though the news did not seem to alarm anyone else.</p>
 
@@ -77,7 +77,8 @@
 
 <p class="para-vi-sub">Senlin vội đặt chiếc đùi gà xuống để nâng chén trà cạn ly, Edith, Voleta và Byron cũng lần lượt làm theo, từng người một, cho đến khi tất cả đều đoan chắc rằng khoảnh khắc thiêng liêng ấy đã được khắc sâu vĩnh viễn vào tâm khảm họ tựa như một con dấu đóng chặt lên sáp thơm.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Then Byron announced that the hour was very late and advised them that it was time for bed. The Sphinx, Byron said, would be paying them all a visit in the morning to make an announcement about the ship. Carrying the librarian in his arms, the stag bid them all good night.</p>
 
@@ -113,11 +114,11 @@
 
 <p class="para-en">She stopped, recognizing the expression on his face. It was the alert gaze of a man who had spent the past ten days locked up with his thoughts and a taciturn cat. She had seen the look before. He had come without a clear purpose in mind, which was an errand in itself. She did not believe in idle visits to the pantry, or idle walks down the lane, or idle appearances outside doors in the wee hours of the night. These were not idle things. They were urges too inconvenient or unseemly to admit: They were hunger, they were frustration, they were yearning.</p>
 
-<p class="para-vi-sub">Cô bỗng khựng lại, nhận ra tia nhìn khác lạ trong mắt anh. Đó là ánh mắt sắc sảo của một kẻ vừa trải qua mười ngày trường tự giam mình đối thoại với nội tâm và một chú mèo kiệm lời. Cô đã từng bắt gặp ánh mắt ấy trước đây. Anh tìm đến cửa phòng cô mà không hề chuẩn bị sẵn một lý do cụ thể nào, và chính sự không lý do ấy lại là mục đích tự thân. Cô chưa bao giờ tin vào những chuyến đi vô cớ ra phòng chứa thức ăn giữa đêm, những bước chân dạo vô cớ dọc hành lang, hay sự xuất hiện vô cớ ngoài ngưỡng cửa vào những canh giờ tối tăm của đêm muộn. Đó tuyệt đối không phải là những hành động ngẫu nhiên. Chúng là hiện thân của những thôi thúc quá mãnh liệt hoặc quá bối rối để có thể thừa nhận: Đó là cơn đói cào xé, là sự cô đơn, và là nỗi khao khát yêu thương.</p>
+<p class="para-vi-sub">Cô bỗng khựng lại, nhận ra tia nhìn khác lạ trong mắt anh. Đó là ánh mắt sắc sảo của một kẻ vừa trải qua mười ngày trường tự giam mình đối thoại với nội tâm và một chú mèo kiệm lời. Cô đã từng bắt gặp ánh mắt ấy trước đây. Anh tìm đến cửa phòng cô mà không hề chuẩn bị sẵn một lý do cụ thể nào, và chính sự không lý do ấy lại là mục đích tự thân. Cô chưa bao giờ tin vào những chuyến đi vô cớ ra phòng chứa thức ăn giữa đêm, những bước chân dạo vô cớ dọc hành lang, hay sự xuất hiện vô cớ ngoài ngưỡng cửa vào những canh giờ tối tăm của đêm muộn. Đó tuyệt đối không phải là những hành động ngẫu nhiên. Chúng là hiện thân của những thôi thúc quá mãnh liệt hoặc quá bối rối để có thể thừa nhận: Đó là cơn đói cào xé, là sự bực bội, và là nỗi khao khát.</p>
 
 <p class="para-en">But understanding his urge did not spare her from experiencing her own. She had suffered so much indignity while he was away, so much self-doubt, yet here he was, looking at her as if she hadn’t got a rainspout for an arm, as if she were not the Sphinx’s worst lackey, as if they were not standing on the cusp of an adventure that would almost certainly tear them apart. They were like the daily crockery of a public house: They’d been broken and glued back together so many times it was a miracle they retained their shape, a miracle they could still be filled and hold anything inside of them.</p>
 
-<p class="para-vi-sub">Nhưng việc nhìn thấu thôi thúc của anh không giúp cô trốn tránh được việc phải can đảm đối diện với khao khát sâu kín của chính trái tim mình. Cô đã phải chịu đựng biết bao nỗi cay đắng dằn vặt khi anh vắng nhà, bao nhiêu nỗi hoài nghi sợ hãi, thế mà giờ đây anh đang đứng trước mặt nhìn cô tựa như cô không hề mang một khối thép thô kệch làm cánh tay, tựa như cô không phải là một tay sai mang nợ của Nhân Sư, tựa như cả hai không phải đang đứng bên bờ vực của một cơn cuồng phong chắc chắn sẽ xé toạc họ ra từng mảnh. Hai người họ chẳng khác nào những món đồ gốm sứ sứt mẻ dùng hàng ngày trong một quán rượu nghèo: Chúng đã bị đập vỡ vụn và gắn hàn lại bằng keo hồ biết bao nhiêu lần đến mức việc chúng vẫn giữ được hình hài vẹn nguyên đã là một phép màu, một phép màu khi chúng vẫn có thể được rót đầy và bao bọc lấy những hơi ấm bên trong.</p>
+<p class="para-vi-sub">Nhưng việc nhìn thấu thôi thúc của anh không giúp cô trốn tránh được việc phải can đảm đối diện với khao khát sâu kín của chính trái tim mình. Cô đã phải chịu đựng biết bao nỗi cay đắng dằn vặt khi anh vắng nhà, bao nhiêu nỗi hoài nghi sợ hãi, thế mà giờ đây anh đang đứng trước mặt nhìn cô tựa như cô không hề có một cái máng xối làm cánh tay, tựa như cô không phải là một tay sai mang nợ của Nhân Sư, tựa như cả hai không phải đang đứng bên bờ vực của một cơn cuồng phong chắc chắn sẽ xé toạc họ ra từng mảnh. Hai người họ chẳng khác nào những món đồ gốm sứ sứt mẻ dùng hàng ngày trong một quán rượu nghèo: Chúng đã bị đập vỡ vụn và gắn hàn lại bằng keo hồ biết bao nhiêu lần đến mức việc chúng vẫn giữ được hình hài vẹn nguyên đã là một phép màu, một phép màu khi chúng vẫn có thể được rót đầy và bao bọc lấy những hơi ấm bên trong.</p>
 
 <p class="para-en">They embraced and shared an impassioned kiss.</p>
 
@@ -149,7 +150,7 @@
 
 <p class="para-en">Voleta noticed that the captain and Mister Winters had said good morning to each other twice in the first minute of their walk, both times in a different tone and with a changed expression, as if the words were capable of communicating more than a ho-hum hello, as if they were speaking in some code. She thought it funny and so told Iren good morning several times, raising her eyebrows higher with each repetition. The captain and first mate looked scolded by the joke and developed a sudden interest in the loamy tatter of carpet underfoot.</p>
 
-<p class="para-vi-sub">Voleta tinh ý nhận ra rằng Thuyền trưởng Senlin và Edith đã chào buổi sáng nhau tới hai lần chỉ trong phút đầu tiên cất bước, cả hai lần đều bằng những âm sắc ngập ngừng và nét mặt biến chuyển khác lạ, cứ như thể những từ ngữ thông thường ấy đang truyền tải nhiều điều hơn một lời chào xã giao tẻ nhạt, cứ như thể họ đang trò chuyện bằng một thứ mật mã bí mật nào đó. Cô bé thấy điều đó thật khôi hài và bèn quay sang chúc cô Iren buổi sáng tốt lành tới mấy bận liên tiếp, mỗi lần nhắc lại lại nhướng mày tinh quái. Cả vị cựu hiệu trưởng lẫn người thuyền phó trông ngượng ngùng như vừa bị bắt quả tang làm điều vụng trộm, bỗng dưng cảm thấy vô cùng hứng thú với việc chăm chú nhìn xuống lớp thảm mục rách dưới chân.</p>
+<p class="para-vi-sub">Voleta tinh ý nhận ra rằng Thuyền trưởng Senlin và Edith đã chào buổi sáng nhau tới hai lần chỉ trong phút đầu tiên cất bước, cả hai lần đều bằng những âm sắc ngập ngừng và nét mặt biến chuyển khác lạ, cứ như thể những từ ngữ thông thường ấy đang truyền tải nhiều điều hơn một lời chào xã giao tẻ nhạt, cứ như thể họ đang trò chuyện bằng một thứ mật mã bí mật nào đó. Cô bé thấy điều đó thật khôi hài và bèn quay sang chúc cô Iren buổi sáng tốt lành tới mấy bận liên tiếp, mỗi lần nhắc lại lại nhướng mày tinh quái. Cả vị thuyền trưởng lẫn người thuyền phó trông ngượng ngùng như vừa bị bắt quả tang làm điều vụng trộm, bỗng dưng cảm thấy vô cùng hứng thú với việc chăm chú nhìn xuống lớp thảm mục rách dưới chân.</p>
 
 <p class="para-en">They paraded back through the great medallion of a front door, where green copper figures walked in a harmonious wheel, and onto the platform they had once been bowled across. The Sphinx waited for them there, standing at the rail over the central trough of the hangar with an air of absolute pride.</p>
 
@@ -161,15 +162,15 @@
 
 <p class="para-en">There was not an exposed plank of wood anywhere on her; every side and rail was plated or piped in polished steel. The hull was shaped like the head of a splitting maul: The stem was a sharp wedge, the stern, a blunt hammerhead. Two rows of cannons protruded from the portside that faced them. Sleek parallel lines like a musical stave decorated the mirror-bright broadside and accentuated a pair of stout fins. The long, pristine envelope was rigged to the hull by a perfect matrix of cables and a pair of silver umbilical stacks. It was as imposing as the <em>Ararat</em> but infinitely more graceful and lovely of line.</p>
 
-<p class="para-vi-sub">Tuyệt đối không một mảnh ván gỗ nào bị lộ thiên trên thân tàu; mọi bề mặt vỏ giáp và thanh xà chịu lực đều được dát hoặc bọc thép tôi bóng loáng không một tì vết. Thân tàu mang hình dáng sắc bén của đầu một chiếc rìu chẻ củi khổng lồ: mũi tàu là một chiếc nêm kim loại sắc lẹm, đuôi tàu là một khối đe thép vững chãi. Hai hàng đại bác đen ngòm chìa ra từ mạn trái hướng thẳng về phía sân ga. Những đường gờ trang trí song song mượt mà tựa khuông nhạc chạy dọc thân tàu sáng loáng như gương soi, làm tôn lên một cặp vây thăng bằng dũng mãnh. Phần thân tàu dài thanh thoát được kết nối hoàn hảo với hệ thống cáp treo và một cặp ống dẫn khí bằng bạc nguyên chất. Con tàu uy nghi chẳng kém gì chiến hạm pháo đài <i>Ararat</i> nhưng lại mang dáng dấp duyên dáng, thanh thoát và tốc độ hơn gấp bội phần.</p>
+<p class="para-vi-sub">Tuyệt đối không một mảnh ván gỗ nào bị lộ thiên trên thân tàu; mọi bề mặt vỏ giáp và thanh xà chịu lực đều được dát hoặc bọc thép tôi bóng loáng không một tì vết. Thân tàu mang hình dáng sắc bén của đầu một chiếc rìu chẻ củi khổng lồ: mũi tàu là một chiếc nêm kim loại sắc lẹm, đuôi tàu là một đầu búa cùn. Hai hàng đại bác đen ngòm chìa ra từ mạn trái hướng thẳng về phía sân ga. Những đường gờ trang trí song song mượt mà tựa khuông nhạc chạy dọc thân tàu sáng loáng như gương soi, làm tôn lên một cặp vây thăng bằng dũng mãnh. Phần thân tàu dài thanh thoát được kết nối hoàn hảo với hệ thống cáp treo và một cặp ống dẫn khí bằng bạc nguyên chất. Con tàu uy nghi chẳng kém gì chiến hạm pháo đài <i>Ararat</i> nhưng lại mang dáng dấp duyên dáng, thanh thoát và tốc độ hơn gấp bội phần.</p>
 
 <p class="para-en">“This was once the most respected vessel in all of Babel. The Brick Layer used it to ferry his favorite guests to and fro. It is unconquerable and luxurious, and you don’t at all deserve her. This is the <em>State of Art</em>.”</p>
 
-<p class="para-vi-sub">“Đây từng là chiến thuyền được kính ngưỡng bậc nhất trên toàn cõi Tháp Babel,” Nhân Sư cất lời, giọng kim khí vang vọng khắp không gian nhà vòm. “Người Đặt Gạch năm xưa từng đích thân ngự trên con tàu này để đón tiếp và chuyên chở những vị nguyên thủ kiệt xuất nhất đi lại giữa các tầng tháp. Nó là một pháo đài bất khả chiến bại, một kỳ quan xa hoa, và các người thực chất hoàn toàn không xứng đáng được đặt chân lên đó. Đây chính là chiến hạm <i>State of Art</i>.”</p>
+<p class="para-vi-sub">“Đây từng là chiến thuyền được kính ngưỡng bậc nhất trên toàn cõi Tháp Babel,” Nhân Sư cất lời, giọng kim khí vang vọng khắp không gian nhà vòm. “Người Đặt Gạch năm xưa từng dùng con tàu này để đưa đón những vị khách yêu thích của ngài đi lại. Nó là một pháo đài bất khả chiến bại, một kỳ quan xa hoa, và các người thực chất hoàn toàn không xứng đáng được đặt chân lên đó. Đây chính là chiến hạm <i>State of Art</i>.”</p>
 
 <p class="para-en">“It’s marvelous. Stunning. But where’s our ship?” Senlin said.</p>
 
-<p class="para-vi-sub">“Con tàu quả thực vô cùng tráng lệ. Kỳ vĩ đến khó tin. Nhưng còn con tàu của chúng tôi hiện giờ đang ở đâu?” Thomas Senlin lên tiếng hỏi.</p>
+<p class="para-vi-sub">“Con tàu quả thực vô cùng tráng lệ. Kỳ vĩ đến khó tin. Nhưng còn con tàu của chúng tôi hiện giờ đang ở đâu?” Senlin lên tiếng hỏi.</p>
 
 <p class="para-en">“Your ‘ship,’ as you generously refer to it, won’t be ready for some time. My errand cannot wait. There are changes afoot in Pelphia, and the time for us to move is nigh. I am loaning you my ship so that you may fulfill your end of the agreement.”</p>
 
@@ -181,15 +182,15 @@
 
 <p class="para-en">“Ah, well, that’s the thing, Thomas. Since it is my ship, I choose its captain. Which would be you.” The Sphinx pointed at Edith. She flinched as if she’d been thumped on the nose.</p>
 
-<p class="para-vi-sub">“À, vấn đề mấu chốt lại nằm ở chỗ đó, Thomas ạ. Vì đây là con tàu của riêng ta, ta nắm toàn quyền tối thượng trong việc bổ nhiệm ai sẽ là thuyền trưởng của nó. Và chiếc ghế chỉ huy ấy sẽ thuộc về cô ấy.” Nhân Sư giơ ngón tay đeo găng nhung chỉ thẳng về phía Edith. Nữ thuyền phó giật nảy mình lùi lại một bước, ngỡ như vừa bị một cú đấm giáng thẳng vào mặt.</p>
+<p class="para-vi-sub">“À, vấn đề mấu chốt lại nằm ở chỗ đó, Thomas ạ. Vì đây là con tàu của riêng ta, ta nắm toàn quyền tối thượng trong việc bổ nhiệm ai sẽ là thuyền trưởng của nó. Và chiếc ghế chỉ huy ấy sẽ thuộc về cô ấy.” Nhân Sư giơ ngón tay chỉ thẳng về phía Edith. Nữ thuyền phó giật nảy mình lùi lại một bước, ngỡ như vừa bị một cú đấm giáng thẳng vào mặt.</p>
 
 <p class="para-en">She saw at once that the announcement was meant to humiliate Senlin, to dispel what was left of his authority. She did not understand her employer’s plan for the lapsed headmaster, but she knew it was not as Lee’s successor. The Sphinx understood that Senlin would never become a harvester of souls, though that hardly excused this rough treatment of him. Yes, his efforts as captain had been imperfect, but he deserved the courtesy of being informed of the loss of his command in private rather than surprised in front of his crew. There was also a very good chance that if he resisted, Voleta and Iren would rally to his side. That would not only poison her command, it would put them all in immediate danger because for all his haggling, the Sphinx was not really negotiating terms; he was toying with them. He would have his way, even if it required the shedding of a little blood.</p>
 
-<p class="para-vi-sub">Edith nhận ra ngay lập tức thông báo tàn nhẫn ấy nhằm mục đích sỉ nhục Thomas Senlin, nhằm tước đoạt triệt để chút uy quyền lãnh đạo còn sót lại của anh. Cô không hiểu kế hoạch sâu xa của Nhân Sư dành cho cựu hiệu trưởng là gì, nhưng cô biết chắc chắn ngài không định để anh nối gót làm một tên cướp biển thu gom linh hồn như Billy Lee. Dù vậy, điều đó chẳng thể biện minh nổi cho cách đối xử thô bạo và trơ trẽn này trước mặt toàn thể đồng đội. Phải, năng lực chỉ huy hàng hải của anh còn nhiều khiếm khuyết vụng về, nhưng anh xứng đáng nhận được sự tôn trọng tối thiểu là được thông báo riêng về việc bãi nhiệm thay vì bị đánh úp tước quyền một cách bẽ bàng trước mặt ba quân. Rất có thể nếu anh lên tiếng phản kháng, Voleta và Iren sẽ lập tức đứng về phía anh để chống lại phán quyết. Điều đó không chỉ làm hoen ố quyền chỉ huy bất đắc dĩ của cô, mà còn đẩy toàn bộ đoàn người vào miệng hố diệt vong, bởi vì bất chấp mọi lời thương thảo, Nhân Sư thực chất chưa từng bình đẳng đàm phán; ngài ta đang đùa giỡn thao túng số phận của họ. Ngài ta sẽ đạt được mục đích bằng mọi giá, ngay cả khi phải đổ máu.</p>
+<p class="para-vi-sub">Edith nhận ra ngay lập tức thông báo tàn nhẫn ấy nhằm mục đích sỉ nhục Senlin, nhằm tước đoạt triệt để chút uy quyền lãnh đạo còn sót lại của anh. Cô không hiểu kế hoạch sâu xa của Nhân Sư dành cho cựu hiệu trưởng là gì, nhưng cô biết chắc chắn ngài không định để anh nối gót làm một tên cướp biển thu gom linh hồn như Lee. Dù vậy, điều đó chẳng thể biện minh nổi cho cách đối xử thô bạo và trơ trẽn này trước mặt toàn thể đồng đội. Phải, năng lực chỉ huy hàng hải của anh còn nhiều khiếm khuyết vụng về, nhưng anh xứng đáng nhận được sự tôn trọng tối thiểu là được thông báo riêng về việc bãi nhiệm thay vì bị đánh úp tước quyền một cách bẽ bàng trước mặt ba quân. Rất có thể nếu anh lên tiếng phản kháng, Voleta và Iren sẽ lập tức đứng về phía anh để chống lại phán quyết. Điều đó không chỉ làm hoen ố quyền chỉ huy bất đắc dĩ của cô, mà còn đẩy toàn bộ đoàn người vào miệng hố diệt vong, bởi vì bất chấp mọi lời thương thảo, Nhân Sư thực chất chưa từng bình đẳng đàm phán; ngài ta đang đùa giỡn thao túng số phận của họ. Ngài ta sẽ đạt được mục đích bằng mọi giá, ngay cả khi phải đổ máu.</p>
 
 <p class="para-en">Edith looked to see if Senlin understood.</p>
 
-<p class="para-vi-sub">Edith lo lắng đưa mắt nhìn sang xem Thomas Senlin có thấu hiểu tình thế ngặt nghèo ấy hay không.</p>
+<p class="para-vi-sub">Edith lo lắng đưa mắt nhìn sang xem Senlin có thấu hiểu tình thế ngặt nghèo ấy hay không.</p>
 
 <p class="para-en">“That’s not fair,” he said, attempting to look self-possessed in his borrowed clothes.</p>
 
@@ -201,7 +202,7 @@
 
 <p class="para-en">Senlin, however, was not upset. In fact, he was having difficulty containing his elation. For months, he had not allowed himself to dwell upon the weight of his command or how ill suited he was to carry the burden, because ultimately it did not matter whether he was the right man for the job; he had asked for and accepted the responsibility. His duty to his crew had always been sincere, and he had not wavered in his commitment to them. Yet given the chance to step aside, albeit without much grace, he felt an abrupt urge to smile and laugh, to embrace them with the same gratitude he’d felt upon emerging from the Bottomless Library. He felt free.</p>
 
-<p class="para-vi-sub">Tuy nhiên, Thomas Senlin hoàn toàn không hề tỏ ra phẫn uất hay buồn bực. Trên thực tế, anh đang phải chật vật kìm nén một niềm hân hoan nhẹ nhõm đang dâng trào trong lồng ngực. Suốt nhiều tháng ròng rã qua, anh chưa từng cho phép bản thân được than thở trước sức nặng nghìn cân của chiếc ghế thuyền trưởng hay sự thật hiển nhiên rằng anh không hề phù hợp để gánh vác cương vị đẫm máu ấy; bởi vì suy cho cùng, việc anh có phải là người thích hợp hay không chẳng còn quan trọng — chính anh là người đã tự nguyện đòi hỏi và nhận lãnh trách nhiệm nặng nề đó. Trách nhiệm của anh đối với thủy thủ đoàn luôn chân thành tuyệt đối, và anh chưa từng một lần dao động trong lời cam kết bảo vệ họ. Thế nhưng, khi được trao cho cơ hội bước sang một bên — dẫu phương thức tiếp nhận chẳng mấy vẻ vang — anh bỗng cảm thấy một thôi thúc mãnh liệt muốn mỉm cười rạng rỡ, muốn ôm chầm lấy những người bạn bằng lòng biết ơn vô hạn y như cảm xúc vỡ òa khi anh vừa bước chân ra khỏi Thư Viện Không Đáy. Anh cảm nhận được sự tự do đích thực.</p>
+<p class="para-vi-sub">Tuy nhiên, Senlin hoàn toàn không hề tỏ ra phẫn uất hay buồn bực. Trên thực tế, anh đang phải chật vật kìm nén một niềm hân hoan nhẹ nhõm đang dâng trào trong lồng ngực. Suốt nhiều tháng ròng rã qua, anh chưa từng cho phép bản thân được than thở trước sức nặng nghìn cân của chiếc ghế thuyền trưởng hay sự thật hiển nhiên rằng anh không hề phù hợp để gánh vác cương vị đẫm máu ấy; bởi vì suy cho cùng, việc anh có phải là người thích hợp hay không chẳng còn quan trọng — chính anh là người đã tự nguyện đòi hỏi và nhận lãnh trách nhiệm nặng nề đó. Trách nhiệm của anh đối với thủy thủ đoàn luôn chân thành tuyệt đối, và anh chưa từng một lần dao động trong lời cam kết bảo vệ họ. Thế nhưng, khi được trao cho cơ hội bước sang một bên — dẫu phương thức tiếp nhận chẳng mấy vẻ vang — anh bỗng cảm thấy một thôi thúc mãnh liệt muốn mỉm cười rạng rỡ, muốn ôm chầm lấy những người bạn bằng lòng biết ơn vô hạn y như cảm xúc vỡ òa khi anh vừa bước chân ra khỏi Thư Viện Không Đáy. Anh cảm nhận được sự tự do đích thực.</p>
 
 <p class="para-en">He knew the announcement was not without casualty. Edith had made no bones about her disinterest in being captain. Senlin did not understand the cause of her hesitance, especially considering her talents and her past. Hadn’t she been the Generaless of her father’s gardens? But the Sphinx was insensitive to her reservations and now forced her to confront the source of her insecurity. It was a delicate moment, one requiring composure.</p>
 
@@ -209,7 +210,7 @@
 
 <p class="para-en">Senlin squared himself before Iren and Voleta. The amazon’s neck was thicker, the veins more distinct. She held her head low like a taunted bull. Voleta was glaring at the Sphinx with a puckered smirk. Senlin raised his hands to gather their attention. “It is not fair to tell a crew their captain has been replaced. One must ask for their support.”</p>
 
-<p class="para-vi-sub">Senlin đứng thẳng người trước mặt Iren và Voleta. Bờ vai của người nữ chiến binh gồng cứng lên, các đường mạch máu nơi cổ nổi cộm dữ dội; cô cúi gằm mặt xuống tựa một con bò tót đang bị khiêu khích sẵn sàng húc đổ đối thủ. Voleta trừng trừng dán mắt nhìn Nhân Sư với một nụ cười nhếch mép giễu cợt đầy phẫn nộ. Senlin giơ tay lên thu hút trọn vẹn sự chú ý của hai người: “Thật là một tiền lệ bất công khi đột ngột thông báo với một thủy thủ đoàn rằng thuyền trưởng của họ vừa bị phế truất. Người ta bắt buộc phải trưng cầu sự đồng thuận và lòng trung thành của họ chứ.”</p>
+<p class="para-vi-sub">Senlin đứng thẳng người trước mặt Iren và Voleta. Cổ của người nữ chiến binh dày hơn, các mạch máu nổi rõ hơn; cô cúi gằm mặt xuống tựa một con bò tót đang bị khiêu khích sẵn sàng húc đổ đối thủ. Voleta trừng trừng dán mắt nhìn Nhân Sư với một nụ cười nhếch mép giễu cợt đầy phẫn nộ. Senlin giơ tay lên thu hút trọn vẹn sự chú ý của hai người: “Thật là một tiền lệ bất công khi đột ngột thông báo với một thủy thủ đoàn rằng thuyền trưởng của họ vừa bị phế truất. Người ta bắt buộc phải trưng cầu sự đồng thuận và lòng trung thành của họ chứ.”</p>
 
 <p class="para-en">“Their support doesn’t matter,” the Sphinx said, a draft twisting his dark robes like candle smoke.</p>
 
@@ -217,7 +218,7 @@
 
 <p class="para-en">“It does to the captain,” Senlin insisted. He turned to Edith. “I have every confidence in you, Captain Winters. I look forward to voyaging on your ship and serving under your command.” He gave her a very deliberate if not entirely competent salute.</p>
 
-<p class="para-vi-sub">“Nhưng đối với một thuyền trưởng thực thụ thì điều đó là tối thượng,” Senlin dõng dạc khẳng định. Anh quay người sang đối diện với Edith: “Tôi hoàn toàn đặt trọn niềm tin nơi cô, Thuyền trưởng Winters. Thuyền phó Winters… ý tôi muốn nói là Thuyền trưởng Winters. Tôi lấy làm vinh dự được đồng hành trên chiến hạm của cô và phục vụ dưới quyền chỉ huy tối cao của cô.” Anh trang trọng thực hiện một động tác chào kính chuẩn mực của giới hàng hải, dẫu cử chỉ ấy không hẳn là quá thuần thục.</p>
+<p class="para-vi-sub">“Nhưng đối với một thuyền trưởng thực thụ thì điều đó là tối thượng,” Senlin dõng dạc khẳng định. Anh quay người sang đối diện với Edith: “Tôi hoàn toàn đặt trọn niềm tin nơi cô, Thuyền trưởng Winters. Tôi lấy làm vinh dự được đồng hành trên chiến hạm của cô và phục vụ dưới quyền chỉ huy tối cao của cô.” Anh trang trọng thực hiện một động tác chào kính chuẩn mực của giới hàng hải, dẫu cử chỉ ấy không hẳn là quá thuần thục.</p>
 
 <p class="para-en">Her bleak expression softened with affection. She wanted to embrace him again, though such a thing was even more impossible and ill advised now than it had been before. Though hadn’t he been captain when he came to her door? Would a reversal of their roles make such a difference? She hoped at once it wouldn’t, but she suspected that it would.</p>
 
@@ -245,7 +246,7 @@
 
 <p class="para-en">“Well, that sounds like a consensus. Which doesn’t matter at all. I expect you to keep your word, do my work, and take care of my ship. If you lose her, I will use you for spare parts.” The Sphinx raised his finger. “That absolutely must be added to your contracts. Byron, please fetch your desk.”</p>
 
-<p class="para-vi-sub">“Chà, xem ra sự đồng thuận nội bộ đã được thông qua êm thấm. Dẫu cho điều đó chẳng mang chút ý nghĩa quyết định nào. Ta kỳ vọng các người sẽ giữ trọn lời thề danh dự, dốc sức phục vụ cho đại nghiệp của ta và bảo quản con tàu này cẩn mật như chính sinh mạng mình. Nếu các người để mất con tàu, ta sẽ dùng chính thân xác các người làm phụ tùng cơ khí thay thế.” Nhân Sư giơ một ngón tay đeo găng lên: “Điều khoản trừng phạt ấy bắt buộc phải được bổ sung ngay vào bản khế ước của các người. Byron, làm ơn mang chiếc bàn thư ký của anh ra đây!”</p>
+<p class="para-vi-sub">“Chà, xem ra sự đồng thuận nội bộ đã được thông qua êm thấm. Dẫu cho điều đó chẳng mang chút ý nghĩa quyết định nào. Ta kỳ vọng các người sẽ giữ trọn lời thề danh dự, dốc sức phục vụ cho đại nghiệp của ta và bảo quản con tàu này cẩn mật như chính sinh mạng mình. Nếu các người để mất con tàu, ta sẽ dùng chính thân xác các người làm phụ tùng cơ khí thay thế.” Nhân Sư giơ một ngón tay lên: “Điều khoản trừng phạt ấy bắt buộc phải được bổ sung ngay vào bản khế ước của các người. Byron, làm ơn mang chiếc bàn thư ký của anh ra đây!”</p>
 
 <p class="para-en">As the stag’s heels clicked across the platform, Voleta wedged her hand into Iren’s dangling fist. Squit wriggled from her sleeve and ran up the amazon’s thick arm and onto the silver crown of her head where it surveyed the hangar like a lord. Senlin smiled at them and then at Edith, staring out at her ship, glistening like mercury.</p>
 
@@ -255,7 +256,8 @@
 
 <p class="para-vi-sub">Anh thầm tự hỏi liệu sâu thẳm trong lòng, bản thân có đang vô tình đánh mất đi mục đích tối thượng mà mình bấy lâu nay tìm kiếm hay không.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">The mechanical butterflies with painted wings congregated in the Sphinx’s workshop inside the copper dome. They came and went through ducts in the walls, sentient enough to go where they were told, clever enough not to be caught, though no one would know what to do with them if they were.</p>
 
@@ -291,7 +293,7 @@
 
 <p class="para-en">It hardly made him feel any better. He had gone to Edith’s room with a doctor’s bag the day before, supposedly to help mitigate her pain with a dose of opiates, though that had not been his primary goal. He had set the open bag on the floor at her bedside, and while he administered the medicine, the Sphinx’s spy had crawled out. He had betrayed Edith scant hours after rekindling their friendship.</p>
 
-<p class="para-vi-sub">Lời phân trần ấy chẳng thể khiến lương tâm gã cảm thấy thanh thản hơn chút nào. Gã đã đích thân mang chiếc túi dụng cụ y tế bước vào phòng Edith vào ngày hôm trước, lấy cớ là giúp cô làm dịu cơn đau nhức bằng một liều thuốc an thần đặc hiệu, mặc dù đó hoàn toàn không phải là mục đích thực sự của chuyến viếng thăm. Gã đã cố tình đặt chiếc túi mở toang trên sàn cạnh giường ngủ của cô, và trong lúc giả vờ chăm sóc cho cô uống thuốc, con bọ do thám của Nhân Sư đã âm thầm bò ra ngoài lẩn trốn. Gã đã nhẫn tâm phản bội lòng tin của Edith chỉ vài giờ sau khi vừa thắp lại tình bạn chân thành với cô.</p>
+<p class="para-vi-sub">Lời phân trần ấy chẳng thể khiến lương tâm gã cảm thấy thanh thản hơn chút nào. Gã đã đích thân mang chiếc túi dụng cụ y tế bước vào phòng Edith vào ngày hôm trước, lấy cớ là giúp cô làm dịu cơn đau nhức bằng một liều thuốc phiện, mặc dù đó hoàn toàn không phải là mục đích thực sự của chuyến viếng thăm. Gã đã cố tình đặt chiếc túi mở toang trên sàn cạnh giường ngủ của cô, và trong lúc giả vờ chăm sóc cho cô uống thuốc, con bọ do thám của Nhân Sư đã âm thầm bò ra ngoài lẩn trốn. Gã đã nhẫn tâm phản bội lòng tin của Edith chỉ vài giờ sau khi vừa thắp lại tình bạn chân thành với cô.</p>
 
 <p class="para-en">“I checked the music room. As you anticipated, Voleta was not there. I believe she’s in bed,” Byron said, resisting the urge to look at the colorful flames dancing upon the wall. Edith sighed heavily, and the sound made him suffer.</p>
 
@@ -359,7 +361,7 @@
 
 <p class="para-en">“You won’t blame her? You promise you won’t?” She could not stop herself from looking back at the veiled crib.</p>
 
-<p class="para-vi-sub">“Anh sẽ không nhẫn tâm trách phạt con bé chứ? Anh hứa với em là sẽ không làm hại nó chứ?” Cô không tài nào kìm chế nổi việc ngoái đầu nhìn lại chiếc nôi mây buông rèm.</p>
+<p class="para-vi-sub">“Anh sẽ không nhẫn tâm trách phạt con bé chứ? Anh hứa với em là sẽ không trách phạt nó chứ?” Cô không tài nào kìm chế nổi việc ngoái đầu nhìn lại chiếc nôi mây buông rèm.</p>
 
 <p class="para-en">“Yes, yes. I promise,” he said in the singsong tone of a settled argument. “Come, come, Marya. Back to bed.”</p>
 
@@ -369,8 +371,9 @@
 
 <p class="para-vi-sub">Nhân Sư khẽ nhắm một bên mắt người thật đang ướt át với phần mí mắt sụp xuống vì thời gian khi đoạn phim từ từ khép lại, và bà lẩm bẩm buông một lời thầm thì vào cõi hư không tịch mịch: “À… tuổi trẻ.”</p>
 
-<hr class="scene-break"/>
 
-<p class="para-en" style="text-align: center;"><b>END OF BOOK II</b></p>
+---
 
-<p class="para-vi-sub" style="text-align: center;"><b>HẾT TẬP II</b></p>
+<p class="para-en"><b>END OF BOOK II</b></p>
+
+<p class="para-vi-sub">HẾT TẬP II</p>

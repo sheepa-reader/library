@@ -6,7 +6,7 @@
   <p class="para-en">Trust is a muscle that works best in reflex.</p>
   <p class="para-vi-sub">Lòng tin là một khối cơ bắp hoạt động hiệu quả nhất theo phản xạ tự nhiên.</p>
   <p class="para-en attribution">—The <em>Stone Cloud</em>’s Logbook, Captain Tom Mudd</p>
-  <p class="para-vi-sub attribution">Nhật ký hải trình tàu <i>Mây Đá</i>, Thuyền trưởng Tom Mudd</p>
+  <p class="para-vi-sub attribution">—Nhật ký hải trình tàu <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 <p class="para-en">The Windsock was nothing like a traditional port. It wasn’t associated with a ringdom; it wasn’t attached to an entrance; it didn’t lead anywhere. It clung to the Tower face like a moth’s cocoon clings to the trunk of a tree, and much like the moth’s dressing room, the Windsock was not a pretty sight.</p>
@@ -15,7 +15,7 @@
 
 <p class="para-en">Jumet, the roving poet of the Tower, described the Windsock in the third volume of his <em>Homage</em> as resembling “a broken country squeezebox / hung upon a field post / left for years to rot.”</p>
 
-<p class="para-vi-sub">Jumet, nhà thơ lãng du lang bạt của ngọn Tháp, từng miêu tả Cảng Ống Tiêu Gió trong tập ba bộ thơ <i>Homage</i> của mình rằng nó trông tựa như “chiếc đàn xếp miền quê đã vỡ nát / bị treo trên ngọn cọc giữa bãi chiến trường / mặc cho dầm mưa dãi nắng suốt ngàn năm.”</p>
+<p class="para-vi-sub">Jumet, nhà thơ lãng du lang bạt của ngọn Tháp, từng miêu tả Cảng Ống Tiêu Gió trong tập ba bộ thơ <i>Homage</i> của mình rằng nó trông tựa như “chiếc đàn xếp miền quê đã vỡ nát / bị treo trên một cọc ngoài đồng / để mặc mục rữa bao năm.”</p>
 
 <p class="para-en">The long, rambling structure encompassed several floors and had enough rooms to fill a city tenement. It was a cobble of salvage and wreckage, a product of a thousand hands and half a dozen generations. It hadn’t a plumb joist or matching beam anywhere in its anatomy. Instead of a solid facade, the Windsock was sleeved in a single, continuous tapestry. This wool wrapper, stretched over the wooden frame, made the whole assemblage appear emaciated and frail.</p>
 
@@ -23,7 +23,7 @@
 
 <p class="para-en">The pattern of the Windsock’s tapestry was as elaborate as it was disorderly: pictograms, symbols, and hatch marks lay in close proximity and at every angle. It reminded Senlin of an old tattooed sailor.</p>
 
-<p class="para-vi-sub">Hoa văn thêu trên tấm thảm Cảng Ống Tiêu Gió phức tạp và hỗn độn chẳng kém gì kết cấu của nó: những ký tự tượng hình, biểu tượng bí truyền và vô số vạch khía nằm chen chúc, chĩa về đủ mọi hướng. Nó gợi cho Thomas Senlin nhớ đến một gã thủy thủ dạn dày xăm trổ kín khắp thân mình.</p>
+<p class="para-vi-sub">Hoa văn thêu trên tấm thảm Cảng Ống Tiêu Gió phức tạp và hỗn độn chẳng kém gì kết cấu của nó: những ký tự tượng hình, biểu tượng bí truyền và vô số vạch khía nằm chen chúc, chĩa về đủ mọi hướng. Nó gợi cho Senlin nhớ đến một gã thủy thủ dạn dày xăm trổ kín khắp thân mình.</p>
 
 <p class="para-en">He had whiled away a few hours on previous visits studying the strange code that filled the tapestry but had never had much insight into its meaning.</p>
 
@@ -31,7 +31,7 @@
 
 <p class="para-en">The quaint wrapper sometimes fooled newcomers into thinking the Windsock was a civil place. Nothing could be further from the truth. It was a desperate port full of black marketeers, aging harlots, and mercenaries looking for wicked work. It had practical merits, of course: A man could sell his plunder, fill his larder, get drunk, and find a willing companion, all within a short walk. But the fact remained that with each transaction there was a fair chance one would be swindled or shot.</p>
 
-<p class="para-vi-sub">Lớp vỏ bọc cổ kính đôi khi đánh lừa những kẻ mới đặt chân đến, khiến họ ngỡ rằng Cảng Ống Tiêu Gió là một chốn văn minh thanh lịch. Nhưng sự thật thì hoàn toàn trái ngược. Đây là bến đỗ tuyệt vọng của những kẻ buôn lậu chợ đen, những ả đào đã tàn phai nhan sắc cùng đám lính đánh thuê đang săn lùng những phi vụ nhơ bẩn. Dĩ nhiên, nơi này cũng có những nét tiện lợi thực dụng: Người ta có thể tống khứ số hàng cướp được, tích trữ lương thực, uống cho say bí tỉ và tìm kiếm một người bạn tình dễ dãi, tất cả chỉ trong một quãng đi bộ ngắn ngủi. Thế nhưng, đằng sau mỗi cuộc giao dịch luôn tiềm ẩn nguy cơ bị lừa gạt trắng mắt hoặc lĩnh trọn một viên đạn vào người.</p>
+<p class="para-vi-sub">Lớp vỏ bọc cổ kính đôi khi đánh lừa những kẻ mới đặt chân đến, khiến họ ngỡ rằng Cảng Ống Tiêu Gió là một chốn văn minh thanh lịch. Nhưng sự thật thì hoàn toàn trái ngược. Đây là bến đỗ tuyệt vọng của những kẻ buôn lậu chợ đen, những gái điếm đã tàn phai nhan sắc cùng đám lính đánh thuê đang săn lùng những phi vụ nhơ bẩn. Dĩ nhiên, nơi này cũng có những nét tiện lợi thực dụng: Người ta có thể tống khứ số hàng cướp được, tích trữ lương thực, uống cho say bí tỉ và tìm kiếm một người bạn tình dễ dãi, tất cả chỉ trong một quãng đi bộ ngắn ngủi. Thế nhưng, đằng sau mỗi cuộc giao dịch luôn tiềm ẩn nguy cơ bị lừa gạt trắng mắt hoặc lĩnh trọn một viên đạn vào người.</p>
 
 <p class="para-en">The cove was too rickety to hold an anchor, so visitors had to moor along a great crack in the cliff face of the Tower, traverse the gap between ship and shelf, and make the perilous hike to port on foot. The drop was considerable. A tumble from the crack would allow souls a full seven seconds to reflect upon their lives, even as they plunged to the end of them.</p>
 
@@ -51,7 +51,7 @@
 
 <p class="para-en">“I wouldn’t take anything less than twenty shekels for the rum. It’s not rotgut,” Edith said. “It may be the best the cove has seen all year.”</p>
 
-<p class="para-vi-sub">“Tôi sẽ không bán số rum đó dưới giá hai mươi shekel đâu. Đó không phải thứ rượu cồn rẻ tiền hại người,” Edith dặn dò. “Nó có lẽ là thứ rượu hảo hạng nhất mà cái xó này được thấy trong suốt cả năm qua đấy.”</p>
+<p class="para-vi-sub">“Tôi sẽ không bán số rum đó dưới giá hai mươi đồng shekel đâu. Đó không phải thứ rượu cồn rẻ tiền hại người,” Edith dặn dò. “Nó có lẽ là thứ rượu hảo hạng nhất mà cái xó này được thấy trong suốt cả năm qua đấy.”</p>
 
 <p class="para-en">“Agreed,” Senlin said.</p>
 
@@ -59,7 +59,7 @@
 
 <p class="para-en">“I volunteer to stay with the ship,” Adam said in a blurt that suggested he’d been working up to speaking for some time. Senlin and Edith were caught off guard by the announcement, and so Adam forged ahead with his reasoning. “If I had just one day on my own, I could break down the console and figure out what’s behind those dead levers.” He opened the grate on the furnace to stir the coals. It didn’t need to be done, but he was uncomfortable looking Senlin in the eye.</p>
 
-<p class="para-vi-sub">“Tôi xin ở lại trông nom con tàu,” Adam bỗng cất tiếng, cho thấy cậu đã nung nấu ý định này từ lâu. Cả Senlin lẫn Edith đều thoáng bất ngờ trước lời đề nghị ấy, thế nên Adam vội vàng giải thích thêm: “Nếu có trọn vẹn một ngày yên tĩnh một mình, tôi có thể tháo dỡ bảng điều khiển để tìm hiểu xem có thứ gì ẩn sau đống cần gạt chết tiệt đó.” Cậu mở hé cửa lò sưởi, cời lại đống than hồng. Việc đó thực ra chẳng cần thiết, nhưng cậu cảm thấy ngượng ngùng khi phải chạm vào ánh mắt của Senlin.</p>
+<p class="para-vi-sub">“Tôi xin ở lại trông nom con tàu,” Adam bỗng cất tiếng, cho thấy cậu đã nung nấu ý định này từ lâu. Cả Senlin lẫn Edith đều thoáng bất ngờ trước lời đề nghị ấy, thế nên Adam vội vàng giải thích thêm: “Nếu có trọn vẹn một ngày yên tĩnh một mình, tôi có thể tháo dỡ bảng điều khiển để tìm hiểu xem có thứ gì ẩn sau đống cần gạt hỏng đó.” Cậu mở hé cửa lò sưởi, cời lại đống than hồng. Việc đó thực ra chẳng cần thiết, nhưng cậu cảm thấy ngượng ngùng khi phải chạm vào ánh mắt của Senlin.</p>
 
 <p class="para-en">Edith pursed her lips and watched Senlin for an answer.</p>
 
@@ -89,7 +89,8 @@
 
 <p class="para-vi-sub">Vấn đề là, trong trường hợp này Marya nói không sai. Adam đã từng phản bội anh hai lần, và dẫu cậu làm thế cốt để bảo vệ em gái mình, thì sự thật trần trụi vẫn là cậu chưa đủ độ tin cậy. Nếu để cậu lại một mình, có gì dám chắc Adam sẽ không gọi Voleta quay lại, tháo neo phóng tàu đi và bỏ mặc tất cả bọn họ nơi đây? Nếu niềm tin của Senlin đặt vào chàng trai trẻ ấy bị phản bội thêm lần thứ ba, thì kẻ đáng trách duy nhất chỉ có thể là chính anh.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">But was it a fair suspicion? There was no immediate threat to Voleta. Couldn’t the boy be trusted in fair weather at least? It was a sensible risk, really, and it might help reanimate Adam’s old confidence. He’d become so timid in the weeks since their escape.</p>
 
@@ -143,7 +144,8 @@
 
 <p class="para-vi-sub">Senlin toan phân trần, nhưng cô đã gạt phắt đi: “Làm ơn đừng quên lọ dầu của tôi đấy.”</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">The seam that led to the Windsock was a crooked, ranging thing. Some parts were as narrow as a ledge, others as wide as a country road. In places, the edge was freshly chipped, hinting at some recent misfortune. The main of the path was scalloped smooth from generations of use, though this fact did not make it feel any safer.</p>
 
@@ -151,7 +153,7 @@
 
 <p class="para-en">The ground seemed to swing and pitch beneath the crew of the <em>Stone Cloud</em> as they struggled to regain their land legs. They had to fight the urge to drop to their knees and crawl along on all fours.</p>
 
-<p class="para-vi-sub">Mặt đất dường như chòng chành dưới chân các thành viên thủy thủ đoàn tàu <i>Mây Đá</i> khi họ chật vật tìm lại thăng bằng trên đất cứng. Họ phải nén lại thôi thúc muốn quỵ gối bò trườn bằng cả tứ chi.</p>
+<p class="para-vi-sub">Mặt đất dường như chòng chành dưới chân các thành viên thủy thủ đoàn tàu <i>Stone Cloud</i> khi họ chật vật tìm lại thăng bằng trên đất cứng. Họ phải nén lại thôi thúc muốn quỵ gối bò trườn bằng cả tứ chi.</p>
 
 <p class="para-en">Except Voleta. She bounded ahead, nervy as a mountain goat.</p>
 
@@ -171,7 +173,7 @@
 
 <p class="para-en">Every essential thing was present in the market, though never in very good condition. Whether a rivet or a kettle or a set of tongs, the blacksmith’s iron was always rusted. The clothier had plenty of shirts and pants for sale in a variety of inhuman sizes. A blue-skinned doctor sold a powerful tonic, which he promised would cure everything from gout to gunshots without a single side effect other than a slight (and attractive!) bluing of the complexion. Everything was bent, corroded, patched, and mismatched. Yet to a man without a country, the market was a garden of delights.</p>
 
-<p class="para-vi-sub">Mọi nhu yếu phẩm đều có thể tìm thấy ở khu chợ này, dẫu chất lượng của chúng chẳng mấy khi tươm tất. Từ đinh tán, ấm đun nước cho đến kẹp gắp, đồ sắt của cánh thợ rèn lúc nào cũng hoen gỉ. Cửa hàng may mặc bày la liệt quần áo với đủ mọi kích cỡ kỳ dị. Một gã lang băm da xanh bán thứ thuốc bổ cực mạnh, cam đoan chữa lành bách bệnh từ chứng gút cho đến vết thương đạn bắn mà không để lại tác dụng phụ nào, ngoại trừ việc làn da người uống sẽ ngả sang màu xanh lam êm dịu (và đầy quyến rũ!). Mọi thứ nơi đây đều cong vênh, mục nát, chắp vá và khập khiễng. Thế nhưng, đối với những phận đời trôi dạt không chốn dung thân, khu chợ này lại chính là một hoa viên ngập tràn niềm vui.</p>
+<p class="para-vi-sub">Mọi nhu yếu phẩm đều có thể tìm thấy ở khu chợ này, dẫu chất lượng của chúng chẳng mấy khi tươm tất. Từ đinh tán, ấm đun nước cho đến kẹp gắp, đồ sắt của cánh thợ rèn lúc nào cũng hoen gỉ. Cửa hàng may mặc bày la liệt quần áo với đủ mọi kích cỡ kỳ dị. Một bác sĩ da xanh bán thứ thuốc bổ cực mạnh, cam đoan chữa lành bách bệnh từ chứng gút cho đến vết thương đạn bắn mà không để lại tác dụng phụ nào, ngoại trừ việc làn da người uống sẽ ngả sang màu xanh lam êm dịu (và đầy quyến rũ!). Mọi thứ nơi đây đều cong vênh, mục nát, chắp vá và khập khiễng. Thế nhưng, đối với những phận đời trôi dạt không chốn dung thân, khu chợ này lại chính là một hoa viên ngập tràn niềm vui.</p>
 
 <p class="para-en">No sooner had they begun to press through the pickpockets and hawkers than Voleta darted off without a word of warning or explanation. She ducked under a tray of reclaimed hinges and nails, startling the vendor. He swatted at her, but she squeezed under the rear curtain of the booth and was gone.</p>
 
@@ -179,11 +181,11 @@
 
 <p class="para-en">No one was surprised to see her fly off, least of all Adam. Still, he felt compelled to grumble about her recklessness. These complaints had become part of the docking ritual: They’d come to port, Voleta would vanish, and Adam would swear that next time he would put a rope between them just like the hopeless tourists of the Market. Everyone knew perfectly well he’d have better luck putting a leash on an eel.</p>
 
-<p class="para-vi-sub">Chẳng ai lấy làm lạ trước sự biến mất chớp nhoáng của cô bé, đặc biệt là Adam. Dẫu vậy, cậu vẫn thấy mình có bổn phận phải cằn nhằn về thói liều lĩnh của em gái. Điệp khúc ấy đã trở thành một phần quen thuộc mỗi khi họ cập bến: Tàu vừa cập cảng, Voleta biến mất, và Adam sẽ thề thốt rằng lần tới cậu sẽ lấy dây xích trói cô bé lại như đám du khách ngây ngô dưới Chợ Vành Đai và Vạt Tháp. Nhưng ai nấy đều hiểu rõ ràng việc đi xích một con trạch còn dễ hơn giữ chân cô bé.</p>
+<p class="para-vi-sub">Chẳng ai lấy làm lạ trước sự biến mất chớp nhoáng của cô bé, đặc biệt là Adam. Dẫu vậy, cậu vẫn thấy mình có bổn phận phải cằn nhằn về thói liều lĩnh của em gái. Điệp khúc ấy đã trở thành một phần quen thuộc mỗi khi họ cập bến: Tàu vừa cập cảng, Voleta biến mất, và Adam sẽ thề thốt rằng lần tới cậu sẽ lấy dây xích trói cô bé lại như đám du khách ngây ngô dưới Chợ Vành Đai. Nhưng ai nấy đều hiểu rõ ràng việc đi xích một con trạch còn dễ hơn giữ chân cô bé.</p>
 
 <p class="para-en">Selling the rum was easily done. Alcohol was always in short supply, so a fair price required only a little tasting and haggling. Senlin sold both kegs to a one-legged man and then huddled with his crew. He gave Iren and Adam ten shekels to buy food for the ship and three shekels more to spend at the pub when the shopping was done. One of the shekels was for Voleta, should she decide to reappear. They agreed to reconvene on the <em>Stone Cloud</em> in a few hours’ time.</p>
 
-<p class="para-vi-sub">Việc bán số rượu rum diễn ra vô cùng êm xuôi. Rượu mạnh luôn là món hàng quý hiếm, thế nên chỉ qua vài ngụm nếm thử và dăm ba câu mặc cả là đôi bên đã chốt xong giá. Senlin bán trọn cả hai thùng cho một gã cụt chân rồi chụm đầu bàn bạc với thủy thủ đoàn. Anh đưa cho Iren và Adam mười đồng shekel để mua thực phẩm dự trữ cho con tàu, kèm thêm ba đồng shekel nữa để ăn uống giải sầu ở quán rượu sau khi sắm sửa xong xuôi. Một trong những đồng tiền ấy là phần của Voleta, phòng khi cô bé chịu mò về. Họ hẹn sẽ tập hợp lại trên tàu <i>Mây Đá</i> sau vài giờ nữa.</p>
+<p class="para-vi-sub">Việc bán số rượu rum diễn ra vô cùng êm xuôi. Rượu mạnh luôn là món hàng quý hiếm, thế nên chỉ qua vài ngụm nếm thử và dăm ba câu mặc cả là đôi bên đã chốt xong giá. Senlin bán trọn cả hai thùng cho một gã cụt chân rồi chụm đầu bàn bạc với thủy thủ đoàn. Anh đưa cho Iren và Adam mười đồng shekel để mua thực phẩm dự trữ cho con tàu, kèm thêm ba đồng shekel nữa để ăn uống giải sầu ở quán rượu sau khi sắm sửa xong xuôi. Một trong những đồng tiền ấy là phần của Voleta, phòng khi cô bé chịu mò về. Họ hẹn sẽ tập hợp lại trên tàu <i>Stone Cloud</i> sau vài giờ nữa.</p>
 
 <p class="para-en">Senlin was happy to leave the noisome scents and cries of the market behind. He tramped down the public ramp to the lower floors where the port’s wool wrapper dyed the sunlight a pretty shade of ochre. The ramp curved along the tapestry, occasionally branching into chambers where rough men drank and threw dice and sang songs that were childish in tune and profane in lyric. The rooms were divided by hanging rugs of thick felt. Solid walls and doors were unheard of here. If he had a mind to do it, he could nose and worm his way into any room in the cove.</p>
 
@@ -211,7 +213,7 @@
 
 <p class="para-en">Marya, <em>who was not really there</em>, touched the cheek of the malformed doll and said, “Isn’t it gruesome? If we ever had a child, I imagine we’d have something just like this, something unlovable to haunt the rest of our lives.”</p>
 
-<p class="para-vi-sub">Marya, <i>người hoàn toàn không có thực ở đó</i>, đưa tay vuốt ve má con búp bê dị dạng và thì thầm: “Trông ghê rợn quá phải không anh? Nếu chúng mình có con, em đồ rằng chúng ta cũng sẽ sinh ra một đứa quái thai thế này, một sinh linh xấu xí để ám ảnh suốt phần đời còn lại của đôi ta.”</p>
+<p class="para-vi-sub">Marya, <i>người hoàn toàn không có thực ở đó</i>, đưa tay vuốt ve má con búp bê dị dạng và thì thầm: “Trông ghê rợn quá phải không anh? Nếu chúng mình có con, em đồ rằng chúng ta cũng sẽ sinh ra một thứ chẳng đáng yêu thế này để ám ảnh suốt phần đời còn lại của đôi ta.”</p>
 
 <p class="para-en">Senlin shuddered and was still cringing when Arjuna rounded a tower of ottomans and clapped his hands in greeting.</p>
 
@@ -227,7 +229,7 @@
 
 <p class="para-en">“I have developed, over many years, a theory as to what causes shivers in a warm room.” Arjuna’s expression narrowed, and for a heart-fluttering moment, Senlin felt as if the merchant had somehow discovered the real cause of his shuddering. “Impure thoughts. Hmm? Yes, yes, it’s no good to deny it, Mudd. It is only natural when one comes upon a beauty like this”—he stroked the armless statue’s round cheek—“to feel the stirring of passion.” Arjuna laid his hand on his chest and affected the beating of a heart. “Pum-pum! Pum-pum! All the blood rushes to the breast, and the extremities freeze, and that is why you shiver. No? Not in the mood for jokes? I’m sorry; I can’t help it. I am drunk with loneliness. What can I do for you, my friend?”</p>
 
-<p class="para-vi-sub">“Bao năm qua, tôi đã đúc kết được một giả thuyết về nguyên nhân gây ra những cơn ớn lạnh trong một căn phòng ấm cúng đấy.” Ánh mắt Arjuna trở nên trầm ngâm, và trong một tích tắc khiến tim đập thình thịch, Senlin ngỡ như người lái buôn đã nhìn thấu bí mật ghê tởm của mình. “Đó là những ý nghĩ bất chính! Hử? Phải rồi, chối cãi làm gì vô ích, Mudd ạ. Chẳng có gì lạ khi người ta chiêm ngưỡng một tuyệt sắc giai nhân thế này” , anh vuốt ve bờ má tròn trĩnh của bức tượng cụt tay , “mà lại thấy ngọn lửa dục vọng bùng cháy trong lồng ngực.” Arjuna áp tay lên tim, đập bùm bụp mô phỏng nhịp tim. “Thình thịch! Thình thịch! Máu dồn hết lên ngực, làm tứ chi lạnh ngắt, thế là cậu rùng mình thôi! Không đúng sao? Không có nhã hứng đùa cợt à? Tôi xin lỗi nhé, tính tôi không kìm được. Tôi đang say sưa trong nỗi cô đơn mà. Tôi có thể giúp gì cho cậu nào, người bạn thân mến?”</p>
+<p class="para-vi-sub">“Bao năm qua, tôi đã đúc kết được một giả thuyết về nguyên nhân gây ra những cơn ớn lạnh trong một căn phòng ấm cúng đấy.” Ánh mắt Arjuna trở nên trầm ngâm, và trong một tích tắc khiến tim đập thình thịch, Senlin ngỡ như người lái buôn đã nhìn thấu bí mật ghê tởm của mình. “Đó là những ý nghĩ bất chính! Hử? Phải rồi, chối cãi làm gì vô ích, Mudd ạ. Chẳng có gì lạ khi người ta chiêm ngưỡng một tuyệt sắc giai nhân thế này”, anh vuốt ve bờ má tròn trĩnh của bức tượng cụt tay, “mà lại thấy ngọn lửa dục vọng bùng cháy trong lồng ngực.” Arjuna áp tay lên tim, đập bùm bụp mô phỏng nhịp tim. “Thình thịch! Thình thịch! Máu dồn hết lên ngực, làm tứ chi lạnh ngắt, thế là cậu rùng mình thôi! Không đúng sao? Không có nhã hứng đùa cợt à? Tôi xin lỗi nhé, tính tôi không kìm được. Tôi đang say sưa trong nỗi cô đơn mà. Tôi có thể giúp gì cho cậu nào, người bạn thân mến?”</p>
 
 <p class="para-en">“Oil,” Senlin said, trying to reflect some of Arjuna’s levity in his expression even as Marya flittered about the edge of his vision. “Something for fine gears.”</p>
 
@@ -267,7 +269,7 @@
 
 <p class="para-en">Arjuna laughed but stopped when he saw he was laughing alone. He cleared his throat. “I’m sorry. It’s quite a leap from a pot of oil to a forgery, don’t you think? I have nothing like that. And be careful who you ask about it. I know of twenty men who’d sell you a bad fake that would get you shot.”</p>
 
-<p class="para-vi-sub">Arjuna bật cười nhưng vội khựng lại khi nhận ra chỉ có mỗi mình mình cười. Cậu hắng giọng: “Tôi thứ lỗi cho nhé. Quả là một bước nhảy vọt từ lọ dầu máy sang giấy tờ giả mạo đấy, cậu không thấy thế sao? Tôi không có thứ đồ chơi đó đâu. Và cậu liệu hồn mà cẩn thận với những kẻ cậu định mở miệng hỏi thăm. Tôi biết ít nhất hai mươi thằng sẵn sàng bán cho cậu một tấm vé giả tồi tàn đủ để cậu ăn ngay một phát đạn vào sọ đấy.”</p>
+<p class="para-vi-sub">Arjuna bật cười nhưng vội khựng lại khi nhận ra chỉ có mỗi mình mình cười. Cậu hắng giọng: “Tôi thứ lỗi cho nhé. Quả là một bước nhảy vọt từ lọ dầu máy sang giấy tờ giả mạo đấy, cậu không thấy thế sao? Tôi không có thứ đồ chơi đó đâu. Và cậu liệu hồn mà cẩn thận với những kẻ cậu định mở miệng hỏi thăm. Tôi biết ít nhất hai mươi thằng sẵn sàng bán cho cậu một thứ giấy tờ giả tồi tàn đủ để cậu ăn ngay một phát đạn vào sọ đấy.”</p>
 
 <p class="para-en">“I appreciate your honesty,” Senlin said.</p>
 
@@ -275,7 +277,7 @@
 
 <p class="para-en">“Pelphia is an unfriendly place, Mudd. Worse than this, I think. I’m sorry it is such a trouble to you, but I don’t know how I can help. My knowledge of the world is”—he picked up an ivory helmet that had been carved to resemble a curly head of hair; he put the ridiculous thing on and smiled—“mostly useless. My mother says that happiness is a symptom of ignorance.” He shrugged, removing the ivory wig. “I am very happy.”</p>
 
-<p class="para-vi-sub">“Pelphia là một mảnh đất chẳng mấy thân thiện đâu, Thomas Mudd. Tôi nghĩ nó còn hiểm độc hơn cái xó này nhiều. Tôi rất tiếc vì điều đó gây rắc rối cho cậu, nhưng tôi chịu, chẳng giúp gì được. Hiểu biết của tôi về thế giới này...” cậu với lấy chiếc mũ ngà voi chạm khắc hình mái tóc xoăn tít, đội lên đầu rồi nhe răng cười, “...hầu như chẳng tích sự gì. Mẹ tôi bảo rằng hạnh phúc chính là một triệu chứng của sự vô minh.” Cậu nhún vai, tháo bộ tóc giả bằng ngà voi xuống. “Mà tôi thì đang vô cùng hạnh phúc.”</p>
+<p class="para-vi-sub">“Pelphia là một mảnh đất chẳng mấy thân thiện đâu, Mudd. Tôi nghĩ nó còn hiểm độc hơn cái xó này nhiều. Tôi rất tiếc vì điều đó gây rắc rối cho cậu, nhưng tôi chịu, chẳng giúp gì được. Hiểu biết của tôi về thế giới này...” cậu với lấy chiếc mũ ngà voi chạm khắc hình mái tóc xoăn tít, đội lên đầu rồi nhe răng cười, “...hầu như chẳng tích sự gì. Mẹ tôi bảo rằng hạnh phúc chính là một triệu chứng của sự vô minh.” Cậu nhún vai, tháo bộ tóc giả bằng ngà voi xuống. “Mà tôi thì đang vô cùng hạnh phúc.”</p>
 
 <p class="para-en">“Do you know anyone who is unhappy?”</p>
 
@@ -311,7 +313,7 @@
 
 <p class="para-en">Arjuna searched Senlin’s eyes for some waver of doubt, but finding only resolve, his expression clouded, and the candle of his smile went out. “All right. But I warned you, Mudd.”</p>
 
-<p class="para-vi-sub">Arjuna dò xét đôi mắt Senlin tìm kiếm chút ngập ngừng dao động, nhưng khi chỉ thấy sự kiên quyết không thể lay chuyển, nét mặt cậu bỗng tối sầm lại, và ngọn nến tươi vui trên gương mặt vụt tắt ngấm. “Được thôi. Nhưng tôi đã cảnh báo cậu trước rồi đấy nhé, Thomas Mudd.”</p>
+<p class="para-vi-sub">Arjuna dò xét đôi mắt Senlin tìm kiếm chút ngập ngừng dao động, nhưng khi chỉ thấy sự kiên quyết không thể lay chuyển, nét mặt cậu bỗng tối sầm lại, và ngọn nến tươi vui trên gương mặt vụt tắt ngấm. “Được thôi. Nhưng tôi đã cảnh báo cậu trước rồi đấy nhé, Mudd.”</p>
 
 <p class="para-en">Arjuna waved Senlin around his counter and showed him the trapdoor in the floor.</p>
 
@@ -323,7 +325,7 @@
 
 <p class="para-en">A smirk pinched Arjuna’s cheek. “You have it backward. She keeps me in the attic,” he said, and hauled the door open with both hands. Senlin peered in. He saw only air and the distant ground some thousand feet below. He looked up in alarm as Marya’s caution rang again in his ears: <em>Beware the men who call you friend.</em></p>
 
-<p class="para-vi-sub">Một nụ cười méo mó nhếch lên trên môi Arjuna. “Cậu hiểu ngược rồi đấy. Bà ấy mới là người nhốt tôi trên gác xép này,” cậu đáp, rồi dùng cả hai tay kéo phăng cánh cửa sập bật mở tung. Senlin cúi đầu nhìn xuống. Đập vào mắt anh chỉ là khoảng không gian sâu hoắm rợn ngợp và mặt đất hun hút cách xa hàng ngàn bộ bên dưới. Anh giật mình ngước lên khi lời cảnh báo độc địa của Marya lại văng vẳng bên tai: <i>Hãy coi chừng những kẻ mở miệng gọi anh là bạn.</i></p>
+<p class="para-vi-sub">Một nụ cười méo mó nhếch lên trên môi Arjuna. “Cậu hiểu ngược rồi đấy. Bà ấy mới là người nhốt tôi trên gác xép này,” cậu đáp, rồi dùng cả hai tay kéo phăng cánh cửa sập bật mở tung. Senlin cúi đầu nhìn xuống. Đập vào mắt anh chỉ là khoảng không gian sâu hoắm rợn ngợp và mặt đất hun hút cách xa 300 mét bên dưới. Anh giật mình ngước lên khi lời cảnh báo độc địa của Marya lại văng vẳng bên tai: <i>Hãy coi chừng những kẻ mở miệng gọi anh là bạn.</i></p>
 
 <p class="para-en">But Arjuna was not poised to shove him into the trap. He looked only concerned and a little sad. The wind whipped up at them, stirring Arjuna’s white kurta and fluttering Senlin’s dark coat. It was only then that Senlin saw the ladder, and below, a few crossing planks that formed a stingy landing.</p>
 

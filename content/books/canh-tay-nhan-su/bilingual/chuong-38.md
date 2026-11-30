@@ -6,18 +6,18 @@
 
 <div class="epigraph">
   <p class="para-en"><em>C</em> is for cheeky, coquettish, and coy, such as the girl who treats hearts as a toy.</p>
-  <p class="para-vi-sub"><i>C là viết tắt của sự xấc xược, điệu đà và lẳng lơ, giống như cô gái coi trái tim người khác chỉ là món đồ chơi.</i></p>
+  <p class="para-vi-sub"><i>C là viết tắt của sự xấc xược, điệu đà và làm bộ e thẹn, giống như cô gái coi trái tim người khác chỉ là món đồ chơi.</i></p>
   <p class="para-en attribution">—<em>The Unlikable Alphabet, a Primer for Children</em> by Anon.</p>
-  <p class="para-vi-sub attribution"><i>Bảng chữ cái bất hảo: Sách vỡ lòng cho thiếu nhi, Khuyết danh</i></p>
+  <p class="para-vi-sub attribution">—<i>Bảng chữ cái bất hảo: Sách vỡ lòng cho thiếu nhi, Khuyết danh</i></p>
 </div>
 
 <p class="para-en">Voleta owed her freedom to the intrepid Squit, though it took a little coaxing to remind the creature of her bravery.</p>
 
-<p class="para-vi-sub">Voleta nợ sự tự do của mình cho cô sóc Squit gan dạ, dù cô bé đã phải dỗ dành rất nhiều để đánh thức dũng khí nơi con vật nhỏ.</p>
+<p class="para-vi-sub">Voleta mắc nợ cô sóc Squit gan dạ vì sự tự do của mình, dù chỉ cần dỗ dành một chút để nhắc con vật nhỏ nhớ lại lòng dũng cảm của nó.</p>
 
 <p class="para-en">In the early days of their time with the Sphinx, when they were still anesthetized by the shock of their captain’s abrupt detention and trying to decide whether they themselves were prisoners or guests, the poor squirrel had been so traumatized she wouldn’t come out of Voleta’s bedclothes. She cowered anew at every strange sound, which were regularly supplied by unseen machines buried in the Sphinx’s cavernous and apparently unpopulated hotel. Squit seemed to dislike both the fusty smell of the rugs and the unwinking glare of the electric lamps. Voleta could hardly blame the poor dear: The accommodations were a queasy mixture of luxury and decay.</p>
 
-<p class="para-vi-sub">Trong những ngày đầu tiên tá túc tại cơ ngơi của Nhân Sư, khi cả đoàn vẫn còn đờ đẫn vì cú sốc bị giam giữ đột ngột của vị thuyền trưởng và đang cố phân định xem bản thân là tù nhân hay khách quý, con sóc tội nghiệp đã hoảng loạn đến mức không chịu bước ra khỏi đống chăn đệm của Voleta. Nó giật mình nép người trước mọi âm thanh lạ lùng, thứ vốn phát ra đều đặn từ những cỗ máy ẩn mình trong dinh thự rộng lớn và vắng lặng của Nhân Sư. Squit có vẻ không ưa cả mùi thảm mốc meo lẫn ánh sáng chói lọi không chớp của những ngọn đèn điện. Voleta khó lòng trách con vật đáng thương: Nơi ở này là một sự pha trộn kỳ quặc giữa xa hoa vương giả và mục nát hoang phế.</p>
+<p class="para-vi-sub">Trong những ngày đầu tiên tá túc tại cơ ngơi của Nhân Sư, khi cả đoàn vẫn còn đờ đẫn vì cú sốc bị giam giữ đột ngột của vị thuyền trưởng và đang cố phân định xem bản thân là tù nhân hay khách quý, con sóc tội nghiệp đã hoảng loạn đến mức không chịu bước ra khỏi đống chăn đệm của Voleta. Nó giật mình nép người trước mọi âm thanh lạ lùng, thứ vốn phát ra đều đặn từ những cỗ máy ẩn mình trong khách sạn rộng lớn và vắng lặng của Nhân Sư. Squit có vẻ không ưa cả mùi thảm mốc meo lẫn ánh sáng chói lọi không chớp của những ngọn đèn điện. Voleta khó lòng trách con vật đáng thương: Nơi ở này là một sự pha trộn kỳ quặc giữa xa hoa vương giả và mục nát hoang phế.</p>
 
 <p class="para-en">Determined to cure her pet, Voleta undertook a campaign of pampering. She nursed Squit with treats from the kitchen. She piled her bedding into a nest and played with her under the quilts. Voleta stroked her fat cheeks and rubbed the bridge of her nose until the wide-eyed squirrel at last emerged from her hiding place.</p>
 
@@ -41,7 +41,7 @@
 
 <p class="para-en">She got her hands up just in time to keep from dashing her teeth out on the iron grate and popped from the vent like a cork from a bottle.</p>
 
-<p class="para-vi-sub">Cô bé chỉ kịp giơ hai tay lên che chắn để tránh đập vỡ mặt vào tấm lưới sắt và bắn tung ra khỏi miệng ống thông gió tựa như chiếc nút chai bật khỏi cổ chai sâm-panh.</p>
+<p class="para-vi-sub">Cô bé chỉ kịp giơ hai tay lên che chắn để tránh đập vỡ răng vào tấm lưới sắt và bắn tung ra khỏi miệng ống thông gió tựa như chiếc nút chai bật khỏi cổ chai.</p>
 
 <p class="para-en">She landed in a heap on a soft verge of soil.</p>
 
@@ -65,15 +65,15 @@
 
 <p class="para-en">“You’re in luck!” she said. “I’m a squirrel catcher.”</p>
 
-<p class="para-vi-sub">“Ngài gặp may rồi đấy!” cô bé tự đắc nói. “Cháu chính là chuyên gia bắt sóc cừ khôi nhất trần đời đây.”</p>
+<p class="para-vi-sub">“Ngài gặp may rồi đấy!” cô bé tự đắc nói. “Cháu chính là chuyên gia bắt sóc đây.”</p>
 
 <p class="para-en">The Sphinx closed upon her, the concave mirror of his face as black as pitch. As he approached, the Sphinx shrank nearly a foot, though he still loomed over Voleta.</p>
 
-<p class="para-vi-sub">Nhân Sư chầm chậm tiến sát lại gần cô bé, tấm gương lõm trên khuôn mặt ngài phản chiếu màn đêm đen nhánh như hắc ín. Khi lại gần, Nhân Sư dường như thu mình thấp xuống gần một thước, dẫu ngài vẫn cao lêu nghêu áp đảo cô gái nhỏ nhắn.</p>
+<p class="para-vi-sub">Nhân Sư chầm chậm tiến sát lại gần cô bé, tấm gương lõm trên khuôn mặt ngài phản chiếu màn đêm đen nhánh như hắc ín. Khi lại gần, Nhân Sư dường như thu mình thấp xuống gần 30 cm, dẫu ngài vẫn cao lêu nghêu áp đảo cô gái nhỏ nhắn.</p>
 
 <p class="para-en">Squit, no larger than a pear, sat on a low branch, looking very pleased with herself. Voleta held open the sleeve of her nightshirt and called Squit to her. The squirrel leapt from the tree, flattened her body into a wing, and glided through the air.</p>
 
-<p class="para-vi-sub">Squit, nhỏ thó cỡ quả lê, đang đậu vắt vẻo trên một cành cây thấp, vẻ mặt vô cùng đắc thắng. Voleta dang rộng ống tay áo ngủ thùng thình và cất tiếng gọi Squit. Con sóc lập tức nhún mình phóng từ trên cây xuống, ép dẹp thân mình xòe ra thành một đôi cánh màng lụa và lượn một đường ngoạn mục giữa không trung.</p>
+<p class="para-vi-sub">Squit, nhỏ thó cỡ quả lê, đang đậu vắt vẻo trên một cành cây thấp, vẻ mặt vô cùng đắc thắng. Voleta dang rộng ống tay áo ngủ thùng thình và cất tiếng gọi Squit. Con sóc lập tức nhún mình phóng từ trên cây xuống, ép dẹp thân mình thành một cánh và lượn giữa không trung.</p>
 
 <p class="para-en">She landed snugly inside Voleta’s sleeve.</p>
 
@@ -85,7 +85,7 @@
 
 <p class="para-en">She thought the statement sinister but played it off lightly. “You must be joking. An untrained squirrel handler like you would be eaten alive by a squirrel like this.”</p>
 
-<p class="para-vi-sub">Voleta cảm nhận được sự nguy hiểm ẩn sau lời đề nghị ấy nhưng vẫn tảng lờ đáp lại một cách nhẹ bẫng: “Ngài nói đùa đấy à. Một tay mơ huấn luyện thú nghiệp dư như ngài sẽ bị nó ngoạm đứt tay ngay tức khắc cho xem.”</p>
+<p class="para-vi-sub">Voleta cảm nhận được sự nguy hiểm ẩn sau lời đề nghị ấy nhưng vẫn tảng lờ đáp lại một cách nhẹ bẫng: “Ngài nói đùa đấy à. Một tay mơ huấn luyện thú nghiệp dư như ngài sẽ bị nó ăn sống cho xem.”</p>
 
 <p class="para-en">“I like you, Voleta,” the Sphinx said.</p>
 
@@ -97,19 +97,19 @@
 
 <p class="para-en">“Bad luck? Everyone says? Do you mean the trollops of the Steam Pipe?”</p>
 
-<p class="para-vi-sub">“Vận rủi ư? Ai dám đồn đại xằng bậy như thế? Ý cô là đám đào hát lẳng lơ ở cảng Windsock chắc?”</p>
+<p class="para-vi-sub">“Vận rủi ư? Mọi người đều nói thế ư? Ý cô là đám đào hát lẳng lơ ở quán Steam Pipe chắc?”</p>
 
 <p class="para-en">“Them most of all. Terrible gossips.” She spoke quickly to hide her surprise.</p>
 
-<p class="para-vi-sub">“Họ là ai thì quan trọng gì. Miệng lưỡi thiên hạ buôn chuyện như rơm rác ấy mà.” Cô bé đáp nhanh để che giấu nỗi kinh ngạc khi thấy ngài tường tận gốc gác của mình.</p>
+<p class="para-vi-sub">“Chính đám đó hơn ai hết. Đám buôn chuyện khủng khiếp.” Cô bé đáp nhanh để che giấu nỗi kinh ngạc khi thấy ngài tường tận gốc gác của mình.</p>
 
 <p class="para-en">“I saw your show once.”</p>
 
-<p class="para-vi-sub">“Ta từng đích thân xem buổi diễn nhào lộn của cô rồi.”</p>
+<p class="para-vi-sub">“Ta từng xem buổi diễn nhào lộn của cô rồi.”</p>
 
 <p class="para-en">“I very much doubt that. I think you would’ve made an impression sitting in the crowd.”</p>
 
-<p class="para-vi-sub">“Tôi cực kỳ hoài nghi chuyện đó đấy. Tôi nghĩ nếu một người kỳ dị như ngài mà ngồi giữa hàng ghế khán giả thì thể nào cũng gây náo loạn cả khán phòng rồi.”</p>
+<p class="para-vi-sub">“Tôi cực kỳ hoài nghi chuyện đó đấy. Tôi nghĩ ngài mà ngồi giữa hàng ghế khán giả thì thể nào cũng gây chú ý cho xem.”</p>
 
 <p class="para-en">“I said that I saw it, not that I was in attendance. I have eyes in many places.”</p>
 
@@ -117,7 +117,7 @@
 
 <p class="para-en">“Good for you.”</p>
 
-<p class="para-vi-sub">“Nghe rợn cả gáy.”</p>
+<p class="para-vi-sub">“Tốt cho cô đấy.”</p>
 
 <p class="para-en">“Your performance was quite pleasant.”</p>
 
@@ -127,7 +127,8 @@
 
 <p class="para-vi-sub">“Thôi đi, đừng có giở trò tâng bốc lộ liễu ấy ra. Xưa như trái đất rồi. Rodion ngày trước chuyên gia dùng bài đó: hắn sẽ ném cho tôi một lời khen nhạt toẹt cốt để bắt tôi phải uốn mình chiều chuộng làm vui lòng hắn.” Voleta không buồn nói thêm rằng những cô đào từng cố công làm điều đó dưới trướng Rodion chẳng một ai có kết cục tốt đẹp.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">“No, I’m absolutely sincere. Your act was pleasant, almost artful, but not particularly daring.”</p>
 
@@ -135,21 +136,22 @@
 
 <p class="para-en">Now Voleta was offended. “If you really did see the show, then you know the tricks weren’t the main draw. I had to waste half my effort mugging for the crowd: tossing my hair and kicking my legs. The brutes didn’t come to see daring; they came to ogle a girl in a leotard. Like you, I suppose.”</p>
 
-<p class="para-vi-sub">Lần này thì lòng tự ái nghề nghiệp của Voleta bị chạm tự ái thực sự. “Nếu ngài thực sự từng xem buổi diễn, thì ngài thừa hiểu mấy động tác nhào lộn ấy đâu phải là tâm điểm thu hút đám đông! Tôi đã phải tốn phân nửa sức lực chỉ để diễn trò chiều chuộng thị hiếu tầm thường: lắc hông, hất tóc rồi đá chân loạn xạ. Mấy gã đàn ông thô lỗ dưới kia đâu có thèm xem sự mạo hiểm đỉnh cao; bọn chúng chỉ dán mắt vào một cô gái mặc đồ bó sát khoe đường cong mà thôi. Chắc ngài khi ấy cũng chẳng khác gì bọn họ.”</p>
+<p class="para-vi-sub">Lần này thì Voleta thực sự bị chạm tự ái. “Nếu ngài thực sự từng xem buổi diễn, thì ngài thừa hiểu mấy động tác nhào lộn ấy đâu phải là tâm điểm thu hút đám đông! Tôi đã phải tốn phân nửa sức lực chỉ để diễn trò chiều chuộng thị hiếu tầm thường: hất tóc rồi đá chân loạn xạ. Mấy gã đàn ông thô lỗ dưới kia đâu có thèm xem sự mạo hiểm đỉnh cao; bọn chúng chỉ dán mắt vào một cô gái mặc đồ bó sát mà thôi. Chắc ngài khi ấy cũng chẳng khác gì bọn họ.”</p>
 
 <p class="para-en">The laugh—Voleta assumed it was a laugh—that emerged from the Sphinx’s curtained middle sounded like crackling static. “Well, you haven’t any hair to distract you now, nor onlookers to please, nor a leotard to slink inside. Or do you have other excuses for being such an unremarkable acrobat?”</p>
 
-<p class="para-vi-sub">Tiếng cười phát ra từ khoảng không gian bên dưới chiếc mũ trùm đầu của Nhân Sư — Voleta đoán đó là tiếng cười — nghe lách tách tựa như tiếng phóng tĩnh điện. “Chà, giờ thì cô chẳng còn mái tóc dài nào để đung đưa đánh lạc hướng nữa, cũng chẳng có khán giả hò reo nào để nịnh bợ, hay bộ đồ bó sát nào để phô diễn hình thể. Liệu cô còn cái cớ vụng về nào khác cho việc bản thân thực chất chỉ là một kẻ nhào lộn hạng xoàng không?”</p>
+<p class="para-vi-sub">Tiếng cười phát ra từ phần giữa thân có rèm che của Nhân Sư — Voleta đoán đó là tiếng cười — nghe lách tách tựa như tiếng phóng tĩnh điện. “Chà, giờ thì cô chẳng còn mái tóc dài nào để đung đưa đánh lạc hướng nữa, cũng chẳng có khán giả hò reo nào để nịnh bợ, hay bộ đồ bó sát nào để phô diễn hình thể. Liệu cô còn cái cớ vụng về nào khác cho việc bản thân thực chất chỉ là một kẻ nhào lộn hạng xoàng không?”</p>
 
 <p class="para-en">“You want a demonstration? Fine. I’ll show you daring, you mean old spoon.”</p>
 
-<p class="para-vi-sub">“Ngài muốn tận mắt chứng kiến bản lĩnh thực sự của tôi chứ gì? Được thôi. Tôi sẽ cho ngài thấy thế nào là liều lĩnh thực thụ, hỡi cái đồ người máy già nua hách dịch kia!”</p>
+<p class="para-vi-sub">“Ngài muốn tận mắt chứng kiến bản lĩnh thực sự của tôi chứ gì? Được thôi. Tôi sẽ cho ngài thấy thế nào là liều lĩnh thực thụ, hỡi cái đồ thìa già đáng ghét kia!”</p>
 
 <p class="para-en">“Please,” the Sphinx said, waving a small, satin hand at the crooked-armed tree.</p>
 
 <p class="para-vi-sub">“Xin mời trổ tài,” Nhân Sư điềm tĩnh nói, khẽ vẫy bàn tay đeo găng lụa hướng về phía tán cây tần bì cổ kính.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Some friendships develop like flowers in a garden: They are conscientiously planted and nurtured. The ground about them is kept clear of competition. Then, after some weeks and months of incremental growth and laborious pruning, a flower blooms. Such cultivated friendships are agreeable and convenient, if not enduring.</p>
 
@@ -173,7 +175,7 @@
 
 <p class="para-en">Why Voleta liked the Sphinx was plain enough: He was determined to entertain her. The Sphinx’s appetite for novelty appeared to almost outpace her own. Together, they explored his maze of suites and chambers, filled with a thus-far inexhaustible assortment of decorations, experiments, and wonders. They talked freely but exhibited a resolute disinterest in pleasantries. Mostly, they bickered.</p>
 
-<p class="para-vi-sub">Lý do Voleta cảm thấy thích thú với Nhân Sư thì quá đỗi rõ ràng: Ngài luôn dốc sức mang lại những điều bất ngờ kỳ thú cho cô bé. Khát khao khám phá những điều mới lạ nơi Nhân Sư dường như lấn át cả bản tính hiếu kỳ của chính cô bé. Cùng nhau, họ rong ruổi thám hiểm mê cung gồm vô số dãy phòng và xưởng thí nghiệm cơ mật của ngài, nơi cất giữ cả một kho tàng phát minh, thiết bị cơ khí và kỳ quan chưa từng cạn kiệt. Họ trò chuyện thoải mái, hoàn toàn gạt bỏ mọi nghi thức xã giao khuôn phép. Phần lớn thời gian bên nhau là những màn đôi co châm chọc.</p>
+<p class="para-vi-sub">Lý do Voleta cảm thấy thích thú với Nhân Sư thì quá đỗi rõ ràng: Ngài luôn dốc sức mang lại những điều bất ngờ kỳ thú cho cô bé. Khát khao khám phá những điều mới lạ nơi Nhân Sư dường như lấn át cả bản tính hiếu kỳ của chính cô bé. Cùng nhau, họ rong ruổi thám hiểm mê cung gồm vô số dãy phòng và xưởng thí nghiệm cơ mật của ngài, nơi cất giữ cả một kho tàng đồ trang trí, thí nghiệm và kỳ quan chưa từng cạn kiệt. Họ trò chuyện thoải mái, hoàn toàn gạt bỏ mọi nghi thức xã giao khuôn phép. Phần lớn thời gian bên nhau là những màn đôi co châm chọc.</p>
 
 <p class="para-en">The Sphinx was both a peerless tour guide and an acerbic wit. If Voleta played dumb or coy, the Sphinx pounced upon the pretense with merciless mockery. And yet, he allowed, even encouraged, Voleta’s curiosity and her insatiable appetite for play.</p>
 
@@ -185,7 +187,7 @@
 
 <p class="para-en">On this particular night, the fourth since their arrival, the Sphinx led her on a roundabout trek through the rooms that had been staged to resemble the ringdoms below, if the Sphinx was to be believed. None were familiar to her. One ringdom-room was built entirely of glass. The houses all resembled overturned punch bowls. Not a single opaque door or curtain hung anywhere inside these crystal igloos. The only untransparent things were the people: painted figures, caught in various states of repose and repast.</p>
 
-<p class="para-vi-sub">Vào đêm thứ tư kể từ khi họ đặt chân tới đây, Nhân Sư dẫn cô bé đi qua những gian phòng được dàn dựng mô phỏng các Lãnh địa Vành Đai bên dưới Tòa Tháp, nếu như những lời ngài kể là đáng tin cậy. Tuyệt nhiên chẳng có nơi nào quen thuộc với trải nghiệm của cô bé. Một gian phòng tái hiện lãnh địa được dựng hoàn toàn bằng pha lê và thủy tinh trong suốt. Mọi ngôi nhà trông như những chiếc bát úp ngược khổng lồ. Chẳng có lấy một cánh cửa gỗ hay tấm rèm che nào ngăn cách tầm nhìn bên trong những chiếc lúp kính ấy. Thứ duy nhất không trong suốt chính là cư dân: những hình nhân bằng sáp được sơn vẽ tỉ mỉ, mô phỏng đủ mọi tư thế sinh hoạt, nghỉ ngơi và ăn uống đời thường.</p>
+<p class="para-vi-sub">Vào đêm thứ tư kể từ khi họ đặt chân tới đây, Nhân Sư dẫn cô bé đi qua những gian phòng được dàn dựng mô phỏng các Lãnh địa Vành Đai bên dưới Tòa Tháp, nếu như những lời ngài kể là đáng tin cậy. Tuyệt nhiên chẳng có nơi nào quen thuộc với trải nghiệm của cô bé. Một gian phòng tái hiện lãnh địa được dựng hoàn toàn bằng pha lê và thủy tinh trong suốt. Mọi ngôi nhà trông như những chiếc bát úp ngược khổng lồ. Chẳng có lấy một cánh cửa gỗ hay tấm rèm che nào ngăn cách tầm nhìn bên trong những chiếc lúp kính ấy. Thứ duy nhất không trong suốt chính là cư dân: những hình nhân được sơn vẽ tỉ mỉ, mô phỏng đủ mọi tư thế sinh hoạt, nghỉ ngơi và ăn uống đời thường.</p>
 
 <p class="para-en">Not a one wore a stitch of clothing. Voleta giggled the whole walk through.</p>
 
@@ -213,7 +215,7 @@
 
 <p class="para-en">They had never expressly agreed to keep their outings secret, and yet it seemed the thing to do. If her nocturnal explorations ever came out, she was sure a stern scolding would shortly follow, delivered either by Edith or her brother, though he had grown more distant of late. Voleta wondered if she hadn’t something to do with that.</p>
 
-<p class="para-vi-sub">Giữa hai người chưa từng có bất kỳ thỏa ước chính thức nào về việc phải giữ bí mật những chuyến đi đêm, thế nhưng giữ kín chuyện này hiển nhiên là lựa chọn khôn ngoan nhất. Nếu những cuộc dạo chơi đêm bị bại lộ, cô bé chắc chắn một cơn thịnh nộ lôi đình sẽ trút xuống đầu mình, do chính Edith hoặc anh trai cô bé khơi mào — dù dạo gần đây Adam có vẻ trầm mặc và xa cách hơn hẳn. Voleta băn khoăn tự hỏi liệu sự lạnh nhạt ấy có liên quan gì đến bản thân mình hay không.</p>
+<p class="para-vi-sub">Giữa hai người chưa từng có bất kỳ thỏa ước chính thức nào về việc phải giữ bí mật những chuyến đi đêm, thế nhưng giữ kín chuyện này hiển nhiên là lựa chọn khôn ngoan nhất. Nếu những cuộc dạo chơi đêm bị bại lộ, cô bé chắc chắn một trận mắng nghiêm khắc sẽ sớm ập đến, do Edith hoặc anh trai cô bé đưa ra — dù dạo gần đây Adam có vẻ trầm mặc và xa cách hơn hẳn. Voleta băn khoăn tự hỏi liệu sự lạnh nhạt ấy có liên quan gì đến bản thân mình hay không.</p>
 
 <p class="para-en">Though perhaps Adam was just upset by the revelation of the captain’s habit. Her brother’s veneration of the captain seemed to invite disappointment, if not hurry it along. Voleta liked the captain, but she also understood that the urge to escape sometimes takes asocial forms. Who was she to say her escapades were superior to his narcotic retreats? Yes, it was tragic and chancy, but so was sitting on your hands and wishing for a long life.</p>
 
@@ -225,7 +227,7 @@
 
 <p class="para-en">The Sphinx stood before a white-paneled door, indistinguishable from all the other ordinary doors inside his impossible hotel. His black robes parted just enough for him to produce a little golden key. “You are about to see something no one else has seen in a hundred years.”</p>
 
-<p class="para-vi-sub">Nhân Sư dừng bước trước một cánh cửa màu trắng, thoạt nhìn chẳng có gì khác biệt so với hàng ngàn cánh cửa khác trong dinh thự kỳ dị này. Tà áo choàng đen của ngài khẽ vén sang một bên, để lộ bàn tay đeo găng rút ra một chiếc chìa khóa vàng nhỏ xíu. “Cô sắp được tận mắt chứng kiến một bí mật mà suốt một thế kỷ qua chưa từng có linh hồn nào được chiêm ngưỡng.”</p>
+<p class="para-vi-sub">Nhân Sư dừng bước trước một cánh cửa màu trắng, thoạt nhìn chẳng có gì khác biệt so với hàng ngàn cánh cửa khác trong khách sạn kỳ dị này. Tà áo choàng đen của ngài khẽ vén sang một bên, để lộ bàn tay đeo găng rút ra một chiếc chìa khóa vàng nhỏ xíu. “Cô sắp được tận mắt chứng kiến một bí mật mà suốt một thế kỷ qua chưa từng có linh hồn nào được chiêm ngưỡng.”</p>
 
 <p class="para-en">“I don’t like presents.”</p>
 
@@ -269,7 +271,7 @@
 
 <p class="para-en">“But my affection has little to do with my loyalty, and my loyalty has less to do with my behavior. Just ask my brother. Or Mister Winters. Or anyone. Whether I mean to or not, I’m bound to disappoint you.”</p>
 
-<p class="para-vi-sub">“Nhưng tình cảm quý mến của tôi chẳng dính dáng chút nào đến lòng trung thành mù quáng cả, và lòng trung thành của tôi lại càng chẳng liên quan gì đến cách hành xử bốc đồng của mình. Cứ việc đi mà hỏi anh trai tôi xem. Hay hỏi Mister Winters. Hoặc bất kỳ ai từng quen biết tôi. Dù tôi có cố ý hay vô tình, thì sớm muộn gì tôi cũng sẽ làm hỏng kế hoạch của ngài thôi.”</p>
+<p class="para-vi-sub">“Nhưng tình cảm quý mến của tôi chẳng dính dáng chút nào đến lòng trung thành cả, và lòng trung thành của tôi lại càng chẳng liên quan gì đến cách hành xử của mình. Cứ việc đi mà hỏi anh trai tôi xem. Hay hỏi Mister Winters. Hoặc bất kỳ ai từng quen biết tôi. Dù tôi có cố ý hay vô tình, thì sớm muộn gì tôi cũng sẽ làm ngài thất vọng thôi.”</p>
 
 <p class="para-en">The Sphinx said nothing to this but gave a small, permissive bow that allowed Voleta to hope, if not believe, she had been understood.</p>
 
@@ -285,7 +287,7 @@
 
 <p class="para-en">Inside the scaffolding stood a glass tank of admittedly impressive size. As far as it went, it was absolutely the biggest pickle jar Voleta had ever seen.</p>
 
-<p class="para-vi-sub">Bên trong khung giàn giáo gỗ là một bể kính trụ tròn khổng lồ với kích thước choáng ngợp. Cho đến thời điểm này, đây đích thị là chiếc bình chứa lớn nhất mà Voleta từng thấy trong đời.</p>
+<p class="para-vi-sub">Bên trong khung giàn giáo gỗ là một bể kính trụ tròn khổng lồ với kích thước choáng ngợp. Cho đến thời điểm này, đây đích thị là chiếc hũ dưa muối lớn nhất mà Voleta từng thấy trong đời.</p>
 
 <p class="para-en">“It’s great,” she said with suspicious enthusiasm.</p>
 
@@ -301,7 +303,7 @@
 
 <p class="para-en">“Mud?” the Sphinx said, voice cracking with disgust. “That, my dear, is a distillation of more than two hundred ingredients, all painstakingly gathered and measured—”</p>
 
-<p class="para-vi-sub">“Bùn lỏng ư?” Nhân Sư thốt lên, giọng đanh lại vì phật ý sâu sắc. “Thứ dung dịch vô giá này, hỡi cô bé ngây thơ, là chiết xuất tinh chất cô đặc của hơn hai trăm thành phần dược liệu và khoáng chất quý hiếm bậc nhất, tất cả đều được thu thập và đong đếm với độ chuẩn xác tuyệt đối…”</p>
+<p class="para-vi-sub">“Bùn lỏng ư?” Nhân Sư thốt lên, giọng đanh lại vì phật ý sâu sắc. “Thứ dung dịch này, cô bé ạ, là chiết xuất của hơn hai trăm thành phần, tất cả đều được thu thập và đong đếm cẩn thận…”</p>
 
 <p class="para-en">“You mean, it’s a soup?” Voleta interjected. She crossed the room, and the cistern seemed to swell in size. The glass wall of the reservoir towered over her, but even on narrow inspection, the liquid that filled it was a bland and colorless murk.</p>
 
@@ -309,7 +311,7 @@
 
 <p class="para-en">“No, it’s not a soup, or a pudding, or a gravy. Don’t pretend to be so stupid. I know you had to pretend while you were pinned up in the Steam Pipe, but you don’t have to pretend anymore. Believe me, I’m not going to be intimidated by the intellect of an eighteen-year-old. Now look at it! That is a chemically engineered medium that is able to hold an electric charge.”</p>
 
-<p class="para-vi-sub">“Không, nó tuyệt đối không phải là súp, càng không phải món bánh pudding hay nước sốt thịt hầm! Đừng có tiếp tục diễn trò ngô nghê giả tạo ấy trước mặt ta nữa. Ta thừa biết cô buộc phải đóng vai một đứa trẻ ngờ nghệch khi bị giam hãm trong các lầu hát ở cảng Windsock, nhưng ở chốn này, cô không cần phải che giấu bản thân nữa đâu. Hãy tin ta, ta không đời nào bị nao núng trước sự sắc sảo của một thiếu nữ mười tám tuổi. Bây giờ thì hãy mở to mắt ra mà nhìn cho kỹ: Đây chính là dung môi Huyết Thời Gian được điều chế bằng thuật giả kim và hóa học, sở hữu khả năng lưu giữ và truyền dẫn điện tích sinh học tối thượng.”</p>
+<p class="para-vi-sub">“Không, nó tuyệt đối không phải là súp, càng không phải món bánh pudding hay nước sốt thịt hầm! Đừng có tiếp tục diễn trò ngô nghê giả tạo ấy trước mặt ta nữa. Ta thừa biết cô buộc phải đóng vai một đứa trẻ ngờ nghệch khi bị giam hãm ở quán Steam Pipe, nhưng ở chốn này, cô không cần phải che giấu bản thân nữa đâu. Hãy tin ta, ta không đời nào bị nao núng trước sự sắc sảo của một thiếu nữ mười tám tuổi. Bây giờ thì hãy mở to mắt ra mà nhìn cho kỹ: Đây chính là dung môi được điều chế bằng phương pháp hóa học, có khả năng lưu giữ điện tích.”</p>
 
 <p class="para-en">“Is that what Mister Winters needs for her arm?”</p>
 
@@ -317,7 +319,7 @@
 
 <p class="para-en">“Yes, it is.” From under his robes, the Sphinx produced the same silver tuning fork he had used to transform the swarm of butterflies into a rain of ashes. He touched the fork to the hardy spigot at the base of the vat; a bright spark cracked the air. The medium lit up where the current had crossed into it, the red light undulating and flowing outward like an agitated cloud. The glow weakened the further it spread until it paled into nothing at all. “Obviously this is only a reservoir. The medium still must be charged in the electric crèche.”</p>
 
-<p class="para-vi-sub">“Chính xác.” Từ dưới nếp áo choàng đen, Nhân Sư rút ra chiếc âm thoa bằng bạc sáng loáng — công cụ ngài từng dùng để thiêu rụi đàn bướm cơ khí thành tro bụi. Ngài khẽ chạm đầu âm thoa vào chiếc van kim loại kiên cố ở đáy bể kính; một tia sét xanh biếc chói lòa lập tức xé toạc không gian bùng nổ. Toàn bộ dung môi lỏng bên trong chiếc bể bừng sáng rực rỡ ngay tại điểm dòng điện chạy qua, một sắc đỏ thẫm cuộn trào mãnh liệt rồi lan tỏa ra xung quanh tựa như một đám mây lửa đang sục sôi. Ánh sáng đỏ thắm dịu dần khi phân tán ra khắp thể tích bể chứa cho đến khi chìm hẳn vào bóng tối tịch mịch. “Tuy nhiên, đây mới chỉ là dung môi thô ở dạng tĩnh. Tinh chất Huyết Thời Gian bên trong vẫn bắt buộc phải được kích hoạt và nạp đầy năng lượng điện trường tại Cái Nôi Điện.”</p>
+<p class="para-vi-sub">“Chính xác.” Từ dưới nếp áo choàng đen, Nhân Sư rút ra chiếc âm thoa bằng bạc sáng loáng — công cụ ngài từng dùng để thiêu rụi đàn bướm cơ khí thành tro bụi. Ngài khẽ chạm đầu âm thoa vào chiếc van kim loại kiên cố ở đáy bể kính; một tia sét xanh biếc chói lòa lập tức xé toạc không gian bùng nổ. Toàn bộ dung môi lỏng bên trong chiếc bể bừng sáng rực rỡ ngay tại điểm dòng điện chạy qua, một sắc đỏ thẫm cuộn trào mãnh liệt rồi lan tỏa ra xung quanh tựa như một đám mây lửa đang sục sôi. Ánh sáng đỏ thắm dịu dần khi phân tán ra khắp thể tích bể chứa cho đến khi chìm hẳn vào bóng tối tịch mịch. “Hiển nhiên đây mới chỉ là một bình chứa. Dung môi bên trong vẫn cần được nạp điện tại Cái Nôi Điện.”</p>
 
 <p class="para-en">“The electric crèche? What is that?”</p>
 

@@ -4,9 +4,9 @@
 
 <div class="epigraph">
   <p class="para-en">With his ship, I have also taken possession of the late Captain Billy Lee’s log. Reading his diary has provided me with two insights. First, penmanship is not a priority in the elementary institutions of the Tower. And second, I have signed us on for a rough life.</p>
-  <p class="para-vi-sub">Cùng với chiến thuyền của hắn, ta cũng đã chiếm lấy cuốn nhật ký hải trình của cố Thuyền trưởng Billy Lee. Đọc qua cuốn nhật ký ấy mang lại cho ta hai nhận thức sâu sắc. Đầu tiên, nghệ thuật viết chữ chưa từng là ưu tiên tại các cơ sở giáo dục sơ cấp của Tháp. Và thứ hai, ta đã tự trói buộc đời mình vào một hành trình đầy dông bão.</p>
+  <p class="para-vi-sub">Cùng với chiến thuyền của hắn, tôi cũng đã chiếm lấy cuốn nhật ký hải trình của cố Thuyền trưởng Billy Lee. Đọc qua cuốn nhật ký ấy mang lại cho tôi hai nhận thức sâu sắc. Đầu tiên, nghệ thuật viết chữ chưa từng là ưu tiên tại các cơ sở giáo dục sơ cấp của Tháp. Và thứ hai, tôi đã tự trói buộc đời mình vào một hành trình đầy dông bão.</p>
   <p class="para-en attribution">—The <em>Stone Cloud</em>’s Logbook, Captain Tom Mudd</p>
-  <p class="para-vi-sub attribution">Nhật ký hải trình tàu <i>Mây Đá</i>, Thuyền trưởng Tom Mudd</p>
+  <p class="para-vi-sub attribution">—Nhật ký hải trình tàu <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 <p class="para-en">The Tower of Babel frayed and turned the wind in elaborate ways. Currents broke and rolled upon its rough expanse like waves upon a sandbar. Some ports could only be approached during certain hours and with cooperative weather. Others had been desolated by a subtle shift in an airstream that rendered them inaccessible. Navigating the air about the Tower required the endless revision of charts, a close watch of the telltales, and boundless courage.</p>
@@ -15,7 +15,7 @@
 
 <p class="para-en">Most essentially, though, surviving the gusts of the Tower required a happy crew, and to be happy, a crew needed a few planks in a row to call their own. Without it, they would feel restless and trapped. They would bicker; they would grumble. So, the crew of the <em>Stone Cloud</em> each claimed a corner of the ship and retreated there when circumstances allowed.</p>
 
-<p class="para-vi-sub">Tuy nhiên, điều cốt yếu nhất để sinh tồn giữa những cơn cuồng phong của Tháp lại là một thủy thủ đoàn hạnh phúc, và để được hạnh phúc, các thủy thủ cần có một góc nhỏ thuộc về riêng mình để gọi là nhà. Thiếu đi chốn ấy, họ sẽ trở nên ngột ngạt và bứt rứt. Họ sẽ cãi cọ, sẽ càu nhàu bực dọc. Vì thế, từng thành viên trên con tàu <i>Mây Đá</i> đều tự chiếm lấy một góc riêng và lui về đó mỗi khi hoàn cảnh cho phép.</p>
+<p class="para-vi-sub">Tuy nhiên, điều cốt yếu nhất để sinh tồn giữa những cơn cuồng phong của Tháp lại là một thủy thủ đoàn hạnh phúc, và để được hạnh phúc, các thủy thủ cần có một góc nhỏ thuộc về riêng mình để gọi là nhà. Thiếu đi chốn ấy, họ sẽ trở nên ngột ngạt và bứt rứt. Họ sẽ cãi cọ, sẽ càu nhàu bực dọc. Vì thế, từng thành viên trên con tàu <i>Stone Cloud</i> đều tự chiếm lấy một góc riêng và lui về đó mỗi khi hoàn cảnh cho phép.</p>
 
 <p class="para-en">Adam bunked in the main cargo hold, though he spent little time there. It was dark and low-ceilinged and gave him the feeling that he’d been swallowed by a whale. He preferred the dazzling view from the elevated quarterdeck, preferred being near the helm. A born engineer, Adam dreamed of one day dismantling and rebuilding the ship and its controls in superior form. As it was, they had to rely on the wind to do most of the steering. He could only move the ship up and down by throttling the heating element and releasing the ballast in the forward tank, though this was a last resort because the tank was tedious to refill and also served as the crew’s bath.</p>
 
@@ -23,19 +23,19 @@
 
 <p class="para-en">Iren and Voleta claimed the main cabin. Having lately been the barracks for a dozen crewmen, the room had reeked of boots and feet before they moved in. They tore down most of the hammocks, aired the room, and scrubbed every inch of planking with sweet-smelling pine soap. They stuffed the old clothes out a porthole, though Voleta kept (and mercilessly boiled) a few small articles that could be tailored to fit her. She’d come to the ship with nothing but a shawl and her blue leotard, the costume she’d worn during her captivity in the Steam Pipe. She pinned the leotard to the cabin wall, where it hung like a headless shadow: a reminder of the life that lay behind her.</p>
 
-<p class="para-vi-sub">Iren và Voleta chiếm lấy cabin chính. Vốn từng là phòng ngủ tập thể cho một tá thuộc hạ, căn phòng từng nồng nặc mùi ủng da ẩm mốc và mồ hôi chân trước khi họ dọn vào. Hai người tháo bỏ hầu hết những chiếc võng, mở toang cửa thông gió, và cọ rửa từng tấc ván sàn bằng xà phòng dầu thông thơm ngát. Họ vứt những bộ quần áo bẩn thỉu cũ kỹ qua khung cửa sổ tròn, dẫu Voleta vẫn giữ lại (và không ngần ngại đem luộc sạch) một vài món đồ nhỏ để cắt may lại cho vừa vặn với vóc dáng của cô bé. Cô bé đặt chân lên con tàu này với chiếc khăn choàng cùng bộ đồ diễn xiếc bó sát màu xanh lam, thứ trang phục cô bé từng mặc suốt những ngày tháng bị giam cầm tại Rạp Ống Hơi. Cô bé ghim bộ đồ bó ấy lên vách gỗ cabin, nơi nó rủ xuống lủng lẳng tựa một chiếc bóng không đầu: một lời nhắc nhở lặng thầm về chuỗi ngày cơ cực đã lùi lại phía sau.</p>
+<p class="para-vi-sub">Iren và Voleta chiếm lấy cabin chính. Vốn từng là phòng ngủ tập thể cho một tá thuộc hạ, căn phòng từng nồng nặc mùi ủng da ẩm mốc và mồ hôi chân trước khi họ dọn vào. Hai người tháo bỏ hầu hết những chiếc võng, mở toang cửa thông gió, và cọ rửa từng tấc ván sàn bằng xà phòng dầu thông thơm ngát. Họ vứt những bộ quần áo bẩn thỉu cũ kỹ qua khung cửa sổ tròn, dẫu Voleta vẫn giữ lại (và không ngần ngại đem luộc sạch) một vài món đồ nhỏ để cắt may lại cho vừa vặn với vóc dáng của cô bé. Cô bé đặt chân lên con tàu này với chiếc khăn choàng cùng bộ đồ diễn xiếc bó sát màu xanh lam, thứ trang phục cô bé từng mặc suốt những ngày tháng bị giam cầm tại quán Steam Pipe. Cô bé ghim bộ đồ bó ấy lên vách gỗ cabin, nơi nó rủ xuống lủng lẳng tựa một chiếc bóng không đầu: một lời nhắc nhở lặng thầm về chuỗi ngày cơ cực đã lùi lại phía sau.</p>
 
 <p class="para-en">Edith’s bedroom, technically the chart house, was little more than a drafty closet. Old signal flags of faded bunting and roach-chewed maps decorated the walls. She had assumed the quarters while under Billy Lee’s command because it was the only room on the ship that could be reliably locked. In her early days aboard the <em>Stone Cloud</em>, she had been feverish and weak from the infection that eventually consumed her arm. She refused to elaborate on the ordeal, and Senlin learned not to press the point. All that mattered was that the chart house had kept her safe when she was most vulnerable, and she had grown quite attached to it.</p>
 
-<p class="para-vi-sub">Phòng ngủ của Edith, về mặt kỹ thuật chính là phòng hải đồ, chẳng khác nào một gian kho lộng gió. Những lá cờ hiệu cũ kỹ phai màu cùng những tấm bản đồ bị gián nhấm nham nhở phủ kín các bức tường. Cô đã chọn căn phòng này từ thời Billy Lee còn nắm quyền, bởi đây là nơi duy nhất trên tàu có chốt khóa an toàn và chắc chắn. Những ngày đầu bước lên tàu <i>Mây Đá</i>, cô từng sốt mê man và kiệt quệ vì vết thương hoại tử mà cuối cùng đã cướp đi cánh tay phải của cô. Cô từ chối nhắc lại chuỗi ngày đau đớn ấy, và Senlin cũng học được cách không bao giờ gặng hỏi thêm. Điều quan trọng duy nhất là căn phòng hải đồ đã che chở cho cô bình yên qua những phút giây dễ bị tổn thương nhất, và cô đã trở nên gắn bó sâu sắc với nó.</p>
+<p class="para-vi-sub">Phòng ngủ của Edith, về mặt kỹ thuật chính là phòng hải đồ, chẳng khác nào một gian kho lộng gió. Những lá cờ hiệu cũ kỹ phai màu cùng những tấm bản đồ bị gián nhấm nham nhở phủ kín các bức tường. Cô đã chọn căn phòng này từ thời Billy Lee còn nắm quyền, bởi đây là nơi duy nhất trên tàu có chốt khóa an toàn và chắc chắn. Những ngày đầu bước lên tàu <i>Stone Cloud</i>, cô từng sốt mê man và kiệt quệ vì vết thương hoại tử mà cuối cùng đã cướp đi cánh tay của cô. Cô từ chối nhắc lại chuỗi ngày đau đớn ấy, và Senlin cũng học được cách không bao giờ gặng hỏi thêm. Điều quan trọng duy nhất là căn phòng hải đồ đã che chở cho cô bình yên qua những phút giây dễ bị tổn thương nhất, và cô đã trở nên gắn bó sâu sắc với nó.</p>
 
 <p class="para-en">The fact that Edith’s room could only be accessed through the great cabin, which was the captain’s quarters, had been inconvenient but manageable during Billy Lee’s command. In their private environments, Edith had been all but invisible to Lee. Lee was attracted to a different sort of woman: a waifish, insensible sort. He considered her too “brawny,” and besides she was positively ancient at thirty-five. This liberated him, at least to his satisfaction, from the usual expectations of decorum. His casual modesty and crude habits were bothersome, but it was better than being the focus of his ardor.</p>
 
-<p class="para-vi-sub">Việc phòng của Edith chỉ có thể bước vào qua đại sảnh, vốn là tư phòng của thuyền trưởng, từng là một sự bất tiện nhưng vẫn có thể chịu đựng được dưới thời Billy Lee. Trong không gian riêng tư ấy, Edith dường như vô hình trước mắt Lee. Gã bạo chúa chỉ say mê một kiểu phụ nữ hoàn toàn khác: những ả ẻo lả, yếu đuối và phục tùng. Gã chê cô quá vạm vỡ, và hơn nữa cô đã quá già ở tuổi ba mươi lăm. Sự thờ ơ ấy lại giải phóng cô, ít nhất là khiến gã chẳng buồn bận tâm đến những phép tắc xã giao tối thiểu. Thói xuề xòa vô ý tứ và những tật xấu thô tục của gã tuy rất chướng mắt, nhưng dẫu sao vẫn dễ thở hơn nhiều so với việc trở thành mục tiêu săn đuổi của gã.</p>
+<p class="para-vi-sub">Việc phòng của Edith chỉ có thể bước vào qua đại sảnh, vốn là tư phòng của thuyền trưởng, từng là một sự bất tiện nhưng vẫn có thể chịu đựng được dưới thời Billy Lee. Trong không gian riêng tư ấy, Edith dường như vô hình trước mắt Lee. Gã bạo chúa chỉ say mê một kiểu phụ nữ hoàn toàn khác: những ả ẻo lả, yếu đuối và phục tùng. Gã chê cô quá vạm vỡ, và hơn nữa cô đã quá già ở tuổi ba mươi lăm. Sự thờ ơ ấy lại giải phóng gã, ít nhất là theo ý gã, khỏi những phép tắc xã giao thường lệ. Thói xuề xòa vô ý tứ và những tật xấu thô tục của gã tuy rất chướng mắt, nhưng dẫu sao vẫn dễ thở hơn nhiều so với việc trở thành mục tiêu săn đuổi của gã.</p>
 
 <p class="para-en">Senlin found the arrangement much more concerning. For the sake of privacy and propriety, he offered to take a hammock in the hold alongside Adam, but Edith insisted that the captain slept in the great cabin. A crew, she explained, needed unsupervised hours to complain, cavort, and plot their mutinies. It was good for morale.</p>
 
-<p class="para-vi-sub">Thomas Senlin thấy sự sắp đặt này đáng bận tâm hơn nhiều. Vì chuẩn mực đạo đức và sự riêng tư, anh từng đề nghị ra khoang chứa ngả võng ngủ cùng với Adam, nhưng Edith kiên quyết bắt thuyền trưởng phải ở lại đại sảnh. Cô giải thích rằng, một thủy thủ đoàn rất cần những khoảng không gian vắng bóng cấp trên để càu nhàu, đùa cợt và toan tính những chuyện phản nghịch nho nhỏ. Điều đó rất có lợi cho tinh thần đoàn kết nội bộ.</p>
+<p class="para-vi-sub">Senlin thấy sự sắp đặt này đáng bận tâm hơn nhiều. Vì chuẩn mực đạo đức và sự riêng tư, anh từng đề nghị ra khoang chứa ngả võng ngủ cùng với Adam, nhưng Edith kiên quyết bắt thuyền trưởng phải ở lại đại sảnh. Cô giải thích rằng, một thủy thủ đoàn rất cần những khoảng không gian vắng bóng cấp trên để càu nhàu, đùa cợt và toan tính những chuyện phản nghịch nho nhỏ. Điều đó rất có lợi cho tinh thần đoàn kết nội bộ.</p>
 
 <p class="para-en">This justification had amused Senlin, but he understood her earnest point: A crew could never be at rest if their captain was always about.</p>
 
@@ -47,7 +47,7 @@
 
 <p class="para-en">To be more accurate, <em>they</em> had not created this percussive vocabulary. Senlin had, much to Edith’s consternation. Not only was the knocking an unnecessarily elaborate solution to a simple problem (they could just speak through the doors, after all), it was also irritatingly genteel. It harkened back to the moment, at least in Edith’s mind, when they were fleeing through the Parlor and Senlin refused to help loosen her gown. His sensibilities had nearly gotten her killed.</p>
 
-<p class="para-vi-sub">Chính xác hơn thì, hai người bọn họ không hề cùng nhau sáng tạo ra thứ mật ngữ gõ nhịp ấy. Chính Thomas Senlin là người đề xướng, bất chấp vẻ kinh ngạc lộ rõ của Edith. Với cô, việc gõ cửa chẳng những là một giải pháp rườm rà không cần thiết cho một vấn đề cỏn con, mà nó còn sặc mùi kiểu cách quý tộc đến khó chịu. Nó gợi nhắc cô, ít nhất là trong ký ức, về khoảnh khắc cả hai đang tháo chạy qua Phòng Khách và Senlin nhất quyết từ chối giúp cô nới lỏng dây buộc váy lót. Sự câu nệ cổ hủ của anh khi ấy suýt chút nữa đã hại chết cả hai.</p>
+<p class="para-vi-sub">Chính xác hơn thì, <i>hai người bọn họ</i> không hề cùng nhau sáng tạo ra thứ mật ngữ gõ nhịp ấy. Chính Senlin là người đề xướng, bất chấp vẻ kinh ngạc lộ rõ của Edith. Với cô, việc gõ cửa chẳng những là một giải pháp rườm rà không cần thiết cho một vấn đề cỏn con, mà nó còn sặc mùi kiểu cách quý tộc đến khó chịu. Nó gợi nhắc cô, ít nhất là trong ký ức, về khoảnh khắc cả hai đang tháo chạy qua Phòng Khách và Senlin nhất quyết từ chối giúp cô nới lỏng dây buộc váy lót. Sự câu nệ cổ hủ của anh khi ấy suýt chút nữa đã hại chết cả hai.</p>
 
 <p class="para-en">But he could not be reasoned with, and it was a small request. Edith conceded, and they had been counting knocks ever since.</p>
 
@@ -57,7 +57,8 @@
 
 <p class="para-vi-sub">Vào buổi tối sau ngày họ cướp được mấy thùng rượu rum từ tàu <i>Cairo Hound</i>, Senlin đang ngồi bên bàn làm việc trong cabin, đăm chiêu nghiên cứu tấm hải đồ mô tả các tầng dưới của Tháp, thì ba tiếng gõ dồn dập vang lên ngoài cửa. Edith bước vào, một luồng gió lạnh thốc theo tà áo cô, trên tay là một chiếc bình thiếc đựng rượu.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">“The little owl is on watch,” she said, meaning Voleta. Voleta’s penchant for climbing all about the ship’s rigging, though nerve-racking, made her an effective lookout. “I gave Adam and Iren a ration of rum.”</p>
 
@@ -93,7 +94,7 @@
 
 <p class="para-en">“They played pranks on you?” She poured the rum and settled in, smiling at the thought of Senlin yipping after sitting on a tack.</p>
 
-<p class="para-vi-sub">“Lũ học trò từng chơi khăm anh sao?” Cô rót rum vào cốc rồi ngồi xuống, tủm tỉm cười khi mường tượng ra cảnh Thomas Senlin nhảy dựng lên vì dính đinh bấm.</p>
+<p class="para-vi-sub">“Lũ học trò từng chơi khăm anh sao?” Cô rót rum vào cốc rồi ngồi xuống, tủm tỉm cười khi mường tượng ra cảnh Senlin nhảy dựng lên vì dính đinh bấm.</p>
 
 <p class="para-en">“Oh, more than pranks. Some of them were dastardly clever. There was one student early in my tenure who gave me such fits—” He couldn’t help but smile at the memory.</p>
 
@@ -101,7 +102,7 @@
 
 <p class="para-en">“One bitterly cold winter morning,” he began, “I arrived at the schoolhouse early, as I always did, to stoke the banked fire in the stove. But someone had stirred the coals around, and they’d gone out. I suspected a prank, but thought it rather tame. I laid down some fresh kindling, but when I looked to the matchbox, I found only bare sticks. All the match heads were missing. ‘Ah,’ I thought, ‘there’s the real trick! Someone’s snapped all my matches.’ I went to the closet for a fresh box, and when I stepped into the dark room, I found myself skating on a patch of ice. I nearly took all the shelving down with me as I fell.”</p>
 
-<p class="para-vi-sub">“Vào một sáng mùa đông lạnh thấu xương,” anh bắt đầu kể, “tôi đến trường từ tinh mơ, như lệ thường, để nhen lại đống than hồng trong lò sưởi. Nhưng có ai đó đã cời tung đống than ra và chúng đã nguội ngắt tự bao giờ. Tôi đoán ngay là có kẻ chơi khăm, nhưng bụng bảo dạ trò này còn nhẹ chán. Tôi bèn xếp thêm ít củi khô vào, nhưng khi mở hộp diêm ra, tôi chỉ thấy toàn những que gỗ trần trụi. Toàn bộ đầu diêm đã bị cạo sạch. ‘À,’ tôi tự nhủ, ‘đây mới là đòn hiểm thực sự! Kẻ nào đó đã bẻ gãy toàn bộ que diêm của ta rồi.’ Tôi liền đi tới tủ đồ để lấy hộp mới, và vừa bước chân vào gian phòng tối om, tôi bỗng trượt ngã nhào trên một lớp mỡ trơn nhẫy. Cú ngã suýt nữa đã kéo sập cả dãy kệ tủ xuống người tôi.”</p>
+<p class="para-vi-sub">“Vào một sáng mùa đông lạnh thấu xương,” anh bắt đầu kể, “tôi đến trường từ tinh mơ, như lệ thường, để nhen lại đống than hồng trong lò sưởi. Nhưng có ai đó đã cời tung đống than ra và chúng đã nguội ngắt tự bao giờ. Tôi đoán ngay là có kẻ chơi khăm, nhưng bụng bảo dạ trò này còn nhẹ chán. Tôi bèn xếp thêm ít củi khô vào, nhưng khi mở hộp diêm ra, tôi chỉ thấy toàn những que gỗ trần trụi. Toàn bộ đầu diêm đã bị cạo sạch. ‘À,’ tôi tự nhủ, ‘đây mới là đòn hiểm thực sự! Kẻ nào đó đã bẻ gãy toàn bộ que diêm của ta rồi.’ Tôi liền đi tới tủ đồ để lấy hộp mới, và vừa bước chân vào gian phòng tối om, tôi bỗng trượt ngã nhào trên một mảng băng. Cú ngã suýt nữa đã kéo sập cả dãy kệ tủ xuống người tôi.”</p>
 
 <p class="para-en">Edith covered her mouth when she laughed.</p>
 
@@ -145,7 +146,7 @@
 
 <p class="para-en">“I could’ve told you, there’s no such thing as a straight path on an airship.”</p>
 
-<p class="para-vi-sub">“Tôi đã có thể cảnh báo anh từ trước rồi, trên một chiếc phi thuyền chẳng bao giờ có cái gọi là đường bay thẳng thắp cả.”</p>
+<p class="para-vi-sub">“Tôi đã có thể cảnh báo anh từ trước rồi, trên một chiếc phi thuyền chẳng bao giờ có cái gọi là đường bay thẳng tắp cả.”</p>
 
 <p class="para-en">“For the life of me, I can’t figure out how to get us through the door.” He tapped the cross section of the aerorod labeled “Pelphia.”</p>
 
@@ -177,7 +178,7 @@
 
 <p class="para-en">He needn’t elaborate. They both recalled their disastrous attempt to enter Pelphia through a public skyport.</p>
 
-<p class="para-vi-sub">Senlin không cần phải giãi bày thêm nữa. Cả hai người họ đều khắc cốt ghi tâm nỗ lực thảm bại khi cố tìm cách đột nhập vào Vương quốc tầng Pelphia qua một cảng hàng không công cộng.</p>
+<p class="para-vi-sub">Senlin không cần phải giãi bày thêm nữa. Cả hai người họ đều khắc cốt ghi tâm nỗ lực thảm bại khi cố tìm cách đột nhập vào Pelphia qua một cảng hàng không công cộng.</p>
 
 <p class="para-en">In retrospect, it was the day their life as pirates began.</p>
 

@@ -4,9 +4,9 @@
 
 <div class="epigraph">
   <p class="para-en">A short list of potent stuffs for sparing use: cloves, especially in mulled wine but also in baked goods; perfume, which should be undetectable to you and elusive to everyone else; and frank conversation in every instance.</p>
-  <p class="para-vi-sub"><i>Danh mục ngắn gọn các món quý giá dùng một cách tiết kiệm: đinh hương, đặc biệt dùng trong rượu vang hâm nóng nhưng cũng hợp với bánh nướng; nước hoa, thứ mà bạn không nên ngửi thấy và người khác cũng khó lòng bắt gặp; và một cuộc trò chuyện thật lòng trong mọi hoàn cảnh.</i></p>
+  <p class="para-vi-sub">Danh mục ngắn gọn các món quý giá dùng một cách tiết kiệm: đinh hương, đặc biệt dùng trong rượu vang hâm nóng nhưng cũng hợp với bánh nướng; nước hoa, thứ mà bạn không nên ngửi thấy và người khác cũng khó lòng bắt gặp; và một cuộc trò chuyện thật lòng trong mọi hoàn cảnh.</p>
   <p class="para-en attribution">—<em>The Wifely Way</em> by the Duchess K. A. Pell</p>
-  <p class="para-vi-sub attribution"><i>Theo Bổn phận làm vợ, Nữ công tước K. A. Pell</i></p>
+  <p class="para-vi-sub attribution">—<i>Bổn phận làm vợ</i> by Nữ công tước K. A. Pell</p>
 </div>
 
 <p class="para-en">Adam lay awake listening to the incessant thrum of the Sphinx’s home.</p>
@@ -23,7 +23,7 @@
 
 <p class="para-en">He wished he could convince Mister Winters that he didn’t find the Sphinx’s gifts at all tempting. He had come to terms with the loss of his eye long ago and now considered his monocular vision as essential to his character as his short stature or the patchy, shapeless beard he had no choice but to regularly shave. These were his imperfections, and having mastered them, he would not trade them for the world.</p>
 
-<p class="para-vi-sub">Cậu ước gì mình có thể thuyết phục Edith tin rằng cậu chẳng hề thấy những ân huệ cơ khí của Nhân Sư có chút gì hấp dẫn. Cậu đã chấp nhận việc mất đi con mắt từ lâu và giờ đây coi tầm nhìn độc nhãn là một phần bản chất không thể tách rời của mình, cũng giống như vóc dáng thấp bé hay bộ râu lởm chởm mà cậu buộc phải cạo sạch định kỳ. Đó là những khiếm khuyết của riêng cậu, và một khi đã học được cách làm chủ chúng, cậu sẽ chẳng đời nào đem đánh đổi lấy bất cứ thứ gì trên cõi đời này.</p>
+<p class="para-vi-sub">Cậu ước gì mình có thể thuyết phục Mister Winters tin rằng cậu chẳng hề thấy những ân huệ cơ khí của Nhân Sư có chút gì hấp dẫn. Cậu đã chấp nhận việc mất đi con mắt từ lâu và giờ đây coi tầm nhìn độc nhãn là một phần bản chất không thể tách rời của mình, cũng giống như vóc dáng thấp bé hay bộ râu lởm chởm mà cậu buộc phải cạo sạch định kỳ. Đó là những khiếm khuyết của riêng cậu, và một khi đã học được cách làm chủ chúng, cậu sẽ chẳng đời nào đem đánh đổi lấy bất cứ thứ gì trên cõi đời này.</p>
 
 <p class="para-en">What he did find tempting, however, was the thought of sneaking back to the soaring hangar. He felt certain that the horde of crawling engines came and went by some more surreptitious means than the big, main gate. If he could see his way back to the port, he could follow an automaton out.</p>
 
@@ -31,7 +31,7 @@
 
 <p class="para-en">A few provisions would be required for the climb, but even with a minimum of gear, he felt sure—he felt <em>reasonably</em> sure—he could make the ascent under his own steam. In fact, having read Captain Brahe’s harrowing account of attempting to moor the <em>Natchez King</em> to the golden summit, where “sparking men” had violently rebuffed him and turned a number of his crew to piles of ash, climbing seemed a more sensible manner of approach.</p>
 
-<p class="para-vi-sub">Sẽ cần tích trữ một ít lương thảo và dụng cụ leo trèo, nhưng ngay cả với số lượng trang bị tối thiểu, cậu vẫn tin chắc — khá chắc chắn — rằng mình đủ sức tự lực thực hiện chuyến leo núi bám vách đá. Trên thực tế, sau khi đọc bản tường thuật bi tráng của Thuyền trưởng Brahe về nỗ lực neo đậu chiến thuyền <i>Natchez King</i> vào đỉnh tháp mạ vàng, nơi đội Vệ binh Ánh sáng đã hung bạo đánh bạt ông và thiêu rụi phần lớn thủy thủ đoàn thành những đống tro tàn, thì việc leo trèo đơn độc xem ra lại là một giải pháp tiếp cận hợp lý hơn nhiều.</p>
+<p class="para-vi-sub">Sẽ cần tích trữ một ít lương thảo và dụng cụ leo trèo, nhưng ngay cả với số lượng trang bị tối thiểu, cậu vẫn tin chắc — <i>khá chắc chắn</i> — rằng mình đủ sức tự lực thực hiện chuyến leo núi bám vách đá. Trên thực tế, sau khi đọc bản tường thuật bi tráng của Thuyền trưởng Brahe về nỗ lực neo đậu chiến thuyền <i>Natchez King</i> vào đỉnh tháp mạ vàng, nơi những người đàn ông phóng tia lửa đã hung bạo đánh bạt ông và thiêu rụi một số thủy thủ trong đoàn thành những đống tro tàn, thì việc leo trèo đơn độc xem ra lại là một giải pháp tiếp cận hợp lý hơn nhiều.</p>
 
 <p class="para-en">He was so preoccupied by the thought of it that he nearly missed the tapping at his door.</p>
 
@@ -39,7 +39,7 @@
 
 <p class="para-en">Rising from the dressing table, which he had repurposed as his workbench, he went to the door, fully expecting to find Voleta, come at last to admit she was bored. He was mentally preparing to entertain his sister (perhaps he could show her the lamp he was disassembling), only to find a fully dressed Mister Winters standing outside his room.</p>
 
-<p class="para-vi-sub">Bật dậy khỏi chiếc bàn trang điểm được tận dụng làm bàn đọc sách, cậu bước ra mở cửa với hy vọng sẽ gặp Voleta, người cuối cùng cũng chịu sang để than thở rằng cô bé đang buồn chán đến phát điên. Cậu đang thầm chuẩn bị tinh thần để lắng nghe và dỗ dành em gái, thì chỉ thấy Edith đang đứng chỉnh tề bên ngoài hành lang.</p>
+<p class="para-vi-sub">Bật dậy khỏi chiếc bàn trang điểm được tận dụng làm bàn làm việc, cậu bước ra mở cửa với hy vọng sẽ gặp Voleta, người cuối cùng cũng chịu sang để than thở rằng cô bé đang buồn chán đến phát điên. Cậu đang thầm chuẩn bị tinh thần để lắng nghe và dỗ dành em gái (có lẽ cậu có thể cho cô bé xem chiếc đèn mà cậu đang tháo rời), thì chỉ thấy Mister Winters đang đứng chỉnh tề bên ngoài hành lang.</p>
 
 <p class="para-en">The disappointment he felt was brief but pointed: It would be a while before he was accustomed to Voleta’s independence. Or his own, for that matter.</p>
 
@@ -71,7 +71,7 @@
 
 <p class="para-en">Their rooms were all the same, and like the corridor, were decorated in the tradition of a grand hotel, albeit one long neglected. But, unlike her room, which was littered with clothing, one or two empty teacups, and open books, Adam’s room was impeccably tidy. The ancient doilies, thin as cobwebs and brittle as meringue, lay smoothed and squared upon the tops of the chest of drawers and the nightstands. The bed was made, the sheets tightly cornered about the mattress. Adam was usually neat enough, but this struck her as obsessive.</p>
 
-<p class="para-vi-sub">Các gian phòng của họ đều có cấu trúc tương tự nhau, và giống như hành lang bên ngoài, được bài trí theo phong cách của một khách sạn thượng lưu từng bị bỏ phế lâu năm. Nhưng, không giống như phòng của cô — nơi bừa bộn xiêm y, vài chiếc tách trà cạn khô và những cuốn sách mở toang dang dở — phòng của Adam lại ngăn nắp đến mức hoàn hảo. Những tấm khăn trải bàn cổ kính, mỏng manh như cánh ve và giòn tan như bánh trứng đường, được vuốt phẳng phiu và đặt ngay ngắn trên mặt các ngăn kéo tủ cùng bàn cạnh giường. Chiếc giường đã được dọn dẹp gọn gàng, ga trải giường được chèn chặt ở bốn góc nệm. Adam vốn dĩ là người cẩn thận, nhưng sự quy củ này khiến cô cảm thấy nó có phần gượng ép của một nỗi ám ảnh giấu kín.</p>
+<p class="para-vi-sub">Các gian phòng của họ đều có cấu trúc tương tự nhau, và giống như hành lang bên ngoài, được bài trí theo phong cách của một khách sạn thượng lưu từng bị bỏ phế lâu năm. Nhưng, không giống như phòng của cô — nơi bừa bộn xiêm y, vài chiếc tách trà cạn khô và những cuốn sách mở toang dang dở — phòng của Adam lại ngăn nắp đến mức hoàn hảo. Những tấm khăn lót trang trí cổ kính, mỏng như mạng nhện và giòn tan như bánh trứng đường, được vuốt phẳng phiu và đặt ngay ngắn trên mặt các ngăn kéo tủ cùng bàn cạnh giường. Chiếc giường đã được dọn dẹp gọn gàng, ga trải giường được chèn chặt ở bốn góc nệm. Adam vốn dĩ là người cẩn thận, nhưng sự quy củ này khiến cô cảm thấy nó có phần gượng ép của một nỗi ám ảnh giấu kín.</p>
 
 <p class="para-en">But then they were all under some strain, and the lavishness of their accommodations, while appreciated, had proved quite ineffective at curing anxiety.</p>
 
@@ -99,7 +99,7 @@
 
 <p class="para-en">Adam looked a little pleased to hear the first mate make such a grand concession, but he felt no less confused. “A mistake? What do you mean?”</p>
 
-<p class="para-vi-sub">Adam thoáng ngỡ ngàng khi chứng kiến sự nhún nhường hiếm thấy từ người thuyền phó cứng rắn, nhưng điều đó không làm cậu bớt hoang mang. “Sai lầm? Ý cô là sao?”</p>
+<p class="para-vi-sub">Adam trông có vẻ hơi hài lòng khi chứng kiến sự nhún nhường hiếm thấy từ người thuyền phó cứng rắn, nhưng điều đó không làm cậu bớt hoang mang. “Sai lầm? Ý cô là sao?”</p>
 
 <p class="para-en">“I should never have brought you here,” she said, and he frowned because he knew she had been against it. If visiting the Sphinx was a mistake, it was not hers. “You can’t say no, Adam. You can say yes quick or you can say it slow, but the Sphinx will have his yes.”</p>
 
@@ -111,7 +111,7 @@
 
 <p class="para-en">“Because he is going to place a powerful and probably unstable machine <em>inside your head</em>.” She punctuated the words with a tap of her temple. “He is going to conscript you into an ill-defined, yet probably endless struggle, and then behave as if you should be grateful to him. Though it hardly matters if you are, because he does not care if you are fulfilled or ruined by his gifts, just so long as you do his work.”</p>
 
-<p class="para-vi-sub">“Bởi vì ngài chuẩn bị cấy ghép một cỗ máy cơ khí đầy uy lực và vô cùng bất ổn <i>vào thẳng trong đầu cậu</i>.” Cô nhấn mạnh từng tiếng bằng một cái gõ nhẹ đầu ngón tay lên thái dương mình. “Ngài sắp trói buộc cậu vào một cuộc chiến tranh giành quyền lực tăm tối và bất tận, rồi sau đó lại bắt cậu phải đội ơn ngài vì điều đó. Mà thực chất cậu có biết ơn hay không cũng chẳng nghĩa lý gì đối với ngài, bởi vì ngài không bận tâm việc cậu thấy mãn nguyện hay bị hủy hoại tâm can bởi những ân huệ đó, miễn sao cậu trở thành công cụ đắc lực phục dịch cho ngài.”</p>
+<p class="para-vi-sub">“Bởi vì ngài chuẩn bị cấy ghép một cỗ máy cơ khí đầy uy lực và vô cùng bất ổn <i>vào thẳng trong đầu cậu</i>.” Cô nhấn mạnh từng tiếng bằng một cái gõ nhẹ đầu ngón tay lên thái dương mình. “Ngài sắp trói buộc cậu vào một cuộc đấu tranh mơ hồ nhưng có lẽ bất tận, rồi sau đó lại bắt cậu phải đội ơn ngài vì điều đó. Mà thực chất cậu có biết ơn hay không cũng chẳng nghĩa lý gì đối với ngài, bởi vì ngài không bận tâm việc cậu thấy mãn nguyện hay bị hủy hoại tâm can bởi những ân huệ đó, miễn sao cậu trở thành công cụ đắc lực phục dịch cho ngài.”</p>
 
 <p class="para-en">Adam had unconsciously begun to touch the old injury, the leather of his patch soft and nearly as familiar as his own skin. The moment he realized what he was doing, he broke off with a rueful laugh. “That’s quite a pep talk, Mister Winters.”</p>
 
@@ -119,7 +119,7 @@
 
 <p class="para-en">She said, “I think you should leave.” The shaded lamp at his bedside enlarged her shadow upon the wall, exaggerating her lopsided figure. “Tonight would be best.”</p>
 
-<p class="para-vi-sub">Cô kiên quyết nói: “Tôi muốn cậu phải rời khỏi đây ngay lập tức.” Chiếc chụp đèn ở đầu giường hắt bóng cô đổ dài lên vách tường, làm hằn rõ dáng người lệch lạc vì cánh tay cơ khí bị tước đoạt. “Đêm nay là thời điểm duy nhất.”</p>
+<p class="para-vi-sub">Cô kiên quyết nói: “Tôi muốn cậu phải rời khỏi đây ngay lập tức.” Chiếc chụp đèn ở đầu giường hắt bóng cô đổ dài lên vách tường, làm hằn rõ dáng người lệch lạc vì cánh tay cơ khí bị tước đoạt. “Đêm nay sẽ là tốt nhất.”</p>
 
 <p class="para-en">“Are you serious? You know a way out? Why didn’t you tell us? I thought we were prisoners.”</p>
 
@@ -131,7 +131,7 @@
 
 <p class="para-en">“You <em>are</em> serious.” He shifted uncomfortably. This was, of course, exactly the opportunity he’d been hoping for, but now that the moment was upon him, he found the idea a little surreal: He was going to leave.</p>
 
-<p class="para-vi-sub">“Cô <i>thực sự</i> nghiêm túc đấy à?” Cậu cựa mình bồn chồn. Dĩ nhiên, đây chính là cơ hội trời cho mà cậu hằng toan tính, nhưng khi thời khắc quyết định ập đến, cậu lại thấy kế hoạch này có phần chông chênh đến ngột ngạt: Cậu sắp sửa phải đơn độc rời đi.</p>
+<p class="para-vi-sub">“Cô <i>thực sự</i> nghiêm túc đấy à?” Cậu cựa mình bồn chồn. Dĩ nhiên, đây chính là cơ hội trời cho mà cậu hằng toan tính, nhưng khi thời khắc quyết định ập đến, cậu lại thấy ý tưởng này có phần siêu thực: Cậu sắp sửa phải đơn độc rời đi.</p>
 
 <p class="para-en">“It won’t be for long. Just a few days, a week at most,” Edith said. “All we have to do is find a ledge or a hollow in the facade to strand you on.”</p>
 
@@ -143,7 +143,7 @@
 
 <p class="para-en">“Camping! That’s the perfect word for it. You’re going camping! We’ll pick you up the minute we leave.” Edith set her hand on his shoulder as if she meant to build a bridge between them. “You should go for your sister’s sake, if nothing else.”</p>
 
-<p class="para-vi-sub">“Cắm trại! Đó là từ ngữ chuẩn xác nhất đấy. Cậu sắp sửa đi cắm trại! Chúng tôi sẽ quay lại đón cậu ngay khoảnh khắc con tàu được lệnh cất cánh rời bến.” Edith đặt bàn tay lành lặn lên bờ vai cậu như muốn truyền thêm dũng khí. “Cậu nên rời đi vì sự an toàn của em gái cậu, nếu không muốn nghĩ cho chính bản thân mình.”</p>
+<p class="para-vi-sub">“Cắm trại! Đó là từ ngữ chuẩn xác nhất đấy. Cậu sắp sửa đi cắm trại! Chúng tôi sẽ quay lại đón cậu ngay khoảnh khắc con tàu được lệnh cất cánh rời bến.” Edith đặt bàn tay lành lặn lên bờ vai cậu như thể muốn xây một cây cầu nối giữa hai người. “Cậu nên rời đi vì sự an toàn của em gái cậu, nếu không muốn nghĩ cho chính bản thân mình.”</p>
 
 <p class="para-en">The mention of his sister reinvigorated his faded sense of duty, if just for a moment. “Is she in any danger?”</p>
 
@@ -151,7 +151,7 @@
 
 <p class="para-en">Edith frowned at the carpet. “Honestly, no. Voleta is too immature and undependable. The Sphinx is looking for reliable, improvable souls.”</p>
 
-<p class="para-vi-sub">Edith đăm chiêu nhìn xuống tấm thảm len: “Thành thật mà nói thì không. Voleta còn quá bồng bột và khó lường. Nhân Sư chỉ nhắm vào những con người kiên định và có tiềm năng tôi luyện được.”</p>
+<p class="para-vi-sub">Edith đăm chiêu nhìn xuống tấm thảm len: “Thành thật mà nói thì không. Voleta còn quá non nớt và không đáng tin. Nhân Sư chỉ nhắm vào những con người đáng tin và có tiềm năng tôi luyện được.”</p>
 
 <p class="para-en">“Improvable souls.” Adam grimaced at the phrase. “That doesn’t sound like her.” He began pulling on his boots, the process somehow more difficult with an audience. He hopped and quivered on one foot, trying to feed his other foot into the elusive mouth of the boot. He had to sit down on the rug to get his heel in.</p>
 
@@ -171,7 +171,7 @@
 
 <p class="para-en">“She is part of my crew, Adam, and I am responsible for her.” Edith didn’t like the direction the conversation had taken, but she knew he was only being reasonable. Any parting in the Tower, no matter how minor or well planned, came with an element of risk. It was impossible to guarantee a reunion. “You’re just going camping. Everything will be fine. We will see you again. But just in case, perhaps you ought to say goodbye to her.”</p>
 
-<p class="para-vi-sub">“Con bé là một thuyền viên dưới quyền tôi, Adam, và tôi chịu trách nhiệm sinh mạng cho nó.” Edith không thích sự nặng nề của cuộc đối thoại này, nhưng cô hiểu cậu đang có lý lẽ xác đáng của một người anh trai. Bất kỳ cuộc chia ly nào bên trong Tòa Tháp này, dù ngắn ngủi hay được toan tính kỹ lưỡng đến đâu, cũng luôn đi kèm với rủi ro sinh tử. Không ai dám đoan chắc về một ngày tái ngộ vẹn toàn. “Cậu chỉ tạm lánh mặt một chuyến thôi mà. Mọi chuyện rồi sẽ ổn thỏa. Chúng ta nhất định sẽ gặp lại nhau. Nhưng để đề phòng bất trắc, có lẽ cậu nên sang phòng nói lời từ biệt với con bé.”</p>
+<p class="para-vi-sub">“Con bé là một thuyền viên dưới quyền tôi, Adam, và tôi chịu trách nhiệm về cô bé.” Edith không thích sự nặng nề của cuộc đối thoại này, nhưng cô hiểu cậu đang có lý lẽ xác đáng của một người anh trai. Bất kỳ cuộc chia ly nào bên trong Tòa Tháp này, dù ngắn ngủi hay được toan tính kỹ lưỡng đến đâu, cũng luôn đi kèm với rủi ro sinh tử. Không ai dám đoan chắc về một ngày tái ngộ vẹn toàn. “Cậu chỉ đi cắm trại thôi mà. Mọi chuyện rồi sẽ ổn thỏa. Chúng ta nhất định sẽ gặp lại nhau. Nhưng để đề phòng bất trắc, có lẽ cậu nên sang phòng nói lời từ biệt với con bé.”</p>
 
 <p class="para-en">“No,” he said, looking uncomfortable. “I would never be able to convince her to let me go while she stayed here. Let’s call it what it is. I’m going on a little adventure, Mister Winters. And my sister is not.”</p>
 
@@ -195,7 +195,7 @@
 
 <p class="para-en">Neither wanted to wake Voleta, which would not be hard, or Iren, which would be quite a challenge, so they proceeded through the apartment on tiptoe.</p>
 
-<p class="para-vi-sub">Cả hai đều không muốn đánh thức Voleta — điều vốn chẳng khó khăn gì — hay kinh động đến Iren — điều sẽ là một thảm họa thực sự — thế nên họ thận trọng nhón chân từng bước qua gian phòng tĩnh mịch.</p>
+<p class="para-vi-sub">Cả hai đều không muốn đánh thức Voleta — điều vốn chẳng khó khăn gì — hay kinh động đến Iren — điều sẽ là một thử thách thực sự — thế nên họ thận trọng nhón chân từng bước qua gian phòng tĩnh mịch.</p>
 
 <p class="para-en">Reaching the front door, Edith pressed the white call button beside the jamb. A distant, almost inaudible rumble began. The elevating hall was coming.</p>
 
@@ -219,7 +219,7 @@
 
 <p class="para-en">“Well, I guess he wouldn’t be much of a guard if he was blind <em>and</em> deaf. How will we get past him?”</p>
 
-<p class="para-vi-sub">“Chà, tôi đoán gã sẽ chẳng thể làm tròn phận sự gác cổng nếu vừa đui mù lại vừa điếc lác. Rốt cuộc chúng ta sẽ qua mặt gã bằng cách nào đây?”</p>
+<p class="para-vi-sub">“Chà, tôi đoán gã sẽ chẳng thể làm tròn phận sự gác cổng nếu vừa đui mù <i>lại</i> vừa điếc lác. Rốt cuộc chúng ta sẽ qua mặt gã bằng cách nào đây?”</p>
 
 <p class="para-en">“Do not laugh.”</p>
 
@@ -227,7 +227,7 @@
 
 <p class="para-en">“No, sir,” Adam said.</p>
 
-<p class="para-vi-sub">“Tôi nghiêm túc mà, thưa cô,” Adam đáp.</p>
+<p class="para-vi-sub">“Không, thưa ngài,” Adam đáp.</p>
 
 <p class="para-en">“We crawl under the carpets.”</p>
 

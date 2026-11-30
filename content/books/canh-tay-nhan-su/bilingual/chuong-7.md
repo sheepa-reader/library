@@ -6,7 +6,7 @@
   <p class="para-en">Omissions become lies, etc.</p>
   <p class="para-vi-sub">Những điều bỏ sót sẽ biến thành lời dối trá, v.v.</p>
   <p class="para-en attribution">—The <em>Stone Cloud</em>’s Logbook, Captain Tom Mudd</p>
-  <p class="para-vi-sub attribution">Nhật ký hải trình tàu <i>Mây Đá</i>, Thuyền trưởng Tom Mudd</p>
+  <p class="para-vi-sub attribution">—Nhật ký hải trình tàu <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 <p class="para-en">Senlin found more air than floor at the foot of the ladder.</p>
@@ -65,7 +65,8 @@
 
 <p class="para-vi-sub">“Đến đây quay đầu là vừa đẹp đấy,” Marya cất tiếng, bước vòng qua khuỷu tay anh rồi nghếch nhìn xuống đáy vực. “Thành thật với nhau đi, Tom; chuyện này quá đỗi điên rồ, ngay cả với anh. Hãy nghĩ xem anh đang làm cái trò gì: đánh đổi mạng sống chỉ để xin lời khuyên từ một mụ nhện hầm tối trong sào huyệt cướp biển. Một nguồn tin đáng tin cậy làm sao! Bà ta có thể phán được điều gì để thay đổi cục diện cơ chứ? Cho dù bà ta biết điều anh muốn biết, biết cách đột nhập vào Pelphia bằng mấy mẹo vặt nực cười nào đó, thì đã sao? Anh định lang thang trên đường phố rồi gào thét tên em trong vô vọng đấy à?”</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">She parted the strands of the web and tried to pull herself through. “I’m not even there! I escaped a long time ago. I went home. I’m already accepting gentlemen callers. I’m dusting off my piano bench as we speak!” She squirmed a little way forward and then tipped into a gap in the thread. For a moment, she hung before him, upside down. She looked just as she had the day she climbed a tree to retrieve the kite he’d made for her. Then her weight shifted, and she lost her grip. She plummeted away without another word.</p>
 
@@ -85,17 +86,18 @@
 
 <p class="para-en">Edith sat in her bath observing a lonesome cloud sail over the valley. Idly, she wondered what body of water it had risen from, what lands it had laid its shadow to, what crops it had watered. The thought carried her back to her family’s farmland. She missed the life of seasons and harvests. She even missed the floods that ruined one crop only to improve the next. Now, that entire period of her life seemed as distant and unrecoverable as her arm. As she watched, the lonesome cloud thinned and burned away.</p>
 
-<p class="para-vi-sub">Edith ngồi trong bồn tắm, lặng lẽ ngắm nhìn một đám mây cô độc lững lờ trôi qua rặng thung lũng. Thơ thẩn, cô tự hỏi đám mây ấy bốc lên từ mặt nước nào, đã gieo bóng mát xuống những vùng đất nào, và đã tưới tắm cho những mùa màng bội thu nào. Dòng suy tưởng đưa cô trở về với trang trại thân thương của gia đình. Cô nhớ nếp sống thuận theo mùa vụ cùng những kỳ thu hoạch rộn rã. Cô nhớ cả những trận lũ lụt từng cuốn phăng một vụ mùa nhưng lại bồi đắp lớp phù sa màu mỡ cho những mùa sau. Giờ đây, toàn bộ quãng đời êm đềm ấy dường như đã lùi xa xăm và vĩnh viễn không thể lấy lại, hệt như cánh tay phải đã mất của cô. Ngay trước mắt cô, đám mây quạnh quẽ mỏng dần rồi tan biến vào cõi hư không.</p>
+<p class="para-vi-sub">Edith ngồi trong bồn tắm, lặng lẽ ngắm nhìn một đám mây cô độc lững lờ trôi qua rặng thung lũng. Thơ thẩn, cô tự hỏi đám mây ấy bốc lên từ mặt nước nào, đã gieo bóng mát xuống những vùng đất nào, và đã tưới tắm cho những mùa màng bội thu nào. Dòng suy tưởng đưa cô trở về với trang trại thân thương của gia đình. Cô nhớ nếp sống thuận theo mùa vụ cùng những kỳ thu hoạch rộn rã. Cô nhớ cả những trận lũ lụt từng cuốn phăng một vụ mùa nhưng lại bồi đắp lớp phù sa màu mỡ cho những mùa sau. Giờ đây, toàn bộ quãng đời êm đềm ấy dường như đã lùi xa xăm và vĩnh viễn không thể lấy lại, hệt như cánh tay đã mất của cô. Ngay trước mắt cô, đám mây quạnh quẽ mỏng dần rồi tan biến vào cõi hư không.</p>
 
 <p class="para-en">The ballast tank, which could be accessed by pulling up the planks of the forecastle, served as the crew’s tub. The water wasn’t really potable but was fine for bathing if one didn’t mind the cold. She found it a great luxury, shivers and all. She was momentarily free of responsibility.</p>
 
 <p class="para-vi-sub">Bể nước dằn của tàu, nơi người ta có thể tiếp cận bằng cách dỡ vài tấm ván trên boong trước, được tận dụng làm bồn tắm cho cả thủy thủ đoàn. Nước ở đây dẫu không uống được nhưng để tắm gội thì hoàn toàn ổn nếu người ta chịu được cái lạnh thấu xương. Đối với cô, dù phải run cầm cập nhưng đây vẫn là một điều xa xỉ tuyệt vời. Trong một khoảnh khắc ngắn ngủi hiếm hoi, cô được trút bỏ mọi gánh nặng trách nhiệm.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">She sat with her arms resting on the deck: The left was subtly muscled and fawn colored, the shoulder spattered with the dark freckles she had begun collecting as a girl. The other was a bulky assemblage of plates, bolts, valves, and a host of mechanical parts she could not name. But she knew how to care for it well enough: She had to refill the water reservoir daily, oil the joints weekly, and replace the liquid battery, of which she had a limited supply, about once a month. Strange as it was to say, the engine was a part of her. She couldn’t imagine life without it.</p>
 
-<p class="para-vi-sub">Cô ngồi trên boong tàu, hai cánh tay thả lỏng: Cánh tay trái thon gọn, săn chắc với làn da màu nâu nhạt, bờ vai điểm xuyết những nốt tàn nhang lấm tấm có từ thời thiếu nữ. Cánh tay còn lại là một khối cồng kềnh ráp nối từ vô số mảnh kim loại, bu-lông, van xả cùng vô vàn linh kiện cơ khí mà cô thậm chí chẳng thể gọi tên. Nhưng cô biết cách chăm sóc nó tỉ mỉ: Ngày nào cô cũng phải châm đầy nước vào bình chứa, tra dầu vào các khớp truyền động mỗi tuần, và thay ống dung dịch Huyết Thời Gian một tháng một lần từ nguồn dự trữ quý giá ít ỏi. Dù nghe có vẻ kỳ dị, cỗ máy này đã hòa làm một với cơ thể cô. Cô không thể hình dung nổi cuộc đời mình sẽ ra sao nếu thiếu đi cánh tay ấy.</p>
+<p class="para-vi-sub">Cô ngồi trên boong tàu, hai cánh tay thả lỏng: Cánh tay trái thon gọn, săn chắc với làn da màu nâu nhạt, bờ vai điểm xuyết những nốt tàn nhang lấm tấm có từ thời thiếu nữ. Cánh tay còn lại là một khối cồng kềnh ráp nối từ vô số mảnh kim loại, bu-lông, van xả cùng vô vàn linh kiện cơ khí mà cô thậm chí chẳng thể gọi tên. Nhưng cô biết cách chăm sóc nó tỉ mỉ: Ngày nào cô cũng phải châm đầy nước vào bình chứa, tra dầu vào các khớp truyền động mỗi tuần, và thay pin lỏng một tháng một lần từ nguồn dự trữ quý giá ít ỏi. Dù nghe có vẻ kỳ dị, cỗ máy này đã hòa làm một với cơ thể cô. Cô không thể hình dung nổi cuộc đời mình sẽ ra sao nếu thiếu đi cánh tay ấy.</p>
 
 <p class="para-en">There were some jobs for which the clockwork arm was ideally suited: The prying open of crates, the carrying of freight, and the dashing of teeth were all more ably done by the engine on her shoulder. But other tasks, often simple ones, were made onerous. Dressing and undressing took twice as long as it used to. Tying a knot raised a sheen on her brow. Even washing her hair, which had once been such a meditative process, was now tedious, sometimes painful work.</p>
 

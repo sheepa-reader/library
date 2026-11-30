@@ -4,14 +4,14 @@
 
 <div class="epigraph">
   <p class="para-en">The man or woman who is rarely lost rarely discovers anything new.</p>
-  <p class="para-vi-sub"><i>Kẻ hiếm khi lạc lối cũng là kẻ hiếm khi khám phá ra điều gì mới mẻ.</i></p>
+  <p class="para-vi-sub">Kẻ hiếm khi lạc lối cũng là kẻ hiếm khi khám phá ra điều gì mới mẻ.</p>
   <p class="para-en attribution">—<em>Folkways and Right of Ways in the Silk Gardens</em>, Anon.</p>
-  <p class="para-vi-sub attribution"><i>Phong tục và Lối đi trong Vườn Lụa, Khuyết danh.</i></p>
+  <p class="para-vi-sub attribution">—<i>Phong tục và Lối đi trong Vườn Lụa</i>, Khuyết danh.</p>
 </div>
 
 <p class="para-en">Senlin woke up apologizing.</p>
 
-<p class="para-vi-sub">Thomas Senlin tỉnh dậy với những lời xin lỗi.</p>
+<p class="para-vi-sub">Senlin tỉnh dậy với những lời xin lỗi.</p>
 
 <p class="para-en">He apologized for collapsing at Edith’s feet without a word of notice. He apologized for being a gangly load, which she’d had to drag across the floor and heave onto a bed. He apologized for the chill he’d probably caught when they’d almost drowned, and he apologized one last time when Edith said the apologies were getting out of hand.</p>
 
@@ -35,15 +35,15 @@
 
 <p class="para-en">He needn’t answer. He stood like a man at a whipping post, rigid with self-control.</p>
 
-<p class="para-vi-sub">Thomas Senlin chẳng cần phải trả lời. Anh đứng chôn chân ở đó như một kẻ chịu hình phạt cột trói, cứng đờ vì sự tự chủ đến cực đoan.</p>
+<p class="para-vi-sub">Anh chẳng cần phải trả lời. Anh đứng chôn chân ở đó như một kẻ chịu hình phạt cột trói, cứng đờ vì sự tự chủ đến cực đoan.</p>
 
 <p class="para-en">Edith wanted to be sympathetic, but she felt overwhelmed by Marat’s baiting, and this paradoxical prison, and the inevitable decline of her arm. It seemed unfair somehow that Senlin’s impairment would reassert itself now. She felt like all the patience had been wrung out of her. It was not enough for him to be stoic anymore; he had to be well.</p>
 
-<p class="para-vi-sub">Edith rất muốn tỏ ra thông cảm, nhưng cô đang cảm thấy quá tải trước những lời khiêu khích của Marat, chiếc lồng giam nghịch lý này, và cánh tay cơ khí đang cạn kiệt năng lượng từng giờ. Thật bất công làm sao khi sự suy nhược của Thomas Senlin lại tái phát đúng vào lúc này. Cô có cảm giác mọi sự kiên nhẫn trong người đã cạn sạch. Lúc này không còn là lúc để anh gượng ép ra vẻ kiên định nữa; anh bắt buộc phải tỉnh táo khỏe mạnh lại.</p>
+<p class="para-vi-sub">Edith rất muốn tỏ ra thông cảm, nhưng cô đang cảm thấy quá tải trước những lời khiêu khích của Marat, chiếc lồng giam nghịch lý này, và cánh tay cơ khí đang cạn kiệt năng lượng từng giờ. Thật bất công làm sao khi sự suy nhược của Senlin lại tái phát đúng vào lúc này. Cô có cảm giác mọi sự kiên nhẫn trong người đã cạn sạch. Lúc này không còn là lúc để anh gượng ép ra vẻ kiên định nữa; anh bắt buộc phải tỉnh táo khỏe mạnh lại.</p>
 
 <p class="para-en">But as she watched his expression squirm from a scowl to a grimace, she remembered how he had comforted her when they’d been caged in the Parlor. He had been a stranger, and yet, unaccountably, he had stayed with her. And was he not just as vulnerable now—a man who prided himself on the power of his mind being tormented by that very organ?</p>
 
-<p class="para-vi-sub">Nhưng khi nhìn thấy nét mặt Thomas Senlin giằng co từ cau mày sang nhăn nhó thống khổ, cô chợt nhớ lại cách anh đã an ủi cô khi họ bị giam cầm trong Phòng Khách. Khi ấy anh chỉ là một kẻ xa lạ, vậy mà, chẳng hiểu sao, anh đã chọn ở lại bên cô. Và chẳng phải giờ đây anh cũng mong manh đến thế sao: một người luôn tự hào về sức mạnh trí tuệ nhưng lại đang bị giày vò dữ dội bởi chính bộ óc của mình?</p>
+<p class="para-vi-sub">Nhưng khi nhìn thấy nét mặt anh giằng co từ cau mày sang nhăn nhó thống khổ, cô chợt nhớ lại cách anh đã an ủi cô khi họ bị giam cầm trong Phòng Khách. Khi ấy anh chỉ là một kẻ xa lạ, vậy mà, chẳng hiểu sao, anh đã chọn ở lại bên cô. Và chẳng phải giờ đây anh cũng mong manh đến thế sao: một người luôn tự hào về sức mạnh trí tuệ nhưng lại đang bị giày vò dữ dội bởi chính bộ óc của mình?</p>
 
 <p class="para-en">Edith drew a calming breath. “She has bad timing, your ghost,” she said.</p>
 
@@ -51,7 +51,7 @@
 
 <p class="para-en">“It is inconvenient,” Senlin said tightly. “I had bargained for a few hours of peace.” He swatted near his ear as if dashing off a fly, though he only unsettled the air, and sat down heavily on the thin mattress. “Apparently, the grace period is over.”</p>
 
-<p class="para-vi-sub">“Thật phiền phức,” Thomas Senlin đáp bằng giọng căng thẳng. “Tôi đã hy vọng mình sẽ có vài giờ yên tĩnh.” Anh quơ tay gần tai như thể đang xua đuổi một con ruồi, dẫu anh chỉ làm xao động bầu không khí trống rỗng, rồi nặng nề ngồi thụp xuống tấm đệm mỏng. “Rõ ràng là thời gian ân xá đã hết.”</p>
+<p class="para-vi-sub">“Thật phiền phức,” Senlin đáp bằng giọng căng thẳng. “Tôi đã hy vọng mình sẽ có vài giờ yên tĩnh.” Anh quơ tay gần tai như thể đang xua đuổi một con ruồi, dẫu anh chỉ làm xao động bầu không khí trống rỗng, rồi nặng nề ngồi thụp xuống tấm đệm mỏng. “Rõ ràng là thời gian ân hạn đã hết.”</p>
 
 <p class="para-en">“Is she talking to you?”</p>
 
@@ -75,7 +75,7 @@
 
 <p class="para-en">Senlin relaxed enough to give her an exasperated look. “I’ve tried everything! I’ve ignored her. I’ve pleaded with her. I’ve meditated every day upon Marya’s portrait, hoping to refresh the memories of the woman that this ghost only mocks.”</p>
 
-<p class="para-vi-sub">Thomas Senlin thả lỏng người đủ để ném cho cô một cái nhìn bực dọc. “Tôi thử đủ mọi cách rồi! Tôi phớt lờ cô ấy. Tôi van xin cô ấy. Ngày nào tôi cũng ngắm bức chân dung của Marya để mong khơi gợi lại ký ức về người phụ nữ mà bóng ma này chỉ đang nhạo báng.”</p>
+<p class="para-vi-sub">Senlin thả lỏng người đủ để ném cho cô một cái nhìn bực dọc. “Tôi thử đủ mọi cách rồi! Tôi phớt lờ cô ấy. Tôi van xin cô ấy. Ngày nào tôi cũng ngắm bức chân dung của Marya để mong khơi gợi lại ký ức về người phụ nữ mà bóng ma này chỉ đang nhạo báng.”</p>
 
 <p class="para-en">“What is she saying?”</p>
 
@@ -91,7 +91,7 @@
 
 <p class="para-en">Senlin cleared his throat and fidgeted with the rumpled, dirty cuffs of his shirt. He seemed to be reverting into the skittish, priggish man she’d first met. “If you must know, she’s not saying anything at the moment. She is just sitting beside you and—she’s getting paint in your hair. Stop it! Oh, that’s enough. Now you’ve gotten it everywhere.”</p>
 
-<p class="para-vi-sub">Thomas Senlin hắng giọng, bứt rứt mân mê phần cổ áo nhàu nhĩ lấm lem. Anh dường như đang biến trở lại thành kẻ nhút nhát, khuôn phép mà cô từng gặp thuở ban đầu. “Nếu cô bắt buộc phải biết, thì lúc này cô ấy chẳng nói câu nào cả. Cô ấy chỉ đang ngồi cạnh cô và… cô ấy đang bôi sơn lên tóc cô đấy. Dừng lại ngay! Ôi, thế là quá đủ rồi đấy. Giờ thì cô bôi dính khắp nơi rồi kìa.”</p>
+<p class="para-vi-sub">Senlin hắng giọng, bứt rứt mân mê phần cổ tay áo nhàu nhĩ lấm lem. Anh dường như đang biến trở lại thành kẻ nhút nhát, khuôn phép mà cô từng gặp thuở ban đầu. “Nếu cô bắt buộc phải biết, thì lúc này cô ấy chẳng nói câu nào cả. Cô ấy chỉ đang ngồi cạnh cô và… cô ấy đang bôi sơn lên tóc cô đấy. Dừng lại ngay! Ôi, thế là quá đủ rồi đấy. Giờ thì cô bôi dính khắp nơi rồi kìa.”</p>
 
 <p class="para-en">“Paint in my hair? Why is she doing that?”</p>
 
@@ -115,7 +115,7 @@
 
 <p class="para-en">Senlin leaned forward and looked sharply at the empty air at Edith’s side. “You! Yes, you. Stop touching her hair. It’s rude, and she doesn’t like it.”</p>
 
-<p class="para-vi-sub">Thomas Senlin chồm người về phía trước, trừng mắt nhìn khoảng không trống rỗng ngay bên cạnh Edith. “Này cô! Đúng rồi, cô đấy. Đừng có chạm vào tóc cô ấy nữa. Thật bất lịch sự, và cô ấy không thích điều đó đâu.”</p>
+<p class="para-vi-sub">Senlin chồm người về phía trước, trừng mắt nhìn khoảng không trống rỗng ngay bên cạnh Edith. “Này cô! Đúng rồi, cô đấy. Đừng có chạm vào tóc cô ấy nữa. Thật bất lịch sự, và cô ấy không thích điều đó đâu.”</p>
 
 <p class="para-en">“That wasn’t a question. Is that really how you’d speak to your wife?”</p>
 
@@ -123,7 +123,7 @@
 
 <p class="para-en">“That is not my wife!” Senlin pointed angrily at the unseen specter. “Will you please put on some clothes!”</p>
 
-<p class="para-vi-sub">“Đó không phải là vợ tôi!” Thomas Senlin giận dữ chỉ tay vào bóng ma vô hình. “Làm ơn mặc quần áo vào đi!”</p>
+<p class="para-vi-sub">“Đó không phải là vợ tôi!” Senlin giận dữ chỉ tay vào bóng ma vô hình. “Làm ơn mặc quần áo vào đi!”</p>
 
 <p class="para-en">“Oh,” Edith said, a little shocked, which was itself a surprise: She’d thought her time with Captain Billy Lee had cured her of such sensibilities. It came as something of a relief to know she wasn’t entirely debauched.</p>
 
@@ -135,7 +135,7 @@
 
 <p class="para-en">Senlin sawed back on the mattress. The blush that had stormed up his throat began to recede. He breathed himself steady, and when at last he spoke, his voice was almost level. “Madam apparition, why are you here? What do you want?”</p>
 
-<p class="para-vi-sub">Thomas Senlin ngả người ra sau tấm đệm. Vệt đỏ vừa bừng lên tận cổ anh bắt đầu dịu xuống. Anh hít thở thật sâu để tìm lại sự thăng bằng, và khi cất lời, giọng anh đã điềm đạm trở lại. “Thưa bóng ma, tại sao cô lại ở đây? Cô muốn điều gì?”</p>
+<p class="para-vi-sub">Senlin ngả người ra sau tấm đệm. Vệt đỏ vừa bừng lên tận cổ anh bắt đầu dịu xuống. Anh hít thở thật sâu để tìm lại sự thăng bằng, và khi cất lời, giọng anh đã điềm đạm trở lại. “Thưa bóng ma, tại sao cô lại ở đây? Cô muốn điều gì?”</p>
 
 <p class="para-en">And then he listened.</p>
 
@@ -143,7 +143,7 @@
 
 <p class="para-en">Edith watched the answer register in his expression. It seemed to untie some long-standing knot in the muscles of his face.</p>
 
-<p class="para-vi-sub">Edith quan sát câu trả lời dần hiện rõ trên nét mặt anh. Nó dường như vừa tháo gỡ được một nút thắt đè nặng từ lâu trong từng thớ cơ mặt của Thomas Senlin.</p>
+<p class="para-vi-sub">Edith quan sát câu trả lời dần hiện rõ trên nét mặt anh. Nó dường như vừa tháo gỡ được một nút thắt đè nặng từ lâu trong từng thớ cơ mặt của anh.</p>
 
 <p class="para-en">After a moment, she asked, “What did she say?”</p>
 
@@ -175,11 +175,11 @@
 
 <p class="para-en">“But I imagine that she expresses my private anxiety that I will never find my wife, and that perhaps she would prefer it if I don’t. It has been a year since we parted, and the likelihood is that she has found, or perhaps has been coerced into, a new life. A woman of her talents and appearance would have no difficulty finding one. She was carried off by a nobleman, after all …</p>
 
-<p class="para-vi-sub">“Nhưng tôi đoán là cô ấy đang bộc lộ nỗi sợ hãi thầm kín nhất trong tôi: rằng tôi sẽ không bao giờ tìm lại được vợ mình, và có lẽ cô ấy sẽ thanh thản hơn nếu tôi không tìm ra. Đã một năm trôi qua kể từ ngày chúng tôi lạc mất nhau, và rất có thể cô ấy đã tìm thấy, hoặc bị ép buộc phải bước vào một cuộc sống mới. Một người phụ nữ có tài sắc như cô ấy sẽ chẳng gặp khó khăn nào để làm điều đó. Rốt cuộc thì cô ấy đã bị một gia tộc quý tộc quyền thế mang đi mà…”</p>
+<p class="para-vi-sub">“Nhưng tôi đoán là cô ấy đang bộc lộ nỗi sợ hãi thầm kín nhất trong tôi: rằng tôi sẽ không bao giờ tìm lại được vợ mình, và có lẽ cô ấy sẽ thanh thản hơn nếu tôi không tìm ra. Đã một năm trôi qua kể từ ngày chúng tôi lạc mất nhau, và rất có thể cô ấy đã tìm thấy, hoặc bị ép buộc phải bước vào một cuộc sống mới. Một người phụ nữ có tài sắc như cô ấy sẽ chẳng gặp khó khăn nào để làm điều đó. Rốt cuộc thì cô ấy đã bị một quý ông mang đi mà…”</p>
 
 <p class="para-en">“I know the Tower has been cruel to us,” he continued, glancing at Edith’s engine arm and then quickly down at his clasped hands. “But I have read accounts of urbane ringdoms filled with polite societies and immodest wealth. Surely not everyone is a thief, a rogue, or a tyrant … Maybe she basks in a better life. Ours spent together was so brief, it may have slipped her mind.”</p>
 
-<p class="para-vi-sub">Thomas Senlin ngậm ngùi tiếp tục: “Tôi biết Tòa Tháp này đã tàn nhẫn với chúng ta dường nào,” anh liếc nhìn cánh tay kim loại của Edith rồi nhanh chóng cúi nhìn đôi bàn tay đang đan chặt vào nhau của mình. “Nhưng tôi từng đọc những tài liệu về các Lãnh địa Vành Đai văn minh, nơi tràn ngập giới thượng lưu lịch thiệp và sự giàu sang không chút phô trương. Chắc chắn không phải ai cũng là kẻ trộm cắp, lưu manh hay bạo tàn… Biết đâu cô ấy đang tận hưởng một cuộc sống tốt đẹp hơn nhiều. Quãng thời gian chúng tôi ở bên nhau quá đỗi ngắn ngủi, có lẽ nó đã nhạt nhòa trong ký ức của cô ấy rồi.”</p>
+<p class="para-vi-sub">Anh ngậm ngùi tiếp tục: “Tôi biết Tòa Tháp này đã tàn nhẫn với chúng ta dường nào,” anh liếc nhìn cánh tay kim loại của Edith rồi nhanh chóng cúi nhìn đôi bàn tay đang đan chặt vào nhau của mình. “Nhưng tôi từng đọc những tài liệu về các Lãnh địa Vành Đai văn minh, nơi tràn ngập giới thượng lưu lịch thiệp và sự giàu sang phô trương. Chắc chắn không phải ai cũng là kẻ trộm cắp, lưu manh hay bạo tàn… Biết đâu cô ấy đang tận hưởng một cuộc sống tốt đẹp hơn nhiều. Quãng thời gian chúng tôi ở bên nhau quá đỗi ngắn ngủi, có lẽ nó đã nhạt nhòa trong ký ức của cô ấy rồi.”</p>
 
 <p class="para-en">“You don’t really believe that. You just feel guilty. But guilt is not a duty, Tom, no matter how devoted you are to it,” she said. “Do you know why I insist you call me Mister Winters in front of the crew?”</p>
 
@@ -211,7 +211,7 @@
 
 <p class="para-en">He clapped his knees and turned up a brave face. “You’re quite right, Mister Winters. Quite right. I’m letting my disappointment spoil my perspective. This is a setback. But it’s not the first we’ve had. We will overcome it. We’ll find another way into Pelphia.”</p>
 
-<p class="para-vi-sub">Thomas Senlin đập nhẹ tay lên đầu gối, lấy lại vẻ cương nghị trên khuôn mặt. “Cô nói rất phải, Mister Winters. Rất xác đáng. Tôi đã để sự thất vọng làm lu mờ lý trí của mình. Đây chỉ là một bước thụt lùi tạm thời. Nhưng nó đâu phải trở ngại đầu tiên mà chúng ta từng đối mặt. Chúng ta sẽ vượt qua nó. Chúng ta sẽ tìm ra con đường khác để tiến vào Pelphia.”</p>
+<p class="para-vi-sub">Anh đập nhẹ tay lên đầu gối, lấy lại vẻ cương nghị trên khuôn mặt. “Cô nói rất phải, Mister Winters. Rất xác đáng. Tôi đã để sự thất vọng làm lu mờ lý trí của mình. Đây chỉ là một bước thụt lùi tạm thời. Nhưng nó đâu phải trở ngại đầu tiên mà chúng ta từng đối mặt. Chúng ta sẽ vượt qua nó. Chúng ta sẽ tìm ra con đường khác để tiến vào Pelphia.”</p>
 
 <p class="para-en">“Hear, hear,” she said, fluffing the small pillow at the head of her bed. “Now, if we are not going to escape this instant, I’d like to close my eyes. I just need a half hour’s sleep.”</p>
 
@@ -227,7 +227,7 @@
 
 <p class="para-en">“I have never fainted in my life,” he said, stretching his legs over the blankets on his bed.</p>
 
-<p class="para-vi-sub">“Tôi chưa từng ngất xỉu bao giờ cả,” anh vừa nói vừa duỗi thẳng chân trên tấm chăn của chiếc giường đối diện.</p>
+<p class="para-vi-sub">“Tôi chưa từng ngất xỉu bao giờ cả,” anh vừa nói vừa duỗi thẳng chân trên tấm chăn trên giường mình.</p>
 
 <p class="para-en">“Well, you’ve taken some abrupt naps,” Edith said through a yawn. “At least this cage is cozier than our last one.”</p>
 
@@ -235,7 +235,7 @@
 
 <p class="para-en">He laughed dryly. “If it keeps going this way, eventually we’ll land in a cage on a grassy hill somewhere in the country. We’ll have four rooms and a pantry.”</p>
 
-<p class="para-vi-sub">Anh khẽ bật cười. “Cứ theo đà này, thế nào rồi chúng ta cũng sẽ kết thúc trong một chiếc lồng tiện nghi trên ngọn đồi cỏ xanh ở vùng quê cho mà xem. Chúng ta sẽ có bốn phòng và một gian bếp nhỏ.”</p>
+<p class="para-vi-sub">Anh khẽ bật cười. “Cứ theo đà này, thế nào rồi chúng ta cũng sẽ kết thúc trong một chiếc lồng tiện nghi trên ngọn đồi cỏ xanh ở vùng quê cho mà xem. Chúng ta sẽ có bốn phòng và một phòng chứa thức ăn.”</p>
 
 <p class="para-en">“I think that’s just called a cottage, Tom,” Edith said from under the blanket.</p>
 
@@ -259,7 +259,7 @@
 
 <p class="para-en">He crossed his ankles and folded his arms under his head. The light of the forest shone silvery through the golden bars. In the distance, a hammer struck upon an anvil, the sound rhythmic and incessant as the clacking of a train.</p>
 
-<p class="para-vi-sub">Thomas Senlin gác chân lên nhau và khoanh tay kê sau gáy. Ánh sáng từ khu rừng rọi qua những song sắt mạ vàng, hắt lên những vệt sáng ánh bạc. Ở phía xa, tiếng búa đập xuống đe vang lên đều đặn và dồn dập tựa như tiếng bánh tàu hỏa nghiến trên đường ray sắt.</p>
+<p class="para-vi-sub">Anh gác chân lên nhau và khoanh tay kê sau gáy. Ánh sáng từ khu rừng rọi qua những song sắt mạ vàng, hắt lên những vệt sáng ánh bạc. Ở phía xa, tiếng búa đập xuống đe vang lên đều đặn và dồn dập tựa như tiếng bánh tàu hỏa nghiến trên đường ray sắt.</p>
 
 <p class="para-en">He awoke to the panicked realization that he had fallen asleep, and worse, they were no longer alone in the room.</p>
 
@@ -267,7 +267,7 @@
 
 <p class="para-en">A hunchbacked hod in a heavy cloak sat at the foot of his bed, his bald head backlit by the lamps of the atrium. Senlin bolted upright and prepared to throw himself at the intruder. His lunge was arrested by a familiar, goofy chuckle.</p>
 
-<p class="para-vi-sub">Một phu kiệu còng lưng trong chiếc áo choàng dày đang ngồi thu lu ở cuối giường của anh, cái đầu trọc nhẵn bóng hắt bóng ngược lại ánh đèn từ sảnh lớn. Thomas Senlin bật dậy khỏi giường, sẵn sàng lao thẳng vào kẻ đột nhập. Nhưng cú lao người của anh bỗng khựng lại giữa chừng bởi một tiếng cười khúc khích quen thuộc tinh nghịch.</p>
+<p class="para-vi-sub">Một phu hồ còng lưng trong chiếc áo choàng dày đang ngồi thu lu ở cuối giường của anh, cái đầu trọc nhẵn bóng hắt bóng ngược lại ánh đèn từ sảnh lớn. Senlin bật dậy khỏi giường, sẵn sàng lao thẳng vào kẻ đột nhập. Nhưng cú lao người của anh bỗng khựng lại giữa chừng bởi một tiếng cười khúc khích quen thuộc tinh nghịch.</p>
 
 <p class="para-en">Voleta’s wide eyes stared back at him. Her hair, her beautiful rolling hair, was shaved now as short as corduroy.</p>
 
@@ -283,7 +283,7 @@
 
 <p class="para-en">“I cut it. I’m a hod,” she said.</p>
 
-<p class="para-vi-sub">“Em cắt đi rồi. Giờ em là một phu kiệu chính hiệu đây này,” cô bé đáp đầy tự đắc.</p>
+<p class="para-vi-sub">“Em cắt đi rồi. Giờ em là một phu hồ chính hiệu đây này,” cô bé đáp đầy tự đắc.</p>
 
 <p class="para-en">“Not really?” Senlin asked, aghast.</p>
 
@@ -315,7 +315,7 @@
 
 <p class="para-en">With her cloak removed, they saw why Voleta had appeared hunchbacked at first: Great coils of rope hung about her neck and shoulders over her clothes. Senlin and Edith helped untangle her from the mass of rope. “They let you keep your swords? I’m surprised,” Voleta said.</p>
 
-<p class="para-vi-sub">Khi Voleta cởi bỏ chiếc áo choàng rộng thùng thình ra, họ mới vỡ lẽ tại sao thoạt nhìn trông cô bé lại có vẻ còng lưng như vậy: Rất nhiều cuộn dây thừng lớn được quấn quanh cổ và vai cô bé bên dưới lớp áo. Senlin và Edith cùng nhau giúp cô bé tháo gỡ mớ dây thừng vướng víu ấy. Voleta ngạc nhiên hỏi: “Bọn chúng vẫn để cho hai người giữ kiếm cơ à? Em ngạc nhiên thật đấy.”</p>
+<p class="para-vi-sub">Khi Voleta cởi bỏ chiếc áo choàng rộng thùng thình ra, họ mới vỡ lẽ tại sao thoạt nhìn trông cô bé lại có vẻ còng lưng như vậy: Rất nhiều cuộn dây thừng lớn được quấn quanh cổ và vai cô bé bên trên lớp áo. Senlin và Edith cùng nhau giúp cô bé tháo gỡ mớ dây thừng vướng víu ấy. Voleta ngạc nhiên hỏi: “Bọn chúng vẫn để cho hai người giữ kiếm cơ à? Em ngạc nhiên thật đấy.”</p>
 
 <p class="para-en">“I don’t think they considered us much of a threat,” Edith said.</p>
 
@@ -327,7 +327,7 @@
 
 <p class="para-en">“Just for that, Voleta, I’ll forgive you for leaving the ship,” Senlin said.</p>
 
-<p class="para-vi-sub">“Chỉ riêng vì chiến công đó thôi, Voleta, tôi sẽ tha thứ cho việc em tự ý rời khỏi tàu,” Thomas Senlin nói.</p>
+<p class="para-vi-sub">“Chỉ riêng vì chiến công đó thôi, Voleta, tôi sẽ tha thứ cho việc em tự ý rời khỏi tàu,” Senlin nói.</p>
 
 <p class="para-en">“I was only following orders, sir. You told me to keep an eye on everyone. I was keeping an eye on you and Mister Winters.”</p>
 
@@ -339,7 +339,7 @@
 
 <p class="para-en">“I know it’s not a game,” she said, scrubbing a hand back and forth over the side of her shaved head. Her expression clouded at an ugly memory. “I saw the local guards kill a man. He didn’t do anything to them. He was just a hod who wanted to go on. They told him that if he joined them, he’d be free. Then they killed him.”</p>
 
-<p class="para-vi-sub">“Em biết đây không phải trò chơi mà,” Voleta vừa nói vừa đưa tay xoa xoa lên mái đầu vừa cạo nhẵn. Nét mặt cô bé bỗng chùng xuống khi nhớ lại cảnh tượng kinh hoàng ban nãy. “Em đã thấy đám phu kiệu ở cổng giết chết một người đàn ông. Anh ta chẳng làm gì hại bọn chúng cả. Anh ta chỉ là một phu kiệu trên đường hầm muốn đi tiếp con đường của mình. Bọn chúng dụ dỗ bảo nếu gia nhập thì anh ta sẽ được tự do. Rồi chúng bóp cổ giết chết anh ta.”</p>
+<p class="para-vi-sub">“Em biết đây không phải trò chơi mà,” Voleta vừa nói vừa đưa tay xoa xoa lên mái đầu vừa cạo nhẵn. Nét mặt cô bé bỗng chùng xuống khi nhớ lại cảnh tượng kinh hoàng ban nãy. “Em đã thấy đám lính gác địa phương giết chết một người đàn ông. Anh ta chẳng làm gì hại bọn chúng cả. Anh ta chỉ là một phu hồ muốn đi tiếp con đường của mình. Bọn chúng dụ dỗ bảo nếu gia nhập thì anh ta sẽ được tự do. Rồi chúng giết chết anh ta.”</p>
 
 <p class="para-en">“These people are all tea and biscuits until you tell them, ‘No, thank you,’ and then the knives come out,” Edith grumbled.</p>
 
@@ -355,7 +355,7 @@
 
 <p class="para-en">“The ship,” Senlin said. “That’s why he’s left us here. Marat knows we came on a ship. They’re going to pick it clean. Adam, Iren—they don’t know what they’re in for.”</p>
 
-<p class="para-vi-sub">“Con tàu,” Senlin giật mình nói. “Đó là lý do Marat bỏ mặc chúng ta ở đây mà không buồn canh gác. Hắn biết chúng ta đến bằng phi thuyền. Bọn chúng định kéo đến cướp phá tàu Mây Đá. Adam và Iren, hai người họ không hề biết mình sắp phải đối mặt với điều gì đâu.”</p>
+<p class="para-vi-sub">“Con tàu,” Senlin giật mình nói. “Đó là lý do Marat bỏ mặc chúng ta ở đây mà không buồn canh gác. Hắn biết chúng ta đến bằng phi thuyền. Bọn chúng định kéo đến cướp phá con tàu. Adam và Iren, hai người họ không hề biết mình sắp phải đối mặt với điều gì đâu.”</p>
 
 <p class="para-en">“We have to get to the ship before them,” Edith said. She began pulling up the bedding. “We’ll disguise ourselves with these sheets.”</p>
 
@@ -383,7 +383,7 @@
 
 <p class="para-en">“We’re not going to leave you to bait a zoo full of armed hods. You’ll come with us. We’ll just have to be discreet.”</p>
 
-<p class="para-vi-sub">“Chúng ta không thể để em ở lại làm mồi nhử cho cả một đội quân phu kiệu có vũ trang được. Em phải đi cùng chúng ta. Chúng ta chỉ cần thật cẩn trọng là được.”</p>
+<p class="para-vi-sub">“Chúng ta không thể để em ở lại làm mồi nhử cho cả một đội quân phu hồ có vũ trang được. Em phải đi cùng chúng ta. Chúng ta chỉ cần thật cẩn trọng là được.”</p>
 
 <p class="para-en">“It won’t work, Captain. Besides, if you’re really worried about me, I’ll be safer on my own. I’ll be in the trees and halfway home before the fuse runs out.”</p>
 

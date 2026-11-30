@@ -3,13 +3,13 @@
 # Chương Mười Bốn
 
 <div class="epigraph">
-  <p><i>Trên đời này chẳng có gì chữa lành bệnh tốt hơn một buổi dã ngoại. Vài kẻ hễ ngã bệnh là gọi bác sĩ cùng thuốc bổ. Còn tôi, tôi gọi bạn bè và rượu vang. “Nhưng,” bạn sẽ bảo, “lỡ như anh thực sự đang hấp hối thì sao?” Đương nhiên là tôi rồi! Tất cả chúng ta đều thế! Vấn đề là, bạn đọc thân mến, trong thời buổi bấp bênh này, bạn thà làm một bệnh nhân hay một người đi dã ngoại?</i></p>
-  <p class="attribution"><i>Phong tục và Lối đi trong Vườn Lụa, Khuyết danh.</i></p>
+  <p>Trên đời này chẳng có gì chữa lành bệnh tốt hơn một buổi dã ngoại. Vài kẻ hễ ngã bệnh là gọi bác sĩ cùng thuốc bổ. Còn tôi, tôi gọi bạn bè và rượu vang. “Nhưng,” bạn sẽ bảo, “lỡ như anh thực sự đang hấp hối thì sao?” Đương nhiên là tôi rồi! Tất cả chúng ta đều thế! Vấn đề là, bạn đọc thân mến, trong thời buổi bấp bênh này, bạn thà làm một bệnh nhân hay một người đi dã ngoại?</p>
+  <p class="attribution">—<i>Phong tục và Lối đi trong Vườn Lụa</i>, Khuyết danh.</p>
 </div>
 
-Họ không phải bay đi quá xa trước khi tìm được một khoảng không tĩnh lặng nép sát một mảng tường gạch không có gì nổi bật. Con tàu bám chặt vào vị trí đó kiên cố như thể thả neo. Ánh bóng đổ ban chiều cùng sắc trầm của những viên gạch xây Tháp tạo nên lớp ngụy trang hoàn hảo giúp che giấu họ khỏi những con tàu khác trên bầu trời. Trong phút chốc, tàu Mây Đá nép mình kín đáo chẳng khác nào một con bướm đêm bám trên thân cây già.
+Họ không phải bay đi quá xa trước khi tìm được một khoảng không tĩnh lặng nép sát một mảng tường gạch không có gì nổi bật. Con tàu bám chặt vào vị trí đó kiên cố như thể thả neo. Ánh bóng đổ ban chiều cùng sắc trầm của những viên gạch xây Tháp tạo nên lớp ngụy trang hoàn hảo giúp che giấu họ khỏi những con tàu khác trên bầu trời. Trong phút chốc, tàu <i>Stone Cloud</i> nép mình kín đáo chẳng khác nào một con bướm đêm bám trên thân cây già.
 
-Phá vỡ truyền thống hàng hải lâu đời rằng thủy thủ đoàn và ban chỉ huy phải dùng bữa riêng biệt, bữa trưa được dọn ngay tại gian phòng lớn vốn vẫn còn bề bộn ngổn ngang, dẫu Adam và Iren đã cố gắng chắp vá lại phòng hải đồ cũ và sửa sang lại cánh cửa cabin của thuyền trưởng. Một tấm ván thô được gá thêm vào bàn và những chiếc thùng rỗng được kéo tới làm ghế ngồi, nhờ vậy tất cả có thể cùng nhau quây quần thưởng thức bữa tiệc do Voleta nẫng được. Có những ổ bánh mì kê, mật ong rừng, kem đặc, thịt giăm bông xông khói, củ cải trắng, táo xanh, chanh tươi, bắp cải muối chua, và thịt sấy khô mà người thì đinh ninh là thịt nai, kẻ lại chắc mẩm là thịt bò rừng. Để góp vui vào bữa tiệc thịnh soạn bất ngờ này, thuyền trưởng đã đóng góp chỗ rượu rum dự trữ riêng cuối cùng của mình cùng những chiếc khăn ăn bằng vải lanh tinh tươm. Iren tuyên bố những chiếc khăn ăn quá sang trọng để lau miệng, thế nên cô chỉ vắt hờ nó trên vai để tránh làm vấy bẩn.
+Phá vỡ truyền thống hàng hải lâu đời rằng thủy thủ đoàn và ban chỉ huy phải dùng bữa riêng biệt, bữa trưa được dọn ngay tại gian phòng lớn vốn vẫn còn bề bộn ngổn ngang, dẫu Adam và Iren đã cố gắng chắp vá lại phòng hải đồ cũ và sửa sang lại cánh cửa cabin của thuyền trưởng. Một tấm ván thô được gá thêm vào bàn và những chiếc thùng rỗng được kéo tới làm ghế ngồi, nhờ vậy tất cả có thể cùng nhau quây quần thưởng thức bữa tiệc do Voleta nẫng được. Có những ổ bánh mì kê, mật ong rừng, kem đặc, thịt giăm bông luộc, củ cải trắng, táo xanh, chanh tươi, bắp cải muối chua, và thịt sấy khô mà người thì đinh ninh là thịt nai, kẻ lại chắc mẩm là thịt bò rừng. Để góp vui vào bữa tiệc thịnh soạn bất ngờ này, thuyền trưởng đã đóng góp chỗ rượu rum dự trữ riêng cuối cùng của mình cùng những chiếc khăn ăn bằng vải lanh tinh tươm. Iren tuyên bố những chiếc khăn ăn quá sang trọng để lau miệng, thế nên cô chỉ vắt hờ nó trên vai để tránh làm vấy bẩn.
 
 Họ vừa nhồm nhoàm thưởng thức những miếng cắn đầy ụ, vừa cụng những chiếc cốc thiếc đựng rượu rum pha loãng vào nhau, dao nĩa cạo xoèn xoẹt trên bộ đồ ăn bằng sứ của thuyền trưởng dữ dội đến mức kỳ lạ là đám đĩa không bị nứt toác làm đôi.
 
@@ -19,7 +19,7 @@ Họ vừa bắt đầu phần ăn thứ hai thì cổ tay máy của Edith bị
 
 Thủy thủ đoàn quay sang nhìn thuyền trưởng để dò xét phản ứng.
 
-Senlin mỉm cười trấn an và cất lời: “Tất cả chúng ta đều nợ vị trí thuyền phó một sự kiên nhẫn to lớn. Hãy xem liệu chúng ta có thể trả bớt phần nào món nợ ân tình đó không nào.”
+Senlin mỉm cười trấn an và cất lời: “Tất cả chúng ta đều nợ thuyền phó của chúng ta một sự kiên nhẫn to lớn. Hãy xem liệu chúng ta có thể trả bớt phần nào món nợ ân tình đó không nào.”
 
 Thủy thủ đoàn ngẩn ngơ nhìn những chiếc đĩa trống trơn với vẻ mặt vừa ngái ngủ vừa ngạc nhiên ngây ngô. Senlin thừa biết cố ép họ tỉnh táo thêm lúc này chẳng mang lại ích lợi gì. Họ buộc phải ngủ để hồi sức.
 
@@ -45,7 +45,7 @@ Senlin khoác chiếc áo ngủ rồi trèo lên chiếc giường xộc xệch.
 
 Chỉ sau một thoáng tĩnh tâm, anh bắt đầu thấy lòng mình nhẹ nhõm hơn. Cảm giác buồn nôn lắng xuống; cơn ngứa ngáy ran ran chuyển thành một luồng hơi ấm áp, dịu dàng lan tỏa.
 
-Và nghĩ lại xem, anh suýt nữa đã bỏ rơi bức tranh trong chuyến hành trình dại dột đến Vườn Thú, dẫu thừa biết khả năng cao là họ sẽ phải bỏ mạng hoặc rút chạy tán loạn. Anh đã suýt đánh mất tia hy vọng cuối cùng được nhìn ngắm vợ mình đến nhường nào? Senlin tự nhủ sẽ không bao giờ lặp lại sai lầm ấy nữa. Từ nay về sau, dù đi đến bất kỳ chân trời góc biển nào, anh cũng sẽ mang theo bức chân dung của vợ bên mình.
+Và nghĩ lại xem, anh đã để lại bức tranh trong chuyến hành trình đến Vườn Thú, dẫu thừa biết Iren có thể sẽ buộc phải rút lui. Anh đã suýt đánh mất tia hy vọng cuối cùng được nhìn ngắm vợ mình đến nhường nào? Senlin tự nhủ sẽ không bao giờ lặp lại sai lầm ấy nữa. Từ nay về sau, dù đi đến bất kỳ chân trời góc biển nào, anh cũng sẽ mang theo bức chân dung của vợ bên mình.
 
 Anh chẳng lấy làm ngạc nhiên, trước những cảm xúc cuộn trào mà bức tranh khơi gợi, khi bóng ma Marya lại xuất hiện trong bộ váy ngủ mỏng manh ngay dưới lớp chăn bên cạnh anh.
 
@@ -73,11 +73,11 @@ Marya nở nụ cười chua chát. “Em chỉ muốn điều tốt nhất cho 
 
 “Lợi thế gì cơ chứ? Chúng ta còn đang mấp mé bên bờ vực chết đói đây này. Chúng ta đã quá quen với việc cụp đuôi tháo chạy, đến mức suýt nâng nó lên thành một bộ môn nghệ thuật rồi đấy.”
 
-“Dẫu vậy, anh vẫn đang nắm giữ trong tay một thứ mà hết lần này đến lần khác đã chứng minh giá trị vô song đối với những kẻ nắm quyền bính. Việc anh không hiểu thấu tại sao nó lại có giá trị chẳng quan trọng đâu, Tom. Quan trọng là nó chính là một lá bài vô giá! Mất bao lâu nữa anh mới nhận ra điều đó? Mất bao lâu nữa anh mới chịu đứng lên nắm quyền kiểm soát và dẹp bỏ cái thói chờ thời thụ động cùng những lời ước ao viển vông đi?”
+“Dẫu vậy, anh vẫn đang nắm giữ trong tay một thứ mà hết lần này đến lần khác đã chứng minh giá trị vô song đối với những kẻ nắm quyền bính. Việc anh không hiểu thấu tại sao nó lại có giá trị chẳng quan trọng đâu, Tom. Quan trọng là nó chính là một ân huệ! Mất bao lâu nữa anh mới nhận ra điều đó? Mất bao lâu nữa anh mới chịu đứng lên nắm quyền kiểm soát và dẹp bỏ cái thói chờ thời thụ động cùng những lời ước ao viển vông đi?”
 
 “Câm miệng lại đi!” anh quát lên.
 
-Tiếng gõ cửa khoang tàu vang lên rụt rè nhưng dứt khoát: ba tiếng gõ nhịp quen thuộc. Senlin giật mình ngồi bật dậy trên giường, vội vuốt lại lớp chăn phủ quanh chân. Khi anh đưa mắt nhìn lại, bóng ma Marya đã tan biến không còn tăm tích.
+Tiếng gõ cửa khoang tàu vang lên rụt rè nhưng quen thuộc: ba tiếng gõ nhanh. Senlin giật mình ngồi bật dậy trên giường, vội vuốt lại lớp chăn phủ quanh chân. Khi anh đưa mắt nhìn lại, bóng ma Marya đã tan biến không còn tăm tích.
 
 Anh cất tiếng mời Edith bước vào. Nữ thuyền phó diện thứ trang phục được coi là đồ ngủ trên con tàu chắp vá này: một chiếc áo vải thô rộng thùng thình được cố định bằng một đoạn dây thừng thắt ngang eo. Bộ đồ khiến diện mạo cô trông hoàn toàn khác lạ, nhất là vì nó khéo léo che giấu đi cánh tay cơ khí bất động. Senlin thoáng thấy bóng dáng một cô gái miền quê mộc mạc thuở nào đang hiện về nơi cô.
 
@@ -91,11 +91,11 @@ Anh cất tiếng mời Edith bước vào. Nữ thuyền phó diện thứ tran
 
 “Ồ, tôi hiểu rồi. Liệu nó có thay thế được cho câu: ‘Tôi xin lỗi vì đã làm hỏng bữa trưa bằng cách đùng đùng bỏ đi như một đứa trẻ giận dỗi’ không?” Cô gõ lại nhịp đó lên mặt bàn: mạnh, nhẹ, mạnh.
 
-“Chắc chắn rồi,” anh mỉm cười. “Đó chính xác là ý nghĩa mà nó biểu thị.”
+“Chắc chắn rồi,” anh nói. “Đó chính xác là ý nghĩa mà nó biểu thị.”
 
 “Chí ít là giữa hai chúng ta, tôi nghĩ tiếng gõ này sẽ phải dùng đến rất nhiều đấy.”
 
-Anh vội khoác chiếc áo choàng tắm bằng lụa sặc sỡ vốn là di vật của Billy Lee.
+Anh vội khoác chiếc áo choàng tắm bằng lụa sặc sỡ vốn là di vật của thuyền trưởng Lee.
 
 “Không, anh thực sự không cần phải gượng dậy đâu,” Edith xua tay bảo anh cứ nằm nghỉ.
 
@@ -117,85 +117,85 @@ Cô đưa tay chạm vào vết rách đã khô trên môi dưới. “Ổn cả
 
 Khoảng lặng bỗng chốc kéo dài thành sự im lặng ngập ngừng, thế nhưng cô vẫn chưa có ý định quay về phòng. Senlin nhận ra cô còn điều gì đó trăn trở và chỉ cần một lời khích lệ đúng lúc là cô sẽ trải lòng. Anh muốn hỏi câu hỏi mà cô đã nhiều lần lảng tránh trước đây, thế nên anh liền gõ nhẹ lên bàn: mạnh, nhẹ, mạnh.
 
-“Hết kiên nhẫn rồi sao? Được thôi, cứ nói đi,” cô hất cằm, ngầm bảo anh cứ nói thẳng suy nghĩ trong lòng.
+“Dùng mòn cả tiếng gõ rồi à? Được thôi, cứ nói đi,” cô hất cằm, ngầm bảo anh cứ nói thẳng suy nghĩ trong lòng.
 
 “Sao cô không chịu kể về những gì đã xảy ra với mình? Sao cô không kể cho tôi nghe về Nhân Sư?”
 
-Cô vẫn mỉm cười, nhưng nụ cười đượm vẻ u uất. “Đó là một câu hỏi nặng nề đấy, Tom. Nhưng anh đã luôn kiên nhẫn. Anh đã vô cùng kiên nhẫn với tôi. Tôi luôn né tránh chuyện này vì sợ anh sẽ nhìn tôi bằng ánh mắt khác nếu biết rõ sự thật. Và tôi không muốn cảm thấy bản thân mình trở nên xa lạ hơn hiện tại nữa.”
+Cô vẫn mỉm cười, nhưng nụ cười đượm vẻ u uất. “Đó là một tiếng gõ lớn đấy, Tom. Nhưng anh đã luôn kiên nhẫn. Anh đã vô cùng kiên nhẫn với tôi. Tôi luôn né tránh chuyện này vì sợ anh sẽ nhìn tôi bằng ánh mắt khác nếu biết rõ sự thật. Và tôi không muốn cảm thấy bản thân mình trở nên xa lạ hơn hiện tại nữa.”
 
-“Nói thế thì bất công cho tôi quá. Tôi đã để cô làm người hòa giải giữa tôi và bóng ma tâm trí của chính mình, dẫu thừa biết cô sẽ nhìn tôi như một kẻ lập dị. Nhưng tôi vẫn chia sẻ vì cô là bạn tôi, và tôi cần sự giúp đỡ của cô.” Senlin đứng thẳng người trong chiếc áo choàng sặc sỡ. “Tin tôi đi, Edith, bất cứ điều gì cô giãi bày, tôi cũng sẽ không bao giờ khinh miệt hay coi thường cô.”
+“Nói thế thì bất công cho tôi quá. Tôi đã để cô làm người hòa giải giữa tôi và bóng ma tâm trí của chính mình, dẫu thừa biết cô sẽ nhìn tôi như một kẻ lập dị. Nhưng tôi vẫn chia sẻ vì cô là bạn tôi, và tôi cần sự giúp đỡ của cô.” Senlin đứng thẳng người trong chiếc áo choàng sặc sỡ. “Tin tôi đi, Mister Winters, bất cứ điều gì cô giãi bày, tôi cũng sẽ không bao giờ khinh miệt hay coi thường cô.”
 
 Cô đang chật vật giữ đống chăn gối nên đành để Senlin đỡ lấy và đặt lên bàn. Dù ánh mắt cô thoạt đầu có phần lảng tránh, giờ đây nó trở nên thẳng thắn và sắc sảo. “Trước khi Nhân Sư cứu mạng tôi, người đó bắt tôi ký vào một bản khế ước. Khi ấy tôi biết mình đang chết dần. Tất cả những gì tôi phải làm để níu giữ sự sống là đặt bút ký tên mình. Thật trớ trêu làm sao, được hồi sinh chỉ bởi một ngòi bút? Mãi cho đến sau khi cơn sốt buốt giá hạ xuống, tôi mới thực sự hiểu thấu những gì mình đã đánh đổi.”
 
 “Cô đã cam kết điều gì?”
 
-“Trở thành một Người Thức Tỉnh. Canh giữ Tòa Tháp,” cô nói, khẽ vuốt ve cùi chỏ của cánh tay kim loại bất động. “Anh phải hiểu điều này: Hầu hết những gì tôi biết về Người Thức Tỉnh đều là do Billy Lee kể lại, và có rất nhiều bí mật hắn cũng mù tịt. Tôi nghĩ có khoảng vài trăm người mang cơ thể cải tạo như chúng tôi rải rác khắp các Lãnh địa Vành Đai. Nhận diện chúng tôi không quá khó.”
+“Trở thành một Người Canh Gác. Canh giữ Tòa Tháp,” cô nói, khẽ vuốt ve cùi chỏ của cánh tay kim loại bất động. “Anh phải hiểu điều này: Hầu hết những gì tôi biết về các Người Canh Gác đều là do Billy Lee kể lại, và có rất nhiều bí mật hắn cũng mù tịt. Tôi nghĩ có khoảng vài trăm người mang cơ thể cải tạo như chúng tôi rải rác khắp các Lãnh địa Vành Đai. Nhận diện chúng tôi không quá khó.”
 
-“Giống như Bàn Tay Đỏ. Hắn quá nổi bật giữa đám đông. Hắn cũng là một Người Thức Tỉnh, phải không? Và đó là lý do cô không thể hạ sát hắn, cô không muốn làm điều đó. Hai người phục vụ cùng một chủ nhân.”
+“Giống như Bàn Tay Đỏ. Hắn quá nổi bật giữa đám đông. Hắn cũng là một Người Canh Gác, phải không? Và đó là lý do cô không thể hạ sát hắn, không phải cố ý. Hai người phục vụ cùng một chủ nhân.”
 
-Edith khẽ gật đầu như thể đang cố rũ bỏ một gánh nặng trong tâm trí. “Đúng vậy,” cuối cùng cô đáp. “Nhưng tôi hoàn toàn không giống hắn.” Cô cười gượng, nhưng ánh mắt lộ rõ vẻ bất an.
+Edith gật đầu liên tục, một cách máy móc, như thể cô phải lắc từ ngữ đó ra khỏi đầu. “Đúng vậy,” cuối cùng cô đáp. “Nhưng tôi hoàn toàn không giống hắn.” Cô cười gượng, nhưng ánh mắt lộ rõ vẻ bất an.
 
-“Dĩ nhiên là cô không bao giờ giống hắn rồi. Nhưng nếu Bàn Tay Đỏ là một Người Thức Tỉnh, tại sao hắn lại phục dịch dưới trướng Cao ủy?”
+“Dĩ nhiên là cô không bao giờ giống hắn rồi. Nhưng nếu Bàn Tay Đỏ là một Người Canh Gác, tại sao hắn lại phục dịch dưới trướng Cao ủy?”
 
-“Nhân Sư cho thuê tay nghề của hắn. Tôi chắc chắn Cao ủy Pound đã phải trả một cái giá trên trời để chiêu mộ Bàn Tay Đỏ vào lực lượng của lão. Và hắn không phải trường hợp duy nhất. Quân đội, các cơ quan công quyền, lính gác bến cảng: Bất kỳ ai có thế lực đều muốn sở hữu một Người Thức Tỉnh trong biên chế. Chúng tôi có những giá trị sử dụng đặc biệt.”
+“Nhân Sư cho thuê tay nghề của hắn. Tôi chắc chắn Cao ủy Pound đã phải trả một cái giá trên trời để chiêu mộ Bàn Tay Đỏ vào lực lượng của lão. Và hắn không phải trường hợp duy nhất. Quân đội, các cơ quan công quyền, lính gác bến cảng: Bất kỳ ai có thế lực đều muốn sở hữu một Người Canh Gác trong biên chế. Chúng tôi có những giá trị sử dụng đặc biệt.”
 
 “Ám sát, chẳng hạn,” anh nói. Thấy vẻ mặt đau đớn của cô, anh vội vã trấn an. “Cô biết tôi không bao giờ quy chụp trách nhiệm của tên đồ tể đó lên cô. Nhưng tôi cần phải hiểu rõ: Liệu Nhân Sư có ra lệnh cho Bàn Tay Đỏ truy sát tôi không? Người đó muốn lấy mạng tôi sao?”
 
 “Tôi không biết chắc, nhưng tôi ngờ là không. Khả năng cao là chính Cao ủy Pound đã tự ý ra lệnh cho Bàn Tay Đỏ làm điều đó. Suy cho cùng, anh đã cướp đoạt bức tranh của lão cơ mà.”
 
-“Nhưng tôi không tài nào hiểu nổi: Mục đích thực sự của Người Thức Tỉnh là gì? Làm sao các cô có thể vừa duy trì trật tự hòa bình lại vừa thực thi các vụ thanh trừng và hành quyết công khai?”
+“Nhưng tôi không tài nào hiểu nổi: Mục đích thực sự của các Người Canh Gác là gì? Làm sao các cô có thể vừa duy trì trật tự hòa bình lại vừa thực thi các vụ thanh trừng và hành quyết công khai?”
 
-“Nhân Sư thực chất chẳng bận tâm đến hòa bình hay chiến tranh. Người đó chỉ quan tâm đến sự tồn vong duy nhất của Tòa Tháp. Chiến tranh rồi sẽ bùng nổ rồi lụi tàn. Chỉ có Tòa Tháp là trường tồn vĩnh cửu.”
+“Nhân Sư thực chất chẳng bận tâm đến hòa bình hay chiến tranh. Người đó chỉ quan tâm đến sự tồn vong duy nhất của Tòa Tháp. Chiến tranh đã đến rồi đi. Chỉ có Tòa Tháp là trường tồn vĩnh cửu.”
 
-“Vậy bản chất là sự cân bằng quyền lực ư? Nhân Sư cài cắm Người Thức Tỉnh vào những nơi người đó nhìn thấy sự mất cân bằng về thế lực?”
+“Vậy bản chất là sự cân bằng quyền lực ư? Nhân Sư cài cắm các Người Canh Gác vào những nơi người đó nhìn thấy sự mất cân bằng về thế lực?”
 
 “Tôi nghĩ vậy, nhưng đó cũng chỉ là phỏng đoán. Người đó chưa từng ban bố mệnh lệnh trực tiếp nào cho tôi cả. Tôi phải hồi phục thể lực và học cách làm chủ cánh tay này trước khi có thể trở nên hữu dụng cho người đó. Đó là lý do vì sao tôi từng nương náu trên tàu của Lee.”
 
 “Nhân Sư sẽ làm gì với cô?”
 
-“Tôi không biết. Và thú thực, tôi sợ phải đối mặt với câu trả lời. Kế hoạch ban đầu của tôi là lẩn trốn người đó càng lâu càng tốt. Tôi luôn hiểu rằng rồi sẽ có ngày mình buộc phải quay lại để nạp thêm tinh chất Huyết Thời Gian, nhưng tôi từng tự nhủ ngày đó có thể còn xa vài năm nữa. Người đó có thể sai khiến tôi làm bất cứ điều gì.”
+“Tôi không biết. Và thú thực, tôi sợ phải đối mặt với câu trả lời. Kế hoạch ban đầu của tôi là lẩn trốn người đó càng lâu càng tốt. Tôi luôn hiểu rằng rồi sẽ có ngày mình buộc phải quay lại để nạp thêm nhiên liệu, nhưng tôi từng tự nhủ ngày đó có thể còn xa vài năm nữa. Người đó có thể sai khiến tôi làm bất cứ điều gì.”
 
 “Cho tôi một ví dụ về bất cứ điều gì xem nào.”
 
 “Người đó có thể điều động tôi đến Nhà Tắm để thay thế vị trí của Bàn Tay Đỏ.”
 
-“Cô sẽ tuân lệnh chứ?”
+“Cô có đi không?”
 
 “Chẳng lẽ tôi lại bước lên chiến hạm pháo đài <i>Ararat</i> để lùng bắt những người đồng đội cũ của mình sao? Chắc chắn là không rồi. Nhưng tôi không thể lường trước hậu quả của việc bất tuân sẽ khủng khiếp nhường nào. Hãy tưởng tượng xem, người đó có thể tước đoạt lại cánh tay này. Dù tôi nghĩ điều đó sẽ giết chết tôi ngay tức khắc. Người đó đâu chỉ buộc tạm cánh tay máy vào cơ thể tôi; nó đã được bắt vít gắn chặt thẳng vào xương tủy,” cô nói, gương mặt tái nhợt khi nghĩ đến viễn cảnh ấy.
 
 “Biết đâu cô có thể học cách sinh tồn mà không cần đến nguồn năng lượng của người đó. Nhìn Marat mà xem…”
 
-“Anh thực sự khuyên tôi noi gương hắn ta đấy à? Anh muốn tôi bội ước với lời thề danh dự của mình sao? Anh muốn tôi chấp nhận sống như một kẻ tàn phế hèn mọn ư? Gạt lòng kiêu hãnh và liêm sỉ sang một bên, Nhân Sư không bao giờ dễ dàng buông tha cho những tạo tác của mình đâu, Tom. Trừ phi tôi tự cô lập mình bằng súng đạn, phu kiệu và giam mình trong chiếc lồng sắt giữa cái xó xỉnh nhung nhúc nhện độc, bằng không chẳng có nơi nào trên cõi đời này để trốn chạy cả.”
+“Anh thực sự khuyên tôi noi gương hắn ta đấy à? Anh muốn tôi bội ước với lời thề danh dự của mình sao? Anh muốn tôi chấp nhận sống như một kẻ tàn phế hèn mọn ư? Gạt lòng kiêu hãnh và liêm sỉ sang một bên, Nhân Sư không bao giờ dễ dàng buông tha cho những tạo tác của mình đâu, Tom. Trừ phi tôi tự vây quanh mình bằng súng và nô lệ và giam mình trong chiếc lồng sắt giữa cái xó xỉnh nhung nhúc nhện độc, bằng không chẳng có nơi nào trên cõi đời này để trốn chạy cả.”
 
 “Cô hoàn toàn có thể trở về quê nhà.”
 
-“Về với ai cơ chứ? Giả sử bàn tay của Nhân Sư không với tới vùng đất đó, mà tôi dám cá là với tới thừa thãi, anh đã quên mất điều gì đã đẩy tôi đến Tòa Tháp này từ đầu rồi sao? Tên hèn hạ đó đã lợi dụng một cơn ốm vặt làm cái cớ để gạt phăng tôi ra khỏi cơ nghiệp làm ăn của gia đình. Chồng tôi sẽ làm gì với một người vợ cụt một tay cơ chứ? Hắn sẽ tống giam tôi lên gác xép nhanh đến mức… Không, tôi chỉ trở về nhà khi thân thể lành lặn nguyên vẹn, hoặc là không bao giờ quay về nữa.”
+“Về với ai cơ chứ? Giả sử bàn tay của Nhân Sư không với tới vùng đất đó, mà tôi dám cá là với tới thừa thãi, anh đã quên mất điều gì đã đẩy tôi đến Tòa Tháp này từ đầu rồi sao? Con chồn đó đã lợi dụng một chút sốt cỏ khô làm cái cớ để gạt phăng tôi ra khỏi cơ nghiệp làm ăn của gia đình. Chồng tôi sẽ làm gì với một người vợ cụt một tay cơ chứ? Hắn sẽ tống giam tôi lên gác xép nhanh đến mức… Không, tôi chỉ trở về nhà khi thân thể lành lặn nguyên vẹn, hoặc là không bao giờ quay về nữa.”
 
-Sự bối rối giằng xé trong lòng Senlin lộ rõ qua dáng đứng không yên. Mọi kế hoạch lóe lên trong đầu anh về cách giúp cô thoát khỏi khế ước ràng buộc hay tầm kiểm soát của Nhân Sư đều trở nên bất khả thi. Sau vài nhịp ngập ngừng, sự bồn chồn của anh chuyển hóa thành quyết tâm sắt đá. “Vậy thì tôi e rằng chúng ta không còn lựa chọn nào khác.”
+Sự bối rối giằng xé trong lòng Senlin lộ rõ qua dáng đứng không yên. Anh trông như một người đang cố học khiêu vũ qua những hình vẽ trong sách. Mọi kế hoạch lóe lên trong đầu anh về cách giúp cô thoát khỏi khế ước ràng buộc hay tầm kiểm soát của Nhân Sư đều trở nên bất khả thi. Sau vài nhịp ngập ngừng, sự bồn chồn của anh chuyển hóa thành quyết tâm sắt đá. “Vậy thì tôi e rằng chúng ta không còn lựa chọn nào khác.”
 
 “Tôi thì hết đường lui rồi. Nhưng anh thì còn. Anh phải giữ cho thủy thủ đoàn, đặc biệt là Adam, tránh xa Nhân Sư càng xa càng tốt.”
 
 “Tại sao lại đặc biệt là Adam?”
 
-“Vì tôi không muốn giẫm vào vết xe đổ của Billy Lee. Hắn ta là kẻ chuyên săn lùng tay chân cho Nhân Sư. Đi đến đâu Lee cũng rình rập những mảnh đời tật nguyền và cùng quẫn, những kẻ cùng đường như tôi. Hắn ta là một tên cơ hội tàn nhẫn, nhưng vẫn chưa bằng một phần mười Nhân Sư. Nhân Sư sở hữu đôi mắt của loài săn mồi luôn nhìn thấu những thương tổn và sự tự ti của kẻ khác. Người đó có tài thao túng tâm lý bậc thầy. Tôi sợ rằng người đó sẽ gắn ngay một con mắt giả bằng thiếc lên đầu Adam ngay khi chúng ta vừa quay lưng đi.”
+“Vì tôi không muốn giẫm vào vết xe đổ của Billy Lee. Hắn ta là kẻ chuyên săn lùng tay chân cho Nhân Sư. Đi đến đâu Lee cũng rình rập những mảnh đời tật nguyền và cùng quẫn, những kẻ cùng đường như tôi. Hắn ta là một tên cơ hội tàn nhẫn, nhưng vẫn chưa bằng một nửa Nhân Sư. Nhân Sư sở hữu đôi mắt của loài săn mồi luôn nhìn thấu những thương tổn và sự tự ti của kẻ khác. Người đó có tài thao túng tâm lý bậc thầy. Tôi sợ rằng người đó sẽ gắn ngay một con mắt giả bằng thiếc lên đầu Adam ngay khi chúng ta vừa quay lưng đi.”
 
 “Nhân Sư trả thù lao cho Lee để cung cấp… tân binh cho người đó sao?”
 
 “Hậu hĩnh lắm.”
 
-“Điều đó chứng tỏ Nhân Sư vẫn giao dịch bằng tiền bạc. Đó là một tín hiệu mừng cho chúng ta, bởi vì tôi tin chắc chúng ta đang nắm giữ thứ có giá trị khổng lồ. Trước đây tôi cứ ngỡ Cao ủy chỉ đang chơi trò săn đuổi để giải khuây, rằng lão truy lùng chúng ta chỉ vì sĩ diện, còn bức tranh bị trộm chỉ là cái cớ xuất quân. Nhưng sau khi tận mắt thấy những bức tranh sao chép trong Vườn Thú Vàng và phản ứng hoảng loạn của Marat khi tưởng tôi đã nẫng mất một bức, tôi bắt đầu tin rằng bức tranh nguyên bản của chúng ta đáng giá cả một gia tài.”
+“Điều đó chứng tỏ Nhân Sư vẫn giao dịch bằng tiền bạc. Đó là một tín hiệu mừng cho chúng ta, bởi vì tôi tin chắc chúng ta đang nắm giữ thứ có giá trị khổng lồ. Trước đây tôi cứ ngỡ Cao ủy chỉ đang chơi trò săn đuổi để giải khuây, rằng lão truy lùng chúng ta chỉ để giải trí, còn bức tranh bị trộm chỉ là cái cớ xuất quân. Nhưng sau khi tận mắt thấy những bức tranh giả trong Vườn Thú Vàng và phản ứng hoảng loạn của Marat khi tưởng tôi đã nẫng mất một bức, tôi bắt đầu tin rằng bức tranh nguyên bản của chúng ta đáng giá cả một gia tài.”
 
 Edith đưa mắt nhìn anh, lộ rõ vẻ hoài nghi trước lập luận táo bạo ấy.
 
-Anh hào hứng tiếp lời: “Có lẽ chúng ta đã đi sai nước cờ ngay từ đầu. Chúng ta đã co cụm phòng thủ quá lâu đến mức mặc định rằng mình hoàn toàn bất lực và trắng tay. Nhưng nếu thực tế không phải vậy thì sao? Sẽ ra sao nếu tôi chủ động đề nghị một cuộc giao dịch sòng phẳng với Nhân Sư? Người đó sẽ đại tu con tàu cho chúng ta, nạp lại năng lượng cho cánh tay của cô, và cấp cho tôi một bức thư giới thiệu có trọng lượng để đưa tàu Mây Đá đàng hoàng cập cảng Pelphia. Tôi tin chắc điều đó chẳng có gì khó khăn đối với một nhân vật thâu tóm quyền lực ở mọi Lãnh địa Vành Đai.”
+Anh hào hứng tiếp lời: “Có lẽ chúng ta đã đi sai nước cờ ngay từ đầu. Chúng ta đã co cụm phòng thủ quá lâu đến mức mặc định rằng mình hoàn toàn bất lực và trắng tay. Nhưng nếu thực tế không phải vậy thì sao? Sẽ ra sao nếu tôi chủ động đề nghị một cuộc giao dịch sòng phẳng với Nhân Sư? Người đó sẽ sửa chữa con tàu cho chúng ta và cấp cho tôi một bức thư giới thiệu để chúng ta qua được lính gác cảng Pelphia. Tôi tin chắc điều đó chẳng có gì khó khăn đối với một nhân vật thâu tóm quyền lực ở mọi Lãnh địa Vành Đai.”
 
 “Nhưng anh lấy gì ra để mặc cả với người đó?”
 
-“Tôi có bức tranh của Ogier, người đó có thể bán lại cho Cao ủy, cho Marat, hay bất kỳ ai tùy ý. Tôi không bận tâm. Và chúng ta nắm giữ toàn bộ thông tin tình báo về Marat cùng giáo đoàn phu kiệu vũ trang của gã. Cô từng bảo Nhân Sư luôn muốn duy trì sự ổn định của Tòa Tháp. Chẳng lẽ người đó lại không muốn biết về một đạo quân cách mạng đang âm thầm tích trữ vũ khí trong công viên cũ sao?”
+“Tôi có bức tranh của Ogier, người đó có thể bán lại cho Cao ủy, cho Marat, hay bất kỳ ai tùy ý. Tôi không bận tâm. Và chúng ta nắm giữ thông tin về Marat cùng băng nhóm lảm nhảm của gã. Cô từng bảo Nhân Sư luôn muốn duy trì sự ổn định của Tòa Tháp. Chẳng lẽ người đó lại không muốn biết về một nhóm cách mạng đang ẩn náu trong công viên cũ sao?”
 
 “Đó là một ý tưởng điên rồ, Tom. Anh chẳng nghe lọt tai lời cảnh báo nào của tôi nãy giờ à?”
 
-“Cô nói đúng! Tôi đang nghĩ quẩn cái quái gì thế này? Điều đầu tiên tôi phải làm là mặc cả cho sự tự do của cô, để giải phóng cô hoàn toàn khỏi bản khế ước ràng buộc ấy.” Anh phấn chấn hẳn lên, ngẩng cao đầu đầy tự tin trong chiếc áo choàng lụa rực rỡ, dẫu không thấy sự hào hứng ấy nơi nét mặt đăm chiêu của cô. “Tại sao chúng ta không dám đối đầu trực diện với kẻ đang thao túng số phận mình chứ, Edith? Đừng thụ động chờ đợi hay trốn chạy vô vọng nữa. Hãy giải quyết dứt điểm một lần cho xong.”
+“Cô nói đúng! Tôi đang nghĩ quẩn cái quái gì thế này? Điều đầu tiên tôi phải làm là mặc cả cho sự tự do của cô, để giải phóng cô hoàn toàn khỏi bản khế ước ràng buộc ấy.” Anh phấn chấn hẳn lên, trông kiêu hãnh như gà trống trong chiếc áo choàng sặc sỡ, dẫu không thấy sự tự tin ấy phản chiếu trên nét mặt cô. “Tại sao chúng ta không dám đối đầu trực diện với kẻ đang thao túng số phận mình chứ, Edith? Đừng chờ đợi thụ động hay ước ao viển vông nữa. Hãy giải quyết dứt điểm một lần cho xong.”
 
 “Anh hoàn toàn không biết mình đang đùa với lửa đâu,” Edith thở dài nói. “Tốt nhất anh nên để tôi lại bến cảng gần nhất và đưa thủy thủ đoàn cao chạy xa bay càng xa càng tốt.”
 

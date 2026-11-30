@@ -4,14 +4,14 @@
 
 <div class="epigraph">
   <p class="para-en">Should you ever be tempted to dip your toes in the Garden’s aquifers, just remember where the water flows. One man’s bath becomes another man’s broth.</p>
-  <p class="para-vi-sub"><i>Nếu bạn từng có ý định nhúng ngón chân xuống các mạch nước ngầm của Khu Vườn, hãy nhớ kỹ nguồn nước ấy chảy từ đâu. Bồn tắm của người này lại chính là nồi canh của kẻ khác.</i></p>
+  <p class="para-vi-sub">Nếu bạn từng có ý định nhúng ngón chân xuống các mạch nước ngầm của Khu Vườn, hãy nhớ kỹ nguồn nước ấy chảy từ đâu. Bồn tắm của người này lại chính là nồi canh của kẻ khác.</p>
   <p class="para-en attribution">—<em>Folkways and Right of Ways in the Silk Gardens</em>, Anon.</p>
-  <p class="para-vi-sub attribution"><i>Phong tục và Lối đi trong Vườn Lụa, Khuyết danh.</i></p>
+  <p class="para-vi-sub attribution">—<i>Phong tục và Lối đi trong Vườn Lụa</i>, Khuyết danh.</p>
 </div>
 
 <p class="para-en">The water was as cold as a springhouse. It needled their skin and made their muscles seize. Edith had been right about the pool: There was no tapering of the shore, just a sudden, severe drop.</p>
 
-<p class="para-vi-sub">Nước lạnh như nước trong nhà nguồn. Làn nước đâm buốt vào da thịt và khiến cơ bắp họ co rút lại. Edith đã đoán đúng về cái hồ: Không hề có phần bờ thoai thoải mà chỉ có một điểm sụt đột ngột và sâu hoắm.</p>
+<p class="para-vi-sub">Nước lạnh như nước trong nhà giếng suối. Làn nước đâm buốt vào da thịt và khiến cơ bắp họ co rút lại. Edith đã đoán đúng về cái hồ: Không hề có phần bờ thoai thoải mà chỉ có một điểm sụt đột ngột và sâu hoắm.</p>
 
 <p class="para-en">As they sank, still clinging to each other, Senlin watched the blue glow of the forest ripple overhead. Spiders cascaded across the surface, their fat bodies buoyant as corks. The darkness that followed, quick and complete, stole his sense of direction. It occurred to him that the cistern might be as deep as the Tower; it might flow into the plumbing, which might connect to the subterranean seas. The two of them were sinking to the center of the earth. There was nothing inside the perfect dark to orient him except for his hold on Edith.</p>
 
@@ -23,15 +23,15 @@
 
 <p class="para-en">Then the surface above them was lit again by a great commotion. Legs and long-trunked bodies shattered the water and thrashed across. The passage was so violent and swift Senlin hadn’t time to really observe the animals, but he was certain he had just seen his first spider-eater. A pack of the beasts had made the spiders swarm.</p>
 
-<p class="para-vi-sub">Rồi bề mặt phía trên họ lại bừng sáng bởi một sự náo động lớn. Những đôi chân và thân mình vòi dài xé toạc mặt nước và quẫy đạp vượt qua. Cồng kềnh và chớp nhoáng đến mức Senlin không có thời gian để thực sự quan sát đám động vật đó, nhưng anh chắc chắn mình vừa nhìn thấy loài quái thú xơi nhện đầu tiên trong đời. Một bầy lũ chúng đã khiến đám nhện phải tản ra tứ phía.</p>
+<p class="para-vi-sub">Rồi bề mặt phía trên họ lại bừng sáng bởi một sự náo động lớn. Những đôi chân và thân mình vòi dài xé toạc mặt nước và quẫy đạp vượt qua. Cồng kềnh và chớp nhoáng đến mức Senlin không có thời gian để thực sự quan sát đám động vật đó, nhưng anh chắc chắn mình vừa nhìn thấy loài ăn thịt nhện đầu tiên trong đời. Một bầy lũ chúng đã khiến đám nhện phải tản ra tứ phía.</p>
 
 <p class="para-en">Senlin peered up at the stormy surface, glowing again with the light of the forest. The chopped water began to calm. There was no sign of the spiders or the eaters, though for all he knew, the beasts might be waiting by the waterside.</p>
 
-<p class="para-vi-sub">Senlin ngước nhìn lên mặt nước đầy sóng gió, giờ lại bừng sáng thứ ánh sáng của khu rừng. Làn nước bị khuấy động bắt đầu tĩnh lặng trở lại. Không có dấu hiệu nào của loài nhện hay loài quái thú xơi nhện nữa, mặc dù với những gì anh biết, lũ sinh vật đó có thể đang phục sẵn bên bờ nước.</p>
+<p class="para-vi-sub">Senlin ngước nhìn lên mặt nước đầy sóng gió, giờ lại bừng sáng thứ ánh sáng của khu rừng. Làn nước bị khuấy động bắt đầu tĩnh lặng trở lại. Không có dấu hiệu nào của loài nhện hay loài ăn thịt nhện nữa, mặc dù với những gì anh biết, lũ sinh vật đó có thể đang phục sẵn bên bờ nước.</p>
 
 <p class="para-en">It didn’t matter. He was running out of breath. He began to swim toward the light. Only then did he understand the full burden of Edith’s engine. She kicked along with him, but her boots were taller and heavier than his, and these, combined with her armored limb, hampered her terribly. She began to flail. He redoubled his grip on her belt and beat his legs more fiercely. No, not fiercely—<em>fearfully</em>.</p>
 
-<p class="para-vi-sub">Điều đó không quan trọng. Anh sắp cạn không khí để thở. Anh bắt đầu bơi về phía ánh sáng. Chỉ khi ấy anh mới hiểu hết gánh nặng từ cỗ máy của Edith. Cô bơi cùng anh, nhưng đôi bốt của cô cao và nặng hơn anh, và những thứ này kết hợp với chi cơ khí đã cản trở cô khủng khiếp. Cô bắt đầu quẫy đạp cuống cuồng. Anh siết chặt hơn vào dây đai của cô và đạp chân mạnh mẽ hơn. Không phải mạnh mẽ, mà là đầy kinh hãi.</p>
+<p class="para-vi-sub">Điều đó không quan trọng. Anh sắp cạn không khí để thở. Anh bắt đầu bơi về phía ánh sáng. Chỉ khi ấy anh mới hiểu hết gánh nặng từ cỗ máy của Edith. Cô bơi cùng anh, nhưng đôi bốt của cô cao và nặng hơn bốt của anh, và những thứ này kết hợp với chi cơ khí đã cản trở cô khủng khiếp. Cô bắt đầu quẫy đạp cuống cuồng. Anh siết chặt hơn vào dây đai của cô và đạp chân mạnh mẽ hơn. Không phải mạnh mẽ, mà là đầy <i>kinh hãi</i>.</p>
 
 <p class="para-en">It felt like swimming back up a waterfall. He strained until his neck ached, and still they made little progress. When he slowed his frenzied kicking, even for a moment, they sank back down twice as fast as he’d raised them. His legs burned despite the chilly water. Edith nudged him to the wall of the pool where she could use her arm to help pull them up. With her help, they began to ascend more quickly, though still not fast enough. His panicked lungs pushed on his mouth to open; his throat spasmed, swallowing again and again. He wanted so badly to breathe the water in.</p>
 
@@ -43,7 +43,7 @@
 
 <p class="para-en">They hauled themselves ashore, too exhausted to appreciate the absence of spiders and spider-eaters. At that moment, Senlin would’ve been happy to roll around on a bed of broken glass: anything so long as it was dry.</p>
 
-<p class="para-vi-sub">Họ lết được lên bờ, kiệt sức đến mức chẳng còn tâm trí đâu mà mừng vì sự vắng mặt của đám nhện và quái thú xơi nhện. Vào khoảnh khắc ấy, Senlin sẵn sàng lăn lộn trên một bãi thủy tinh vỡ: miễn là mọi thứ khô ráo.</p>
+<p class="para-vi-sub">Họ lết được lên bờ, kiệt sức đến mức chẳng còn tâm trí đâu mà mừng vì sự vắng mặt của đám nhện và loài ăn thịt nhện. Vào khoảnh khắc ấy, Senlin sẵn sàng lăn lộn trên một bãi thủy tinh vỡ: miễn là mọi thứ khô ráo.</p>
 
 <p class="para-en">Both felt pressed beyond exhaustion. They hadn’t slept in days. They had been beaten, starved, and now nearly drowned. It was too much. Their panting slowed. The sand felt as soft as goose down. Lying at arm’s length from each other, they closed their eyes just for a moment, just to catch their breath, and without meaning to, they fell quite asleep.</p>
 
@@ -63,19 +63,19 @@
 
 <p class="para-en">They scoured the places that months of piracy had taught them not to overlook and discovered under the stairs of one cargo hold a chest that had been boarded up inside the hollow. They cracked the feeble lock and found six ornate pistols lying on a bed of straw. They were the sort of weapons more suited to formal duels than battles, with butts of carved horn and pearl-pointed ramrods, but they appeared quite functional. Included in the chest were two horns of powder, bundles of wadding, and cases of shot. It was a thrilling discovery, but the only one of its kind.</p>
 
-<p class="para-vi-sub">Họ lùng sục những nơi mà nhiều tháng làm cướp biển đã dạy họ không được bỏ sót và phát hiện dưới cầu thang của một khoang hàng một chiếc rương được đóng ván giấu kín bên trong khoảng trống. Họ cạy chiếc ổ khóa ọp ẹp và tìm thấy sáu khẩu súng lục trang trí nằm trên lớp rơm. Đó là loại vũ khí phù hợp với các cuộc đấu tay đôi mang tính nghi thức hơn là chiến đấu, với báng súng bằng sừng chạm khắc và những cây thông nòng cẩn xà cừ, nhưng chúng trông vẫn hoàn toàn hoạt động tốt. Trong rương còn có hai sừng đựng thuốc súng, những bó đạn đệm và các hộp đạn ghém. Đó là một phát hiện ly kỳ, nhưng lại là món duy nhất thuộc loại đó.</p>
+<p class="para-vi-sub">Họ lùng sục những nơi mà nhiều tháng làm cướp biển đã dạy họ không được bỏ sót và phát hiện dưới cầu thang của một khoang hàng một chiếc rương được đóng ván giấu kín bên trong khoảng trống. Họ cạy chiếc ổ khóa ọp ẹp và tìm thấy sáu khẩu súng ngắn trang trí nằm trên lớp rơm. Đó là loại vũ khí phù hợp với các cuộc đấu tay đôi mang tính nghi thức hơn là chiến đấu, với báng súng bằng sừng chạm khắc và những cây thông nòng cẩn xà cừ, nhưng chúng trông vẫn hoàn toàn hoạt động tốt. Trong rương còn có hai sừng đựng thuốc súng, những bó đạn đệm và các hộp đạn ghém. Đó là một phát hiện ly kỳ, nhưng lại là món duy nhất thuộc loại đó.</p>
 
 <p class="para-en">After another hour’s work, they were at the end of their list of supplies, and the sled was full. They had what they needed to repair the <em>Cloud</em>.</p>
 
-<p class="para-vi-sub">Sau một giờ làm việc nữa, họ đã đi đến cuối danh sách vật tư cần thiết, và chiếc xe trượt đã đầy. Họ đã có những thứ cần thiết để sửa chữa tàu Mây Đá.</p>
+<p class="para-vi-sub">Sau một giờ làm việc nữa, họ đã đi đến cuối danh sách vật tư cần thiết, và chiếc xe trượt đã đầy. Họ đã có những thứ cần thiết để sửa chữa tàu <i>Cloud</i>.</p>
 
 <p class="para-en">But uncovering the pistols had whetted Adam’s appetite for treasure. He still had a mind to return to Senlin’s good graces, and what surer way was there to recover a man’s faith than with treasure? He had his eye on a particular round-bottomed schooner that lay mostly submerged in the sand. He hoped that its state of interment would’ve discouraged foragers. Iren was keen to get back to the <em>Stone Cloud</em>. Lingering between open beach and a stand of trees made her nervous. But she had just begun to load the pretty guns, and the activity was so pleasant she wanted to finish. She agreed to give Adam five minutes (not one minute more) to search this one final wreck.</p>
 
-<p class="para-vi-sub">Nhưng việc khai quật những khẩu súng lục đã làm bùng lên tham vọng kho báu của Adam. Cậu vẫn nung nấu ý định lấy lại sự tín nhiệm của Senlin, và còn cách nào chắc chắn hơn để khôi phục lòng tin của một người ngoài kho báu chứ? Cậu để mắt tới một chiếc tàu hai cột buồm có đáy tròn đang nằm chìm một phần trong cát. Cậu hy vọng tình trạng bị vùi lấp ấy sẽ làm nản lòng những kẻ tha thẩn tìm kiếm. Iren rất mong quay trở lại tàu Mây Đá. Việc cứ nấn ná giữa bãi cát trống trải và hàng cây khiến cô cảm thấy bất an. Nhưng cô vừa bắt đầu nạp đạn cho những khẩu súng đẹp đẽ, và hoạt động đó thú vị đến mức cô muốn làm cho xong. Cô đồng ý cho Adam năm phút (không quá một phút nào) để lục soát cái xác tàu cuối cùng này.</p>
+<p class="para-vi-sub">Nhưng việc khai quật những khẩu súng ngắn đã làm bùng lên tham vọng kho báu của Adam. Cậu vẫn nung nấu ý định lấy lại sự tín nhiệm của Senlin, và còn cách nào chắc chắn hơn để khôi phục lòng tin của một người ngoài kho báu chứ? Cậu để mắt tới một chiếc tàu hai cột buồm có đáy tròn đang nằm chìm một phần trong cát. Cậu hy vọng tình trạng bị vùi lấp ấy sẽ làm nản lòng những kẻ tha thẩn tìm kiếm. Iren rất mong quay trở lại tàu <i>Stone Cloud</i>. Việc cứ nấn ná giữa bãi cát trống trải và hàng cây khiến cô cảm thấy bất an. Nhưng cô vừa bắt đầu nạp đạn cho những khẩu súng đẹp đẽ, và hoạt động đó thú vị đến mức cô muốn làm cho xong. Cô đồng ý cho Adam năm phút (không quá một phút nào) để lục soát cái xác tàu cuối cùng này.</p>
 
 <p class="para-en">The wrapped ship lay almost perfectly upside down. He entered through a breach in the side of the forecastle. The craft had sunk so deep a little dune had poured into the great cabin below. In another decade or two, the beach would probably fill the ship.</p>
 
-<p class="para-vi-sub">Con tàu bị quấn vải nằm lật úp gần như hoàn toàn. Cậu chui vào qua một chỗ thủng bên mạn đài chỉ huy phía trước. Con tàu chìm sâu đến mức một đụn cát nhỏ đã tràn vào căn phòng lớn bên dưới. Trong một hoặc hai thập kỷ nữa, bãi cát có lẽ sẽ nuốt trọn con tàu.</p>
+<p class="para-vi-sub">Con tàu bị quấn vải nằm lật úp gần như hoàn toàn. Cậu chui vào qua một chỗ thủng bên mạn boong trước. Con tàu chìm sâu đến mức một đụn cát nhỏ đã tràn vào căn phòng lớn bên dưới. Trong một hoặc hai thập kỷ nữa, bãi cát có lẽ sẽ nuốt trọn con tàu.</p>
 
 <p class="para-en">Inside, he raised his lantern against the darkness and felt a swerving sense of disorientation. All of the furniture in the room was above him, clinging to the ceiling that had once been the floor. A four-post bed, a chest of drawers, two bookshelves, and a nightstand stood perfectly squared overhead. It was not unusual for airmen to fix their furniture to the deck, especially in the captain’s quarters where the furnishings had some value, but these pieces had been so ruthlessly bolted that even a violent tumble and an era of rotting hadn’t uprooted them.</p>
 
@@ -95,7 +95,7 @@
 
 <p class="para-en">He was about to slam the panel back in disgust when he spied a leather-bound book discreetly stuffed to one side of the compartment. When he removed the book, something fell out of its spine. He caught it in the air and turned it toward the sallow lantern light. It was a bar of gold: six inches long, narrow as a thumb, and no thicker than a coin. But it was pure gold, heavy and lustering.</p>
 
-<p class="para-vi-sub">Cậu chuẩn bị sập mạnh tấm ván lại trong sự thất vọng thì vô tình nhìn thấy một cuốn sổ bìa da được nhét kín đáo ở một bên ngăn tủ. Khi cậu lấy cuốn sổ ra, có thứ gì đó rơi ra từ gáy sách. Cậu bắt lấy nó giữa không trung và đưa nó về phía ánh đèn lồng nhợt nhạt. Đó là một thỏi vàng: dài sáu inch, hẹp như ngón tay cái và không dày hơn một đồng xu. Nhưng đó là vàng nguyên chất, nặng trịch và tỏa ánh kim.</p>
+<p class="para-vi-sub">Cậu chuẩn bị sập mạnh tấm ván lại trong sự thất vọng thì vô tình nhìn thấy một cuốn sổ bìa da được nhét kín đáo ở một bên ngăn tủ. Khi cậu lấy cuốn sổ ra, có thứ gì đó rơi ra từ gáy sách. Cậu bắt lấy nó giữa không trung và đưa nó về phía ánh đèn lồng nhợt nhạt. Đó là một thỏi vàng: dài 15 cm, hẹp như ngón tay cái và không dày hơn một đồng xu. Nhưng đó là vàng nguyên chất, nặng trịch và tỏa ánh kim.</p>
 
 <p class="para-en">Adam opened the book and began reading where the ribbon marker lay. The account was written in an educated hand. The final entry read:</p>
 
@@ -103,9 +103,10 @@
 
 <p class="para-en">I have done it. I have scrabbled into heaven. I have broken through the Collar and touched some of her riches. But the sparking men pursued us, and we had to flee. I must console myself with this taste of my future fortune. I am resolved to return with a fleet. I have seen things I can hardly believe: posts of silver and roads of gold. All the Tower under the Collar now seems little better than a poorhouse.</p>
 
-<p class="para-vi-sub"><i>Tôi đã làm được. Tôi đã cào cấu leo được lên thiên đường. Tôi đã phá vỡ Vành Đai và chạm tay vào kho báu ngập tràn của ngài ấy. Nhưng đội Vệ binh Ánh sáng đã truy đuổi chúng tôi, và chúng tôi buộc phải trốn chạy. Tôi phải tự an ủi bản thân với hương vị của vận may tương lai này. Tôi quyết tâm quay lại với một hạm đội. Tôi đã thấy những điều tôi hầu như không thể tin nổi: những trụ bạc và những con đường vàng. Tất cả Tòa Tháp dưới Vành Đai lúc này dường như chẳng khá hơn một nhà tế bần là bao.</i></p>
+<p class="para-vi-sub">Tôi đã làm được. Tôi đã cào cấu leo được lên thiên đường. Tôi đã phá vỡ Vành Đai và chạm tay vào kho báu ngập tràn của ngài ấy. Nhưng những người đàn ông phóng tia lửa đã truy đuổi chúng tôi, và chúng tôi buộc phải trốn chạy. Tôi phải tự an ủi bản thân với hương vị của vận may tương lai này. Tôi quyết tâm quay lại với một hạm đội. Tôi đã thấy những điều tôi hầu như không thể tin nổi: những trụ bạc và những con đường vàng. Tất cả Tòa Tháp dưới Vành Đai lúc này dường như chẳng khá hơn một nhà tế bần là bao.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">The words brought to mind the old airman from the Ugly Rug and his apocryphal description of the fortune that lay beyond the Collar of Heaven: “Trees of silver and rivers of gold. All you have to do is run up, stick out your arm, and pull treasure in by the handful.” Here in his hand was some proof of that impossible promise.</p>
 
@@ -117,19 +118,19 @@
 
 <p class="para-en">Assuming his five minutes were up, he stuffed the gold file back into the book’s spine and secured the volume in his waistband under his shirt. He’d just begun to scale the slope of sand at the entry when the crack of a pistol froze him in his tracks. A second shot quickly followed, and then a third, each progressively farther away.</p>
 
-<p class="para-vi-sub">Cho rằng năm phút của mình đã hết, cậu nhét thanh vàng trở lại gáy sách và giấu chặt cuốn sổ vào cạp quần bên dưới áo sơ mi. Cậu vừa bắt đầu trèo lên sườn cát ở lối vào thì tiếng súng lục nổ vang làm cậu khựng lại giữa chừng. Một phát súng thứ hai nhanh chóng tiếp theo, rồi đến phát thứ ba, mỗi phát một xa hơn.</p>
+<p class="para-vi-sub">Cho rằng năm phút của mình đã hết, cậu nhét thanh vàng trở lại gáy sách và giấu chặt cuốn sổ vào cạp quần bên dưới áo sơ mi. Cậu vừa bắt đầu trèo lên sườn cát ở lối vào thì tiếng súng ngắn nổ vang làm cậu khựng lại giữa chừng. Một phát súng thứ hai nhanh chóng tiếp theo, rồi đến phát thứ ba, mỗi phát một xa hơn.</p>
 
 <p class="para-en">Hurrying up the unstable slope, he found the sled abandoned. A confusion of tracks pitted the sand. One of the ceremonial pistols lay on the ground. He picked it up, and a wisp of acrid smoke twisted from the barrel.</p>
 
-<p class="para-vi-sub">Vội vã trèo lên sườn dốc trơn trượt, cậu thấy chiếc xe trượt đã bị bỏ lại. Một chuỗi những vết chân hỗn loạn làm rỗ mặt bãi cát. Một trong những khẩu súng lục nghi lễ nằm trên mặt đất. Cậu nhặt nó lên, và một làn khói cay xè uốn lượn thoát ra từ nòng súng.</p>
+<p class="para-vi-sub">Vội vã trèo lên sườn dốc trơn trượt, cậu thấy chiếc xe trượt đã bị bỏ lại. Một chuỗi những vết chân hỗn loạn làm rỗ mặt bãi cát. Một trong những khẩu súng ngắn nghi lễ nằm trên mặt đất. Cậu nhặt nó lên, và một làn khói cay xè uốn lượn thoát ra từ nòng súng.</p>
 
 <p class="para-en">The angle of the wreck obscured his line of sight of the <em>Stone Cloud</em>. He rounded the silk-wrapped aft of the ship just in time to hear a fourth pistol report. A split second later, the shot thudded into the wood by his head. Someone was shooting at him.</p>
 
-<p class="para-vi-sub">Góc khuất của xác tàu che khuất tầm nhìn của cậu về phía tàu Mây Đá. Cậu vòng qua phần đuôi tàu được quấn lụa vừa đúng lúc nghe thấy tiếng súng lục thứ tư vang lên. Một tích tắc sau, viên đạn cắm phập vào miếng gỗ ngay cạnh đầu cậu. Ai đó đang bắn vào cậu.</p>
+<p class="para-vi-sub">Góc khuất của xác tàu che khuất tầm nhìn của cậu về phía tàu <i>Stone Cloud</i>. Cậu vòng qua phần đuôi tàu được quấn lụa vừa đúng lúc nghe thấy tiếng súng ngắn thứ tư vang lên. Một tích tắc sau, viên đạn cắm phập vào miếng gỗ ngay cạnh đầu cậu. Ai đó đang bắn vào cậu.</p>
 
 <p class="para-en">Then he saw the beast, charging away. From the back, it looked like a stretched-out bear striped with swaths of gray. It nearly galloped. Iren ran ahead of the beast, dodging left and right. Her feints did not seem to confuse the animal in the least. It charged at her headlong, narrowing the gap. She threw a pistol at it, the very one that she’d blindly fired over her shoulder and nearly struck Adam with. The beast wagged its long neck and snorted when the butt of the gun bounced off its head.</p>
 
-<p class="para-vi-sub">Rồi Adam nhìn thấy con mãnh thú đang lao xầm xập tới. Từ phía sau, trông nó giống như một con gấu dài ngoẵng sọc những vệt màu xám. Nó gần như đang phi nước đại. Iren chạy phía trước con vật, né tránh sang trái và phải. Những động tác lạng lách của cô dường như chẳng làm con vật bối rối chút nào. Nó lao thẳng vào cô, thu hẹp khoảng cách. Cô ném một khẩu súng lục về phía nó, chính là khẩu súng mà cô đã vô thức bắn vọt qua vai và suýt bắn trúng Adam. Con vật quẫy cái cổ dài và khịt mũi khi báng súng đập nảy lên đầu nó.</p>
+<p class="para-vi-sub">Rồi Adam nhìn thấy con mãnh thú đang lao xầm xập tới. Từ phía sau, trông nó giống như một con gấu dài ngoẵng sọc những vệt màu xám. Nó gần như đang phi nước đại. Iren chạy phía trước con vật, né tránh sang trái và phải. Những động tác lạng lách của cô dường như chẳng làm con vật bối rối chút nào. Nó lao thẳng vào cô, thu hẹp khoảng cách. Cô ném một khẩu súng ngắn về phía nó, chính là khẩu súng mà cô đã vô thức bắn vọt qua vai và suýt bắn trúng Adam. Con vật quẫy cái cổ dài và khịt mũi khi báng súng đập nảy lên đầu nó.</p>
 
 <p class="para-en">She was running for the refuge of the ship.</p>
 

@@ -4,9 +4,9 @@
 
 <div class="epigraph">
   <p class="para-en">A bad painter only worries about how his barn looks. He doesn’t work his brush into the nooks and shadows. His barn is handsome enough from the road. But when a wet spring comes, the eaves fall off. Do not neglect inconvenient corners.</p>
-  <p class="para-vi-sub"><i>Một kẻ vẽ tranh tồi chỉ bận tâm đến vẻ ngoài của cái chuồng ngựa. Hắn chẳng thèm đưa cọ vào những xó xỉnh và bóng râm. Trông cái chuồng ngựa của hắn cũng khang trang từ phía con đường cái quan. Nhưng khi một mùa xuân ẩm ướt kéo đến, phần mái hiên liền sập xuống. Đừng bao giờ phớt lờ những góc khuất bất tiện.</i></p>
+  <p class="para-vi-sub">Một kẻ vẽ tranh tồi chỉ bận tâm đến vẻ ngoài của cái chuồng ngựa. Hắn chẳng thèm đưa cọ vào những xó xỉnh và bóng râm. Trông cái chuồng ngựa của hắn cũng khang trang từ phía con đường cái quan. Nhưng khi một mùa xuân ẩm ướt kéo đến, phần mái hiên liền sập xuống. Đừng bao giờ phớt lờ những góc khuất bất tiện.</p>
   <p class="para-en attribution">—<em>The Art of Painting a Barn</em> by Mr. B. Ritter</p>
-  <p class="para-vi-sub attribution"><i>…Nghệ thuật vẽ chuồng ngựa, B. Ritter</i></p>
+  <p class="para-vi-sub attribution">—<i>Nghệ thuật vẽ chuồng trại</i>, ông B. Ritter</p>
 </div>
 
 <p class="para-en"><em>Day 4</em></p>
@@ -23,11 +23,11 @@
 
 <p class="para-en">When Byron said there were traps, I didn’t believe him. This place is so attractive and congenial. I thought the stag was trying to provoke me the way he does Edith. Unfortunately for me, he was in earnest. The Sphinx is a trapper of men.</p>
 
-<p class="para-vi-sub">Khi Byron cảnh báo rằng nơi đây đầy rẫy cạm bẫy, tôi từng không tin lời gã. Không gian này quá đỗi mê hoặc và trang nhã. Tôi cứ ngỡ gã người hươu chỉ đang cố tình trêu ngươi tôi hệt như cách gã vẫn thường làm với Edith. Nhưng xui xẻo thay cho tôi, gã đã nói thật. Nhân Sư đích thị là một kẻ thích giăng bẫy đồng loại.</p>
+<p class="para-vi-sub">Khi Byron cảnh báo rằng nơi đây đầy rẫy cạm bẫy, tôi từng không tin lời gã. Không gian này quá đỗi mê hoặc và trang nhã. Tôi cứ ngỡ gã người hươu chỉ đang cố tình trêu ngươi tôi hệt như cách gã vẫn thường làm với Edith. Nhưng xui xẻo thay cho tôi, gã đã nói thật. Nhân Sư đích thị là một kẻ giăng bẫy con người.</p>
 
 <p class="para-en">The absurdity of this is not lost on me. Snares in a library? What next? Bears in the schools? Vipers in the hospitals?</p>
 
-<p class="para-vi-sub">Sự phi lý này thực sự khiến tôi khó lòng chấp nhận nổi. Cạm bẫy chết người ngay trong một thư viện ư? Còn điều quái gở nào nữa đây? Nuôi gấu dữ trong lớp học? Hay tẩm độc vào dao mổ trong bệnh xá?</p>
+<p class="para-vi-sub">Sự phi lý này tôi hiểu rõ. Cạm bẫy chết người ngay trong một thư viện ư? Còn điều quái gở nào nữa đây? Nuôi gấu dữ trong lớp học? Hay tẩm độc vào dao mổ trong bệnh xá?</p>
 
 <p class="para-en">The librarian knows where the traps are, I am convinced, and so the going is absolutely safe so long as I never stray from his shadow.</p>
 
@@ -59,7 +59,7 @@
 
 <p class="para-en">I had heard this sort of sob before. In that old life of mine, a student would occasionally wander from the schoolyard during recess. I’d chase after them to turn them around and lecture them of the dangers of truancy. Unless I found them crying. Then I would walk with them in a wide circuit around the yard, careful to keep the school and the other children at a comfortable distance. I’d wait until their frustration began to wane, and then I would undertake the most egregious small talk. I’d say things like, “Oh, aren’t the roses pretty this year!” Or, “Did you hear that Mr. Hardy caught a four-foot flounder?” Or that most miserable saw of polite conversation: “Do you think it will rain?” And so on, until the student, now dry-eyed and desperate to get away, would ask to be excused.</p>
 
-<p class="para-vi-sub">Tôi đã từng lắng nghe những tiếng nấc nghẹn ngào kiểu này vô số lần trước đây. Trong cuộc đời thầy giáo cũ kỹ thuở trước, thỉnh thoảng có những cô cậu học trò lén lút trốn khỏi sân trường trong giờ giải lao. Tôi sẽ lập tức đuổi theo để gọi chúng quay lại và thuyết giảng một bài nghiêm khắc về sự nguy hại của thói trốn học. Ngoại trừ những lúc tôi bắt gặp chúng đang thút thít khóc thầm. Khi ấy, tôi sẽ lặng lẽ đi dạo cùng chúng một vòng thật rộng quanh sân cỏ, cẩn thận giữ một khoảng cách thoải mái với dãy nhà lớp học và đám bạn bè đồng trang lứa. Tôi sẽ kiên nhẫn chờ đợi cho đến khi cơn dỗi hờn bức bối trong lòng đứa trẻ bắt đầu dịu xuống, rồi tôi mới khéo léo gợi mở những câu chuyện phiếm vô thưởng vô phạt nhất. Tôi sẽ bâng quơ bảo: “Ồ, những khóm hoa hồng năm nay nở rộ đẹp quá phải không nào!” Hoặc: “Em có nghe tin thầy Hardy vừa câu được một con cá bơn dài tới bốn sải tay dưới sông không?” Hay là câu mở đầu muôn thuở của phép lịch sự xã giao: “Em có nghĩ trời sắp đổ mưa rào không?” Cứ thế, tôi kiên nhẫn trò chuyện cho đến khi đứa trẻ ráo hoảnh nước mắt, nở một nụ cười ngượng ngùng rồi lễ phép xin phép được chạy về lớp.</p>
+<p class="para-vi-sub">Tôi đã từng lắng nghe những tiếng nấc nghẹn ngào kiểu này vô số lần trước đây. Trong cuộc đời thầy giáo cũ kỹ thuở trước, thỉnh thoảng có những cô cậu học trò lén lút trốn khỏi sân trường trong giờ giải lao. Tôi sẽ lập tức đuổi theo để gọi chúng quay lại và thuyết giảng một bài nghiêm khắc về sự nguy hại của thói trốn học. Ngoại trừ những lúc tôi bắt gặp chúng đang thút thít khóc thầm. Khi ấy, tôi sẽ lặng lẽ đi dạo cùng chúng một vòng thật rộng quanh sân cỏ, cẩn thận giữ một khoảng cách thoải mái với dãy nhà lớp học và đám bạn bè đồng trang lứa. Tôi sẽ kiên nhẫn chờ đợi cho đến khi cơn dỗi hờn bức bối trong lòng đứa trẻ bắt đầu dịu xuống, rồi tôi mới khéo léo gợi mở những câu chuyện phiếm vô thưởng vô phạt nhất. Tôi sẽ bâng quơ bảo: “Ồ, những khóm hoa hồng năm nay nở rộ đẹp quá phải không nào!” Hoặc: “Em có nghe tin thầy Hardy vừa câu được một con cá bơn dài tới 1,2 mét dưới sông không?” Hay là câu mở đầu muôn thuở của phép lịch sự xã giao: “Em có nghĩ trời sắp đổ mưa rào không?” Cứ thế, tôi kiên nhẫn trò chuyện cho đến khi đứa trẻ ráo hoảnh nước mắt và chỉ mong thoát đi, rồi lễ phép xin phép được rời đi.</p>
 
 <p class="para-en">Oh, those were the little rescues of which I was so proud!</p>
 
@@ -75,11 +75,11 @@
 
 <p class="para-en">There were no furnishings there, and for the first time in days, I saw not a single book. Fat pillars of greenstone stood in a circle under a flawless, egg-white dome. It seemed the perfect place for giving speeches. The open floor before me was inset with a round, copper plate some thirty feet across. It resembled the Brick Layer’s front door, right down to the embossed figures walking in a circle, though they were subtly changed. Rather than passing their bricks and sharing the load with smiles stamped upon their faces, these miserable figures struck at one another’s backs with daggers and with spears.</p>
 
-<p class="para-vi-sub">Tuyệt nhiên không có bất kỳ món đồ đạc nào ở đó, và lần đầu tiên sau nhiều ngày trường, tôi không nhìn thấy lấy một cuốn sách đơn lẻ nào. Những hàng cột đá dày dặn màu xanh ngọc bích xếp thành một vòng tròn hoàn mỹ nâng đỡ mái vòm trắng ngà thanh thoát. Nơi này mang dáng dấp lý tưởng cho những bài diễn thuyết uy nghi. Sàn nhà trống trải trước mặt tôi được khảm một tấm huy chương bằng đồng tròn xoe có đường kính chừng ba mươi bộ. Nó trông giống hệt bức phù điêu trên cánh cổng chính của Thợ Đặt Gạch, từ những hình chạm nổi nối đuôi nhau thành vòng tròn cho đến từng chi tiết hoa văn, dù chủ đề đã bị biến tấu một cách tàn nhẫn: Thay vì cùng nhau chuyền những viên gạch vàng và chia sẻ gánh nặng với nụ cười rạng rỡ trên môi, những nhân vật chạm khắc khốn khổ này lại đang lăm lăm dao găm và giáo mác đâm lén sau lưng nhau trong sự phản trắc man rợ.</p>
+<p class="para-vi-sub">Tuyệt nhiên không có bất kỳ món đồ đạc nào ở đó, và lần đầu tiên sau nhiều ngày trường, tôi không nhìn thấy lấy một cuốn sách đơn lẻ nào. Những hàng cột đá dày dặn màu xanh ngọc bích xếp thành một vòng tròn hoàn mỹ nâng đỡ mái vòm trắng ngà thanh thoát. Nơi này mang dáng dấp lý tưởng cho những bài diễn thuyết uy nghi. Sàn nhà trống trải trước mặt tôi được khảm một tấm huy chương bằng đồng tròn xoe có đường kính chừng chín mét. Nó trông giống hệt bức phù điêu trên cánh cổng chính của Người Đặt Gạch, từ những hình chạm nổi nối đuôi nhau thành vòng tròn cho đến từng chi tiết hoa văn, dù chủ đề đã bị biến tấu một cách tàn nhẫn: Thay vì cùng nhau chuyền những viên gạch vàng và chia sẻ gánh nặng với nụ cười rạng rỡ trên môi, những nhân vật chạm khắc khốn khổ này lại đang lăm lăm dao găm và giáo mác đâm lén sau lưng nhau trong sự phản trắc man rợ.</p>
 
 <p class="para-en">A man lay on the floor at the precise center of the big coin. He—I presumed it was a he—was dressed in heavy leathers and curled nearly into a ball. His helmet, an old-fashioned iron morion, obscured his face.</p>
 
-<p class="para-vi-sub">Một người đàn ông đang nằm sõng soài ngay chính giữa tấm huy chương đồng khổng lồ ấy. Người đó mặc bộ giáp da dày cộm và cuộn tròn người lại tựa như một quả bóng. Chiếc mũ giáp bằng sắt kiểu cổ che khuất hoàn toàn khuôn mặt gã.</p>
+<p class="para-vi-sub">Một người đàn ông đang nằm sõng soài ngay chính giữa tấm huy chương đồng khổng lồ ấy. Người đó — tôi đoán là đàn ông — mặc bộ giáp da dày cộm và cuộn tròn người lại tựa như một quả bóng. Chiếc mũ giáp bằng sắt kiểu cổ che khuất hoàn toàn khuôn mặt gã.</p>
 
 <p class="para-en">The sobbing seemed to be coming from him.</p>
 
@@ -87,7 +87,7 @@
 
 <p class="para-en">From the brink of the medallion, I called, “Sir, madam, are you all right?”</p>
 
-<p class="para-vi-sub">Đứng từ mép ngoài của tấm huy chương lớn, tôi cất tiếng gọi: “Thưa bạn hữu, bạn có cần giúp đỡ không?”</p>
+<p class="para-vi-sub">Đứng từ mép ngoài của tấm huy chương lớn, tôi cất tiếng gọi: “Thưa ông, thưa bà, ngài có sao không?”</p>
 
 <p class="para-en">There was no reply.</p>
 
@@ -99,7 +99,7 @@
 
 <p class="para-en">“I’m here,” I said, leaning over the curled man. I grasped the child’s hand.</p>
 
-<p class="para-vi-sub">“Ta ở đây rồi, đừng sợ,” tôi cất lời trấn an, cúi rạp người qua thân thể người đàn ông đang nằm co quắp. Tôi vươn tay nắm chặt lấy bàn tay nhỏ bé của đứa trẻ.</p>
+<p class="para-vi-sub">“Ta ở đây rồi,” tôi nói, cúi rạp người qua thân thể người đàn ông đang nằm co quắp. Tôi vươn tay nắm chặt lấy bàn tay nhỏ bé của đứa trẻ.</p>
 
 <p class="para-en">Then everything went very oddly.</p>
 
@@ -107,7 +107,7 @@
 
 <p class="para-en">I realized the child’s hand was made of wood an instant before I felt the click of a switch travel up through it. A heavy clang shuddered the floor.</p>
 
-<p class="para-vi-sub">Tôi bàng hoàng nhận ra bàn tay đứa trẻ thực chất được chạm khắc bằng gỗ cứng, ngay trước khoảnh khắc tôi cảm nhận được tiếng <i>tách</i> đanh gọn của một chiếc lẫy cơ khí truyền ngược lên qua những ngón tay giả. Một tiếng va đập kim loại nặng nề vang lên làm rung chuyển dữ dội toàn bộ mặt sàn đá.</p>
+<p class="para-vi-sub">Tôi bàng hoàng nhận ra bàn tay đứa trẻ thực chất được chạm khắc bằng gỗ cứng, ngay trước khoảnh khắc tôi cảm nhận được tiếng tách đanh gọn của một chiếc lẫy cơ khí truyền ngược lên qua những ngón tay giả. Một tiếng va đập kim loại nặng nề vang lên làm rung chuyển dữ dội toàn bộ mặt sàn đá.</p>
 
 <p class="para-en">I stepped away from the grate, and the room tilted. The ground ahead of me began to descend. Teetering onto my toes, I glimpsed the darkness hiding under the floor.</p>
 
@@ -117,7 +117,8 @@
 
 <p class="para-vi-sub">Tôi ngã ngửa ra sau đè lên cái xác bọc da, và tấm huy chương đồng khổng lồ lập tức bập bênh trở lại vị trí bằng phẳng.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">My fall jogged the helmet from the man’s head. The skull behind it was as brown as a raisin. I scooted away in revulsion, and the floor sank under me. I threw myself upon the skeleton again, and the ground righted. I tried another direction and was thwarted by the same result. Whichever way I stepped, the whole, heavy plate of the medallion tilted and chased me back into the arms of the corpse.</p>
 
@@ -149,7 +150,7 @@
 
 <p class="para-en">But what sort of paranoid and conscienceless person puts a trap in a library? The Sphinx wishes to distinguish himself from Marat, who seems bent on destroying the records of our race for reasons I cannot fathom but which I presume are ignoble and shortsighted. Yet is it any better to preserve the canon of human thought by making it inaccessible and unfriendly to all? One man destroys; the other man hides. The difference seems academic.</p>
 
-<p class="para-vi-sub">Nhưng loại người hoang tưởng và nhẫn tâm đến mức nào mới nảy ra ý định đặt bẫy giết người bên trong một thư viện tri thức cơ chứ? Nhân Sư muốn tự tách mình khỏi Luc Marat — kẻ dường như đang quyết tâm tiêu hủy các tài liệu ghi chép về giống loài chúng ta vì những lý tưởng hẹp hòi mà tôi không tài nào thấu cảm nổi. Thế nhưng, việc bảo tồn các di sản tư duy của nhân loại bằng cách biến nó thành thứ bất khả xâm phạm và tràn đầy cạm bẫy thù địch thì liệu có cao quý hơn chút nào không? Một kẻ thiêu rụi tri thức; kẻ còn lại giam cầm và che giấu nó. Sự khác biệt giữa hai con người ấy xem ra cũng chỉ là trò chơi chữ nghĩa dối lừa.</p>
+<p class="para-vi-sub">Nhưng loại người hoang tưởng và nhẫn tâm đến mức nào mới nảy ra ý định đặt bẫy giết người bên trong một thư viện tri thức cơ chứ? Nhân Sư muốn tự tách mình khỏi Luc Marat — kẻ dường như đang quyết tâm tiêu hủy các tài liệu ghi chép về giống loài chúng ta vì những lý tưởng hẹp hòi mà tôi không tài nào thấu cảm nổi. Thế nhưng, việc bảo tồn các di sản tư duy của nhân loại bằng cách biến nó thành thứ bất khả xâm phạm và tràn đầy cạm bẫy thù địch thì liệu có cao quý hơn chút nào không? Một kẻ thiêu rụi tri thức; kẻ còn lại giam cầm và che giấu nó. Sự khác biệt giữa hai con người ấy xem ra cũng chỉ mang tính học thuật.</p>
 
 <p class="para-en">I do wonder how the Sphinx managed to capture and replay a human voice. His technology is so advanced it hardly makes sense; it just seems a sort of casual magic. It’s bizarre to think that right now Madame Bhata is likely sitting in her web of yarn, sewing a crude record of the day’s events in hieroglyphs and hatch marks. Meanwhile, the Sphinx has divined a method for bottling voices!</p>
 
@@ -181,11 +182,11 @@
 
 <p class="para-en">I wish to spare myself the embarrassment of recording all the troubled thoughts that spooled through my head while I sat in the lap of the dead knight. But who would I be hiding the truth from? The oblivion of a shelf? The possibility of another trap, another pit I shan’t escape? Or perhaps I wish to hide the truth from myself?</p>
 
-<p class="para-vi-sub">Tôi muốn tự bao biện cho sự yếu mềm của chính mình khi phải thú nhận tất cả những dòng suy nghĩ dằn vặt cứ cuộn trào trong đầu lúc ngồi ôm lấy thi thể người hiệp sĩ đã chết. Nhưng tôi đang cố che giấu sự thật với ai cơ chứ? Với sự lãng quên bụi bặm của những kệ sách ư? Với nguy cơ về một cái bẫy chết người khác mà tôi sẽ không bao giờ thoát ra nổi? Hay tôi đang cố dối lừa chính bản thân mình?</p>
+<p class="para-vi-sub">Tôi muốn tránh cho mình khỏi nỗi ngượng ngùng khi phải ghi lại tất cả những dòng suy nghĩ dằn vặt cứ cuộn trào trong đầu lúc ngồi ôm lấy thi thể người hiệp sĩ đã chết. Nhưng tôi đang cố che giấu sự thật với ai cơ chứ? Với sự lãng quên bụi bặm của những kệ sách ư? Với nguy cơ về một cái bẫy chết người khác mà tôi sẽ không bao giờ thoát ra nổi? Hay tôi đang cố dối lừa chính bản thân mình?</p>
 
 <p class="para-en">The trouble is, I did not dwell upon the subjects I should have. Faced with a slow death, I should have reflected upon my life with Marya, both the one that we shared and the one we anticipated, a life cut short by my arrogance and prudishness.</p>
 
-<p class="para-vi-sub">Vấn đề là, trong giây phút cận kề cái chết, tôi lại chẳng hề nghĩ về những điều mà lẽ ra tôi bắt buộc phải nghĩ tới. Đối mặt với cái chết từ từ và cô độc, lẽ ra tôi phải chiêm nghiệm lại cuộc hôn nhân với Marya, nhìn nhận lại quãng đời ngắn ngủi mà hai chúng tôi từng sẻ chia cùng tương lai mà cả hai hằng mong mỏi — một cuộc đời êm đềm đã bị chặt đứt phăng bởi thói tự phụ và tính phù phiếm của chính bản thân tôi.</p>
+<p class="para-vi-sub">Vấn đề là, trong giây phút cận kề cái chết, tôi lại chẳng hề nghĩ về những điều mà lẽ ra tôi bắt buộc phải nghĩ tới. Đối mặt với cái chết từ từ và cô độc, lẽ ra tôi phải chiêm nghiệm lại cuộc hôn nhân với Marya, nhìn nhận lại quãng đời ngắn ngủi mà hai chúng tôi từng sẻ chia cùng tương lai mà cả hai hằng mong mỏi — một cuộc đời êm đềm đã bị chặt đứt phăng bởi thói tự phụ và tính cổ hủ khắt khe của chính bản thân tôi.</p>
 
 <p class="para-en">But I did not meditate on such regrets.</p>
 
@@ -193,7 +194,7 @@
 
 <p class="para-en">Instead, I thought of how diligently I had deceived myself in the months since our separation. First, I hid my doubt, then my despair, and then my fear. It seems a conspicuous litany of flaws to blame upon the Crumb. I can’t in good conscience do it.</p>
 
-<p class="para-vi-sub">Thay vào đó, tôi đau đớn nghĩ về việc bản thân đã tự lừa dối mình tinh vi nhường nào trong suốt những tháng ngày chia ly. Ban đầu, tôi che giấu sự nghi ngờ về khả năng tìm lại cô ấy; tiếp đến là chôn vùi nỗi tuyệt vọng; và cuối cùng là phong bế nỗi sợ hãi yếu hèn của chính mình. Đổ vấy toàn bộ những rạn nứt tâm can ấy lên đầu Cục Hải quan Nhà Tắm xem ra là một sự trốn tránh quá đỗi đê tiện. Tôi không thể tiếp tục lừa dối lương tâm mình như vậy nữa.</p>
+<p class="para-vi-sub">Thay vào đó, tôi đau đớn nghĩ về việc bản thân đã tự lừa dối mình tinh vi nhường nào trong suốt những tháng ngày chia ly. Ban đầu, tôi che giấu sự nghi ngờ về khả năng tìm lại cô ấy; tiếp đến là chôn vùi nỗi tuyệt vọng; và cuối cùng là phong bế nỗi sợ hãi yếu hèn của chính mình. Đổ vấy toàn bộ những rạn nứt tâm can ấy lên đầu Crumb xem ra là một sự trốn tránh quá đỗi đê tiện. Tôi không thể tiếp tục lừa dối lương tâm mình như vậy nữa.</p>
 
 <p class="para-en">I recalled my impression of the old woman I saw long ago at the foot of the Tower, scouring the Lost and Found with a determination, which, at the start of my own ordeal, seemed far from noble. I thought her weak and neurotic. And I believed I was superior to such a trap. Hope. What is its dimension? How long is it? Where does it lead? When does it become habitual, automatic, the answer not only to doubt, but also to action, and redemption, and living?</p>
 
@@ -205,7 +206,7 @@
 
 <p class="para-en">Is that wrong? Is it wrong to miss what is attainable?</p>
 
-<p class="para-vi-sub">Điều đó có phải là một tội lỗi sai trái không? Chạnh lòng nhớ thương những hơi ấm chân thực trong tầm tay liệu có phải là sự phản bội?</p>
+<p class="para-vi-sub">Điều đó có phải là một tội lỗi sai trái không? Nhớ nhung những gì trong tầm tay liệu có sai trái không?</p>
 
 <p class="para-en">I spent perhaps an hour in a state of absolute turmoil before concluding that I would rather die trying to escape than die chewing up my clothes.</p>
 
@@ -213,11 +214,11 @@
 
 <p class="para-en">The proud headmaster in me resurged, and I thought, <em>This is the sort of thing I can puzzle my way out of.</em> Which may seem a completely asinine thing to think. But I have learned a little arrogance in the face of death is not the worst approach.</p>
 
-<p class="para-vi-sub">Lòng tự trọng của một người thầy giáo bùng cháy trở lại trong lồng ngực tôi, và tôi tự nhủ: <i>Đây chính là dạng câu đố hóc búa mà mình hoàn toàn có thể vận dụng trí tuệ để giải mã.</i> Nghe thì có vẻ là một ý nghĩ tự phụ ngớ ngẩn đến tột cùng trong hoàn cảnh ngặt nghèo này. Nhưng tôi đã đúc rút được một bài học sâu sắc rằng: một chút ngạo mạn trước lưỡi hái tử thần đôi khi lại là thứ vũ khí sinh tồn đắc lực nhất.</p>
+<p class="para-vi-sub">Người thầy hiệu trưởng đầy tự hào trong tôi trỗi dậy, và tôi tự nhủ: <i>Đây chính là dạng câu đố hóc búa mà mình hoàn toàn có thể vận dụng trí tuệ để giải mã.</i> Nghe thì có vẻ là một ý nghĩ tự phụ ngớ ngẩn đến tột cùng trong hoàn cảnh ngặt nghèo này. Nhưng tôi đã đúc rút được một bài học sâu sắc rằng: một chút ngạo mạn trước cái chết cũng không phải là cách tệ nhất.</p>
 
 <p class="para-en">I studied the copper floor, the green pillars, which marked the shoreline I would eventually have to leap for, and the unblemished dome above. While craning about, I stumbled again and again over my companion. It began to seem a sort of clowning routine. I tried not to think about him because I knew he had stared at this room for hours, days, until he withered away. He had pondered himself to death. Which didn’t bode well for me.</p>
 
-<p class="para-vi-sub">Tôi cẩn trọng quan sát lại tấm sàn đồng, những cây cột đá xanh đánh dấu bờ rìa an toàn mà tôi bắt buộc phải phóng tới, cùng vòm trần hoàn mỹ phía trên cao. Trong lúc quay đầu ngó nghiêng tính toán, tôi lại vấp ngã hết lần này đến lần khác vào người bạn đồng hành xấu số. Cảnh tượng bắt đầu giống như một màn kịch hề châm biếm. Tôi cố ép mình không nhìn vào khuôn mặt khô quắt của người quá cố, bởi tôi hiểu rõ người đàn ông này từng dán mắt nhìn vào căn phòng này suốt hàng giờ, hàng ngày đằng đẵng, cho đến khi trút hơi thở cuối cùng. Người đó đã suy ngẫm cho đến chết. Hình ảnh ấy chẳng mang lại điềm lành nào cho tôi.</p>
+<p class="para-vi-sub">Tôi cẩn trọng quan sát lại tấm sàn đồng, những cây cột đá xanh đánh dấu bờ rìa an toàn mà tôi bắt buộc phải phóng tới, cùng vòm trần hoàn mỹ phía trên cao. Trong lúc quay đầu ngó nghiêng tính toán, tôi lại vấp ngã hết lần này đến lần khác vào người bạn đồng hành xấu số. Cảnh tượng bắt đầu giống như một màn kịch hề châm biếm. Tôi cố ép mình không nghĩ về ông ấy, bởi tôi hiểu rõ người đàn ông này từng dán mắt nhìn vào căn phòng này suốt hàng giờ, hàng ngày đằng đẵng, cho đến khi trút hơi thở cuối cùng. Người đó đã suy ngẫm cho đến chết. Hình ảnh ấy chẳng mang lại điềm lành nào cho tôi.</p>
 
 <p class="para-en">What did I have that he didn’t?</p>
 
@@ -225,7 +226,7 @@
 
 <p class="para-en">I began to wonder how well the trap would work if a dozen men were standing on the plate when it was sprung. The more men, the more likely it seemed that the unbalance would be sudden and fatal. Even if by some miracle the men were evenly distributed, they would all have to leap clear at once, or most of them would end up in the hole.</p>
 
-<p class="para-vi-sub">Tôi bắt đầu phân tích xem cơ chế bẫy này sẽ vận hành ra sao nếu có một đám đông hỗn loạn cùng đứng trên tấm sàn khi nó bị kích hoạt. Càng đông người, sự mất thăng bằng càng diễn ra đột ngột và tàn khốc hơn. Ngay cả khi bằng một phép màu nào đó mà trọng lượng mọi người được phân bổ hoàn hảo đều nhau, tất cả bọn họ vẫn bắt buộc phải đồng loạt nhảy vọt ra ngoài cùng một tích tắc, bằng không phần lớn sẽ trượt ngã xuống hố sâu không đáy.</p>
+<p class="para-vi-sub">Tôi bắt đầu phân tích xem cơ chế bẫy này sẽ vận hành ra sao nếu một tá người cùng đứng trên tấm sàn khi nó bị kích hoạt. Càng đông người, sự mất thăng bằng càng diễn ra đột ngột và tàn khốc hơn. Ngay cả khi bằng một phép màu nào đó mà trọng lượng mọi người được phân bổ hoàn hảo đều nhau, tất cả bọn họ vẫn bắt buộc phải đồng loạt nhảy vọt ra ngoài cùng một tích tắc, bằng không phần lớn sẽ trượt ngã xuống hố sâu không đáy.</p>
 
 <p class="para-en">Probably, the only hopeful scenario was one in which two levelheaded and similarly weighted individuals were standing together on the fulcrum at the moment when the trap was activated. If they had any presence of mind, it would not be too difficult for them to pace in exactly opposing directions, using each other’s weight as a counterbalance, until they both had traversed safely back to solid ground.</p>
 
@@ -233,7 +234,7 @@
 
 <p class="para-en">And in this lay the revelation: What did I have that my poor stranded companion did not? I had a counterbalance. I had <em>him</em>.</p>
 
-<p class="para-vi-sub">Và từ logic ấy, lời giải bỗng chốc hiển hiện rõ ràng: Tôi có thứ gì mà người bạn đồng hành đoản mệnh năm xưa không có? Tôi có một điểm đối trọng. Tôi có <i>thi thể của người hiệp sĩ</i>.</p>
+<p class="para-vi-sub">Và từ logic ấy, lời giải bỗng chốc hiển hiện rõ ràng: Tôi có thứ gì mà người bạn đồng hành đoản mệnh năm xưa không có? Tôi có một điểm đối trọng. Tôi có <i>ông ấy</i>.</p>
 
 <p class="para-en">The trouble, of course, was getting a dead man to walk.</p>
 
@@ -261,7 +262,7 @@
 
 <p class="para-en">My second attempt was more considered. By degrees, I managed to shift the knight toward the opposite shore of the plate. I shuffled forward, and he retreated; I shuffled backward, and he stopped. Our telescopic dance went on for what seemed hours, but which could scarcely have been more than a few minutes.</p>
 
-<p class="para-vi-sub">Lần thử nghiệm thứ hai của tôi được tính toán tỉ mỉ và điềm tĩnh hơn nhiều. Từng chút một, tôi kiên nhẫn dùng chân đẩy vị hiệp sĩ trượt dần về phía bờ đối diện của tấm sàn tròn. Tôi bước lùi một bước, thi thể ông trượt tới một nhịp; tôi tiến lên giữ thế, thi thể ông dừng lại làm đối trọng. Điệu vũ bập bênh kéo dài tưởng chừng như hàng thế kỷ nghẹt thở, nhưng thực chất chắc chắn chỉ diễn ra trong vòng vài phút ngắn ngủi.</p>
+<p class="para-vi-sub">Lần thử nghiệm thứ hai của tôi được tính toán tỉ mỉ và điềm tĩnh hơn nhiều. Từng chút một, tôi kiên nhẫn dùng chân đẩy vị hiệp sĩ trượt dần về phía bờ đối diện của tấm sàn tròn. Tôi lê chân tiến lên một bước, thi thể ông trượt lùi một nhịp; tôi lê chân lùi lại một bước, thi thể ông dừng lại. Điệu vũ bập bênh kéo dài tưởng chừng như hàng giờ đồng hồ, nhưng thực chất chắc chắn chỉ diễn ra trong vòng vài phút ngắn ngủi.</p>
 
 <p class="para-en">When at last I had backed my way to the edge of the trap, it occurred to me that the moment I stepped off the plate, the knight would be unceremoniously dumped into the void. It seemed an unkind way to handle the man who had saved my life, but there was no helping it.</p>
 

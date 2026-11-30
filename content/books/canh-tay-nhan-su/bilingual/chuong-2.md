@@ -8,7 +8,7 @@
   <p class="para-en">The difficulty with a disguise is that it must be worn for some time before it hangs credibly upon the shoulders. But if worn for too long, a costume becomes comfortable, natural. A man always in disguise must take care lest he become the disguise.</p>
   <p class="para-vi-sub">Khó khăn của việc ngụy trang nằm ở chỗ bộ trang phục ấy phải được khoác lên một thời gian thì mới trông tự nhiên trên đôi vai người mặc. Thế nhưng, nếu khoác quá lâu, lớp vỏ bọc ấy bỗng trở nên quen thuộc, tự nhiên đến lạ thường. Một kẻ luôn luôn ngụy trang phải hết sức cẩn trọng, kẻo rồi chính mình lại trở thành hiện thân của lớp ngụy trang ấy.</p>
   <p class="para-en attribution">—The <em>Stone Cloud</em>’s Logbook, Captain Tom Mudd</p>
-  <p class="para-vi-sub attribution">Nhật ký hải trình tàu <i>Mây Đá</i>, Thuyền trưởng Tom Mudd</p>
+  <p class="para-vi-sub attribution">—Nhật ký hải trình tàu <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 <p class="para-en">The airship cruised from the hoary mountain pass on a current as cold as an avalanche. Its hull was like a longship’s, long and narrow, lacking only oars, with a carved hound’s head curling up from the bow. To a jaundiced eye, the ship recollected a rough coffin carried on the back of a laughing dog.</p>
@@ -25,7 +25,7 @@
 
 <p class="para-en">The <em>Cairo Hound</em> was bound for the Baths, where rum fetched ten times the price it did in the capitals of Ur. In a few short hours, each of them would have half a year’s wages in their pockets and all the Baths to fritter it upon. But despite the coming payday and liberty, the crew was anxious. They were afraid to speak because, once begun, idle talk turned easily into nervous rambling, and then terror was sure to follow.</p>
 
-<p class="para-vi-sub">Con tàu <i>Cairo Hound</i> đang trên đường hướng về tầng Nhà Tắm, nơi giá một thùng rum cao gấp mười lần so với các thủ phủ của Ur. Chỉ vài tiếng ngắn ngủi nữa thôi, trong túi mỗi người sẽ rủng rỉnh tiền lương nửa năm trời và cả tầng Nhà Tắm bao la để tha hồ phung phí. Thế nhưng, bất chấp ngày trả lương cùng sự tự do đang cận kề, thủy thủ đoàn vẫn vô cùng bứt rứt. Họ sợ hãi không dám cất lời, bởi một khi đã mở miệng, những câu chuyện phiếm sẽ nhanh chóng biến thành những lời lảm nhảm đầy âu lo, và khi ấy sự hoảng loạn chắc chắn sẽ ập đến tức thì.</p>
+<p class="para-vi-sub">Con tàu <i>Cairo Hound</i> đang trên đường hướng về Nhà Tắm, nơi giá một thùng rum cao gấp mười lần so với các thủ phủ của Ur. Chỉ vài tiếng ngắn ngủi nữa thôi, trong túi mỗi người sẽ rủng rỉnh tiền lương nửa năm trời và cả Nhà Tắm bao la để tha hồ phung phí. Thế nhưng, bất chấp ngày trả lương cùng sự tự do đang cận kề, thủy thủ đoàn vẫn vô cùng bứt rứt. Họ sợ hãi không dám cất lời, bởi một khi đã mở miệng, những câu chuyện phiếm sẽ nhanh chóng biến thành những lời lảm nhảm đầy âu lo, và khi ấy sự hoảng loạn chắc chắn sẽ ập đến tức thì.</p>
 
 <p class="para-en">Pirates prowled these skies. Violent wind shears were not uncommon. Then there were the whims of the Tower ports to fret over. A safe harbor one voyage might be a shooting gallery the next. Only a few months earlier, cannonballs and fire had demolished one of New Babel’s more reliable ports. A crew could never be sure what sort of welcome the Tower would offer them.</p>
 
@@ -49,7 +49,7 @@
 
 <p class="para-en">He stayed mean, too, but there was an excess of meanness in his waking. Drunk or not, mean or not, the captain would still have to sign the manifest and dicker with the port master over the price of rum. He still had a job to do. They would have to draw straws for who would wake him. The boatswain trimmed straws from a broom and measured them on his palm.</p>
 
-<p class="para-vi-sub">Lúc nào ông ta cũng hằn học như thế, nhưng tính khí tồi tệ ấy lại càng bộc phát dữ dội vào những lúc vừa thức giấc. Dù say hay tỉnh, dù cay nghiệt hay không, vị thuyền trưởng vẫn phải đặt bút ký vào bản kê khai hàng hóa và kỳ kèo với viên quản cảng về giá của từng thùng rum. Ông ta vẫn có công việc phải hoàn thành. Họ sẽ phải rút thăm xem ai là kẻ bất đắc dĩ phải đi đánh thức ông ta dậy. Viên thủy thủ trưởng đã ngắt những cọng rơm từ chiếc chổi quét và so độ dài của chúng trong lòng bàn tay.</p>
+<p class="para-vi-sub">Lúc nào ông ta cũng hằn học như thế, nhưng tính khí tồi tệ ấy lại càng bộc phát dữ dội vào những lúc vừa thức giấc. Dù say hay tỉnh, dù cay nghiệt hay không, vị thuyền trưởng vẫn phải đặt bút ký vào bản kê khai hàng hóa và kỳ kèo với Cảng trưởng về giá của từng thùng rum. Ông ta vẫn có công việc phải hoàn thành. Họ sẽ phải rút thăm xem ai là kẻ bất đắc dĩ phải đi đánh thức ông ta dậy. Viên thủy thủ trưởng đã ngắt những cọng rơm từ chiếc chổi quét và so độ dài của chúng trong lòng bàn tay.</p>
 
 <p class="para-en">Then the girl appeared.</p>
 
@@ -57,7 +57,7 @@
 
 <p class="para-en">She seemed to just materialize in the air near the grumbling furnace and the biscuit barrels. One of her arms snaked about the rope that held her; one toe of her boot touched the deck ever so lightly, like a bather testing a bath. She was beautiful—but not garish like those harlots in the pub who sat on your lap if you bought them a drink. Nor was she voluptuous like the sketches in the gentlemen’s books, nor handsome like the marble statues with robes no thicker than spilled milk.</p>
 
-<p class="para-vi-sub">Cứ như thể cô bé vừa hiện hình từ cõi hư không ngay gần lò sưởi đang kêu lách tách và những thùng bánh quy. Một cánh tay cô bé luồn qua sợi dây thừng đang giữ lấy mình; mũi giày khẽ chạm nhẹ lên boong tàu, hệt như một người đang thử dòng nước tắm mát lạnh. Cô bé rất xinh đẹp, nhưng không phải kiểu diêm dúa lẳng lơ như những ả đào nơi quán rượu sẵn sàng sà vào lòng khách nếu được thết một ly rượu. Cô bé cũng chẳng hề nảy nở đẫy đà như những bức họa trong sách của các quý ông, hay kiều diễm như những bức tượng cẩm thạch khoác lớp áo mỏng manh tựa dòng sữa đổ.</p>
+<p class="para-vi-sub">Cứ như thể cô bé vừa hiện hình từ cõi hư không ngay gần lò sưởi đang kêu lách tách và những thùng bánh quy. Một cánh tay cô bé luồn qua sợi dây thừng đang giữ lấy mình; mũi giày khẽ chạm nhẹ lên boong tàu, hệt như một người đang thử dòng nước tắm mát lạnh. Cô bé rất xinh đẹp, nhưng không phải kiểu diêm dúa lẳng lơ như những gái điếm nơi quán rượu sẵn sàng sà vào lòng khách nếu được thết một ly rượu. Cô bé cũng chẳng hề nảy nở đẫy đà như những bức họa trong sách của các quý ông, hay kiều diễm như những bức tượng cẩm thạch khoác lớp áo mỏng manh tựa dòng sữa đổ.</p>
 
 <p class="para-en">She was beautiful like a doe in a glen: lithe, alert, and distant. Her hair was wild, her face small, her eyes bright. Her yellow frock had been hacked off at the waist, and her overlarge gloves looked like something a blacksmith might wear.</p>
 
@@ -91,7 +91,8 @@
 
 <p class="para-vi-sub">Đám thủy thủ tàu <i>Cairo Hound</i> quay phắt lại và bàng hoàng nhận ra tàu của họ đã bị kẻ lạ đột nhập.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Captain Padraic DeFord had crawled into a barrel of rum on the first day of the voyage and stayed there. A fleshy man with the mottled complexion of a newborn infant, he was at the point in his career where all other men were fools, the business was foolish, and the pay fit only for imbeciles. His men thought him tyrannical, but in truth he spoiled them. When he was a cabin boy, if he’d once made the sort of blunder his crew did on a daily basis, he would have been whipped till he bled. He wasn’t a tyrant; he was a parent stuck with a brood of dunces. And rather than improve, rather than rise to the challenge of his leadership, his men grew sullen and resentful. They slouched toward mutiny.</p>
 
@@ -111,7 +112,7 @@
 
 <p class="para-en">Having long ago trained himself to nap with a pistol in hand, DeFord was quick to sight the figure behind the chain. He had just put his finger to the trigger when a thick arm knocked the barrel up, and the gun discharged into the cabin ceiling with an earsplitting bang. Wood dust and smoke stung his eyes. Sun beamed through the bullet hole, brightening the dark and giving DeFord his first glimpse of the man behind the iron noose.</p>
 
-<p class="para-vi-sub">Vốn đã tự rèn luyện bản thân từ lâu để có thể chợp mắt cùng khẩu súng lục trong tay, DeFord nhanh chóng nhắm thẳng vào hình bóng phía sau sợi xích. Ngay khi ngón tay ông ta vừa chạm vào cò súng, một cánh tay vạm vỡ đã hất ngược nòng súng lên trời, và phát đạn nổ tung vào trần khoang với tiếng gầm đinh tai nhức óc. Bụi gỗ và khói xám xộc thẳng làm xót mắt ông ta. Ánh nắng rọi qua lỗ đạn, làm bừng sáng không gian tối tăm và mang lại cho DeFord cái nhìn đầu tiên về kẻ đứng sau vòng xích sắt.</p>
+<p class="para-vi-sub">Vốn đã tự rèn luyện bản thân từ lâu để có thể chợp mắt cùng khẩu súng ngắn trong tay, DeFord nhanh chóng nhắm thẳng vào hình bóng phía sau sợi xích. Ngay khi ngón tay ông ta vừa chạm vào cò súng, một cánh tay vạm vỡ đã hất ngược nòng súng lên trời, và phát đạn nổ tung vào trần khoang với tiếng gầm đinh tai nhức óc. Bụi gỗ và khói xám xộc thẳng làm xót mắt ông ta. Ánh nắng rọi qua lỗ đạn, làm bừng sáng không gian tối tăm và mang lại cho DeFord cái nhìn đầu tiên về kẻ đứng sau vòng xích sắt.</p>
 
 <p class="para-en">But it was not a man. It was a gargantuan woman with short silver hair lying close to a square, stony face. He felt like he was looking up at an ox that was standing on its hind legs.</p>
 
@@ -197,7 +198,8 @@
 
 <p class="para-vi-sub">Thuyền trưởng Mudd không nói gì để biện hộ. Anh mỉm cười với đám thủy thủ đang bị mắng mỏ, chờ đợi quyết định của họ. Anh không phải đợi lâu.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Pirates were as common as pigeons in the airstreams that circled the Tower. Many an honorable captain had been forced by a grim turn of fortune to stoop to piracy at one time or another. Some recovered their scruples as soon as their accounts were leveled. Of course, others who dabbled developed either a taste for the life or an inability to escape it. And then there were those shameless entrepreneurs who chose the bloody work willingly. They considered themselves a sort of ecological necessity: They were the wolves that thinned out the weak and old to the benefit of the herd.</p>
 
@@ -209,15 +211,15 @@
 
 <p class="para-en">Truth be told, Captain Mudd and his motley crew were, for the most part, a toothless wolf. Their ship, the <em>Stone Cloud</em>, was a relic. What firearms they had were unreliable on their best days and decorative on their worst. The ship had one harpoon cannon on the bow that was incapable of launching a ball. If another ship decided to engage them, the <em>Stone Cloud</em>’s only reasonable recourse was to run. And run they had on more than one occasion.</p>
 
-<p class="para-vi-sub">Thành thật mà nói, Thuyền trưởng Mudd cùng thủy thủ đoàn ô hợp của anh phần lớn chỉ là một bầy sói không răng. Con tàu của họ, chiếc <i>Mây Đá</i>, đã là một thứ cổ vật. Hỏa khí họ có lúc tốt nhất cũng chẳng đáng tin cậy còn lúc tệ nhất thì chỉ để làm cảnh. Con tàu có một khẩu pháo phóng lao ở mũi nhưng lại bất khả năng bắn ra một quả đạn. Nếu một con tàu khác quyết định giao chiến, phương án duy nhất hợp lý của chiếc <i>Mây Đá</i> là tháo chạy. Và họ đã phải tháo chạy không chỉ một lần.</p>
+<p class="para-vi-sub">Thành thật mà nói, Thuyền trưởng Mudd cùng thủy thủ đoàn ô hợp của anh phần lớn chỉ là một bầy sói không răng. Con tàu của họ, chiếc <i>Stone Cloud</i>, đã là một thứ cổ vật. Hỏa khí họ có lúc tốt nhất cũng chẳng đáng tin cậy còn lúc tệ nhất thì chỉ để làm cảnh. Con tàu có một khẩu pháo phóng lao ở mũi nhưng lại bất khả năng bắn ra một quả đạn. Nếu một con tàu khác quyết định giao chiến, phương án duy nhất hợp lý của chiếc <i>Stone Cloud</i> là tháo chạy. Và họ đã phải tháo chạy không chỉ một lần.</p>
 
 <p class="para-en">According to Mister Winters, the ship’s first mate and the only seasoned aeronaut among them, the <em>Stone Cloud</em>’s previous captain conducted his piracy purely by boarding party. Captain Billy Lee’s crew of a dozen cutthroats would surprise a plump merchant ship, skewer her with a harpoon, draw her in, and overwhelm her while the startled crew was still tugging on their boots. It was a dicey business, and Captain Lee had lost and replaced many airmen during his command.</p>
 
-<p class="para-vi-sub">Theo lời của Edith Winters, thuyền phó của con tàu và cũng là nhà hàng không kỳ cựu duy nhất trong số họ, vị thuyền trưởng tiền nhiệm của chiếc <i>Mây Đá</i> thực hiện các vụ cướp biển hoàn toàn bằng cách áp sát sàn tàu địch. Thủy thủ đoàn gồm một tá kẻ cắt cổ của Thuyền trưởng Billy Lee thường đánh úp một con tàu buôn béo bở, phóng lao xuyên qua nó, kéo sát lại và áp đảo khi đám thủy thủ đang ngái ngủ vẫn còn đang xỏ giày. Đó là một canh bạc mạo hiểm, và Thuyền trưởng Lee đã mất cùng thay thế vô số phi công trong suốt thời gian chỉ huy.</p>
+<p class="para-vi-sub">Theo lời của Mister Winters, thuyền phó của con tàu và cũng là nhà hàng không kỳ cựu duy nhất trong số họ, vị thuyền trưởng tiền nhiệm của chiếc <i>Stone Cloud</i> thực hiện các vụ cướp biển hoàn toàn bằng cách áp sát sàn tàu địch. Thủy thủ đoàn gồm một tá kẻ cắt cổ của Thuyền trưởng Billy Lee thường đánh úp một con tàu buôn béo bở, phóng lao xuyên qua nó, kéo sát lại và áp đảo khi đám thủy thủ đang ngái ngủ vẫn còn đang xỏ giày. Đó là một canh bạc mạo hiểm, và Thuyền trưởng Lee đã mất cùng thay thế vô số phi công trong suốt thời gian chỉ huy.</p>
 
 <p class="para-en">Under Mudd, the <em>Stone Cloud</em> boasted a crew of only five, including the captain. They were too few to swarm a deck, so they had adapted to survive. What they lacked in brute force, they made up for with ingenuity.</p>
 
-<p class="para-vi-sub">Dưới quyền Mudd, chiếc <i>Mây Đá</i> chỉ tự hào có một thủy thủ đoàn vỏn vẹn năm người, tính cả thuyền trưởng. Họ quá ít ỏi để có thể tràn lên chiếm sàn tàu, vì vậy họ đã thích nghi để sinh tồn. Những gì họ thiếu hụt về sức mạnh cơ bắp, họ đã bù đắp bằng sự tháo vát.</p>
+<p class="para-vi-sub">Dưới quyền Mudd, chiếc <i>Stone Cloud</i> chỉ tự hào có một thủy thủ đoàn vỏn vẹn năm người, tính cả thuyền trưởng. Họ quá ít ỏi để có thể tràn lên chiếm sàn tàu, vì vậy họ đã thích nghi để sinh tồn. Những gì họ thiếu hụt về sức mạnh cơ bắp, họ đã bù đắp bằng sự tháo vát.</p>
 
 <p class="para-en">Captain Mudd had a talent for devising unorthodox ways to raid a ship. His crew, to their credit, followed his outlandish direction with hardly a squint.</p>
 
@@ -225,7 +227,7 @@
 
 <p class="para-en">On one occasion, they had snuck onto a merchant ship under the cover of fog and opened a barrel of cooking oil on the deck. The natural sway of the ship distributed the slick evenly, and the next morning they invaded on spiked cleats while the unsuspecting crew skated helplessly about, trying very hard not to impale themselves on their own swords. On another occasion, Mudd’s crew had dropped several pounds of rotting fish onto a ship’s envelope and then boarded amid a horde of frenzied seagulls. They had once resorted to posing as a wounded vessel full of collapsed damsels. Their would-be princes, who rode in on a barge of cured tobacco, helpfully lashed the two ships together and came aboard armed with decanters of brandy to revive the ladies from their swoon. The rescuers rushed to the sides of the fallen women only to be greeted by gun barrels drawn from under skirts.</p>
 
-<p class="para-vi-sub">Đã có lần, họ lẻn lên một con thuyền buôn dưới lớp sương mù dày đặc và khui một thùng dầu ăn trên boong. Độ chao đảo tự nhiên của con thuyền đã phân tán lớp dầu đều đặn, và sáng hôm sau, họ tấn công bằng giày đinh có gai trong lúc thủy thủ đoàn xấu số trượt ngã bất lực, chật vật cố gắng để không tự đâm vào gươm giáo của chính mình. Lần khác, băng của Mudd lại thả vài pa-ao cá thối lên lớp vỏ bọc khí cầu của một con thuyền rồi lao lên giữa một bầy hải âu đang điên cuồng réo gọi. Họ từng có lúc dùng đến chiêu trò giả làm một con tàu bị thương chở đầy những thiếu nữ kiệt sức. Những vị hoàng tử cứu tinh hụt của họ, những kẻ cưỡi trên một chiếc sà lan chở đầy thuốc lá sợi đã được ướp hương, sốt sắng cột chặt hai con thuyền vào nhau rồi bước sang mang theo những bình đựng rượu mạnh để hồi tỉnh các tiểu thư khỏi cơn ngất xỉu. Những kẻ cứu hộ lao đến bên các thiếu nữ ngã quỵ chỉ để đối mặt với những nòng súng được rút ra từ dưới lớp váy.</p>
+<p class="para-vi-sub">Đã có lần, họ lẻn lên một con thuyền buôn dưới lớp sương mù dày đặc và khui một thùng dầu ăn trên boong. Độ chao đảo tự nhiên của con thuyền đã phân tán lớp dầu đều đặn, và sáng hôm sau, họ tấn công bằng giày đinh có gai trong lúc thủy thủ đoàn xấu số trượt ngã bất lực, chật vật cố gắng để không tự đâm vào gươm giáo của chính mình. Lần khác, băng của Mudd lại thả vài pa-ao cá thối lên bầu khí của một con thuyền rồi lao lên giữa một bầy hải âu đang điên cuồng réo gọi. Họ từng có lúc dùng đến chiêu trò giả làm một con tàu bị thương chở đầy những thiếu nữ kiệt sức. Những vị hoàng tử cứu tinh hụt của họ, những kẻ cưỡi trên một chiếc sà lan chở đầy thuốc lá sợi đã được ướp hương, sốt sắng cột chặt hai con thuyền vào nhau rồi bước sang mang theo những bình đựng rượu mạnh để hồi tỉnh các tiểu thư khỏi cơn ngất xỉu. Những kẻ cứu hộ lao đến bên các thiếu nữ ngã quỵ chỉ để đối mặt với những nòng súng được rút ra từ dưới lớp váy.</p>
 
 <p class="para-en">“The rules of engagement,” Captain Tom Mudd explained to the irate captain who’d been duped by this ruse, “were invented by men who would benefit most from them.”</p>
 
@@ -245,7 +247,7 @@
 
 <p class="para-en">Edith called to Adam at the helm on the quarterdeck, “Hard burn, please. Let’s see if we can’t find that southwestward current we came by.” Adam repeated the order and plied the lever that opened the flue to the heating element in the ship’s envelope. It didn’t seem likely that the <em>Cairo Hound</em> would follow them, but if they did, Edith wanted them to be the ones squinting into the sun.</p>
 
-<p class="para-vi-sub">Edith gọi Adam đang cầm lái ở đài chỉ huy phía sau, “Đốt lò mức tối đa nhé. Hãy xem chúng ta có thể tìm thấy dòng hải lưu hướng tây nam lúc nãy hay không.” Adam lặp lại mệnh lệnh và gạt cần gạt để mở ống khói dẫn tới bộ phận sưởi ấm trong lớp vỏ bọc khí cầu của con thuyền. Xác suất chiếc <i>Cairo Hound</i> bám theo họ là không cao, nhưng nếu chúng thực sự làm vậy, Edith muốn chính chúng mới là những kẻ phải nheo mắt nhìn ngược hướng mặt trời.</p>
+<p class="para-vi-sub">Edith gọi Adam đang cầm lái ở đài chỉ huy phía sau, “Đốt lò mức tối đa nhé. Hãy xem chúng ta có thể tìm thấy dòng hải lưu hướng tây nam lúc nãy hay không.” Adam lặp lại mệnh lệnh và gạt cần gạt để mở ống khói dẫn tới bộ phận sưởi ấm trong bầu khí của con thuyền. Xác suất chiếc <i>Cairo Hound</i> bám theo họ là không cao, nhưng nếu chúng thực sự làm vậy, Edith muốn chính chúng mới là những kẻ phải nheo mắt nhìn ngược hướng mặt trời.</p>
 
 <p class="para-en">Voleta watched the retreating ship for any change in course. Though she had recently baited and eluded a mob, she showed no sign that anything very remarkable had occurred. She balanced atop a rail and leaned over the vast drop, casually gripping a tether in a manner that made her brother Adam quite nervous. A grackle flew into view, and she marked the subtle turn of its wings. “The current’s shifted due west now,” Voleta said.</p>
 
@@ -289,7 +291,7 @@
 
 <p class="para-en">“Man overboard!” Voleta called from the balustrade. They turned in time to see a flailing figure in a white sheet plummet from the <em>Cairo Hound</em>. They were too distant to hear a cry if one was uttered, but the silence of the spectacle only made it grimmer.</p>
 
-<p class="para-vi-sub">“Có người rơi xuống nước!” Voleta hô lên từ phía lan can. Họ quay người lại vừa kịp lúc để nhìn thấy một bóng người đang giãy giụa trong chiếc khăn trải giường màu trắng lao xuống từ chiếc <i>Cairo Hound</i>. Họ ở quá xa để có thể nghe thấy một tiếng thét nếu có tiếng thét nào phát ra, nhưng sự tĩnh lặng của cảnh tượng đó càng làm nó trở nên ảm đạm hơn.</p>
+<p class="para-vi-sub">“Có người rơi khỏi tàu!” Voleta hô lên từ phía lan can. Họ quay người lại vừa kịp lúc để nhìn thấy một bóng người đang giãy giụa trong chiếc khăn trải giường màu trắng lao xuống từ chiếc <i>Cairo Hound</i>. Họ ở quá xa để có thể nghe thấy một tiếng thét nếu có tiếng thét nào phát ra, nhưng sự tĩnh lặng của cảnh tượng đó càng làm nó trở nên ảm đạm hơn.</p>
 
 <p class="para-en">No one doubted who it was.</p>
 

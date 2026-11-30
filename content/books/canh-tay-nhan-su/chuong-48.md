@@ -3,8 +3,8 @@
 # Chương Hai Mươi Hai
 
 <div class="epigraph">
-  <p><i>Đừng cho phép những kẻ nhỏ nhen tạo nên những ấn tượng vĩ đại. Đừng phung phí vẻ đẹp của mình vào những tấm gương. Đừng ước nguyện điều gì, bởi ước nguyện chỉ mang lại lời nguyền cho cuộc sống mà các ngươi đang có. Đừng bao giờ quên rằng, các ngươi đang đứng ở đoạn cuối của một chuỗi dài những sinh mạng ngắn ngủi.</i></p>
-  <p class="attribution"><i>Theo Bổn phận làm vợ, Nữ công tước K. A. Pell</i></p>
+  <p>Đừng cho phép những kẻ nhỏ nhen tạo nên những ấn tượng vĩ đại. Đừng phung phí vẻ đẹp của mình vào những tấm gương. Đừng ước nguyện điều gì, bởi ước nguyện chỉ mang lại lời nguyền cho cuộc sống mà các ngươi đang có. Đừng bao giờ quên rằng, các ngươi đang đứng ở đoạn cuối của một chuỗi dài những sinh mạng ngắn ngủi.</p>
+  <p class="attribution">—<i>Bổn phận làm vợ</i>, Nữ công tước K. A. Pell</p>
 </div>
 
 Edith cảm thấy bản thân giống như một vầng trăng non đang từ từ được lấp đầy bởi ánh sáng.
@@ -21,7 +21,7 @@ Nhiều giờ trôi qua trước khi cô sực tỉnh và nhận ra mình nên n
 
 Một người phụ nữ thứ ba, khoác bộ đồng phục y tá phẳng phiu cứng cáp, đang ngồi vắt vẻo trên bờ vai cô như thể đang cưỡi ngựa một bên. Vừa khe khẽ ngân nga một giai điệu vô nghĩa, người phụ nữ vừa rút một thanh sắt nung đỏ dùng đóng dấu gia súc ra khỏi chiếc xô đựng đầy than hồng. Cô ta thè đầu lưỡi hồng hào chạm nhẹ vào thanh sắt đang rực sáng. Tiếng da thịt xèo xèo bốc khói, và cô ta khẽ rụt lại, khúc khích cười rồi bặm bờ môi khô khốc.
 
-Edith tự hỏi không biết người phụ nữ kỳ quái ấy có nhận ra cô đã tỉnh giấc hay không. Cô cố mở miệng hỏi tại sao người đó lại ngồi đè lên người mình, nhưng âm thanh phát ra chỉ là một tiếng thở thều thào yếu ớt. Người phụ nữ mỉm cười quay sang, khẽ vỗ nhẹ lên mu bàn tay cô. Edith cảm thấy rợn ngợp căm ghét người này. Cô cảm nhận rõ từng sợi lông tơ trên cánh tay mình dựng đứng cả dậy, nghe thấy tiếng mạch máu đang đập thình thịch nhức nhối nơi đầu ngón tay. Cô cảm nhận được toàn bộ sức nặng cơ khí nhạy cảm của cánh tay ấy, và vì một lý do mơ hồ mà cô không thể nhớ ra, cảm giác ấy ngập tràn trong cô một nỗi đau đớn thấu xương.
+Edith tự hỏi không biết người phụ nữ kỳ quái ấy có nhận ra cô đã tỉnh giấc hay không. Cô cố mở miệng hỏi tại sao người đó lại ngồi đè lên người mình, nhưng âm thanh phát ra chỉ là một tiếng thở thều thào yếu ớt. Người phụ nữ mỉm cười quay sang, khẽ vỗ nhẹ lên mu bàn tay cô. Edith cảm thấy rợn ngợp căm ghét người này. Cô cảm nhận rõ từng sợi lông tơ trên cánh tay mình dựng đứng cả dậy, nghe thấy tiếng mạch máu đang đập thình thịch nhức nhối nơi đầu ngón tay. Cô cảm nhận được toàn bộ sức nặng nhạy cảm của cánh tay ấy, và vì một lý do mơ hồ mà cô không thể nhớ ra, cảm giác ấy ngập tràn trong cô một nỗi đau đớn thấu xương.
 
 “Đếm đến ba nhé,” người phụ nữ nói nhỏ nhẹ, rồi thản nhiên ấn thẳng thanh sắt nung đỏ rực vào vùng da thịt mềm mại trên bả vai cô.
 
@@ -35,7 +35,7 @@ Edith lập tức lấy lại vẻ đĩnh đạc thường nhật. Cô gượng 
 
 “Mấy giờ rồi?”
 
-“Gần nửa đêm rồi, Mister Winters. Cô cứ mê man li bì suốt hai ngày đêm qua đấy. Cháu chẳng biết Nhân Sư đã cho cô uống thứ độc dược gì, nhưng tác dụng an thần của nó còn nặng đô hơn cả rượu rum hạ cống.”
+“Gần nửa đêm rồi, Mister Winters. Cô cứ mê man li bì suốt hai ngày đêm qua đấy. Cháu chẳng biết Nhân Sư đã cho cô uống thứ thuốc gì, nhưng nó còn mạnh hơn cả rượu rum.”
 
 Edith đưa tay xoa nhẹ trán: “Thuyền trưởng Senlin đã trở về chưa?”
 
@@ -53,13 +53,14 @@ Edith đưa tay xoa nhẹ trán: “Thuyền trưởng Senlin đã trở về ch
 
 Voleta lo lắng dõi theo từng bước đi lảo đảo của người thuyền phó khi cô băng qua gian phòng, và chỉ thở phào nhẹ nhõm khi thấy Edith ngồi vững vàng xuống chiếc ghế đẩu trước bàn trang điểm mà không bị ngã quỵ.
 
-Soi bóng mình trong gương soi, Edith cảm thấy hoàn toàn xa lạ trước hình ảnh phản chiếu. Cánh tay cơ khí mới của cô trông thô kệch và đồ sộ chẳng khác nào một chiếc bệ gang xám xịt. Toàn bộ những đường nét uốn lượn tinh xảo cùng hoa văn chạm trổ thanh nhã của cánh tay cũ đều đã biến mất, thay thế vào đó là những tấm giáp thép góc cạnh cồng kềnh và một khớp đệm vai kim loại đồ sộ — thứ vĩnh viễn không bao giờ có thể nhét vừa bất kỳ ống tay áo sơ mi thông thường nào. Khối cơ khí này to lớn hơn cánh tay cũ của cô gần như gấp rưỡi.
+Soi bóng mình trong gương soi, Edith cảm thấy hoàn toàn xa lạ trước hình ảnh phản chiếu. Cánh tay cơ khí mới của cô ảm đạm chẳng khác nào một chiếc chậu giặt. Toàn bộ những đường nét uốn lượn tinh xảo cùng hoa văn chạm trổ thanh nhã của cánh tay cũ đều đã biến mất, thay thế vào đó là những tấm giáp thép góc cạnh cồng kềnh và một khớp đệm vai kim loại đồ sộ — thứ vĩnh viễn không bao giờ có thể nhét vừa bất kỳ ống tay áo sơ mi thông thường nào. Khối cơ khí này to lớn hơn cánh tay cũ của cô gần như gấp rưỡi.
 
 “Trông nó khác biệt hoàn toàn, phải không cô?” Voleta khẽ lên tiếng, bóng dáng cô bé xuất hiện trong tấm gương phía sau lưng Edith.
 
-<hr class="scene-break"/>
 
-“Nhân Sư bảo rằng cánh tay cũ của tôi vốn chỉ được thiết kế cho mục đích nghi lễ ngoại giao và vài màn tự vệ nhẹ nhàng. Nó không được cấu tạo để chịu đựng cường độ tác chiến khốc liệt mà tôi bắt nó phải gánh vác. Cánh tay mới này là một tạo tác chuyên dụng cho chiến trận thực thụ,” cô nói rồi đưa ngón tay gõ nhẹ vào lớp vỏ kim loại. Nó phát ra tiếng kêu <i>coong</i> đanh gọn và nặng trịch tựa như gõ vào một chiếc chảo gang dày. “Chưa một lần nào trong đời tôi cảm thấy tha thiết việc được xúng xính mặc váy dạ hội, thế nên tôi sẽ chẳng mảy may tiếc nuối khi phải vĩnh biệt những bộ đầm lộng lẫy. Nhưng tôi tự hỏi liệu sau này ra ngoài kia, có ai còn đủ can đảm nhìn thẳng vào mắt tôi nữa không, hay ánh nhìn của họ sẽ mãi mãi chỉ dán chặt vào cái cỗ máy… <i>đầu kéo</i> gớm ghiếc này.”
+---
+
+“Nhân Sư bảo rằng cánh tay cũ của tôi vốn chỉ được thiết kế cho mục đích nghi lễ ngoại giao và vài màn tự vệ nhẹ nhàng. Nó không được cấu tạo để chịu đựng cường độ tác chiến khốc liệt mà tôi bắt nó phải gánh vác. Cánh tay mới này là một tạo tác chuyên dụng cho chiến trận thực thụ,” cô nói rồi đưa ngón tay gõ nhẹ vào lớp vỏ kim loại. Nó vang lên khẽ khàng và trầm sâu tựa như một chiếc chảo gang. “Chưa một lần nào trong đời tôi cảm thấy tha thiết việc được xúng xính mặc váy dạ hội, thế nên tôi sẽ chẳng mảy may tiếc nuối khi phải vĩnh biệt những bộ đầm lộng lẫy. Nhưng tôi tự hỏi liệu sau này ra ngoài kia, có ai còn đủ can đảm nhìn thẳng vào mắt tôi nữa không, hay ánh nhìn của họ sẽ mãi mãi chỉ dán chặt vào cái cỗ máy… <i>đầu kéo</i> gớm ghiếc này.”
 
 “Cô nói quá lên rồi đấy! Chẳng có một chiếc khăn choàng lụa tinh tế nào mà không che giấu và cứu vãn nổi tình hình đâu.” Cô bé bước tới cầm lấy vạt áo ngủ của thuyền phó, nhẹ nhàng chỉnh lại phần cổ áo bị xộc xệch. Một bên ống tay áo đã bị cắt cụt sát nách để chừa chỗ cho bệ máy cơ khí, khiến phần còn lại của chiếc áo ngủ trở nên lệch hẳn đi quanh cổ và bờ vai trần. “Có lẽ cô nên nhờ Nhân Sư đặt may riêng một tủ đồ mới cho phù hợp với phong cách này đấy.”
 
@@ -67,7 +68,7 @@ Soi bóng mình trong gương soi, Edith cảm thấy hoàn toàn xa lạ trư�
 
 “Cháu làm vậy bởi vì chúng ta không thể cứ tiếp tục sống theo kiểu gây thù chuốc oán với tất cả những ai chúng ta giáp mặt được nữa, Mister Winters. Chiến lược đối đầu cứng nhắc ấy chưa bao giờ đem lại kết cục tốt đẹp cho bất kỳ ai trong chúng ta cả. Hơn thế nữa, cháu cảm thấy mình bị giam cầm như một tù nhân ngột ngạt trong căn hộ này, và cháu ghét cay ghét đắng cảm giác bất lực đó.”
 
-“Thế sao cô bé cứ một điều thưa cô, hai điều thưa thuyền phó, trong khi chẳng bao giờ chịu phục tùng bất kỳ mệnh lệnh nào tôi đưa ra vậy hả?”
+“Thế sao cô bé cứ gọi tôi là <i>thưa ngài</i> mãi trong khi chẳng bao giờ chịu làm bất kỳ điều gì tôi yêu cầu vậy hả?”
 
 Voleta chuyển ánh mắt từ mái tóc sang nhìn thẳng vào mắt Edith trong gương: “Cháu thừa biết giữa hai chúng ta có sự xung đột về quan điểm, nhưng cháu nghĩ cho đến lúc này cả hai đã phối hợp giải quyết mọi chuyện rất ăn ý đấy chứ! Cô là một thuyền phó cừ khôi, và cháu thực sự rất mong muốn được tiếp tục tuân theo phần lớn các chỉ thị của cô trong một thời gian thật dài sau này.”
 
@@ -89,15 +90,16 @@ Edith khẽ nhắm nghiền mắt lại, đón nhận trọn vẹn niềm nhẹ 
 
 Edith đưa tay lên ngửi lọn tóc mình, làm vẻ mặt nhăn nhó ghê tởm, rồi với chút tinh thần sảng khoái quen thuộc trỗi dậy, cô xua tay: “Được rồi, tất cả ra ngoài hết đi cho tôi nhờ.”
 
-<hr class="scene-break"/>
+
+---
 
 Iren thực chất vẫn chưa hề chợp mắt được chút nào, dẫu cô đã nằm vật xuống đệm từ nhiều giờ trước. Cô thậm chí còn chẳng buồn cởi bỏ trang phục thường nhật ra khỏi người.
 
 Việc túc trực chăm sóc người thuyền phó đang chìm sâu trong giấc ngủ an thần hóa ra lại là phần việc nhẹ nhàng nhất; chính những bước chân đi lại bồn chồn không ngơi nghỉ của Voleta mới là thứ thực sự vắt kiệt chút kiên nhẫn cuối cùng của Iren. Cô bé cứ mải miết rượt đuổi con sóc bay khắp mọi xó xỉnh trong phòng. Nó thoăn thoắt trèo lên bờ gờ lò sưởi rồi thản nhiên bước đi trên đó tựa như đang biểu diễn xiếc trên thanh xà thăng bằng. Nó thực hiện những cú nhào lộn mạo hiểm đến thót tim, đặt mọi ngọn đèn tường, bình hoa cổ và gương soi trong phòng vào tình trạng báo động có thể vỡ tan tành bất cứ lúc nào.
 
-Sau hai ngày ròng rã chịu đựng màn náo loạn ấy, Iren suýt nữa đã cảm thấy hối hận vì không để mặc cho Voleta ra ngoài leo trèo mạo hiểm cùng Nhân Sư. Ít nhất khi ấy cô còn biết chắc con bé không phá nát căn phòng này.
+Sau hai ngày ròng rã chịu đựng màn náo loạn ấy, Iren suýt nữa đã cảm thấy hối hận vì không để mặc cho Voleta ra ngoài leo trèo mạo hiểm cùng Nhân Sư. Ít nhất khi ấy cô còn biết chắc con bé được an toàn.
 
-Iren vừa mới thiu thiu chìm vào trạng thái lơ mơ thì lập tức bị đánh thức bởi một linh cảm sắc lạnh: có một kẻ lạ mặt đang hiện diện ngay trong phòng ngủ của mình. Giữ trọn sự điềm tĩnh của một chiến binh dày dạn kinh nghiệm, cô từ từ ngồi dậy và vươn tay bật chiếc đèn ngủ đầu giường lên.
+Iren vừa mới thiu thiu chìm vào trạng thái lơ mơ thì lập tức bị đánh thức bởi một linh cảm sắc lạnh: có một kẻ lạ mặt đang hiện diện ngay trong phòng ngủ của mình. Điềm tĩnh như một người dậy sớm, cô ngồi dậy và vươn tay bật chiếc đèn ngủ đầu giường lên.
 
 Nhân Sư đang đứng sừng sững bên cạnh cánh cửa phòng: một bóng đen dài ngoằng in hằn dưới vệt ánh sáng leo lét của chiếc mặt nạ gương lõm. “Cô mong muốn điều gì ở ta?” Tiếng nói của Nhân Sư vang lên rè rè tựa tiếng kim loại cọ xát.
 
@@ -105,9 +107,9 @@ Nhân Sư đang đứng sừng sững bên cạnh cánh cửa phòng: một bón
 
 “Ta nghe thấy cô ngỏ lời với Voleta rằng cô khao khát được diện kiến ta. Ta đã đích thân đến đây rồi. Rốt cuộc cô muốn cầu xin điều gì?” Nhân Sư chầm chậm bước qua tấm thảm dệt cổ, tà áo choàng nhung đen quét dài trên mặt sàn tựa như một chiếc chổi nhúng đẫm mực tàu.
 
-Iren cố gắng điều chỉnh nét mặt để trông mình bớt phần hung dữ và đe dọa — một nỗ lực vô cùng khó khăn đối với cấu trúc gương mặt góc cạnh bẩm sinh của cô. Biểu cảm tạo thành tuy không mấy mềm mại, nhưng đó đã là mức độ nhã nhặn tối đa mà cô có thể thể hiện ra ngoài: “Bản thân tôi đang gặp phải một vấn đề bất ổn nghiêm trọng. Tôi muốn ngài ra tay sửa chữa nó giúp tôi.”
+Iren cố gắng điều chỉnh nét mặt để trông mình bớt phần hung dữ và buồn bã — một nỗ lực vô cùng khó khăn đối với cấu trúc gương mặt góc cạnh bẩm sinh của cô. Biểu cảm tạo thành tuy không mấy mềm mại, nhưng đó đã là mức độ nhã nhặn tối đa mà cô có thể thể hiện ra ngoài: “Bản thân tôi đang gặp phải một vấn đề bất ổn nghiêm trọng. Tôi muốn ngài ra tay sửa chữa nó giúp tôi.”
 
-“Làm ơn ngồi xuống mép giường đi.” Người nữ chiến binh ngoan ngoãn làm theo, và Nhân Sư tiến sát đến mức tà áo choàng của ngài chạm vào đầu gối cô. “Nào,” ngài tiếp tục, đôi bàn tay đeo găng vươn ra nắn nhẹ các hạch dưới xương hàm cô. Iren cảm thấy những cú chạm ấy vô cùng kỳ quặc: Đôi bàn tay ấy nhỏ nhắn đến lạ lùng, gần như kích thước tay của một đứa trẻ, nhưng các ngón tay lại cứng đanh như đá tảng. “Hãy nói rõ cho ta biết bộ phận nào trên cơ thể cô cần được <i>sửa chữa</i>, như lời cô vừa thốt ra?”
+“Làm ơn ngồi xuống mép giường đi.” Người nữ chiến binh ngoan ngoãn làm theo, và Nhân Sư tiến sát đến mức tà áo choàng của ngài chạm vào đầu gối cô. “Nào,” ngài tiếp tục, đôi bàn tay vươn ra nắn nhẹ các hạch dưới xương hàm cô. Iren cảm thấy những cú chạm ấy vô cùng kỳ quặc: Đôi bàn tay ấy nhỏ nhắn đến lạ lùng, gần như kích thước tay của một đứa trẻ, nhưng các ngón tay lại cứng đanh như đá tảng. “Hãy nói rõ cho ta biết bộ phận nào trên cơ thể cô cần được <i>sửa chữa</i>, như lời cô vừa thốt ra?”
 
 Iren nheo mắt nhìn gương mặt biến dạng của chính mình đang phản chiếu méo mó trên bề mặt chiếc gương bạc: “Ngài có phải là một bác sĩ y khoa không?”
 
@@ -151,7 +153,7 @@ Iren khẽ nghiêng đầu ngẫm nghĩ: “Tôi nghĩ đúng là như vậy.”
 
 Nét mặt Iren đanh lại, đôi mắt hẹp dài gần như khép chặt thành hai đường chỉ sắc lẹm: “Tất cả chúng ta ai cũng mang trong mình những điểm yếu. Nhưng không phải ai trên đời cũng sở hữu những phẩm chất phi thường như anh ấy.”
 
-“Ta đoán vậy. Được rồi, ta đã có chẩn đoán chính xác dành cho tình trạng của cô. Bệnh lý này hoàn toàn không giống như một vết thương do dao kiếm: một thương tổn thể xác cục bộ gây ra những phản ứng lan tỏa. Thực ra, cơ chế của nó gần như đối lập hoàn toàn. Ta kết luận rằng cô đang chính thức bước vào giai đoạn khởi đầu của thời kỳ tiền mãn kinh.”
+“Ta đoán vậy. Được rồi, ta đã có chẩn đoán chính xác dành cho tình trạng của cô. Bệnh lý này hoàn toàn không giống như một vết thương do dao kiếm: một thương tổn thể xác cục bộ gây ra những phản ứng lan tỏa. Thực ra, cơ chế của nó gần như đối lập hoàn toàn. Ta kết luận rằng cô đang chính thức bước vào giai đoạn khởi đầu của thời kỳ mãn kinh.”
 
 Iren chớp chớp mắt kinh ngạc, trong một tích tắc thoáng qua cô cứ ngỡ Nhân Sư vừa thốt ra từ <i>ám sát</i>, nhưng nhận thức mách bảo cô đó không phải là điều ngài vừa nói. “Thứ đó… thực chất là cái gì?”
 
@@ -173,7 +175,8 @@ Iren lẳng lặng cúi gằm đầu xuống. Cô không thể nhớ nổi có t
 
 “Ngẩng cao đầu lên đi, Iren. Cô vẫn còn một trọng trách vô cùng lớn lao phải gánh vác, và đó sẽ là một thử thách tâm lý đầy thú vị dành cho cô đấy: Bớt dùng búa đập phá lại, và mở rộng thêm lòng trắc ẩn bao dung ra.”
 
-<hr class="scene-break"/>
+
+---
 
 Voleta đẩy cửa bước vào và tìm thấy Iren đang ngồi bất động trên mép giường, hai cùi chỏ chống lên đầu gối, ánh mắt trân trân nhìn xuống tấm thảm len. Người nữ chiến binh trông tĩnh lặng và u uất tựa như một pho tượng đá cổ trong công viên hoang phế.
 
@@ -185,6 +188,6 @@ Voleta rón rén bước chậm rãi qua căn phòng bằng đầu mũi chân, t
 
 “Còn tôi thì hoàn toàn mù tịt,” Iren cất lời bằng chất giọng nhỏ nhẹ đến thảm hại. Cô ngẩng đầu lên, khuôn mặt thô ráp trống rỗng không vương chút cảm xúc. “Sau này tôi sẽ chẳng còn lại ai bên cạnh cả. Tôi sẽ vĩnh viễn đơn độc một mình.”
 
-“Ồ không, cô Iren! Xin cô đừng bao giờ thốt ra những lời bi quan như thế! Tội nghiệp cô quá!” Voleta lập tức lao tới, vòng hai cánh tay nhỏ nhắn ôm chặt lấy bờ vai vạm vỡ của người nữ chiến binh. “Cháu yêu quý cô vô cùng! Thuyền trưởng kính trọng cô, Mister Winters trân quý cô, và cô thừa biết Adam ngưỡng mộ cô đến nhường nào mà! Anh ấy lúc nào cũng lẽo đẽo đi theo sau cô như một chú cún con trung thành. Cháu tin chắc anh ấy đang nhớ cô khủng khiếp ngoài kia. Nhưng cháu xin thề với cô, cháu sẽ tuyệt đối không bao giờ rời bỏ cô đâu! Hai chúng ta sẽ mãi mãi gắn bó keo sơn như hình với bóng!”
+“Ồ không, cô Iren! Xin cô đừng bao giờ thốt ra những lời bi quan như thế! Tội nghiệp cô quá!” Voleta lập tức lao tới, vòng hai cánh tay nhỏ nhắn ôm chặt lấy bờ vai vạm vỡ của người nữ chiến binh. “Cháu yêu quý cô vô cùng! Thuyền trưởng yêu quý cô, Mister Winters yêu quý cô, và cô thừa biết Adam ngưỡng mộ cô đến nhường nào mà! Anh ấy lúc nào cũng lẽo đẽo đi theo sau cô như một chú cún con trung thành. Cháu tin chắc anh ấy đang nhớ cô khủng khiếp ngoài kia. Nhưng cháu xin thề với cô, cháu sẽ tuyệt đối không bao giờ rời bỏ cô đâu! Hai chúng ta sẽ mãi mãi gắn bó keo sơn như hình với bóng!”
 
 Người nữ chiến binh hít vào một hơi sâu đến mức lồng ngực vạm vỡ nhấc bổng cả thân hình Voleta lên khỏi mặt sàn. Cô thở hắt ra một làn hơi dài, giọng nghẹn ngào rung lên: “Tôi cũng thương yêu cháu nhiều lắm, con bé ngốc ạ.”

@@ -1,5 +1,16 @@
 [
   {
+    "id": "log-20261130-02",
+    "timestamp": "2026-11-30T09:56:00+07:00",
+    "bookId": "canh-tay-nhan-su",
+    "bookTitle": "Cánh Tay Nhân Sư",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Rà soát sửa lỗi toàn diện bản dịch & đồng bộ song ngữ tác phẩm Cánh Tay Nhân Sư",
+    "description": "Cập nhật trọn bộ 49 chương đọc trực tuyến tiếng Việt, đọc song ngữ Anh-Việt cùng file tải về EPUB (bản thường và bản song ngữ) của tác phẩm Cánh Tay Nhân Sư (Arm of the Sphinx - Josiah Bancroft) khớp hoàn toàn với phiên bản vừa được hiệu đính và sửa lỗi toàn diện."
+  },
+  {
     "id": "log-20261130-01",
     "timestamp": "2026-11-30T08:12:00+07:00",
     "bookId": "senlin-vuot-thap",

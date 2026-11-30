@@ -6,9 +6,9 @@
 
 <div class="epigraph">
   <p class="para-en">All glory goes to the man who is willing to hurl himself, hat and boot, over the brink just to hear in his dramatic exit a smattering of applause.</p>
-  <p class="para-vi-sub"><i>Mọi vinh quang đều thuộc về kẻ sẵn sàng lao mình, cả mũ lẫn giày, xuống vực sâu chỉ để nghe chút tiếng vỗ tay lưa thưa trong màn cáo chung đầy kịch tính của chính mình.</i></p>
+  <p class="para-vi-sub">Mọi vinh quang đều thuộc về kẻ sẵn sàng lao mình, cả mũ lẫn giày, xuống vực sâu chỉ để nghe chút tiếng vỗ tay lưa thưa trong màn cáo chung đầy kịch tính của chính mình.</p>
   <p class="para-en attribution">—<em>A Beginner’s Guide to the Game of Oops</em></p>
-  <p class="para-vi-sub attribution"><i>…Cẩm nang vỡ lòng về những trò oái oăm</i></p>
+  <p class="para-vi-sub attribution">—<i>Cẩm nang vỡ lòng về những trò oái oăm</i></p>
 </div>
 
 <p class="para-en"><em>Day 2</em></p>
@@ -21,7 +21,7 @@
 
 <p class="para-en">What I need are a few of the old morning drills. They were always good for shouting the mind straight. <em>Six times seven is forty-two! Six times eight is forty-eight! Six times nine is fifty-four!</em> Class, what is our mnemonic for remembering the taxonomy of animals? <em>Dan Kicked Penny’s Cactus. Ouch! For Goodness Sake.</em> And what does that stand for? <em>Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species.</em> Ha!</p>
 
-<p class="para-vi-sub">Thứ tôi cần lúc này là vài bài tập thể dục trí não kiểu cũ. Chúng luôn hữu ích trong việc chấn chỉnh lại sự tỉnh táo của tâm trí. <i>Sáu nhân bảy bằng bốn mươi hai! Sáu nhân tám bằng bốn mươi tám! Sáu nhân chín bằng năm mươi tư!</i> Cả lớp, câu khẩu quyết giúp chúng ta ghi nhớ hệ thống phân loại sinh học là gì nào? <i>Đan Đá Đít Con Cóc. Ái chà! Vì Chúa Lòng Lành.</i> Và câu đó đại diện cho những cấp bậc nào? <i>Giới, Ngành, Lớp, Bộ, Họ, Chi, Loài.</i> Ha!</p>
+<p class="para-vi-sub">Thứ tôi cần lúc này là vài bài tập thể dục trí não kiểu cũ. Chúng luôn hữu ích trong việc chấn chỉnh lại sự tỉnh táo của tâm trí. <i>Sáu nhân bảy bằng bốn mươi hai! Sáu nhân tám bằng bốn mươi tám! Sáu nhân chín bằng năm mươi tư!</i> Cả lớp, câu khẩu quyết giúp chúng ta ghi nhớ hệ thống phân loại sinh học là gì nào? <i>Voi Gầm Ngoài Làng, Bò Húc Cổng Lớn. Ái chà! Vì Chúa Lòng Lành.</i> Và câu đó đại diện cho những cấp bậc nào? <i>Vực, Giới, Ngành, Lớp, Bộ, Họ, Chi, Loài.</i> Ha!</p>
 
 <p class="para-en">I am writing this account on a flyleaf that I tore from a book at random. I know a flyleaf is a sacred thing: It is where lovers express their affection and authors, their awkward gratitude. I am ashamed to admit that I have forgotten the title of the book I defaced. I believe it was something related to the maintenance of barns. This is what I have come to: rank vandalism. I suspect that a society might endure for ten thousand years and still fall apart in the span of one day. How flimsy is the veil of civility!</p>
 
@@ -49,7 +49,7 @@
 
 <p class="para-en">The librarian is there. But I should not have looked at who is petting him. Eye contact seems only to embolden it. Oh, it’s huffing in my ear now. It’s turning my spine to ice.</p>
 
-<p class="para-vi-sub">Người Thủ thư vẫn ở đó. Nhưng lẽ ra tôi không nên nhìn xem ai đang vuốt ve bộ lông của gã. Việc chạm mắt dường như chỉ làm ảo ảnh thêm phần lấn lướt. Ồ, giờ thì bóng ma ấy đang kề sát mũi khịt khịt bên tai tôi rồi. Cô ấy đang làm máu dọc sống lưng tôi đông cứng lại vì ớn lạnh.</p>
+<p class="para-vi-sub">Người Thủ thư vẫn ở đó. Nhưng lẽ ra tôi không nên nhìn xem ai đang vuốt ve bộ lông của gã. Việc chạm mắt dường như chỉ làm ảo ảnh thêm phần lấn lướt. Ồ, giờ thì nó đang kề sát mũi khịt khịt bên tai tôi rồi. Nó đang làm sống lưng tôi lạnh buốt.</p>
 
 <p class="para-en">I will attempt to record from memory the names of my last class roll. Hugh Brice, Nara Doughtry, Penelope Doughtry, Stuart Greenwood, Gerald Kaufman, who once distinguished himself by falling so heavily asleep in the school’s outhouse that Mr. Brice, upon discovering his friend, announced to the class that poor Gerry was dead.</p>
 
@@ -63,7 +63,8 @@
 
 <p class="para-vi-sub">Vấn đề cốt tử là: Tôi thực sự muốn nhắn nhủ điều gì với chính bản thân mình?</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">An observation. This is not a library.</p>
 
@@ -87,7 +88,7 @@
 
 <p class="para-en">The air is redolent of parchment, glue, leather, and must. It is a soothing perfume. I wonder why. What is the appeal of this pulp and board technology? Books are seldom more than an author elaborating upon their obsession with the grammar of self-doubt. How superior are books to authors! Nothing believes in itself so much as a book; nothing is less bothered by history or propriety. “Begin in my middle,” the book says. “Rifle straight to my end.” What difference does it make? The book comes out of white, empty flyleaves and goes into the same oblivion. And the book is never afraid.</p>
 
-<p class="para-vi-sub">Bầu không khí nơi đây ngập tràn mùi da thuộc, keo hồ, giấy da cổ và mùi ẩm mốc nghìn năm. Đó là một thứ mùi hương kỳ lạ nhưng quyến rũ khôn tả. Tôi tự hỏi vì sao lại như vậy. Sức mê hoặc của công nghệ làm từ bột giấy và bìa cứng này bắt nguồn từ đâu? Sách hiếm khi chỉ đơn thuần là việc tác giả phóng đại nỗi ám ảnh của họ về những nghi hoặc nội tâm. Sách cao cả và bất biến hơn nhiều so với chính những kẻ viết ra chúng! Chẳng có thứ gì trên đời lại tin tưởng tuyệt đối vào bản thân như một cuốn sách; chẳng có thứ gì ít bị ràng buộc bởi lịch sử hay định kiến thời đại hơn nó. “Hãy bắt đầu lật giở từ trang giữa của ta,” cuốn sách cất lời. “Hãy nhảy cóc thẳng đến đoạn kết của ta.” Nào có khác biệt gì đâu? Cuốn sách bước ra từ những trang lót trắng tinh, trống rỗng và rồi cũng khép lại đi vào cõi hư vô ấy. Và cuốn sách chưa bao giờ biết run sợ trước thời gian.</p>
+<p class="para-vi-sub">Bầu không khí nơi đây ngập tràn mùi da thuộc, keo hồ, giấy da cổ và mùi ẩm mốc nghìn năm. Đó là một mùi hương dịu êm. Tôi tự hỏi vì sao lại như vậy. Sức mê hoặc của công nghệ làm từ bột giấy và bìa cứng này bắt nguồn từ đâu? Sách hiếm khi chỉ đơn thuần là việc tác giả triển khai nỗi ám ảnh của họ với ngữ pháp của sự tự nghi ngờ. Sách cao cả và bất biến hơn nhiều so với chính những kẻ viết ra chúng! Chẳng có thứ gì trên đời lại tin tưởng tuyệt đối vào bản thân như một cuốn sách; chẳng có thứ gì ít bị ràng buộc bởi lịch sử hay định kiến thời đại hơn nó. “Hãy bắt đầu lật giở từ trang giữa của ta,” cuốn sách cất lời. “Hãy nhảy cóc thẳng đến đoạn kết của ta.” Nào có khác biệt gì đâu? Cuốn sách bước ra từ những trang lót trắng tinh, trống rỗng và rồi cũng khép lại đi vào cõi hư vô ấy. Và cuốn sách chưa bao giờ biết run sợ trước thời gian.</p>
 
 <p class="para-en"><em>Day 3</em></p>
 
@@ -97,7 +98,8 @@
 
 <p class="para-vi-sub">Chà, hôm qua tôi đã viết lách hơi quá đà. Nấp dưới gầm bàn đọc sách, cặm cụi nguệch ngoạc từng dòng như một kẻ phát cuồng. Quả là một khoảnh khắc không mấy đĩnh đạc của bản thân.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">I can’t imagine what the librarian thinks of me. I hesitate to even continue this record. There is nothing quite like sleeping on a pile of books in a bottomless library to make one question the need for one more written account.</p>
 
@@ -153,7 +155,7 @@
 
 <p class="para-en">I can hardly imagine a more exhausting way to travel. Or read.</p>
 
-<p class="para-vi-sub">Tôi khó có thể hình dung ra một phương thức di chuyển nào gây kiệt sức hơn thế. Việc đọc sách theo kiểu chạy đua ấy cũng tàn phá thần kinh tương tự.</p>
+<p class="para-vi-sub">Tôi khó có thể hình dung ra một phương thức di chuyển nào gây kiệt sức hơn thế. Việc đọc sách cũng vậy.</p>
 
 <p class="para-en">But as the hours slipped by and the presence of the Crumb dwindled in my blood, Marya, who had been an amiable companion before, began to change. She knocked books off shelves. When I asked her not to, she hurled them at me. Her appearance changed, too. No more the red helmet; no more the white blouse. Her skin turned to paint as it had in the Golden Zoo, showing a hundred hues of flesh, all shining and wet.</p>
 
@@ -161,7 +163,7 @@
 
 <p class="para-en">She left prints and streaks everywhere she went, walking with her hand out, drawing it over the shelves like a brush. It made me very anxious. I pleaded with her to stop.</p>
 
-<p class="para-vi-sub">Cô để lại những vệt màu nham nhở ở bất cứ nơi nào lướt qua, sải bước với đôi bàn tay giơ ra phía trước, quẹt dọc các giá sách tựa như một chiếc cọ vẽ ma quái. Cảnh tượng ấy khiến tôi kinh hãi tột cùng. Tôi quỳ xuống nài nỉ cô dừng tay.</p>
+<p class="para-vi-sub">Cô để lại những vệt màu nham nhở ở bất cứ nơi nào lướt qua, sải bước với đôi bàn tay giơ ra phía trước, quẹt dọc các giá sách tựa như một chiếc cọ vẽ ma quái. Cảnh tượng ấy khiến tôi kinh hãi tột cùng. Tôi nài nỉ cô dừng tay.</p>
 
 <p class="para-en">I was having this argument with myself, of course, and yet somehow I still managed to lose.</p>
 
@@ -181,11 +183,11 @@
 
 <p class="para-en">The faster I marched, chasing the librarian ahead of me, him hissing in protest, the more violent the doll became. It reduced a room to splinters around me. It could not speak—its mouth was like the drain of a sink—but it could scream. And did as I ran.</p>
 
-<p class="para-vi-sub">Tôi càng sải bước chạy nhanh bao nhiêu, đuổi theo Người Thủ thư ở phía trước — kẻ đang rít lên giận dữ vì tiếng ồn — thì con búp bê cơ khí càng trở nên hung hãn bấy nhiêu. Nó đập vỡ nát cả gian phòng xung quanh tôi. Nó không thể cất tiếng nói — miệng nó trông giống như một chiếc van xả áp suất — nhưng nó biết gầm rú. Và nó gầm lên dữ dội trong lúc tôi tháo chạy trối chết.</p>
+<p class="para-vi-sub">Tôi càng sải bước chạy nhanh bao nhiêu, đuổi theo Người Thủ thư ở phía trước — kẻ đang rít lên giận dữ vì tiếng ồn — thì con búp bê cơ khí càng trở nên hung hãn bấy nhiêu. Nó đập vỡ nát cả gian phòng xung quanh tôi. Nó không thể cất tiếng nói — miệng nó trông giống như cái miệng cống của bồn rửa — nhưng nó biết gầm rú. Và nó gầm lên dữ dội trong lúc tôi tháo chạy trối chết.</p>
 
 <p class="para-en">I would’ve preferred a tiger. There is little more dreadful than resemblance.</p>
 
-<p class="para-vi-sub">Tôi thà phải đối đầu trực diện với một con hổ đói còn hơn. Chẳng có điều gì kinh hoàng hơn việc phải đối diện với một thứ mang hình hài của người mình yêu thương nhất nhưng bản chất lại là một cỗ máy gầm rú vô hồn.</p>
+<p class="para-vi-sub">Tôi thà phải đối đầu trực diện với một con hổ đói còn hơn. Chẳng có mấy điều kinh hoàng hơn sự giống nhau.</p>
 
 <p class="para-en">The only thing that tamed it, I discovered out of pure exhaustion, was stillness. If I sat still, it calmed and waited. If I stirred, it stirred. If I ran, it screamed.</p>
 
@@ -201,7 +203,7 @@
 
 <p class="para-en">My bones ache, and I’m sure I have a fever, but I am so relieved to be free of the shrieking drudge I will suffer these symptoms without complaint.</p>
 
-<p class="para-vi-sub">Toàn thân tôi đau nhức như vừa bị trận đòn, và tôi tin chắc mình đang lên cơn sốt nhẹ, nhưng tôi cảm thấy nhẹ nhõm biết bao khi thoát khỏi bóng ma gầm rú ấy, đến mức tôi sẵn sàng đón nhận những triệu chứng thể xác này mà không một lời oán thán.</p>
+<p class="para-vi-sub">Xương cốt tôi đau nhức, và tôi tin chắc mình đang lên cơn sốt nhẹ, nhưng tôi cảm thấy nhẹ nhõm biết bao khi thoát khỏi bóng ma gầm rú ấy, đến mức tôi sẵn sàng đón nhận những triệu chứng thể xác này mà không một lời oán thán.</p>
 
 <p class="para-en">(It occurs to me that I have felt this way before. When I fainted in the Golden Zoo, I hadn’t caught a chill during our unanticipated bath, I was suffering the effects of withdrawal. It had been too many hours since I’d handled Marya’s portrait.)</p>
 
@@ -221,7 +223,7 @@
 
 <p class="para-en">The librarian was very cross when I gave him his breakfast. I can hardly blame him. He couldn’t see what I believed was pursuing me. As far as he is concerned, I spent yesterday chasing him in a wild-eyed state. What would I have done if he had decided to leave me? This place is a maze; there are wings upon wings, rows on rows. I am lost.</p>
 
-<p class="para-vi-sub">Người Thủ thư tỏ ra vô cùng bực bội khi tôi mang bữa điểm tâm sáng đến cho gã. Tôi khó lòng trách cứ gã được. Gã không thể nhìn thấy bóng ma mà tôi đinh ninh đang truy đuổi mình. Trong mắt gã, tôi chỉ là một gã đàn ông kỳ quặc dành trọn cả ngày hôm qua để đuổi theo gã với vẻ mặt hoảng loạn điên dại. Tôi sẽ xoay xở ra sao nếu gã mất kiên nhẫn và quyết định bỏ rơi tôi lại chốn này? Nơi đây là một mê cung vô tận; các gian phòng nối tiếp nhau thăm thẳm, các dãy kệ sách xếp tầng tầng lớp lớp. Tôi chắc chắn sẽ lạc lối đến chết.</p>
+<p class="para-vi-sub">Người Thủ thư tỏ ra vô cùng bực bội khi tôi mang bữa điểm tâm sáng đến cho gã. Tôi khó lòng trách cứ gã được. Gã không thể nhìn thấy bóng ma mà tôi đinh ninh đang truy đuổi mình. Trong mắt gã, tôi chỉ là một gã đàn ông kỳ quặc dành trọn cả ngày hôm qua để đuổi theo gã với vẻ mặt hoảng loạn điên dại. Tôi sẽ xoay xở ra sao nếu gã mất kiên nhẫn và quyết định bỏ rơi tôi lại chốn này? Nơi đây là một mê cung vô tận; các gian phòng nối tiếp nhau thăm thẳm, các dãy kệ sách xếp tầng tầng lớp lớp. Tôi đã lạc lối rồi.</p>
 
 <p class="para-en">I apologized profusely. I even offered him some of my sausage, but he has spent the past half hour with his nose in the corner. I suppose this is my punishment.</p>
 

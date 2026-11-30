@@ -4,18 +4,18 @@
 
 <div class="epigraph">
   <p class="para-en">Civilization first came into being when two of our ancestors knocked together at the mouth of a cave, and one brute or the other uttered the immortal phrase: “No, no, I insist, after you.”</p>
-  <p class="para-vi-sub"><i>Nền văn minh ra đời lần đầu tiên khi hai tổ tiên của chúng ta va vào nhau ở cửa hang, và một kẻ thô lỗ này hay kẻ thô lỗ khác đã thốt lên câu nói bất hủ: “Không, không, tôi xin phép, xin mời đi trước.”</i></p>
+  <p class="para-vi-sub">Nền văn minh ra đời lần đầu tiên khi hai tổ tiên của chúng ta va vào nhau ở cửa hang, và một kẻ thô lỗ này hay kẻ thô lỗ khác đã thốt lên câu nói bất hủ: “Không, không, tôi xin phép, xin mời đi trước.”</p>
   <p class="para-en attribution">—<em>Folkways and Right of Ways in the Silk Gardens</em>, Anon.</p>
-  <p class="para-vi-sub attribution"><i>Phong tục và Lối đi trong Vườn Lụa, Khuyết danh.</i></p>
+  <p class="para-vi-sub attribution">—<i>Phong tục và Lối đi trong Vườn Lụa</i>, Khuyết danh.</p>
 </div>
 
 <p class="para-en">Port lights appeared upon the Tower’s shaded face like the shining eyes of a swamp. Hundreds of yellow, white, and green lamps, some twinkling, some stark, hinted at the beastly forces secluded in the dark. The port lights seemed to watch the <em>Cloud</em>, seemed to calculate whether it was worth the effort to rise from the gloom and snatch the wounded sparrow from the air.</p>
 
-<p class="para-vi-sub">Đèn cảng hiện lên trên bề mặt che khuất của ngọn Tháp giống như đôi mắt sáng rực của một vùng đầm lầy. Hàng trăm ngọn đèn vàng, trắng và xanh lục, chiếc lấp lánh, chiếc lạnh lẽo, ẩn giấu những sức mạnh dã thú bị cô lập trong bóng tối. Đèn cảng dường như đang dõi theo tàu Mây Đá, dường như đang tính toán xem liệu có đáng công ngoi lên từ chốn u tối để chộp lấy con chim sẻ bị thương giữa không trung hay không.</p>
+<p class="para-vi-sub">Đèn cảng hiện lên trên bề mặt che khuất của ngọn Tháp giống như đôi mắt sáng rực của một vùng đầm lầy. Hàng trăm ngọn đèn vàng, trắng và xanh lục, chiếc lấp lánh, chiếc lạnh lẽo, ẩn giấu những sức mạnh dã thú bị cô lập trong bóng tối. Đèn cảng dường như đang dõi theo tàu <i>Cloud</i>, dường như đang tính toán xem liệu có đáng công ngoi lên từ chốn u tối để chộp lấy con chim sẻ bị thương giữa không trung hay không.</p>
 
 <p class="para-en">Alone on the quarterdeck, Edith gazed at the monstrous mire of stone and wealth and felt an apology was due. First the Tower had taken the last of her youthful exuberance, then her arm, then her freedom, and now it had circled around to rob her of her ship. No matter how much she gave it, the Tower’s appetite for misery seemed inexhaustible.</p>
 
-<p class="para-vi-sub">Đứng một mình trên đài chỉ huy, Edith ngắm nhìn vũng lầy quái dị của đá và sự giàu có rồi cảm thấy cần phải cất lời xin lỗi. Đầu tiên ngọn Tháp đã cướp đi sự hào hứng cuối cùng của tuổi trẻ cô, rồi đến cánh tay, sau đó là sự tự do, và giờ thì nó quay lại để tước đoạt cả con tàu của cô. Dù cô có dâng hiến cho nó bao nhiêu đi chăng nữa, sự thèm khát khổ đau của ngọn Tháp dường như vẫn là vô tận.</p>
+<p class="para-vi-sub">Đứng một mình trên boong sau, Edith ngắm nhìn vũng lầy quái dị của đá và sự giàu có rồi cảm thấy cần phải cất lời xin lỗi. Đầu tiên ngọn Tháp đã cướp đi sự hào hứng cuối cùng của tuổi trẻ cô, rồi đến cánh tay, sau đó là sự tự do, và giờ thì nó quay lại để tước đoạt cả con tàu của cô. Dù cô có dâng hiến cho nó bao nhiêu đi chăng nữa, sự thèm khát khổ đau của ngọn Tháp dường như vẫn là vô tận.</p>
 
 <p class="para-en">She could hear Tom and Voleta in the cabin below talking about the Reef. They sounded excited, giddy, the poor fools. The consensus regarding the Reef was uniform and damning. Pirates shunned it, and that was proof enough for her that only trouble resided there.</p>
 
@@ -67,7 +67,7 @@
 
 <p class="para-en">The <em>Stone Cloud</em> cruised under the soaring, ragged arch into the darkness.</p>
 
-<p class="para-vi-sub">Tàu Mây Đá lướt đi bên dưới khung vòm cao vút, rách rưới để tiến vào bóng tối.</p>
+<p class="para-vi-sub">Tàu <i>Stone Cloud</i> lướt đi bên dưới khung vòm cao vút, rách rưới để tiến vào bóng tối.</p>
 
 <p class="para-en">This was not a thing Senlin had ever expected to do. It felt unnatural—like riding a horse into a house. Yet, here he was: flying an airship into the Tower of Babel.</p>
 
@@ -79,15 +79,15 @@
 
 <p class="para-en">The <em>Stone Cloud</em> hovered over the sandy floor of the tunnel as close as a dragonfly skims the water. On either side of the ship, their lamps drew long shadows from the legs of immense statues, spaced like columns in a colonnade.</p>
 
-<p class="para-vi-sub">Tàu Mây Đá lơ lửng phía trên phần sàn cát của đường hầm, sát rạt như một con chuồn chuồn lướt mặt nước. Ở hai bên mạn tàu, đèn của họ hắt những chiếc bóng dài từ đôi chân của các bức tượng khổng lồ, được xếp cách đều nhau như những cột trụ trong một dãy hiên.</p>
+<p class="para-vi-sub">Tàu <i>Stone Cloud</i> lơ lửng phía trên phần sàn cát của đường hầm, sát rạt như một con chuồn chuồn lướt mặt nước. Ở hai bên mạn tàu, đèn của họ hắt những chiếc bóng dài từ đôi chân của các bức tượng khổng lồ, được xếp cách đều nhau như những cột trụ trong một dãy hiên.</p>
 
 <p class="para-en">Salo had exhausted several pages of his <em>Inaugurations</em> describing this hall of monuments and cataloging the noblemen embodied herein. The treaty between Pelphia and Algez stipulated that both ringdoms be represented equally in all decorative embellishments, and yet Salo boasted that he had taken great pains to measure the height of the duke’s effigy and that of his terrible rival, the Marquess of Algez. Salo was pleased to report that the duke’s tribute was subtly but undeniably taller.</p>
 
-<p class="para-vi-sub">Salo đã dùng đến vài trang trong cuốn <i>Lễ khánh thành Vườn Lụa</i> để mô tả gian phòng trưng bày tượng đài này và lập danh mục những bậc quý tộc được thể hiện trong đó. Hiệp ước giữa Pelphia và Algez quy định rằng cả hai vương quốc phải được đại diện bình đẳng trong mọi chi tiết trang trí, thế nhưng Salo khoe khoang rằng vị này đã tốn không ít công sức để đo chiều cao bức tượng của công tước và bức tượng của đối thủ đáng sợ là hầu tước xứ Algez. Salo vui mừng thông báo rằng phần vinh danh dành cho công tước có phần tinh tế nhưng không thể chối cãi là cao hơn.</p>
+<p class="para-vi-sub">Salo đã dùng đến vài trang trong cuốn <i>Lễ khánh thành Vườn Lụa</i> để mô tả gian phòng trưng bày tượng đài này và lập danh mục những bậc quý tộc được thể hiện trong đó. Hiệp ước giữa Pelphia và Algez quy định rằng cả hai Lãnh địa Vành Đai phải được đại diện bình đẳng trong mọi chi tiết trang trí, thế nhưng Salo khoe khoang rằng vị này đã tốn không ít công sức để đo chiều cao bức tượng của công tước và bức tượng của đối thủ đáng sợ là hầu tước xứ Algez. Salo vui mừng thông báo rằng phần vinh danh dành cho công tước có phần tinh tế nhưng không thể chối cãi là cao hơn.</p>
 
 <p class="para-en">All Senlin and his crew could see of the colossal lords were their knees, shins, and feet. The remainder was hidden by the ship’s envelope, which fairly filled the airway. What Salo called a “fitting tribute to our aristocracy” seemed to Senlin an architectural bungle. The monuments were too large to be observed by passing ships, and from the knees down, all those dukes and marquesses were indistinguishable and only as noble as their toes.</p>
 
-<p class="para-vi-sub">Tất cả những gì Senlin và thủy thủ đoàn có thể thấy về các vị chúa tể khổng lồ chỉ là đầu gối, ống chân và bàn chân của họ. Phần còn lại bị che khuất bởi vỏ khí cầu của con tàu, vốn lấp đầy khoảng không của đường hầm. Điều mà Salo gọi là một sự tôn vinh xứng đáng dành cho giới quý tộc của chúng ta lại trông giống như một sự bóp méo kiến trúc trong mắt Senlin. Các bức tượng quá lớn để những con tàu qua lại có thể quan sát, và từ đầu gối trở xuống, tất cả các công tước và hầu tước đó đều không thể phân biệt nổi và chỉ cao quý đến ngang ngón chân.</p>
+<p class="para-vi-sub">Tất cả những gì Senlin và thủy thủ đoàn có thể thấy về các vị chúa tể khổng lồ chỉ là đầu gối, ống chân và bàn chân của họ. Phần còn lại bị che khuất bởi bầu khí của con tàu, vốn lấp đầy khoảng không của đường hầm. Điều mà Salo gọi là một sự tôn vinh xứng đáng dành cho giới quý tộc của chúng ta lại trông giống như một sự bóp méo kiến trúc trong mắt Senlin. Các bức tượng quá lớn để những con tàu qua lại có thể quan sát, và từ đầu gối trở xuống, tất cả các công tước và hầu tước đó đều không thể phân biệt nổi và chỉ cao quý đến ngang ngón chân.</p>
 
 <p class="para-en">A pale, blue light shone ahead of them at the tunnel’s end.</p>
 
@@ -109,7 +109,8 @@
 
 <p class="para-vi-sub">Họ chen chúc trên phần mũi tàu đã hư hại và phóng tầm mắt nhìn vào luồng ánh sáng đang lớn dần. Sau đó, dãy cột trụ chấm dứt, Vườn Lụa mở ra trước mắt họ, và họ nhận ra rằng bất chấp mọi thứ đã chứng kiến, họ vẫn chưa cạn kiệt nỗi kinh ngạc.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">In his <em>Inaugurations</em>, Salo described this place of disembarkation as a sugar-white beach embraced by a glowing forest. Lively crowds cheered the arrival of stately ships. Musicians and dancers filled lily-white gazebos. Flower girls cried, “Carnations for your collar; roses for your posy!” and shook bouquets over their heads, filling the air with petals and perfume. Weddings were so common in those early days that one could traverse the beach by leaping from bridal train to bridal train without ever touching the sand.</p>
 
@@ -125,7 +126,7 @@
 
 <p class="para-en">The beach before them was littered with shipwrecks. There were dozens of them, ships of all cuts and sizes. The wrecks lay amid the devastated bleachers and caved-in gazebos. They were shrouded in their deflated silks like corpses in a morgue. The derelicts and debris had been pushed to the edge of the beach by the force of storms that howled through the tunnel a few times a year. Behind this reef of wreckage, the spiny forest seemed an impenetrable bramble that rose nearly a hundred feet to the grand dome of the cavern. The trees glowed like an alcohol stove with an otherworldly light.</p>
 
-<p class="para-vi-sub">Bãi biển trước mặt họ đầy rẫy những xác tàu đắm. Có tới hàng tá chiếc, đủ mọi kiểu dáng và kích cỡ. Những xác tàu nằm giữa những khán đài bị tàn phá và những chiếc lầu vọng cảnh sụp đổ. Chúng bị bao bọc trong lớp lụa xẹp lép giống như những thây ma trong nhà xác. Những chiếc tàu bỏ hoang và mảnh vỡ đã bị đẩy dạt ra rìa bãi biển bởi sức mạnh của những cơn bão gầm rú qua đường hầm vài lần một năm. Phía sau rặng đá ngầm gồm những mảnh vỡ này, khu rừng gai góc trông giống như một bụi cây gai không thể xuyên thủng vươn cao gần một trăm bộ tới mái vòm lớn của hang động. Những con đường tỏa sáng rực rỡ như một chiếc bếp cồn với thứ ánh sáng kỳ lạ.</p>
+<p class="para-vi-sub">Bãi biển trước mặt họ đầy rẫy những xác tàu đắm. Có tới hàng tá chiếc, đủ mọi kiểu dáng và kích cỡ. Những xác tàu nằm giữa những khán đài bị tàn phá và những chiếc lầu vọng cảnh sụp đổ. Chúng bị bao bọc trong lớp lụa xẹp lép giống như những thây ma trong nhà xác. Những chiếc tàu bỏ hoang và mảnh vỡ đã bị đẩy dạt ra rìa bãi biển bởi sức mạnh của những cơn bão gầm rú qua đường hầm vài lần một năm. Phía sau rặng đá ngầm gồm những mảnh vỡ này, khu rừng gai góc trông giống như một bụi cây gai không thể xuyên thủng vươn cao gần 30 mét tới mái vòm lớn của hang động. Những con đường tỏa sáng rực rỡ như một chiếc bếp cồn với thứ ánh sáng kỳ lạ.</p>
 
 <p class="para-en">“I don’t like it,” Iren said, noting all the opportunities for ambush.</p>
 
@@ -137,7 +138,7 @@
 
 <p class="para-en">“They mean parts. Salvage. We can repair the <em>Cloud</em>,” Adam said.</p>
 
-<p class="para-vi-sub">Adam đáp: “Chúng có nghĩa là phụ tùng. Đồ trục vớt. Chúng ta có thể sửa chữa tàu Mây Đá.”</p>
+<p class="para-vi-sub">Adam đáp: “Chúng có nghĩa là phụ tùng. Đồ trục vớt. Chúng ta có thể sửa chữa tàu <i>Cloud</i>.”</p>
 
 <p class="para-en">“Well, that’s one good turn, at least.” Senlin nodded, trying to shake the feeling that their ship bore a striking resemblance to the derelicts before them.</p>
 
@@ -161,11 +162,11 @@
 
 <p class="para-en">He pressed past his crew, descended the forecastle, and retreated to his cabin. When he returned, he carried the two sacks of books, one over either shoulder. He sat these down by the edge of the ship where the rope ladder lay rolled in its box. He made a second trip to his stateroom and returned in the process of buckling a sword belt, with a rapier that had been surrendered by one of the commissioner’s agents. His aerorod, which he’d all too often swung as a club, would stay aboard.</p>
 
-<p class="para-vi-sub">Senlin chen qua nhóm thủy thủ đoàn, bước xuống đài chỉ huy và rút lui về cabin của mình. Khi quay trở lại, anh mang theo hai bao sách, mỗi bên vai một chiếc. Senlin đặt chúng xuống mép tàu nơi chiếc thang dây được cuộn tròn trong hộp của nó. Anh thực hiện chuyến đi thứ hai đến phòng riêng và ra ngoài trong lúc đang thắt đai kiếm, mang theo một thanh kiếm rapier đã bị tịch thu từ một trong những mật vụ của Cao ủy. Cây gậy định hướng khí lưu, thứ mà anh đã quá nhiều lần dùng làm gậy chiến đấu, sẽ được giữ lại trên tàu.</p>
+<p class="para-vi-sub">Senlin chen qua nhóm thủy thủ đoàn, bước xuống boong trước và rút lui về cabin của mình. Khi quay trở lại, anh mang theo hai bao sách, mỗi bên vai một chiếc. Senlin đặt chúng xuống mép tàu nơi chiếc thang dây được cuộn tròn trong hộp của nó. Anh thực hiện chuyến đi thứ hai đến phòng riêng và ra ngoài trong lúc đang thắt đai kiếm, mang theo một thanh kiếm rapier đã bị tịch thu từ một trong những mật vụ của Cao ủy. Cây gậy định hướng khí lưu, thứ mà anh đã quá nhiều lần dùng làm gậy chiến đấu, sẽ được giữ lại trên tàu.</p>
 
 <p class="para-en">“I don’t need to tell you what sort of trouble we’re in,” he said, donning his tricorne. “We have little water, no food, and a limping ship. We must divide and conquer. I am going to trek to the Golden Zoo. Hopefully, I can talk Marat into parting with some information about the hod trail and some of his stores.”</p>
 
-<p class="para-vi-sub">Khi đội chiếc mũ ba sừng lên đầu, Senlin nói: “Tôi không cần phải nói cho mọi người biết chúng ta đang gặp rắc rối cỡ nào. Chúng ta có rất ít nước, không có thức ăn và một con tàu què quặt. Chúng ta phải chia ra để hành động. Tôi sẽ đi bộ đến Vườn Thú Vàng. Hy vọng là tôi có thể thuyết phục Marat chia sẻ một số thông tin về lối đi của các phu kiệu khổ sai và một ít nguồn dự trữ của ông ta.”</p>
+<p class="para-vi-sub">Khi đội chiếc mũ ba sừng lên đầu, Senlin nói: “Tôi không cần phải nói cho mọi người biết chúng ta đang gặp rắc rối cỡ nào. Chúng ta có rất ít nước, không có thức ăn và một con tàu què quặt. Chúng ta phải chia ra để hành động. Tôi sẽ đi bộ đến Vườn Thú Vàng. Hy vọng là tôi có thể thuyết phục Marat chia sẻ một số thông tin về lối đi của các phu hồ và một ít nguồn dự trữ của ông ta.”</p>
 
 <p class="para-en">“Asking for directions is one thing. But asking for a handout is just m—” Edith bit down on the word <em>madness</em> before it escaped. “It seems a little optimistic, Captain.”</p>
 
@@ -173,7 +174,7 @@
 
 <p class="para-en">“<em>Optimistic</em> is the word for it, Mister Winters. Optimistically, Marat will make me tea, fill our pantry, and throw open the doors to Pelphia. I hope that is the case. But I have a pessimistic solution as well. If it comes to it, I’m going to facilitate his generosity in our favor.”</p>
 
-<p class="para-vi-sub">“Đúng là từ <i>lạc quan</i> đấy, Edith. Theo chiều hướng lạc quan, Marat sẽ pha trà cho chúng ta, lấp đầy phòng đựng thức ăn của chúng ta và mở rộng cánh cửa dẫn đến Pelphia. Tôi hy vọng là như vậy. Nhưng tôi cũng có một phương án bi quan. Nếu tình thế bắt buộc, tôi sẽ tự tay thúc đẩy sự hào phóng của ông ta hướng về phía chúng ta.”</p>
+<p class="para-vi-sub">“Đúng là từ <i>lạc quan</i> đấy, Mister Winters. Theo chiều hướng lạc quan, Marat sẽ pha trà cho chúng ta, lấp đầy phòng đựng thức ăn của chúng ta và mở rộng cánh cửa dẫn đến Pelphia. Tôi hy vọng là như vậy. Nhưng tôi cũng có một phương án bi quan. Nếu tình thế bắt buộc, tôi sẽ tự tay thúc đẩy sự hào phóng của ông ta hướng về phía chúng ta.”</p>
 
 <p class="para-en">“You’re going to rob a missionary?” Voleta interjected with a zest that dismayed Senlin.</p>
 
@@ -209,7 +210,7 @@
 
 <p class="para-en">“But it makes a good impression, don’t you think?” he said, and turned to Adam while Edith went to fetch her pistol. “Adam, I leave the <em>Stone Cloud</em> in your capable hands. Fix her for me, would you? Iren, I dare say you have some heavy lifting ahead of you. Voleta, you’re my little owl. If trouble comes, and I may bring it with me, I’m counting on you to see it a long way off. Keep an eye on everyone, please.”</p>
 
-<p class="para-vi-sub">“Nhưng trông nó cũng tạo được ấn tượng tốt đấy chứ, cô thấy sao?” anh nói, rồi quay sang Adam trong lúc Edith đi lấy khẩu súng ngắn của mình. “Adam, tôi giao tàu Mây Đá cho đôi bàn tay tháo vát của cậu đấy. Sửa nó giúp tôi nhé, được chứ? Iren, tôi dám cá là cô sẽ có nhiều việc nặng nhọc phải làm đấy. Voleta, cô bé là chú cú nhỏ của tôi. Nếu rắc rối ập đến, và rất có thể tôi sẽ mang rắc rối về theo, tôi trông cậy vào việc em sẽ nhìn thấy nó từ đằng xa. Hãy để mắt đến mọi người nhé.”</p>
+<p class="para-vi-sub">“Nhưng trông nó cũng tạo được ấn tượng tốt đấy chứ, cô thấy sao?” anh nói, rồi quay sang Adam trong lúc Edith đi lấy khẩu súng ngắn của mình. “Adam, tôi giao tàu <i>Stone Cloud</i> cho đôi bàn tay tháo vát của cậu đấy. Sửa nó giúp tôi nhé, được chứ? Iren, tôi dám cá là cô sẽ có nhiều việc nặng nhọc phải làm đấy. Voleta, cô bé là chú cú nhỏ của tôi. Nếu rắc rối ập đến, và rất có thể tôi sẽ mang rắc rối về theo, tôi trông cậy vào việc em sẽ nhìn thấy nó từ đằng xa. Hãy để mắt đến mọi người nhé.”</p>
 
 <p class="para-en">The crew made their promises to do all they could while Senlin uncrated and unfurled the ladder. Edith returned with a sword on one hip and a pistol on the other. She’d also tied a yellow scarf about her neck, her version of dressing for a social call.</p>
 
@@ -221,8 +222,8 @@
 
 <p class="para-en">Senlin gestured for Edith to lead the way down to the dusky beach below. Before following, he leaned into Iren and spoke with a neutral expression to keep from stirring Adam’s or Voleta’s suspicion. “If the commissioner finds you, and I pray he doesn’t, betray me at once. Tell him I have his painting,” Senlin said, patting the breast of his coat. “Tell him you are saboteurs left behind for your crimes. Say whatever you must to survive. And if we aren’t back in a day, take the ship as soon as it will fly and go. Sell it for scrap if you have to. Don’t let them starve.”</p>
 
-<p class="para-vi-sub">Senlin ra hiệu cho Edith dẫn đường đi xuống bãi biển mờ tối phía dưới. Trước khi đi theo, anh nghiêng người về phía Iren và nói với vẻ mặt bình thản để tránh làm dấy lên sự nghi ngờ của Adam hay Voleta. “Nếu viên cao ủy tìm thấy cô, và tôi cầu mong là hắn ta không tìm thấy, hãy phản bội tôi ngay lập tức. Hãy bảo hắn rằng tôi đang giữ bức tranh của hắn,” Senlin nói, vỗ nhẹ vào ngực áo khoác. “Hãy bảo rằng các cô là những kẻ phá hoại bị bỏ lại vì tội ác của mình. Hãy nói bất cứ điều gì cô buộc phải nói để sống sót. Và nếu chúng tôi không trở lại trong vòng một ngày, hãy lấy con tàu ngay khi nó có thể bay được và rời đi. Bán nó đi để lấy sắt vụn nếu cô buộc phải làm thế. Đừng để họ chết đói.”</p>
+<p class="para-vi-sub">Senlin ra hiệu cho Edith dẫn đường đi xuống bãi biển mờ tối phía dưới. Trước khi đi theo, anh nghiêng người về phía Iren và nói với vẻ mặt bình thản để tránh làm dấy lên sự nghi ngờ của Adam hay Voleta. “Nếu Cao ủy tìm thấy cô, và tôi cầu mong là hắn ta không tìm thấy, hãy phản bội tôi ngay lập tức. Hãy bảo hắn rằng tôi đang giữ bức tranh của hắn,” Senlin nói, vỗ nhẹ vào ngực áo khoác. “Hãy bảo rằng các cô là những kẻ phá hoại bị bỏ lại vì tội ác của mình. Hãy nói bất cứ điều gì cô buộc phải nói để sống sót. Và nếu chúng tôi không trở lại trong vòng một ngày, hãy lấy con tàu ngay khi nó có thể bay được và rời đi. Bán nó đi để lấy sắt vụn nếu cô buộc phải làm thế. Đừng để họ chết đói.”</p>
 
 <p class="para-en">“Aye, sir,” Iren said, her broad face tight as a drum.</p>
 
-<p class="para-vi-sub">“Thưa vâng, thưa Thuyền trưởng,” Iren đáp, khuôn mặt bệu bạo căng cứng như mặt trống.</p>
+<p class="para-vi-sub">“Thưa vâng, thưa Thuyền trưởng,” Iren đáp, khuôn mặt vuông vức căng cứng như mặt trống.</p>

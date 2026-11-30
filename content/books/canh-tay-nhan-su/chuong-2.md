@@ -6,7 +6,7 @@
 
 <div class="epigraph">
   <p>Khó khăn của việc ngụy trang nằm ở chỗ bộ trang phục ấy phải được khoác lên một thời gian thì mới trông tự nhiên trên đôi vai người mặc. Thế nhưng, nếu khoác quá lâu, lớp vỏ bọc ấy bỗng trở nên quen thuộc, tự nhiên đến lạ thường. Một kẻ luôn luôn ngụy trang phải hết sức cẩn trọng, kẻo rồi chính mình lại trở thành hiện thân của lớp ngụy trang ấy.</p>
-  <p class="attribution">Nhật ký hải trình tàu <i>Mây Đá</i>, Thuyền trưởng Tom Mudd</p>
+  <p class="attribution">—Nhật ký hải trình tàu <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 Chiếc phi thuyền lướt qua con đèo phủ đầy băng giá trên luồng khí buốt buốt tựa một trận tuyết lở. Thân tàu thuôn dài hệt như một chiến thuyền cổ, chỉ thiếu mỗi hàng mái chèo, với phần mũi tàu uốn lượn chạm khắc hình đầu một con chó săn ngẩng cao. Dưới con mắt hoài nghi và cay nghiệt, con tàu trông chẳng khác nào một cỗ quan tài thô kệch được chở trên lưng một con chó đang nhe răng cười.
@@ -15,7 +15,7 @@ Nhưng đối với thủy thủ đoàn, nó chỉ đơn thuần là một chi�
 
 Quấn kín trong những lớp áo lông thú dày cộm, họ dậm chân bình bịch trên boong tàu như những con gấu đang hằn học. Gió rít qua hệ thống dây dợ chằng chịt. Không ai nói một lời nào. Bốn mươi thùng rượu rum sóng sánh chật ních ở khoang hàng chính ngay dưới chân họ, rỉ mật ngọt ngào và len lỏi vào bầu không khí hương thơm của đường mía cùng gỗ sồi mới.
 
-Con tàu <i>Cairo Hound</i> đang trên đường hướng về tầng Nhà Tắm, nơi giá một thùng rum cao gấp mười lần so với các thủ phủ của Ur. Chỉ vài tiếng ngắn ngủi nữa thôi, trong túi mỗi người sẽ rủng rỉnh tiền lương nửa năm trời và cả tầng Nhà Tắm bao la để tha hồ phung phí. Thế nhưng, bất chấp ngày trả lương cùng sự tự do đang cận kề, thủy thủ đoàn vẫn vô cùng bứt rứt. Họ sợ hãi không dám cất lời, bởi một khi đã mở miệng, những câu chuyện phiếm sẽ nhanh chóng biến thành những lời lảm nhảm đầy âu lo, và khi ấy sự hoảng loạn chắc chắn sẽ ập đến tức thì.
+Con tàu <i>Cairo Hound</i> đang trên đường hướng về Nhà Tắm, nơi giá một thùng rum cao gấp mười lần so với các thủ phủ của Ur. Chỉ vài tiếng ngắn ngủi nữa thôi, trong túi mỗi người sẽ rủng rỉnh tiền lương nửa năm trời và cả Nhà Tắm bao la để tha hồ phung phí. Thế nhưng, bất chấp ngày trả lương cùng sự tự do đang cận kề, thủy thủ đoàn vẫn vô cùng bứt rứt. Họ sợ hãi không dám cất lời, bởi một khi đã mở miệng, những câu chuyện phiếm sẽ nhanh chóng biến thành những lời lảm nhảm đầy âu lo, và khi ấy sự hoảng loạn chắc chắn sẽ ập đến tức thì.
 
 Bọn cướp biển vẫn thường lảng vảng trên những tầng trời này. Những đợt cắt gió dữ dội cũng chẳng phải là chuyện hiếm hoi. Chưa kể đến những bất trắc khôn lường từ các bến cảng của Tháp Babel. Một chuyến hải trình có thể cập bến bình an nhưng chuyến sau lại biến thành một bãi bắn bia đẫm máu. Chỉ vài tháng trước, đạn đại bác và biển lửa đã san bằng một trong những bến cảng đáng tin cậy nhất ở New Babel. Thủy thủ đoàn chẳng bao giờ có thể đoán trước được Tòa Tháp sẽ chào đón họ bằng nghi thức nào.
 
@@ -27,11 +27,11 @@ Tận phía sâu thẳm bên dưới, những triền dốc hiểm trở nhườ
 
 Vị thuyền trưởng lúc nào thức giấc cũng mang một bộ mặt cộc cằn, cay nghiệt.
 
-Lúc nào ông ta cũng hằn học như thế, nhưng tính khí tồi tệ ấy lại càng bộc phát dữ dội vào những lúc vừa thức giấc. Dù say hay tỉnh, dù cay nghiệt hay không, vị thuyền trưởng vẫn phải đặt bút ký vào bản kê khai hàng hóa và kỳ kèo với viên quản cảng về giá của từng thùng rum. Ông ta vẫn có công việc phải hoàn thành. Họ sẽ phải rút thăm xem ai là kẻ bất đắc dĩ phải đi đánh thức ông ta dậy. Viên thủy thủ trưởng đã ngắt những cọng rơm từ chiếc chổi quét và so độ dài của chúng trong lòng bàn tay.
+Lúc nào ông ta cũng hằn học như thế, nhưng tính khí tồi tệ ấy lại càng bộc phát dữ dội vào những lúc vừa thức giấc. Dù say hay tỉnh, dù cay nghiệt hay không, vị thuyền trưởng vẫn phải đặt bút ký vào bản kê khai hàng hóa và kỳ kèo với Cảng trưởng về giá của từng thùng rum. Ông ta vẫn có công việc phải hoàn thành. Họ sẽ phải rút thăm xem ai là kẻ bất đắc dĩ phải đi đánh thức ông ta dậy. Viên thủy thủ trưởng đã ngắt những cọng rơm từ chiếc chổi quét và so độ dài của chúng trong lòng bàn tay.
 
 Đúng lúc đó, cô bé xuất hiện.
 
-Cứ như thể cô bé vừa hiện hình từ cõi hư không ngay gần lò sưởi đang kêu lách tách và những thùng bánh quy. Một cánh tay cô bé luồn qua sợi dây thừng đang giữ lấy mình; mũi giày khẽ chạm nhẹ lên boong tàu, hệt như một người đang thử dòng nước tắm mát lạnh. Cô bé rất xinh đẹp, nhưng không phải kiểu diêm dúa lẳng lơ như những ả đào nơi quán rượu sẵn sàng sà vào lòng khách nếu được thết một ly rượu. Cô bé cũng chẳng hề nảy nở đẫy đà như những bức họa trong sách của các quý ông, hay kiều diễm như những bức tượng cẩm thạch khoác lớp áo mỏng manh tựa dòng sữa đổ.
+Cứ như thể cô bé vừa hiện hình từ cõi hư không ngay gần lò sưởi đang kêu lách tách và những thùng bánh quy. Một cánh tay cô bé luồn qua sợi dây thừng đang giữ lấy mình; mũi giày khẽ chạm nhẹ lên boong tàu, hệt như một người đang thử dòng nước tắm mát lạnh. Cô bé rất xinh đẹp, nhưng không phải kiểu diêm dúa lẳng lơ như những gái điếm nơi quán rượu sẵn sàng sà vào lòng khách nếu được thết một ly rượu. Cô bé cũng chẳng hề nảy nở đẫy đà như những bức họa trong sách của các quý ông, hay kiều diễm như những bức tượng cẩm thạch khoác lớp áo mỏng manh tựa dòng sữa đổ.
 
 Cô bé đẹp như một con nai vàng nơi thung lũng: uyển chuyển, cảnh giác và đầy xa cách. Mái tóc xù rối, khuôn mặt nhỏ nhắn, đôi mắt sáng ngời. Chiếc áo đầm màu vàng đã bị cắt cụt ngủn ngang eo, còn đôi găng tay rộng thùng thình trông hệt như thứ đồ mà một người thợ rèn hay mang.
 
@@ -49,7 +49,8 @@ Cuộc tranh luận sôi nổi của họ đột ngột bị cắt đứt bởi 
 
 Đám thủy thủ tàu <i>Cairo Hound</i> quay phắt lại và bàng hoàng nhận ra tàu của họ đã bị kẻ lạ đột nhập.
 
-<hr class="scene-break"/>
+
+---
 
 Thuyền trưởng Padraic DeFord đã chui tọt vào một thùng rượu rum ngay ngày đầu tiên khởi hành và cứ thế vùi mình trong đó suốt chuyến đi. Là một kẻ có thân hình béo phì cùng làn da loang lổ như trẻ sơ sinh mới chào đời, ông ta đang ở giai đoạn sự nghiệp mà trong mắt ông ta, tất cả những kẻ khác đều là đồ ngốc, công việc kinh doanh thì nhảm nhí, còn tiền lương chỉ xứng cho lũ đần độn. Đám thuộc hạ cho rằng ông ta là một kẻ bạo ngược, nhưng thực chất ông ta lại quá đỗi nuông chiều họ. Thuở còn làm cậu bé phục vụ khoang tàu, nếu dám mắc phải dù chỉ một lỗi lầm nhỏ nhặt như đám thủy thủ gây ra hằng ngày, ông ta chắc chắn đã bị quất roi cho tơi tả đến mức bật máu. Ông ta không phải một bạo chúa; ông ta chỉ là một bậc phụ huynh đang mắc kẹt với một đàn con dốt nát. Và thay vì tiến bộ hơn, thay vì vươn lên trước thử thách từ sự lãnh đạo của ông ta, đám thuộc hạ ngày càng trở nên u uất và đầy vẻ oán hận. Chúng đang trượt dài hướng tới âm mưu nổi loạn.
 
@@ -59,7 +60,7 @@ Trước nghịch cảnh ấy, liệu có kẻ có khí chất nào lại trách
 
 Sáng nay, ông ta bị đánh thức một cách thô bạo khỏi cõi chết êm đềm ấy bởi thứ gì đó tựa như một sợi xích neo đang siết chặt lấy cổ, giật thốc ông ta khỏi chiếc giường đơn và lôi tuột ra khỏi cõi tối tăm tuyệt vời.
 
-Vốn đã tự rèn luyện bản thân từ lâu để có thể chợp mắt cùng khẩu súng lục trong tay, DeFord nhanh chóng nhắm thẳng vào hình bóng phía sau sợi xích. Ngay khi ngón tay ông ta vừa chạm vào cò súng, một cánh tay vạm vỡ đã hất ngược nòng súng lên trời, và phát đạn nổ tung vào trần khoang với tiếng gầm đinh tai nhức óc. Bụi gỗ và khói xám xộc thẳng làm xót mắt ông ta. Ánh nắng rọi qua lỗ đạn, làm bừng sáng không gian tối tăm và mang lại cho DeFord cái nhìn đầu tiên về kẻ đứng sau vòng xích sắt.
+Vốn đã tự rèn luyện bản thân từ lâu để có thể chợp mắt cùng khẩu súng ngắn trong tay, DeFord nhanh chóng nhắm thẳng vào hình bóng phía sau sợi xích. Ngay khi ngón tay ông ta vừa chạm vào cò súng, một cánh tay vạm vỡ đã hất ngược nòng súng lên trời, và phát đạn nổ tung vào trần khoang với tiếng gầm đinh tai nhức óc. Bụi gỗ và khói xám xộc thẳng làm xót mắt ông ta. Ánh nắng rọi qua lỗ đạn, làm bừng sáng không gian tối tăm và mang lại cho DeFord cái nhìn đầu tiên về kẻ đứng sau vòng xích sắt.
 
 Nhưng đó không phải là một người đàn ông. Đó là một người đàn bà hộ pháp khổng lồ với mái tóc ngắn màu bạc áp sát vào khuôn mặt vuông vức, lạnh ngắt như đá. Ông ta có cảm giác như mình đang ngước nhìn một con bò mộng đứng sừng sững bằng hai chân sau.
 
@@ -103,21 +104,22 @@ Người nữ chiến binh rút sợi xích khỏi cổ DeFord, và ông ta gom 
 
 Thuyền trưởng Mudd không nói gì để biện hộ. Anh mỉm cười với đám thủy thủ đang bị mắng mỏ, chờ đợi quyết định của họ. Anh không phải đợi lâu.
 
-<hr class="scene-break"/>
+
+---
 
 Hải tặc phổ biến như bồ câu trong các luồng khí quyển quần tụ quanh Tòa Tháp. Vô số vị thuyền trưởng đáng kính từng bị bước ngoặt nghiệt ngã của vận mệnh xô đẩy đến chỗ sập bẫy làm cướp biển vào thời điểm này hay thời điểm khác. Một số người tìm lại được lương tâm ngay khi sổ sách của họ được thanh toán sòng phẳng. Tất nhiên, những kẻ khác nhúng chàm lại nảy sinh niềm đam mê với lối sống ấy hoặc không thể thoát khỏi nó. Và rồi vẫn có những kẻ cơ hội trơ trẽn tự nguyện dấn thân vào công việc đẫm máu đó. Chúng tự coi mình là một thứ nhu cầu tất yếu của sinh thái: Chúng là bầy sói tỉa bớt những cá thể già yếu để mang lại lợi ích cho cả bầy đàn.
 
 Bất kể nguyên nhân là gì, cuộc đời của một tên hải tặc luôn đầy rẫy hiểm nguy. Các Lãnh địa Vành Đai giàu có và hùng mạnh thường xuyên điều pháo thuyền đi tuần tra trên vùng trời sa mạc. Sự khét tiếng giúp công việc của một thuyền trưởng hải tặc dễ bề thực hiện nhưng lại khó lòng duy trì. Danh tiếng loài sói có thể khiến một mục tiêu chùn bước, nhưng nó đồng thời thu hút sự chú ý không mấy hoan nghênh từ giới quân nhân đang nóng lòng muốn nâng cao tên tuổi bản thân. Thường thì, ngay khi một vị thuyền trưởng trở thành nhân vật trong một khúc ca hay bài thơ trào phúng, ông ta sẽ được chào đón đến với sự bất tử bằng một vết thương chí mạng. Người ta có thể cố gắng duy trì một vẻ bề ngoài vô hại hoặc dễ mến, giống như Thuyền trưởng Mudd đã làm, nhưng sự tinh tế thường bị bỏ quên bởi những kẻ kiếm sống bằng đầu sợi thừng, buộc chặt vào một túi khí dễ cháy.
 
-Thành thật mà nói, Thuyền trưởng Mudd cùng thủy thủ đoàn ô hợp của anh phần lớn chỉ là một bầy sói không răng. Con tàu của họ, chiếc <i>Mây Đá</i>, đã là một thứ cổ vật. Hỏa khí họ có lúc tốt nhất cũng chẳng đáng tin cậy còn lúc tệ nhất thì chỉ để làm cảnh. Con tàu có một khẩu pháo phóng lao ở mũi nhưng lại bất khả năng bắn ra một quả đạn. Nếu một con tàu khác quyết định giao chiến, phương án duy nhất hợp lý của chiếc <i>Mây Đá</i> là tháo chạy. Và họ đã phải tháo chạy không chỉ một lần.
+Thành thật mà nói, Thuyền trưởng Mudd cùng thủy thủ đoàn ô hợp của anh phần lớn chỉ là một bầy sói không răng. Con tàu của họ, chiếc <i>Stone Cloud</i>, đã là một thứ cổ vật. Hỏa khí họ có lúc tốt nhất cũng chẳng đáng tin cậy còn lúc tệ nhất thì chỉ để làm cảnh. Con tàu có một khẩu pháo phóng lao ở mũi nhưng lại bất khả năng bắn ra một quả đạn. Nếu một con tàu khác quyết định giao chiến, phương án duy nhất hợp lý của chiếc <i>Stone Cloud</i> là tháo chạy. Và họ đã phải tháo chạy không chỉ một lần.
 
-Theo lời của Edith Winters, thuyền phó của con tàu và cũng là nhà hàng không kỳ cựu duy nhất trong số họ, vị thuyền trưởng tiền nhiệm của chiếc <i>Mây Đá</i> thực hiện các vụ cướp biển hoàn toàn bằng cách áp sát sàn tàu địch. Thủy thủ đoàn gồm một tá kẻ cắt cổ của Thuyền trưởng Billy Lee thường đánh úp một con tàu buôn béo bở, phóng lao xuyên qua nó, kéo sát lại và áp đảo khi đám thủy thủ đang ngái ngủ vẫn còn đang xỏ giày. Đó là một canh bạc mạo hiểm, và Thuyền trưởng Lee đã mất cùng thay thế vô số phi công trong suốt thời gian chỉ huy.
+Theo lời của Mister Winters, thuyền phó của con tàu và cũng là nhà hàng không kỳ cựu duy nhất trong số họ, vị thuyền trưởng tiền nhiệm của chiếc <i>Stone Cloud</i> thực hiện các vụ cướp biển hoàn toàn bằng cách áp sát sàn tàu địch. Thủy thủ đoàn gồm một tá kẻ cắt cổ của Thuyền trưởng Billy Lee thường đánh úp một con tàu buôn béo bở, phóng lao xuyên qua nó, kéo sát lại và áp đảo khi đám thủy thủ đang ngái ngủ vẫn còn đang xỏ giày. Đó là một canh bạc mạo hiểm, và Thuyền trưởng Lee đã mất cùng thay thế vô số phi công trong suốt thời gian chỉ huy.
 
-Dưới quyền Mudd, chiếc <i>Mây Đá</i> chỉ tự hào có một thủy thủ đoàn vỏn vẹn năm người, tính cả thuyền trưởng. Họ quá ít ỏi để có thể tràn lên chiếm sàn tàu, vì vậy họ đã thích nghi để sinh tồn. Những gì họ thiếu hụt về sức mạnh cơ bắp, họ đã bù đắp bằng sự tháo vát.
+Dưới quyền Mudd, chiếc <i>Stone Cloud</i> chỉ tự hào có một thủy thủ đoàn vỏn vẹn năm người, tính cả thuyền trưởng. Họ quá ít ỏi để có thể tràn lên chiếm sàn tàu, vì vậy họ đã thích nghi để sinh tồn. Những gì họ thiếu hụt về sức mạnh cơ bắp, họ đã bù đắp bằng sự tháo vát.
 
 Thuyền trưởng Mudd có một thứ tài năng trong việc nghĩ ra những phương thức độc đáo để đột kích một con tàu. Thủy thủ đoàn của anh, phải công nhận rằng, đã tuân thủ những chỉ đạo kỳ quặc đó mà chẳng hề mảy may nheo mắt hoài nghi.
 
-Đã có lần, họ lẻn lên một con thuyền buôn dưới lớp sương mù dày đặc và khui một thùng dầu ăn trên boong. Độ chao đảo tự nhiên của con thuyền đã phân tán lớp dầu đều đặn, và sáng hôm sau, họ tấn công bằng giày đinh có gai trong lúc thủy thủ đoàn xấu số trượt ngã bất lực, chật vật cố gắng để không tự đâm vào gươm giáo của chính mình. Lần khác, băng của Mudd lại thả vài pa-ao cá thối lên lớp vỏ bọc khí cầu của một con thuyền rồi lao lên giữa một bầy hải âu đang điên cuồng réo gọi. Họ từng có lúc dùng đến chiêu trò giả làm một con tàu bị thương chở đầy những thiếu nữ kiệt sức. Những vị hoàng tử cứu tinh hụt của họ, những kẻ cưỡi trên một chiếc sà lan chở đầy thuốc lá sợi đã được ướp hương, sốt sắng cột chặt hai con thuyền vào nhau rồi bước sang mang theo những bình đựng rượu mạnh để hồi tỉnh các tiểu thư khỏi cơn ngất xỉu. Những kẻ cứu hộ lao đến bên các thiếu nữ ngã quỵ chỉ để đối mặt với những nòng súng được rút ra từ dưới lớp váy.
+Đã có lần, họ lẻn lên một con thuyền buôn dưới lớp sương mù dày đặc và khui một thùng dầu ăn trên boong. Độ chao đảo tự nhiên của con thuyền đã phân tán lớp dầu đều đặn, và sáng hôm sau, họ tấn công bằng giày đinh có gai trong lúc thủy thủ đoàn xấu số trượt ngã bất lực, chật vật cố gắng để không tự đâm vào gươm giáo của chính mình. Lần khác, băng của Mudd lại thả vài pa-ao cá thối lên bầu khí của một con thuyền rồi lao lên giữa một bầy hải âu đang điên cuồng réo gọi. Họ từng có lúc dùng đến chiêu trò giả làm một con tàu bị thương chở đầy những thiếu nữ kiệt sức. Những vị hoàng tử cứu tinh hụt của họ, những kẻ cưỡi trên một chiếc sà lan chở đầy thuốc lá sợi đã được ướp hương, sốt sắng cột chặt hai con thuyền vào nhau rồi bước sang mang theo những bình đựng rượu mạnh để hồi tỉnh các tiểu thư khỏi cơn ngất xỉu. Những kẻ cứu hộ lao đến bên các thiếu nữ ngã quỵ chỉ để đối mặt với những nòng súng được rút ra từ dưới lớp váy.
 
 “Các quy tắc giao chiến,” Thuyền trưởng Tom Mudd giải thích với vị thuyền trưởng cáu kỉnh đã bị lừa bởi mưu mẹo này, “được phát minh bởi những kẻ thu được nhiều lợi ích nhất từ chúng.”
 
@@ -127,7 +129,7 @@ Việc chiếm đoạt chiếc <i>Cairo Hound</i> diễn ra vô cùng đơn gi�
 
 Khi số vật tư đã được chuyển từ chiếc <i>Cairo Hound</i> sang, hai con tàu chắp nối liền tách rời và trôi dạt về hai hướng.
 
-Edith gọi Adam đang cầm lái ở đài chỉ huy phía sau, “Đốt lò mức tối đa nhé. Hãy xem chúng ta có thể tìm thấy dòng hải lưu hướng tây nam lúc nãy hay không.” Adam lặp lại mệnh lệnh và gạt cần gạt để mở ống khói dẫn tới bộ phận sưởi ấm trong lớp vỏ bọc khí cầu của con thuyền. Xác suất chiếc <i>Cairo Hound</i> bám theo họ là không cao, nhưng nếu chúng thực sự làm vậy, Edith muốn chính chúng mới là những kẻ phải nheo mắt nhìn ngược hướng mặt trời.
+Edith gọi Adam đang cầm lái ở đài chỉ huy phía sau, “Đốt lò mức tối đa nhé. Hãy xem chúng ta có thể tìm thấy dòng hải lưu hướng tây nam lúc nãy hay không.” Adam lặp lại mệnh lệnh và gạt cần gạt để mở ống khói dẫn tới bộ phận sưởi ấm trong bầu khí của con thuyền. Xác suất chiếc <i>Cairo Hound</i> bám theo họ là không cao, nhưng nếu chúng thực sự làm vậy, Edith muốn chính chúng mới là những kẻ phải nheo mắt nhìn ngược hướng mặt trời.
 
 Voleta dõi theo con tàu đang rút lui để quan sát bất kỳ sự thay đổi nào về hướng đi. Dù cô bé vừa mới nhử mồi và trốn thoát khỏi một đám đông giận dữ, cô bé chẳng hề có biểu hiện gì cho thấy vừa có một chuyện phi thường xảy ra. Cô bé giữ thăng bằng trên một thanh lan can và nhoài người ra khoảng không vực thẳm mênh mông, thản nhiên nắm lấy một sợi dây buộc theo cách khiến người anh trai Adam của cô bé vô cùng hồi hộp. Một con chim sáo đá bay vào tầm mắt, và cô bé để ý đến chuyển động tinh tế của đôi cánh nó. “Dòng hải lưu đã chuyển hướng thẳng về phía tây rồi,” Voleta nói.
 
@@ -149,7 +151,7 @@ Mọi chuyện có vẻ như đã từ rất lâu rồi. Đó là trước khi c
 
 “Ừ, ừ, tất nhiên rồi.” Anh đặt một tay lên vai cô. “Tôi chỉ là…”
 
-“Có người rơi xuống nước!” Voleta hô lên từ phía lan can. Họ quay người lại vừa kịp lúc để nhìn thấy một bóng người đang giãy giụa trong chiếc khăn trải giường màu trắng lao xuống từ chiếc <i>Cairo Hound</i>. Họ ở quá xa để có thể nghe thấy một tiếng thét nếu có tiếng thét nào phát ra, nhưng sự tĩnh lặng của cảnh tượng đó càng làm nó trở nên ảm đạm hơn.
+“Có người rơi khỏi tàu!” Voleta hô lên từ phía lan can. Họ quay người lại vừa kịp lúc để nhìn thấy một bóng người đang giãy giụa trong chiếc khăn trải giường màu trắng lao xuống từ chiếc <i>Cairo Hound</i>. Họ ở quá xa để có thể nghe thấy một tiếng thét nếu có tiếng thét nào phát ra, nhưng sự tĩnh lặng của cảnh tượng đó càng làm nó trở nên ảm đạm hơn.
 
 Chẳng ai hoài nghi đó là ai.
 

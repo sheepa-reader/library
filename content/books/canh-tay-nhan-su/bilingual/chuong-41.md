@@ -4,14 +4,14 @@
 
 <div class="epigraph">
   <p class="para-en"><em>S</em> is for snooper, snake, and for sneak, such as the boy who takes just a peek.</p>
-  <p class="para-vi-sub"><i>S là viết tắt của kẻ rình rập, con rắn và kẻ đột nhập, giống như tên nhóc chỉ thích hé mắt nhìn trộm.</i></p>
+  <p class="para-vi-sub"><i>S là viết tắt của kẻ rình rập, con rắn và kẻ lén lút, giống như tên nhóc chỉ thích hé mắt nhìn trộm.</i></p>
   <p class="para-en attribution">—<em>The Unlikable Alphabet, a Primer for Children</em> by Anon.</p>
-  <p class="para-vi-sub attribution"><i>Bảng chữ cái bất hảo: Sách vỡ lòng cho thiếu nhi, Khuyết danh</i></p>
+  <p class="para-vi-sub attribution">—<i>Bảng chữ cái bất hảo: Sách vỡ lòng cho thiếu nhi, Khuyết danh</i></p>
 </div>
 
 <p class="para-en">Crewmates, especially those who bunk together, do not respect one another’s privacy so much as insist upon it. In the dark jungle of hammocks and among the narrows belowdecks, all the noisy evidence of life is present in vivid detail, and yet no one sees it. All involved agree not to.</p>
 
-<p class="para-vi-sub">Bạn đồng hành, đặc biệt là những người chung sống trong một không gian chật hẹp, không hẳn là tôn trọng sự riêng tư của nhau cho bằng việc bắt buộc phải chấp nhận điều đó. Trong khu rừng võng tối tăm hay giữa những lối đi chật chội dưới boong tàu, mọi dấu hiệu ồn ào của đời sống riêng tư đều phơi bày rõ mồn một, thế mà chẳng ai buồn ngó nghiêng tới. Tất cả những người trong cuộc đều ngầm thỏa thuận phớt lờ chúng.</p>
+<p class="para-vi-sub">Bạn đồng hành, đặc biệt là những người chung sống trong một không gian chật hẹp, không hẳn là tôn trọng sự riêng tư của nhau cho bằng việc khăng khăng đòi hỏi điều đó. Trong khu rừng võng tối tăm hay giữa những lối đi chật chội dưới boong tàu, mọi dấu hiệu ồn ào của đời sống riêng tư đều phơi bày rõ mồn một, thế mà chẳng ai buồn ngó nghiêng tới. Tất cả những người trong cuộc đều ngầm thỏa thuận phớt lờ chúng.</p>
 
 <p class="para-en">Iren’s inclination was to leave the girl alone.</p>
 
@@ -19,7 +19,7 @@
 
 <p class="para-en">But technically, Mister Winters had never rescinded the order to “hold Voleta’s hand.” Iren understood that the order had been what the captain would call a <em>metaphor</em>, which, as far as she could tell, was anything that said one thing and meant another. She wasn’t meant to literally grip Voleta by the fingers for the rest of their natural lives. No, Iren understood that “hold Voleta’s hand” meant that she was now responsible for the girl’s welfare and safety. For the foreseeable future, if not longer, Voleta was her charge.</p>
 
-<p class="para-vi-sub">Nhưng về mặt nguyên tắc, Mister Winters chưa bao giờ thu hồi mệnh lệnh phải trông chừng Voleta. Iren hiểu rằng mệnh lệnh đó là thứ mà Thuyền trưởng thường gọi là một dạng <i>ẩn dụ</i> — theo như những gì cô hiểu được, thì đó là bất cứ lời lẽ nào nói một đằng nhưng lại mang hàm ý một nẻo. Cô không có nghĩa vụ phải thực sự nắm chặt lấy ngón tay Voleta trong suốt phần đời còn lại. Không, Iren hiểu rằng nắm lấy tay Voleta đồng nghĩa với việc cô từ nay phải gánh vác trách nhiệm bảo bọc sự an toàn cho cô bé. Trong tương lai gần, nếu không muốn nói là mãi mãi về sau, Voleta chính là người mà cô phải che chở.</p>
+<p class="para-vi-sub">Nhưng về mặt nguyên tắc, Mister Winters chưa bao giờ thu hồi mệnh lệnh phải “nắm lấy tay Voleta”. Iren hiểu rằng mệnh lệnh đó là thứ mà Thuyền trưởng thường gọi là một dạng <i>ẩn dụ</i> — theo như những gì cô hiểu được, thì đó là bất cứ lời lẽ nào nói một đằng nhưng lại mang hàm ý một nẻo. Cô không có nghĩa vụ phải thực sự nắm chặt lấy ngón tay Voleta trong suốt phần đời còn lại. Không, Iren hiểu rằng nắm lấy tay Voleta đồng nghĩa với việc cô từ nay phải gánh vác trách nhiệm bảo bọc sự an toàn cho cô bé. Trong tương lai gần, nếu không muốn nói là mãi mãi về sau, Voleta chính là người mà cô phải che chở.</p>
 
 <p class="para-en">This fact was made particularly troubling by the discovery that Voleta was crawling around in the walls at night.</p>
 
@@ -43,7 +43,7 @@
 
 <p class="para-en">In a state of denial that verged upon shock, Iren began the morning ritual without her. She cracked the eggs and whipped them with their shells. She strangled the juice from several oranges into the cream pitcher, catching not a single seed in the process. She put the kettle on without any water in it at all, and didn’t notice until the iron sides began to glow red. She tortured herself, and the kitchen, for a half hour before finally giving in to the urge to check Voleta’s room.</p>
 
-<p class="para-vi-sub">Trong tâm trạng bồn chồn suýt chạm ngưỡng hoảng loạn, Iren bắt đầu chuẩn bị bữa sáng một mình mà không có cô bé phụ giúp. Cô đập vỡ những quả trứng và đánh đều chúng lẫn cả vỏ vụn. Cô vắt kiệt nước vài trái cam vào bình kem, để hạt rơi vãi lộn xộn vào trong. Cô bật bếp đun ấm nước mà quên bẵng việc đổ nước vào bên trong, mãi cho đến khi đáy ấm sắt bắt đầu đỏ rực lên vì cháy khét cô mới giật mình nhận ra. Cô tự giày vò chính mình, và làm náo loạn cả gian bếp suốt nửa tiếng đồng hồ trước khi không thể kìm nén nổi thôi thúc muốn xông vào kiểm tra phòng ngủ của Voleta.</p>
+<p class="para-vi-sub">Trong trạng thái phủ nhận suýt chạm ngưỡng hoảng loạn, Iren bắt đầu chuẩn bị bữa sáng một mình mà không có cô bé phụ giúp. Cô đập vỡ những quả trứng và đánh đều chúng lẫn cả vỏ vụn. Cô vắt kiệt nước vài trái cam vào bình kem, để hạt rơi vãi lộn xộn vào trong. Cô bật bếp đun ấm nước mà quên bẵng việc đổ nước vào bên trong, mãi cho đến khi đáy ấm sắt bắt đầu đỏ rực lên vì cháy khét cô mới giật mình nhận ra. Cô tự giày vò chính mình, và làm náo loạn cả gian bếp suốt nửa tiếng đồng hồ trước khi không thể kìm nén nổi thôi thúc muốn xông vào kiểm tra phòng ngủ của Voleta.</p>
 
 <p class="para-en">Though she knew she would find it empty.</p>
 
@@ -51,7 +51,7 @@
 
 <p class="para-en">She would never forgive herself for having been so indulgent of the girl.</p>
 
-<p class="para-vi-sub">Cô sẽ không bao giờ tha thứ cho bản thân nếu sự buông lỏng của mình làm hại đến con bé.</p>
+<p class="para-vi-sub">Cô sẽ không bao giờ tha thứ cho bản thân vì đã quá buông lỏng với con bé.</p>
 
 <p class="para-en">When Iren burst into Voleta’s bedroom without the thought of a knock, she found Voleta squirming out of an open vent in the wall. Her nightgown was soaking wet.</p>
 
@@ -65,11 +65,12 @@
 
 <p class="para-vi-sub">Cô bé trông không hề có vẻ gì là bị thương khi thoăn thoắt bật dậy, chạy vòng qua người Iren rồi nhanh tay đóng sầm cánh cửa phòng lại.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">The click of the latch made Iren feel as if she was already colluding with Voleta, though she had agreed to nothing. And she had still agreed to nothing when Voleta entreated her to sit down for a moment. She should sit and talk, just talk, the two of them, without anybody else.</p>
 
-<p class="para-vi-sub">Tiếng chốt cửa lách cách khiến Iren bỗng có cảm giác như thể mình vừa trở thành kẻ tòng phạm với Voleta, mặc dù cô chưa hề gật đầu ưng thuận điều gì. Và cô vẫn giữ vẻ mặt đăm chiêu khi Voleta tha thiết nài nỉ cô ngồi xuống một lát: Rằng hai người hãy ngồi lại trò chuyện riêng tư, chỉ hai người với nhau thôi, tuyệt đối không có ai khác.</p>
+<p class="para-vi-sub">Tiếng chốt cửa lách cách khiến Iren bỗng có cảm giác như thể mình vừa trở thành kẻ tòng phạm với Voleta, mặc dù cô chưa hề gật đầu ưng thuận điều gì. Và cô vẫn chưa đồng ý điều gì khi Voleta tha thiết nài nỉ cô ngồi xuống một lát: Rằng hai người hãy ngồi lại trò chuyện riêng tư, chỉ hai người với nhau thôi, tuyệt đối không có ai khác.</p>
 
 <p class="para-en">Iren sat on the vanity bench, its turned legs creaking beneath her, seemingly in alarm.</p>
 
@@ -93,7 +94,7 @@
 
 <p class="para-en">“What am I not telling them?”</p>
 
-<p class="para-vi-sub">“Tôi có rảnh rỗi đi mách lẻo với ai đâu.”</p>
+<p class="para-vi-sub">“Tôi còn điều gì chưa nói với họ đây?”</p>
 
 <p class="para-en">“I suppose it’s only fair since I’m asking you to keep my secret that I at least tell you what it is,” Voleta said, walking behind the changing screen in the corner. She slapped her sodden clothes over the top of the three-paneled screen, obscuring the top edge of the scene emblazoned upon the triptych, which depicted three sailors standing in a long boat, lancing a whale with grapples and harpoons. The unfortunate beast foamed and bled into the frothing sea. Voleta’s wet head peeked momentarily around the edge. “I’ve been exploring.”</p>
 
@@ -129,7 +130,7 @@
 
 <p class="para-en">Voleta came out from behind the screen and the men killing the gentle-eyed behemoth. She was dressed in her day clothes for a change, though she pulled at them and winced and walked stiffly about. “Those airshafts are brutal. I’m covered in nicks, but I was starting to feel like an invalid in that bathrobe.”</p>
 
-<p class="para-vi-sub">Voleta bước ra từ sau bức bình phong gỗ. Khác với mọi ngày, cô bé đã thay bộ quần áo thường nhật gọn gàng, dù cử động có phần gượng gạo và nhăn nhó: “Mấy cái ống thông gió đó sắc nhọn tàn bạo thật. Toàn thân cháu trầy xước cả, nhưng cháu bắt đầu thấy mình giống một kẻ tàn phế nếu cứ tiếp tục khoác cái áo choàng tắm trắng toát ấy.”</p>
+<p class="para-vi-sub">Voleta bước ra từ sau bức bình phong gỗ — trên đó vẽ cảnh những người đàn ông đang giết con quái vật mắt hiền. Khác với mọi ngày, cô bé đã thay bộ quần áo thường nhật gọn gàng, dù cử động có phần gượng gạo và nhăn nhó: “Mấy cái ống thông gió đó sắc nhọn tàn bạo thật. Toàn thân cháu trầy xước cả, nhưng cháu bắt đầu thấy mình giống một kẻ tàn phế nếu cứ tiếp tục khoác cái áo choàng tắm trắng toát ấy.”</p>
 
 <p class="para-en">“You aren’t going to stop,” Iren said.</p>
 
@@ -161,19 +162,19 @@
 
 <p class="para-en">It was only after they sat down to the table that either of them noticed they were apparently alone in the apartment. They checked Adam’s and Mister Winters’s rooms to be certain, but found no trace of either of them.</p>
 
-<p class="para-vi-sub">Chỉ đến khi ngồi vào bàn ăn, cả hai mới giật mình nhận ra căn hộ lúc này vắng lặng đến bất thường. Họ vội vã kiểm tra phòng của Adam và phòng của Edith, nhưng tuyệt nhiên không thấy bóng dáng hay chút dấu vết nào của hai người.</p>
+<p class="para-vi-sub">Chỉ đến khi ngồi vào bàn ăn, cả hai mới giật mình nhận ra căn hộ lúc này vắng lặng đến bất thường. Họ vội vã kiểm tra phòng của Adam và phòng của Mister Winters, nhưng tuyệt nhiên không thấy bóng dáng hay chút dấu vết nào của hai người.</p>
 
 <p class="para-en">“Here I was feeling guilty for nipping out!” Voleta said, her hands on her hips. “I wonder if they decided to take a holiday.” She hummed to herself as she returned to the table and began shifting pancakes from the common plate into a private stack. “I know exactly what happened. Adam got bored. Isn’t that fantastic? My reliable, dependable, brooding brother went stir crazy without the ship to work on or the captain to follow, and he went looking for some excitement of his own. You know what this means, Iren?” She poured syrup on her pancakes, whistling as the amber stream stretched and then broke. “There is hope for us all!”</p>
 
-<p class="para-vi-sub">“Hóa ra nãy giờ cháu cứ cắn rứt lương tâm vì lén trốn đi chơi một mình!” Voleta chống hai tay lên hông, lắc đầu. “Cháu tự hỏi không biết hai người họ rủ nhau đi nghỉ mát ở đâu rồi.” Cô bé vừa lẩm bẩm vừa quay lại bàn ăn, bắt đầu gắp từng chiếc bánh kếp từ đĩa chung sang chất đống trên đĩa của riêng mình. “Cháu đoán chắc mười mươi chuyện gì đã xảy ra rồi: Adam buồn chán đến phát cuồng rồi chứ gì! Chẳng phải thú vị lắm sao? Người anh trai mẫu mực, nghiêm túc và hay cằn nhằn của cháu cuối cùng cũng phát điên vì cuồng chân khi không có con tàu để sửa hay Thuyền trưởng để bám gót, thế là anh ấy tự mình đi tìm chút phiêu lưu kích thích. Cô có biết điều này chứng tỏ điều gì không, cô Iren?” Cô bé rưới si-rô ngọt lịm lên chồng bánh kếp, huýt sáo thích thú: “Vẫn còn hy vọng thay đổi cho tất cả chúng ta!”</p>
+<p class="para-vi-sub">“Hóa ra nãy giờ cháu cứ cắn rứt lương tâm vì lén trốn đi chơi một mình!” Voleta chống hai tay lên hông, lắc đầu. “Cháu tự hỏi không biết hai người họ rủ nhau đi nghỉ mát ở đâu rồi.” Cô bé vừa lẩm bẩm vừa quay lại bàn ăn, bắt đầu gắp từng chiếc bánh kếp từ đĩa chung sang chất đống trên đĩa của riêng mình. “Cháu đoán chắc mười mươi chuyện gì đã xảy ra rồi: Adam buồn chán đến phát cuồng rồi chứ gì! Chẳng phải thú vị lắm sao? Người anh trai đáng tin, đáng dựa và trầm tư ủ rũ của cháu cuối cùng cũng phát điên vì cuồng chân khi không có con tàu để sửa hay Thuyền trưởng để bám gót, thế là anh ấy tự mình đi tìm chút phiêu lưu kích thích. Cô có biết điều này chứng tỏ điều gì không, cô Iren?” Cô bé rưới si-rô ngọt lịm lên chồng bánh kếp, huýt sáo thích thú: “Vẫn còn hy vọng thay đổi cho tất cả chúng ta!”</p>
 
 <p class="para-en">Meanwhile, Iren had lost the ability to sit still. She paced around the furniture and between rooms. She wished she had her chains, or a sword, or a pistol. She went to the kitchen and tested the carving knife on her thumb. It was as dull as a doorknob.</p>
 
-<p class="para-vi-sub">Trong khi đó, Iren hoàn toàn mất đi sự bình thản. Cô bồn chồn đi đi lại lại quanh phòng khách, đảo mắt qua từng góc phòng. Cô ước gì mình đang nắm trong tay những sợi xích sắt quen thuộc, một thanh đoản kiếm, hay chí ít là một khẩu súng ngắn. Cô bước vào bếp, cầm con dao gọt hoa quả thử cứa nhẹ vào đầu ngón tay cái. Lưỡi dao cùn trơ chẳng khác nào tay nắm cửa.</p>
+<p class="para-vi-sub">Trong khi đó, Iren hoàn toàn mất đi sự bình thản. Cô bồn chồn đi đi lại lại quanh phòng khách, đảo mắt qua từng góc phòng. Cô ước gì mình đang nắm trong tay những sợi xích sắt quen thuộc, một thanh đoản kiếm, hay chí ít là một khẩu súng ngắn. Cô bước vào bếp, cầm con dao thái thịt thử cứa nhẹ vào đầu ngón tay cái. Lưỡi dao cùn trơ chẳng khác nào tay nắm cửa.</p>
 
 <p class="para-en">She was furious with herself. What had caused this utter collapse of vigilance and judgment? Edith and Adam might have been whisked away in the middle of the night, right out from under her nose. At that very moment, the Sphinx might be torturing them, or wheedling an eye into Adam’s head, or who knew what else.</p>
 
-<p class="para-vi-sub">Cô đang vô cùng tức giận với chính bản thân mình. Điều gì đã khiến sự cảnh giác và trực giác phòng vệ của cô suy sụp đến mức này? Edith và Adam hoàn toàn có thể đã bị bắt cóc ngay giữa đêm khuya, ngay dưới mũi cô mà cô không hề hay biết. Vào chính khoảnh khắc này, Nhân Sư có thể đang tra tấn họ dã man, hoặc đang khoét đầu Adam để cấy ghép một con mắt cơ khí quái đản, hay làm những điều kinh hoàng hơn thế.</p>
+<p class="para-vi-sub">Cô đang vô cùng tức giận với chính bản thân mình. Điều gì đã khiến sự cảnh giác và trực giác phòng vệ của cô suy sụp đến mức này? Edith và Adam hoàn toàn có thể đã bị bắt cóc ngay giữa đêm khuya, ngay dưới mũi cô mà cô không hề hay biết. Vào chính khoảnh khắc này, Nhân Sư có thể đang tra tấn họ dã man, hoặc đang khéo léo dụ dỗ để gắn một con mắt vào đầu Adam, hay làm những điều kinh hoàng hơn thế.</p>
 
 <p class="para-en">But somehow, it was Voleta’s alternative that seemed the more frightening. They had not been kidnapped but had crept off in the night. They had left her to look after Voleta and Senlin and the missing ship all on her own. Iren snapped the knife in two and threw the pieces into an open drawer.</p>
 
@@ -185,7 +186,7 @@
 
 <p class="para-en">The front door flew open, and Mister Winters entered the apartment backward, calling into the hall, “Leave it, Ferdinand. Leave it! No, you’re making it worse. Put the carpet down.” The mate closed the door, obviously exhausted, and was still leaning there when the amazon stormed across the room and turned her roughly around.</p>
 
-<p class="para-vi-sub">Cánh cửa chính bỗng bật mở, và Edith loạng choạng lùi bước bước vào trong căn hộ, miệng vẫn còn đang gắt gỏng vọng ra ngoài hành lang: “Thôi đi, Ferdinand! Đã bảo thôi ngay mà! Không, cậu chỉ đang làm mọi chuyện rối tung lên thôi! Hạ tấm thảm xuống!” Vị thuyền phó nhanh tay sập cửa lại, sắc mặt lộ rõ vẻ kiệt sức tột cùng. Cô vẫn còn đang tựa lưng thở dốc vào cánh cửa gỗ thì người nữ chiến binh khổng lồ đã lao sầm qua phòng khách và thô bạo túm lấy vai xoay người cô lại đối diện.</p>
+<p class="para-vi-sub">Cánh cửa chính bỗng bật mở, và Mister Winters loạng choạng lùi bước bước vào trong căn hộ, miệng vẫn còn đang gắt gỏng vọng ra ngoài hành lang: “Thôi đi, Ferdinand! Đã bảo thôi ngay mà! Không, cậu chỉ đang làm mọi chuyện rối tung lên thôi! Hạ tấm thảm xuống!” Vị thuyền phó nhanh tay sập cửa lại, sắc mặt lộ rõ vẻ kiệt sức tột cùng. Cô vẫn còn đang tựa lưng thở dốc vào cánh cửa gỗ thì người nữ chiến binh khổng lồ đã lao sầm qua phòng khách và thô bạo túm lấy vai xoay người cô lại đối diện.</p>
 
 <p class="para-en">She smelled like fresh air. Iren knew it the moment she put her hands on the mate’s shoulder and felt the cold on her clothes. She had been outside.</p>
 
@@ -193,7 +194,7 @@
 
 <p class="para-en">“You cannot leave me alone with this mess!” Iren said, gripping Mister Winters, her arms shivering with her barely constrained frustration. Iren resisted the powerful urge to shake the mate when she couldn’t even bring herself to look her in the eye.</p>
 
-<p class="para-vi-sub">“Cậu không thể tàn nhẫn bỏ mặc tôi một mình đối mặt với mớ hỗn độn này được!” Iren gằn giọng, siết chặt lấy bờ vai Edith, hai bàn tay run lên bần bật vì cơn giận dữ kìm nén đến cực độ. Cô phải dùng toàn bộ ý chí để ngăn bản thân không lay giật người thuyền phó khi thấy đối phương thậm chí còn không dám ngẩng đầu nhìn thẳng vào mắt mình.</p>
+<p class="para-vi-sub">“Cậu không thể tàn nhẫn bỏ mặc tôi một mình đối mặt với mớ hỗn độn này được!” Iren gằn giọng, siết chặt lấy bờ vai Mister Winters, hai bàn tay run lên bần bật vì cơn giận dữ kìm nén đến cực độ. Cô phải dùng toàn bộ ý chí để ngăn bản thân không lay giật người thuyền phó khi thấy đối phương thậm chí còn không dám ngẩng đầu nhìn thẳng vào mắt mình.</p>
 
 <p class="para-en">Voleta leapt up from the table, emitting a little symphony of soothing sounds, and flew to Iren’s side. She stroked and patted the amazon’s trembling arms as firmly as she would a horse. And by degrees, Iren released Edith and took a halting step back.</p>
 
@@ -211,7 +212,8 @@
 
 <p class="para-vi-sub">Voleta cau mày nhìn ra khoảng trống phía sau cánh cửa đóng kín, cất tiếng hỏi: “Adam đâu rồi?”</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Relaying the ordeal took some time, long enough for them to work their way through the doughy plateau of pancakes, which they devoured as a crew, united, and with a solemnity appropriate to the subject at hand. For the rest of her life, Edith would associate pancakes with grief and sadness, and would endeavor never to eat them again.</p>
 
@@ -235,23 +237,23 @@
 
 <p class="para-en">“But it’s hopeful, I think, that these sparkling men—”</p>
 
-<p class="para-vi-sub">“Nhưng cháu tin vẫn còn hy vọng, có lẽ đám Vệ binh Ánh sáng đó…”</p>
+<p class="para-vi-sub">“Nhưng cháu tin vẫn còn hy vọng, có lẽ đám người đàn ông lấp lánh đó…”</p>
 
 <p class="para-en">“<em>Sparking</em> men,” Edith corrected.</p>
 
-<p class="para-vi-sub">“Đội Lumenguard,” Edith khẽ đính chính.</p>
+<p class="para-vi-sub">“Những người đàn ông <i>phóng tia lửa</i>,” Edith khẽ đính chính.</p>
 
 <p class="para-en">“I like my name better. Perhaps they are pretending. Which means they need him for something,” Voleta said, pouring the mate another teacup of rum.</p>
 
-<p class="para-vi-sub">“Cháu thích gọi họ là đám phóng sét hơn! Có lẽ bọn chúng đang toan tính một kế hoạch nào đó. Điều ấy đồng nghĩa với việc bọn chúng đang cần anh ấy cho một mục đích hệ trọng,” Voleta nói, chu đáo rót thêm một chén rượu rum vào cốc trà nguội cho thuyền phó.</p>
+<p class="para-vi-sub">“Cháu thích gọi họ là đám người đàn ông lấp lánh hơn! Có lẽ bọn chúng đang toan tính một kế hoạch nào đó. Điều ấy đồng nghĩa với việc bọn chúng đang cần anh ấy cho một mục đích hệ trọng,” Voleta nói, chu đáo rót thêm một chén rượu rum vào cốc trà nguội cho thuyền phó.</p>
 
 <p class="para-en">Edith downed half the pour in one gulp. “The worst part is, I don’t know how we’ll ever rescue him. I’ve never seen such terrifying weapons, and they all have spyglasses that can see through the fog. And I have no idea where they took him, or what those fortifications look like, but judging by how they talked, I imagine there are a considerable number of them.” She skewered the last pieces of pancake onto her fork, and before stuffing the unwanted morsel into her mouth, said, “We will of course still try.”</p>
 
-<p class="para-vi-sub">Edith bưng cốc nốc cạn nửa ly chỉ trong một ngụm lớn. “Điều tồi tệ nhất là, tôi hoàn toàn bất lực không biết làm cách nào để giải cứu cậu ấy. Tôi chưa từng chứng kiến thứ vũ khí nào khủng khiếp và uy lực đến thế, và tất cả bọn chúng đều trang bị ống ngắm nhìn xuyên qua màn mây mù. Tôi thậm chí không biết chúng đã áp giải cậu ấy đi đâu, hay căn cứ pháo đài của chúng kiên cố ra sao, nhưng qua cách đối thoại, tôi đoán quân số của chúng vô cùng đông đảo.” Cô dùng nĩa cắm mạnh vào miếng bánh kếp cuối cùng trên đĩa, cay đắng nói tiếp: “Nhưng dĩ nhiên chúng ta bắt buộc vẫn phải liều mạng thử một phen.”</p>
+<p class="para-vi-sub">Edith bưng cốc nốc cạn nửa ly chỉ trong một ngụm lớn. “Điều tồi tệ nhất là, tôi hoàn toàn bất lực không biết làm cách nào để giải cứu cậu ấy. Tôi chưa từng chứng kiến thứ vũ khí nào khủng khiếp và uy lực đến thế, và tất cả bọn chúng đều có kính viễn vọng nhìn xuyên qua màn mây mù. Tôi thậm chí không biết chúng đã áp giải cậu ấy đi đâu, hay căn cứ pháo đài của chúng kiên cố ra sao, nhưng qua cách đối thoại, tôi đoán quân số của chúng vô cùng đông đảo.” Cô dùng nĩa cắm mạnh vào miếng bánh kếp cuối cùng trên đĩa, cay đắng nói tiếp: “Nhưng dĩ nhiên chúng ta bắt buộc vẫn phải liều mạng thử một phen.”</p>
 
 <p class="para-en">“Don’t be ridiculous,” Voleta said quickly. “Is there any reason to throw our lives away just to prove to my brother, who might never find out, exactly how much we all liked him?” Voleta looked to Iren for an answer, and the amazon shook her head minutely. “Whose idea was it that he go with them?”</p>
 
-<p class="para-vi-sub">“Đừng có nói chuyện bốc đồng thế chứ,” Voleta gạt đi. “Chẳng có lý do gì để chúng ta lao đầu vào chỗ chết chỉ nhằm chứng minh cho một người anh trai — kẻ thậm chí có khi chẳng bao giờ biết được — rằng tất cả chúng ta yêu thương anh ấy đến nhường nào! Cô nghĩ xem, rốt cuộc ai là người đã chủ động đưa ra quyết định chấp nhận đi theo bọn chúng?”</p>
+<p class="para-vi-sub">“Đừng có nói chuyện lố bịch thế chứ,” Voleta gạt đi. “Chẳng có lý do gì để chúng ta lao đầu vào chỗ chết chỉ nhằm chứng minh cho một người anh trai — kẻ thậm chí có khi chẳng bao giờ biết được — rằng tất cả chúng ta yêu thương anh ấy đến nhường nào! Voleta nhìn sang Iren tìm câu trả lời, và nữ chiến binh khẽ lắc đầu. Cô nghĩ xem, rốt cuộc ai là người đã chủ động đưa ra quyết định chấp nhận đi theo bọn chúng?”</p>
 
 <p class="para-en">“His. I was ready to make a fight of it.”</p>
 
@@ -259,7 +261,7 @@
 
 <p class="para-en">“Then it’s a good thing he was there.” Voleta had begun to balance her chair on the edge of the back legs. She sawed on the edge absentmindedly. Still, this was as serious as any of them had ever seen her, and it made Edith uneasy, or rather it made her fully conscious of how terribly she had failed her friends.</p>
 
-<p class="para-vi-sub">“Thế thì thật may mắn là anh ấy đã kịp thời ngăn cô lại.” Voleta bắt đầu đung đưa chiếc ghế tựa trên hai chân sau, ánh mắt lơ đễnh nhìn xuống mép bàn. Dù vậy, đây là dáng vẻ nghiêm nghị và chín chắn nhất mà bất kỳ ai từng thấy ở cô bé, và điều đó khiến Edith càng thêm nhói lòng, nhận thức sâu sắc về việc bản thân đã phụ bạc lòng tin của những người bạn đồng hành tồi tệ đến mức nào.</p>
+<p class="para-vi-sub">“Thế thì thật may mắn là anh ấy đã kịp thời ngăn cô lại.” Voleta bắt đầu đung đưa chiếc ghế tựa trên hai chân sau, cưa qua cưa lại mép ghế một cách đãng trí. Dù vậy, đây là dáng vẻ nghiêm nghị và chín chắn nhất mà bất kỳ ai từng thấy ở cô bé, và điều đó khiến Edith càng thêm nhói lòng, nhận thức sâu sắc về việc bản thân đã phụ bạc lòng tin của những người bạn đồng hành tồi tệ đến mức nào.</p>
 
 <p class="para-en">The mate wiped her mouth and looked Voleta dead in the eye. “I just want to be clear. I realize that your brother traded his freedom for my life, and I will do everything in my power to be worthy of his sacrifice.”</p>
 
@@ -271,15 +273,15 @@
 
 <p class="para-en">“Yes. He did. He said …” Edith cleared her throat and recited the words she’d decided on during the long ride back without him.</p>
 
-<p class="para-vi-sub">“Có. Cậu ấy có nhắn lại… Cậu ấy bảo…” Edith hắng giọng ngập ngừng, rồi đọc lại những lời trăn trối mà cô đã đinh ninh chuẩn bị suốt chặng đường cô độc trở về.</p>
+<p class="para-vi-sub">“Có. Cậu ấy có nhắn lại… Cậu ấy bảo…” Edith hắng giọng ngập ngừng, rồi đọc lại những lời mà cô đã quyết định sẵn suốt chặng đường cô độc trở về.</p>
 
 <p class="para-en">The feet of Voleta’s chair came down with a bang. “He said he loved me?” She stared so incredulously that Edith had to look away. “Mister Winters, I believe you. But I want you to know that you’re not going to hurt my feelings. Did he say anything else, anything at all?”</p>
 
-<p class="para-vi-sub">Bốn chân chiếc ghế của Voleta đột ngột đập mạnh xuống sàn gỗ. “Anh ấy nói yêu thương em tha thiết ư?” Cô bé trừng mắt nhìn Edith với vẻ hoài nghi sâu sắc đến mức khiến nữ thuyền phó phải bối rối ngoảnh mặt đi chỗ khác. “Mister Winters, cháu rất kính trọng cô. Nhưng cháu muốn cô hiểu rằng cháu không dễ bị tổn thương bởi sự thật đâu. Anh ấy thực sự đã nói những gì? Bất cứ điều gì, dù là kỳ quặc nhất?”</p>
+<p class="para-vi-sub">Bốn chân chiếc ghế của Voleta đột ngột đập mạnh xuống sàn gỗ. “Anh ấy nói yêu thương em tha thiết ư?” Cô bé trừng mắt nhìn Edith với vẻ hoài nghi sâu sắc đến mức khiến Edith phải bối rối ngoảnh mặt đi chỗ khác. “Mister Winters, cháu tin cô. Nhưng cháu muốn cô hiểu rằng cháu không dễ bị tổn thương bởi sự thật đâu. Anh ấy thực sự đã nói những gì? Bất cứ điều gì, dù là kỳ quặc nhất?”</p>
 
 <p class="para-en">Edith looked unhappy, though she was very appreciative of Voleta’s diplomacy. “He said, ‘Tell the little owl not to forget my birthday.’”</p>
 
-<p class="para-vi-sub">Edith thoáng lộ vẻ lúng túng trước sự tinh quái sắc sảo của cô bé. “Cậu ấy nói: ‘Nhắn con cú nhỏ ấy đừng có mà quên ngày sinh nhật của tôi.’”</p>
+<p class="para-vi-sub">Edith thoáng lộ vẻ lúng túng trước sự khéo léo ngoại giao của cô bé. “Cậu ấy nói: ‘Nhắn con cú nhỏ ấy đừng có mà quên ngày sinh nhật của tôi.’”</p>
 
 <p class="para-en">Voleta rolled her eyes in relief. “Oh, he’s fine.”</p>
 
@@ -287,7 +289,7 @@
 
 <p class="para-en">The Steam Pipe had all but gagged them. Rodion, the rogue organist and unabashed pimp of the Pipe, seldom missed an opportunity to gloat over their debt. He especially enjoyed leering at Voleta in front of Adam, knowing there was nothing the boy could do to stop it. Adam had no illusions that this lecherous display was done to bait him, but knowing this did little to lessen his rage. Voleta grew quite accustomed to seeing her brother red-faced and shaking with the exercise of self-control.</p>
 
-<p class="para-vi-sub">Những ngày tháng ở cảng Windsock từng là địa ngục giam cầm bóp nghẹt cuộc đời họ. Rodion — gã nhạc công phong cầm xảo quyệt và là tên bảo kê trơ trẽn của nhà hát — hiếm khi bỏ lỡ cơ hội nào để đem món nợ khổng lồ ra đe dọa họ. Hắn đặc biệt khoái trá buông những ánh nhìn dâm ô trắng trợn về phía Voleta ngay trước mặt Adam, thừa hiểu rằng chàng trai trẻ chẳng thể làm gì để chống lại quyền lực của hắn. Adam thừa biết những trò bẩn thỉu ấy được bày ra cốt để khiêu khích cậu manh động, nhưng nhận thức đó chẳng giúp ích được gì trong việc dập tắt cơn thịnh nộ uất ức. Voleta đã quá quen với hình ảnh người anh trai siết chặt nắm đấm đến trắng bệch, cả người run lên bần bật vì phải nghiến răng kìm chế bản thân.</p>
+<p class="para-vi-sub">Quán Steam Pipe suýt nữa đã bóp nghẹt họ. Rodion — gã nhạc công phong cầm xảo quyệt và là tên bảo kê trơ trẽn của nhà hát — hiếm khi bỏ lỡ cơ hội nào để đem món nợ khổng lồ ra đe dọa họ. Hắn đặc biệt khoái trá buông những ánh nhìn dâm ô trắng trợn về phía Voleta ngay trước mặt Adam, thừa hiểu rằng chàng trai trẻ chẳng thể làm gì để chống lại quyền lực của hắn. Adam thừa biết những trò bẩn thỉu ấy được bày ra cốt để khiêu khích cậu manh động, nhưng nhận thức đó chẳng giúp ích được gì trong việc dập tắt cơn thịnh nộ uất ức. Voleta đã quá quen với hình ảnh người anh trai siết chặt nắm đấm đến trắng bệch, cả người run lên bần bật vì phải nghiến răng kìm chế bản thân.</p>
 
 <p class="para-en">If ever Adam were foolish enough to plead for a moment of privacy with his sister, Rodion would straightaway reply: “Privacy is available at an hourly rate.”</p>
 
@@ -307,19 +309,19 @@
 
 <p class="para-en">It was wholly coincidence that Adam was at the Steam Pipe the night it happened. Finn Goll had sent him to deliver sixty bottles of sparkling wine to Rodion’s cellar, and it was only by chance that Adam arrived with the cargo between performances when Voleta wasn’t up on her swing.</p>
 
-<p class="para-vi-sub">Đó hoàn toàn là sự ngẫu nhiên khi Adam có mặt tại cảng Windsock vào đêm hôm đó. Finn Goll sai cậu vận chuyển sáu mươi chai vang sủi bọt tới giao cho hầm rượu của Rodion, và tình cờ là chuyến giao hàng ấy lại rơi đúng vào khoảng thời gian nghỉ giữa hai suất diễn — thời điểm hiếm hoi Voleta không phải treo mình lơ lửng trên thanh xà đu nhào lộn.</p>
+<p class="para-vi-sub">Đó hoàn toàn là sự ngẫu nhiên khi Adam có mặt tại quán Steam Pipe vào đêm hôm đó. Finn Goll sai cậu vận chuyển sáu mươi chai vang sủi bọt tới giao cho hầm rượu của Rodion, và tình cờ là chuyến giao hàng ấy lại rơi đúng vào khoảng thời gian nghỉ giữa hai suất diễn — thời điểm hiếm hoi Voleta không phải treo mình lơ lửng trên thanh xà đu nhào lộn.</p>
 
 <p class="para-en">Adam had just finished moving the crates of wine and was in the process of offering his sister some stiff salutation, when a boy sweeping the trodden-on bills and peanut shells from the bleachers spoke the magic word <em>fire</em> and a panic was born.</p>
 
-<p class="para-vi-sub">Adam vừa chuyển xong các kiện rượu và đang ngập ngừng định cất lời hỏi thăm em gái, thì một cậu bé quét dọn rác trên khán đài bỗng thét lên từ ngữ ma quái: “<i>Cháy rồi!</i>” — và sự hoảng loạn lập tức bùng nổ như ong vỡ tổ.</p>
+<p class="para-vi-sub">Adam vừa chuyển xong các kiện rượu và đang ngập ngừng định cất lời hỏi thăm em gái, thì một cậu bé quét dọn những tờ rơi bị giẫm nát và vỏ đậu phộng trên khán đài bỗng thét lên từ ngữ ma quái: “<i>Cháy rồi!</i>” — và sự hoảng loạn lập tức bùng nổ như ong vỡ tổ.</p>
 
 <p class="para-en">Rodion’s cape was heroically enlivened by his dash for the exit. He was the first out, but chorus and crew followed close behind. Only Adam and Voleta lingered, pressing into the stage curtains for cover and peering about for any sign of the fire’s progress. For the moment, there was only a little smoke.</p>
 
-<p class="para-vi-sub">Tà áo choàng của Rodion bay phần phật khi hắn hèn hạ co giò lao thục mạng về phía lối thoát hiểm. Hắn là kẻ tháo chạy đầu tiên, và đoàn vũ nữ cùng thủy thủ đoàn bám sát ngay phía sau. Chỉ có Adam và Voleta nán lại, nép mình sau tấm rèm nhung sân khấu nặng nề để tìm điểm tựa và ngó nghiêng quan sát hướng bốc hỏa. Lúc ấy, mới chỉ có vài làn khói đen cuộn lên.</p>
+<p class="para-vi-sub">Tà áo choàng của Rodion bay phần phật đầy hào hùng khi hắn lao thục mạng về phía lối thoát hiểm. Hắn là kẻ tháo chạy đầu tiên, và đoàn hợp xướng cùng đội ngũ sân khấu bám sát ngay phía sau. Chỉ có Adam và Voleta nán lại, nép mình sau tấm rèm nhung sân khấu nặng nề để tìm điểm tựa và ngó nghiêng quan sát hướng bốc hỏa. Lúc ấy, mới chỉ có vài làn khói đen cuộn lên.</p>
 
 <p class="para-en">Taking his sister by her arms, Adam wasted no time telling her what he had learned from his pickpocket expeditions. “If I don’t make it back, you have to know when to look for me. It isn’t enough to have a place; we have to have a time as well. Otherwise one of us might end up sitting around for the rest of our lives, waiting for the other.”</p>
 
-<p class="para-vi-sub">Nắm chặt lấy cánh tay em gái, Adam lập tức dồn dập truyền đạt mọi kinh nghiệm sinh tồn mà cậu đúc rút được: “Nếu sau này anh gặp chuyện bất trắc không quay lại được, em nhất định phải biết lúc nào và ở đâu để tìm anh. Chỉ hẹn địa điểm thôi là chưa đủ; chúng ta bắt buộc phải ấn định cả thời gian cụ thể nữa. Bằng không thể nào một trong hai đứa cũng sẽ phải ngồi chờ đợi mòn mỏi suốt cả đời trong vô vọng.”</p>
+<p class="para-vi-sub">Nắm chặt lấy cánh tay em gái, Adam lập tức dồn dập kể cho cô nghe những gì cậu học được từ những chuyến móc túi: “Nếu sau này anh gặp chuyện bất trắc không quay lại được, em nhất định phải biết lúc nào và ở đâu để tìm anh. Chỉ hẹn địa điểm thôi là chưa đủ; chúng ta bắt buộc phải ấn định cả thời gian cụ thể nữa. Bằng không thể nào một trong hai đứa cũng sẽ phải ngồi chờ đợi mòn mỏi suốt cả đời trong vô vọng.”</p>
 
 <p class="para-en">“You’re not coming back?” Her stage makeup embellished the widening of her eyes.</p>
 
@@ -343,7 +345,7 @@
 
 <p class="para-en">“I have a plan,” he said, and was about to say more when they heard a soft chime behind them.</p>
 
-<p class="para-vi-sub">“Anh đã có sẵn một kế hoạch tẩu thoát rồi,” cậu quả quyết, và toan dặn dò thêm thì một tiếng kim loại chát chúa bất thình lình vang lên ngay sau gáy hai người.</p>
+<p class="para-vi-sub">“Anh đã có sẵn một kế hoạch tẩu thoát rồi,” cậu quả quyết, và toan dặn dò thêm thì một tiếng chuông khẽ vang lên ngay sau lưng hai người.</p>
 
 <p class="para-en">Neither of them had heard the anvil-faced amazon sneak up on them, but she had, and she stood now very close indeed, a pail of sand hanging from either hand. Voleta bleated with surprise, and the giantess, girded with her piles of chains, sucked in a great gust of air, and bellowed in their faces: “Fire!”</p>
 
@@ -353,7 +355,8 @@
 
 <p class="para-vi-sub">Voleta và Adam cắm đầu cắm cổ lao thục mạng ra phía cửa thoát hiểm hệt như hai con mèo bị giật mình kinh hoàng.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">“It’s funny,” Voleta said as Iren rose and began to clear the dishes to the galley. “It was easier to get along when we couldn’t talk to each other.”</p>
 
@@ -361,7 +364,7 @@
 
 <p class="para-en">“Was there a fire?” Edith asked, and valiantly stifled a yawn. Her lack of sleep was catching up with her at last. She dosed her cold coffee with a spot of rum.</p>
 
-<p class="para-vi-sub">“Vụ cháy năm đó có lớn không?” Edith hỏi, cố nén một cái ngáp dài mệt mỏi. Cơn thiếu ngủ sau chuyến thám hiểm bám vách đá thót tim cuối cùng cũng ập đến bủa vây lấy cô. Cô rót thêm một chút rượu rum vào tách cà phê đã nguội tanh.</p>
+<p class="para-vi-sub">“Có vụ cháy thật không?” Edith hỏi, cố nén một cái ngáp dài mệt mỏi. Cơn thiếu ngủ sau chuyến thám hiểm bám vách đá thót tim cuối cùng cũng ập đến bủa vây lấy cô. Cô rót thêm một chút rượu rum vào tách cà phê đã nguội tanh.</p>
 
 <p class="para-en">“Smoke mostly,” Iren said, dropping the plates heavily into the sink. “Someone dropped a cigar on a rug.”</p>
 
@@ -373,7 +376,7 @@
 
 <p class="para-en">“He never had a chance to tell me, but it wasn’t long after that he came home wearing the patch. I told him I didn’t want to hear any more plans after that. He got a little more conservative then.”</p>
 
-<p class="para-vi-sub">“Con bé chưa bao giờ có cơ hội giãi bày với tôi, nhưng không lâu sau biến cố đó, cậu ấy trở về nhà với một bên mắt bị hỏng phải dùng băng che kín. Tôi đã cảnh cáo cậu ấy từ nay về sau dẹp ngay mấy cái kế hoạch phiêu lưu ngông cuồng ấy đi. Kể từ dạo đó, cậu ấy có vẻ cẩn trọng và chín chắn hơn đôi chút.”</p>
+<p class="para-vi-sub">“Anh ấy chưa bao giờ có cơ hội giãi bày với tôi, nhưng không lâu sau biến cố đó, cậu ấy trở về nhà với miếng che mắt. Tôi đã cảnh cáo cậu ấy từ nay về sau dẹp ngay mấy cái kế hoạch phiêu lưu ngông cuồng ấy đi. Kể từ dạo đó, cậu ấy có vẻ cẩn trọng và chín chắn hơn đôi chút.”</p>
 
 <p class="para-en">Scouring the dishes, Iren could not stop picturing herself as Voleta had described her. She had been an ogre. A terror. Not a person, but a presence. But look at her now: She was washing dishes like a regular person. With hands warming in the sudsy water, she marveled at her new life. It was a miracle they had brought her, a miracle they had forgiven her, a miracle that they liked her. She mustn’t forget how fortunate she was.</p>
 
@@ -381,7 +384,7 @@
 
 <p class="para-en">She turned around, her arms covered in bubbles to the elbows, and said to the table, “I’m sorry for all of that. And for this last time, and for the next time I get angry.” Then she went back to the wash. Edith and Voleta shared a shrug, both confused but not unpleasantly so.</p>
 
-<p class="para-vi-sub">Cô xoay người lại, hai cánh tay bám đầy bọt xà phòng trắng xóa đến tận cùi chỏ, cất lời chân thành với hai người ngồi bên bàn ăn: “Tôi thành thật xin lỗi vì cơn nóng nảy ban nãy. Cả vì những lần mất bình tĩnh trước đây, và cho cả những lần tôi lỡ nổi đóa trong tương lai nữa.” Nói xong, cô lẳng lặng quay lại tiếp tục công việc bên bồn rửa. Edith và Voleta nhìn nhau khẽ nhún vai, cả hai đều thoáng bối rối nhưng lòng ngập tràn sự ấm áp nhẹ nhõm.</p>
+<p class="para-vi-sub">Cô xoay người lại, hai cánh tay bám đầy bọt xà phòng trắng xóa đến tận cùi chỏ, cất lời chân thành với hai người ngồi bên bàn ăn: “Tôi thành thật xin lỗi vì tất cả những chuyện đó. Cả vì lần vừa rồi, và cho cả lần tới khi tôi nổi giận nữa.” Nói xong, cô lẳng lặng quay lại tiếp tục công việc bên bồn rửa. Edith và Voleta nhìn nhau khẽ nhún vai, cả hai đều thoáng bối rối nhưng lòng ngập tràn sự ấm áp nhẹ nhõm.</p>
 
 <p class="para-en">Voleta carried the last evidence of breakfast to the kitchen, her feet splashing in the puddle of soapy water Iren had driven from the sink. “My point is, I think his talking about birthdays again means he has something in mind for those Tower sitters. Maybe he means to rob them. I don’t know. I’ll have to ask him on his birthday.”</p>
 
@@ -397,7 +400,7 @@
 
 <p class="para-en">Edith was amazed by Voleta’s calm acceptance, and the pragmatic part of her wanted to argue for what an unlikely scenario that was. Did Voleta really expect her brother to slip away from his captors, somehow descend the entire length of the Tower, and appear at Owl Gate in time for his birthday? While not impossible, it seemed a slender chance. But then, what good were clear eyes in the face of bad odds? And who was she to throw cold water on a young woman’s hope?</p>
 
-<p class="para-vi-sub">Edith không khỏi kinh ngạc trước sự điềm tĩnh và niềm tin son sắt của Voleta, và phần lý trí thực tế trong cô toan lên tiếng phân tích xem kịch bản ấy mong manh đến nhường nào. Liệu Voleta có thực sự kỳ vọng người anh trai một mắt của mình sẽ qua mặt được đội quân Lumenguard trang bị súng điện, tự lực leo bám ngược xuống hàng ngàn thước vách đá dựng đứng của Tháp Babel, và xuất hiện nguyên vẹn tại Cổng Cú đúng vào ngày sinh nhật hay không? Dù không phải là điều bất khả thi tuyệt đối, nhưng xác suất thành công là quá đỗi nhỏ nhoi. Nhưng rồi, sự hoài nghi cay nghiệt thì có ích gì trước nghịch cảnh ngặt nghèo này? Và cô là ai mà lại nhẫn tâm dội một gáo nước lạnh vào niềm tin trong sáng của một thiếu nữ chứ?</p>
+<p class="para-vi-sub">Edith không khỏi kinh ngạc trước sự điềm tĩnh và niềm tin son sắt của Voleta, và phần lý trí thực tế trong cô toan lên tiếng phân tích xem kịch bản ấy mong manh đến nhường nào. Liệu Voleta có thực sự kỳ vọng người anh trai một mắt của mình sẽ thoát khỏi tay những kẻ bắt giữ mình, tự lực leo bám ngược xuống hàng ngàn thước vách đá dựng đứng của Tháp Babel, và xuất hiện nguyên vẹn tại Cổng Cú đúng vào ngày sinh nhật hay không? Dù không phải là điều bất khả thi tuyệt đối, nhưng xác suất thành công là quá đỗi nhỏ nhoi. Nhưng rồi, sự hoài nghi cay nghiệt thì có ích gì trước nghịch cảnh ngặt nghèo này? Và cô là ai mà lại nhẫn tâm dội một gáo nước lạnh vào niềm tin trong sáng của một thiếu nữ chứ?</p>
 
 <p class="para-en">“Voleta, as long as we’re together, I promise we’ll spend Adam’s birthday at the gate. And I’m very sure he will do everything in his power to keep the appointment.” Edith stood, her exhaustion making the simple act laborious. “Now, if no one minds, I need a nap.”</p>
 
@@ -409,11 +412,11 @@
 
 <p class="para-en">“We’ll dispense with the calisthenics this morning,” Edith said, leaning upon the open doorway of her bedroom. The rum that had first warmed her limbs now filled them with a pleasant weight. From where she stood, she could see her bed: the too-plump mattress, the tufted headboard, fortified with half a dozen pillows, and the sheets as soft as clover.</p>
 
-<p class="para-vi-sub">“Chúng ta sẽ tạm hủy buổi tập thể dục hôm nay vậy,” Edith mệt mỏi đáp, tựa người vào khung cửa phòng ngủ đang mở. Tách cà phê pha rượu rum ban nãy vừa làm ấm các thớ cơ bắp, giờ đây lại kéo toàn bộ cơ thể cô chìm sâu vào một cơn buồn ngủ rã rời êm ái. Từ ngưỡng cửa, cô có thể nhìn thấy chiếc giường quen thuộc: tấm đệm lông vũ dày cộm, phần đầu giường bọc nệm múi êm ái cùng bộ ga trải giường mềm mại thơm tho.</p>
+<p class="para-vi-sub">“Chúng ta sẽ tạm hủy buổi tập thể dục hôm nay vậy,” Edith mệt mỏi đáp, tựa người vào khung cửa phòng ngủ đang mở. Tách cà phê pha rượu rum ban nãy vừa làm ấm các thớ cơ bắp, giờ đây lại kéo toàn bộ cơ thể cô chìm sâu vào một cơn buồn ngủ rã rời êm ái. Từ ngưỡng cửa, cô có thể nhìn thấy chiếc giường quen thuộc: tấm đệm lông vũ dày cộm, phần đầu giường bọc nệm múi êm ái được gia cố bằng nửa tá gối, cùng bộ ga trải giường mềm như cỏ ba lá.</p>
 
 <p class="para-en">A single, sharp rap at the apartment door heralded the entrance of the red-breasted stag. Byron quick-marched into their living area, his epaulets neatly combed, his gloves in hand, and his nose in the air.</p>
 
-<p class="para-vi-sub">Một tiếng gõ cửa đanh gọn và dứt khoát vang lên báo hiệu sự xuất hiện của gã người hươu mặc quân phục đỏ thẫm. Byron sải bước quân hành đĩnh đạc tiến thẳng vào phòng khách của họ, ve áo chải chuốt phẳng phiu, hai tay cầm đôi găng trắng và chiếc mõm dài hếch lên đầy vẻ kiêu kỳ.</p>
+<p class="para-vi-sub">Một tiếng gõ cửa đanh gọn và dứt khoát vang lên báo hiệu sự xuất hiện của gã người hươu mặc quân phục đỏ thẫm. Byron sải bước quân hành đĩnh đạc tiến thẳng vào phòng khách của họ, cầu vai chải chuốt phẳng phiu, hai tay cầm đôi găng trắng và chiếc mõm dài hếch lên đầy vẻ kiêu kỳ.</p>
 
 <p class="para-en">“All right,” Byron said, surveying the room. “The master is waiting. Where’s Adam?”</p>
 

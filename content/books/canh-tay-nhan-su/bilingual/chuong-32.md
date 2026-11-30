@@ -4,9 +4,9 @@
 
 <div class="epigraph">
   <p class="para-en">It is by studying the Sphinx that we realize all wonder is seasoned with dread, all courage is tinctured with fear, all wisdom is the fermentation of folly.</p>
-  <p class="para-vi-sub"><i>Chính bằng việc nghiên cứu Nhân Sư mà chúng ta nhận ra rằng mọi sự kỳ diệu đều phảng phất nỗi sợ hãi, mọi lòng dũng cảm đều nhuốm màu hoảng loạn, và mọi sự khôn ngoan đều là sự lên men của sự dại khờ.</i></p>
+  <p class="para-vi-sub">Chính bằng việc nghiên cứu Nhân Sư mà chúng ta nhận ra rằng mọi sự kỳ diệu đều phảng phất nỗi sợ hãi, mọi lòng dũng cảm đều nhuốm màu hoảng loạn, và mọi sự khôn ngoan đều là sự lên men của sự dại khờ.</p>
   <p class="para-en attribution">—<em>The Myth of the Sphinx: A Historical Analysis</em> by Saavedra</p>
-  <p class="para-vi-sub attribution"><i>Theo Huyền thoại về Nhân Sư: Khảo cứu Lịch sử, Saavedra</i></p>
+  <p class="para-vi-sub attribution">—<i>Huyền thoại về Nhân Sư: Khảo cứu Lịch sử</i> by Saavedra</p>
 </div>
 
 <p class="para-en">The fact that the librarian was a cat came as something of a surprise. The orange-and-white tabby was not an amalgam of animal and engine like Byron; he was entirely feline, from whisker to paw. He neither spoke nor was he arrayed in any finery. The pattern of his fur suggested a map, though not of any particular nation. He seemed, as with many of his kin, to embody a self-contained dignity that could neither be questioned nor explained.</p>
@@ -75,11 +75,11 @@
 
 <p class="para-en">Senlin unrolled it and read the neatly written title aloud, “<em>Zoetropes and Magic Lanterns: An Introduction to Moving Stills</em>.” Senlin turned to the Sphinx, and using his best beseeching and reasonable tone, said, “I can’t help but notice this title begins with a <em>Z</em>. I sincerely hope you haven’t just chosen an inconvenient book to test my patience.” The Sphinx made no reply. Senlin wished that the man would remove his mask so that he might see whether the Sphinx was smiling, glaring, or falling asleep.</p>
 
-<p class="para-vi-sub">Senlin mở mảnh giấy ra và đọc lớn dòng chữ được viết nắn nót: “<i>Kính vạn hoa và Đèn ma thuật: Nhập môn về Ảnh tĩnh chuyển động</i>.” Senlin quay sang phía Nhân Sư, dùng giọng điệu nhã nhặn và hợp lý nhất để chất vấn: “Tôi không thể không nhận ra nhan đề này bắt đầu bằng chữ cái cuối bảng chữ cái. Tôi thực sự hy vọng ngài không cố tình chọn một cuốn sách hóc búa chỉ để thử thách lòng kiên nhẫn của tôi đấy chứ?” Nhân Sư không buồn đáp lại. Senlin ước gì chiếc mặt nạ gương lõm kia được tháo bỏ để anh biết liệu đối phương đang mỉm cười giễu cợt, trừng mắt đe dọa, hay thực chất chỉ đang thiếp ngủ bên dưới lớp áo choàng.</p>
+<p class="para-vi-sub">Senlin mở mảnh giấy ra và đọc lớn dòng chữ được viết nắn nót: “<i>Trống xoay hình động và Đèn ma thuật: Nhập môn về Ảnh tĩnh chuyển động</i>.” Senlin quay sang phía Nhân Sư, dùng giọng điệu nhã nhặn và hợp lý nhất để chất vấn: “Tôi không thể không nhận ra nhan đề này bắt đầu bằng chữ <i>Z</i>. Tôi thực sự hy vọng ngài không cố tình chọn một cuốn sách hóc búa chỉ để thử thách lòng kiên nhẫn của tôi đấy chứ?” Nhân Sư không buồn đáp lại. Senlin ước gì chiếc mặt nạ gương lõm kia được tháo bỏ để anh biết liệu đối phương đang mỉm cười giễu cợt, trừng mắt đe dọa, hay thực chất chỉ đang thiếp ngủ bên dưới lớp áo choàng.</p>
 
 <p class="para-en">Byron patted the top of the pack in Senlin’s arms to bring the captain’s attention back around. “Just follow the librarian, and you’ll get there soon enough. Now, I am saddened to have to say this to a grown man, but I feel it is quite necessary given your history of crippling intoxication. You must not eat the cat food.”</p>
 
-<p class="para-vi-sub">Byron vỗ nhẹ lên đỉnh chiếc ba lô trên tay Senlin để kéo sự chú ý của anh trở lại. “Chỉ cần bám sát người thủ thư, anh sẽ tới nơi sớm thôi. Giờ thì, tôi rất lấy làm tiếc khi phải dặn dò điều này với một người đàn ông trưởng thành, nhưng nhìn lại tiền sử ngập chìm trong men rượu và ảo giác của anh, tôi thấy nó hoàn toàn cần thiết: Anh tuyệt đối không được ăn thức ăn của mèo.”</p>
+<p class="para-vi-sub">Byron vỗ nhẹ lên đỉnh chiếc ba lô trên tay Senlin để kéo sự chú ý của anh trở lại. “Chỉ cần bám sát người thủ thư, anh sẽ tới nơi sớm thôi. Giờ thì, tôi rất lấy làm tiếc khi phải dặn dò điều này với một người đàn ông trưởng thành, nhưng nhìn lại tiền sử nghiện Crumb trầm trọng của anh, tôi thấy nó hoàn toàn cần thiết: Anh tuyệt đối không được ăn thức ăn của mèo.”</p>
 
 <p class="para-en">“I’m sorry?”</p>
 
@@ -113,7 +113,8 @@
 
 <p class="para-vi-sub">“Nói chuyện với anh chẳng khác nào đang nhai đi nhai lại với một con vẹt, đúng không Edith?” Byron càu nhàu.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">“Ignore him,” Edith said to Senlin as she helped feed his shock-stiffened arms through the straps of his pack. She turned him about and adjusted the buckles at his shoulders. “You should always take more than you need. Captain Lee told me about how he fetched a book once. He was gone no longer than a few days, a week at most.” She straightened his shirtfront, her touch soothing him. “You’re sure you want to keep your coat on? There’ll be no one to see you. You could even leave your shirttail out, if you like.”</p>
 
@@ -121,7 +122,7 @@
 
 <p class="para-en">“Madness.” Senlin smiled.</p>
 
-<p class="para-vi-sub">“Thật kỳ cục,” Senlin khẽ mỉm cười.</p>
+<p class="para-vi-sub">“Điên rồ.” Senlin khẽ mỉm cười.</p>
 
 <p class="para-en">“Would you please empty your pockets?” the Sphinx said, gliding across the polished marble. “You should keep <em>The Brick Layer’s Granddaughter</em> with you, but give everything else to me.”</p>
 
@@ -133,7 +134,7 @@
 
 <p class="para-en">The Sphinx seemed taller now. Senlin had to look up to see his own face boiling and twisting back at him. Other than a button in one pocket and a bit of string in another, the only things on him at the moment were the two paintings. “I have a memento I would very much like to carry with me.”</p>
 
-<p class="para-vi-sub">Nhân Sư lúc này dường như cao lớn hơn, bao trùm bóng đen lên người anh. Senlin buộc phải ngước nhìn lên khuôn mặt biến dạng của chính mình đang phản chiếu méo mó trên bề mặt chiếc gương lõm. Ngoại trừ một chiếc cúc áo dự phòng trong túi này và một đoạn dây thừng ngắn ở túi kia, thứ duy nhất anh mang theo là hai bức tranh. “Tôi có một kỷ vật vô giá muốn mang theo bên mình.”</p>
+<p class="para-vi-sub">Nhân Sư lúc này dường như cao lớn hơn, bao trùm bóng đen lên người anh. Senlin buộc phải ngước nhìn lên khuôn mặt biến dạng của chính mình đang phản chiếu méo mó trên bề mặt chiếc gương lõm. Ngoại trừ một chiếc cúc áo dự phòng trong túi này và một sợi dây nhỏ ở túi kia, thứ duy nhất anh mang theo là hai bức tranh. “Tôi có một kỷ vật vô giá muốn mang theo bên mình.”</p>
 
 <p class="para-en">“Show me,” the Sphinx said. Senlin slipped the painted board from his coat pocket. The Sphinx’s gloved hands snatched it away before he could properly present it.</p>
 
@@ -145,7 +146,7 @@
 
 <p class="para-en">The Sphinx turned the nude all about inside the focal of his sunken mirror, scrutinizing the painting like a banker might a suspicious note. His face beamed the sacred image back at Senlin, the curved reflection perverting it, making it ugly and unfamiliar.</p>
 
-<p class="para-vi-sub">Nhân Sư xoay lật tấm gỗ nhỏ trong luồng ánh sáng hội tụ từ chiếc mặt nạ gương lõm, tỉ mỉ săm soi từng nét vẽ tựa như một viên chức ngân hàng đang giám định một tờ ngân phiếu đáng ngờ. Chiếc mặt nạ phản chiếu hình bóng thiêng liêng ấy ngược trở lại phía Senlin, sự cong vênh của mặt gương bóp méo gương mặt Marya, khiến nó trở nên ma quái và xa lạ.</p>
+<p class="para-vi-sub">Nhân Sư xoay lật tấm gỗ nhỏ trong luồng ánh sáng hội tụ từ chiếc mặt nạ gương lõm, tỉ mỉ săm soi từng nét vẽ tựa như một viên chức ngân hàng đang giám định một tờ ngân phiếu đáng ngờ. Chiếc mặt nạ phản chiếu hình bóng thiêng liêng ấy ngược trở lại phía Senlin, sự cong vênh của mặt gương bóp méo gương mặt Marya, khiến nó trở nên xấu xí và xa lạ.</p>
 
 <p class="para-en">“This board is tainted,” the Sphinx announced. “White Chrom has seeped into the grain and bonded to the paint. Did you pack it in Crumb and then expose it to water?”</p>
 
@@ -169,7 +170,7 @@
 
 <p class="para-en">Turning to his crew, Senlin was met by a uniform expression of shock: wide eyes and rounded mouths. The friends who had followed him with such reckless devotion, who had faced spider-eaters, warships, and even the banality of starvation without blanching, gaped at him now as if he were an imposter. It was heartbreaking.</p>
 
-<p class="para-vi-sub">Quay đầu nhìn lại những người đồng hành, Senlin bắt gặp những ánh mắt bàng hoàng chết lặng: đôi mắt mở to và miệng há hốc. Những người bạn từng theo chân anh với lòng trung thành bất chấp hiểm nguy, những người từng kiên cường đối mặt với bầy quái thú xơi nhện, chiến hạm pháo đài, và cả nỗi ám ảnh đói khát mà không hề nao núng, giờ đây đang trân trân nhìn anh tựa như nhìn một kẻ dối trá mạo danh. Nỗi bẽ bàng cào xé tâm can anh.</p>
+<p class="para-vi-sub">Quay đầu nhìn lại những người đồng hành, Senlin bắt gặp những ánh mắt bàng hoàng chết lặng: đôi mắt mở to và miệng há hốc. Những người bạn từng theo chân anh với lòng trung thành bất chấp hiểm nguy, những người từng kiên cường đối mặt với bầy quái thú xơi nhện, chiến hạm pháo đài, và cả sự tầm thường của cơn đói mà không hề nao núng, giờ đây đang trân trân nhìn anh tựa như nhìn một kẻ dối trá mạo danh. Thật đau lòng.</p>
 
 <p class="para-en">And, he had to admit, it was also a great relief. Because at least it meant he wasn’t insane. He was only poisoned.</p>
 
@@ -197,7 +198,7 @@
 
 <p class="para-en">“Ah, the inverse logic of the addled mind,” the Sphinx said, secreting the Crumb-tainted painting into the folds of his robes. “But not to worry. Nothing clears a man’s head so well as perusing a library.”</p>
 
-<p class="para-vi-sub">“À, cái logic méo mó điển hình của một tâm trí ngấm độc,” Nhân Sư nhếch mép, giấu bức chân dung nhiễm bụi Crumb vào sâu trong các nếp áo choàng đen. “Nhưng đừng quá lo lắng. Chẳng có phương thuốc giải độc nào giúp thanh lọc tâm trí hiệu quả bằng việc buộc phải tự lực sinh tồn giữa một thư viện bao la đâu.”</p>
+<p class="para-vi-sub">“À, cái logic méo mó điển hình của một tâm trí ngấm độc,” Nhân Sư nhếch mép, giấu bức chân dung nhiễm bụi Crumb vào sâu trong các nếp áo choàng đen. “Nhưng đừng quá lo lắng. Chẳng có gì làm đầu óc tỉnh táo hiệu quả bằng việc đọc sách trong một thư viện đâu.”</p>
 
 <p class="para-en">Byron had begun to shoo Senlin’s crew ahead of him as he worked his way back out the door. Adam, Iren, and Voleta were too confused to resist. They left without looking back. The Sphinx followed at their heels.</p>
 
@@ -205,7 +206,7 @@
 
 <p class="para-en">Byron held the door, his long muzzle raised in smug salute. Only Edith lingered, though with her back to him. Amid the vault of books, the weight of knowledge, Senlin seemed as thin and inconsequential as a periodical. A moment before, she had been fussing intimately with his collar; now she stood off like a stranger.</p>
 
-<p class="para-vi-sub">Gã người hươu giữ cánh cửa mở rộng, chiếc mõm dài nhếch lên vẻ đắc thắng cay độc. Chỉ có Edith là nán lại sau cùng, dẫu lưng cô đang quay về phía anh. Đứng giữa kho tàng thư tịch khổng lồ và sức nặng nghìn năm của tri thức, Senlin bỗng thấy mình nhỏ bé và thảm hại chẳng khác nào một tờ giấy lộn rẻ tiền. Mới một thoáng trước, cô còn ân cần chỉnh lại cổ áo cho anh; vậy mà giờ đây cô đứng đó, xa cách tựa một người xa lạ.</p>
+<p class="para-vi-sub">Gã người hươu giữ cánh cửa mở rộng, chiếc mõm dài nhếch lên vẻ đắc thắng cay độc. Chỉ có Edith là nán lại sau cùng, dẫu lưng cô đang quay về phía anh. Đứng giữa kho tàng thư tịch khổng lồ và sức nặng nghìn năm của tri thức, Senlin bỗng thấy mình mỏng manh và chẳng đáng kể chẳng khác nào một tờ tạp chí định kỳ. Mới một thoáng trước, cô còn ân cần chỉnh lại cổ áo cho anh; vậy mà giờ đây cô đứng đó, xa cách tựa một người xa lạ.</p>
 
 <p class="para-en">“I’m so sorry, Edith,” Senlin said.</p>
 
@@ -217,7 +218,7 @@
 
 <p class="para-en">Alarmed by his abrupt severance from his friends, Senlin ran to the door. His boots slid under him, and he bounced against a jamb, which was crypt-like in its fixedness. He wrenched the knob, found it completely resistant, and before he could stop himself, began to thump upon the door with the heels of his fists.</p>
 
-<p class="para-vi-sub">Nỗi hoảng loạn vì bị cắt đứt đột ngột khỏi những người bạn đồng hành khiến Senlin mất kiểm soát lao bổ về phía cánh cửa. Đôi bốt da trượt trên sàn nhẵn thín và anh va sầm vào cánh cửa gỗ cứng đanh như một vách bia mộ. Anh cuống cuồng vặn quả đấm cửa, nhận ra nó đã bị khóa chặt từ bên ngoài, và trước khi kịp kìm nén, anh bắt đầu dùng cùi chỏ đấm thình thình vào cánh cửa.</p>
+<p class="para-vi-sub">Nỗi hoảng loạn vì bị cắt đứt đột ngột khỏi những người bạn đồng hành khiến Senlin mất kiểm soát lao bổ về phía cánh cửa. Đôi bốt da trượt trên sàn nhẵn thín và anh va sầm vào cánh cửa gỗ cứng đanh như một vách bia mộ. Anh cuống cuồng vặn quả đấm cửa, nhận ra nó đã bị khóa chặt từ bên ngoài, và trước khi kịp kìm nén, anh bắt đầu dùng gót bàn tay đấm thình thình vào cánh cửa.</p>
 
 <p class="para-en">They couldn’t really mean to lock him in here, to leave him alone with his ghosts and his guilt for days and days on end. What if he fell ill? What if he was afflicted by the delirium tremens? What if the cat held a grudge and there really were traps? What if he never found the bottom of the library, or himself, or the Tower, and just went tumbling down forever?</p>
 
@@ -225,7 +226,7 @@
 
 <p class="para-en">Hands stinging, he broke off his useless flailing and set his head upon the door. Had his ear not been resting so close, he might’ve missed the sound, a noise that the thick, impassive wood blunted. And yet he heard it: three distinct knocks. Hard, soft, hard.</p>
 
-<p class="para-vi-sub">Cánh tay ê ẩm đau nhói, Senlin ngừng lại những cú đập vô vọng rồi áp trán vào mặt gỗ lạnh ngắt. Giá như tai anh không áp sát đến thế, anh hẳn đã bỏ lỡ âm thanh ấy — một thứ tiếng động khe khẽ bị lớp gỗ dày cản lại. Nhưng anh nghe thấy rõ mồn một: ba tiếng gõ nhịp dứt khoát. Mạnh, nhẹ, mạnh.</p>
+<p class="para-vi-sub">Bàn tay ê ẩm đau nhói, Senlin ngừng lại những cú đập vô vọng rồi áp trán vào mặt gỗ lạnh ngắt. Giá như tai anh không áp sát đến thế, anh hẳn đã bỏ lỡ âm thanh ấy — một thứ tiếng động khe khẽ bị lớp gỗ dày cản lại. Nhưng anh nghe thấy rõ mồn một: ba tiếng gõ nhịp dứt khoát. Mạnh, nhẹ, mạnh.</p>
 
 <p class="para-en">He returned Edith’s knock, and it came back again, so he played it once more. He rolled his cheek upon the cool door, feeling a surge of gratitude. Though this was just their way of saying nothing, of admitting the existence of things unsaid, it told him at least that their friendship could survive this test as it had survived so many others before it.</p>
 

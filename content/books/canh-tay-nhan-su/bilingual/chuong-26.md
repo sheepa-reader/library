@@ -4,18 +4,18 @@
 
 <div class="epigraph">
   <p class="para-en">There is little in the world more curative than a picnic. Some call for doctors and tonics when they fall ill. I call for friends and wine. “But,” you say, “what if you are really dying?” Of course I am! We all are! The question is, gentle reader, in these uncertain times, would you rather be a patient or a picnicker?</p>
-  <p class="para-vi-sub"><i>Trên đời này chẳng có gì chữa lành bệnh tốt hơn một buổi dã ngoại. Vài kẻ hễ ngã bệnh là gọi bác sĩ cùng thuốc bổ. Còn tôi, tôi gọi bạn bè và rượu vang. “Nhưng,” bạn sẽ bảo, “lỡ như anh thực sự đang hấp hối thì sao?” Đương nhiên là tôi rồi! Tất cả chúng ta đều thế! Vấn đề là, bạn đọc thân mến, trong thời buổi bấp bênh này, bạn thà làm một bệnh nhân hay một người đi dã ngoại?</i></p>
+  <p class="para-vi-sub">Trên đời này chẳng có gì chữa lành bệnh tốt hơn một buổi dã ngoại. Vài kẻ hễ ngã bệnh là gọi bác sĩ cùng thuốc bổ. Còn tôi, tôi gọi bạn bè và rượu vang. “Nhưng,” bạn sẽ bảo, “lỡ như anh thực sự đang hấp hối thì sao?” Đương nhiên là tôi rồi! Tất cả chúng ta đều thế! Vấn đề là, bạn đọc thân mến, trong thời buổi bấp bênh này, bạn thà làm một bệnh nhân hay một người đi dã ngoại?</p>
   <p class="para-en attribution">—<em>Folkways and Right of Ways in the Silk Gardens</em>, Anon.</p>
-  <p class="para-vi-sub attribution"><i>Phong tục và Lối đi trong Vườn Lụa, Khuyết danh.</i></p>
+  <p class="para-vi-sub attribution">—<i>Phong tục và Lối đi trong Vườn Lụa</i>, Khuyết danh.</p>
 </div>
 
 <p class="para-en">They hadn’t far to go before they found a tranquil bit of air near an unremarkable expanse of block. The ship clung to the spot as firmly as to an anchor. The afternoon shadow and the color of the Tower’s masonry were favorable for concealing them from the other ships in the sky. For the moment, the <em>Stone Cloud</em> was as inconspicuous as a moth on a tree.</p>
 
-<p class="para-vi-sub">Họ không phải bay đi quá xa trước khi tìm được một khoảng không tĩnh lặng nép sát một mảng tường gạch không có gì nổi bật. Con tàu bám chặt vào vị trí đó kiên cố như thể thả neo. Ánh bóng đổ ban chiều cùng sắc trầm của những viên gạch xây Tháp tạo nên lớp ngụy trang hoàn hảo giúp che giấu họ khỏi những con tàu khác trên bầu trời. Trong phút chốc, tàu Mây Đá nép mình kín đáo chẳng khác nào một con bướm đêm bám trên thân cây già.</p>
+<p class="para-vi-sub">Họ không phải bay đi quá xa trước khi tìm được một khoảng không tĩnh lặng nép sát một mảng tường gạch không có gì nổi bật. Con tàu bám chặt vào vị trí đó kiên cố như thể thả neo. Ánh bóng đổ ban chiều cùng sắc trầm của những viên gạch xây Tháp tạo nên lớp ngụy trang hoàn hảo giúp che giấu họ khỏi những con tàu khác trên bầu trời. Trong phút chốc, tàu <i>Stone Cloud</i> nép mình kín đáo chẳng khác nào một con bướm đêm bám trên thân cây già.</p>
 
 <p class="para-en">Breaking the long-standing tradition of crew and command dining separately, luncheon was served in the great cabin, which was still a rough mess, though Adam and Iren had managed to board up the old chart house and replace the captain’s door. A leaf was added to the table and barrels were brought to fill out the seats, so they could all enjoy Voleta’s pilfered feast together. There were loaves of millet bread, wild honey, clotted cream, boiled ham, turnips, green apples, limes, pickled cabbage, and jerky that some believed was venison and others most definitely bison. To this bounty, the captain contributed the last of his private stock of rum and real linen napkins. Iren proclaimed the napkins too fine to use, and so dined with hers draped over her shoulder to keep it from getting soiled.</p>
 
-<p class="para-vi-sub">Phá vỡ truyền thống hàng hải lâu đời rằng thủy thủ đoàn và ban chỉ huy phải dùng bữa riêng biệt, bữa trưa được dọn ngay tại gian phòng lớn vốn vẫn còn bề bộn ngổn ngang, dẫu Adam và Iren đã cố gắng chắp vá lại phòng hải đồ cũ và sửa sang lại cánh cửa cabin của thuyền trưởng. Một tấm ván thô được gá thêm vào bàn và những chiếc thùng rỗng được kéo tới làm ghế ngồi, nhờ vậy tất cả có thể cùng nhau quây quần thưởng thức bữa tiệc do Voleta nẫng được. Có những ổ bánh mì kê, mật ong rừng, kem đặc, thịt giăm bông xông khói, củ cải trắng, táo xanh, chanh tươi, bắp cải muối chua, và thịt sấy khô mà người thì đinh ninh là thịt nai, kẻ lại chắc mẩm là thịt bò rừng. Để góp vui vào bữa tiệc thịnh soạn bất ngờ này, thuyền trưởng đã đóng góp chỗ rượu rum dự trữ riêng cuối cùng của mình cùng những chiếc khăn ăn bằng vải lanh tinh tươm. Iren tuyên bố những chiếc khăn ăn quá sang trọng để lau miệng, thế nên cô chỉ vắt hờ nó trên vai để tránh làm vấy bẩn.</p>
+<p class="para-vi-sub">Phá vỡ truyền thống hàng hải lâu đời rằng thủy thủ đoàn và ban chỉ huy phải dùng bữa riêng biệt, bữa trưa được dọn ngay tại gian phòng lớn vốn vẫn còn bề bộn ngổn ngang, dẫu Adam và Iren đã cố gắng chắp vá lại phòng hải đồ cũ và sửa sang lại cánh cửa cabin của thuyền trưởng. Một tấm ván thô được gá thêm vào bàn và những chiếc thùng rỗng được kéo tới làm ghế ngồi, nhờ vậy tất cả có thể cùng nhau quây quần thưởng thức bữa tiệc do Voleta nẫng được. Có những ổ bánh mì kê, mật ong rừng, kem đặc, thịt giăm bông luộc, củ cải trắng, táo xanh, chanh tươi, bắp cải muối chua, và thịt sấy khô mà người thì đinh ninh là thịt nai, kẻ lại chắc mẩm là thịt bò rừng. Để góp vui vào bữa tiệc thịnh soạn bất ngờ này, thuyền trưởng đã đóng góp chỗ rượu rum dự trữ riêng cuối cùng của mình cùng những chiếc khăn ăn bằng vải lanh tinh tươm. Iren tuyên bố những chiếc khăn ăn quá sang trọng để lau miệng, thế nên cô chỉ vắt hờ nó trên vai để tránh làm vấy bẩn.</p>
 
 <p class="para-en">They hummed around mouthfuls, clapped their pewter cups of diluted rum together, and scratched so furiously at the captain’s china with knife and fork it was a wonder the plates didn’t split in half.</p>
 
@@ -35,7 +35,7 @@
 
 <p class="para-en">He smiled reassuringly and said, “We all owe our first mate an enormous debt of patience. Let’s see if we can’t pay down our balance a little.”</p>
 
-<p class="para-vi-sub">Senlin mỉm cười trấn an và cất lời: “Tất cả chúng ta đều nợ vị trí thuyền phó một sự kiên nhẫn to lớn. Hãy xem liệu chúng ta có thể trả bớt phần nào món nợ ân tình đó không nào.”</p>
+<p class="para-vi-sub">Senlin mỉm cười trấn an và cất lời: “Tất cả chúng ta đều nợ thuyền phó của chúng ta một sự kiên nhẫn to lớn. Hãy xem liệu chúng ta có thể trả bớt phần nào món nợ ân tình đó không nào.”</p>
 
 <p class="para-en">The crew stared at their empty plates with a mixture of drowsy pleasure and amazement. Senlin knew it wouldn’t do any good to try to squeeze any more wakefulness out of them. They had to sleep.</p>
 
@@ -87,7 +87,7 @@
 
 <p class="para-en">And to think, he’d left the portrait behind during his trek to the Zoo, knowing full well that Iren might have been forced to withdraw. How close had he come to losing this last glimpse of his wife? He resolved not to make the same mistake again. From then on, wherever he went, he would carry her portrait with him.</p>
 
-<p class="para-vi-sub">Và nghĩ lại xem, anh suýt nữa đã bỏ rơi bức tranh trong chuyến hành trình dại dột đến Vườn Thú, dẫu thừa biết khả năng cao là họ sẽ phải bỏ mạng hoặc rút chạy tán loạn. Anh đã suýt đánh mất tia hy vọng cuối cùng được nhìn ngắm vợ mình đến nhường nào? Senlin tự nhủ sẽ không bao giờ lặp lại sai lầm ấy nữa. Từ nay về sau, dù đi đến bất kỳ chân trời góc biển nào, anh cũng sẽ mang theo bức chân dung của vợ bên mình.</p>
+<p class="para-vi-sub">Và nghĩ lại xem, anh đã để lại bức tranh trong chuyến hành trình đến Vườn Thú, dẫu thừa biết Iren có thể sẽ buộc phải rút lui. Anh đã suýt đánh mất tia hy vọng cuối cùng được nhìn ngắm vợ mình đến nhường nào? Senlin tự nhủ sẽ không bao giờ lặp lại sai lầm ấy nữa. Từ nay về sau, dù đi đến bất kỳ chân trời góc biển nào, anh cũng sẽ mang theo bức chân dung của vợ bên mình.</p>
 
 <p class="para-en">He was hardly surprised, given the sincere feelings that the painting revived, when the specter of Marya appeared in her nightgown under the quilts at his side.</p>
 
@@ -143,7 +143,7 @@
 
 <p class="para-en">“Yet, you have in your possession a thing that, time and again, has shown itself to be of great value to powerful men. It doesn’t matter that you don’t understand why it’s valuable, Tom. What matters is that it is a boon! How long until you recognize that? How long until you take control and stop with the wait-and-sees and the wish-I-mays?”</p>
 
-<p class="para-vi-sub">“Dẫu vậy, anh vẫn đang nắm giữ trong tay một thứ mà hết lần này đến lần khác đã chứng minh giá trị vô song đối với những kẻ nắm quyền bính. Việc anh không hiểu thấu tại sao nó lại có giá trị chẳng quan trọng đâu, Tom. Quan trọng là nó chính là một lá bài vô giá! Mất bao lâu nữa anh mới nhận ra điều đó? Mất bao lâu nữa anh mới chịu đứng lên nắm quyền kiểm soát và dẹp bỏ cái thói chờ thời thụ động cùng những lời ước ao viển vông đi?”</p>
+<p class="para-vi-sub">“Dẫu vậy, anh vẫn đang nắm giữ trong tay một thứ mà hết lần này đến lần khác đã chứng minh giá trị vô song đối với những kẻ nắm quyền bính. Việc anh không hiểu thấu tại sao nó lại có giá trị chẳng quan trọng đâu, Tom. Quan trọng là nó chính là một ân huệ! Mất bao lâu nữa anh mới nhận ra điều đó? Mất bao lâu nữa anh mới chịu đứng lên nắm quyền kiểm soát và dẹp bỏ cái thói chờ thời thụ động cùng những lời ước ao viển vông đi?”</p>
 
 <p class="para-en">“Oh, shut up!” he barked.</p>
 
@@ -151,7 +151,7 @@
 
 <p class="para-en">The knock at his cabin door was tentative but familiar: three swift taps. He sat up in bed, smoothing the quilts about his lap. When he looked around again, the specter of Marya had vanished.</p>
 
-<p class="para-vi-sub">Tiếng gõ cửa khoang tàu vang lên rụt rè nhưng dứt khoát: ba tiếng gõ nhịp quen thuộc. Senlin giật mình ngồi bật dậy trên giường, vội vuốt lại lớp chăn phủ quanh chân. Khi anh đưa mắt nhìn lại, bóng ma Marya đã tan biến không còn tăm tích.</p>
+<p class="para-vi-sub">Tiếng gõ cửa khoang tàu vang lên rụt rè nhưng quen thuộc: ba tiếng gõ nhanh. Senlin giật mình ngồi bật dậy trên giường, vội vuốt lại lớp chăn phủ quanh chân. Khi anh đưa mắt nhìn lại, bóng ma Marya đã tan biến không còn tăm tích.</p>
 
 <p class="para-en">He called for Edith to enter. The first mate wore what passed for pajamas on the ship: a shapeless tunic cinched at the waist with a rope. The outfit made her look like an altogether different person, not least of all because it hid her engine arm. Senlin fancied he could see her old country self peeking through.</p>
 
@@ -179,7 +179,7 @@
 
 <p class="para-en">“Absolutely,” he said. “That is exactly the sort of thing it would say.”</p>
 
-<p class="para-vi-sub">“Chắc chắn rồi,” anh mỉm cười. “Đó chính xác là ý nghĩa mà nó biểu thị.”</p>
+<p class="para-vi-sub">“Chắc chắn rồi,” anh nói. “Đó chính xác là ý nghĩa mà nó biểu thị.”</p>
 
 <p class="para-en">“Between the two of us, I think this knock will get a lot of use.”</p>
 
@@ -187,7 +187,7 @@
 
 <p class="para-en">He pulled on a robe, a ridiculously colorful silk thing that had been Captain Lee’s.</p>
 
-<p class="para-vi-sub">Anh vội khoác chiếc áo choàng tắm bằng lụa sặc sỡ vốn là di vật của Billy Lee.</p>
+<p class="para-vi-sub">Anh vội khoác chiếc áo choàng tắm bằng lụa sặc sỡ vốn là di vật của thuyền trưởng Lee.</p>
 
 <p class="para-en">“No, you really don’t have to get up,” Edith said, trying vainly to wave him back to bed.</p>
 
@@ -231,7 +231,7 @@
 
 <p class="para-en">“Wearing it out already? All right. Let’s have it,” she said, hiking her chin at him, playfully daring him to speak his mind.</p>
 
-<p class="para-vi-sub">“Hết kiên nhẫn rồi sao? Được thôi, cứ nói đi,” cô hất cằm, ngầm bảo anh cứ nói thẳng suy nghĩ trong lòng.</p>
+<p class="para-vi-sub">“Dùng mòn cả tiếng gõ rồi à? Được thôi, cứ nói đi,” cô hất cằm, ngầm bảo anh cứ nói thẳng suy nghĩ trong lòng.</p>
 
 <p class="para-en">“Why won’t you talk about what happened to you? Why won’t you tell me about the Sphinx?”</p>
 
@@ -239,11 +239,11 @@
 
 <p class="para-en">She was smiling still, but sadly. “That’s a big knock, Tom. But you’ve been patient. You’ve been very patient. I’ve avoided talking about it because you’d look at me differently if you knew. And I don’t want to feel any less like myself than I already do.”</p>
 
-<p class="para-vi-sub">Cô vẫn mỉm cười, nhưng nụ cười đượm vẻ u uất. “Đó là một câu hỏi nặng nề đấy, Tom. Nhưng anh đã luôn kiên nhẫn. Anh đã vô cùng kiên nhẫn với tôi. Tôi luôn né tránh chuyện này vì sợ anh sẽ nhìn tôi bằng ánh mắt khác nếu biết rõ sự thật. Và tôi không muốn cảm thấy bản thân mình trở nên xa lạ hơn hiện tại nữa.”</p>
+<p class="para-vi-sub">Cô vẫn mỉm cười, nhưng nụ cười đượm vẻ u uất. “Đó là một tiếng gõ lớn đấy, Tom. Nhưng anh đã luôn kiên nhẫn. Anh đã vô cùng kiên nhẫn với tôi. Tôi luôn né tránh chuyện này vì sợ anh sẽ nhìn tôi bằng ánh mắt khác nếu biết rõ sự thật. Và tôi không muốn cảm thấy bản thân mình trở nên xa lạ hơn hiện tại nữa.”</p>
 
 <p class="para-en">“Well, that’s not fair. I let you mediate between me and my ghost, knowing full well you’d look at me differently. But I did it anyway because you are my friend, and I needed your help.” He squared his shoulders inside the flamboyant robe. “Trust me, Mister Winters, whatever you tell me, I will think no less of you.”</p>
 
-<p class="para-vi-sub">“Nói thế thì bất công cho tôi quá. Tôi đã để cô làm người hòa giải giữa tôi và bóng ma tâm trí của chính mình, dẫu thừa biết cô sẽ nhìn tôi như một kẻ lập dị. Nhưng tôi vẫn chia sẻ vì cô là bạn tôi, và tôi cần sự giúp đỡ của cô.” Senlin đứng thẳng người trong chiếc áo choàng sặc sỡ. “Tin tôi đi, Edith, bất cứ điều gì cô giãi bày, tôi cũng sẽ không bao giờ khinh miệt hay coi thường cô.”</p>
+<p class="para-vi-sub">“Nói thế thì bất công cho tôi quá. Tôi đã để cô làm người hòa giải giữa tôi và bóng ma tâm trí của chính mình, dẫu thừa biết cô sẽ nhìn tôi như một kẻ lập dị. Nhưng tôi vẫn chia sẻ vì cô là bạn tôi, và tôi cần sự giúp đỡ của cô.” Senlin đứng thẳng người trong chiếc áo choàng sặc sỡ. “Tin tôi đi, Mister Winters, bất cứ điều gì cô giãi bày, tôi cũng sẽ không bao giờ khinh miệt hay coi thường cô.”</p>
 
 <p class="para-en">She was struggling to keep the bedding in hand and so allowed Senlin to take it and set it upon the table. Though her gaze had been elusive at first, it now became direct and probing. “Before the Sphinx saved my life, he made me sign a contract. I knew I was dying. All I had to do to stop it was sign my name. How strange is that? To be resurrected by a pen? It was only later when the fever broke that I thought about what I had signed.”</p>
 
@@ -255,23 +255,23 @@
 
 <p class="para-en">“To be a Wakeman. To watch over the Tower,” she said, and stroked the elbow of her lifeless arm. “You have to understand: Most of what I know about the Wakemen I learned from Billy Lee, and there was a lot he didn’t know. I think there are a couple hundred of us spread throughout the ringdoms. We’re not too hard to spot.”</p>
 
-<p class="para-vi-sub">“Trở thành một Người Thức Tỉnh. Canh giữ Tòa Tháp,” cô nói, khẽ vuốt ve cùi chỏ của cánh tay kim loại bất động. “Anh phải hiểu điều này: Hầu hết những gì tôi biết về Người Thức Tỉnh đều là do Billy Lee kể lại, và có rất nhiều bí mật hắn cũng mù tịt. Tôi nghĩ có khoảng vài trăm người mang cơ thể cải tạo như chúng tôi rải rác khắp các Lãnh địa Vành Đai. Nhận diện chúng tôi không quá khó.”</p>
+<p class="para-vi-sub">“Trở thành một Người Canh Gác. Canh giữ Tòa Tháp,” cô nói, khẽ vuốt ve cùi chỏ của cánh tay kim loại bất động. “Anh phải hiểu điều này: Hầu hết những gì tôi biết về các Người Canh Gác đều là do Billy Lee kể lại, và có rất nhiều bí mật hắn cũng mù tịt. Tôi nghĩ có khoảng vài trăm người mang cơ thể cải tạo như chúng tôi rải rác khắp các Lãnh địa Vành Đai. Nhận diện chúng tôi không quá khó.”</p>
 
 <p class="para-en">“Like the Red Hand. He stood out in a crowd. He was a Wakeman, wasn’t he? And that’s why you couldn’t kill him, not on purpose. The two of you serve the same master.”</p>
 
-<p class="para-vi-sub">“Giống như Bàn Tay Đỏ. Hắn quá nổi bật giữa đám đông. Hắn cũng là một Người Thức Tỉnh, phải không? Và đó là lý do cô không thể hạ sát hắn, cô không muốn làm điều đó. Hai người phục vụ cùng một chủ nhân.”</p>
+<p class="para-vi-sub">“Giống như Bàn Tay Đỏ. Hắn quá nổi bật giữa đám đông. Hắn cũng là một Người Canh Gác, phải không? Và đó là lý do cô không thể hạ sát hắn, không phải cố ý. Hai người phục vụ cùng một chủ nhân.”</p>
 
 <p class="para-en">Edith nodded repeatedly, mechanically, as if she had to shake the word out of her head. “Yes,” she said at last. “But I’m nothing like him.” She laughed, but her expression was almost frightened.</p>
 
-<p class="para-vi-sub">Edith khẽ gật đầu như thể đang cố rũ bỏ một gánh nặng trong tâm trí. “Đúng vậy,” cuối cùng cô đáp. “Nhưng tôi hoàn toàn không giống hắn.” Cô cười gượng, nhưng ánh mắt lộ rõ vẻ bất an.</p>
+<p class="para-vi-sub">Edith gật đầu liên tục, một cách máy móc, như thể cô phải lắc từ ngữ đó ra khỏi đầu. “Đúng vậy,” cuối cùng cô đáp. “Nhưng tôi hoàn toàn không giống hắn.” Cô cười gượng, nhưng ánh mắt lộ rõ vẻ bất an.</p>
 
 <p class="para-en">“No, of course you aren’t. But if the Red Hand was a Wakeman, why was he working for the commissioner?”</p>
 
-<p class="para-vi-sub">“Dĩ nhiên là cô không bao giờ giống hắn rồi. Nhưng nếu Bàn Tay Đỏ là một Người Thức Tỉnh, tại sao hắn lại phục dịch dưới trướng Cao ủy?”</p>
+<p class="para-vi-sub">“Dĩ nhiên là cô không bao giờ giống hắn rồi. Nhưng nếu Bàn Tay Đỏ là một Người Canh Gác, tại sao hắn lại phục dịch dưới trướng Cao ủy?”</p>
 
 <p class="para-en">“The Sphinx contracted him out. I’m sure the commissioner paid a lot of money to have the Red Hand on his staff. And he isn’t the only one. Armies, agencies, port guards: Everyone wants a Wakeman on his roll. We have our uses.”</p>
 
-<p class="para-vi-sub">“Nhân Sư cho thuê tay nghề của hắn. Tôi chắc chắn Cao ủy Pound đã phải trả một cái giá trên trời để chiêu mộ Bàn Tay Đỏ vào lực lượng của lão. Và hắn không phải trường hợp duy nhất. Quân đội, các cơ quan công quyền, lính gác bến cảng: Bất kỳ ai có thế lực đều muốn sở hữu một Người Thức Tỉnh trong biên chế. Chúng tôi có những giá trị sử dụng đặc biệt.”</p>
+<p class="para-vi-sub">“Nhân Sư cho thuê tay nghề của hắn. Tôi chắc chắn Cao ủy Pound đã phải trả một cái giá trên trời để chiêu mộ Bàn Tay Đỏ vào lực lượng của lão. Và hắn không phải trường hợp duy nhất. Quân đội, các cơ quan công quyền, lính gác bến cảng: Bất kỳ ai có thế lực đều muốn sở hữu một Người Canh Gác trong biên chế. Chúng tôi có những giá trị sử dụng đặc biệt.”</p>
 
 <p class="para-en">“Assassination, for one,” he said. She gave him a pained look, and he rushed to reassure her. “You know I don’t hold you responsible for anything that thug did. But I need to know: Did the Sphinx order the Red Hand to kill me? Does he want me dead?”</p>
 
@@ -283,15 +283,15 @@
 
 <p class="para-en">“But I don’t understand: What is the purpose of the Wakemen? How can you be expected to keep the peace while conducting assassinations and public executions?”</p>
 
-<p class="para-vi-sub">“Nhưng tôi không tài nào hiểu nổi: Mục đích thực sự của Người Thức Tỉnh là gì? Làm sao các cô có thể vừa duy trì trật tự hòa bình lại vừa thực thi các vụ thanh trừng và hành quyết công khai?”</p>
+<p class="para-vi-sub">“Nhưng tôi không tài nào hiểu nổi: Mục đích thực sự của các Người Canh Gác là gì? Làm sao các cô có thể vừa duy trì trật tự hòa bình lại vừa thực thi các vụ thanh trừng và hành quyết công khai?”</p>
 
 <p class="para-en">“The Sphinx isn’t really concerned with peace—or war, for that matter. He’s interested in maintaining the Tower. Wars have come and gone. The Tower endures.”</p>
 
-<p class="para-vi-sub">“Nhân Sư thực chất chẳng bận tâm đến hòa bình hay chiến tranh. Người đó chỉ quan tâm đến sự tồn vong duy nhất của Tòa Tháp. Chiến tranh rồi sẽ bùng nổ rồi lụi tàn. Chỉ có Tòa Tháp là trường tồn vĩnh cửu.”</p>
+<p class="para-vi-sub">“Nhân Sư thực chất chẳng bận tâm đến hòa bình hay chiến tranh. Người đó chỉ quan tâm đến sự tồn vong duy nhất của Tòa Tháp. Chiến tranh đã đến rồi đi. Chỉ có Tòa Tháp là trường tồn vĩnh cửu.”</p>
 
 <p class="para-en">“So, it’s about the distribution of power? The Sphinx places the Wakemen where he sees an unbalance of might?”</p>
 
-<p class="para-vi-sub">“Vậy bản chất là sự cân bằng quyền lực ư? Nhân Sư cài cắm Người Thức Tỉnh vào những nơi người đó nhìn thấy sự mất cân bằng về thế lực?”</p>
+<p class="para-vi-sub">“Vậy bản chất là sự cân bằng quyền lực ư? Nhân Sư cài cắm các Người Canh Gác vào những nơi người đó nhìn thấy sự mất cân bằng về thế lực?”</p>
 
 <p class="para-en">“I think so, but it’s only a guess. He hasn’t given me my orders yet. I had to get my strength back and grow into my arm before I’d be of any use to him. That’s what I was doing on Lee’s ship.”</p>
 
@@ -303,7 +303,7 @@
 
 <p class="para-en">“I don’t know. And honestly, I’m afraid to find out. My plan was to avoid him for as long as I could. I always knew I’d have to go back for more fuel eventually, but I’d told myself it might be years. He could order me to do anything.”</p>
 
-<p class="para-vi-sub">“Tôi không biết. Và thú thực, tôi sợ phải đối mặt với câu trả lời. Kế hoạch ban đầu của tôi là lẩn trốn người đó càng lâu càng tốt. Tôi luôn hiểu rằng rồi sẽ có ngày mình buộc phải quay lại để nạp thêm tinh chất Huyết Thời Gian, nhưng tôi từng tự nhủ ngày đó có thể còn xa vài năm nữa. Người đó có thể sai khiến tôi làm bất cứ điều gì.”</p>
+<p class="para-vi-sub">“Tôi không biết. Và thú thực, tôi sợ phải đối mặt với câu trả lời. Kế hoạch ban đầu của tôi là lẩn trốn người đó càng lâu càng tốt. Tôi luôn hiểu rằng rồi sẽ có ngày mình buộc phải quay lại để nạp thêm nhiên liệu, nhưng tôi từng tự nhủ ngày đó có thể còn xa vài năm nữa. Người đó có thể sai khiến tôi làm bất cứ điều gì.”</p>
 
 <p class="para-en">“Give me an example of anything.”</p>
 
@@ -315,7 +315,7 @@
 
 <p class="para-en">“Would you go?”</p>
 
-<p class="para-vi-sub">“Cô sẽ tuân lệnh chứ?”</p>
+<p class="para-vi-sub">“Cô có đi không?”</p>
 
 <p class="para-en">“Would I climb aboard the <em>Ararat</em> and chase after my old crew? Of course not. But I don’t know what the consequences of refusing would be. He could take his arm back, I suppose. Though I think it might kill me if he did. He didn’t just strap the arm on. It’s bolted to my bones,” she said, and paled at the thought.</p>
 
@@ -327,7 +327,7 @@
 
 <p class="para-en">“Are you really suggesting I follow his example? You want me to break my word? You want me to live as an invalid and a coward? Pride and honor aside, the Sphinx does not give up his toys easily, Tom. Short of surrounding myself with guns and slaves and living in a cage in a spider-infested hole, there’s nowhere to hide.”</p>
 
-<p class="para-vi-sub">“Anh thực sự khuyên tôi noi gương hắn ta đấy à? Anh muốn tôi bội ước với lời thề danh dự của mình sao? Anh muốn tôi chấp nhận sống như một kẻ tàn phế hèn mọn ư? Gạt lòng kiêu hãnh và liêm sỉ sang một bên, Nhân Sư không bao giờ dễ dàng buông tha cho những tạo tác của mình đâu, Tom. Trừ phi tôi tự cô lập mình bằng súng đạn, phu kiệu và giam mình trong chiếc lồng sắt giữa cái xó xỉnh nhung nhúc nhện độc, bằng không chẳng có nơi nào trên cõi đời này để trốn chạy cả.”</p>
+<p class="para-vi-sub">“Anh thực sự khuyên tôi noi gương hắn ta đấy à? Anh muốn tôi bội ước với lời thề danh dự của mình sao? Anh muốn tôi chấp nhận sống như một kẻ tàn phế hèn mọn ư? Gạt lòng kiêu hãnh và liêm sỉ sang một bên, Nhân Sư không bao giờ dễ dàng buông tha cho những tạo tác của mình đâu, Tom. Trừ phi tôi tự vây quanh mình bằng súng và nô lệ và giam mình trong chiếc lồng sắt giữa cái xó xỉnh nhung nhúc nhện độc, bằng không chẳng có nơi nào trên cõi đời này để trốn chạy cả.”</p>
 
 <p class="para-en">“You could go home.”</p>
 
@@ -335,11 +335,11 @@
 
 <p class="para-en">“To what? Assuming the arm of the Sphinx doesn’t reach that far, which I wouldn’t lay a wager to, have you forgotten what drove me to the Tower in the first place? The weasel used a little hay fever as an excuse to exclude me from my own affairs. What would my husband do with a one-armed wife? I’d be shut up in the attic so fast … No, I go home whole, or I don’t go home at all.”</p>
 
-<p class="para-vi-sub">“Về với ai cơ chứ? Giả sử bàn tay của Nhân Sư không với tới vùng đất đó, mà tôi dám cá là với tới thừa thãi, anh đã quên mất điều gì đã đẩy tôi đến Tòa Tháp này từ đầu rồi sao? Tên hèn hạ đó đã lợi dụng một cơn ốm vặt làm cái cớ để gạt phăng tôi ra khỏi cơ nghiệp làm ăn của gia đình. Chồng tôi sẽ làm gì với một người vợ cụt một tay cơ chứ? Hắn sẽ tống giam tôi lên gác xép nhanh đến mức… Không, tôi chỉ trở về nhà khi thân thể lành lặn nguyên vẹn, hoặc là không bao giờ quay về nữa.”</p>
+<p class="para-vi-sub">“Về với ai cơ chứ? Giả sử bàn tay của Nhân Sư không với tới vùng đất đó, mà tôi dám cá là với tới thừa thãi, anh đã quên mất điều gì đã đẩy tôi đến Tòa Tháp này từ đầu rồi sao? Con chồn đó đã lợi dụng một chút sốt cỏ khô làm cái cớ để gạt phăng tôi ra khỏi cơ nghiệp làm ăn của gia đình. Chồng tôi sẽ làm gì với một người vợ cụt một tay cơ chứ? Hắn sẽ tống giam tôi lên gác xép nhanh đến mức… Không, tôi chỉ trở về nhà khi thân thể lành lặn nguyên vẹn, hoặc là không bao giờ quay về nữa.”</p>
 
 <p class="para-en">Senlin’s internal casting about for an answer was reflected in his shifting stance. He looked like a man trying to learn to waltz from figures in a book. Every plot that came to mind for how she might escape her contract or the Sphinx’s reach seemed, even to him, impossible. After a few fits and starts, his agitation turned to resolution. “Then I suppose we have no choice.”</p>
 
-<p class="para-vi-sub">Sự bối rối giằng xé trong lòng Senlin lộ rõ qua dáng đứng không yên. Mọi kế hoạch lóe lên trong đầu anh về cách giúp cô thoát khỏi khế ước ràng buộc hay tầm kiểm soát của Nhân Sư đều trở nên bất khả thi. Sau vài nhịp ngập ngừng, sự bồn chồn của anh chuyển hóa thành quyết tâm sắt đá. “Vậy thì tôi e rằng chúng ta không còn lựa chọn nào khác.”</p>
+<p class="para-vi-sub">Sự bối rối giằng xé trong lòng Senlin lộ rõ qua dáng đứng không yên. Anh trông như một người đang cố học khiêu vũ qua những hình vẽ trong sách. Mọi kế hoạch lóe lên trong đầu anh về cách giúp cô thoát khỏi khế ước ràng buộc hay tầm kiểm soát của Nhân Sư đều trở nên bất khả thi. Sau vài nhịp ngập ngừng, sự bồn chồn của anh chuyển hóa thành quyết tâm sắt đá. “Vậy thì tôi e rằng chúng ta không còn lựa chọn nào khác.”</p>
 
 <p class="para-en">“I have no choice. You do. You have to keep the crew, especially Adam, as far away from the Sphinx as possible.”</p>
 
@@ -351,7 +351,7 @@
 
 <p class="para-en">“Because I don’t want to pick up where Billy Lee left off. He was the Sphinx’s headhunter. Lee scouted everywhere he went for maimed and desperate souls, souls like me. He was such a cruel opportunist, and still he was not half as bad as the Sphinx. The Sphinx has a predator’s eye for injuries and insecurities. He can be very persuasive. I’m afraid he’d put a tin eye in Adam’s head the minute we turned around.”</p>
 
-<p class="para-vi-sub">“Vì tôi không muốn giẫm vào vết xe đổ của Billy Lee. Hắn ta là kẻ chuyên săn lùng tay chân cho Nhân Sư. Đi đến đâu Lee cũng rình rập những mảnh đời tật nguyền và cùng quẫn, những kẻ cùng đường như tôi. Hắn ta là một tên cơ hội tàn nhẫn, nhưng vẫn chưa bằng một phần mười Nhân Sư. Nhân Sư sở hữu đôi mắt của loài săn mồi luôn nhìn thấu những thương tổn và sự tự ti của kẻ khác. Người đó có tài thao túng tâm lý bậc thầy. Tôi sợ rằng người đó sẽ gắn ngay một con mắt giả bằng thiếc lên đầu Adam ngay khi chúng ta vừa quay lưng đi.”</p>
+<p class="para-vi-sub">“Vì tôi không muốn giẫm vào vết xe đổ của Billy Lee. Hắn ta là kẻ chuyên săn lùng tay chân cho Nhân Sư. Đi đến đâu Lee cũng rình rập những mảnh đời tật nguyền và cùng quẫn, những kẻ cùng đường như tôi. Hắn ta là một tên cơ hội tàn nhẫn, nhưng vẫn chưa bằng một nửa Nhân Sư. Nhân Sư sở hữu đôi mắt của loài săn mồi luôn nhìn thấu những thương tổn và sự tự ti của kẻ khác. Người đó có tài thao túng tâm lý bậc thầy. Tôi sợ rằng người đó sẽ gắn ngay một con mắt giả bằng thiếc lên đầu Adam ngay khi chúng ta vừa quay lưng đi.”</p>
 
 <p class="para-en">“Did the Sphinx pay Lee to supply him with … recruits?”</p>
 
@@ -363,7 +363,7 @@
 
 <p class="para-en">“That means the Sphinx has use for money. Which is good for us, because I suspect we have something that’s worth a lot of money. I used to think that Pound was on a foxhunt, that he was just chasing us for sport, and the painting and the theft were only an excuse for the outing. But after seeing those forgeries in the Zoo and Marat’s response when he thought I’d stolen one, I’m beginning to think our painting is worth quite a lot.”</p>
 
-<p class="para-vi-sub">“Điều đó chứng tỏ Nhân Sư vẫn giao dịch bằng tiền bạc. Đó là một tín hiệu mừng cho chúng ta, bởi vì tôi tin chắc chúng ta đang nắm giữ thứ có giá trị khổng lồ. Trước đây tôi cứ ngỡ Cao ủy chỉ đang chơi trò săn đuổi để giải khuây, rằng lão truy lùng chúng ta chỉ vì sĩ diện, còn bức tranh bị trộm chỉ là cái cớ xuất quân. Nhưng sau khi tận mắt thấy những bức tranh sao chép trong Vườn Thú Vàng và phản ứng hoảng loạn của Marat khi tưởng tôi đã nẫng mất một bức, tôi bắt đầu tin rằng bức tranh nguyên bản của chúng ta đáng giá cả một gia tài.”</p>
+<p class="para-vi-sub">“Điều đó chứng tỏ Nhân Sư vẫn giao dịch bằng tiền bạc. Đó là một tín hiệu mừng cho chúng ta, bởi vì tôi tin chắc chúng ta đang nắm giữ thứ có giá trị khổng lồ. Trước đây tôi cứ ngỡ Cao ủy chỉ đang chơi trò săn đuổi để giải khuây, rằng lão truy lùng chúng ta chỉ để giải trí, còn bức tranh bị trộm chỉ là cái cớ xuất quân. Nhưng sau khi tận mắt thấy những bức tranh giả trong Vườn Thú Vàng và phản ứng hoảng loạn của Marat khi tưởng tôi đã nẫng mất một bức, tôi bắt đầu tin rằng bức tranh nguyên bản của chúng ta đáng giá cả một gia tài.”</p>
 
 <p class="para-en">Edith gave him a sidelong look, obviously mistrustful of the direction of his logic.</p>
 
@@ -371,7 +371,7 @@
 
 <p class="para-en">He went on. “Perhaps we’ve been going about this the wrong way. We’ve been on the defensive so long we’ve grown accustomed to thinking of ourselves as powerless, without resource. But what if we’re not? What if I proposed a trade with the Sphinx? He repairs our ship and he gives me a letter of introduction that will get us past the port guards of Pelphia. I’m sure that wouldn’t be any trouble for a man who has a finger in every ringdom.”</p>
 
-<p class="para-vi-sub">Anh hào hứng tiếp lời: “Có lẽ chúng ta đã đi sai nước cờ ngay từ đầu. Chúng ta đã co cụm phòng thủ quá lâu đến mức mặc định rằng mình hoàn toàn bất lực và trắng tay. Nhưng nếu thực tế không phải vậy thì sao? Sẽ ra sao nếu tôi chủ động đề nghị một cuộc giao dịch sòng phẳng với Nhân Sư? Người đó sẽ đại tu con tàu cho chúng ta, nạp lại năng lượng cho cánh tay của cô, và cấp cho tôi một bức thư giới thiệu có trọng lượng để đưa tàu Mây Đá đàng hoàng cập cảng Pelphia. Tôi tin chắc điều đó chẳng có gì khó khăn đối với một nhân vật thâu tóm quyền lực ở mọi Lãnh địa Vành Đai.”</p>
+<p class="para-vi-sub">Anh hào hứng tiếp lời: “Có lẽ chúng ta đã đi sai nước cờ ngay từ đầu. Chúng ta đã co cụm phòng thủ quá lâu đến mức mặc định rằng mình hoàn toàn bất lực và trắng tay. Nhưng nếu thực tế không phải vậy thì sao? Sẽ ra sao nếu tôi chủ động đề nghị một cuộc giao dịch sòng phẳng với Nhân Sư? Người đó sẽ sửa chữa con tàu cho chúng ta và cấp cho tôi một bức thư giới thiệu để chúng ta qua được lính gác cảng Pelphia. Tôi tin chắc điều đó chẳng có gì khó khăn đối với một nhân vật thâu tóm quyền lực ở mọi Lãnh địa Vành Đai.”</p>
 
 <p class="para-en">“But what have you to trade?”</p>
 
@@ -379,7 +379,7 @@
 
 <p class="para-en">“I have Ogier’s painting, which he can sell to the commissioner or Marat or whomever. I don’t care. And we have information about Marat and his band of babblers. You said the Sphinx is concerned with maintaining the status quo. Don’t you think the Sphinx would like to know about the revolutionaries hiding out in the old park?”</p>
 
-<p class="para-vi-sub">“Tôi có bức tranh của Ogier, người đó có thể bán lại cho Cao ủy, cho Marat, hay bất kỳ ai tùy ý. Tôi không bận tâm. Và chúng ta nắm giữ toàn bộ thông tin tình báo về Marat cùng giáo đoàn phu kiệu vũ trang của gã. Cô từng bảo Nhân Sư luôn muốn duy trì sự ổn định của Tòa Tháp. Chẳng lẽ người đó lại không muốn biết về một đạo quân cách mạng đang âm thầm tích trữ vũ khí trong công viên cũ sao?”</p>
+<p class="para-vi-sub">“Tôi có bức tranh của Ogier, người đó có thể bán lại cho Cao ủy, cho Marat, hay bất kỳ ai tùy ý. Tôi không bận tâm. Và chúng ta nắm giữ thông tin về Marat cùng băng nhóm lảm nhảm của gã. Cô từng bảo Nhân Sư luôn muốn duy trì sự ổn định của Tòa Tháp. Chẳng lẽ người đó lại không muốn biết về một nhóm cách mạng đang ẩn náu trong công viên cũ sao?”</p>
 
 <p class="para-en">“That is an awful idea, Tom. Did you not listen to anything I said?”</p>
 
@@ -387,7 +387,7 @@
 
 <p class="para-en">“You’re right! What am I thinking? First I must bargain for your freedom, for you to be released from your contract.” He brightened, looking as proud as a rooster in his colorful robe, though he did not see his confidence reflected in her expression. “Why not face our bullies, Edith? Let’s have no more of these wait-and-sees and wish-I-mays. Let’s get on with it.”</p>
 
-<p class="para-vi-sub">“Cô nói đúng! Tôi đang nghĩ quẩn cái quái gì thế này? Điều đầu tiên tôi phải làm là mặc cả cho sự tự do của cô, để giải phóng cô hoàn toàn khỏi bản khế ước ràng buộc ấy.” Anh phấn chấn hẳn lên, ngẩng cao đầu đầy tự tin trong chiếc áo choàng lụa rực rỡ, dẫu không thấy sự hào hứng ấy nơi nét mặt đăm chiêu của cô. “Tại sao chúng ta không dám đối đầu trực diện với kẻ đang thao túng số phận mình chứ, Edith? Đừng thụ động chờ đợi hay trốn chạy vô vọng nữa. Hãy giải quyết dứt điểm một lần cho xong.”</p>
+<p class="para-vi-sub">“Cô nói đúng! Tôi đang nghĩ quẩn cái quái gì thế này? Điều đầu tiên tôi phải làm là mặc cả cho sự tự do của cô, để giải phóng cô hoàn toàn khỏi bản khế ước ràng buộc ấy.” Anh phấn chấn hẳn lên, trông kiêu hãnh như gà trống trong chiếc áo choàng sặc sỡ, dẫu không thấy sự tự tin ấy phản chiếu trên nét mặt cô. “Tại sao chúng ta không dám đối đầu trực diện với kẻ đang thao túng số phận mình chứ, Edith? Đừng chờ đợi thụ động hay ước ao viển vông nữa. Hãy giải quyết dứt điểm một lần cho xong.”</p>
 
 <p class="para-en">“You have no idea what you’re stirring up,” Edith said. “You should leave me at the nearest port and take the crew as far away as you can.”</p>
 

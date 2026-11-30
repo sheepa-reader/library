@@ -3,11 +3,11 @@
 # Chương Ba
 
 <div class="epigraph">
-  <p><i>Nếu Nhân Sư không tồn tại, chắc chắn các bà mẹ ở trong Tháp sẽ phải tự sáng tạo ra ngài. Còn ai thích hợp hơn để khuyến khích trẻ nhỏ chăm chỉ học tập bằng một con quỷ chuyên ra câu đố và sẽ ăn thịt bạn nếu bạn trả lời sai? “Tại sao con phải học, hả con trai? Bởi vì con chẳng thể nào biết trước được Nhân Sư sẽ hỏi gì đâu!”</i></p>
-  <p class="attribution"><i>Theo Huyền thoại về Nhân Sư: Khảo cứu Lịch sử, Saavedra</i></p>
+  <p>Nếu Nhân Sư không tồn tại, chắc chắn các bà mẹ ở trong Tháp sẽ phải tự sáng tạo ra ngài. Còn ai thích hợp hơn để khuyến khích trẻ nhỏ chăm chỉ học tập bằng một con quỷ chuyên ra câu đố và sẽ ăn thịt bạn nếu bạn trả lời sai? “Tại sao con phải học, hả con trai? Bởi vì con chẳng thể nào biết trước được Nhân Sư sẽ hỏi gì đâu!”</p>
+  <p class="attribution">—<i>Huyền thoại về Nhân Sư: Khảo cứu Lịch sử</i> by Saavedra</p>
 </div>
 
-Một buổi sáng thứ Bảy mưa phùn nhiều năm trước, Thomas Senlin đã mua một chiếc vé và bước lên tàu hỏa mà không mang theo bất kỳ hành lý nào. Anh cảm thấy vô cùng phấn chấn và nôn nóng. Senlin dán mắt vào cửa sổ nhưng không hề để tâm đến phong cảnh điền viên tươi đẹp lướt qua, bởi vì anh quá bận rộn nheo mắt ngắm nghía tương lai.
+Một buổi sáng thứ Bảy mưa phùn nhiều năm trước, Senlin đã mua một chiếc vé và bước lên tàu hỏa mà không mang theo bất kỳ hành lý nào. Anh cảm thấy vô cùng phấn chấn và nôn nóng. Senlin dán mắt vào cửa sổ nhưng không hề để tâm đến phong cảnh điền viên tươi đẹp lướt qua, bởi vì anh quá bận rộn nheo mắt ngắm nghía tương lai.
 
 Hai tiếng sau, Senlin xuống tàu tại một nhà ga nông thôn, nơi chẳng có gì ngoài mấy tấm ván lót trên một bãi chăn thả gia súc, rồi hòa vào đám đông thị dân đang giẫm nát bãi cỏ bằng những đôi bốt của họ.
 
@@ -19,15 +19,15 @@ Cỗ máy xúc hơi nước trông na ná bức vẽ một con rồng bằng que
 
 Thế nhưng, có điều gì đó hơi bất an về sức mạnh vô tận của cỗ máy. Thợ đốt lò và người vận hành phải được thay ca, phải ăn trưa và nghỉ ngơi, nhưng những người khác lại lập tức bước lên thay thế, và cỗ máy xúc hơi nước cứ thế miệt mài tiếp tục công việc.
 
-Đến chiều muộn, nó đã ngốn sạch ba ngọn đồi và năm trăm thước cỏ xanh ngọc bích.
+Đến chiều muộn, nó đã ngốn sạch ba ngọn đồi và bốn trăm năm mươi mét cỏ xanh ngọc bích.
 
 Senlin cảm thấy ngạc nhiên trước những xúc cảm hỗn độn mà cỗ máy khơi gợi trong lòng. Một mặt, anh không thể chứng kiến sự lao động khẩn trương ấy mà không cảm thấy lạc quan cho tương lai của sự tiến bộ loài người. Mặt khác, anh không khỏi cảm thấy bản thân trở nên thừa thãi trước kỳ công đó. Nếu một cỗ máy có thể làm thay công việc của biết bao con người, thì nhân loại sẽ còn lại gì để cống hiến? Trong một ngàn năm nữa, khi công việc cuối cùng của con người bị thâu tóm bởi một động cơ tự động, liệu điều đó sẽ đánh dấu sự giải phóng hay sự nô dịch của nhân loại?
 
 Những câu hỏi triết học ấy cứ ám ảnh Senlin suốt chuyến tàu trở về nhà.
 
-Cỗ máy bất ngờ lao xuống con tàu của bọn họ dưới lớp màn đêm che phủ lúc này đã làm lu mờ hoàn toàn cỗ máy xúc hơi nước từ cuộc đời cũ của Senlin. Cỗ máy khổng lồ trông giống hệt một con đỉa sắt. Thân hình nó đen sì và uyển chuyển như loài rắn, những chuyển động uốn lượn nhịp nhàng. Nó trườn từ các xà vòm xuống con tàu Mây Đá không chút phòng bị với vẻ duyên dáng đến rợn ngợp.
+Cỗ máy bất ngờ lao xuống con tàu của bọn họ dưới lớp màn đêm che phủ lúc này đã làm lu mờ hoàn toàn cỗ máy xúc hơi nước từ cuộc đời cũ của Senlin. Cỗ máy khổng lồ trông giống hệt một con đỉa sắt. Thân hình nó đen sì và uyển chuyển như loài rắn, những chuyển động uốn lượn nhịp nhàng. Nó trườn từ các xà vòm xuống con tàu <i>Stone Cloud</i> không chút phòng bị với vẻ duyên dáng đến rợn ngợp.
 
-Với cái họng đủ rộng để nuốt trọn một cỗ xe ngựa mà vẫn thừa chỗ cho bầy ngựa kéo, nó vươn dài ra tóm lấy họ. Cái hàm chứa đầy hệ thống bánh răng sắc nhọn bắt đầu quay cuồng cùng lúc. Tiếng rền rĩ kim loại biến thành một tràng âm thanh gầm rú. Khi miệng nó chạm vào lớp vỏ khí cầu của con tàu, nó lập tức khóa chặt và hút sạch khí hydro chỉ trong chớp mắt. Nó nuốt chửng lớp lụa rỗng hệt như người ta húp mì trong bát. Con quái vật sắt cắt đứt dây chằng và ống dẫn nhiệt khí cầu, khiến các dây thừng rụng xuống như mưa rào đổ lên đội ngũ thủy thủ đang đứng sững sờ như những chiếc cọc buộc tàu. Họ ngước nhìn cái miệng hung hãn cùng cối nghiền bánh răng sắc lạnh và nín thở chờ đợi bị nghiền nát.
+Với cái họng đủ rộng để nuốt trọn một cỗ xe ngựa mà vẫn thừa chỗ cho bầy ngựa kéo, nó vươn dài ra tóm lấy họ. Cái hàm chứa đầy hệ thống bánh răng sắc nhọn bắt đầu quay cuồng cùng lúc. Tiếng rền rĩ kim loại biến thành một tràng âm thanh gầm rú. Khi miệng nó chạm vào bầu khí của con tàu, nó lập tức khóa chặt và hút sạch khí hydro chỉ trong chớp mắt. Nó nuốt chửng lớp lụa rỗng hệt như người ta húp mì trong bát. Con quái vật sắt cắt đứt dây chằng và ống dẫn khí, khiến các dây thừng rụng xuống như mưa rào đổ lên đội ngũ thủy thủ đang đứng sững sờ như những chiếc cọc buộc tàu. Họ ngước nhìn cái miệng hung hãn cùng cối nghiền bánh răng sắc lạnh và nín thở chờ đợi bị nghiền nát.
 
 Rồi bộ nghiền chậm dần, và tiếng kim loại rít lên rùng rợn chìm dần vào sự tĩnh lặng. Thu mình lại như kiệt sức sau một cơn ngấu nghiến no nê, con quái vật sắt để lại một khoảng không yên ắng được lấp đầy bởi tiếng tim đập thình thịch trong lồng ngực họ.
 
@@ -37,15 +37,16 @@ Một giọt dầu đen bắn tóe lên má Senlin.
 
 Ánh sáng điện từ hàng trăm chiếc chụp đèn được đánh bóng tỏa rọi xuống từ các thanh dầm thép phía trên. Những cánh cổng lớn mà họ vừa đi qua, nhìn từ bên ngoài hệt như vách đá nguyên khối, thực chất được lót bằng các tấm thép kiên cố, gồ ghề những đinh tán to bằng đầu người.
 
-Họ đang ở bên trong một nhà chứa phi thuyền khổng lồ. Một rãnh thoát nước trung tâm kết nối hàng loạt bến neo hình móng ngựa, phần lớn trong số đó chứa các khí cầu đang được giấu kín dưới những lớp bạt trắng mênh mông. Cảnh tượng gợi nhớ đến một dinh thự quý tộc bị bỏ hoang: rộng lớn và ma mị với những món đồ đạc được trùm kín.
+Họ đang ở bên trong một nhà chứa phi thuyền khổng lồ. Một rãnh thoát nước trung tâm kết nối hai mươi bến neo hình móng ngựa, phần lớn trong số đó chứa các khí cầu đang được giấu kín dưới những lớp bạt trắng mênh mông. Cảnh tượng gợi nhớ đến một dinh thự quý tộc bị bỏ hoang: rộng lớn và ma mị với những món đồ đạc được trùm kín.
 
 Các khoang chứa và sàn thao tác xung quanh họ nhung nhúc những cỗ máy, lớn có nhỏ có. Vài cỗ trông giống loài cua ẩn sĩ, với lớp vỏ ốc bằng sắt hình nón cuộn tròn trên những chiếc chân có móc sắt. Những cỗ khác lại lấy cảm hứng từ loài rết và bọ cánh cứng, mỗi con đều được bọc giáp đồng thau và xì hơi nước phì phò từ các khớp nối cùng cặp hàm dưới. Đôi mắt và phần bụng của chúng phát ra thứ ánh sáng đỏ rực quen thuộc. Quả thực, chúng đẹp đẽ theo cái cách mà cánh tay cơ khí của Edith sở hữu, và mức độ đe dọa cũng chẳng hề kém cạnh.
 
 Thế nhưng những cỗ máy bò lổm ngổm này, dẫu to lớn bằng cả cỗ xe ngựa, cũng chỉ là những món đồ chơi trẻ con so với cỗ máy quái vật đang nâng bổng con tàu của họ lơ lửng trên không trung.
 
-<hr class="scene-break"/>
 
-Nhoài người qua lan can để nhìn xem thứ gì đã cứu họ khỏi cú rơi tự do, Senlin phát hiện ra đôi bàn chân bằng sắt khổng lồ của một cỗ máy hộ pháp. Những chiếc đế to lớn tựa chân voi chiếm trọn phần sàn của máng trượt. Đôi tay của nó đồ sộ như những cỗ toa xe lửa, còn đôi bàn tay quái ác khum lại nâng trọn lấy phần thân tàu Mây Đá nhẹ bẫng tựa một ổ bánh mì. Gương mặt của gã khổng lồ là một mặt đồng hồ trắng xóa, khổng lồ và tỏa sáng rực rỡ như tháp đồng hồ của một thành phố lớn. Dù không có đôi mắt sinh học để nhìn anh, Senlin vẫn tin chắc rằng gã khổng lồ đang quan sát mình và ngầm đưa ra một phán đoán nào đó.
+---
+
+Nhoài người qua lan can để nhìn xem thứ gì đã cứu họ khỏi cú rơi tự do, Senlin phát hiện ra đôi bàn chân bằng sắt khổng lồ của một cỗ máy hộ pháp. Những chiếc đế to lớn tựa chân voi chiếm trọn phần sàn của máng trượt. Đôi tay của nó đồ sộ như những cỗ toa xe lửa, còn đôi bàn tay quái ác khum lại nâng trọn lấy phần thân tàu <i>Stone Cloud</i> nhẹ bẫng tựa một ổ bánh mì. Gương mặt của gã khổng lồ là một mặt đồng hồ trắng xóa, khổng lồ và tỏa sáng rực rỡ như tháp đồng hồ của một thành phố lớn. Dù không có đôi mắt sinh học để nhìn anh, Senlin vẫn tin chắc rằng gã khổng lồ đang quan sát mình và ngầm đưa ra một phán đoán nào đó.
 
 Cỗ máy khổng lồ bắt đầu sải bước tiến lên.
 
@@ -55,7 +56,7 @@ Rồi đột ngột, họ đến điểm tận cùng của nhà chứa, và con 
 
 Senlin ngẩng đầu lên từ đống lộn xộn của đoàn người để nhìn thấy gã khổng lồ đang quay đầu rút lui, mang theo trọn vẹn phần vỏ tàu vừa được gia cố của anh.
 
-Anh vội vã hỏi xem có ai bị thương nặng không và vô cùng nhẹ nhõm khi nghe thấy tất cả đều bình an, dù rất có thể ai nấy đều đã bị ê ẩm khắp người, chỉ là nỗi bức xúc vì bị hất văng khỏi tàu mới ngăn họ nằm bẹp tại chỗ.
+Anh vội vã hỏi xem có ai bị thương nặng không và vô cùng nhẹ nhõm khi nghe thấy tất cả đều bình an, dù rất có thể ai nấy đều đã bị chấn động não và chảy máu nội tạng, chỉ là nỗi bức xúc vì bị hất văng khỏi tàu mới ngăn họ chết ngay tại chỗ.
 
 “Thế là hết đường ở yên trên tàu nhé,” Voleta vừa nói vừa luồn lách bò ra khỏi đống người ngổn ngang. Chú sóc Squit chui vọt ra từ sau lưng áo, chạy quanh cổ cô bé hai vòng trước khi rúc trở lại vào cổ áo ấm.
 
@@ -67,7 +68,7 @@ Trong số họ, Edith là người gặp nhiều khó khăn nhất khi gượng
 
 “Không. Chắc chắn chúng ta đã phạm phải điều gì đó sai sót rồi.”
 
-“Ngay từ bước đầu tiên ư? Thật là nhanh kỷ lục, kể cả theo tiêu chuẩn xui xẻo của chúng ta.” Senlin giúp Edith chỉnh lại cánh tay vào chiếc đai treo bằng da. “Nhân Sư sở hữu một gã gác cổng thật ấn tượng.”
+“Ngay từ bước đầu tiên ư? Thật là nhanh kỷ lục, kể cả theo tiêu chuẩn xui xẻo của chúng ta.” Senlin giúp Edith chỉnh lại cánh tay vào chiếc đai treo bằng vải thô màu đen. “Nhân Sư sở hữu một gã gác cổng thật ấn tượng.”
 
 Bãi đáp nơi họ đang đứng mở ra một tầm nhìn bao quát xuống nhà chứa tàu, nơi hạm đội huyền bí đang nằm im lìm dưới lớp bạt, rộn ràng bởi những cỗ máy cơ khí đang đi lại và bò trườn khắp nơi. Adam há hốc miệng nhìn một con cua bọc đồng thau đang phun ra những tia lửa hàn sáng lóa từ miệng vào một khớp nối gần đó. “Nhìn kìa, nó đang hàn đấy. Không biết có người điều khiển từ xa, hay bản thân nó sở hữu một trí tuệ cơ khí riêng nhỉ.” Bị cuốn hút, Adam bước tới gần cỗ máy tự hành hơn. Nhưng bàn tay siết chặt đầy dứt khoát của Iren đã kéo giật cậu lại ngay tức khắc.
 
@@ -77,7 +78,7 @@ Bãi đáp nơi họ đang đứng mở ra một tầm nhìn bao quát xuống n
 
 “Cô ấy nói đúng đấy, Adam,” Senlin nhắc nhở. “Chúng ta tuyệt đối không được tự ý chạm vào bất cứ thứ gì.” Vẫn còn hơi mất thăng bằng, anh đưa tay lên trán và đảo mắt quan sát xung quanh. “Mister Winters, có cảnh tượng nào gợi lại ký ức cho cô không?”
 
-“À, tôi chắc chắn nhớ cánh cửa kia.” Cô chỉ vào cánh cửa bằng đồng màu xanh gỉ sét đang sừng sững ở cuối bệ đỡ. Nó tròn xoe như một đồng xu khổng lồ và cao ngang ngửa một tòa nhà. Một bức phù điêu tinh xảo nổi bật trên bề mặt kim loại: Những hình nhân bước đi nối đuôi nhau gót chạm mũi bao quanh toàn bộ chu vi cánh cửa, mỗi người mang theo một viên gạch trên vai, hoặc đặt trong chiếc sọt trên tay, hay giữ thăng bằng trên đỉnh đầu. Những khối gạch được dát vàng nổi bật rực rỡ giữa nền đồng phong hóa. Ngay chính giữa tác phẩm điêu khắc kỳ công ấy, được chạm nổi đầy kiêu hãnh, là dòng chữ: <span class="small-caps">T<span class="small-caps1">HỢ</span> Đ<span class="small-caps1">ẶT</span> G<span class="small-caps1">ẠCH</span></span> (<span class="small-caps">T<span class="small-caps1">HE</span> B<span class="small-caps1">RICK</span> L<span class="small-caps1">AYER</span></span>).
+“À, tôi chắc chắn nhớ cánh cửa kia.” Cô chỉ vào cánh cửa bằng đồng màu xanh gỉ sét đang sừng sững ở cuối bệ đỡ. Nó tròn xoe như một đồng xu khổng lồ và cao ngang ngửa một tòa nhà. Một bức phù điêu tinh xảo nổi bật trên bề mặt kim loại: Những hình nhân bước đi nối đuôi nhau gót chạm mũi bao quanh toàn bộ chu vi cánh cửa, mỗi người mang theo một viên gạch trên vai, hoặc đặt trong chiếc sọt trên tay, hay giữ thăng bằng trên đỉnh đầu. Những khối gạch được dát vàng nổi bật rực rỡ giữa nền đồng phong hóa. Ngay chính giữa tác phẩm điêu khắc kỳ công ấy, được chạm nổi đầy kiêu hãnh, là dòng chữ: <span class="small-caps">T<span class="small-caps1">HE</span> B<span class="small-caps1">RICK</span> L<span class="small-caps1">AYER</span></span>.
 
 Ngay khi họ đang chăm chú quan sát, các con chữ bỗng nghiêng đi, và những hình nhân đá bất động bắt đầu chuyển động nhịp nhàng. Cánh cửa tròn bắt đầu lăn sang một bên, để lộ một bóng người đang đứng chờ phía sau.
 
@@ -91,7 +92,7 @@ Bộ gạc hươu phân nhánh uyển chuyển vươn cao trên đôi tai rộng
 
 Voleta há hốc miệng sửng sốt.
 
-“Tôi đã hoàn toàn quên bẵng anh rồi đấy, Byron. Đó từng là khoảng thời gian thanh thản nhất đời tôi.”
+“Tôi đã hoàn toàn quên bẵng anh rồi đấy, Byron. Đó từng là khoảng thời gian tuyệt vời nhất đời tôi.”
 
 “Phải rồi, tôi nghe nói những kẻ bị chấn thương não thường sống rất vô tư. Đó là điều tôi luôn cầu chúc cho cô, Edith: chúc cô luôn ngập tràn niềm vui, bất kể cô có phải hứng chịu bao nhiêu cú giáng vào đầu đi chăng nữa.”
 
@@ -103,15 +104,15 @@ Voleta há hốc miệng sửng sốt.
 
 “Chết rồi ư? Chà, tôi chắc là lũ chấy rận trên người lão đang đau đớn đến tan nát cõi lòng đấy.”
 
-“Anh thật là một kẻ độc mồm độc miệng!” Giọng Voleta run lên vì phẫn nộ.
+“Anh thật tệ!” Giọng Voleta run lên vì cười.
 
-Gã người hươu hơi ngước phần mõm dài về phía cô bé, khóe miệng như đang mỉm cười giễu cợt. Gã sở hữu hàng lông mi dài cong vút tuyệt đẹp. “Còn cô chỉ là một cọng cỏ lau còi cọc mà thôi.”
+Gã người hươu hơi ngước phần mõm dài về phía cô bé, khóe miệng như đang mỉm cười giễu cợt. Gã sở hữu hàng lông mi dài cong vút tuyệt đẹp. “Còn cô chỉ là một chiếc bàn chải cọ rửa nhỏ mà thôi.”
 
 Senlin đã quá bàng hoàng trước sự xuất hiện của một sinh vật nửa người nửa thú biết nói đến mức suýt lãng quên quan sát không gian xung quanh. Họ đang đứng trước một con đường lát đá cuội, hai bên là những dãy nhà bằng đá cổ kính. Mặt tiền và những tấm ván lợp đá phiến sẫm màu đều ẩm ướt vì nước rỉ ra liên tục từ hệ thống ống dẫn phía trên vòm trần. Những con ốc sên vỏ ngọc bích khổng lồ bám đầy trên các đường ống, để lại những vệt chất nhầy lấp lánh như bạc dưới ánh đèn đường đượm màu khói muội.
 
 Một con vẹt đuôi dài đỏ rực đang đậu trên tay nắm biển hiệu của một quán rượu bỗng cất tiếng kêu khàn đặc: “Đến giờ đi rồi! Đến giờ đi rồi!”
 
-Senlin mất một thoáng mới nhận ra mình đang đứng ở rìa của Tầng Hầm — hoặc ít nhất là một phiên bản mô hình thu nhỏ được tái hiện vừa vặn trong một gian phòng rộng lớn. Khác với Tầng Hầm thực tế nêm chặt những kẻ tha hương và phu kiệu khổ sai, mô hình này hoàn toàn vắng lặng không một bóng người. Phía sau những dãy nhà trông như bị cắt đôi ấy chính là bức tường kim loại của căn phòng. Phía trước họ, ở cuối con đường lát đá cuội, là một cánh cửa màu trắng.
+Senlin mất một thoáng mới nhận ra mình đang đứng ở rìa của Tầng Hầm — hoặc ít nhất là một phiên bản mô hình thu nhỏ được tái hiện vừa vặn trong một gian phòng rộng lớn. Khác với Tầng Hầm thực tế nêm chặt những kẻ ăn xin và khách hành hương, mô hình này hoàn toàn vắng lặng không một bóng người. Phía sau những dãy nhà trông như bị cắt đôi ấy chính là bức tường kim loại của căn phòng. Phía trước họ, ở cuối con đường lát đá cuội, là một cánh cửa màu trắng.
 
 “Tại sao cỗ máy lại lấy mất con tàu của chúng tôi?” Edith hỏi.
 
@@ -145,11 +146,11 @@ Một cánh cửa màu trắng khác đang chờ họ ở phía bên kia gian ph
 
 Họ bước ra một chiếc cầu bằng sắt rèn rung lên bần bật dưới chân. Nước ngập lênh láng mặt sàn bên dưới, dù trông không quá sâu. Những lỗ thông gió thấp thổi các luồng hơi ấm phả lên mặt nước, tạo ra những gợn sóng lăn tăn tựa ren thêu. Treo lơ lửng trên trần nhà, một quả cầu gương đang chầm chậm quay tròn, dệt nên những vệt sáng lung linh dát lên da thịt họ. Một bức bích họa trải dài trên bốn bức tường, khắc họa những quán cà phê hoa lệ sáng rực ánh đèn và những phòng thay đồ rực rỡ sắc màu.
 
-Senlin nhớ lại quãng thời gian ở Nhà Tắm với một nỗi chua xót nhói buốt: Khi ấy anh chỉ là một con tốt ngây thơ và vụng về, thế mà chẳng hiểu sao, một cách vô lý và trớ trêu, anh lại trốn thoát được trong khi Tarrou bị đày ải thành phu kiệu còn họa sĩ Ogier thì bị sát hại tàn nhẫn. Thật là bất công khôn cùng.
+Senlin nhớ lại quãng thời gian ở Nhà Tắm với một nỗi chua xót nhói buốt: Khi ấy anh chỉ là một con tốt ngây thơ và vụng về, thế mà chẳng hiểu sao, một cách vô lý và trớ trêu, anh lại trốn thoát được trong khi Tarrou bị đày ải thành phu hồ còn họa sĩ Ogier thì bị sát hại tàn nhẫn. Thật là bất công khôn cùng.
 
 “Anh thôi khoe mẽ đi được không, Byron? Ai nấy đều đã đủ kinh ngạc rồi, nhưng chẳng ai có hứng thú đi dạo trọn một vòng quanh Tòa Tháp mô hình này đâu.”
 
-“Em thì thích đấy!” Voleta lanh chanh lên tiếng, nhưng khi Edith nheo mắt trừng nhìn, cô bé liền vội vàng rụt cổ lại. “À không, em không thích đâu. Em chẳng thích tí nào hết.”
+“Em thì thích đấy!” Voleta lanh chanh lên tiếng, nhưng khi Mister Winters nheo mắt trừng nhìn, cô bé liền vội vàng rụt cổ lại. “À không, em không thích đâu. Em chẳng thích tí nào hết.”
 
 “Có một căn phòng mô phỏng cho từng Lãnh địa Vành Đai luôn sao?” Senlin hỏi.
 
@@ -185,13 +186,13 @@ Nó có cấu tạo tương tự như cỗ máy hộ pháp khổng lồ đã nâ
 
 Tiếng rầm rập kim loại khi nó chạy nghe như tiếng một sợi xích neo tàu đang tuột khỏi tời kéo. Mặt đồng hồ trắng bệch thay cho khuôn mặt khiến họ không thể đoán được liệu cỗ máy có nhìn thấy đoàn người đang chắn lối hay không. Nó trượt bánh hãm phanh dừng lại sát sạt trước mũi Byron — người chẳng hề nao núng và đang gắt gỏng lớn tiếng, dẫu chẳng ai nghe rõ lời gã giữa tràng âm thanh đinh tai nhức óc.
 
-“Đừng có chạy! Đã bảo đừng có chạy rồi mà! Mày lại cào rách hết thảm của tao rồi đấy. Đồ cỗ máy hư đốn! Sao chủ nhân lại nảy ra cái ý tưởng điên rồ là gắn cho một khối thép nặng hai trăm chín mươi tấn đôi chân để lăng xăng chạy nhảy cùng bộ não của một con chó nặng mười bốn cân để suy nghĩ cơ chứ?”
+“Đừng có chạy! Đã bảo đừng có chạy rồi mà! Mày lại cào rách hết thảm của tao rồi đấy. Đồ cỗ máy hư đốn! Sao chủ nhân lại nảy ra cái ý tưởng điên rồ là gắn cho một khối thép nặng hai trăm chín mươi tấn đôi chân để lăng xăng chạy nhảy cùng bộ não của một con chó nặng 6,3 kg để suy nghĩ cơ chứ?”
 
 “Anh không nên buông lời cay nghiệt với người anh em của mình như thế,” Edith lên tiếng.
 
 Byron dậm mạnh móng chân xuống sàn về phía cô, một cử động bộc lộ bản năng loài hươu hơn là phong thái của bộ quân phục chỉnh tề.
 
-“Nếu cô còn dám dùng cái từ ngữ xúc phạm đó một lần nữa, tôi sẽ dùng gạc húc thủng bụng cô đấy.”
+“Nếu cô còn dám gọi anh ấy như thế một lần nữa, tôi sẽ dùng gạc húc thủng bụng cô đấy.”
 
 Trong lúc họ đôi co, Ferdinand cúi rạp người xuống tò mò kiểm tra từng thành viên trong đoàn. Adam không kìm được bèn đưa tay chạm vào phần má kim loại của gã khổng lồ. Cảm giác lạnh ngắt của lớp thép tôi luyện khiến cậu thoáng giật mình; cỗ máy này toát ra vẻ sống động đến kỳ lạ.
 
@@ -209,7 +210,7 @@ Tựa như một chú chó trung thành đang đánh hơi kiểm tra những v�
 
 “Nó sẽ không cho các người bước thêm một bước nào chừng nào chưa nộp sạch đống sắt vụn đó ra đâu. Cô thừa biết nó cảnh giác mức nào rồi đấy.”
 
-Noi gương nữ thuyền phó, Senlin và thủy thủ đoàn lần lượt đặt súng ngắn và đoản kiếm vào lòng bàn tay thép đang chìa sẵn của Ferdinand. Cỗ máy đầu xe lửa mở một nắp tủ nằm ngay giữa lồng ngực và cất gọn toàn bộ vũ khí vào bên trong với sự hăng hái của một gã phu khuân vác mẫn cán. Họ xót xa nghe tiếng những món vũ khí thân thương va đập loảng xoảng bên trong khoang kim loại.
+Noi gương nữ thuyền phó, Senlin và thủy thủ đoàn lần lượt đặt súng ngắn và đoản kiếm vào lòng bàn tay thép đang chìa sẵn của Ferdinand. Cỗ máy đầu xe lửa mở một nắp tủ nằm ngay giữa lồng ngực và cất gọn toàn bộ vũ khí vào bên trong với sự hăng hái của một gã phu khuân vác bị trả lương thấp. Họ xót xa nghe tiếng những món vũ khí thân thương va đập loảng xoảng bên trong khoang kim loại.
 
 “Cả đống xích sắt đó nữa,” Byron nói mà không thèm liếc nhìn Iren.
 
@@ -235,7 +236,7 @@ Không một ai trong số họ ngờ rằng toàn bộ mặt sàn của hành l
 
 Không thèm giải thích thêm nửa lời, gã người hươu khó tính sải bước cứng nhắc dọc theo hành lang đang nâng dần. Việc bước đi trên một mặt sàn đang chuyển động dâng cao đánh lừa khả năng giữ thăng bằng của họ một cách kỳ quái; cảm giác hệt như đang gồng mình leo lên một con dốc vô hình, dẫu mặt thảm hoàn toàn phẳng lì. Từng bước đi khiến họ lảo đảo tựa những chú ngựa con mới tập tễnh bước. Đã quá quen thuộc với quán tính này, Byron sải bước thoăn thoắt không chút chậm trễ.
 
-“Các người nhìn vào đống đổ nát này thì khó mà tưởng tượng nổi, nhưng từng có thời kỳ, Nhân Sư tiếp đón hàng trăm nguyên thủ quốc gia, sứ thần, yếu nhân, học giả và nghệ sĩ hàng đầu. Vì chủ nhân không thể để đám khách khứa tự do tọc mạch vào mọi phát minh và xưởng thí nghiệm cơ mật, ngài đã thiết kế nên hành lang này để kiểm soát chặt chẽ lộ trình di chuyển.”
+“Các người nhìn vào đống đổ nát này thì khó mà tưởng tượng nổi, nhưng từng có thời kỳ, Nhân Sư tiếp đón hàng trăm nguyên thủ quốc gia, yếu nhân, học giả và nghệ sĩ hàng đầu. Vì chủ nhân không thể để đám khách khứa tự do tọc mạch vào mọi phát minh và xưởng thí nghiệm cơ mật, ngài đã thiết kế nên hành lang này để kiểm soát chặt chẽ lộ trình di chuyển.”
 
 “Chuyện gì sẽ xảy ra nếu mở cửa khi hành lang chưa nâng tới nơi?” Voleta tò mò hỏi, vừa bám chặt lấy cánh tay Iren vừa cố rảo bước theo gót gã quản gia.
 
@@ -243,7 +244,7 @@ Không thèm giải thích thêm nửa lời, gã người hươu khó tính s�
 
 “Lỡ cháu phá tung then cửa ra thì sao?”
 
-“Thì cô sẽ rơi thẳng xuống một cái hố không đáy sâu hàng nghìn thước, và chẳng có lấy một linh hồn nào nhớ đến cô đâu.”
+“Thì cô sẽ rơi thẳng xuống một cái hố, và chẳng có lấy một linh hồn nào nhớ đến cô đâu.”
 
 Hành trình nâng lên đột ngột dừng lại đúng lúc họ tiến đến điểm cuối của hành lang. Cánh cửa kép sừng sững trước mặt họ trông kiên cố hệt như cửa hầm của một ngân hàng trung ương. Byron quay người lại toan buông thêm vài lời mỉa mai chua cay, nhưng cỗ máy đồng hành của gã đã phá hỏng màn kịch. Ferdinand vươn đôi tay thép đẩy tung hai cánh cửa nặng nề mở toang ra.
 

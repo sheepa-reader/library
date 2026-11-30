@@ -4,22 +4,22 @@
 
 <div class="epigraph">
   <p class="para-en">When introductions are made, never be first in the reception line. “First to curtsy, first forgot,” or so the saying goes.</p>
-  <p class="para-vi-sub"><i>Khi tham gia các buổi tiếp tân, đừng bao giờ là người bước vào hàng đầu tiên. “Người nhún gối trước là người bị lãng quên đầu tiên”, cổ nhân vẫn thường dạy thế.</i></p>
+  <p class="para-vi-sub">Khi tham gia các buổi tiếp tân, đừng bao giờ là người bước vào hàng đầu tiên. “Người nhún gối trước là người bị lãng quên đầu tiên”, cổ nhân vẫn thường dạy thế.</p>
   <p class="para-en attribution">—<em>The Wifely Way</em> by the Duchess K. A. Pell</p>
-  <p class="para-vi-sub attribution"><i>Theo Bổn phận làm vợ, Nữ công tước K. A. Pell</i></p>
+  <p class="para-vi-sub attribution">—<i>Bổn phận làm vợ</i> by Nữ công tước K. A. Pell</p>
 </div>
 
 <p class="para-en">Edith would later recount to captain and crew her initial impressions of the oft-speculated about and seldom seen summit of the Tower of Babel, and in so doing, she would discover just how firmly the scene had been embossed upon her memory. <em>How did the air smell?</em> Like geraniums and metal. <em>What was the hour?</em> It was just before sunrise, and the fog purpled with the light. <em>You stole a mount, but why not any weapons?</em> Because there was no need! There wasn’t any danger. It was just a barren roof.</p>
 
-<p class="para-vi-sub">Edith sau này sẽ kể lại cho thuyền trưởng và thủy thủ đoàn nghe về ấn tượng ban đầu của cô đối với đỉnh Tháp Babel — nơi người ta đồn đoán khôn xiết nhưng hiếm ai từng được tận mắt chứng kiến — và qua lời kể ấy, cô mới nhận ra khung cảnh kỳ lạ đó đã hằn sâu vào tâm trí mình đến nhường nào. <i>Không khí khi ấy có mùi gì?</i> Mùi hoa phong lữ ngai ngái hòa lẫn vị tanh nồng của kim loại. <i>Mấy giờ rồi?</i> Ngay trước bình minh, sương mù nhuốm một sắc tím nhạt mờ ảo dưới ánh sáng ngày mới. <i>Cô đánh cắp một cỗ xe, nhưng sao lại không mang theo vũ khí phòng thân?</i> Bởi vì chẳng có nhu cầu nào cả! Chẳng có chút hiểm nguy nào hiện hữu. Nơi đó chỉ là một mái vòm hoang vu trơ trọi.</p>
+<p class="para-vi-sub">Edith sau này sẽ kể lại cho thuyền trưởng và thủy thủ đoàn nghe về ấn tượng ban đầu của cô đối với đỉnh Tháp Babel — nơi người ta đồn đoán khôn xiết nhưng hiếm ai từng được tận mắt chứng kiến — và qua lời kể ấy, cô mới nhận ra khung cảnh kỳ lạ đó đã hằn sâu vào tâm trí mình đến nhường nào. <i>Không khí khi ấy có mùi gì?</i> Mùi hoa phong lữ ngai ngái hòa lẫn vị tanh nồng của kim loại. <i>Mấy giờ rồi?</i> Ngay trước bình minh, sương mù nhuốm một sắc tím nhạt mờ ảo dưới ánh sáng ngày mới. <i>Cô đánh cắp một cỗ xe, nhưng sao lại không mang theo vũ khí phòng thân?</i> Bởi vì chẳng có nhu cầu nào cả! Chẳng có chút hiểm nguy nào hiện hữu. Nơi đó chỉ là một mái nhà hoang vu trơ trọi.</p>
 
 <p class="para-en">Far from it, though the pinnacle did not reveal all its wonders at once. Had there been no fog, Edith would never have agreed to a quick look around. Had there been no fog, surely they would have fled.</p>
 
-<p class="para-vi-sub">Sự thật phũ phàng sau đó hoàn toàn trái ngược, dẫu rằng đỉnh Tháp không phô bày toàn bộ hiểm họa ngay từ cái nhìn đầu tiên. Nếu không có lớp sương mù dày đặc che phủ, Edith đã chẳng đời nào đồng ý rảo bước thám thính qua loa. Nếu không có màn sương ấy, chắc chắn họ đã lập tức quay đầu tháo chạy.</p>
+<p class="para-vi-sub">Sự thật phũ phàng sau đó hoàn toàn trái ngược, dẫu rằng đỉnh Tháp không phô bày toàn bộ kỳ quan ngay từ cái nhìn đầu tiên. Nếu không có lớp sương mù dày đặc che phủ, Edith đã chẳng đời nào đồng ý rảo bước thám thính qua loa. Nếu không có màn sương ấy, chắc chắn họ đã lập tức quay đầu tháo chạy.</p>
 
 <p class="para-en">She had to give Adam credit: He took his illusions seriously. To avoid detection, he insisted that they proceed on foot, despite how easily they would have been able to survey the summit from the bench of the wall-walker. He further insisted that the machine be parked below the lip of the edge, to disguise their means of arrival. This necessitated that they stand upon the bench back, scrabble over the grate of the engine, and pull themselves onto the rocky verge, a process that the spectacular height and one missing arm made quite harrowing.</p>
 
-<p class="para-vi-sub">Cô phải công nhận một điều về Adam: Cậu coi những ảo ảnh trong đầu là chuyện vô cùng nghiêm túc. Để tránh nguy cơ bị phát hiện, cậu khăng khăng đòi đi bộ, mặc cho việc họ hoàn toàn có thể dễ dàng khảo sát đỉnh tháp ngay từ băng ghế ngồi của xe bò vách Tháp. Cậu còn quả quyết rằng cỗ máy phải được neo đậu khuất bên dưới mép vực để ngụy trang phương tiện rút lui. Điều này buộc họ phải đứng lên thành ghế, trèo qua lớp lưới bảo vệ động cơ nóng rực và bám víu lấy gờ đá gập ghềnh — một thử thách mà độ cao thăm thẳm cùng cánh tay cơ khí bị tháo rời khiến nó trở nên vô cùng nhiêu khê và thót tim.</p>
+<p class="para-vi-sub">Cô phải công nhận một điều về Adam: Cậu coi những ảo ảnh trong đầu là chuyện vô cùng nghiêm túc. Để tránh nguy cơ bị phát hiện, cậu khăng khăng đòi đi bộ, mặc cho việc họ hoàn toàn có thể dễ dàng khảo sát đỉnh tháp ngay từ băng ghế ngồi của cỗ máy leo vách Tháp. Cậu còn quả quyết rằng cỗ máy phải được neo đậu khuất bên dưới mép vực để ngụy trang phương tiện họ đã đến. Điều này buộc họ phải đứng lên thành ghế, trèo qua lớp lưới bảo vệ động cơ nóng rực và bám víu lấy gờ đá gập ghềnh — một thử thách mà độ cao thăm thẳm cùng cánh tay cơ khí bị tháo rời khiến nó trở nên vô cùng nhiêu khê và thót tim.</p>
 
 <p class="para-en">Edith agreed to all of this and bit down on her impulse to patronize the youth for his exuberance. Why couldn’t she just enjoy his anticipation? Why must he suffer for her disillusionment? Reality would confront him soon enough, and it would be absolutely shameful of her to anticipate his disappointment with anything but remorse. She decided whatever happened, she would be supportive.</p>
 
@@ -39,11 +39,11 @@
 
 <p class="para-en">She pondered this as they walked deeper into the clouds, their progress shuffling and tentative. Edith had begun to itemize all of the types of natural phenomenon that might clean a roof when the silver tree emerged from the fog.</p>
 
-<p class="para-vi-sub">Cô trầm ngâm suy tính khi hai người tiến sâu hơn vào màn mây mù, từng bước chân chậm chạp và đầy dò dẫm. Edith bắt đầu liệt kê trong đầu tất cả các hiện tượng tự nhiên có thể giữ sạch một mái vòm trên cao, cho đến khi một cấu trúc bằng bạc sừng sững hiện ra từ làn sương.</p>
+<p class="para-vi-sub">Cô trầm ngâm suy tính khi hai người tiến sâu hơn vào màn mây mù, từng bước chân chậm chạp và đầy dò dẫm. Edith bắt đầu liệt kê trong đầu tất cả các hiện tượng tự nhiên có thể giữ sạch một mái nhà trên cao, cho đến khi cây bạc hiện ra từ làn sương.</p>
 
 <p class="para-en">It was as tall as a tulip poplar, the trunk perfectly round, and the branches few and high and half-veiled by the clouds. The wind shifted subtly, and the top of the tree came into clear view.</p>
 
-<p class="para-vi-sub">Nó cao lớn tựa một cây dương tulip cổ thụ, thân trụ tròn trịa hoàn hảo, các cành ngang thưa thớt vươn cao và một nửa ẩn mình trong mây xám. Gió khẽ đổi chiều xua bớt sương mù, để lộ phần đỉnh của cấu trúc hiện ra rõ mồn một trước mắt họ.</p>
+<p class="para-vi-sub">Nó cao lớn tựa một cây dương tulip cổ thụ, thân trụ tròn trịa hoàn hảo, các cành ngang thưa thớt vươn cao và một nửa ẩn mình trong mây xám. Gió khẽ đổi chiều xua bớt sương mù, để lộ ngọn cây hiện ra rõ mồn một trước mắt họ.</p>
 
 <p class="para-en">The blades of the turbine did not turn in the wind. In fact, the windmill they had taken for a tree did not stir at all.</p>
 
@@ -63,11 +63,11 @@
 
 <p class="para-en">“I’ll be hanged,” Edith said, touching the silver post.</p>
 
-<p class="para-vi-sub">“Tôi đúng là đang phát điên rồi,” Edith thì thào, bàn tay khẽ chạm vào cột bạc trơn nhẵn.</p>
+<p class="para-vi-sub">“Tôi mà nói dối thì bị treo cổ,” Edith thì thào, bàn tay khẽ chạm vào cột bạc trơn nhẵn.</p>
 
 <p class="para-en">Adam, already on his hands and knees, felt for seams around the vein of gold. If he could just get his fingers under the lip of it, perhaps he could pull it up. Of course, that presumed the gold was plated or tiled rather than fused. “Help me,” Adam said. “How much weight can the walker carry?”</p>
 
-<p class="para-vi-sub">Adam lúc này đã quỳ sụp xuống mặt sàn, vội vã dùng móng tay dò dẫm tìm khe hở quanh mép mạch vàng. Nếu có thể luồn những ngón tay vào dưới gờ kim loại, cậu tin mình có thể nạy nó lên được. Dĩ nhiên, đó là với giả định lớp vàng này chỉ được dát mỏng hoặc lát thành từng mảng chứ không phải đúc liền khối với sàn thép. “Giúp tôi một tay với,” Adam giục giã. “Cỗ xe bò vách Tháp có thể chở được tải trọng bao nhiêu?”</p>
+<p class="para-vi-sub">Adam lúc này đã quỳ sụp xuống mặt sàn, vội vã dùng móng tay dò dẫm tìm khe hở quanh mép mạch vàng. Nếu có thể luồn những ngón tay vào dưới gờ kim loại, cậu tin mình có thể nạy nó lên được. Dĩ nhiên, đó là với giả định lớp vàng này chỉ được dát mỏng hoặc lát thành từng mảng chứ không phải đúc liền khối với sàn thép. “Giúp tôi một tay với,” Adam giục giã. “Cỗ máy leo vách Tháp có thể chở được tải trọng bao nhiêu?”</p>
 
 <p class="para-en">“No,” Edith murmured. “This is not good.” She peered into the fog.</p>
 
@@ -75,7 +75,7 @@
 
 <p class="para-en">“Why? How is this not the very definition of good?” Finding his fingernails too weak, he began rifling through his pack for some more useful tool. Why had he not thought to bring a chisel or a hammer? What good were an old book and a bedroll now?</p>
 
-<p class="para-vi-sub">“Tại sao chứ? Sao đây lại không phải là định nghĩa trọn vẹn của sự kỳ diệu?” Nhận thấy móng tay không đủ sức cạy mảng kim loại, cậu bắt đầu cuống cuồng lục lọi trong ba lô tìm kiếm một công cụ hữu dụng hơn. Sao lúc trước cậu lại không nghĩ đến việc mang theo một chiếc đục sắt hay búa đập đá nhỉ? Giờ thì một cuốn sách cũ và một tấm thảm ngủ có tích sự gì giữa mỏ vàng này?</p>
+<p class="para-vi-sub">“Tại sao chứ? Sao đây lại không phải là định nghĩa trọn vẹn của cái tốt?” Nhận thấy móng tay không đủ sức cạy mảng kim loại, cậu bắt đầu cuống cuồng lục lọi trong ba lô tìm kiếm một công cụ hữu dụng hơn. Sao lúc trước cậu lại không nghĩ đến việc mang theo một chiếc đục sắt hay búa đập đá nhỉ? Giờ thì một cuốn sách cũ và một tấm thảm ngủ có tích sự gì giữa mỏ vàng này?</p>
 
 <p class="para-en">“Because if the gold is real, that means—”</p>
 
@@ -91,7 +91,7 @@
 
 <p class="para-en">The plates beneath them began to knell softly, like a doorbell rung in an adjoining house. They froze, harkening to it.</p>
 
-<p class="para-vi-sub">Những tấm kim loại dưới chân họ bỗng bắt đầu rung lên, phát ra những tiếng ngân khẽ khàng nhưng đanh gọn, tựa như tiếng chuông đồng hồ điểm nhịp từ một căn phòng kín bên cạnh. Cả hai chết sững, căng tai lắng nghe.</p>
+<p class="para-vi-sub">Những tấm kim loại dưới chân họ bỗng bắt đầu rung lên, phát ra những tiếng ngân khẽ khàng nhưng đanh gọn, tựa như tiếng chuông cửa reo từ một ngôi nhà bên cạnh. Cả hai chết sững, căng tai lắng nghe.</p>
 
 <p class="para-en">“Sounds like marching,” Adam said.</p>
 
@@ -99,17 +99,18 @@
 
 <p class="para-en">“Run,” she whispered.</p>
 
-<p class="para-vi-sub">“Chạy mau!” cô gằn giọng.</p>
+<p class="para-vi-sub">“Chạy mau!” cô thì thầm.</p>
 
 <p class="para-en">There are several disadvantages to fleeing through a mist near the edge of a cliff. One is that you’re never exactly certain where the edge is, and so it is difficult to convince your limbs to move with any alacrity. Another disadvantage is the effect that looking over your shoulder has on the internal compass: The more you look back, the more you get turned around.</p>
 
-<p class="para-vi-sub">Có vô vàn hiểm họa khi phải tháo chạy xuyên qua màn sương mù dày đặc ngay sát mép vực thẳm. Thứ nhất là bạn không bao giờ biết đích xác bờ vực tử thần nằm ở đâu, thế nên đôi chân chẳng thể nào dám bứt tốc với sự nhanh nhạy thông thường. Một bất lợi chí mạng nữa là phản xạ ngoái đầu nhìn lại: Càng quay đầu nhìn ra sau bao nhiêu, bạn càng nhanh chóng đánh mất phương hướng bấy nhiêu.</p>
+<p class="para-vi-sub">Có một vài bất lợi khi phải tháo chạy xuyên qua màn sương mù dày đặc ngay sát mép vách đá. Thứ nhất là bạn không bao giờ biết đích xác bờ vực tử thần nằm ở đâu, thế nên đôi chân chẳng thể nào dám bứt tốc với sự nhanh nhạy thông thường. Một bất lợi nữa là tác động của việc ngoái đầu nhìn lại lên la bàn nội tâm: Càng quay đầu nhìn ra sau bao nhiêu, bạn càng nhanh chóng đánh mất phương hướng bấy nhiêu.</p>
 
 <p class="para-en">So, they were all but immobilized by their disorientation when the first seething, blue bolt flew overhead. The lightning seemed to snag upon the fog and went fraying into sparks. Their skin tingled almost to burning, and Edith’s dark hair stood out like a lion’s mane.</p>
 
-<p class="para-vi-sub">Thế nên, họ gần như tê liệt hoàn toàn vì mất phương hướng khi tia sét màu xanh lục đầu tiên xé gió lao vút qua sát rạt đỉnh đầu. Luồng điện dường như nghẽn lại trong màn sương mù ẩm ướt rồi nổ tung thành hàng vạn tia lửa sáng lòa. Không khí nồng nặc mùi ozone. Da thịt họ tê rần bỏng rát, và mái tóc đen dày của Edith dựng đứng lên tua tủa tựa bờm sư tử giận dữ.</p>
+<p class="para-vi-sub">Thế nên, họ gần như tê liệt hoàn toàn vì mất phương hướng khi tia sét màu xanh dương đầu tiên xé gió lao vút qua sát rạt đỉnh đầu. Luồng điện dường như nghẽn lại trong màn sương mù ẩm ướt rồi nổ tung thành hàng vạn tia lửa sáng lòa. Da thịt họ tê rần bỏng rát, và mái tóc đen dày của Edith dựng đứng lên tua tủa tựa bờm sư tử giận dữ.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Gripping each other with the grim conviction of drowning souls, they lurched helplessly under a second and third salvo of jagged light.</p>
 
@@ -117,7 +118,7 @@
 
 <p class="para-en">The men came at them directly, unflustered by the cloud. They wore uniforms of black rubber and red copper. Their shining conical helmets were slit at the mouth, the line curling up on one end in a stylized smirk. The lenses over their eyes stood out like a chameleon’s. Black galoshes and heavy aprons protected them from the electricity that still crackled from the tips of the wands in their hands. The thick wands were tethered to ornate packs on their backs, and these emitted a constant, dispassionate hum.</p>
 
-<p class="para-vi-sub">Những bóng người từ từ tiến thẳng ra từ màn sương, sải bước lạnh lùng không hề nao núng trước lớp mây mù bao phủ. Họ khoác trên mình bộ quân phục bằng cao su đen kết hợp các tấm giáp ngực bằng đồng đỏ. Những chiếc mũ giáp hình nón sáng loáng che kín mặt, phần khe hở ngang miệng được uốn cong lên một bên tạo thành nụ cười nửa miệng đầy mỉa mai cơ khí. Tròng kính bảo hộ lồi tròn ra ngoài tựa mắt tắc kè hoa. Ủng cao su dày cộm và những chiếc tạp dề cách điện bảo vệ họ an toàn khỏi những luồng điện vẫn đang lách tách phóng ra từ đầu những chiếc gậy dài cầm trên tay. Những thanh gậy kim loại to bản được nối bằng dây cáp dẫn về các cỗ máy cơ khí đeo sau lưng, liên tục phát ra tiếng vo ve trầm đục lạnh lùng.</p>
+<p class="para-vi-sub">Những bóng người từ từ tiến thẳng ra từ màn sương, sải bước lạnh lùng không hề nao núng trước lớp mây mù bao phủ. Họ khoác trên mình bộ quân phục bằng cao su đen kết hợp các tấm giáp ngực bằng đồng đỏ. Những chiếc mũ giáp hình nón sáng loáng che kín mặt, phần khe hở ngang miệng được uốn cong lên một bên tạo thành nụ cười nửa miệng đầy mỉa mai cơ khí. Tròng kính bảo hộ lồi tròn ra ngoài tựa mắt tắc kè hoa. Ủng cao su dày cộm và những chiếc tạp dề cách điện bảo vệ họ an toàn khỏi những luồng điện vẫn đang lách tách phóng ra từ đầu những chiếc gậy dài cầm trên tay. Những thanh gậy kim loại to bản được nối bằng dây cáp dẫn về những chiếc ba lô cầu kỳ đeo sau lưng, liên tục phát ra tiếng vo ve trầm đục lạnh lùng.</p>
 
 <p class="para-en">Attempting to shield Adam from the squad of eight, Edith put up her hand and said, “We are not armed. Don’t fire! Don’t fire!” even as the sparkling light at the tips of their wands began to bloom.</p>
 
@@ -129,7 +130,7 @@
 
 <p class="para-en">One of the sparking men stepped forward, and the coil around the barrel of his wand brightened with a fatal charge.</p>
 
-<p class="para-vi-sub">Một tay lính Lumenguard bước lên phía trước, cuộn dây đồng quấn quanh nòng gậy của hắn sáng rực lên với luồng điện quang chết chóc.</p>
+<p class="para-vi-sub">Một trong những người đàn ông phóng tia lửa bước lên phía trước, cuộn dây đồng quấn quanh nòng gậy của hắn sáng rực lên với luồng điện quang chết chóc.</p>
 
 <p class="para-en">The foremost figure extended a glove-fattened hand and turned down his compatriot’s weapon. This apparent leader hung his own wand from a hook at his belt, put his hands to his head, and twisted the helmet free of its collar.</p>
 
@@ -137,11 +138,11 @@
 
 <p class="para-en">He was not much older than Adam but was his opposite in nearly every other way. His eyes were a light blue; his complexion was as pale as glue. His long hair and full beard were the color of fresh straw.</p>
 
-<p class="para-vi-sub">Hắn ta lớn tuổi hơn Adam không bao nhiêu nhưng lại là hình ảnh đối lập hoàn toàn trên mọi phương diện. Đôi mắt hắn mang màu xanh xám nhạt; làn da trắng bệch như sáp. Mái tóc dài lượn sóng và bộ râu quai nón rậm rạp mang màu vàng óng của rơm khô vừa gặt.</p>
+<p class="para-vi-sub">Hắn ta lớn tuổi hơn Adam không bao nhiêu nhưng lại là hình ảnh đối lập hoàn toàn trên mọi phương diện. Đôi mắt hắn mang màu xanh xám nhạt; làn da trắng bệch như keo. Mái tóc dài lượn sóng và bộ râu quai nón rậm rạp mang màu vàng óng của rơm khô vừa gặt.</p>
 
 <p class="para-en">“Adam?” the handsome soldier said.</p>
 
-<p class="para-vi-sub">“Adamos Boreas?” người lính khôi ngô cất tiếng hỏi, giọng điệu rõ ràng và chuẩn xác.</p>
+<p class="para-vi-sub">“Adam?” người lính khôi ngô cất tiếng hỏi, giọng điệu rõ ràng và chuẩn xác.</p>
 
 <p class="para-en">In the realm of pirates, no good ever came from being recognized publicly. Indeed, there were few sounds less pleasing to a pirate’s ear than his own name emerging from a stranger’s mouth. Still, Adam could think of no benefit to denying the fact.</p>
 
@@ -169,7 +170,7 @@
 
 <p class="para-en">Now out of their helmets, the troop had begun an animated argument over what they should do with these trespassers. They seemed as surprised to have found Adam Boreas during their rounds as he was surprised to be recognized. Perhaps Adam and the one-armed woman were the bait of a sinister trap, which was already sprung. Perhaps there were more of them coming even now. Perhaps they should raise the general alarm. Perhaps they should shoot them both or jog one of them off the side to stir a confession from the other.</p>
 
-<p class="para-vi-sub">Giờ đây khi đã cởi bỏ lớp mũ giáp ngột ngạt, cả tiểu đội bắt đầu tranh cãi sôi nổi về cách thức xử lý hai kẻ đột nhập. Họ tỏ vẻ ngạc nhiên khi bắt gặp Adam trong ca tuần tra của mình chẳng kém gì nỗi bàng hoàng của cậu khi bị gọi đích danh. Có người cho rằng Adam và người phụ nữ cụt tay chỉ là mồi nhử của một cái bẫy nham hiểm đã được giăng sẵn từ trước. Có kẻ lo ngại vẫn còn đồng bọn của họ đang âm thầm leo lên vách đá. Có ý kiến đề xuất gióng lên hồi chuông báo động toàn căn cứ. Lại có kẻ lạnh lùng đề nghị nướng chín cả hai bằng luồng điện hoặc đạp một người xuống vực thẳm để ép kẻ còn lại phải khai báo toàn bộ sự thật.</p>
+<p class="para-vi-sub">Giờ đây khi đã cởi bỏ lớp mũ giáp ngột ngạt, cả tiểu đội bắt đầu tranh cãi sôi nổi về cách thức xử lý hai kẻ đột nhập. Họ tỏ vẻ ngạc nhiên khi bắt gặp Adam Boreas trong ca tuần tra của mình chẳng kém gì nỗi bàng hoàng của cậu khi bị gọi đích danh. Có người cho rằng Adam và người phụ nữ cụt tay chỉ là mồi nhử của một cái bẫy nham hiểm đã được giăng sẵn từ trước. Có kẻ lo ngại vẫn còn đồng bọn của họ đang âm thầm leo lên vách đá. Có ý kiến đề xuất gióng lên hồi chuông báo động toàn căn cứ. Lại có kẻ lạnh lùng đề nghị nướng chín cả hai bằng luồng điện hoặc đạp một người xuống vực thẳm để ép kẻ còn lại phải khai báo toàn bộ sự thật.</p>
 
 <p class="para-en">All the participants in this argument, both male and female, were similarly young and blond, and it was difficult for Adam and Edith to follow exactly who was on their side and who was arguing for their summary execution.</p>
 
@@ -177,7 +178,7 @@
 
 <p class="para-en">At last, the bearded officer, clearly the leader, had heard enough deliberation, and pronounced his decision. “We’ll take Adam back with us and put the woman down.”</p>
 
-<p class="para-vi-sub">Cuối cùng, viên sĩ quan có râu quai nón, người nắm quyền chỉ huy tối cao, đã lắng nghe đủ những lời bàn tán và dứt khoát đưa ra phán quyết: “Chúng ta sẽ áp giải Adamos Boreas về căn cứ, và thả người phụ nữ kia xuống vực.”</p>
+<p class="para-vi-sub">Cuối cùng, viên sĩ quan có râu quai nón, người nắm quyền chỉ huy tối cao, đã lắng nghe đủ những lời bàn tán và dứt khoát đưa ra phán quyết: “Chúng ta sẽ áp giải Adam về căn cứ, và thả người phụ nữ kia xuống vực.”</p>
 
 <p class="para-en">“‘Put the woman down?’” Edith said with a murderous scowl. She took one step toward the blond sergeant. “Give me a sword, and I’ll show you how I put the woman down, you peach-faced toddler!”</p>
 
@@ -185,15 +186,15 @@
 
 <p class="para-en">“She’s very exciting,” the officer said to Adam with an unusual familiarity.</p>
 
-<p class="para-vi-sub">Viên sĩ quan quay sang nhìn Adam với vẻ thích thú kỳ lạ: “Cô bạn của anh quả thực rất mực nhiệt huyết.”</p>
+<p class="para-vi-sub">Viên sĩ quan quay sang nói với Adam với sự thân mật bất thường: “Cô ấy quả thực rất thú vị.”</p>
 
 <p class="para-en">A young woman with silk-flat hair raised her wand again at Adam and said, “How do you know it’s him? How do you know it’s not an imposter?”</p>
 
-<p class="para-vi-sub">Một nữ binh sĩ trẻ với mái tóc vàng óng ép thẳng như lụa bỗng giương gậy phóng điện chĩa thẳng vào ngực Adam, lạnh lùng lên tiếng: “Làm sao anh dám chắc chắn đây chính là Adamos Boreas? Làm sao biết đây không phải là một kẻ mạo danh tinh vi?”</p>
+<p class="para-vi-sub">Một nữ binh sĩ trẻ với mái tóc vàng óng ép thẳng như lụa bỗng giương gậy phóng điện chĩa thẳng vào ngực Adam, lạnh lùng lên tiếng: “Làm sao anh dám chắc chắn đây chính là anh ta? Làm sao biết đây không phải là một kẻ mạo danh tinh vi?”</p>
 
 <p class="para-en">“A valid point. How about a test? Adam, what is your sister’s name?”</p>
 
-<p class="para-vi-sub">“Một hoài nghi rất xác đáng. Hay là chúng ta tiến hành một bài kiểm tra nhỏ nhé? Nào Adamos, em gái anh tên là gì?”</p>
+<p class="para-vi-sub">“Một hoài nghi rất xác đáng. Hay là chúng ta tiến hành một bài kiểm tra nhỏ nhé? Nào Adam, em gái anh tên là gì?”</p>
 
 <p class="para-en">“Voleta. How did you know I have a sister?”</p>
 
@@ -201,7 +202,7 @@
 
 <p class="para-en">“Anyone could know that,” the young woman argued. “Ask him something only Adam would know.”</p>
 
-<p class="para-vi-sub">Người nữ binh sĩ lập tức phản bác: “Tin tức đó thì ai mà chẳng nắm được! Hãy hỏi điều gì đó mà chỉ có bản thân Adamos thực sự mới có thể biết.”</p>
+<p class="para-vi-sub">Người nữ binh sĩ lập tức phản bác: “Tin tức đó thì ai mà chẳng nắm được! Hãy hỏi điều gì đó mà chỉ có Adam mới có thể biết.”</p>
 
 <p class="para-en">“All right.” The sergeant pondered this for a moment, then said, “What did your mother serve for your twelfth birthday?”</p>
 
@@ -213,15 +214,15 @@
 
 <p class="para-en">“Adam doesn’t tell jokes,” the same woman said. Adam thought her pretty, in a chilly sort of way. He wondered if everyone here was so aloof.</p>
 
-<p class="para-vi-sub">“Bản thể Adamos không bao giờ biết nói đùa,” người phụ nữ lạnh lùng tuyên bố. Adam nhận thấy cô ta mang một vẻ đẹp sắc sảo, nhưng vô cảm như tượng đá. Cậu thầm tự hỏi liệu toàn bộ cư dân ngự trị trên đỉnh Tháp này đều xa cách và kỳ quặc như vậy chăng.</p>
+<p class="para-vi-sub">“Adam không bao giờ biết nói đùa,” người phụ nữ lạnh lùng tuyên bố. Adam nhận thấy cô ta mang một vẻ đẹp sắc sảo, nhưng vô cảm như tượng đá. Cậu thầm tự hỏi liệu toàn bộ cư dân ngự trị trên đỉnh Tháp này đều xa cách và kỳ quặc như vậy chăng.</p>
 
 <p class="para-en">“It was a long time ago. I need a minute to think.” He pinched his lower lip and closed his eye.</p>
 
-<p class="para-vi-sub">“Chuyện đó xảy ra từ cả chục năm trước rồi! Tôi cần một lát để hồi tưởng lại ký ức chứ.” Cậu cắn nhẹ môi dưới và nhắm nghiền con mắt lành lặn lại để dồn tâm trí.</p>
+<p class="para-vi-sub">“Chuyện đó xảy ra từ lâu lắm rồi! Tôi cần một lát để hồi tưởng lại ký ức chứ.” Cậu cắn nhẹ môi dưới và nhắm nghiền con mắt lành lặn lại để dồn tâm trí.</p>
 
 <p class="para-en">“Oxtail soup,” he said, opening his eye as if he were emerging from a trance. “I remember, because the soup was bad or the meat was, and it upset my mother. She was a proud cook. She fumed the whole afternoon. And the next day she made the soup again, and made it perfectly.”</p>
 
-<p class="para-vi-sub">Mở mắt ra như vừa thoát khỏi một cơn xuất thần, cậu rành rọt nói: “Món súp đuôi bò hầm củ dền. Tôi nhớ như in, bởi vì nồi súp hôm đó hoặc là do miếng thịt bị ôi, hoặc gia vị bị hỏng, và sự cố ấy đã làm mẹ tôi phiền lòng ghê gớm. Bà là một đầu bếp vô cùng kiêu hãnh. Bà đã giận dỗi cả nhà suốt cả buổi chiều hôm ấy. Và đến sáng hôm sau, bà nhất quyết nấu lại đúng món súp đuôi bò đó một lần nữa, và lần này bà nấu hoàn hảo không một tì vết.”</p>
+<p class="para-vi-sub">Mở mắt ra như vừa thoát khỏi một cơn xuất thần, cậu rành rọt nói: “Món súp đuôi bò. Tôi nhớ như in, bởi vì nồi súp hôm đó hoặc là do súp dở, hoặc là do thịt dở, và sự cố ấy đã làm mẹ tôi phiền lòng ghê gớm. Bà là một đầu bếp vô cùng kiêu hãnh. Bà đã giận dỗi cả nhà suốt cả buổi chiều hôm ấy. Và đến sáng hôm sau, bà nhất quyết nấu lại đúng món súp đuôi bò đó một lần nữa, và lần này bà nấu hoàn hảo không một tì vết.”</p>
 
 <p class="para-en">“That is correct,” the young woman said, dropping her weapon to her side.</p>
 
@@ -229,7 +230,7 @@
 
 <p class="para-en">“I know it’s correct. I was there. I am Adam Boreas,” he said, thumping his chest. It seemed a little absurd to be shouting his own name.</p>
 
-<p class="para-vi-sub">Cậu vỗ mạnh tay lên ngực mình: “Dĩ nhiên là phải chính xác rồi! Tôi đã sống qua ngày hôm đó cơ mà! Tôi chính là Adamos!” Việc cứ phải liên tục gào thét chứng minh danh tính của bản thân khiến cậu cảm thấy có phần ngớ ngẩn.</p>
+<p class="para-vi-sub">Cậu vỗ mạnh tay lên ngực mình: “Dĩ nhiên là phải chính xác rồi! Tôi đã sống qua ngày hôm đó cơ mà! Tôi chính là Adam Boreas!” Việc cứ phải liên tục gào thét chứng minh danh tính của bản thân khiến cậu cảm thấy có phần ngớ ngẩn.</p>
 
 <p class="para-en">“There are some people who are going to want to meet you,” the officer said.</p>
 
@@ -237,7 +238,7 @@
 
 <p class="para-en">Adam was sure this was all a trick. They must’ve overheard Edith and him talking in the fog, or perhaps they knew the Sphinx and had availed themselves of his intelligence. It really didn’t matter how they knew what they did. The more pressing question was why were they pretending to know him? They must want something. He tried to think what qualities he possessed that they might lack. Finn Goll had recruited him because he had a trustworthy face and a flexible conscience, not to mention the leverage of his sister. Perhaps these lightning knights needed a ringer, or a foreigner to do some unsavory work they did not want to be associated with. Off the top of his head, he could imagine half a dozen scenarios where he, an outsider, might be of service to these odd natives.</p>
 
-<p class="para-vi-sub">Adam đinh ninh đây chỉ là một cái bẫy tinh vi. Toán lính này hẳn đã nghe lén cuộc đối thoại giữa cậu và Edith trong màn sương mù, hoặc chúng là tay chân thân tín của Nhân Sư và đã được chia sẻ nguồn tin tình báo. Thực ra việc chúng biết tường tận lai lịch của cậu ra sao không còn quá quan trọng. Câu hỏi sống còn lúc này là: Tại sao chúng lại nhọc công diễn trò quen biết thân tình với cậu? Chắc chắn chúng đang mưu đồ một toan tính đen tối nào đó. Cậu cố lục lọi trong tâm trí xem mình nắm giữ giá trị gì mà những kẻ ngự trị trên đỉnh Tháp lại thèm muốn. Finn Goll năm xưa từng lợi dụng cậu vì cậu sở hữu gương mặt trung thực dễ tạo thiện cảm và một lương tâm mềm mỏng, lại có thêm điểm yếu chí mạng là cô em gái để khống chế. Biết đâu đám kỵ sĩ sét này đang cần một con tốt thí mạng, hoặc một kẻ ngoại lai để thực hiện những phi vụ bẩn thỉu mà chúng không tiện nhúng tay nhơ nhớp? Ngay lúc này, trong đầu cậu có thể vạch ra hàng tá kịch bản mà một kẻ ngoài cuộc như cậu trở nên hữu dụng đối với những kẻ bản địa bí ẩn này.</p>
+<p class="para-vi-sub">Adam đinh ninh đây chỉ là một cái bẫy tinh vi. Toán lính này hẳn đã nghe lén cuộc đối thoại giữa cậu và Edith trong màn sương mù, hoặc chúng là tay chân thân tín của Nhân Sư và đã được chia sẻ nguồn tin tình báo. Thực ra việc chúng biết tường tận lai lịch của cậu ra sao không còn quá quan trọng. Câu hỏi sống còn lúc này là: Tại sao chúng lại nhọc công diễn trò quen biết thân tình với cậu? Chắc chắn chúng đang mưu đồ một toan tính đen tối nào đó. Cậu cố lục lọi trong tâm trí xem mình nắm giữ giá trị gì mà những kẻ ngự trị trên đỉnh Tháp lại thèm muốn. Finn Goll năm xưa từng lợi dụng cậu vì cậu sở hữu gương mặt trung thực dễ tạo thiện cảm và một lương tâm mềm mỏng, lại có thêm điểm yếu chí mạng là cô em gái để khống chế. Biết đâu đám kỵ sĩ sét này đang cần một kẻ đóng thế, hoặc một kẻ ngoại lai để thực hiện những phi vụ bẩn thỉu mà chúng không tiện nhúng tay nhơ nhớp? Ngay lúc này, trong đầu cậu có thể vạch ra sáu kịch bản mà một kẻ ngoài cuộc như cậu trở nên hữu dụng đối với những kẻ bản địa bí ẩn này.</p>
 
 <p class="para-en">The fact that they wanted something from him meant one thing for certain: He had a modicum of power in the relationship.</p>
 
@@ -289,7 +290,7 @@
 
 <p class="para-en">“This isn’t an adventure, Adam. This is an arrest,” she said unhappily. She wanted to say more, to say that these people were obviously unbalanced and might be capable of any sort of dreadful thing. But it didn’t seem prudent. Still, there was one thing she felt she had to know. “What do you want me to tell her? I have to tell her something.”</p>
 
-<p class="para-vi-sub">“Đây đâu phải là một cuộc phiêu lưu, Adam! Đây là một vụ bắt cóc trắng trợn,” cô nói với giọng đè nén đầy cay đắng. Cô muốn cảnh báo cậu nhiều hơn thế, muốn gào lên rằng đám người này hoàn toàn bất thường và có thể gây ra những tội ác kinh hoàng khôn lường. Nhưng thốt ra những lời đó lúc này là tự sát. Dẫu vậy, vẫn có một điều cô cảm thấy mình buộc phải biết trước khi chia ly. “Cậu muốn tôi nhắn lại điều gì với Voleta đây? Dù thế nào tôi cũng phải cho con bé một câu trả lời chứ.”</p>
+<p class="para-vi-sub">“Đây đâu phải là một cuộc phiêu lưu, Adam! Đây là một vụ bắt giữ,” cô nói với giọng đè nén đầy cay đắng. Cô muốn cảnh báo cậu nhiều hơn thế, muốn gào lên rằng đám người này hoàn toàn bất thường và có thể gây ra những tội ác kinh hoàng khôn lường. Nhưng nói ra những lời đó lúc này dường như không khôn ngoan. Dẫu vậy, vẫn có một điều cô cảm thấy mình buộc phải biết trước khi chia ly. “Cậu muốn tôi nhắn lại điều gì với Voleta đây? Dù thế nào tôi cũng phải cho con bé một câu trả lời chứ.”</p>
 
 <p class="para-en">When Edith later recounted the adventure, she would revise this portion of the story to spare the feelings she imagined Voleta would have. She would report Adam’s parting words to his sister as being, “I hope with all my heart that we see each other again in this life. I love you. Be good.”</p>
 

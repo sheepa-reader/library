@@ -4,14 +4,14 @@
 
 <div class="epigraph">
   <p>Tôi thấy mình rơi vào một tình thế oái oăm khi phải dựa vào ấn tượng của người đàn ông khác về vợ mình để định hình lại ký ức của bản thân về cô ấy. Tôi chẳng biết tâm trí mình sẽ trôi dạt về đâu nếu thiếu đi bức chân dung Marya do Ogier vẽ để thanh lọc cái đầu mụ mẫm này.</p>
-  <p class="attribution">Nhật ký hải trình tàu <i>Mây Đá</i>, Thuyền trưởng Tom Mudd</p>
+  <p class="attribution">—Nhật ký hải trình tàu <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 Anh có cảm giác mình chẳng khác nào một con rối bị mắc kẹt trong mớ dây nhợ của chính mình. Thật khó lòng di chuyển mà gót giày không vướng víu hay cúc áo không bị mắc lại. Vừa mông lung vừa bức bối, tấm lưới chẳng khác nào một chiếc bẫy rập; anh vừa sợ bị mắc kẹt vĩnh viễn, lại vừa sợ làm rách toạc lớp màng mỏng manh ấy. Nhìn xuống vực sâu hun hút lúc này quả là một hành vi điên rồ. Mặt đất bên dưới trông xa xôi diệu vợi chẳng khác nào bề mặt mặt trăng.
 
 Cứ cách vài bước chân, anh lại ngừng trượt xuống để gọi với người thợ dệt ở đáy lưới. Nhưng những cơn gió lốc rít gào đã nuốt chửng tiếng gọi của anh, hoặc bà cố tình phớt lờ nó, bởi chẳng có lấy một lời đáp vọng lại. Không rõ vì lý do gì, anh chẳng còn lựa chọn nào khác ngoài việc tiếp tục vật lộn, bám víu và trượt từng chút một để tiến sâu hơn vào mạng nhện muôn màu.
 
-Chẳng mấy chốc, anh đã xuống đủ gần để nhận ra bà là một người phụ nữ mang nét đẹp dị thường, dẫu không theo bất kỳ khuôn mẫu thời thượng nào. Các đường nét trên gương mặt bà cân đối nhưng sắc sảo đến mức toát lên vẻ nam tính cương nghị. Trông bà dường như chưa đủ già để làm mẹ của một người đàn ông trưởng thành. Cái đầu cạo trọc lốc, bóng loáng của bà gợi anh liên tưởng đến một hạt dẻ cười hoàn hảo. Bà chẳng buồn che đậy hay trang điểm cho chiếc đầu trần ấy. Thứ vốn dĩ có thể là khuyết điểm chết người trên dung nhan của những người phụ nữ khác lại càng tôn thêm nét cuốn hút uy nghiêm nơi bà.
+Chẳng mấy chốc, anh đã xuống đủ gần để nhận ra bà là một người phụ nữ mang nét đẹp dị thường, dẫu không theo bất kỳ khuôn mẫu thời thượng nào. Các đường nét trên gương mặt bà cân đối nhưng sắc sảo đến mức toát lên vẻ nam tính cương nghị. Trông bà dường như chưa đủ già để làm mẹ của một người đàn ông trưởng thành. Cái đầu cạo trọc lốc, bóng loáng của bà gợi anh liên tưởng đến một hạt phỉ hoàn hảo. Bà chẳng buồn che đậy hay trang điểm cho chiếc đầu trần ấy. Thứ vốn dĩ có thể là khuyết điểm chết người trên dung nhan của những người phụ nữ khác lại càng tôn thêm nét cuốn hút uy nghiêm nơi bà.
 
 Bà dùng một thanh xương nện chặt sợi dệt, nắn lại khung then rồi bắt đầu dệt thoi tiếp theo, thoăn thoắt rút sợi từ một mớ chỉ rối bời vây quanh mình. Bà không hề để lộ bất kỳ dấu hiệu nào cho thấy mình nhận ra sự tiếp cận hay nghe thấy tiếng gọi của anh cho đến khi anh đã tụt xuống sát đáy chiếc phễu sặc sỡ. Rồi, chẳng buồn ngẩng đầu khỏi khung cửi, bà cất tiếng: “Tên cậu là gì?” Giọng bà êm ru nhưng lạnh lùng, vô cảm tựa hồ một nữ y tá nơi bệnh viện tấp nập.
 
@@ -37,7 +37,7 @@ Một hạt cườm gỗ to cỡ quả óc chó trượt dài theo sợi dây t�
 
 “Và Thomas Senlin có thực sự là một thuyền trưởng không?”
 
-“Không, anh ấy là... tôi từng là hiệu trưởng của một trường làng nhỏ.”
+“Không, anh ấy là... <i>tôi</i> từng là hiệu trưởng của một trường làng nhỏ.”
 
 “Một thầy giáo ư?” Bà thoáng tỏ vẻ thích thú hơn. Khi hai hạt cườm mới từ miệng ống trên cao trượt xuống nằm gọn trong ổ chỉ, bà mặc kệ chúng tụ lại dưới chân mình mà không buồn mở ra xem.
 
@@ -51,7 +51,7 @@ Bà tuyệt nhiên không thấy có gì đáng cười: “Lịch sử chẳng 
 
 “Sao bà lại nói thế được? Rõ ràng chính bà đang góp công lớn gắn kết toàn bộ bến cảng này lại qua tấm thảm dệt. Trước đây tôi không tài nào giải mã nổi hoa văn của nó, nhưng những hạt cườm trượt xuống kia, chúng mang theo biên lai và tin tức, phải không? Chúng mách cho bà biết cần phải ghi thêm điều gì vào biên niên sử. Vậy nên, tấm thảm này chẳng khác nào một cuốn sổ cái khổng lồ, một bản trường thiên ghi chép...”
 
-“...ghi chép về những ca sinh nở và những cái chết, về sự mất mát cùng những cuộc giao thương, về mùa màng và giông bão, nợ nần, huyết thệ, Luật Rượu Đen, hôn nhân, những chuyến phiêu lưu mạo hiểm, những câu hát, và thậm chí cả những lời bông đùa. Mọi thứ có ý nghĩa sống còn đối với chúng ta nơi này.”
+“...ghi chép về những ca sinh nở và những cái chết, về sự mất mát cùng những cuộc giao thương, về mùa màng và giông bão, nợ nần, huyết thệ, Đen scotch, hôn nhân, những chuyến phiêu lưu mạo hiểm, những câu hát, và thậm chí cả những lời bông đùa. Mọi thứ có ý nghĩa sống còn đối với chúng ta nơi này.”
 
 “Thật kỳ vĩ khôn xiết. Bà lưu giữ trọn vẹn từng ấy biến thiên chỉ bằng những sợi chỉ này sao?”
 
@@ -59,7 +59,8 @@ Bà tuyệt nhiên không thấy có gì đáng cười: “Lịch sử chẳng 
 
 “Giờ thì tôi đã hiểu vì sao tấm thảm chỉ toàn biểu tượng, tranh vẽ thu nhỏ và những vạch khía thay vì chữ viết hay con số. Đó là để dân cư bản địa ai nấy đều có thể đọc hiểu, để nó thực sự phụng sự cho đời sống của họ. Bà chính là một sử gia của họ.”
 
-<hr class="scene-break"/>
+
+---
 
 “Ta không phải!” bà đanh giọng phủ nhận, vung chiếc lược xương chỉ thẳng vào mặt anh. “Ta là người ghi chép. Người ghi chép chỉ trung thực sao chép lại sự việc. Còn sử gia chỉ là quân bịa đặt!”
 
@@ -79,7 +80,7 @@ Senlin từng tham gia vô số cuộc tranh luận học thuật trong đời, 
 
 Bà khẽ mỉm cười, một nụ cười vừa bao dung lại vừa cay đắng: “Cậu đã mò đến tận đây, phải không? Cậu đã rũ bỏ cuộc đời êm ấm, ngôi trường thân yêu cùng lũ học trò nhỏ để đâm đầu vào Tháp. Chắc hẳn cậu đã dốc sạch túi tiền mang theo? Có khi còn tiêu tán nhiều hơn những gì mình gom góp được? Cậu đã mang toàn bộ gia tài còm cõi của mình dâng lên bệ thờ của Tòa Tháp, hệt như hàng vạn người đàn ông và phụ nữ ngu ngơ khác. Cậu thực sự không thể mường tượng nổi vì sao người ta lại vẽ ra những lời dối trá lung linh ấy sao?”
 
-Đó quả là một sự bừng tỉnh thấu suốt, và như mọi lần thức tỉnh khác, sự kích thích của nhận thức mới nhanh chóng bị lấn át bởi nỗi hổ thẹn ê chề. Tại sao anh lại không nhận ra chân tướng ấy sớm hơn cơ chứ? Cuốn <i>Cẩm nang Everyman</i>, thứ ấn phẩm từng mê hoặc, phỉnh phờ và rỉ ra vừa vặn đôi chút sự thật để trở nên thuyết phục, chung quy lại chẳng cao quý hơn một tấm biển quảng cáo câu khách hạ đẳng. Anh đã bị dẫn dụ vào Tháp để rồi dâng trọn gia sản ít ỏi của mình, và đã có những kẻ ngồi rung đùi trục lợi trên sự ngây thơ ấy.
+Đó quả là một sự bừng tỉnh thấu suốt, và như mọi lần thức tỉnh khác, sự kích thích của nhận thức mới nhanh chóng bị lấn át bởi nỗi hổ thẹn ê chề. Tại sao anh lại không nhận ra chân tướng ấy sớm hơn cơ chứ? Cuốn <i>Cẩm nang</i>, thứ ấn phẩm từng mê hoặc, phỉnh phờ và rỉ ra vừa vặn đôi chút sự thật để trở nên thuyết phục, chung quy lại chẳng cao quý hơn một tấm biển quảng cáo câu khách hạ đẳng. Anh đã bị dẫn dụ vào Tháp để rồi dâng trọn gia sản ít ỏi của mình, và đã có những kẻ ngồi rung đùi trục lợi trên sự ngây thơ ấy.
 
 “Bà nói trúng tim đen rồi, Madame Bhata. Tôi đã đánh mất nhiều hơn số tiền mình có thể chi trả.”
 
@@ -107,17 +108,17 @@ Anh hiểu bà sẽ chẳng đưa ra lời hứa hẹn nào dễ dãi hơn, vì 
 
 Senlin vừa ngỡ ngàng lại vừa hụt hẫng trước đáp án quá đỗi giản đơn ấy: “Tôi từng đọc thấy nơi đó đã bị niêm phong tuyệt đối kể từ khi cuộc chiến tranh giữa Pelphia và Algez bùng nổ. Toàn bộ các lối cầu thang bộ đều đã bị đánh sập và lấp kín bằng gạch vụn rồi mà.”
 
-“Ta vừa nói với cậu điều gì về thói nhẹ dạ cả tin vào những trang sử sách nhỉ? Chúng đầy rẫy những lỗ hổng dối trá! Cuốn sử của cậu có dòng nào đả động đến những con đường mòn bí mật của đám phu kiệu khổ sai không? Không chứ gì? Dĩ nhiên là không rồi! Nghe cho kỹ đây: Ngay tại trung tâm của Vườn Lụa có một nơi gọi là Vườn Thú Hoàng Kim. Đó là tàn tích sót lại từ thời trước chiến tranh.”
+“Ta vừa nói với cậu điều gì về thói nhẹ dạ cả tin vào những trang sử sách nhỉ? Chúng đầy rẫy những lỗ hổng dối trá! Cuốn sử của cậu có dòng nào đả động đến những con đường mòn bí mật của đám phu hồ khổ sai không? Không chứ gì? Dĩ nhiên là không rồi! Nghe cho kỹ đây: Ngay tại trung tâm của Vườn Lụa có một nơi gọi là Vườn Thú Hoàng Kim. Đó là tàn tích sót lại từ thời trước chiến tranh.”
 
 “Một vườn thú sao? Ở đó vẫn còn muông thú sinh sống ư?”
 
-“Có thể, ta không dám chắc. Nhưng ở đó có một người có thể giúp được cậu. Tên ông ta là Luc Marat. Ông ta đang cai quản mảnh đất hoang phế đó. Ta nghe đồn ông ta đứng ra cưu mang những phu kiệu đào tẩu, và biến khu vườn thú thành một giáo đoàn bí mật. Ông ta thông thạo mọi ngóc ngách của mạng lưới phu kiệu. Ông ta có thể chỉ cho cậu con đường bí mật dẫn thẳng vào lòng Pelphia.”
+“Có thể, ta không dám chắc. Nhưng ở đó có một người có thể giúp được cậu. Tên ông ta là Luc Marat. Ông ta đang cai quản mảnh đất hoang phế đó. Ta nghe đồn ông ta đứng ra cưu mang những phu hồ đào tẩu, và biến khu vườn thú thành một giáo đoàn bí mật. Ông ta thông thạo mọi ngóc ngách của mạng lưới phu hồ. Ông ta có thể chỉ cho cậu con đường bí mật dẫn thẳng vào lòng Pelphia.”
 
 “Gã Marat này có phải kẻ nguy hiểm không?”
 
 “Ông ta là một nhà huyền môn, mà hạng người đó bản tính vốn hướng thiện yêu hòa bình. Nhưng ông ta cũng là một kẻ cuồng tín, mà phường cuồng tín thì chẳng bao giờ nén nổi cơn lôi đình. Giáo lý của ông ta không vừa mắt giới thống trị, và khối kẻ trên ngọn Tháp này chỉ chực chờ tống cổ ông ta lên giá treo cổ. Bởi thế, trong mắt không ít người, ông ta là một tên tội đồ nguy hiểm. Ông ta luôn cảnh giác cao độ với người lạ, âu cũng là lẽ thường tình. Ta chịu, chẳng đoán nổi ông ta sẽ nhìn nhận cậu ra sao đâu. Không phải ai trên đời này cũng dễ tính niềm nở như ta đâu nhé.”
 
-Mọi manh mối nghe ra vô cùng thuyết phục: một cứ điểm ẩn dật, một thủ lĩnh ngoài vòng pháp luật giàu lòng trắc ẩn lại nắm trong tay thực quyền, cùng một lối ngách vào Pelphia bị lịch sử bỏ quên. Luồn lách qua các hầm ngục của phu kiệu hẳn sẽ muôn vàn trắc trở, nhưng liệu nó có gian truân hiểm nghèo hơn kiếp cướp trời mà anh đang dấn thân vào?
+Mọi manh mối nghe ra vô cùng thuyết phục: một cứ điểm ẩn dật, một thủ lĩnh ngoài vòng pháp luật giàu lòng trắc ẩn lại nắm trong tay thực quyền, cùng một lối ngách vào Pelphia bị lịch sử bỏ quên. Luồn lách qua các lối vào của phu hồ hẳn sẽ muôn vàn trắc trở, nhưng liệu nó có gian truân hiểm nghèo hơn kiếp cướp trời mà anh đang dấn thân vào?
 
 Trong lồng ngực Senlin, một tia hy vọng bỗng bừng sáng mãnh liệt, thắp lên niềm tin sắt đá rằng con người huyền bí mang tên Luc Marat kia chắc chắn sẽ là chìa khóa mở toang cánh cổng Pelphia cho anh.
 
@@ -125,7 +126,7 @@ Trong lồng ngực Senlin, một tia hy vọng bỗng bừng sáng mãnh liệt
 
 “Tốt nhất là cậu nên chuẩn bị một món lễ vật ra mắt. Ta được biết giáo đoàn của ông ta đang khao khát sách vở đến cháy bỏng, bất kể là loại sách gì.”
 
-Senlin không khỏi sững sờ. Quãng thời gian lưu lạc ở New Babel đã dạy cho anh hiểu con chữ là thứ xa xỉ phẩm hiếm hoi đến nhường nào đối với tầng lớp lao động cùng đinh của ngọn Tháp. Một giáo đoàn thèm khát sách vở chỉ có thể mang một ý nghĩa duy nhất: Marat đang dốc lòng khai sáng văn hóa cho đám phu kiệu khổ sai. Đó quả là một sứ mệnh cao cả phi thường, và Senlin thầm tự hỏi liệu mình có thể tìm thấy một tâm hồn đồng điệu nơi con người cuồng tín ấy hay không.
+Senlin không khỏi sững sờ. Quãng thời gian lưu lạc ở New Babel đã dạy cho anh hiểu con chữ là thứ xa xỉ phẩm hiếm hoi đến nhường nào đối với tầng lớp lao động cùng đinh của ngọn Tháp. Một giáo đoàn thèm khát sách vở chỉ có thể mang một ý nghĩa duy nhất: Marat đang dốc lòng khai sáng văn hóa cho đám phu hồ khổ sai. Đó quả là một sứ mệnh cao cả phi thường, và Senlin thầm tự hỏi liệu mình có thể tìm thấy một tâm hồn đồng điệu nơi con người cuồng tín ấy hay không.
 
 Dòng suy tưởng của anh bất ngờ bị xé toạc bởi một âm thanh rợn người mà thoạt đầu anh ngỡ là tiếng quạ kêu thảm thiết. Anh ngoái đầu lại vừa kịp lúc để chứng kiến bóng một gã đàn ông đang gào thét thất thanh, lao vun vút rơi tự do qua khoảng trống thông thênh của vách đá. Cảnh tượng chết chóc ấy chẳng mảy may làm xao động sự chú ý của Madame Bhata. Con thoi trên tay bà vẫn thoăn thoắt lướt đi, xé gió xuyên qua từng sợi dệt tựa như con thoi lách giữa đám lau sậy ven sông.
 

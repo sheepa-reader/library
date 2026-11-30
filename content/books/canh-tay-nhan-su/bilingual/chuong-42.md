@@ -6,7 +6,7 @@
   <p class="para-en"><em>F</em> is for fawning, false, and for fake, who lives to be liked by those that he hates.</p>
   <p class="para-vi-sub"><i>F là viết tắt cho kẻ nịnh bợ, giả dối và dối trá, kẻ sống chỉ để được lòng những kẻ mà hắn căm ghét.</i></p>
   <p class="para-en attribution">—<em>The Unlikable Alphabet, a Primer for Children</em> by Anon.</p>
-  <p class="para-vi-sub attribution"><i>Bảng chữ cái bất hảo: Sách vỡ lòng cho thiếu nhi, Khuyết danh</i></p>
+  <p class="para-vi-sub attribution">—<i>Bảng chữ cái bất hảo: Sách vỡ lòng cho thiếu nhi, Khuyết danh</i></p>
 </div>
 
 <p class="para-en">Byron held his gloves lightly, not choked up in a fist, but pinched precisely between thumb and forefinger as a reader might hold a book or a doorman the brim of his cap. He’d learned the mannerism from a powerful man, an admiral from some ambitious ringdom, who’d once visited the Sphinx to beg for a military advantage he would not receive. The admiral punctuated his arguments by slapping his gloves into his palm, and then, in a fit of frustration, the side of his leg. It was quite a display of authority and disdain, which was only a little diminished by his summary expulsion.</p>
@@ -23,7 +23,7 @@
 
 <p class="para-en">This morning, he had hoped to project authority, self-possession, and the sort of fatalistic stoicism unique to men in uniform. Instead, before he’d even had a chance to snap his gloves upon his hand, Edith had announced that Adam was gone.</p>
 
-<p class="para-vi-sub">Sáng nay, gã đã hy vọng sẽ thể hiện được trọn vẹn uy quyền, sự điềm tĩnh tự chủ và phong thái kiên định đầy kiêu hãnh đặc trưng của những kẻ khoác lên mình bộ quân phục. Thế nhưng, trước cả khi gã kịp giũ mạnh đôi găng tay vào lòng bàn tay, Edith đã lạnh lùng thông báo rằng Adam đã biến mất.</p>
+<p class="para-vi-sub">Sáng nay, gã đã hy vọng sẽ thể hiện được trọn vẹn uy quyền, sự điềm tĩnh tự chủ và phong thái kiên định đầy kiêu hãnh đặc trưng của những kẻ khoác lên mình bộ quân phục. Thế nhưng, trước cả khi gã kịp đeo găng vào tay, Edith đã lạnh lùng thông báo rằng Adam đã biến mất.</p>
 
 <p class="para-en">“What do you mean, <em>gone</em>?”</p>
 
@@ -31,7 +31,7 @@
 
 <p class="para-en">“Escaped. Run away. Scarpered off,” Edith said. “He has departed the premises.” She realized she was feeling a little punchy.</p>
 
-<p class="para-vi-sub">“Đã trốn thoát. Chuồn mất. Đào tẩu rồi,” Edith nói. “Cậu ta đã rời khỏi dinh cơ này.” Cô nhận ra giọng mình có phần lâng lâng vì hơi men.</p>
+<p class="para-vi-sub">“Đã trốn thoát. Chuồn mất. Đào tẩu rồi,” Edith nói. “Cậu ta đã rời khỏi nơi này.” Cô nhận ra giọng mình có phần lâng lâng vì hơi men.</p>
 
 <p class="para-en">Byron squinted at her. She looked terrible, even by her marginal standards. Her slate-colored hair only needed a pair of birds to make it a perfect nest. Her eyes were raw and underscored with bruises. Her broad lips were chapped; her blouse, knotted at one sleeve, was in desperate need of a launderer at the least and an arsonist at the most. It seemed a shame to him, because he suspected she could be attractive, even striking, if she would just make a little effort on her appearance.</p>
 
@@ -39,7 +39,7 @@
 
 <p class="para-en">“Have you been drinking?” he asked in a tone of delight, though his expression was aghast.</p>
 
-<p class="para-vi-sub">“Cô lại uống rượu đấy à?” Gã hỏi bằng giọng châm chọc, dẫu nét mặt thì lộ vẻ kinh hoàng.</p>
+<p class="para-vi-sub">“Cô lại uống rượu đấy à?” Gã hỏi bằng giọng vui thích, dẫu nét mặt thì lộ vẻ kinh hoàng.</p>
 
 <p class="para-en">“I had stopped, actually, but if you insist.” Edith tilted the stone jug over her teacup. “I can pour you a snort while I’m at it. Or, if you’d rather save time, I can just throw it on the floor for you. You won’t even have to get it on your costume.”</p>
 
@@ -51,7 +51,7 @@
 
 <p class="para-en">“You took advantage of the master’s hospitality, his trust, to take your sailor out for a little canoodling.”</p>
 
-<p class="para-vi-sub">“Cô đã lợi dụng lòng hiếu khách của chủ nhân, phụ bạc lòng tin của ngài, để lén đưa gã hoa tiêu của mình đào tẩu.”</p>
+<p class="para-vi-sub">“Cô đã lợi dụng lòng hiếu khách của chủ nhân, phụ bạc lòng tin của ngài, để lén đưa anh thủy thủ của cô ra ngoài tình tứ âu yếm.”</p>
 
 <p class="para-en">Edith rallied her self-restraint and set the teacup down to keep from throwing it at the stag’s head. “I won’t have you slandering my crew.”</p>
 
@@ -59,7 +59,7 @@
 
 <p class="para-en">“It’s not slander, Edith. It’s an accusation based on the evidence at hand. Either Adam took advantage of your dalliance to assist his escape, or you willfully abetted the enemy.”</p>
 
-<p class="para-vi-sub">“Đó không phải là vu khống, Edith. Đó là cáo buộc dựa trên những bằng chứng rành rành trước mắt. Hoặc là Adam đã lợi dụng sự lơ là của cô để bỏ trốn, hoặc chính cô là kẻ chủ mưu mở đường cho cậu ta đào tẩu.”</p>
+<p class="para-vi-sub">“Đó không phải là vu khống, Edith. Đó là cáo buộc dựa trên những bằng chứng rành rành trước mắt. Hoặc là Adam đã lợi dụng cuộc tình lén lút của cô để hỗ trợ hắn trốn thoát, hoặc chính cô đã cố tình tiếp tay cho kẻ địch.”</p>
 
 <p class="para-en">“The <em>enemy</em>?” Voleta inserted herself into the conversation with a diplomatic laugh. “He’s my brother, Byron. Come now. There’s no need to blow this out of—”</p>
 
@@ -67,7 +67,7 @@
 
 <p class="para-en">“Miss Voleta,” Byron said, turning to her with a staid and distant expression, one meant to discourage any memory of having seen him with his suspenders off. “You’re appealing to the wrong person. I’m merely a forecaster. You’ll have to make your case to the Sphinx yourself during your next visit.”</p>
 
-<p class="para-vi-sub">“Cô Voleta,” Byron cất lời, quay sang cô bé với vẻ mặt điềm đạm và xa cách — một vẻ mặt nhằm xóa sạch mọi ký ức về việc cô bé từng bắt gặp gã không mang dây đeo quần đêm qua. “Cô đang tìm sai người để phân trần rồi. Tôi chỉ là một người truyền lệnh mà thôi. Cô sẽ phải tự mình giãi bày với Nhân Sư trong lần triệu kiến tiếp theo.”</p>
+<p class="para-vi-sub">“Cô Voleta,” Byron cất lời, quay sang cô bé với vẻ mặt điềm đạm và xa cách — một vẻ mặt nhằm xóa sạch mọi ký ức về việc cô bé từng bắt gặp gã không mang dây đeo quần đêm qua. “Cô đang tìm sai người để phân trần rồi. Tôi chỉ là một người dự báo mà thôi. Cô sẽ phải tự mình giãi bày với Nhân Sư trong lần triệu kiến tiếp theo.”</p>
 
 <p class="para-en">Forking her hands into her hair, Edith collected the strays and shaped the rest as best she could. “All right, I’m ready,” she said. “Take me to him.”</p>
 
@@ -75,11 +75,11 @@
 
 <p class="para-en">If you looked at it, if you really inspected it, the pink wallpaper had a pattern as fine as a fingerprint. Edith had never noticed it before. But marching with Byron ahead of her and the jangling Ferdinand at her back, the corridor took on a merciless clarity. The tattered rugs revealed their frantic mazes, the congested growls and clanks of the elevating hall and the juggernaut seemed to compose a song. She felt the pleasant pressure of a breath, the heart-like throb in her fingertips, all vivid symptoms of a mortal dread. She felt as one marching to the gallows.</p>
 
-<p class="para-vi-sub">Nếu nhìn kỹ, nếu thực sự quan sát tỉ mỉ lớp giấy dán tường màu hồng ấy, bạn sẽ nhận ra nó mang những họa tiết gân mảnh tinh xảo chẳng khác nào những đường vân tay. Edith chưa từng để ý đến chi tiết đó trước đây. Nhưng khi sải bước theo sau Byron cùng tiếng chuông cơ khí khua lủng lẳng từ cỗ máy Ferdinand phía sau, hành lang bỗng trở nên rõ mồn một đến tàn nhẫn. Những tấm thảm rách rưới phơi bày những đường viền điên cuồng, tiếng gầm gừ và lạch cạch dồn dập của cỗ thang máy hòa quyện cùng bước chân cỗ máy hộ pháp tạo thành một tràng âm thanh rợn ngợp. Cô cảm nhận rõ nhịp thở dồn dập, mạch máu đập thình thịch nơi đầu ngón tay — tất cả đều là những triệu chứng sống động của nỗi sợ hãi tột cùng trước ngưỡng cửa phán quyết. Cô có cảm giác mình chẳng khác nào một tử tù đang bước ra pháp trường.</p>
+<p class="para-vi-sub">Nếu nhìn kỹ, nếu thực sự quan sát tỉ mỉ lớp giấy dán tường màu hồng ấy, bạn sẽ nhận ra nó mang những họa tiết gân mảnh tinh xảo chẳng khác nào những đường vân tay. Edith chưa từng để ý đến chi tiết đó trước đây. Nhưng khi sải bước theo sau Byron cùng tiếng chuông cơ khí khua lủng lẳng từ cỗ máy Ferdinand phía sau, hành lang bỗng trở nên rõ mồn một đến tàn nhẫn. Những tấm thảm rách rưới phơi bày những mê cung cuồng loạn, tiếng gầm gừ và lạch cạch dồn dập của cỗ thang máy hòa quyện cùng bước chân cỗ máy hộ pháp dường như hợp thành một bài hát. Cô cảm nhận rõ nhịp thở dồn dập, mạch máu đập thình thịch nơi đầu ngón tay — tất cả đều là những triệu chứng sống động của nỗi sợ hãi tột cùng trước ngưỡng cửa phán quyết. Cô có cảm giác mình chẳng khác nào một tử tù đang bước ra pháp trường.</p>
 
 <p class="para-en">She thought of Tom, wandering through the recesses of the Bottomless Library. She and the crew had a routine to distract them, beds to console them, and a stocked kitchen to spoil themselves with. What did he have? A backpack full of cat food? His ghost? His habit? His memories? She recalled the moment he had grabbed her hand inside the Golden Zoo’s elevator, recalled the tense look she had given him, which probably seemed aloof or horrified or otherwise discouraging, though she hadn’t meant it to be. She had only been surprised. He’d done it so naturally.</p>
 
-<p class="para-vi-sub">Cô nghĩ đến Tom Senlin, người đang đơn độc lặn ngụp qua những ngóc ngách sâu thẳm của Thư Viện Không Đáy. Cô và thủy thủ đoàn chí ít vẫn có một nếp sinh hoạt để phân tâm, có những chiếc giường êm ái để ngả lưng, và một gian bếp đầy ắp thực phẩm để duy trì thể lực. Còn anh thì có thứ gì bên mình cơ chứ? Một chiếc ba lô trĩu nặng cá hộp của mèo? Bóng ma dằn vặt của người vợ? Cơn vật vã vì ngộ độc thuốc? Hay những ký ức đau buồn? Cô chợt nhớ lại khoảnh khắc anh nắm chặt lấy tay cô bên trong buồng thang máy ở Vườn Thú Vàng, nhớ lại ánh nhìn căng thẳng mà cô dành cho anh — một ánh nhìn có lẽ trông có vẻ xa cách, kinh hãi hoặc đầy chối từ, dẫu cô không hề có ý ghẻ lạnh. Cô chỉ quá đỗi bất ngờ mà thôi. Anh đã làm điều đó một cách quá đỗi tự nhiên.</p>
+<p class="para-vi-sub">Cô nghĩ đến Tom, người đang đơn độc lặn ngụp qua những ngóc ngách sâu thẳm của Thư Viện Không Đáy. Cô và thủy thủ đoàn chí ít vẫn có một nếp sinh hoạt để phân tâm, có những chiếc giường êm ái để ngả lưng, và một gian bếp đầy ắp thực phẩm để duy trì thể lực. Còn anh thì có thứ gì bên mình cơ chứ? Một chiếc ba lô trĩu nặng cá hộp của mèo? Bóng ma của anh? Thói nghiện của anh? Hay những ký ức đau buồn? Cô chợt nhớ lại khoảnh khắc anh nắm chặt lấy tay cô bên trong buồng thang máy ở Vườn Thú Vàng, nhớ lại ánh nhìn căng thẳng mà cô dành cho anh — một ánh nhìn có lẽ trông có vẻ xa cách, kinh hãi hoặc đầy chối từ, dẫu cô không hề có ý ghẻ lạnh. Cô chỉ quá đỗi bất ngờ mà thôi. Anh đã làm điều đó một cách quá đỗi tự nhiên.</p>
 
 <p class="para-en">Byron stumbled ahead of her.</p>
 
@@ -93,11 +93,12 @@
 
 <p class="para-vi-sub">Edith lao tới bên gã không chút do dự, quỳ xuống đỡ lấy gã và luồn cánh tay gã qua vai mình trước khi gã kịp mở lời từ chối. Họ cùng nhau gượng đứng dậy rồi nhanh chóng buông tay ra.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Byron couldn’t look at her when he thanked her in an emphatic whisper. He pulled on the points of his jacket and continued as before.</p>
 
-<p class="para-vi-sub">Byron không dám ngước nhìn cô khi cất tiếng cảm ơn bằng một giọng gượng gạo. Gã kéo mạnh cổ áo chiếc quân phục đỏ thẫm lên rồi tiếp tục sải bước như chưa có chuyện gì xảy ra.</p>
+<p class="para-vi-sub">Byron không dám ngước nhìn cô khi cất tiếng cảm ơn bằng một tiếng thì thầm nhấn mạnh. Gã kéo mạnh cổ áo chiếc quân phục đỏ thẫm lên rồi tiếp tục sải bước như chưa có chuyện gì xảy ra.</p>
 
 <p class="para-en">But Edith couldn’t stand the silence any longer. Not now. Not so close to the end. “I’m sorry I got you drunk.”</p>
 
@@ -137,7 +138,7 @@
 
 <p class="para-en">It was a room Edith had never been in before, which, in itself, was not very remarkable; the Sphinx’s home was mostly mysterious to her. And yet this chamber seemed especially odd.</p>
 
-<p class="para-vi-sub">Đó là một căn phòng mà Edith chưa từng đặt chân tới trước đây — điều tựu trung lại cũng chẳng có gì đáng ngạc nhiên, bởi dinh cơ của Nhân Sư vốn phần lớn vẫn là một ẩn số đối với cô. Thế nhưng, không gian căn phòng này toát lên vẻ kỳ dị đến rợn người.</p>
+<p class="para-vi-sub">Đó là một căn phòng mà Edith chưa từng đặt chân tới trước đây — điều tựu trung lại cũng chẳng có gì đáng ngạc nhiên, bởi nhà của Nhân Sư vốn phần lớn vẫn là một ẩn số đối với cô. Thế nhưng, không gian căn phòng này toát lên vẻ kỳ dị đến rợn người.</p>
 
 <p class="para-en">The main of it was occupied by a long, brass tank that resembled a silo lain on its side. Quivering, ticking plumbing curled between it and the ceiling. The floor, tiled in white and fitted with drains, would not have been out of place inside an abattoir. The air was warm and thick as a spring mist. It beaded upon the cluster of dials set over the porthole where the Sphinx stood, turning a large socket key as if he were winding up a toy.</p>
 
@@ -149,7 +150,7 @@
 
 <p class="para-en">Edith refused to be afraid. No matter how terribly the Sphinx scolded her, no matter what punishments he threatened, she would be contrite. In the end, she could only hope that he would not deprive himself of a useful subordinate just to begrudge her a second chance. She would have her arm back, Senlin would come home and be captain, and all of this would be put to right.</p>
 
-<p class="para-vi-sub">Edith tự nhủ bản thân tuyệt đối không được phép tỏ ra sợ hãi. Dù Nhân Sư có quở trách cô cay nghiệt đến đâu, dù ngài có đe dọa trừng phạt tàn khốc thế nào đi chăng nữa, cô cũng sẽ bình thản nhận lãnh trách nhiệm. Suy cho cùng, cô chỉ có thể hy vọng rằng ngài sẽ không vì một phút thịnh nộ mà thẳng tay vứt bỏ một cấp dưới hữu dụng. Cô sẽ đoạt lại cánh tay của mình, Senlin sẽ bình an trở về tiếp quản vị trí chỉ huy, và mọi trật tự rồi sẽ được vãn hồi.</p>
+<p class="para-vi-sub">Edith tự nhủ bản thân tuyệt đối không được phép tỏ ra sợ hãi. Dù Nhân Sư có quở trách cô cay nghiệt đến đâu, dù ngài có đe dọa trừng phạt tàn khốc thế nào đi chăng nữa, cô cũng sẽ tỏ ra ăn năn. Suy cho cùng, cô chỉ có thể hy vọng rằng ngài sẽ không vì không muốn cho cô một cơ hội thứ hai mà thẳng tay vứt bỏ một cấp dưới hữu dụng. Cô sẽ đoạt lại cánh tay của mình, Senlin sẽ bình an trở về tiếp quản vị trí chỉ huy, và mọi trật tự rồi sẽ được vãn hồi.</p>
 
 <p class="para-en">What else could she believe?</p>
 
@@ -157,7 +158,7 @@
 
 <p class="para-en">“You look proud of yourself,” the Sphinx said. He moved the key to another bolt in the porthole. Edith realized he was opening it. She was close enough now to feel the warmth of the tank, to see the condensation on the window, the gold light within.</p>
 
-<p class="para-vi-sub">“Trông cô có vẻ rất mực tự hào về chiến tích của bản thân nhỉ,” Nhân Sư cất lời mà không ngoái đầu lại. Ngài chuyển chiếc cờ lê sang một con ốc thép khác trên khung cửa sổ tròn. Edith nhận ra ngài đang mở nắp buồng chứa. Cô đã tiến đủ gần để cảm nhận luồng nhiệt nóng rực phả ra từ khối kim loại, nhìn thấy lớp hơi nước mờ đục đọng trên mặt kính cùng ánh sáng đỏ thẫm kỳ ảo rực cháy bên trong.</p>
+<p class="para-vi-sub">“Trông cô có vẻ rất mực tự hào về chiến tích của bản thân nhỉ,” Nhân Sư cất lời mà không ngoái đầu lại. Ngài chuyển chiếc cờ lê sang một con ốc thép khác trên khung cửa sổ tròn. Edith nhận ra ngài đang mở nắp buồng chứa. Cô đã tiến đủ gần để cảm nhận luồng nhiệt nóng rực phả ra từ khối kim loại, nhìn thấy lớp hơi nước mờ đục đọng trên mặt kính cùng ánh sáng vàng bên trong.</p>
 
 <p class="para-en">“No, I am horribly ashamed,” Edith said. “I betrayed my oath, I—”</p>
 
@@ -173,7 +174,7 @@
 
 <p class="para-en">“See, there. Honesty suits you. And I’ll forgive you the boy. The girl is more than enough.”</p>
 
-<p class="para-vi-sub">“Thấy chưa, thế có phải dễ chịu hơn không. Sự thẳng thắn bao giờ cũng hợp với cô nhất. Và ta sẵn lòng bỏ qua cho cô món nợ về thằng bé. Con bé kia mới là nhân vật quan trọng hơn nhiều.”</p>
+<p class="para-vi-sub">“Thấy chưa, thế có phải dễ chịu hơn không. Sự thẳng thắn bao giờ cũng hợp với cô nhất. Và ta sẵn lòng bỏ qua cho cô món nợ về thằng bé. Con bé kia là quá đủ rồi.”</p>
 
 <p class="para-en">“I’m sorry?” Edith said.</p>
 
@@ -181,7 +182,7 @@
 
 <p class="para-en">“The girl. I have taken her under my wing.”</p>
 
-<p class="para-vi-sub">“Con bé nhào lộn ấy. Ta đã chính thức thu nhận nó dưới trướng của ta.”</p>
+<p class="para-vi-sub">“Con bé ấy. Ta đã nhận cô bé vào dưới cánh che chở của ta.”</p>
 
 <p class="para-en">“Voleta?” She felt light-headed. She couldn’t tell whether it was from the closeness of the room or the thought that while she had been busily shielding Adam, his sister had fallen prey to the Sphinx.</p>
 
@@ -189,7 +190,7 @@
 
 <p class="para-en">“Why are you surprised? Because she is young? Because she is small? Because she is willful? Edith, for someone so … <em>untraditional</em>, you certainly are judgmental.” The Sphinx shifted the socket key to a new bolt.</p>
 
-<p class="para-vi-sub">“Sao cô lại phải kinh ngạc đến thế? Vì nó còn quá trẻ ư? Vì nó nhỏ bé yếu ớt? Hay vì nó quá đỗi bướng bỉnh? Này Edith, đối với một kẻ luôn tự hào mang tư tưởng <i>phá vỡ truyền thống</i> như cô, sao cô lại có cái thói hẹp hòi hay phán xét năng lực của kẻ khác thế nhỉ.” Nhân Sư chuyển chiếc cờ lê sang mở con ốc tiếp theo.</p>
+<p class="para-vi-sub">“Sao cô lại phải kinh ngạc đến thế? Vì cô bé còn quá trẻ ư? Vì cô bé nhỏ bé ư? Hay vì cô bé quá đỗi bướng bỉnh? Này Edith, đối với một kẻ luôn tự hào mang tư tưởng <i>phá vỡ truyền thống</i> như cô, sao cô lại có cái thói hẹp hòi hay phán xét năng lực của kẻ khác thế nhỉ.” Nhân Sư chuyển chiếc cờ lê sang mở con ốc tiếp theo.</p>
 
 <p class="para-en">“I have you to thank for that.”</p>
 
@@ -225,11 +226,11 @@
 
 <p class="para-en">As Edith left his side, Byron pawed one boot on the tiled ground in agitation. The black Sphinx loomed before her, tall as a charmed snake. He opened the porthole and a great hiss of steam fogged the mirror of his face. Edith felt as if she were moving automatically. She set her foot upon the rail that encircled the tank and pulled her face level with the window.</p>
 
-<p class="para-vi-sub">Khi Edith bước tới mép buồng chứa, Byron bồn chồn dậm mạnh một gót bốt xuống nền gạch trắng. Hình bóng đen ngòm của Nhân Sư sừng sững phủ bóng trùm lên người cô, cao vút và uốn éo tựa một con rắn hổ mang đang thôi miên con mồi. Ngài đẩy cánh cửa sổ tròn mở toang ra, một luồng hơi nước nóng rực xì mạnh làm mờ đi tấm gương lõm trên khuôn mặt ngài. Edith bước đi như một kẻ mộng du không còn ý thức. Cô đặt một chân lên thanh giằng kim loại bao quanh bồn chứa rồi rướn người kéo tầm mắt ngang bằng với ô kính mở.</p>
+<p class="para-vi-sub">Khi Edith bước tới mép buồng chứa, Byron bồn chồn dậm mạnh một gót bốt xuống nền gạch trắng. Hình bóng đen ngòm của Nhân Sư sừng sững phủ bóng trùm lên người cô, cao vút tựa một con rắn bị mê hoặc. Ngài đẩy cánh cửa sổ tròn mở toang ra, một luồng hơi nước nóng rực xì mạnh làm mờ đi tấm gương lõm trên khuôn mặt ngài. Edith bước đi như một kẻ mộng du không còn ý thức. Cô đặt một chân lên thanh giằng kim loại bao quanh bồn chứa rồi rướn người kéo tầm mắt ngang bằng với ô kính mở.</p>
 
 <p class="para-en">Inside, there lay a man, his loins swaddled, his limbs posed in the formal attitude of a corpse. His veins were visible beneath his pale, white skin, and they glowed red as an ember.</p>
 
-<p class="para-vi-sub">Bên trong bể dưỡng chất đỏ rực, một người đàn ông vạm vỡ đang nằm im lìm, phần thân dưới quấn một mảnh khố tối màu, tứ chi duỗi thẳng trong tư thế trang nghiêm lạnh lẽo của một xác ướp. Những đường mạch máu cơ khí nổi cộm chằng chịt dưới làn da trắng bệch tử khí, phát sáng đỏ rực tựa như những thỏi than hồng đang âm ỉ cháy.</p>
+<p class="para-vi-sub">Bên trong bể dưỡng chất đỏ rực, một người đàn ông vạm vỡ đang nằm im lìm, phần thân dưới quấn một mảnh khố tối màu, tứ chi duỗi thẳng trong tư thế trang nghiêm lạnh lẽo của một thi thể. Những đường mạch máu nổi cộm chằng chịt dưới làn da trắng bệch tử khí, phát sáng đỏ rực tựa như những thỏi than hồng đang âm ỉ cháy.</p>
 
 <p class="para-en">The man’s eyes fluttered, struggled open, and then moved to find her.</p>
 

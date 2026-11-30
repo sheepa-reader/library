@@ -4,46 +4,46 @@
 
 <div class="epigraph">
   <p class="para-en">The clan of the Pells is distinguished by their courtly manner. A Pell is always well dressed, sweetly perfumed, and arrayed in the most current fashions. They are harmless in general, but loquacious to a fault; if ever cornered by a Pell, one is in reasonable danger of being charmed to death.</p>
-  <p class="para-vi-sub"><i>Gia tộc Pell nổi tiếng với phong thái cung đình lịch thiệp. Một người nhà Pell lúc nào cũng ăn mặc chỉn chu, ướp hương thơm ngát và khoác lên mình những bộ trang phục hợp thời nhất. Nhìn chung họ vô hại nhưng lại vô cùng lắm lời; nếu ai vô tình bị một người nhà Pell giữ lại trò chuyện, người đó có nguy cơ thực sự sẽ bị mê hoặc đến chết.</i></p>
+  <p class="para-vi-sub">Gia tộc Pell nổi tiếng với phong thái cung đình lịch thiệp. Một người nhà Pell lúc nào cũng ăn mặc chỉn chu, ướp hương thơm ngát và khoác lên mình những bộ trang phục hợp thời nhất. Nhìn chung họ vô hại nhưng lại vô cùng lắm lời; nếu ai vô tình bị một người nhà Pell giữ lại trò chuyện, người đó có nguy cơ thực sự sẽ bị mê hoặc đến chết.</p>
   <p class="para-en attribution">—<em>Anthropologies of Babel</em> by A. Franboise</p>
-  <p class="para-vi-sub attribution"><i>Khảo cứu Nhân chủng học về Babel, A. Franboise</i></p>
+  <p class="para-vi-sub attribution">—<i>Khảo cứu Nhân chủng học về Babel</i> của A. Franboise</p>
 </div>
 
 <p class="para-en">The young nobleman could not stop fussing with the blue cravat at his neck. He pinched it, dimpled it, pulled and tucked it back into his silk shirtfront each time he caught his reflection in the casement window. Since he could not stop pacing his cabin (which the provincial airship captain had optimistically declared the Marquess Suite), his reflection appeared with maddening regularity. And there was always something amiss with his blasted cravat.</p>
 
-<p class="para-vi-sub">Vị quý tộc trẻ không thể ngừng chỉnh sửa chiếc khăn quàng cổ màu xanh lam. Wilhelm nhéo, nắn nếp, rồi lại kéo và nhét chiếc khăn trở lại vào ngực áo sơ mi lụa mỗi khi nhìn thấy bóng mình phản chiếu qua ô cửa sổ mở cánh. Vì không thể ngừng đi qua đi lại trong khoang tàu (nơi vị thuyền trưởng phi thuyền cấp tỉnh đã lạc quan tuyên bố là Phòng Thượng Tước), hình bóng phản chiếu của Wilhelm hiện ra với tần suất phát điên. Và cái khăn quàng quái quỷ đó lúc nào cũng có chỗ không vừa mắt.</p>
+<p class="para-vi-sub">Vị quý tộc trẻ không thể ngừng chỉnh sửa chiếc khăn quàng cổ màu xanh lam. Anh ta nhéo, nắn nếp, rồi lại kéo và nhét chiếc khăn trở lại vào ngực áo sơ mi lụa mỗi khi nhìn thấy bóng mình phản chiếu qua ô cửa sổ mở cánh. Vì không thể ngừng đi qua đi lại trong khoang tàu (nơi vị thuyền trưởng phi thuyền cấp tỉnh đã lạc quan tuyên bố là Phòng Hầu Tước), hình bóng phản chiếu của anh ta hiện ra với tần suất phát điên. Và cái khăn quàng quái quỷ đó lúc nào cũng có chỗ không vừa mắt.</p>
 
 <p class="para-en">The truth was, the girl had spoiled the entire outing. He was an aspiring ornithologist, and this three-day scientific expedition had been chartered by his father, the influential treasurer of Pelphia, for the express purpose of establishing his son’s credentials in the field. The young nobleman was supposed to be identifying and recording the passage of migratory birds, in particular the honey buzzard. Instead, the maid who brought his breakfast, tea, and dinner had bewitched him. Her schedule of entrances and exits allowed him just enough time to recover his wits before she appeared again and reinvigorated his desire at the expense of his research.</p>
 
-<p class="para-vi-sub">Sự thật là, cô gái nọ đã làm hỏng toàn bộ chuyến đi. Vị quý tộc vốn là một nhà điểu học đầy hoài bão, và chuyến khảo sát khoa học kéo dài ba ngày này do người cha, vị quan thủ quỹ quyền lực của Pelphia, bao trọn tàu nhằm mục đích gầy dựng danh tiếng cho con trai trong ngành. Theo kế hoạch, nhà điểu học trẻ phải nhận dạng và ghi chép sự di cư của các loài chim di chuyển theo mùa, đặc biệt là loài diều bướm ăn ong. Nhưng thay vào đó, cô người làm đem bữa sáng, trà và bữa tối đến đã làm Wilhelm mê muội. Lịch trình ra vào của cô vừa đủ cho Wilhelm hồi phục chút tỉnh táo trước khi cô lại xuất hiện và thổi bùng lên ham muốn, thiêu rụi toàn bộ công trình nghiên cứu.</p>
+<p class="para-vi-sub">Sự thật là, cô gái nọ đã làm hỏng toàn bộ chuyến đi. Vị quý tộc vốn là một nhà điểu học đầy hoài bão, và chuyến khảo sát khoa học kéo dài ba ngày này do người cha, vị quan thủ quỹ quyền lực của Pelphia, bao trọn tàu nhằm mục đích gầy dựng danh tiếng cho con trai trong ngành. Theo kế hoạch, nhà điểu học trẻ phải nhận dạng và ghi chép sự di cư của các loài chim di chuyển theo mùa, đặc biệt là loài diều ăn ong. Nhưng thay vào đó, cô người làm đem bữa sáng, trà và bữa tối đến đã làm anh ta mê muội. Lịch trình ra vào của cô vừa đủ cho anh ta hồi phục chút tỉnh táo trước khi cô lại xuất hiện và thổi bùng lên ham muốn, thiêu rụi toàn bộ công trình nghiên cứu.</p>
 
 <p class="para-en">He’d never seen anyone quite like her. She was as dark as a coffee bean and broad of mouth. Her figure was so extravagantly turned it made the girls of Pelphia seem as voluptuous as broomsticks.</p>
 
-<p class="para-vi-sub">Wilhelm chưa từng gặp ai giống như cô. Làn da cô thẫm màu như hạt cà phê và khuôn miệng rộng. Vóc dáng cô nảy nở xa hoa đến mức khiến các tiểu thư vùng Pelphia trông chẳng khác nào những chiếc chổi xơ xác.</p>
+<p class="para-vi-sub">Anh ta chưa từng gặp ai giống như cô. Làn da cô thẫm màu như hạt cà phê và khuôn miệng rộng. Vóc dáng cô nảy nở xa hoa đến mức khiến các tiểu thư vùng Pelphia trông chẳng khác nào những chiếc chổi xơ xác.</p>
 
 <p class="para-en">She obviously was not so taken with him. She rose to none of his baiting flirtations. He had tried at first to impress her with the scope of his ornithological knowledge, but she had only shown him the glorious white orbs of her eyes and replied that she “didn’t know a thing about chickens.” He’d showed off the tools of his science—his field glasses, telescopes, and calipers (which he would use to measure the skull and beak of the honey buzzard if he was ever fortunate enough to snare one)—but his fine instruments had seemed as wondrous as spoons to her.</p>
 
-<p class="para-vi-sub">Rõ ràng cô không hề bị Wilhelm cuốn hút. Cô chẳng mảy may bận tâm đến những lời tán tỉnh chèo kéo. Ban đầu, Wilhelm tìm cách gây ấn tượng bằng hiểu biết sâu rộng về điểu học, nhưng cô chỉ giương to đôi mắt trắng dã lộng lẫy và đáp rằng cô chẳng biết tí gì về mấy con gà. Wilhelm khoe khoang những dụng cụ khoa học của mình, như kính viễn vọng dã ngoại, kính thiên văn và thước kẹp (những thứ Wilhelm định dùng để đo hộp sọ cùng mỏ của diều bướm ăn ong nếu may mắn bắt được một con), thế nhưng các thiết bị tinh xảo đó đối với cô cũng chỉ lạ lẫm chẳng khác nào những chiếc thìa ăn cơm.</p>
+<p class="para-vi-sub">Rõ ràng cô không hề bị anh ta cuốn hút. Cô chẳng mảy may bận tâm đến những lời tán tỉnh chèo kéo. Ban đầu, anh ta tìm cách gây ấn tượng bằng hiểu biết sâu rộng về điểu học, nhưng cô chỉ giương to đôi mắt trắng dã lộng lẫy và đáp rằng cô chẳng biết tí gì về mấy con gà. Anh ta khoe khoang những dụng cụ khoa học của mình, như kính viễn vọng dã ngoại, kính thiên văn và thước kẹp (những thứ anh ta định dùng để đo hộp sọ cùng mỏ của diều ăn ong nếu may mắn bắt được một con), thế nhưng các thiết bị tinh xảo đó đối với cô cũng chỉ lạ lẫm chẳng khác nào những chiếc thìa ăn cơm.</p>
 
 <p class="para-en">These failures, rather than pouring water on his passions, only fired his lust. If this had been his ship or a vessel in his father’s fleet and not some chartered sloop, he would have boldly impressed upon her the depth of his infatuation. But she purportedly had some family among the crew, and he was too exposed to risk an aggressive romance. He had no choice but to woo her. But how?</p>
 
-<p class="para-vi-sub">Những thất bại ấy không hề dội gáo nước lạnh vào ngọn lửa đam mê mà chỉ càng làm bùng lên dục vọng trong lòng Wilhelm. Nếu đây là con tàu của Wilhelm hoặc một chiếc trong hạm đội của cha chứ không phải một thuyền một cột thuê riêng, Wilhelm hẳn đã táo bạo bày tỏ cho cô thấy mức độ si mê của mình. Tuy nhiên, nghe đâu cô có người nhà trong thủy thủ đoàn, và Wilhelm ở vị thế quá trống trải nên không thể mạo hiểm dùng cách tán tỉnh đường đột. Wilhelm chẳng còn lựa chọn nào khác ngoài việc chinh phục cô. Nhưng bằng cách nào?</p>
+<p class="para-vi-sub">Những thất bại ấy không hề dội gáo nước lạnh vào ngọn lửa đam mê mà chỉ càng làm bùng lên dục vọng trong lòng anh ta. Nếu đây là con tàu của anh ta hoặc một chiếc trong hạm đội của cha chứ không phải một thuyền một cột thuê riêng, anh ta hẳn đã táo bạo bày tỏ cho cô thấy mức độ si mê của mình. Tuy nhiên, nghe đâu cô có người nhà trong thủy thủ đoàn, và anh ta ở vị thế quá trống trải nên không thể mạo hiểm dùng cách tán tỉnh đường đột. Anh ta chẳng còn lựa chọn nào khác ngoài việc chinh phục cô. Nhưng bằng cách nào?</p>
 
 <p class="para-en">There were two minutes until teatime. He absolutely had to have something to say. The weather? Too drab. His heritage? Too imposing. Her heritage? Too depressing. What then?</p>
 
-<p class="para-vi-sub">Chỉ còn hai phút nữa là đến giờ dùng trà. Wilhelm nhất định phải tìm ra điều gì đó để nói. Thời tiết ư? Quá tẻ nhạt. Gia thế ư? Quá áp đảo. Thân thế của cô ư? Quá u sầu. Vậy thì nói gì đây?</p>
+<p class="para-vi-sub">Chỉ còn hai phút nữa là đến giờ dùng trà. Anh ta nhất định phải tìm ra điều gì đó để nói. Thời tiết ư? Quá tẻ nhạt. Gia thế ư? Quá áp đảo. Thân thế của cô ư? Quá u sầu. Vậy thì nói gì đây?</p>
 
 <p class="para-en">He allayed his anxiety by tearing off and then completely rewrapping his cravat. He was in the midst of perfecting the scalloped edge when his gaze was drawn to something beyond his reflection in the window. Two ships appeared to be mating in the distance, one small and one vast. He recognized the dominant ship immediately: It was the <em>Ararat</em>, the flagship of the commissioner’s armada. The commissioner of the Baths served the Pells, of course, and so, by way of transitive property, this ship flew partly in his father’s service, and so was very nearly the young ornithologist’s own command. Or so it seemed to him.</p>
 
-<p class="para-vi-sub">Wilhelm giải tỏa sự lo âu bằng cách tháo tung rồi quấn lại hoàn toàn chiếc khăn quàng cổ. Wilhelm đang trong lúc nắn lại viền nếp hình gợn sóng thì tầm mắt bị hút vào một vật thể phía sau hình ảnh phản chiếu trên cửa sổ. Phía xa xa, hai con tàu như đang giao phối với nhau, một chiếc nhỏ và một chiếc khổng lồ. Wilhelm nhận ra ngay con tàu áp đảo: đó là chiến hạm pháo đài <i>Ararat</i>, soái hạm thuộc hạm đội của quan ủy viên. Quan ủy viên vùng Nhà Tắm dĩ nhiên phụng sự nhà Pell, và vì thế, theo tính chất bắc cầu, chiến hạm này cũng một phần phục vụ cha, nghĩa là suýt nữa đã thuộc quyền chỉ huy của chính nhà điểu học trẻ. Hoặc ít nhất Wilhelm nghĩ vậy.</p>
+<p class="para-vi-sub">Anh ta giải tỏa sự lo âu bằng cách tháo tung rồi quấn lại hoàn toàn chiếc khăn quàng cổ. Anh ta đang trong lúc nắn lại viền nếp hình gợn sóng thì tầm mắt bị hút vào một vật thể phía sau hình ảnh phản chiếu trên cửa sổ. Phía xa xa, hai con tàu như đang giao phối với nhau, một chiếc nhỏ và một chiếc khổng lồ. Anh ta nhận ra ngay con tàu áp đảo: đó là chiến hạm pháo đài <i>Ararat</i>, soái hạm thuộc hạm đội của Cao ủy. Cao ủy vùng Nhà Tắm dĩ nhiên phụng sự nhà Pell, và vì thế, theo tính chất bắc cầu, chiến hạm này cũng một phần phục vụ cha, nghĩa là suýt nữa đã thuộc quyền chỉ huy của chính nhà điểu học trẻ. Hoặc ít nhất anh ta nghĩ vậy.</p>
 
 <p class="para-en">He threw open the window and trained his field glasses on the paired ships. His sloop was flying low at the moment because the higher currents had developed a chill, and he had complained. How right he had been to complain! Now he had a perfect view of this bit of aerial theater.</p>
 
-<p class="para-vi-sub">Wilhelm đẩy mở cửa sổ rồi hướng kính viễn vọng dã ngoại về phía cặp tàu. Chiếc thuyền một cột lúc này đang bay ở tầng thấp vì các luồng khí quyển phía trên trở lạnh và Wilhelm đã phàn nàn về điều đó. Thật đúng đắn làm sao khi phàn nàn! Giờ đây Wilhelm có được góc nhìn hoàn hảo để thưởng thức vở kịch trên không này.</p>
+<p class="para-vi-sub">Anh ta đẩy mở cửa sổ rồi hướng kính viễn vọng dã ngoại về phía cặp tàu. Chiếc thuyền một cột lúc này đang bay ở tầng thấp vì các luồng khí quyển phía trên trở lạnh và anh ta đã phàn nàn về điều đó. Thật đúng đắn làm sao khi phàn nàn! Giờ đây anh ta có được góc nhìn hoàn hảo để thưởng thức vở kịch trên không này.</p>
 
 <p class="para-en">It was apparent that the <em>Ararat</em> had accosted a grossly inferior vessel, probably pirates, and was in the process of boarding her. Already a dozen lines encircled the ship, and gallant agents in tidy, navy-blue uniforms descended on all sides. The pirate ship was undermanned: He counted a crew of four. They looked as small as music box figurines through his binoculars. A tuft of smoke broke from the muzzle of one of their toy guns, and an agent shinnying down a line lost his grip and fell, clutching his chest.</p>
 
-<p class="para-vi-sub">Có vẻ như tàu <i>Ararat</i> đã tiếp cận một con tàu yếu thế hơn nhiều, có lẽ là hải tặc, và đang trong quá trình đổ bộ lên đó. Hàng chục dây đu đã bao vây quanh tàu, cùng những đặc vụ dũng cảm trong bộ đồng phục màu xanh hải quân tươm tất đang bám dây tụt xuống từ mọi phía. Tàu hải tặc cực kỳ thiếu người: Wilhelm đếm được thủy thủ đoàn chỉ vỏn vẹn bốn người. Qua ống nhòm, họ trông nhỏ bé như những pho tượng trong hộp nhạc. Một làn khói bùng ra từ nòng của một trong những khẩu súng đồ chơi của họ, và một đặc vụ đang trượt xuống theo sợi dây bị tuột tay ngã xuống, tay ôm lấy ngực.</p>
+<p class="para-vi-sub">Có vẻ như tàu <i>Ararat</i> đã tiếp cận một con tàu yếu thế hơn nhiều, có lẽ là hải tặc, và đang trong quá trình đổ bộ lên đó. Hàng chục dây đu đã bao vây quanh tàu, cùng những đặc vụ dũng cảm trong bộ đồng phục màu xanh hải quân tươm tất đang bám dây tụt xuống từ mọi phía. Tàu hải tặc cực kỳ thiếu người: Anh ta đếm được thủy thủ đoàn chỉ vỏn vẹn bốn người. Qua ống nhòm, họ trông nhỏ bé như những pho tượng trong hộp nhạc. Một làn khói bùng ra từ nòng của một trong những khẩu súng đồ chơi của họ, và một đặc vụ đang trượt xuống theo sợi dây bị tuột tay ngã xuống, tay ôm lấy ngực.</p>
 
 <p class="para-en">The young ornithologist reared from his glasses excitedly. “The commissioner has caught a lively gang. What fun.”</p>
 
@@ -59,13 +59,14 @@
 
 <p class="para-en">The agents on the ropes swung onto the deck while the crew of the <em>Stone Cloud</em> attempted to reload their aged firearms. Adam was tipping black powder into the muzzle of his musket when an agent with a trim beard stomped onto the quarterdeck behind him. Adam slung the black powder sachet at the man while he was drawing his sword. The gunpowder flew into the agent’s face, making him flinch and sneeze. His cutlass clattered to the deck. Adam kicked with his boot heel, and the agent staggered blindly over the balustrade.</p>
 
-<p class="para-vi-sub">Những đặc vụ trên dây đu chuyền người xuống boong tàu trong khi thủy thủ đoàn tàu Mây Đá nỗ lực nạp lại đạn cho những khẩu súng hỏa mai cũ kỹ của họ. Adam đang đổ thuốc súng đen vào nòng súng trường thì một viên đặc vụ với bộ râu tỉa tót gọn gàng nện bước lên boong sau ngay phía sau lưng cậu. Adam quăng ngay túi thuốc súng đen vào mặt viên đặc vụ đúng lúc hắn đang tuốt kiếm. Thuốc súng bay thẳng vào mắt khiến hắn giật mình sặc sụa và hắt hơi. Thanh đoản kiếm rơi loảng xoảng xuống boong tàu. Adam giáng một cú gót bốt, khiến viên đặc vụ mù mịt đảo đao loạng choạng ngã nhào qua lan can.</p>
+<p class="para-vi-sub">Những đặc vụ trên dây đu chuyền người xuống boong tàu trong khi thủy thủ đoàn tàu <i>Stone Cloud</i> nỗ lực nạp lại đạn cho những khẩu súng hỏa mai cũ kỹ của họ. Adam đang đổ thuốc súng đen vào nòng súng trường thì một viên đặc vụ với bộ râu tỉa tót gọn gàng nện bước lên boong sau ngay phía sau lưng cậu. Adam quăng ngay túi thuốc súng đen vào mặt viên đặc vụ đúng lúc hắn đang tuốt kiếm. Thuốc súng bay thẳng vào mắt khiến hắn giật mình sặc sụa và hắt hơi. Thanh đoản kiếm rơi loảng xoảng xuống boong tàu. Adam giáng một cú gót bốt, khiến viên đặc vụ mù mịt đảo đao loạng choạng ngã nhào qua lan can.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Adam turned to see another agent swing onto the main deck. Voleta hung in the canopy of ropes by her knees. She wrestled with a rusted pistol that had broken before she could fire it. The frizzen had come unhinged from the pan. She was determined to reattach it, even as the black powder drained from it. The agent drew a bead on her with his new sidearm, his hand tracking Voleta’s distracted swaying.</p>
 
-<p class="para-vi-sub">Adam quay đầu nhìn thấy một đặc vụ khác vừa đu mình lên boong chính. Voleta đang lơ lửng trong giàn dây thừng bằng hai đầu gối. Cô vật lộn với một khẩu súng lục gỉ sét đã hỏng trước khi kịp bóp cò. Nắp hạt nổ đã tuột ra khỏi ổ chứa. Cô vẫn quyết tâm gắn lại nó, ngay cả khi thuốc súng đen đang rơi vãi ra ngoài. Viên đặc vụ chĩa thẳng khẩu súng ngắn về phía cô, tay hắn dịch chuyển theo nhịp đu đưa lơ đễnh của Voleta.</p>
+<p class="para-vi-sub">Adam quay đầu nhìn thấy một đặc vụ khác vừa đu mình lên boong chính. Voleta đang lơ lửng trong giàn dây thừng bằng hai đầu gối. Cô vật lộn với một khẩu súng ngắn kíp gỉ sét đã hỏng trước khi kịp bóp cò. Tấm thép đánh lửa đã tuột ra khỏi ổ chứa. Cô vẫn quyết tâm gắn lại nó, ngay cả khi thuốc súng đen đang rơi vãi ra ngoài. Viên đặc vụ chĩa thẳng khẩu súng ngắn về phía cô, tay hắn dịch chuyển theo nhịp đu đưa lơ đễnh của Voleta.</p>
 
 <p class="para-en">Without a thought, Adam snatched up the cutlass at his feet, leapt onto the helm, and launched himself from the quarterdeck.</p>
 
@@ -87,7 +88,8 @@
 
 <p class="para-vi-sub">Đồng bọn của hắn chứng kiến hắn ngã xuống rồi quay đầu lại đúng lúc nhận ra chúng cũng sắp nối gót theo sau.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">“You see, the <em>Ararat</em>, that’s the grand black ship flying all those pretty gold banners, has the little ship pinned. It can’t go any lower or it’ll be dashed upon the ground, and it’s too small to lift the warship,” the young ornithologist said to the maid, who was staring openmouthed through his field glasses. At last he’d discovered something worthy of her attention. “So, they have no choice but to yield or resist and be killed.”</p>
 
@@ -107,7 +109,7 @@
 
 <p class="para-en">“Because they are being pursued by my commissioner, and because they were running, and because they are fighting back. Pirates are quite stupid.” He gazed through a spyglass and surreptitiously shifted behind the maid, who leaned out upon the sill. She seemed unaware of him. He felt slighted by her indifference toward his intimate presence, but he could hardly blame her. The scene was absorbing.</p>
 
-<p class="para-vi-sub">“Bởi vì chúng đang bị quan ủy viên của ta truy đuổi, và bởi vì chúng đã bỏ chạy, và bởi vì chúng đang chống trả. Hải tặc vốn dĩ rất ngốc nghếch.” Hắn nhìn qua ống nhòm và lén lút dịch chuyển ra phía sau cô hầu gái, người đang nhoài người ra bệ cửa sổ. Cô có vẻ không hề hay biết sự hiện diện của hắn. Hắn cảm thấy hơi hụt hẫng trước sự dửng dưng của cô dành cho cử chỉ áp sát thân mật của mình, nhưng hắn khó lòng trách cô được. Khung cảnh trước mắt quá đỗi cuốn hút.</p>
+<p class="para-vi-sub">“Bởi vì chúng đang bị Cao ủy của ta truy đuổi, và bởi vì chúng đã bỏ chạy, và bởi vì chúng đang chống trả. Hải tặc vốn dĩ rất ngốc nghếch.” Hắn nhìn qua ống nhòm và lén lút dịch chuyển ra phía sau cô hầu gái, người đang nhoài người ra bệ cửa sổ. Cô có vẻ không hề hay biết sự hiện diện của hắn. Hắn cảm thấy hơi hụt hẫng trước sự dửng dưng của cô dành cho cử chỉ áp sát thân mật của mình, nhưng hắn khó lòng trách cô được. Khung cảnh trước mắt quá đỗi cuốn hút.</p>
 
 <p class="para-en">A pretty pirate girl hung in the tub’s rigging like a cherry in a tree, and beneath her, a pirate lad had leapt onto one of the commissioner’s agents. “Look at that one! He has an eye patch and everything. I can’t wait to tell my brothers. A real pirate. Look at how he flails about. It’s obvious he hasn’t a spot of military training.”</p>
 
@@ -115,7 +117,7 @@
 
 <p class="para-en">“Maybe he loves her,” the maid said, watching the desperate pirate lad wrestle with the agent. The two rolled on and over each other, fighting for control of a single pistol.</p>
 
-<p class="para-vi-sub">“Biết đâu anh ấy yêu cô ấy thì sao,” cô hầu gái nói, dõi theo tên hải tặc tuyệt vọng đang vật lộn với viên đặc vụ. Cả hai lăn lộn đè lên nhau, tranh giành quyền kiểm soát một khẩu súng lục duy nhất.</p>
+<p class="para-vi-sub">“Biết đâu anh ấy yêu cô ấy thì sao,” cô hầu gái nói, dõi theo tên hải tặc tuyệt vọng đang vật lộn với viên đặc vụ. Cả hai lăn lộn đè lên nhau, tranh giành quyền kiểm soát một khẩu súng ngắn duy nhất.</p>
 
 <p class="para-en">“I’m sure he does, a dolly-mop like that. I’m in love, too. Ah, to be pet by a pirate girl.” They watched the girl with the wild, black hair drop onto the back of the uniformed man who had pinned the one-eyed lad to the planks. She had a hatchet in her hand, and she did something horrible to the back of the agent’s head with it.</p>
 
@@ -135,13 +137,14 @@
 
 <p class="para-en">He lowered the glass and wasted a most sincere and hungry leer upon the back of the maid’s head. She was spirited. He liked that. The ornithologist licked his lips and peered into his scope again. “Here come reinforcements,” he said.</p>
 
-<p class="para-vi-sub">Wilhelm hạ ống nhòm xuống và ném một cái nhìn thèm thuồng đầy chân thành vào sau gáy cô hầu gái. Cô thật mạnh mẽ. Hắn thích điều đó. Nhà điểu học trẻ liếm môi và lại nheo mắt nhìn qua ống kính. “Viện binh tới kìa,” hắn nói.</p>
+<p class="para-vi-sub">Anh ta hạ ống nhòm xuống và ném một cái nhìn thèm thuồng đầy chân thành vào sau gáy cô hầu gái. Cô thật mạnh mẽ. Hắn thích điều đó. Nhà điểu học trẻ liếm môi và lại nheo mắt nhìn qua ống kính. “Viện binh tới kìa,” hắn nói.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">Somewhere inside the flying fortress that hunkered upon them, somewhere among all those squadrons and cannons, Senlin knew the commissioner was smirking behind his black rubber mask. Senlin was also certain that Pound would not put himself into the fray again, not after their last encounter, which Pound had so narrowly survived. No, if he ever saw Pound again, it would be at his own execution.</p>
 
-<p class="para-vi-sub">Đâu đó bên trong chiến hạm pháo đài <i>Ararat</i> đang áp sát họ, đâu đó giữa bao nhiêu phân đội và đại bác, Senlin biết Pound đang cười nhếch mép đằng sau chiếc mặt nạ phòng độc gắn hai vòi lọc vàng của hắn. Senlin cũng chắc chắn rằng Pound sẽ không tự mình lao vào vòng chiến một lần nữa, không phải sau cuộc đụng độ vừa rồi, khi mà Pound chỉ vừa mới thoát chết trong đường tơ kẽ tóc. Nếu anh có gặp lại Pound đi chăng nữa, thì đó sẽ là tại pháp trường hành quyết của chính anh.</p>
+<p class="para-vi-sub">Đâu đó bên trong chiến hạm pháo đài đang áp sát họ, đâu đó giữa bao nhiêu phân đội và đại bác, Senlin biết Pound đang cười nhếch mép đằng sau chiếc mặt nạ cao su đen của hắn. Senlin cũng chắc chắn rằng Pound sẽ không tự mình lao vào vòng chiến một lần nữa, không phải sau cuộc đụng độ vừa rồi, khi mà Pound chỉ vừa mới thoát chết trong đường tơ kẽ tóc. Nếu anh có gặp lại Pound đi chăng nữa, thì đó sẽ là tại pháp trường hành quyết của chính anh.</p>
 
 <p class="para-en">Senlin watched from the forecastle as the next wave of agents slithered down the lines from the shadow of the <em>Ararat</em>. He had already fended off a pair of men, batting them from their ropes with his navigation rod. This violence had affected him like a shot of brandy, leaving him clearheaded and vigilant. It was a surprise to find that violence could work in such a way, and he wondered if it was like brandy in other ways: Was violence clarifying in doses but intoxicating in excess? Could one deal out murder responsibly, even civilly? Was violence, like wine, the midwife of philosophy?</p>
 
@@ -149,11 +152,11 @@
 
 <p class="para-en">A gunshot from behind drove the illusion of lucidity from him. He turned to see an agent facedown upon the forecastle stairs, a smoking hole in his back. From the main deck, Edith looked up from the bead of a pistol and saluted Senlin with the gun. Senlin returned the cool gesture and came around in time to discourage a man who’d just gotten his boot toes on the rail.</p>
 
-<p class="para-vi-sub">Một tiếng súng vang lên từ phía sau đã xua tan đi ảo tưởng về sự minh mẫn trong anh. Senlin quay đầu lại và thấy một đặc vụ đang cắm mặt xuống bậc thềm đài chỉ huy, trên lưng là một lỗ thủng đang bốc khói. Từ boong chính, Edith ngẩng lên từ nòng súng lục và chào Senlin bằng khẩu súng. Senlin đáp lại cử chỉ điềm tĩnh đó và quay người lại vừa kịp lúc để ngăn cản một tên vừa đặt được mũi giày lên lan can.</p>
+<p class="para-vi-sub">Một tiếng súng vang lên từ phía sau đã xua tan đi ảo tưởng về sự minh mẫn trong anh. Senlin quay đầu lại và thấy một đặc vụ đang cắm mặt xuống bậc thềm đài chỉ huy, trên lưng là một lỗ thủng đang bốc khói. Từ boong chính, Edith ngẩng lên từ nòng súng ngắn và chào Senlin bằng khẩu súng. Senlin đáp lại cử chỉ điềm tĩnh đó và quay người lại vừa kịp lúc để ngăn cản một tên vừa đặt được mũi giày lên lan can.</p>
 
 <p class="para-en">He knew they couldn’t go on like this forever. Pound had more men and powder to spend than they had strength to resist. Senlin guarded the open reservoir from which Iren had yet to emerge. Feeling she had been submerged for too long, Senlin crouched down to look for her. He could see nothing but the sloshing ink of the unlit water and the occasional boil of her breath. If he went in after her, it would leave the bow undefended, and they would be overrun—though that was inevitable as long as they were pinned under the dreadnaught. They were trapped in the same dead wind as the warship with only a few hundred feet of air between them and the Market below. Senlin had seen how the inhabitants of the Market greeted crashed vessels: They took to them like beetles to a carcass. His corpse would probably still be warm when some tourist began pulling at his boots.</p>
 
-<p class="para-vi-sub">Senlin biết họ không thể cứ tiếp tục như thế này mãi. Pound có nhiều người và thuốc súng hơn mức họ có sức chống đỡ. Senlin canh giữ bồn chứa nước mở mà Iren vẫn chưa ngoi lên. Cảm thấy cô đã chìm quá lâu, Senlin cúi xuống tìm kiếm. Anh chẳng thấy gì ngoài dòng nước tối tăm sủi bọt và thỉnh thoảng có bong bóng hơi thở của cô. Nếu Senlin nhảy xuống tìm, phần mũi tàu sẽ không có ai bảo vệ, và họ sẽ bị đánh chiếm, mặc dù điều đó là không thể tránh khỏi chừng nào họ còn bị kẹt dưới chiếc chiến hạm. Họ bị mắc kẹt trong cùng một vùng gió chết với chiến hạm, chỉ cách Chợ Vành Đai bên dưới vài trăm thước không khí. Senlin từng thấy cư dân ở Chợ chào đón những con tàu gặp nạn ra sao: Họ bâu lấy chúng như bọ xít bâu vào một cái xác. Xác của Senlin có lẽ vẫn còn ấm khi một tên du khách nào đó bắt đầu giật lấy đôi bốt của anh.</p>
+<p class="para-vi-sub">Senlin biết họ không thể cứ tiếp tục như thế này mãi. Pound có nhiều người và thuốc súng hơn mức họ có sức chống đỡ. Senlin canh giữ bồn chứa nước mở mà Iren vẫn chưa ngoi lên. Cảm thấy cô đã chìm quá lâu, Senlin cúi xuống tìm kiếm. Anh chẳng thấy gì ngoài dòng nước tối tăm sủi bọt và thỉnh thoảng có bong bóng hơi thở của cô. Nếu Senlin nhảy xuống tìm, phần mũi tàu sẽ không có ai bảo vệ, và họ sẽ bị đánh chiếm, mặc dù điều đó là không thể tránh khỏi chừng nào họ còn bị kẹt dưới chiếc chiến hạm. Họ bị mắc kẹt trong cùng một vùng gió chết với chiến hạm, chỉ cách Chợ Vành Đai bên dưới khoảng 100 mét không khí. Senlin từng thấy cư dân ở Chợ chào đón những con tàu gặp nạn ra sao: Họ bâu lấy chúng như bọ xít bâu vào một cái xác. Xác của Senlin có lẽ vẫn còn ấm khi một tên du khách nào đó bắt đầu giật lấy đôi bốt của anh.</p>
 
 <p class="para-en">Iren broke the water’s surface with a gasp. Her hands were green with algae; Senlin gripped one to help her out of the reservoir. “I can’t open it from here. The latch is stuck fast.” She was shivering, and her lips were pale. “I’ll have to break the hinge from the outside.” She snatched up the short-handled axe Voleta had left to cut grappling lines. She passed the hook end of her chain through a sturdy cleat in the deck and wrapped the other end about her forearm. “I just need a minute.” She was about to leap overboard when Senlin stopped her.</p>
 
@@ -169,7 +172,7 @@
 
 <p class="para-en">Senlin looked down at the Market. They were low enough now that he could distinguish individuals. Camels, litters, and palominos clogged the narrow lanes of the slum. A rotten smell was subdued by the scent of fresh linens. A train approached under a white scarf of steam.</p>
 
-<p class="para-vi-sub">Senlin nhìn xuống Chợ Vành Đai. Họ đã hạ thấp đến mức anh có thể phân biệt được từng người. Lạc đà, kiệu và ngựa giống chen chúc trong những con hẻm chật chội của khu ổ chuột. Mùi thối rữa bị át đi bởi hương thơm của vải vinh quang mới giặt. Một đoàn tàu đang tiến lại gần dưới làn hơi nước trắng xóa.</p>
+<p class="para-vi-sub">Senlin nhìn xuống Chợ Vành Đai. Họ đã hạ thấp đến mức anh có thể phân biệt được từng người. Lạc đà, kiệu và ngựa lông vàng kim chen chúc trong những con hẻm chật chội của khu ổ chuột. Mùi thối rữa bị át đi bởi hương thơm của vải lanh mới giặt. Một đoàn tàu đang tiến lại gần dưới làn hơi nước trắng xóa.</p>
 
 <p class="para-en">“We have to go down.”</p>
 
@@ -181,9 +184,10 @@
 
 <p class="para-en">“It’s not air we need, it’s wind!” Senlin said, and pulled the harpoon from the cannon.</p>
 
-<p class="para-vi-sub">“Thứ chúng ta cần không phải là không gian, mà là gió!” Senlin nói, và rút cây lao ra khỏi cỗ đại bác.</p>
+<p class="para-vi-sub">“Thứ chúng ta cần không phải là không khí, mà là gió!” Senlin nói, và rút cây lao ra khỏi cỗ đại bác.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">“There’s a fifth pirate now. A big one! I can’t tell if it’s a man or a woman. It just crawled out of the bow. Oh, it’s beaned a man!” The ornithologist had been narrating in a nervous stream for several minutes.</p>
 
@@ -195,7 +199,7 @@
 
 <p class="para-en">“Are you watching? Watch the bow, dolly,” the ornithologist cooed. “I think the admiral is up to something.” As they watched, the man in the black tricorne hat threw a harpoon into the underbelly of the ship’s envelope. The barb of the harpoon snagged upon the silk and the pirate jerked the line down, opening a gash. The balloon began to roil and deform about the tear.</p>
 
-<p class="para-vi-sub">“Em có đang xem không? Nhìn mũi tàu kìa, búp bê,” nhà điểu học thì thầm ve vãn. “Ta nghĩ vị đô đốc đang giở trò gì đó.” Khi họ quan sát, người đàn ông đội mũ ba sừng màu đen đã phóng một cây lao vào phần bụng dưới của vỏ khí cầu. Ngạnh của cây lao mắc kẹt vào lớp lụa và tên cướp biển giật mạnh sợi dây xuống, tạo ra một vết rách lớn. Vỏ khí cầu bắt đầu cuộn xoáy và biến dạng xung quanh chỗ rách.</p>
+<p class="para-vi-sub">“Em có đang xem không? Nhìn mũi tàu kìa, búp bê,” nhà điểu học thì thầm ve vãn. “Ta nghĩ vị đô đốc đang giở trò gì đó.” Khi họ quan sát, người đàn ông đội mũ ba sừng màu đen đã phóng một cây lao vào phần bụng dưới của bầu khí. Ngạnh của cây lao mắc kẹt vào lớp lụa và tên cướp biển giật mạnh sợi dây xuống, tạo ra một vết rách lớn. Bầu khí bắt đầu cuộn xoáy và biến dạng xung quanh chỗ rách.</p>
 
 <p class="para-en">“It’s like watching an adder strike itself,” the ornithologist said. “But oh, the desperate acts of desperate souls.” He closed the already narrow space between them, pressing against her as if she were a stubborn door.</p>
 
@@ -205,15 +209,16 @@
 
 <p class="para-vi-sub">Người hầu gái trân trân nhìn thẳng về phía trước, ước gì cô có thể chui lọt qua ống nhòm đó để bay đến con tàu anh dũng kia ngay cả khi nó đang lao dốc đến bờ vực diệt vong.</p>
 
-<hr class="scene-break"/>
+
+---
 
 <p class="para-en">When the captain threw the harpoon into the envelope, Iren was sure he had gone mad. She had to restrain herself from grabbing him by the neck and shaking him, though perhaps it was as much shock as restraint that stayed her. The gash he opened fluttered, riffled and, after a moment, resealed itself.</p>
 
-<p class="para-vi-sub">Khi thuyền trưởng phóng cây lao vào lớp vỏ khí cầu, Iren chắc chắn rằng anh đã phát điên. Cô phải kìm chế bản thân để không chồm tới tóm cổ và lắc mạnh anh, mặc dù có lẽ sự bàng hoàng cũng giữ cô lại ngang bằng với sự kìm chế. Vết rách mà anh tạo ra phấp phới, gợn sóng và chỉ một lát sau, lớp vỏ tự vá lại khép kín như cũ.</p>
+<p class="para-vi-sub">Khi thuyền trưởng phóng cây lao vào lớp bầu khí, Iren chắc chắn rằng anh đã phát điên. Cô phải kìm chế bản thân để không chồm tới tóm cổ và lắc mạnh anh, mặc dù có lẽ sự bàng hoàng cũng giữ cô lại ngang bằng với sự kìm chế. Vết rách mà anh tạo ra phấp phới, gợn sóng và chỉ một lát sau, lớp vỏ tự vá lại khép kín như cũ.</p>
 
 <p class="para-en">A gap opened between the ships. The <em>Stone Cloud</em> slid half-free of the <em>Ararat</em>’s shadow before the <em>Ararat</em> pressed down again, though not as evenly as before. Pinched under the heel of the warship, the <em>Stone Cloud</em> pitched astern, then rolled aport.</p>
 
-<p class="para-vi-sub">Một khoảng trống mở ra giữa các con tàu. Tàu Mây Đá trượt ra khỏi cái bóng của chiếc <i>Ararat</i> được một nửa trước khi chiếc <i>Ararat</i> lại đè xuống, dù không còn khớp nhau như trước. Bị kẹp chặt dưới gót giày của chiến hạm, tàu Mây Đá chòng chành về phía đuôi, rồi chao nghiêng sang mạn trái.</p>
+<p class="para-vi-sub">Một khoảng trống mở ra giữa các con tàu. Tàu <i>Stone Cloud</i> trượt ra khỏi cái bóng của chiếc <i>Ararat</i> được một nửa trước khi chiếc <i>Ararat</i> lại đè xuống, dù không còn khớp nhau như trước. Bị kẹp chặt dưới gót giày của chiến hạm, tàu <i>Stone Cloud</i> chòng chành về phía đuôi, rồi chao nghiêng sang mạn trái.</p>
 
 <p class="para-en">The dead were carried by the incline to the rails. The aged balustrade creaked with each additional body, then a pilaster snapped and that started a chain reaction down the length of the ship that ended with the entire rib peeling away. The bodies spilled overboard and crashed down onto tents and jitneys and unprepared tourists. Senlin clung to the mounted cannon and watched the bombing. It was a queasy thing to see men turned into missiles, to watch the dead make more dead.</p>
 
@@ -273,7 +278,7 @@
 
 <p class="para-en">At the end of the taut line, the <em>Stone Cloud</em> leapt like a startled horse. The two airships broke from each other, the smaller ship descending sharply as the train hauled it into the wind.</p>
 
-<p class="para-vi-sub">Ở đầu sợi cáp đang căng cứng, tàu Mây Đá chồm lên như một con ngựa bị giật mình. Hai chiếc khí cầu tách rời nhau, chiếc tàu nhỏ hơn hạ độ cao gấp gáp khi đoàn tàu kéo nó đi theo chiều gió.</p>
+<p class="para-vi-sub">Ở đầu sợi cáp đang căng cứng, tàu <i>Stone Cloud</i> chồm lên như một con ngựa bị giật mình. Hai chiếc khí cầu tách rời nhau, chiếc tàu nhỏ hơn hạ độ cao gấp gáp khi đoàn tàu kéo nó đi theo chiều gió.</p>
 
 <p class="para-en">The violent lurch of the ship propelled Senlin over the bow. He caught the gunwale by little more than his fingertips, his legs turning and kicking in open air. He pulled his head level with the deck in time to see the cannon crack free of its moorings and tumble along the length of the deck. The barrel caught and snapped the umbilical, narrowly missing the furnace, and bounced through the threshold of the great cabin, breaking the lintel. The gyrating gun pulverized a linen chest, a bureau, and one corner of Senlin’s bed. It gathered and carried a coma of debris. By the time it struck the partition of the chart house, it had become a comet.</p>
 

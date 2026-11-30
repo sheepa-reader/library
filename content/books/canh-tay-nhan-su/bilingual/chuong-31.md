@@ -4,9 +4,9 @@
 
 <div class="epigraph">
   <p class="para-en">Some scholars believe the Sphinx must be a supreme mesmerist to bring so many to ruin. He spellbinds his victims into self-destruction. Other students of the Sphinx, however, contend that, rather than hypnosis, he practices the black art of legal contracts.</p>
-  <p class="para-vi-sub"><i>Một số học giả tin rằng Nhân Sư phải là một bậc thầy thôi miên tối cao mới có thể đẩy nhiều kẻ đến bước đường diệt vong. Lão bỏ bùa các nạn nhân khiến họ tự hủy hoại chính mình. Tuy nhiên, những nghiên cứu sâu sắc khác về Nhân Sư lại chỉ ra rằng thay vì dùng thuật thôi miên huyễn hoặc, lão vận dụng nghệ thuật đen tối của các bản khế ước pháp lý.</i></p>
+  <p class="para-vi-sub">Một số học giả tin rằng Nhân Sư phải là một bậc thầy thôi miên tối cao mới có thể đẩy nhiều kẻ đến bước đường diệt vong. Lão bỏ bùa các nạn nhân khiến họ tự hủy hoại chính mình. Tuy nhiên, những học trò khác của Nhân Sư lại cho rằng thay vì dùng thuật thôi miên huyễn hoặc, lão vận dụng nghệ thuật đen tối của các bản khế ước pháp lý.</p>
   <p class="para-en attribution">—<em>The Myth of the Sphinx: A Historical Analysis</em> by Saavedra</p>
-  <p class="para-vi-sub attribution"><i>Theo Huyền thoại về Nhân Sư: Khảo cứu Lịch sử, Saavedra</i></p>
+  <p class="para-vi-sub attribution">—<i>Huyền thoại về Nhân Sư: Khảo cứu Lịch sử</i> by Saavedra</p>
 </div>
 
 <p class="para-en">In some ways, Edith expected the betrayal.</p>
@@ -19,11 +19,11 @@
 
 <p class="para-en">She had dabbled in a better life and with better company than she had any right to. And though they had helped her forget the base existence she’d grown accustomed to under Billy Lee’s command, though they had let her pretend she might be deserving of admiration and perhaps even affection, Senlin’s betrayal brought the ruse to an end.</p>
 
-<p class="para-vi-sub">Cô từng mơ tưởng đến một cuộc sống tốt đẹp hơn cùng những người bạn đồng hành ưu tú hơn nhiều so với những gì mình có quyền được hưởng. Và mặc dù họ đã giúp cô quên đi kiếp sống bẽ bàng mà cô từng phải cam chịu dưới quyền chỉ huy của Billy Lee, mặc dù họ đã để cô huyễn hoặc rằng mình xứng đáng được ngưỡng mộ và có lẽ thậm chí cả tình yêu thương, thì sự phản bội của Senlin đã dập tắt hoàn toàn màn kịch êm đẹp đó.</p>
+<p class="para-vi-sub">Cô từng thử qua một cuộc sống tốt đẹp hơn cùng những người bạn đồng hành ưu tú hơn nhiều so với những gì mình có quyền được hưởng. Và mặc dù họ đã giúp cô quên đi kiếp sống bẽ bàng mà cô từng phải cam chịu dưới quyền chỉ huy của Billy Lee, mặc dù họ đã để cô huyễn hoặc rằng mình xứng đáng được ngưỡng mộ và có lẽ thậm chí cả tình yêu thương, thì sự phản bội của Senlin đã dập tắt hoàn toàn màn kịch êm đẹp đó.</p>
 
 <p class="para-en">Though was it fair to call it a betrayal? Was it reasonable to expect a devoted and determined husband to forgo a reunion with his wife in deference to a friend whom fate had thrust upon him?</p>
 
-<p class="para-vi-sub">Mặc dù vậy, có công bằng không khi gọi đó là một sự phản bội? Liệu có hợp lý không khi kỳ vọng một người chồng sắt son và kiên định phải từ bỏ cuộc đoàn tụ với vợ mình chỉ vì phép lịch sự với một người bạn mà số phận tình cờ đưa đẩy vào cuộc đời anh?</p>
+<p class="para-vi-sub">Mặc dù vậy, có công bằng không khi gọi đó là một sự phản bội? Liệu có hợp lý không khi kỳ vọng một người chồng sắt son và kiên định phải từ bỏ cuộc đoàn tụ với vợ mình chỉ vì sự kính trọng dành cho một người bạn mà số phận tình cờ đưa đẩy vào cuộc đời anh?</p>
 
 <p class="para-en">Because she understood his choice so well, she was quick to put on a brave face when he looked her way, his strong features sharpened by the intensity of his expression.</p>
 
@@ -35,11 +35,11 @@
 
 <p class="para-en">She could not help but beam with relief when he turned to the Sphinx and continued hotly, “What a tepid seduction! You offer a false choice and then behave as if you’ve graced me with the keys to the Tower. My reunion with my wife has no bearing on your ability to torment us. Don’t pretend that I have any say in the matter. I will not be complicit in your villainy. Even if I were to accept your ludicrous condition and abandon my friends to be with my wife, she would find me a heartless, dishonorable stranger. If this is how you treat your guests, then please show us the door.”</p>
 
-<p class="para-vi-sub">Cô không thể kìm được niềm nhẹ nhõm đang bừng sáng trong lòng khi anh dứt khoát quay ngoắt sang đối diện với Nhân Sư, tiếp lời bằng giọng đanh thép đầy phẫn nộ: “Thật là một chiêu trò mua chuộc rẻ tiền! Ông đưa ra một lựa chọn ngụy biện rồi lại hành xử như thể vừa ban phát cho tôi chiếc chìa khóa dẫn lối vào Tháp. Cuộc đoàn tụ giữa tôi và vợ tôi chẳng liên quan gì đến quyền năng đày đọa chúng tôi của ông cả. Đừng có giả vờ rằng tôi có bất kỳ quyền tự quyết thực sự nào trong cái bẫy này. Tôi tuyệt đối không bao giờ đồng lõa với sự bỉ ổi của ông. Ngay cả khi tôi chấp nhận điều kiện vô nhân tính ấy và phản bội những người bạn vào sinh ra tử để đổi lấy việc ở bên vợ, thì trong mắt Marya, tôi cũng sẽ chỉ là một kẻ hèn hạ, vô ơn và đánh mất toàn bộ liêm sỉ. Nếu đây là cách ông đối đãi với các vị khách của mình, thì xin mời mở cửa tiễn chúng tôi ra ngoài!”</p>
+<p class="para-vi-sub">Cô không thể kìm được niềm nhẹ nhõm đang bừng sáng trong lòng khi anh dứt khoát quay ngoắt sang đối diện với Nhân Sư, tiếp lời bằng giọng đanh thép đầy phẫn nộ: “Thật là một sự quyến rũ nhạt nhẽo! Ông đưa ra một lựa chọn ngụy biện rồi lại hành xử như thể vừa ban phát cho tôi chiếc chìa khóa dẫn lối vào Tháp. Cuộc đoàn tụ giữa tôi và vợ tôi chẳng liên quan gì đến quyền năng đày đọa chúng tôi của ông cả. Đừng có giả vờ rằng tôi có bất kỳ quyền tự quyết thực sự nào trong cái bẫy này. Tôi tuyệt đối không bao giờ đồng lõa với sự bỉ ổi của ông. Ngay cả khi tôi chấp nhận điều kiện vô nhân tính ấy và phản bội những người bạn vào sinh ra tử để đổi lấy việc ở bên vợ, thì trong mắt Marya, tôi cũng sẽ chỉ là một kẻ xa lạ vô tâm, bất lương. Nếu đây là cách ông đối đãi với các vị khách của mình, thì xin mời mở cửa tiễn chúng tôi ra ngoài!”</p>
 
 <p class="para-en">The Sphinx did not hurry to reply. At Senlin’s warming back, the garrulous fire chattered and whistled. Ferdinand expelled a long breath of steam from vents on either side of his lunar face.</p>
 
-<p class="para-vi-sub">Nhân Sư không hề vội vã đáp lời. Phía sau tấm lưng đang hừng hực phẫn nộ của Senlin, ngọn lửa lò sưởi kêu lách tách và phì phò reo rắt. Cỗ máy Ferdinand phì ra một luồng hơi nước dài từ các lỗ thông áp ở hai bên khuôn mặt đồng hồ kim loại.</p>
+<p class="para-vi-sub">Nhân Sư không hề vội vã đáp lời. Phía sau tấm lưng đang ấm lên của Senlin, ngọn lửa lò sưởi kêu lách tách và phì phò reo rắt. Cỗ máy Ferdinand phì ra một luồng hơi nước dài từ các lỗ thông áp ở hai bên khuôn mặt đồng hồ kim loại.</p>
 
 <p class="para-en">When at last the Sphinx spoke, it was prefaced by brittle laughter. “No, you’re not like Lee at all. Do you have <em>The Brick Layer’s Granddaughter</em> with you?”</p>
 
@@ -63,7 +63,7 @@
 
 <p class="para-en">Doubtful that he would have missed such a detail, Senlin unfurled the work and scrutinized the spot in question. To his chagrin, he found a digit hiding among the brushwork. “Look at that. I believe it’s a three. What does it signify?”</p>
 
-<p class="para-vi-sub">Bán tín bán nghi trước việc bản thân có thể bỏ sót một chi tiết quan trọng nhường ấy, Senlin mở cuộn tranh ra và chăm chú săm soi góc vải được chỉ dẫn. Trước sự ngỡ ngàng tột độ của chính mình, anh tìm thấy một chữ số mảnh mai ẩn mình giữa những nét cọ dầu. “Nhìn này. Tôi tin đó là chữ số ba. Điều này có ý nghĩa gì chứ?”</p>
+<p class="para-vi-sub">Bán tín bán nghi trước việc bản thân có thể bỏ sót một chi tiết quan trọng nhường ấy, Senlin mở cuộn tranh ra và chăm chú săm soi góc vải được chỉ dẫn. Trước sự bẽ bàng của chính mình, anh tìm thấy một chữ số mảnh mai ẩn mình giữa những nét cọ dầu. “Nhìn này. Tôi tin đó là chữ số ba. Điều này có ý nghĩa gì chứ?”</p>
 
 <p class="para-en">“Its place in the series. There are sixty-four versions. One for every ringdom. A gift from the Brick Layer.”</p>
 
@@ -75,7 +75,7 @@
 
 <p class="para-en">“He would never have said so. Hods built most of what lies beneath. As for architects, there were thousands, and tens of thousands of artisans and tradesmen besides. The Brick Layer thought of himself as a foreman.” The Sphinx stopped under the canopy of the wizened ash tree; the light from the lens, strained by leaves into many points, fell upon his black robe in a galactic sprawl.</p>
 
-<p class="para-vi-sub">“Ngài ấy chưa từng bao giờ tự nhận mình vĩ đại như thế cả. Hàng triệu phu kiệu khổ sai đã đổ xương máu xây dựng nên phần lớn những tầng tháp bên dưới. Còn về giới kiến trúc sư, có tới hàng ngàn, và hàng chục ngàn nghệ nhân cùng thợ thủ công tài hoa khác đóng góp công sức. Thợ Đặt Gạch cả đời chỉ tự coi mình là một người đốc công mẫn cán.” Nhân Sư dừng bước dưới tán lá của cây tần bì cằn cỗi; ánh sáng từ thấu kính mái vòm, sau khi xuyên qua kẽ lá, rọi xuống tấm áo choàng nhung đen của ngài những đốm sáng lấp lánh tựa một dải ngân hà thu nhỏ.</p>
+<p class="para-vi-sub">“Ngài ấy chưa từng bao giờ tự nhận mình vĩ đại như thế cả. Các phu hồ đã xây dựng nên phần lớn những tầng tháp bên dưới. Còn về giới kiến trúc sư, có tới hàng ngàn, và hàng chục ngàn nghệ nhân cùng thợ thủ công tài hoa khác đóng góp công sức. Thợ Đặt Gạch cả đời chỉ tự coi mình là một người đốc công mẫn cán.” Nhân Sư dừng bước dưới tán lá của cây tần bì cằn cỗi; ánh sáng từ thấu kính mái vòm, sau khi xuyên qua kẽ lá, rọi xuống tấm áo choàng nhung đen của ngài những đốm sáng lấp lánh tựa một dải ngân hà thu nhỏ.</p>
 
 <p class="para-en">An inquisition’s worth of questions occurred to Senlin concerning the Brick Layer’s vision and his reason for stacking humanity so tenuously high, but he was quite certain the Sphinx’s patience was not inexhaustible, and there were more concrete questions he needed answers to. “Why are so many people determined to forge this painting?”</p>
 
@@ -103,11 +103,11 @@
 
 <p class="para-en">“And they’re all of the girl? Seems a tad obsessive. And I don’t understand why anyone would care so deeply about them. Surely there are greater works to squabble over,” Senlin said, making room for the hatch mark of a man at the mantel.</p>
 
-<p class="para-vi-sub">“Và tất cả đều họa lại hình ảnh cô gái ấy ư? Có vẻ hơi quá mức ám ảnh đấy. Và tôi không hiểu tại sao người ta lại phải phát cuồng vì chúng đến vậy. Rõ ràng ngoài kia có biết bao kiệt tác nghệ thuật vĩ đại hơn để tranh đoạt,” Senlin nói, khẽ né người nhường lại vị trí bệ lò sưởi cho hình bóng gầy guộc cao lênh khênh của Nhân Sư.</p>
+<p class="para-vi-sub">“Và tất cả đều họa lại hình ảnh cô gái ấy ư? Có vẻ hơi quá mức ám ảnh đấy. Và tôi không hiểu tại sao người ta lại phải phát cuồng vì chúng đến vậy. Rõ ràng ngoài kia có biết bao kiệt tác nghệ thuật vĩ đại hơn để tranh đoạt,” Senlin nói, khẽ né người nhường lại vị trí bệ lò sưởi cho Nhân Sư, một người đàn ông gầy guộc như một dấu gạch chéo.</p>
 
 <p class="para-en">“They cared because they agreed to care. At first, the Brick Layer tried to see everyone who came to visit him, to hear every complaint and request—he was quite a social fellow, especially in his dotage—but it just wasn’t feasible. There were too many people to let the doors hang open. Even then, there were those who would harm him if they could. Hence the paintings. The Brick Layer gave one to each ringdom with the understanding that only those who carried the painting would be admitted. It was like a token.”</p>
 
-<p class="para-vi-sub">“Họ tôn sùng chúng vì họ đã lập lời thề phải tôn sùng. Thuở ban đầu, Thợ Đặt Gạch luôn đích thân tiếp đón mọi người đến viếng thăm, lắng nghe từng lời thỉnh cầu và phàn nàn, ngài vốn là một con người cởi mở và hiếu khách, nhất là vào những năm tháng xế chiều; nhưng việc đó dần trở nên bất khả thi. Có quá nhiều người đổ về khiến cánh cửa không thể mãi rộng mở. Ngay cả khi ấy, vẫn luôn có những kẻ rắp tâm mưu hại ngài nếu có cơ hội. Đó là lý do những bức tranh ra đời. Thợ Đặt Gạch đã trao cho mỗi Lãnh địa Vành Đai một bức, với quy ước bất khả xâm phạm rằng chỉ kẻ nào nắm giữ bức tranh trong tay mới có quyền diện kiến ngài. Nó có giá trị hệt như một thẻ ghi nợ huyết ước tối cao.”</p>
+<p class="para-vi-sub">“Họ quan tâm đến chúng vì họ đã đồng ý quan tâm. Thuở ban đầu, Thợ Đặt Gạch luôn đích thân tiếp đón mọi người đến viếng thăm, lắng nghe từng lời thỉnh cầu và phàn nàn, ngài vốn là một con người cởi mở và hiếu khách, nhất là vào những năm tháng xế chiều; nhưng việc đó dần trở nên bất khả thi. Có quá nhiều người đổ về khiến cánh cửa không thể mãi rộng mở. Ngay cả khi ấy, vẫn luôn có những kẻ rắp tâm mưu hại ngài nếu có cơ hội. Đó là lý do những bức tranh ra đời. Thợ Đặt Gạch đã trao cho mỗi Lãnh địa Vành Đai một bức, với quy ước bất khả xâm phạm rằng chỉ kẻ nào nắm giữ bức tranh trong tay mới có quyền diện kiến ngài. Nó hệt như một tín vật.”</p>
 
 <p class="para-en">“And the paintings couldn’t be forged?”</p>
 
@@ -135,11 +135,11 @@
 
 <p class="para-en">“Since you are continuing his work, it stands to reason that you might consider my proposal. I bear his token after all.” Senlin wagged the painting he’d rolled again before returning it to his breast pocket.</p>
 
-<p class="para-vi-sub">“Nếu ngài đang tiếp nối di nguyện của ngài ấy, thì việc ngài lắng nghe đề xuất của tôi là hoàn toàn hữu lý. Xét cho cùng, tôi đang mang trong mình thẻ ghi nợ huyết ước hợp pháp của ngài ấy cơ mà.” Senlin giơ cao bức tranh đã cuộn tròn trước khi cẩn thận cất lại vào túi áo ngực.</p>
+<p class="para-vi-sub">“Nếu ngài đang tiếp nối di nguyện của ngài ấy, thì việc ngài lắng nghe đề xuất của tôi là hoàn toàn hữu lý. Xét cho cùng, tôi đang mang trong mình tín vật của ngài ấy cơ mà.” Senlin giơ cao bức tranh đã cuộn tròn trước khi cẩn thận cất lại vào túi áo ngực.</p>
 
 <p class="para-en">“It’s more than a token, Mr. Senlin,” the Sphinx said. “But yes, let us for the sake of argument pretend that you are entitled to my ear—what would you like to propose?”</p>
 
-<p class="para-vi-sub">“Nó còn mang trọng lượng lớn hơn cả một thẻ ghi nợ huyết ước thông thường đấy, thưa anh Senlin,” Nhân Sư thong thả nói. “Nhưng được thôi, cứ tạm coi như anh có đầy đủ tư cách để diện kiến và đàm đạo sòng phẳng với ta đi. Rốt cuộc anh muốn đề xuất một thỏa thuận thế nào?”</p>
+<p class="para-vi-sub">“Nó còn mang trọng lượng lớn hơn cả một tín vật thông thường đấy, thưa anh Senlin,” Nhân Sư thong thả nói. “Nhưng được thôi, cứ tạm coi như anh có đầy đủ tư cách để diện kiến và đàm đạo sòng phẳng với ta đi. Rốt cuộc anh muốn đề xuất một thỏa thuận thế nào?”</p>
 
 <p class="para-en">“I have reason to believe there is a revolution afoot that may, if it takes hold, upset the balance of things. I have, in fact we all have, firsthand knowledge of this plot, which I think would be of some interest to you.”</p>
 
@@ -167,7 +167,7 @@
 
 <p class="para-en">“It was airworthy before your iron leech ate our sails.”</p>
 
-<p class="para-vi-sub">“Nó vẫn bay lượn hoàn hảo trước khi con quái vật sắt của ngài nuốt chửng toàn bộ vỏ khí cầu của chúng tôi.”</p>
+<p class="para-vi-sub">“Nó vẫn bay lượn hoàn hảo trước khi con đỉa sắt của ngài đã ăn mất toàn bộ cánh buồm của chúng tôi.”</p>
 
 <p class="para-en">“Is that all?”</p>
 
@@ -175,7 +175,7 @@
 
 <p class="para-en">“Second, I request a letter of introduction on our behalf that will guarantee a favorable reception in Pelphia, and any information that you have about the exact whereabouts of Marya. And finally, I ask that you give Mister Winters back her arm, along with a stock of fuel, as soon as it is repaired.”</p>
 
-<p class="para-vi-sub">“Thứ hai, tôi yêu cầu một bức thư ủy nhiệm đích danh từ ngài để đảm bảo tàu Mây Đá được nghênh tiếp thuận lợi tại các bến cảng Pelphia, cùng toàn bộ tin tức tình báo chính xác mà ngài nắm giữ về tung tích hiện tại của Marya. Và điều kiện cuối cùng: Tôi yêu cầu ngài lắp ráp và hoàn trả lại cánh tay cơ khí cho Mister Winters, kèm theo nguồn dự trữ tinh chất Huyết Thời Gian đầy đủ, ngay sau khi việc sửa chữa hoàn tất.”</p>
+<p class="para-vi-sub">“Thứ hai, tôi yêu cầu một bức thư giới thiệu thay mặt chúng tôi để đảm bảo chúng tôi được nghênh tiếp thuận lợi tại Pelphia, cùng toàn bộ tin tức tình báo chính xác mà ngài nắm giữ về tung tích hiện tại của Marya. Và điều kiện cuối cùng: Tôi yêu cầu ngài lắp ráp và hoàn trả lại cánh tay cơ khí cho Mister Winters, kèm theo một lượng nhiên liệu dự trữ, ngay sau khi việc sửa chữa hoàn tất.”</p>
 
 <p class="para-en">“That seems quite an expensive trade for information I likely already possess. Rebuilding your ship alone will cost a small fortune.”</p>
 
@@ -183,7 +183,7 @@
 
 <p class="para-en">“Our financial situation is not especially robust at the moment,” Senlin said, though the subtext was clear: They were broke. “We are between windfalls, you might say.” And they weren’t especially good pirates, either. “I would entertain a counteroffer.”</p>
 
-<p class="para-vi-sub">“Thực tế tài chính của chúng tôi hiện thời không mấy dư dả,” Senlin bình thản đáp, dù hàm ý bên dưới ai cũng hiểu: họ đang hoàn toàn trắng tay. “Có thể nói là chúng tôi đang trong giai đoạn chuyển giao nguồn lực.” Và dĩ nhiên họ cũng chẳng phải những tay cướp biển cự phách gì cho cam. “Tôi sẵn sàng lắng nghe một đề xuất đối ứng hợp lý từ ngài.”</p>
+<p class="para-vi-sub">“Thực tế tài chính của chúng tôi hiện thời không mấy dư dả,” Senlin bình thản đáp, dù hàm ý bên dưới ai cũng hiểu: họ đang hoàn toàn trắng tay. “Có thể nói là chúng tôi đang lúc không có lộc bất ngờ.” Và dĩ nhiên họ cũng chẳng phải những tay cướp biển cự phách gì cho cam. “Tôi sẵn sàng lắng nghe một đề xuất đối ứng hợp lý từ ngài.”</p>
 
 <p class="para-en">“Ah, wonderful. The details. My favorite part.” The Sphinx clapped his hands and held them together as if he’d just caught a fly. “Byron, fetch your desk.”</p>
 
@@ -191,7 +191,7 @@
 
 <p class="para-en">The stag left the room very briefly and returned with a shallow box suspended from his neck by a strap. He would have resembled a girl selling oranges if it weren’t for his attitude, which was as reverent as a footman carrying in the crown. The hanging desk supported a black typewriter and two wings: one held blank paper, the other waited to be filled. Byron threaded a sheet into the roller, raised his long, almost willowy fingers over the keys, and waited for the dictation to begin.</p>
 
-<p class="para-vi-sub">Byron nhanh chóng rời khỏi phòng và quay trở lại với một chiếc bàn gỗ nông được tròng qua cổ bằng một sợi dây đai da. Trông gã người hươu chẳng khác nào một người bán dạo rong nếu không nhờ phong thái cung kính đĩnh đạc tựa một thị thần đang nâng niu chiếc vương miện hoàng gia. Chiếc bàn treo đỡ một chiếc máy đánh chữ màu đen cùng hai ngăn tài liệu: một bên chứa giấy trắng tinh, bên kia chờ đón những bản thảo hoàn tất. Byron tra một tờ giấy vào trục lăn, giơ những ngón tay đồng thau dài thanh mảnh lên trên các phím bấm, kiên nhẫn đợi khẩu lệnh bắt đầu.</p>
+<p class="para-vi-sub">Byron nhanh chóng rời khỏi phòng và quay trở lại với một chiếc bàn gỗ nông được tròng qua cổ bằng một sợi dây đai da. Trông gã người hươu chẳng khác nào một cô gái bán cam dạo nếu không nhờ phong thái cung kính đĩnh đạc tựa một thị thần đang nâng niu chiếc vương miện hoàng gia. Chiếc bàn treo đỡ một chiếc máy đánh chữ màu đen cùng hai ngăn tài liệu: một bên chứa giấy trắng tinh, bên kia chờ đón những bản thảo hoàn tất. Byron tra một tờ giấy vào trục lăn, giơ những ngón tay đồng thau dài thanh mảnh lên trên các phím bấm, kiên nhẫn đợi khẩu lệnh bắt đầu.</p>
 
 <p class="para-en">The Sphinx spoke quickly, and Byron transposed his words into a rhythm so rapid it made the air ring.</p>
 
@@ -199,7 +199,7 @@
 
 <p class="para-en">Senlin did not let the Sphinx’s conditions go by without comment. He interjected his own conditions, which the Sphinx laid new stipulations to, which required Senlin to counter and the Sphinx to reply. In this way, the contract was bickered into existence.</p>
 
-<p class="para-vi-sub">Senlin không hề để mặc cho các điều khoản của Nhân Sư tự do áp đặt. Anh gài thêm các ràng buộc của riêng mình, để rồi Nhân Sư lại đặt ra những điều kiện phản bác mới, buộc Senlin phải thương lượng và Nhân Sư phải điều chỉnh. Cứ như thế, từng dòng khế ước dần được đẽo gọt thành hình.</p>
+<p class="para-vi-sub">Senlin không hề để mặc cho các điều khoản của Nhân Sư tự do áp đặt. Anh gài thêm các ràng buộc của riêng mình, để rồi Nhân Sư lại đặt ra những điều kiện phản bác mới, buộc Senlin phải thương lượng và Nhân Sư phải điều chỉnh. Cứ như thế, bản khế ước đã được cãi vã mà thành hình.</p>
 
 <p class="para-en">The Sphinx insisted that he be allowed to interrogate each member of the crew, separately, independently, and at his leisure, until he was satisfied that he had heard all pertinent information regarding the supposedly fomenting revolution.</p>
 
@@ -211,7 +211,7 @@
 
 <p class="para-en">Granted, with the understanding that the aeronauts of the <em>Stone Cloud</em> might, of their own free will, decide to investigate the gifts of the Sphinx without objection or interference from their captain or first mate.</p>
 
-<p class="para-vi-sub">Được chấp thuận, với sự thống nhất rằng các thủy thủ của tàu Mây Đá hoàn toàn có quyền tự nguyện tìm hiểu các ân huệ kỹ nghệ của Nhân Sư theo ý chí tự do của riêng họ mà không phải chịu bất kỳ sự ngăn cản hay can thiệp nào từ phía thuyền trưởng hoặc thuyền phó.</p>
+<p class="para-vi-sub">Được chấp thuận, với sự thống nhất rằng các phi hành gia của tàu <i>Stone Cloud</i> hoàn toàn có quyền tự nguyện tìm hiểu các ân huệ kỹ nghệ của Nhân Sư theo ý chí tự do của riêng họ mà không phải chịu bất kỳ sự ngăn cản hay can thiệp nào từ phía thuyền trưởng hoặc thuyền phó.</p>
 
 <p class="para-en">Granted, under the condition that the captain or first mate be allowed to review any resulting contracts before they were signed.</p>
 
@@ -223,7 +223,7 @@
 
 <p class="para-en">At first, Senlin felt relatively clever. He was holding his own against a superior intellect who was obviously more experienced with legal documents. He was definitely holding his own, though he couldn’t imagine a court that could possibly claim any jurisdiction over the Sphinx. The man had an army of mechanical beasts at his beck and call for heaven’s sake! But it didn’t matter, because for the moment Senlin was holding his own.</p>
 
-<p class="para-vi-sub">Ban đầu, Senlin cảm thấy bản thân đang xoay xở khá thông minh. Anh đang kiên cường đối đầu với một trí tuệ siêu việt, kẻ rõ ràng lão luyện hơn anh rất nhiều về các ngón đòn pháp lý. Anh tin mình đang giữ vững thế trận, dẫu anh không tài nào hình dung nổi có tòa án nào trên đời này đủ thẩm quyền tài phán đối với Nhân Sư. Lạy Chúa tôi, con người này nắm trong tay cả một đạo quân sinh vật cơ khí sẵn sàng nghiền nát mọi thứ theo một cái búng tay! Nhưng điều đó không quan trọng, bởi hiện thời Senlin đang bảo vệ được lợi ích của đoàn tàu.</p>
+<p class="para-vi-sub">Ban đầu, Senlin cảm thấy bản thân đang xoay xở khá thông minh. Anh đang kiên cường đối đầu với một trí tuệ siêu việt, kẻ rõ ràng lão luyện hơn anh rất nhiều về các ngón đòn pháp lý. Anh tin mình đang giữ vững thế trận, dẫu anh không tài nào hình dung nổi có tòa án nào trên đời này đủ thẩm quyền tài phán đối với Nhân Sư. Lạy Chúa tôi, con người này nắm trong tay cả một đạo quân sinh vật cơ khí sẵn sàng nghiền nát mọi thứ theo một cái búng tay! Nhưng điều đó không quan trọng, bởi hiện thời Senlin đang giữ vững vị thế của mình.</p>
 
 <p class="para-en">Almost certainly.</p>
 
@@ -259,15 +259,15 @@
 
 <p class="para-en">Edith could hardly believe it and wondered if Senlin understood exactly what had happened. They were all working for the Sphinx now. And it was her fault. She had brought them here. She could have refused. Instead, she had finished Lee’s dirty work for him. She had conscripted her friends.</p>
 
-<p class="para-vi-sub">Edith bàng hoàng không dám tin vào mắt mình, thầm tự hỏi liệu Senlin có nhận thức được hậu quả thực sự của những gì vừa diễn ra hay không. Giờ đây, toàn bộ thủy thủ đoàn đều đã bị trói buộc làm tay chân cho Nhân Sư. Và đó là lỗi lầm của chính cô. Chính cô là người đã dẫn dắt họ đến sào huyệt này. Đáng lẽ cô đã có thể cự tuyệt. Thay vào đó, cô lại vô tình hoàn tất bản giao kèo bẩn thỉu dang dở của Billy Lee. Cô đã kéo cả những người bạn chí cốt vào tròng.</p>
+<p class="para-vi-sub">Edith bàng hoàng không dám tin vào mắt mình, thầm tự hỏi liệu Senlin có nhận thức được hậu quả thực sự của những gì vừa diễn ra hay không. Giờ đây, toàn bộ thủy thủ đoàn đều đã bị trói buộc làm tay chân cho Nhân Sư. Và đó là lỗi lầm của chính cô. Chính cô là người đã dẫn dắt họ đến sào huyệt này. Đáng lẽ cô đã có thể cự tuyệt. Thay vào đó, cô lại vô tình hoàn tất bản giao kèo bẩn thỉu dang dở của Lee. Cô đã kéo cả những người bạn chí cốt vào tròng.</p>
 
 <p class="para-en">Through it all, Voleta was having a wonderful time. First, she watched Byron, beating his typewriter like a drum. What haughty conviction! Voleta caught his eye once, and the poor thing started and then wouldn’t look at her again. She wanted very much to inspect the walking engine, but it was standing off behind her, and she didn’t dare crane around in her chair while Iren was holding her hand. <em>Still</em> holding her hand. It was absolutely ridiculous, and as soon as she could get in a word, which might be some time the way the captain and Sphinx were going at it, she would lodge a vigorous protest either by blowing a raspberry or throwing a shoe. <em>This was not on.</em></p>
 
-<p class="para-vi-sub">Trong suốt cuộc thương thảo căng thẳng, Voleta lại tìm thấy niềm vui thích kỳ lạ. Ban đầu, cô bé say sưa ngắm nhìn Byron gõ máy đánh chữ thoăn thoắt tựa như một nghệ sĩ đang biểu diễn trống trận. Thật là một phong thái ngạo nghễ đanh thép! Voleta bắt gặp ánh mắt gã một lần, và tội nghiệp thay, gã người hươu giật thót mình rồi không dám liếc nhìn cô bé thêm lần nào nữa. Cô bé rất muốn quay lại săm soi cỗ máy hộ pháp Ferdinand, nhưng nó lại đứng sừng sững sau lưng, và cô bé không dám cựa quậy quay người khi Iren vẫn đang nắm chặt tay mình không buông. Vẫn nắm chặt tay. Thật là ngột ngạt và buồn cười hết sức, và ngay khi có cơ hội chen ngang, điều mà xem chừng còn lâu mới tới với tốc độ đôi co giữa thuyền trưởng và Nhân Sư, cô bé sẽ lập tức phản đối bằng cách thè lưỡi trêu ngươi hoặc ném phắt chiếc giày đi. Tình cảnh này thật không công bằng chút nào.</p>
+<p class="para-vi-sub">Trong suốt cuộc thương thảo căng thẳng, Voleta lại tìm thấy niềm vui thích kỳ lạ. Ban đầu, cô bé say sưa ngắm nhìn Byron gõ máy đánh chữ thoăn thoắt tựa như một nghệ sĩ đang biểu diễn trống trận. Thật là một phong thái ngạo nghễ đanh thép! Voleta bắt gặp ánh mắt gã một lần, và tội nghiệp thay, gã người hươu giật thót mình rồi không dám liếc nhìn cô bé thêm lần nào nữa. Cô bé rất muốn quay lại săm soi cỗ máy hộ pháp Ferdinand, nhưng nó lại đứng sừng sững sau lưng, và cô bé không dám cựa quậy quay người khi Iren vẫn đang nắm chặt tay mình không buông. <i>Vẫn</i> nắm chặt tay. Thật là ngột ngạt và buồn cười hết sức, và ngay khi có cơ hội chen ngang, điều mà xem chừng còn lâu mới tới với tốc độ đôi co giữa thuyền trưởng và Nhân Sư, cô bé sẽ lập tức phản đối bằng cách thè lưỡi trêu ngươi hoặc ném phắt chiếc giày đi. <i>Chuyện này không nằm trong kế hoạch.</i></p>
 
 <p class="para-en">It was in this black moment that Voleta decided to climb the tree. It was a pretty tree, a good lounging tree with leaves thick as hairs on her head.</p>
 
-<p class="para-vi-sub">Chính trong giây phút bí bách ấy, Voleta để mắt tới thân cây tần bì. Đó là một cái cây cổ kính, một thân cây lý tưởng để leo trèo với những cành nhánh vặn xoắn tựa những lọn tóc trên đầu cô bé.</p>
+<p class="para-vi-sub">Chính trong giây phút bí bách ấy, Voleta để mắt tới thân cây tần bì. Đó là một cái cây xinh đẹp, một thân cây lý tưởng để leo trèo với những chiếc lá dày như tóc trên đầu cô bé.</p>
 
 <p class="para-en">No, that wasn’t really true. It was an old tree, an august tree. The leaves were thin, and the knots stood out. She shouldn’t climb it. She might hurt it. Better to let it rot alone in peace. Though it occurred to her that the tree had spent its entire life watching wood burn in the fireplace. Oh, what torture that must have been for the tree!</p>
 
@@ -303,7 +303,7 @@
 
 <p class="para-en">He had not cared for the Crumb addicts he knew in New Babel. They were such a helpless, defeated sort. Finn Goll never had any problem hiring addicts because they could always be relied upon to be desperate for pay. They didn’t ask questions. They didn’t stand up for themselves. The Crumb made them dreamy, absentminded, and strange. That did not sound like the captain to Adam.</p>
 
-<p class="para-vi-sub">Cậu chưa từng có chút thiện cảm nào với những con nghiện thuốc Crumb mà cậu từng thấy nhan nhản ở Tân Babel. Bọn họ đích thị là những kẻ tàn tạ, suy đồi và bất lực. Finn Goll chưa bao giờ gặp khó khăn trong việc sai khiến đám nghiện ngập bởi chúng luôn sẵn sàng làm bất cứ điều gì vì vài đồng tiền thuốc. Chúng không biết đặt câu hỏi. Chúng không có năng lực tự bảo vệ mình. Thuốc Crumb biến chúng thành những kẻ mộng du đãng trí và quái đản. Những đặc điểm suy đồi ấy hoàn toàn xa lạ với hình tượng vị thuyền trưởng đáng kính trong mắt Adam.</p>
+<p class="para-vi-sub">Cậu chưa từng có chút thiện cảm nào với những con nghiện thuốc Crumb mà cậu từng thấy nhan nhản ở New Babel. Bọn họ đích thị là những kẻ tàn tạ, suy đồi và bất lực. Finn Goll chưa bao giờ gặp khó khăn trong việc sai khiến đám nghiện ngập bởi chúng luôn sẵn sàng làm bất cứ điều gì vì vài đồng tiền thuốc. Chúng không biết đặt câu hỏi. Chúng không có năng lực tự bảo vệ mình. Thuốc Crumb biến chúng thành những kẻ mộng du đãng trí và quái đản. Những đặc điểm suy đồi ấy hoàn toàn xa lạ với hình tượng vị thuyền trưởng đáng kính trong mắt Adam.</p>
 
 <p class="para-en">Perhaps it did a little.</p>
 
@@ -311,7 +311,7 @@
 
 <p class="para-en">Adam was relieved to see the captain defending his name against “the spurious accusations of a featureless paranoid” that he was presently intoxicated. He was not. He was as straight as the Tower. But the Sphinx wasn’t satisfied by Senlin’s protests. He brought Senlin’s attention to page fourteen, section three of their pact, which stipulated that he “dispatch all contractual obligations with absolute and uncontested sobriety.” The captain immediately agreed to any test of his clearheadedness.</p>
 
-<p class="para-vi-sub">Adam thở phào khi thấy vị thuyền trưởng lập tức lên tiếng bảo vệ danh dự bản thân trước những lời vu khống trắng trợn của kẻ giấu mặt rằng anh đang bị ảo giác chi phối. Anh không hề say thuốc. Anh ngay thẳng và minh bạch như chính Tòa Tháp này. Nhưng Nhân Sư dường như không hề bận tâm trước những lời phản bác gay gắt của Senlin. Ngài thản nhiên chỉ ngón tay đeo găng vào điều khoản tại trang mười bốn, mục ba trong bản khế ước vừa ký kết, nơi quy định rõ ràng rằng anh bắt buộc phải thực thi mọi nghĩa vụ hợp đồng trong trạng thái hoàn toàn tỉnh táo và minh mẫn không thể chối cãi. Vị thuyền trưởng không chút do dự đồng ý tham gia bất kỳ bài kiểm tra nhận thức nào.</p>
+<p class="para-vi-sub">Adam thở phào khi thấy vị thuyền trưởng lập tức lên tiếng bảo vệ danh dự bản thân trước những lời vu khống trắng trợn của một kẻ hoang tưởng giấu mặt rằng anh đang bị ảo giác chi phối. Anh không hề say thuốc. Anh ngay thẳng và minh bạch như chính Tòa Tháp này. Nhưng Nhân Sư không hài lòng với những lời phản bác của Senlin. Ngài thản nhiên chỉ ngón tay đeo găng vào điều khoản tại trang mười bốn, mục ba trong bản khế ước vừa ký kết, nơi quy định rõ ràng rằng anh bắt buộc phải thực thi mọi nghĩa vụ hợp đồng trong trạng thái hoàn toàn tỉnh táo và minh mẫn không thể chối cãi. Vị thuyền trưởng không chút do dự đồng ý tham gia bất kỳ bài kiểm tra nhận thức nào.</p>
 
 <p class="para-en">“Wonderful,” the Sphinx said. “I would appreciate it if you would fetch a book from my library.”</p>
 
@@ -323,7 +323,7 @@
 
 <p class="para-en">Edith groaned a second time and couldn’t stop herself from exclaiming, “It’s bottomless, Tom! It’s a bottomless library.”</p>
 
-<p class="para-vi-sub">Edith buột miệng thở dài ngao ngán lần thứ hai, không kìm nén nổi bèn thốt lên: “Nó không có đáy đâu, Tom ạ! Đó là Thư Viện Không Đáy!”</p>
+<p class="para-vi-sub">Edith buột miệng thở dài ngao ngán lần thứ hai, không kìm nén nổi bèn thốt lên: “Nó không có đáy đâu, Tom ạ! Đó là một thư viện không đáy!”</p>
 
 <p class="para-en">“Bottomless, eh? Well, be that as it may, I have agreed to fetch the book, and by my word, I will fetch the book,” Senlin said, turning his face back to the Sphinx. “But we never resolved the question of Mister Winters’s contract. Since I am doing you a favor, perhaps you could do one for me in return and release Edith from the exploitive contract you coerced her into signing while she was struggling for her very life.”</p>
 

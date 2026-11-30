@@ -3,35 +3,36 @@
 # Chương Hai
 
 <div class="epigraph">
-  <p>Cùng với chiến thuyền của hắn, ta cũng đã chiếm lấy cuốn nhật ký hải trình của cố Thuyền trưởng Billy Lee. Đọc qua cuốn nhật ký ấy mang lại cho ta hai nhận thức sâu sắc. Đầu tiên, nghệ thuật viết chữ chưa từng là ưu tiên tại các cơ sở giáo dục sơ cấp của Tháp. Và thứ hai, ta đã tự trói buộc đời mình vào một hành trình đầy dông bão.</p>
-  <p class="attribution">Nhật ký hải trình tàu <i>Mây Đá</i>, Thuyền trưởng Tom Mudd</p>
+  <p>Cùng với chiến thuyền của hắn, tôi cũng đã chiếm lấy cuốn nhật ký hải trình của cố Thuyền trưởng Billy Lee. Đọc qua cuốn nhật ký ấy mang lại cho tôi hai nhận thức sâu sắc. Đầu tiên, nghệ thuật viết chữ chưa từng là ưu tiên tại các cơ sở giáo dục sơ cấp của Tháp. Và thứ hai, tôi đã tự trói buộc đời mình vào một hành trình đầy dông bão.</p>
+  <p class="attribution">—Nhật ký hải trình tàu <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 Tháp Babel tua tủa những ngóc ngách và bẻ lái các luồng gió theo những phương thức vô cùng tinh vi. Các dòng khí lưu va đập và cuộn xoáy trên bề mặt xù xì của nó tựa như những con sóng xô bờ cát. Có những hải cảng chỉ có thể tiếp cận vào một số khung giờ nhất định trong điều kiện thời tiết thật êm ả. Ngược lại, những nơi khác đã bị tàn phá nặng nề bởi một chuyển dịch nhỏ của dòng phong áp, khiến việc cập bến trở thành điều bất khả thi. Định vị bầu trời quanh Tháp đòi hỏi sự hiệu chỉnh hải đồ không ngừng nghỉ, sự quan sát tỉ mỉ từng dải cờ gió, cùng một lòng dũng cảm vô bờ bến.
 
-Tuy nhiên, điều cốt yếu nhất để sinh tồn giữa những cơn cuồng phong của Tháp lại là một thủy thủ đoàn hạnh phúc, và để được hạnh phúc, các thủy thủ cần có một góc nhỏ thuộc về riêng mình để gọi là nhà. Thiếu đi chốn ấy, họ sẽ trở nên ngột ngạt và bứt rứt. Họ sẽ cãi cọ, sẽ càu nhàu bực dọc. Vì thế, từng thành viên trên con tàu <i>Mây Đá</i> đều tự chiếm lấy một góc riêng và lui về đó mỗi khi hoàn cảnh cho phép.
+Tuy nhiên, điều cốt yếu nhất để sinh tồn giữa những cơn cuồng phong của Tháp lại là một thủy thủ đoàn hạnh phúc, và để được hạnh phúc, các thủy thủ cần có một góc nhỏ thuộc về riêng mình để gọi là nhà. Thiếu đi chốn ấy, họ sẽ trở nên ngột ngạt và bứt rứt. Họ sẽ cãi cọ, sẽ càu nhàu bực dọc. Vì thế, từng thành viên trên con tàu <i>Stone Cloud</i> đều tự chiếm lấy một góc riêng và lui về đó mỗi khi hoàn cảnh cho phép.
 
 Adam ngủ lại ở khoang hàng chính, dẫu cậu dành rất ít thời gian ở đó. Nơi ấy tăm tối và trần nhà thấp lè tè, mang lại cho cậu cảm giác như thể bản thân vừa bị một con cá voi nuốt chửng vào bụng. Cậu ưa chuộng tầm nhìn khoáng đạt từ đài chỉ huy nhô cao, ưa thích việc được tì tay bên bánh lái. Vốn là một thợ cơ khí bẩm sinh, Adam hằng mơ về một ngày được tháo dỡ toàn bộ rồi tái thiết con tàu cùng hệ thống điều khiển của nó trở nên hoàn hảo hơn. Hiện tại, họ buộc phải trông cậy vào sức gió để thực hiện phần lớn công việc điều hướng. Cậu chỉ có thể điều chỉnh con tàu bay lên hay hạ xuống bằng cách gia giảm bộ phận đốt nhiệt và xả bớt lượng nước dằn ở bể chứa phía mũi, dẫu đây chỉ là hạ sách bởi việc bơm đầy lại bể chứa vô cùng nhọc công, chưa kể nó còn kiêm luôn phòng tắm cho cả thủy thủ đoàn.
 
-Iren và Voleta chiếm lấy cabin chính. Vốn từng là phòng ngủ tập thể cho một tá thuộc hạ, căn phòng từng nồng nặc mùi ủng da ẩm mốc và mồ hôi chân trước khi họ dọn vào. Hai người tháo bỏ hầu hết những chiếc võng, mở toang cửa thông gió, và cọ rửa từng tấc ván sàn bằng xà phòng dầu thông thơm ngát. Họ vứt những bộ quần áo bẩn thỉu cũ kỹ qua khung cửa sổ tròn, dẫu Voleta vẫn giữ lại (và không ngần ngại đem luộc sạch) một vài món đồ nhỏ để cắt may lại cho vừa vặn với vóc dáng của cô bé. Cô bé đặt chân lên con tàu này với chiếc khăn choàng cùng bộ đồ diễn xiếc bó sát màu xanh lam, thứ trang phục cô bé từng mặc suốt những ngày tháng bị giam cầm tại Rạp Ống Hơi. Cô bé ghim bộ đồ bó ấy lên vách gỗ cabin, nơi nó rủ xuống lủng lẳng tựa một chiếc bóng không đầu: một lời nhắc nhở lặng thầm về chuỗi ngày cơ cực đã lùi lại phía sau.
+Iren và Voleta chiếm lấy cabin chính. Vốn từng là phòng ngủ tập thể cho một tá thuộc hạ, căn phòng từng nồng nặc mùi ủng da ẩm mốc và mồ hôi chân trước khi họ dọn vào. Hai người tháo bỏ hầu hết những chiếc võng, mở toang cửa thông gió, và cọ rửa từng tấc ván sàn bằng xà phòng dầu thông thơm ngát. Họ vứt những bộ quần áo bẩn thỉu cũ kỹ qua khung cửa sổ tròn, dẫu Voleta vẫn giữ lại (và không ngần ngại đem luộc sạch) một vài món đồ nhỏ để cắt may lại cho vừa vặn với vóc dáng của cô bé. Cô bé đặt chân lên con tàu này với chiếc khăn choàng cùng bộ đồ diễn xiếc bó sát màu xanh lam, thứ trang phục cô bé từng mặc suốt những ngày tháng bị giam cầm tại quán Steam Pipe. Cô bé ghim bộ đồ bó ấy lên vách gỗ cabin, nơi nó rủ xuống lủng lẳng tựa một chiếc bóng không đầu: một lời nhắc nhở lặng thầm về chuỗi ngày cơ cực đã lùi lại phía sau.
 
-Phòng ngủ của Edith, về mặt kỹ thuật chính là phòng hải đồ, chẳng khác nào một gian kho lộng gió. Những lá cờ hiệu cũ kỹ phai màu cùng những tấm bản đồ bị gián nhấm nham nhở phủ kín các bức tường. Cô đã chọn căn phòng này từ thời Billy Lee còn nắm quyền, bởi đây là nơi duy nhất trên tàu có chốt khóa an toàn và chắc chắn. Những ngày đầu bước lên tàu <i>Mây Đá</i>, cô từng sốt mê man và kiệt quệ vì vết thương hoại tử mà cuối cùng đã cướp đi cánh tay phải của cô. Cô từ chối nhắc lại chuỗi ngày đau đớn ấy, và Senlin cũng học được cách không bao giờ gặng hỏi thêm. Điều quan trọng duy nhất là căn phòng hải đồ đã che chở cho cô bình yên qua những phút giây dễ bị tổn thương nhất, và cô đã trở nên gắn bó sâu sắc với nó.
+Phòng ngủ của Edith, về mặt kỹ thuật chính là phòng hải đồ, chẳng khác nào một gian kho lộng gió. Những lá cờ hiệu cũ kỹ phai màu cùng những tấm bản đồ bị gián nhấm nham nhở phủ kín các bức tường. Cô đã chọn căn phòng này từ thời Billy Lee còn nắm quyền, bởi đây là nơi duy nhất trên tàu có chốt khóa an toàn và chắc chắn. Những ngày đầu bước lên tàu <i>Stone Cloud</i>, cô từng sốt mê man và kiệt quệ vì vết thương hoại tử mà cuối cùng đã cướp đi cánh tay của cô. Cô từ chối nhắc lại chuỗi ngày đau đớn ấy, và Senlin cũng học được cách không bao giờ gặng hỏi thêm. Điều quan trọng duy nhất là căn phòng hải đồ đã che chở cho cô bình yên qua những phút giây dễ bị tổn thương nhất, và cô đã trở nên gắn bó sâu sắc với nó.
 
-Việc phòng của Edith chỉ có thể bước vào qua đại sảnh, vốn là tư phòng của thuyền trưởng, từng là một sự bất tiện nhưng vẫn có thể chịu đựng được dưới thời Billy Lee. Trong không gian riêng tư ấy, Edith dường như vô hình trước mắt Lee. Gã bạo chúa chỉ say mê một kiểu phụ nữ hoàn toàn khác: những ả ẻo lả, yếu đuối và phục tùng. Gã chê cô quá vạm vỡ, và hơn nữa cô đã quá già ở tuổi ba mươi lăm. Sự thờ ơ ấy lại giải phóng cô, ít nhất là khiến gã chẳng buồn bận tâm đến những phép tắc xã giao tối thiểu. Thói xuề xòa vô ý tứ và những tật xấu thô tục của gã tuy rất chướng mắt, nhưng dẫu sao vẫn dễ thở hơn nhiều so với việc trở thành mục tiêu săn đuổi của gã.
+Việc phòng của Edith chỉ có thể bước vào qua đại sảnh, vốn là tư phòng của thuyền trưởng, từng là một sự bất tiện nhưng vẫn có thể chịu đựng được dưới thời Billy Lee. Trong không gian riêng tư ấy, Edith dường như vô hình trước mắt Lee. Gã bạo chúa chỉ say mê một kiểu phụ nữ hoàn toàn khác: những ả ẻo lả, yếu đuối và phục tùng. Gã chê cô quá vạm vỡ, và hơn nữa cô đã quá già ở tuổi ba mươi lăm. Sự thờ ơ ấy lại giải phóng gã, ít nhất là theo ý gã, khỏi những phép tắc xã giao thường lệ. Thói xuề xòa vô ý tứ và những tật xấu thô tục của gã tuy rất chướng mắt, nhưng dẫu sao vẫn dễ thở hơn nhiều so với việc trở thành mục tiêu săn đuổi của gã.
 
-Thomas Senlin thấy sự sắp đặt này đáng bận tâm hơn nhiều. Vì chuẩn mực đạo đức và sự riêng tư, anh từng đề nghị ra khoang chứa ngả võng ngủ cùng với Adam, nhưng Edith kiên quyết bắt thuyền trưởng phải ở lại đại sảnh. Cô giải thích rằng, một thủy thủ đoàn rất cần những khoảng không gian vắng bóng cấp trên để càu nhàu, đùa cợt và toan tính những chuyện phản nghịch nho nhỏ. Điều đó rất có lợi cho tinh thần đoàn kết nội bộ.
+Senlin thấy sự sắp đặt này đáng bận tâm hơn nhiều. Vì chuẩn mực đạo đức và sự riêng tư, anh từng đề nghị ra khoang chứa ngả võng ngủ cùng với Adam, nhưng Edith kiên quyết bắt thuyền trưởng phải ở lại đại sảnh. Cô giải thích rằng, một thủy thủ đoàn rất cần những khoảng không gian vắng bóng cấp trên để càu nhàu, đùa cợt và toan tính những chuyện phản nghịch nho nhỏ. Điều đó rất có lợi cho tinh thần đoàn kết nội bộ.
 
 Lý lẽ khôi hài này khiến Senlin bật cười, nhưng anh hiểu được ẩn ý sâu xa của cô: Một thủy thủ đoàn không bao giờ có thể cảm thấy thực sự thư thái nếu viên thuyền trưởng cứ lượn lờ bên cạnh họ suốt ngày đêm.
 
 Thế nên, khi chấp thuận chia sẻ không gian ấy, họ đã đặt ra một quy ước gõ cửa. Hai tiếng gõ nghĩa là: <i>Tôi đi ngang qua đây nhé</i>, tương đương với lời báo trước: <i>Tôi chỉ mượn phòng của anh làm lối đi thôi. Anh không cần ngẩng lên khỏi bàn làm việc đâu, nhưng tốt nhất là anh nên ăn mặc chỉnh tề.</i> Ba tiếng gõ nhanh nghĩa là: <i>Tôi sang chơi đây</i>, và một tiếng gõ đơn lẻ báo hiệu: <i>Tôi chuẩn bị đi ngủ rồi. Chúc ngủ ngon.</i>
 
-Chính xác hơn thì, hai người bọn họ không hề cùng nhau sáng tạo ra thứ mật ngữ gõ nhịp ấy. Chính Thomas Senlin là người đề xướng, bất chấp vẻ kinh ngạc lộ rõ của Edith. Với cô, việc gõ cửa chẳng những là một giải pháp rườm rà không cần thiết cho một vấn đề cỏn con, mà nó còn sặc mùi kiểu cách quý tộc đến khó chịu. Nó gợi nhắc cô, ít nhất là trong ký ức, về khoảnh khắc cả hai đang tháo chạy qua Phòng Khách và Senlin nhất quyết từ chối giúp cô nới lỏng dây buộc váy lót. Sự câu nệ cổ hủ của anh khi ấy suýt chút nữa đã hại chết cả hai.
+Chính xác hơn thì, <i>hai người bọn họ</i> không hề cùng nhau sáng tạo ra thứ mật ngữ gõ nhịp ấy. Chính Senlin là người đề xướng, bất chấp vẻ kinh ngạc lộ rõ của Edith. Với cô, việc gõ cửa chẳng những là một giải pháp rườm rà không cần thiết cho một vấn đề cỏn con, mà nó còn sặc mùi kiểu cách quý tộc đến khó chịu. Nó gợi nhắc cô, ít nhất là trong ký ức, về khoảnh khắc cả hai đang tháo chạy qua Phòng Khách và Senlin nhất quyết từ chối giúp cô nới lỏng dây buộc váy lót. Sự câu nệ cổ hủ của anh khi ấy suýt chút nữa đã hại chết cả hai.
 
 Nhưng anh lại là người kiên định đến mức không thể lay chuyển, vả lại đó cũng chỉ là một yêu cầu vô hại. Edith đành chiều theo, và họ đã đếm những nhịp gõ cửa đều đặn từ ngày ấy cho đến tận bây giờ.
 
 Vào buổi tối sau ngày họ cướp được mấy thùng rượu rum từ tàu <i>Cairo Hound</i>, Senlin đang ngồi bên bàn làm việc trong cabin, đăm chiêu nghiên cứu tấm hải đồ mô tả các tầng dưới của Tháp, thì ba tiếng gõ dồn dập vang lên ngoài cửa. Edith bước vào, một luồng gió lạnh thốc theo tà áo cô, trên tay là một chiếc bình thiếc đựng rượu.
 
-<hr class="scene-break"/>
+
+---
 
 “Con cú nhỏ đang canh gác trên kia rồi,” cô nói, ý ám chỉ Voleta. Thói quen thoăn thoắt leo trèo khắp các giàn dây neo của cô bé, dẫu đôi lúc khiến người ta thót tim, lại biến cô bé thành một trinh sát viên vô cùng đắc lực. “Tôi vừa chia cho Adam và Iren mỗi người một phần rum.”
 
@@ -49,11 +50,11 @@ Edith với tay lấy hai chiếc cốc thiếc trên giá xuống. “Chà, anh
 
 “Làm hiệu trưởng, bổn phận của tôi là dạy lũ trẻ cách suy nghĩ chín chắn như người lớn. Nhưng dường như bổn phận của lũ trẻ lại là dạy tôi cách tư duy của một đứa trẻ: biết đón nhận những trò nghịch ngợm tai quái, biết cẩn trọng trước một chiếc đinh bấm gài trên ghế hay một con thằn lằn giấu trong hộc bàn.”
 
-“Lũ học trò từng chơi khăm anh sao?” Cô rót rum vào cốc rồi ngồi xuống, tủm tỉm cười khi mường tượng ra cảnh Thomas Senlin nhảy dựng lên vì dính đinh bấm.
+“Lũ học trò từng chơi khăm anh sao?” Cô rót rum vào cốc rồi ngồi xuống, tủm tỉm cười khi mường tượng ra cảnh Senlin nhảy dựng lên vì dính đinh bấm.
 
 “Ồ, còn tàn nhẫn hơn cả những trò đùa thông thường ấy chứ. Vài trò thực sự ranh mãnh đến mức thấu xương. Hồi tôi mới nhậm chức ở Isaugh, có một học trò từng hành hạ tôi đến mức...” Anh không sao kìm được một nụ cười ấm áp khi nhớ lại.
 
-“Vào một sáng mùa đông lạnh thấu xương,” anh bắt đầu kể, “tôi đến trường từ tinh mơ, như lệ thường, để nhen lại đống than hồng trong lò sưởi. Nhưng có ai đó đã cời tung đống than ra và chúng đã nguội ngắt tự bao giờ. Tôi đoán ngay là có kẻ chơi khăm, nhưng bụng bảo dạ trò này còn nhẹ chán. Tôi bèn xếp thêm ít củi khô vào, nhưng khi mở hộp diêm ra, tôi chỉ thấy toàn những que gỗ trần trụi. Toàn bộ đầu diêm đã bị cạo sạch. ‘À,’ tôi tự nhủ, ‘đây mới là đòn hiểm thực sự! Kẻ nào đó đã bẻ gãy toàn bộ que diêm của ta rồi.’ Tôi liền đi tới tủ đồ để lấy hộp mới, và vừa bước chân vào gian phòng tối om, tôi bỗng trượt ngã nhào trên một lớp mỡ trơn nhẫy. Cú ngã suýt nữa đã kéo sập cả dãy kệ tủ xuống người tôi.”
+“Vào một sáng mùa đông lạnh thấu xương,” anh bắt đầu kể, “tôi đến trường từ tinh mơ, như lệ thường, để nhen lại đống than hồng trong lò sưởi. Nhưng có ai đó đã cời tung đống than ra và chúng đã nguội ngắt tự bao giờ. Tôi đoán ngay là có kẻ chơi khăm, nhưng bụng bảo dạ trò này còn nhẹ chán. Tôi bèn xếp thêm ít củi khô vào, nhưng khi mở hộp diêm ra, tôi chỉ thấy toàn những que gỗ trần trụi. Toàn bộ đầu diêm đã bị cạo sạch. ‘À,’ tôi tự nhủ, ‘đây mới là đòn hiểm thực sự! Kẻ nào đó đã bẻ gãy toàn bộ que diêm của ta rồi.’ Tôi liền đi tới tủ đồ để lấy hộp mới, và vừa bước chân vào gian phòng tối om, tôi bỗng trượt ngã nhào trên một mảng băng. Cú ngã suýt nữa đã kéo sập cả dãy kệ tủ xuống người tôi.”
 
 Edith lấy tay che miệng bật cười thích thú.
 
@@ -75,7 +76,7 @@ Qua khung cửa sổ tròn gần bàn, họ ngắm nhìn bóng hình sừng sữ
 
 “Thật kỳ lạ,” Senlin khẽ thở dài, tâm trạng chùng xuống. “Tôi từng ngỡ rằng một khi cướp được con tàu, mọi chuyện sẽ đâu vào đấy. Tôi chưa từng hình dung mình lại từ bỏ công việc sổ sách để đi làm một tên hải tặc thế này. Tôi cứ mường tượng ra một lộ trình thẳng tắp: chúng ta sẽ bay thẳng tới Pelphia, tìm thấy Marya, đưa mọi người trở về quê nhà, và thế là xong xuôi.”
 
-“Tôi đã có thể cảnh báo anh từ trước rồi, trên một chiếc phi thuyền chẳng bao giờ có cái gọi là đường bay thẳng thắp cả.”
+“Tôi đã có thể cảnh báo anh từ trước rồi, trên một chiếc phi thuyền chẳng bao giờ có cái gọi là đường bay thẳng tắp cả.”
 
 “Lạy trời, tôi thực sự bế tắc, không tài nào nghĩ ra cách đưa chúng ta vượt qua cánh cổng ấy.” Anh gõ nhẹ ngón tay lên đốt gậy định hướng khí lưu có khắc chữ “Pelphia”.
 
@@ -91,6 +92,6 @@ Vì thế, con đường duy nhất để đột nhập vào Pelphia lúc này l
 
 “Quả đúng là vậy,” Senlin đồng tình, rót rượu tràn mép cốc của cả hai. “Tôi chỉ sợ mình đã đánh mất cơ hội duy nhất để quay về với chuỗi ngày ấy. Tôi ân hận vì đã đuổi theo cô ấy một cách quá đỗi vội vã và liều lĩnh. Đó quả thực không phải là một trong những quyết định sáng suốt nhất của tôi.”
 
-Senlin không cần phải giãi bày thêm nữa. Cả hai người họ đều khắc cốt ghi tâm nỗ lực thảm bại khi cố tìm cách đột nhập vào Vương quốc tầng Pelphia qua một cảng hàng không công cộng.
+Senlin không cần phải giãi bày thêm nữa. Cả hai người họ đều khắc cốt ghi tâm nỗ lực thảm bại khi cố tìm cách đột nhập vào Pelphia qua một cảng hàng không công cộng.
 
 Ngoảnh nhìn lại, đó cũng chính là ngày định mệnh đẩy đưa số phận họ bước vào cuộc đời của những kẻ cướp trời.
