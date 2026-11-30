@@ -10,7 +10,7 @@ Cửa sau nhà Aristan đã được để ngỏ từ trước, việc đột nh
 
 Tôi trố mắt nhìn cái xác, tim đập liên hồi. Ánh mắt quét dồn dập khắp phòng: Giấu cả một gia tài ở đâu để Miljin và Uhad chắc chắn sẽ mò ra? Rồi tôi sực nhớ ra: Mới hôm nọ, tôi vừa chứng kiến gã Miljin lật tung từng mảng tường. Tôi biết tỏng ngón nghề bới móc của gã.
 
-Tôi lao sang bên kia giường, sụp gối, rút dao cắm sâu vào kẽ sàn, bẩy mạnh tấm ván. Hốc tối bên dưới nhỏ hẹp nhưng vừa đủ. Tôi ấn chặt bảy đồng tiền dày cộp cùng tấm giấy thông hành tường biển xuống dưới. Sập lại tấm ván, tôi rút lui ra cửa sau, hé mắt quét qua con hẻm đằng xa trước khi lao ra ngoài. Lồng ngực phập phồng như vừa thoát khỏi họng súng.
+Tôi lao sang bên kia giường, sụp gối, rút dao cắm sâu vào kẽ sàn, bẩy mạnh tấm ván. Hốc tối bên dưới nhỏ hẹp nhưng vừa đủ. Tôi ấn chặt bảy đồng tiền dày cộp cùng tấm giấy thông hành tường biển xuống dưới. Sập lại tấm ván, tôi rút lui ra cửa sau, hé mắt quét qua con hẻm đằng xa trước khi lao ra ngoài. Lồng ngực phập phồng như vừa thoát chết trong gang tấc.
 
 Tôi có mặt tại tháp Tư pháp trước giữa buổi sáng. Rảo bước lên cầu thang, tôi nện đúng năm tiếng gõ lên cửa phòng bà Ana, tín hiệu quy ước ám chỉ phi vụ đã xong. “Cảm ơn!”, tiếng đáp lanh lảnh dội ra từ bên trong. Tôi lập tức giật lùi xuống cầu thang, gai sống lưng nổi lên khi nỗi sợ bóp nghẹt trí óc: Bất kỳ tên sĩ quan nào lướt qua cũng có thể tóm cổ tôi tra hỏi.
 

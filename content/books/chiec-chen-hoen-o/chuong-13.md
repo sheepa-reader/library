@@ -66,7 +66,7 @@ Cả hai tiếp tục im lặng phi ngựa. Thanh kiếm bên hông tôi như n�
 
 
 
-Thúc ngựa ròng rã hai giờ, chúng tôi mới tiếp cận tiền đồn của Bộ Công Binh. Một khung cảnh xám xịt và kệch kợm nhất tôi từng thấy kể từ Daretana: ngổn ngang những cần cẩu, dây thừng, các công trường lầy lội bùn đất, và những ống khói lò đúc đang đùn lên không trung từng cuộn khói xám xịt ngột ngạt.
+Thúc ngựa ròng rã hai giờ, chúng tôi mới tiếp cận tiền đồn của Bộ Công Binh. Một khung cảnh xám xịt và kệch cỡm nhất tôi từng thấy kể từ Daretana: ngổn ngang những cần cẩu, dây thừng, các công trường lầy lội bùn đất, và những ống khói lò đúc đang đùn lên không trung từng cuộn khói xám xịt ngột ngạt.
 
 Miljin nhăn mặt khi hít phải làn khói nồng nặc mùi hôi thối. “Mẹ kiếp,” gã cằn nhằn. “Thật chẳng thể hiểu nổi tại sao lũ thủy quái Leviathan lại cứ thích dạt vào cái xó này…” Gã hất cằm về phía trước. “Khu y tế kìa. Chúng ta cần thẩm vấn bao nhiêu kẻ?”
 

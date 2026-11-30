@@ -2,7 +2,7 @@
 
 # Chương 14
 
-Sau Topirak, tôi tiếp tục tra hỏi thêm bốn kẻ nữa. Tất cả đều kiệt quệ, đớn đau và chìm trong bi kịch, một kẻ chấn thương nội sọ, một phụ nữ đứt lìa bàn chân, kẻ khác đầu mặt quấn kín băng gạc. Không ai muốn cất lời. Nhưng tôi vẫn trụ lại, rảo bước giữa hàng băng gạc cùng bồn ngâm y tế. Hít một hơi sâu từ lọ thủy tinh phảng phất mùi tro củi, tôi cạy từng từ từ tâm trí kiệt cùng của họ. Một quy luật tàn khốc bắt đầu lộ diện giữa những kỹ sư tử thương.
+Sau Topirak, tôi tiếp tục tra hỏi thêm bốn kẻ nữa. Tất cả đều kiệt quệ, đớn đau và chìm trong bi kịch, một kẻ chấn thương nội sọ, một phụ nữ đứt lìa bàn chân, kẻ khác đầu mặt quấn kín băng gạc. Không ai muốn cất lời. Nhưng tôi vẫn trụ lại, rảo bước giữa hàng băng gạc cùng bồn ngâm y tế. Hít một hơi sâu từ lọ thủy tinh phảng phất mùi nước tro kiềm, tôi cạy từng từ từ tâm trí kiệt cùng của họ. Một quy luật tàn khốc bắt đầu lộ diện giữa những kỹ sư tử thương.
 
 Thủ lĩnh Donelek Sandik đã mò về thành Talagray tám đêm trước vụ sụp tường với lý do thăm một đồng đội bị thương, đúng cái đêm Jilki trở về, ngày mùng sáu tháng Kyuz.
 
@@ -189,7 +189,7 @@ Tiếng gầm gừ của Vartas bỗng hóa thành tiếng thét thất thanh; g
 
 
 
-Toàn thân vẫn run rẩy sau cơn hoảng loạn, Vartas bắt đầu khai nhận. Tôi đưa lọ tinh dầu khai tâm thoang thoảng mùi tro củi lên mũi ngửi rồi tập trung lắng nghe.
+Toàn thân vẫn run rẩy sau cơn hoảng loạn, Vartas bắt đầu khai nhận. Tôi đưa lọ tinh dầu khai tâm thoang thoảng mùi nước tro kiềm lên mũi ngửi rồi tập trung lắng nghe.
 
 “Tôi… tôi không biết cuộc họp đó nhằm mục đích gì,” gã sụt sùi. “Tôi không biết tại sao Gink lại đến Talagray. Nhưng tôi biết chắc nó liên quan trực tiếp đến sự nghiệp của cô ấy. Đến tiền đồ của cô ấy.”
 

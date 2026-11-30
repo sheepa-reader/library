@@ -178,6 +178,8 @@ Tôi tính toán lại tình hình. Khu dinh thự này quá rộng. Bất chấ
 
 Tôi nhớ lại lời Ana từng dặn sau khi bắt được Uxos: *Suy đoán động cơ là trò ngu ngốc. Nhưng* cách *họ ra tay, đó lại là chuyện của vật chất, của việc dịch chuyển những thứ có thật trong không gian thực.*
 
+Tôi nhớ lại lời Ana từng dặn sau khi bắt được Uxos: *Suy đoán động cơ là trò ngu ngốc. Nhưng* cách *họ ra tay, đó lại là chuyện của vật chất, của việc dịch chuyển những thứ có thật trong không gian thực.*
+
 “Gia nhân lên đây bằng đường nào?” tôi truy vấn. “Họ có đi cùng con đường chúng ta vừa qua không?”
 
 “Họ đi lối dành riêng cho gia nhân,” Khắc Ký Sư lên tiếng, chỉ tay về hướng đông dọc theo bức tường. “Lối vào đằng kia, khuất tầm mắt, nhưng luôn khóa chặt.”

@@ -46,7 +46,7 @@ Tôi hạ kính viễn vọng xuống, trân trối nhìn đại công trình ph
 
 “Tường biển,” tôi gằn từng chữ, “vĩ đại và áp đảo tột cùng, thưa Trưởng quan.”
 
-Tôi cố tái hiện lại hiện trường chuẩn xác nhất có thể. Tôi không phải là một Địa Đồ Sư, nên vốn từ vựng không gian nhanh chóng cạn kiệt khi đối mặt với sống lưng khổng lồ bằng đá và đất nện chạy dài dọc bờ biển kia. Tôi lia ống kính lên đỉnh tường: ít nhất hai mươi khẩu trọng pháo cối được bố trí dày đặc, phần lớn chĩa họng súng đen ngòm ra biển, nhưng cũng có vài khẩu chĩa ngược vào trong nội địa. Một phương án phòng thủ dự phòng trong trường hợp có thứ gì đó xuyên thủng trận địa.
+Tôi cố tái hiện lại hiện trường chuẩn xác nhất có thể. Tôi không phải là một Địa Đồ Sư, nên vốn từ vựng không gian nhanh chóng cạn kiệt khi đối mặt với sống lưng khổng lồ bằng đá và đất nện chạy dài dọc bờ biển kia. Tôi lia ống kính lên đỉnh tường: ít nhất hai mươi khẩu trọng pháo cối được bố trí dày đặc, phần lớn chĩa nòng pháo đen ngòm ra biển, nhưng cũng có vài khẩu chĩa ngược vào trong nội địa. Một phương án phòng thủ dự phòng trong trường hợp có thứ gì đó xuyên thủng trận địa.
 
 “Một số khẩu pháo có thể cơ động bằng ngựa kéo,” Ana giải thích. “Còn với những khẩu siêu trọng tải, đỉnh tường có sẵn hệ thống đường ray chuyên dụng để ngựa kéo di chuyển dễ dàng hơn.”
 
