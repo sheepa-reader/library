@@ -24,7 +24,7 @@
 
 > — NoViolet Bulawayo
 
-> “Vâng, một phép màu, một hành động phép thuật cao trào cho một cuốn sách tự thân nó vừa là Phép màu vừa là Quái vật, giống như những tác phẩm hay nhất của tiểu thuyết châu Mỹ thế kỷ này. Tôi không biết số phận nào đang chờ đón nó, nhưng nó chắc chắn xứng đáng chiếm lấy vị trí sánh ngang với các tác phẩm lớn của Asturias và Fuentes, Cortázar, Borges và Rulfo, Vargas Llosa và García Márquez, và không cần bận tâm đến việc bà lão đã âm mưu mọi thứ. Rốt cuộc, bà và Quái Điểu Giữa Màn Đêm Ô Uế đều là một phần trong dòng chảy chủ đạo của chúng ta, cả người Anglo- và Hispano-American alike. Cái đầu có đôi cánh dơi gớm ghiếc của Ái thánh Inés de Azcoitía xinh đẹp đeo bám tất cả chúng ta.”
+> “Vâng, một phép màu, một hành động phép thuật cao trào cho một cuốn sách tự thân nó vừa là Phép màu vừa là Quái vật, giống như những tác phẩm hay nhất của tiểu thuyết châu Mỹ thế kỷ này. Tôi không biết số phận nào đang chờ đón nó, nhưng nó chắc chắn xứng đáng chiếm lấy vị trí sánh ngang với các tác phẩm lớn của Asturias và Fuentes, Cortázar, Borges và Rulfo, Vargas Llosa và García Márquez, và không cần bận tâm đến việc bà lão đã âm mưu mọi thứ. Rốt cuộc, bà và Quái Điểu Giữa Màn Đêm Ô Uế đều là một phần trong dòng chảy chủ đạo của chúng ta, cả người đọc nói tiếng Anh lẫn tiếng Tây Ban Nha. Cái đầu có đôi cánh dơi gớm ghiếc của Ái thánh Inés de Azcoitía xinh đẹp đeo bám tất cả chúng ta.”
 
 > — Robert Coover, tờ The New York Times
 

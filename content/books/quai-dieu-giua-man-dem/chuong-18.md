@@ -200,7 +200,7 @@ Kỳ lân cùng sư tử dữ dừng.
 
 Và khi nó vẫn tiếp tục khóc thét, Larry lại càng cất giọng hát dịu dàng hơn từ vóc dáng cao kều của mình, khi anh đặt một bàn tay lên vai Miss Dolly:
 
-Đức Mẹ giặt giũ phơi bầy,
+Đức Mẹ giặt giũ phơi bày,
 
 Thánh Giuse trải nắng phơi ngay phơi lừng.
 

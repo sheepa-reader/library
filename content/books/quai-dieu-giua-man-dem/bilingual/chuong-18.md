@@ -400,7 +400,7 @@
 
 <p class="para-en">The Virgin did the wash, did she,</p>
 
-<p class="para-vi-sub">Đức Mẹ giặt giũ phơi bầy,</p>
+<p class="para-vi-sub">Đức Mẹ giặt giũ phơi bày,</p>
 
 <p class="para-en">Saint Joseph spread it out to dry.</p>
 
