@@ -2,7 +2,7 @@
 
 # Chương 6
 
-Tôi quay lại trang viên Haza lần cuối để tiếp nhận tài liệu từ Gennadios. Gã ngoắc tay ra hiệu cho tôi bước vào phòng riêng, một màn bàn giao lén lút, đầy vẻ chột dạ. Tôi đón lấy từ tay gã, lạnh lùng săm soi.
+Tôi quay lại trang viên Haza lần cuối để tiếp nhận tài liệu từ Gennadios. Bà ngoắc tay ra hiệu cho tôi bước vào phòng riêng, một màn bàn giao lén lút, đầy vẻ chột dạ. Tôi đón lấy từ tay gã, lạnh lùng săm soi.
 
 Đó là một cuốn sổ mỏng bọc da đỏ. Tôi lật mở, nheo mắt rà soát từng dòng chữ. Tựa như mọi văn bản tôi từng đối mặt, các ký tự cứ nhảy múa, vặn vẹo và đảo điên trước võng mạc, nhưng tôi dám chắc tất cả đều là dạng ký hiệu viết tắt, kiểu như CV. 4.1127 cùng những chuỗi ký tự tương tự.
 
@@ -18,7 +18,7 @@ Một bóng người từ xa phát hiện ra tôi liền giơ tay vẫy. Gã n�
 
 “Kích thước thế nào?” Tôi hỏi dồn.
 
-Gã dang hai tay, ước lượng chừng tám gang. “Chẳng đáng là bao. Thật rợn gáy khi nghĩ một thứ cỏn con nhường này lại có thể tước đoạt một mạng người tàn khốc đến vậy. Nhưng đây chắc chắn là một biến chủng, có lẽ đã bị biến đổi gen hoặc cấy ghép sinh học. Cỏ Vảy Kính thông thường sẽ phát tán trên diện rộng, và dẫu có ký sinh vào cơ thể người, chúng cũng chỉ kết thành những cụm nhỏ.”
+Gã dang hai tay, ước lượng chừng tám tấc nhỏ. “Chẳng đáng là bao. Thật rợn gáy khi nghĩ một thứ cỏn con nhường này lại có thể tước đoạt một mạng người tàn khốc đến vậy. Nhưng đây chắc chắn là một biến chủng, có lẽ đã bị biến đổi gen hoặc cấy ghép sinh học. Cỏ Vảy Kính thông thường sẽ phát tán trên diện rộng, và dẫu có ký sinh vào cơ thể người, chúng cũng chỉ kết thành những cụm nhỏ.”
 
 “Ý ngài là sao?”
 

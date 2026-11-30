@@ -122,7 +122,7 @@ Tôi đặt thỏi bạc xuống, lồng ngực thắt lại vì cú sốc chấ
 
 Tôi xoay lật khối kim loại, đầu óc căng như dây đàn. Rút phắt con dao găm giấu trong người, mũi dao bén ngọt cạo mạnh một đường dứt khoát trên bề mặt thỏi bạc. Vệt cắt ánh lên sắc trắng tinh khiết thuần nhất. Bạc thật. Thỏi talint chính ngạch của Đế quốc.
 
-Tôi dỡ toàn bộ số thỏi bạc còn lại ra ngoài, xếp dồn lại trên mặt sàn gỗ ẩm mốc. Đúng bảy thỏi. Bảy nghìn talint đế quốc, một ngân khoản khổng lồ đủ sức mua đứt cả một quân đoàn, vượt xa mọi giá trị tài sản mà tôi từng đối mặt trong đời.
+Tôi dỡ toàn bộ số thỏi bạc còn lại ra ngoài, xếp dồn lại trên mặt sàn gỗ ẩm mốc. Đúng bảy thỏi. Bảy nghìn talint đế quốc, một ngân khoản khổng lồ vượt xa mọi giá trị tài sản mà tôi từng đối mặt trong đời.
 
 Tôi ngồi sụp xuống sàn gỗ, khớp gối cứng đờ, tim đập thình thịch từng nhịp nặng trĩu bên trong lồng ngực. Trạm tín hiệu chết tiệt này rốt cuộc là hang ổ của thứ gì? Và tội ác kinh hoàng nào đang bọc lót phía sau số bạc máu này?
 
@@ -132,7 +132,7 @@ Nhưng thứ rơi ra đầu tiên lại chẳng hề nhuốm màu ly kỳ đến
 
 Hành trình để lại dấu vết rõ ràng: Rona Aristan liên tục ra vào bốn Lãnh hạt thuộc vòng tường thứ ba gồm Qabirga, Juldiz, Bekinis và Mitral. Đều đặn suốt chín năm qua, chưa năm nào cô vắng mặt ở những địa danh này ít nhất một lần.
 
-Tôi bật ra tiếng hắng giọng kinh ngạc, lục tìm tấm bản đồ Đế quốc trong trí nhớ. Bốn Lãnh hạt này phần lớn là bình nguyên bao la, chuyên canh tác ngũ cốc và dược liệu sinh học dưới sự che chắn kiên cố của những bức tường thành. Một nữ thư ký tầm thường thuộc Bộ Công Binh tại Talagray cất công lui tới những vùng đất đó để làm gì? Tôi hoàn toàn bế tắc. Nhưng xâu chuỗi lại, tôi cũng chẳng thể giải thích nổi nguyên nhân cái chết của cô, hay lý do ả giấu biến bảy thỏi bạc ròng trị giá bảy nghìn talint trong một căn nhà hoang chỉ cách nơi ở vài dãy phố.
+Tôi bật ra tiếng hắng giọng kinh ngạc, lục tìm tấm bản đồ Đế quốc trong trí nhớ. Bốn Lãnh hạt này phần lớn là bình nguyên bao la, chuyên canh tác ngũ cốc và dược liệu sinh học dưới sự che chắn kiên cố của những bức tường thành. Một nữ thư ký tầm thường thuộc Bộ Công Binh tại Talagray cất công lui tới những vùng đất đó để làm gì? Tôi hoàn toàn bế tắc. Nhưng xâu chuỗi lại, tôi cũng chẳng thể giải thích nổi nguyên nhân cái chết của cô, hay lý do cô giấu biến bảy thỏi bạc ròng trị giá bảy nghìn talint trong một căn nhà hoang chỉ cách nơi ở vài dãy phố.
 
 Đặt tấm giấy thông hành xuống bàn, tôi luồn tay vào đáy túi da rút ra vật phẩm cuối cùng. Toàn thân tôi khựng lại. Món đồ này quá đỗi quen thuộc, quen thuộc hơn bất kỳ thứ gì vừa tìm thấy.
 

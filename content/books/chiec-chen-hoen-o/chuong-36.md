@@ -68,7 +68,7 @@ Kitlan và tay truy vết cẩn trọng nhỏ từng giọt hóa chất đen ng�
 
 “Bây giờ, Din,” Ana hạ giọng sắc lạnh. “Quan sát đi. Dùng năng lực của cậu. Có thứ gì bên trong bị lấy mất không? Có gì sai lệch?”
 
-Tôi ngồi xổm xuống, đôi mắt chuyển động vi mô khi kích hoạt ký ức photographic về khoang két này trong lần kiểm tra trước. Các hộp đựng mẫu sinh học, tập tài liệu quen thuộc; và tại góc trong cùng là chiếc đĩa sinh dược tôi từng bàn giao, ống nghiệm nhỏ gắn cố định trên đĩa đồng. Mọi thứ trông vẫn nguyên vẹn ở đúng vị trí cũ.
+Tôi ngồi xổm xuống, đôi mắt chuyển động vi mô khi kích hoạt ký ức chuẩn xác như ảnh chụp về khoang két này trong lần kiểm tra trước. Các hộp đựng mẫu sinh học, tập tài liệu quen thuộc; và tại góc trong cùng là chiếc đĩa sinh dược tôi từng bàn giao, ống nghiệm nhỏ gắn cố định trên đĩa đồng. Mọi thứ trông vẫn nguyên vẹn ở đúng vị trí cũ.
 
 “Chiếc chìa khóa, Din,” bà thúc giục gay gắt. “Chiếc chìa khóa còn ở đó không?”
 
@@ -121,7 +121,7 @@ Bà gạt đi, giọng lạnh gắt: “Đưa tôi trở lại tháp Tư pháp, 
 
 
 
-Chúng tôi băng qua thành phố dưới ánh trăng nhợt nhạt, u ảm. Cả thành phố chìm trong bóng tối đặc quánh, chỉ có ánh đèn sao mai của gã lính Quân đoàn đi trước dẫn đường vài bước chân.
+Chúng tôi băng qua thành phố dưới ánh trăng nhợt nhạt, u ảm. Cả thành phố chìm trong bóng tối đặc quánh, chỉ có ánh đèn sâu mai của gã lính Quân đoàn đi trước dẫn đường vài bước chân.
 
 “Trưởng quan nghĩ chuyện gì đã xảy ra ở đó?” tôi hỏi.
 
@@ -133,7 +133,7 @@ Chúng tôi băng qua thành phố dưới ánh trăng nhợt nhạt, u ảm. C�
 
 Tôi thì thầm: “Trưởng quan… ngài thật sự nghĩ vậy sao? Có một… kẻ trộm quanh đây ư?”
 
-“Chắc chắn là vậy. Phải có kẻ biết Nusis giấu gì trong két, lén xâm nhập, khoét két cuỗm nó đi rồi tráo bằng một chìa khóa giả. Tiếp đó, Quỷ Ảnh tới, ép Nusis mở két rồi ra tay sát hại… Nhưng khi chộp lấy chiến lợi phẩm, chúng mới ngã ngửa đó không phải chìa khóa thật. Có kẻ đã nhanh chân hơn chúng một bước. bọn Quỷ Ảnh rơi vào thế tiến lui lưỡng nan, vừa trắng tay, vừa nơm nớp sợ chúng ta phát giác bản chất thật sự của thứ chúng săn tìm. Vì thế chúng mới cẩn trọng đóng cửa két, dùng cồn lau sạch vết máu, hy vọng chúng ta không đoán ra thứ giá trị đến mức khiến Nusis tội nghiệp phải bỏ mạng.”
+“Chắc chắn là vậy. Phải có kẻ biết Nusis giấu gì trong két, lén xâm nhập, khoét két cuỗm nó đi rồi tráo bằng một chìa khóa giả. Tiếp đó, Quỷ Ảnh tới, ép Nusis mở két rồi ra tay sát hại… Nhưng khi chộp lấy chiến lợi phẩm, chúng mới ngã ngửa đó không phải chìa khóa thật. Có kẻ đã nhanh chân hơn chúng một bước. Bọn Quỷ Ảnh rơi vào thế tiến lui lưỡng nan, vừa trắng tay, vừa nơm nớp sợ chúng ta phát giác bản chất thật sự của thứ chúng săn tìm. Vì thế chúng mới cẩn trọng đóng cửa két, dùng cồn lau sạch vết máu, hy vọng chúng ta không đoán ra thứ giá trị đến mức khiến Nusis tội nghiệp phải bỏ mạng.”
 
 Tôi cố tiêu hóa thông tin, đầu óc quay mòng mòng. “Tại sao Trưởng quan dám chắc bọn Quỷ Ảnh không phải kẻ để lại chìa khóa giả?”
 

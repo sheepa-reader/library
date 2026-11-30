@@ -111,7 +111,7 @@ Tôi giương mắt nhìn đám ốc sên, lòng dâng lên cảm giác tột c�
 
 Chà, tôi nghĩ. Hóa ra chúng tởm lợp như thế này. Lại thêm một ký ức quái đản mà tôi chẳng bao giờ có thể tẩy sạch khỏi bộ não. Tôi tự xóc lại tinh thần, ép bản thân phải giữ cái đầu lạnh.
 
-Tôi mở túi tinh dầu khai tâm, rút ra một lọ tinh dầu khai tâm và đưa lên mũi. Mùi khói cùng tro tàn nồng nặc xộc vào phế quản. Tôi nhăn mặt, bước đến sát chân vạc tắm rồi hắng giọng.
+Tôi mở túi đồ Khắc Ký Sư, rút ra một lọ tinh dầu khai tâm và đưa lên mũi. Mùi khói cùng tro tàn nồng nặc xộc vào phế quản. Tôi nhăn mặt, bước đến sát chân vạc tắm rồi hắng giọng.
 
 Topirak không có chút phản ứng.
 
@@ -245,7 +245,7 @@ Tôi nhìn xoáy vào mặt ả. Đôi mắt ả mở to vì sợ hãi, cơ hàm
 
 “Tôi đến đây là để ngăn chặn thêm những cái chết, Thủ lĩnh,” giọng tôi đanh thép. “Cũng như ngăn không cho bất kỳ ai phải chịu tổn thương như cô. Bất cứ chi tiết bất thường nào, tôi đều buộc phải biết.”
 
-“Chỉ là… chỉ là một linh cảm,” ả thì thầm. “Mỗi lần từ Talagray trở về sau những cuộc họp đó, cô ấy đều lặng lẽ đến rợn người. Và có một câu cô ấy luôn lặp đi lặp lại cả hai lần.” Ả nhăn mặt, thuật lại: “‘Chính các kỹ sư mới là những kẻ kiến tạo nên thế giới này. Phần còn lại chỉ là lũ ăn bám sống nhờ vào nó mà thôi.’”
+“Chỉ là… chỉ là một linh cảm,” ả thì thầm. “Mỗi lần từ Talagray trở về sau những cuộc họp đó, cô ấy đều lặng lẽ đến rợn người. Và có một câu cô ấy luôn lặp đi lặp lại cả hai lần.” Ả nhăn mặt, thuật lại: “‘Chính các kỹ sư mới là những kẻ kiến tạo nên thế giới này. Phần còn lại chỉ sống nhờ vào nó mà thôi.’”
 
 “Vậy ra đó không phải là lần đầu tiên cô ta về Talagray dự họp?” Tôi hỏi dồn.
 

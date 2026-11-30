@@ -267,7 +267,7 @@ Hơn một năm trước: Leonie, một người bạn của tôi, từng vẫy 
 
 Nhưng hũ dầu này sang trọng hơn hũ ngày trước rất nhiều. Tôi xoay xoay nó trên tay rồi đặt lại cùng đống quân trang, nhưng ngay lúc ấy, tôi nhận ra một thứ mình đã bỏ sót: một cuốn sổ nhỏ.
 
-Tim tôi thắt lại. Tôi rút cuốn sổ nhỏ ra, lật giở từng trang. Những trang giấy dày đặc các dòng chữ nhỏ li ti mà người thường khó lòng đọc nổi, nhưng dưới đôi mắt cấy ghép của tôi, những con chữ cứ nhảy múa, nhòe nhoẹt và rung lắc dữ dội. Tôi biết mình sẽ gặp khó khăn lớn nếu muốn đọc chúng ngay lúc này.
+Tim tôi thắt lại. Tôi rút cuốn sổ nhỏ ra, lật giở từng trang. Những trang giấy dày đặc các dòng chữ nhỏ li ti mà người thường khó lòng đọc nổi, nhưng trong mắt tôi, những con chữ cứ nhảy múa, nhòe nhoẹt và rung lắc dữ dội. Tôi biết mình sẽ gặp khó khăn lớn nếu muốn đọc chúng ngay lúc này.
 
 Tôi liếc qua vai nhìn về phía cánh cửa đang đóng chặt. Tiếng Otirios nói chuyện loáng thoáng vọng lại từ dưới hành lang. Khẽ nhăn mặt, tôi giấu cuốn sổ vào túi áo. Tự ý lấy đi vật chứng khỏi hiện trường là hành vi vi phạm pháp luật nghiêm trọng, nhưng tôi có cách đọc của riêng mình. Chỉ là tôi không thể làm điều đó ở đây.
 
@@ -425,7 +425,7 @@ Cô ta kinh ngạc: “Lại một khóm nấm nữa chết sao?”
 
 “Bất cứ đâu. Nước mưa, hoặc độ ẩm không khí. Vào mùa mưa thế này, chỉ cần hé cửa sổ hay cửa ra vào là chúng gục ngay. Cực kỳ nhạy cảm.”
 
-Tôi tựa lưng vào ghế, tập trung cao độ. Chỉ sau một nhịp chớp mắt, tôi kích hoạt chuỗi ký ức về lần khám nghiệm hiện trường. Từng góc nhỏ của mỗi gian phòng hiện lên rõ mồn một, đông cứng như con ruồi bị giam hãm trong khối hổ phách vàng óng. Với tư cách là một Khắc Ký Sư, tôi ghi nhận không một cánh cửa sổ hay cửa ra vào nào bị bỏ ngỏ. Vậy thì vì lẽ gì nấm Kirpis lại chết?
+Tôi tựa lưng vào ghế, tập trung cao độ. Chỉ sau một nhịp chớp mắt, tôi kích hoạt chuỗi ký ức về lần khám nghiệm hiện trường. Từng góc nhỏ của mỗi gian phòng hiện lên rõ mồn một, đông cứng như con ruồi mắc kẹt trong giọt mật ong vàng óng. Với tư cách là một Khắc Ký Sư, tôi ghi nhận không một cánh cửa sổ hay cửa ra vào nào bị bỏ ngỏ. Vậy thì vì lẽ gì nấm Kirpis lại chết?
 
 “Trước khi Chỉ huy Blas chết, cô hoặc ai khác có đóng bất kỳ cánh cửa nào lại không?” Tôi hỏi.
 
@@ -450,9 +450,9 @@ Xong phần các nữ hầu, tôi chuyển sang bà đầu bếp. Điểm nghi v
 
 “Thủy quái không thể lọt qua, thưa bà,” tôi cắt lời, giọng lạnh băng. “Đó là lý do bức tường biển tồn tại.”
 
-“Nhưng nhiều năm trước từng có một vụ sụp đổ đấy thôi,” bà Ephinas hào hứng hẳn lên khi chạm đúng chủ đề dị biệt. “Một con thủy quái chui qua vết nứt, san bằng cả thành phố phía nam trước khi bị Quân đoàn hạ gục. Cây cối vùng đó giờ trổ hoa rực rỡ, dù trước đó chúng chưa bao giờ biết nở hoa. Vốn dĩ chúng đâu phải loài có hoa.”
+“Nhưng nhiều năm trước từng có một vụ sụp đổ đấy thôi,” bà đầu bếp hào hứng hẳn lên khi chạm đúng chủ đề dị biệt. “Một con thủy quái chui qua vết nứt, san bằng cả thành phố phía nam trước khi bị Quân đoàn hạ gục. Cây cối vùng đó giờ trổ hoa rực rỡ, dù trước đó chúng chưa bao giờ biết nở hoa. Vốn dĩ chúng đâu phải loài có hoa.”
 
-“Hãy quay lại diễn biến đêm qua, thưa bà Ephinas…”
+“Hãy quay lại diễn biến đêm qua, thưa bà…”
 
 “Diễn biến gì nữa!” Bà ta cười khẩy. “Ông ta dính mầm bệnh ngoài tường biển. Đơn giản vậy thôi.”
 
@@ -490,7 +490,7 @@ Sự sợ hãi gặm nhấm ánh mắt lão. Lão đã quá già cho công việ
 
 
 
-Cuối cùng là Gennadios, gã quản gia nắm thực quyền cai quản cơ ngơi này khi chủ nhân vắng mặt. Một kẻ luống tuổi với gương mặt chằng chịt nếp nhăn phủ dày lớp phấn hóa trang đậm. Gã khoác bộ áo choàng xanh lục bảo sáng rực, cắt may tinh xảo từ lụa Sazi hảo hạng, thứ sản vật xa xỉ từ các vành đai trung tâm của Đế quốc. Bước vào phòng, gã khựng lại, quét qua tôi bằng ánh nhìn lạnh lùng, sắc sảo. Gã ngồi xuống, tư thế chuẩn mực đến gai người: hai đầu gối khép chặt, hai tay đặt trên đùi, vai thẳng căng, mắt găm chặt vào góc phòng.
+Cuối cùng là bà Gennadios, nữ quản gia nắm thực quyền cai quản cơ ngơi này khi chủ nhân vắng mặt. Một kẻ luống tuổi với gương mặt chằng chịt nếp nhăn phủ dày lớp phấn hóa trang đậm. Bà khoác bộ áo choàng xanh lục bảo sáng rực, cắt may tinh xảo từ lụa Sazi hảo hạng, thứ sản vật xa xỉ từ các vành đai trung tâm của Đế quốc. Bước vào phòng, gã khựng lại, quét qua tôi bằng ánh nhìn lạnh lùng, sắc sảo. Gã ngồi xuống, tư thế chuẩn mực đến gai người: hai đầu gối khép chặt, hai tay đặt trên đùi, vai thẳng căng, mắt găm chặt vào góc phòng.
 
 “Có điều gì không ổn sao, Quản gia Gennadios?” Tôi mở lời, phá vỡ bầu không khí đặc quánh.
 
@@ -502,7 +502,7 @@ Gã lại liếc nhìn tôi bằng khóe mắt. “Đây là kẻ đã giam hãm
 
 Một khoảng im lặng buốt giá kéo dài.
 
-“Đã có người chết trong nhà của ông, ông Gennadios,” tôi nói. “Có khả năng là do mầm bệnh lây nhiễm. Thứ đó thậm chí có thể đã quật ngã tất cả mọi người ở đây đấy. Chẳng lẽ ông không muốn chúng tôi điều tra sao?”
+“Đã có người chết trong nhà của bà, bà Gennadios,” tôi nói. “Có khả năng là do mầm bệnh lây nhiễm. Thứ đó thậm chí có thể đã quật ngã tất cả mọi người ở đây đấy. Chẳng lẽ ông không muốn chúng tôi điều tra sao?”
 
 “Vậy thì điều tra viên đâu rồi?”
 
@@ -540,7 +540,7 @@ Tôi hỏi về việc thay chìa khóa, cách sao chép chúng, cùng những c
 
 “Không có thứ gì cao cấp hơn thế sao?”
 
-Gã lắc đầu. Tôi cảm thấy hơi nóng bốc lên dưới cổ áo khoác của mình. Tôi không thích cái cách gã hầu như chẳng cử động gì, cứ ngồi thẳng đuột như khúc gỗ, chỉ khẽ nghiêng đầu liếc nhìn tôi bằng khóe mắt như một con gõ kiến chết tiệt.
+Gã lắc đầu. Tôi cảm thấy hơi nóng bốc lên dưới cổ áo khoác của mình. Tôi không thích cái cách gã hầu như chẳng cử động gì, cứ ngồi thẳng đuột như khúc gỗ, chỉ khẽ nghiêng đầu liếc nhìn tôi bằng khóe mắt như một con chim chết tiệt.
 
 “Ít nhất ông cũng có thể cho tôi biết đôi chút về mối quan hệ giữa vị chỉ huy và gia tộc Haza chứ?” Tôi hỏi.
 

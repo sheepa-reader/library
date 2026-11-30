@@ -36,12 +36,12 @@ Tôi ngước nhìn khối kiến trúc đồ sộ. “Làm sao nâng nổi kh�
 
 “Sao tôi biết được?” hắn gắt gỏng. “Vài tuần, hoặc vài tháng trước. Xong chưa?”
 
-“Chưa,” tôi đáp rồi quay lưng sải bước về phía đông. Hắn lầm bầm chửi thề, uể uể bám theo.
+“Chưa,” tôi đáp rồi quay lưng sải bước về phía đông. Hắn lầm bầm chửi thề, uể oải bám theo.
 
 
 
 
-Mặt trời sập xuống hẳn khi tôi tới cửa cống phía đông. Cấu trúc gần như y hệt phía tây, chỉ khác là lòng sông chật xơ xác những đá. Những gờ đá nhô lên khỏi bùn lầy tựa như lưng lũ bọ cánh cứng chìm trong giấc ngủ đen kịt.
+Mặt trời sập xuống hẳn khi tôi tới cửa cống phía đông. Cấu trúc gần như y hệt phía tây, chỉ khác là lòng sông lởm chởm toàn đá. Những gờ đá nhô lên khỏi bùn lầy tựa như lưng lũ bọ cánh cứng chìm trong giấc ngủ đen kịt.
 
 Tuy nhiên, vài hòn đá có dấu vết bất thường: chúng bị lật ngược, phần mặt dính bùn ướt ngửa lên trời.
 
@@ -116,13 +116,13 @@ Tôi nhận lấy lọ dung dịch, gật đầu rồi lặng lẽ bước theo 
 
 Gã lính canh dẫn tôi đến một cánh cửa phía sau tòa nhà, mở sẵn rồi đứng chờ. Gã nán lại bên ngoài khi tôi bước vào căn phòng dài, trần thấp, bài trí tinh tế và được thắp sáng bởi những chiếc đèn sâu mai trong chậu đồng đặt rải rác. Chiếc bàn nhỏ giữa phòng bày biện sẵn đủ loại cao lương mỹ vị. Ở một bên bàn, Fayazi Haza đang thong thả dùng bữa, thỉnh thoảng nhấp từng ngụm rượu từ chiếc cốc bạc. Ả đã thay trang phục: nếu trước đó vóc dáng ả bị che khuất dưới những lớp áo choàng nặng nề, thì giờ đây ả diện chiếc váy buộc qua cổ, để lộ trọn vẹn đôi cánh tay và bờ vai thon mịn trắng ngần. Dáng hình ả như bẻ cong cả ánh sáng xung quanh, mờ ảo đến siêu thực.
 
-Ả ngước nhìn tôi, nở nụ cười mỏng, phảng phất chút buồn thương: “Tường biển thế nào rồi, Hiệu úy?”
+Ả ngước nhìn tôi, nở nụ cười mỏng, phảng phất chút buồn thương: “Tường bao thế nào rồi, Hiệu úy?”
 
 Tôi ngập ngừng, chẳng thích thú gì với cuộc hội thoại này. Tôi dáo dác liếc nhìn xung quanh. Căn phòng dường như trống rỗng, ngoại trừ đám lính canh của ả. Tôi tự hỏi trước đó ả đã trò chuyện cùng ai.
 
 Gã lính canh phía sau tiến lại gần, thúc mạnh vào lưng giục tôi bước tiếp. Tôi đành nhượng bộ. Sau mỗi bước chân, Fayazi lại càng trở nên quyến rũ mê mị, cho tới khi bầu không khí quanh ả như rung rinh, biến ảo.
 
-“Sao nào?” ả hỏi. “Cậu tìm thấy gì ở tường biển?”
+“Sao nào?” ả hỏi. “Cậu tìm thấy gì ở tường bao?”
 
 Tôi rút chiếc tẩu cỏ ống ra khỏi miệng, nhìn xuống chân, cố giữ cho tâm trí tỉnh táo. “Tôi không tìm thấy gì nhiều, thưa bà,” tôi đáp. “Thật tiếc khi phải báo lại như vậy.”
 
@@ -246,7 +246,7 @@ Tôi nuốt ực một ngụm nước bọt. Tôi vẫn thấy cô vũ công nâ
 
 Tôi dốc hết sức bình sinh để giữ ánh mắt mình hướng về phía Fayazi. Và chính trong khoảnh khắc đó, tôi chợt nhận ra một vết nhòe màu trắng kỳ lạ bám trên gấu váy của người phụ nữ quý tộc, trông tựa như vệt sơn chưa khô.
 
-Lồng ngực run rẩy, tôi đăm đăm nhìn vào cánh tay trần of Fayazi. Có phải vết sơn tôi vừa thoáng thấy trên đó? Và ẩn dưới lớp sơn là một mảng bầm tím thẫm màu, phải chăng mang hình dáng những đầu ngón tay? Ngay cả trong khoảnh khắc cuồng loạn ấy, bản năng của một Khắc Ký Sư vẫn thôi thúc tôi ghi nhớ toàn bộ.
+Lồng ngực run rẩy, tôi đăm đăm nhìn vào cánh tay trần của Fayazi. Có phải vết sơn tôi vừa thoáng thấy trên đó? Và ẩn dưới lớp sơn là một mảng bầm tím thẫm màu, phải chăng mang hình dáng những đầu ngón tay? Ngay cả trong khoảnh khắc cuồng loạn ấy, bản năng của một Khắc Ký Sư vẫn thôi thúc tôi ghi nhớ toàn bộ.
 
 “Học sĩ của cậu biết gì về cha tôi?” Fayazi cất tiếng, giọng xé cao hơn. “Ông ta đã làm gì?”
 
@@ -268,7 +268,7 @@ Tôi nghiến chặt răng, quay ngoắt lại đối diện với Fayazi Haza. 
 
 Một nếp nhăn hằn sâu trên vầng trán mịn màng của Fayazi. “Cái gì?”
 
-“T-Thủ lĩnh M-Misik Jilki,” tôi nói, giọng run rẩy. “Cô ta từng ở đ-đây. M-mùi hương… chính xác là thứ này. Tôi biết rõ. Lá cam và g-gia vị. Cô ta đã tiếp xúc với cùng một loại dầu thơm như… như dàn vũ kỹ của bà. Cô ta đ-đã chạm vào da thịt họ. Tường tận thân thể họ. Ngay trong… chính căn phòng n-này. Phải không? Cô ta, cùng v-với… tất cả những kẻ khác.” Tôi bật ra tiếng cười điên dại.
+“H-Hiệu úy M-Misik Jilki,” tôi nói, giọng run rẩy. “Cô ta từng ở đ-đây. M-mùi hương… chính xác là thứ này. Tôi biết rõ. Lá cam và g-gia vị. Cô ta đã tiếp xúc với cùng một loại dầu thơm như… như dàn vũ kỹ của bà. Cô ta đ-đã chạm vào da thịt họ. Tường tận thân thể họ. Ngay trong… chính căn phòng n-này. Phải không? Cô ta, cùng v-với… tất cả những kẻ khác.” Tôi bật ra tiếng cười điên dại.
 
 Vị Tiên Luận Sư giật mình lùi bắn về phía bức tường, đôi mắt đen láy chằm chằm dò xét như thể tôi vừa tuốt kiếm khỏi bao.
 

@@ -78,7 +78,7 @@ Gã nói với vẻ kinh ngạc, nhưng với tôi, điều đó khớp hoàn h�
 
 Tôi đứng khựng lại, sống lưng lạnh ngắt. “Chuyện đó… làm sao có thể chứ?” tôi thì thào.
 
-“Thật sao?” bà Ana mỉa mai. “Vậy làm sao cậu mở được ổ khóa đó? Làm sao chép lại nguyên văn bản Sazi? Và bằng cách nào một tên lính mới tơ chần như cậu lại hạ gục gọn gàng ba gã đàn ông? Cơ bắp cậu đã ghi nhớ tất cả. Chúng lưu lại từng thế võ, từng nếp chuyển động từ đợt huấn luyện trong quá khứ. Ngay khi đánh hơi thấy nguy hiểm, cơ thể cậu tự động kích hoạt phản xạ sát thủ để bảo vệ bản thân.”
+“Thật sao?” bà Ana mỉa mai. “Vậy làm sao cậu mở được ổ khóa đó? Làm sao chép lại nguyên văn bản Sazi? Và bằng cách nào một tên lính mới non nớt như cậu lại hạ gục gọn gàng ba gã đàn ông? Cơ bắp cậu đã ghi nhớ tất cả. Chúng lưu lại từng thế võ, từng nếp chuyển động từ đợt huấn luyện trong quá khứ. Ngay khi đánh hơi thấy nguy hiểm, cơ thể cậu tự động kích hoạt phản xạ sát thủ để bảo vệ bản thân.”
 
 Miljin giật lại thanh kiếm từ tay tôi rồi tống mạnh vào vỏ nghe một tiếng chát đanh gọn. “Dù kẻ huấn luyện cậu là ai, nhóc à, gã đó đã tạo ra một quái vật thực sự.”
 
@@ -98,7 +98,7 @@ Miljin trừng mắt nhìn bà. “Bà điên rồi à? Không đời nào. Dù 
 
 Bà nhíu mày, ánh mắt sắc lẹm. “Tại sao không?”
 
-“Tôi không có ý xúc phạm, thưa bà, nhưng giết người không phải điệu nhảy dân gian mà chỉ cần thuộc bài là xong,” Miljin gạt đi. “Thằng nhóc này suýt bỏ mạng ở xưởng bột chỉ vì một bước hụt trên bãi bùn! Chiến trường là một gạt sống chết: đọc địa hình, bắt vị ánh mắt, nhận diện sát khí từ binh khí đối phương. Đó không phải những nếp chuyển động đóng khuôn để ghi nhớ. Cậu ta có thể học nhanh, nhưng thời gian là thứ chúng ta không hề có.”
+“Tôi không có ý xúc phạm, thưa bà, nhưng giết người không phải điệu nhảy dân gian mà chỉ cần thuộc bài là xong,” Miljin gạt đi. “Thằng nhóc này suýt bỏ mạng ở xưởng bột chỉ vì một bước hụt trên bãi bùn! Chiến trường là một canh bạc sống chết: đọc địa hình, bắt vị ánh mắt, nhận diện sát khí từ binh khí đối phương. Đó không phải những nếp chuyển động đóng khuôn để ghi nhớ. Cậu ta có thể học nhanh, nhưng thời gian là thứ chúng ta không hề có.”
 
 “Mẹ kiếp, Miljin!” Bà gằn lên. “Vậy trong vài giờ ngắn ngủi còn lại, cậu có thể nhồi nhét thứ gì vào đầu nó để giữ cho cái thây nó còn thở?”
 
@@ -142,7 +142,7 @@ Tôi nhìn sang Ana. Gương mặt bà vẫn ngửa lên bầu trời đêm, câ
 
 “Như cô Aristan,” tôi tiếp lời. “Nhưng còn Suberek? Tại sao ông ta cũng bị diệt khẩu?”
 
-“Đó là một suy đoán,” Ana nói, ánh mắt sắc lẹm. “Nhưng là một suy đoán có cơ sở thép. Khi Fayazi Haza tiếp quản gia tộc sau cái chết của cha ả, ả đã hoảng loạn. Việc đầu tiên ả làm là xóa sạch dấu vết: thiêu xác cha mình, phi tang những tấm giấy dương xỉ nhiễm độc. Ả mua ván gỗ mới từ Suberek để thay thế toàn bộ sàn phòng tắm. Nhưng ngay sau đó, những gã con trai trưởng của gia tộc đã phái một kẻ có thực lực đến dọn dẹp bãi chiến trường, chính là gã Quỷ Ảnh kia. Hắn lập tức nhận ra Suberek là một nhân chứng sống nguy hiểm. Và hắn đã ra tay bịt miệng ông ta.”
+“Đó là một suy đoán,” Ana nói, ánh mắt sắc lẹm. “Nhưng là một suy đoán có cơ sở thép. Khi Fayazi Haza tiếp quản gia tộc sau cái chết của cha ả, ả đã hoảng loạn. Việc đầu tiên ả làm là xóa sạch dấu vết: thiêu xác cha mình, phi tang những tấm giấy dương xỉ nhiễm độc. Ả đặt mua các tấm giấy dương xỉ mới từ Suberek để thay thế toàn bộ các tấm ốp trong phòng tắm. Nhưng ngay sau đó, những gã con trai trưởng của gia tộc đã phái một kẻ có thực lực đến dọn dẹp bãi chiến trường, chính là gã Quỷ Ảnh kia. Hắn lập tức nhận ra Suberek là một nhân chứng sống nguy hiểm. Và hắn đã ra tay bịt miệng ông ta.”
 
 Tôi rùng mình trước chuỗi logic tàn nhẫn đó. “Vậy… gã Quỷ Ảnh đó đang ở đâu? Diện mạo hắn thế nào?”
 
@@ -181,11 +181,11 @@ Tôi nín thở, trong khi Miljin vẫn giữ vẻ hoài nghi lạnh lùng. “M
 
 Tôi gật đầu, các mảnh ghép bắt đầu ăn khớp. “Nhưng cổng xả nước bằng sắt đúc cực kỳ nặng…”
 
-“Chính xác! Nhưng một kẻ có sức mạnh cơ bắp phi thường hoàn toàn có thể nhấc bổng nó lên để Jolgalgan chui qua. Hơn nữa, Miljin, cậu từng nói Terez nhìn thấy một Quỷ Ảnh khả nghi có mái tóc vàng. Vậy, ai khác ở đây cũng sở hữu mái tóc vàng?”
+“Chính xác! Nhưng một kẻ có sức mạnh cơ bắp phi thường hoàn toàn có thể nhấc bổng nó lên để Jolgalgan chui qua. Hơn nữa, Miljin, cậu từng nói Terez nhìn thấy một Chiến binh rạn nứt khả nghi có mái tóc vàng. Vậy, ai khác ở đây cũng sở hữu mái tóc vàng?”
 
 “Jolgalgan,” tôi thốt lên, tim đập liên hồi. “Ả có mái tóc vàng nhạt…”
 
-“Chính xác!” Ana cất tiếng. “Vì ả đến từ Oypat. Tôi nghĩ giờ đây chúng ta có thể khẳng định Quỷ Ảnh bí ẩn kia chính là đồng mưu giúp ả đột nhập. Hai kẻ Oypat bắt tay nhau tháo dỡ Đế quốc ngay từ lòng Talagray… Giả thuyết Jolgalgan tìm cách trả thù đẫm máu cho sự diệt vong của Lãnh hạt nhà ả lại càng thêm vững chắc!” Bà lật sang trang mới. “Thế nên, tôi đang rà soát danh sách tất cả những kẻ được cường hóa thể chất tại Talagray. Chỉ cần tìm ra Quỷ Ảnh Oypat đó, chúng ta sẽ bắt được Jolgalgan.” Bà khựng lại trong giây lát. “Cùng bất kỳ đồng phạm nào khác đang bắt tay với ả. Tôi chỉ cần một cái tên. Một cái tên duy nhất để săn lùng…” Bà nhăn mặt, bụng phát ra tiếng cồn cào rống lên. “Chết tiệt, mấy giờ rồi? Tôi đói đến mức chẳng còn minh mẫn nổi!”
+“Chính xác!” Ana cất tiếng. “Vì ả đến từ Oypat. Tôi nghĩ giờ đây chúng ta có thể khẳng định Chiến binh rạn nứt bí ẩn kia chính là đồng mưu giúp ả đột nhập. Hai kẻ Oypat bắt tay nhau tháo dỡ Đế quốc ngay từ lòng Talagray… Giả thuyết Jolgalgan tìm cách trả thù đẫm máu cho sự diệt vong của Lãnh hạt nhà ả lại càng thêm vững chắc!” Bà lật sang trang mới. “Thế nên, tôi đang rà soát danh sách tất cả những kẻ được cường hóa thể chất tại Talagray. Chỉ cần tìm ra Chiến binh rạn nứt Oypat đó, chúng ta sẽ bắt được Jolgalgan.” Bà khựng lại trong giây lát. “Cùng bất kỳ đồng phạm nào khác đang bắt tay với ả. Tôi chỉ cần một cái tên. Một cái tên duy nhất để săn lùng…” Bà nhăn mặt, bụng phát ra tiếng cồn cào rống lên. “Chết tiệt, mấy giờ rồi? Tôi đói đến mức chẳng còn minh mẫn nổi!”
 
 Tôi vẫy tay gọi người khuân vác đang đứng nghiêm ở góc sân lại gần.
 
@@ -199,7 +199,7 @@ Ana ngưng tay lật giấy, thoáng nở nụ cười trên môi. “Cậu bắ
 
 Tôi thả vài đồng talint vào tay người khuân vác, gã cúi đầu chào rồi nhanh chân rời đi.
 
-Ana bắt đầu gom xấp tài liệu thành từng đống lộn xộn. “Tôi sẽ giải quyết xong việc này và tìm ra cái tên đó. Nhưng việc truy lùng Quỷ Ảnh này không đơn giản đâu. Là một Học sĩ Sinh dược, Jolgalgan nắm trong tay vô số phương thức giết người êm thấm, thậm chí còn nguy hiểm hơn cả Cỏ Vảy Kính. Do đó, khi tìm được tên, tôi sẽ liên lạc với các Học sĩ Sinh dược để chuẩn bị một đội xử lý lây nhiễm.”
+Ana bắt đầu gom xấp tài liệu thành từng đống lộn xộn. “Tôi sẽ giải quyết xong việc này và tìm ra cái tên đó. Nhưng việc truy lùng Chiến binh rạn nứt này không đơn giản đâu. Là một Học sĩ Sinh dược, Jolgalgan nắm trong tay vô số phương thức giết người êm thấm, thậm chí còn nguy hiểm hơn cả Cỏ Vảy Kính. Do đó, khi tìm được tên, tôi sẽ liên lạc với các Học sĩ Sinh dược để chuẩn bị một đội xử lý lây nhiễm.”
 
 Sắc mặt Miljin sầm xuống. “Một đội xử lý lây nhiễm… Lạy Đấng Thu hoạch, tôi chẳng bao giờ muốn dây dính vào lũ đó.”
 
@@ -226,7 +226,7 @@ KHI MÀN ĐÊM HOÀN TOÀN BUÔNG XUỐNG, Đại úy Miljin chỉ cho tôi vài
 
 Khi gã uốn nắn từng động tác cho tôi, tôi dần hiểu ra điều mọi người vẫn cố giải thích: từng cử chỉ, từng tư thế, từng góc xoay hay chuyển trọng tâm đều thấm sâu vào tận xương tủy, khắc chặt vào da thịt tôi… tuy nhiên, năng khiếu này càng hoàn hảo bao nhiêu thì giới hạn của nó lại nghiệt ngã bấy nhiêu. Tôi chỉ có thể sao chép chính xác những gì từng chứng kiến. Nếu trận chiến đòi hỏi một biến số mà tôi chưa từng khắc ghi, tôi sẽ lập tức rơi vào thế yếu.
 
-“Khá lắm,” Miljin nói, mồ hôi vọt ra như tắm dù mới chỉ đấu tập vài phút. “Nhưng đừng để điều này làm cậu nhóc tự mãn. Mấy chiêu bẩn này chẳng giúp ích gì đâu khi chú mày phải đối đầu với một Chiến binh rạn nứt hay một kẻ cường hóa sinh học. Thử đấu tập với một gã như thế vào ngày mai xem, hắn sẽ xé xác cậu nhóc ra làm hai đấy. Giờ thì đi ăn rồi biến đi ngủ. Ở cái Lãnh hạt này có hàng trăm con đường dẫn tới nấm mồ sớm, và vác một cái bụng đói cùng trí óc kiệt sức lên giường chắc chắn là một trong số đó.”
+“Khá lắm,” Miljin nói, mồ hôi vọt ra như tắm dù mới chỉ đấu tập vài phút. “Nhưng đừng để điều này làm cậu nhóc tự mãn. Mấy chiêu bẩn này chẳng giúp ích gì đâu khi chú mày phải đối đầu với một Quỷ Ảnh hay một Chiến binh rạn nứt. Thử đấu tập với một gã như thế vào ngày mai xem, hắn sẽ xé xác cậu nhóc ra làm hai đấy. Giờ thì đi ăn rồi biến đi ngủ. Ở cái Lãnh hạt này có hàng trăm con đường dẫn tới nấm mồ sớm, và vác một cái bụng đói cùng trí óc kiệt sức lên giường chắc chắn là một trong số đó.”
 
 Gã dẫn tôi quay lại lối vào tháp Bộ Tư pháp. Trên bầu trời đêm thăm thẳm phía xa, chòm sao Lưỡi Câu Ngư Phủ đang lấp lánh tỏa sáng.
 

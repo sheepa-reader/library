@@ -4,7 +4,7 @@
 
 Vừa rảo bước, tôi vừa dồn dập tra vấn Fayazi cùng đám Thăng Hoa Thể của cô ta về thư từ của người cha quá cố. Có điều gì bất thường không? Có kiện hàng nào bị tách riêng ra không? Hay bất kỳ thư từ, tin tức liên lạc nào gửi tới từ những nơi xa lạ? Một phần là để hợp thức hóa lý do bước vào khu chuồng chim, nhưng tôi cũng thực sự muốn vắt kiệt mọi thông tin khả dĩ về các bức thư của Kaygi Haza, dù giờ đây tất cả chỉ còn là tro bụi.
 
-Thế nhưng, câu trả lời từ họ chỉ toàn sự cộc cằn, ngắn gọn và dứt khoát: “Không”, “Chắc chắn không”, hay “Tôi không nhớ”. Chẳng mót được lấy một mẩu manh mối giá trị, và sau cùng gã Tiên Luận Sư thậm chí còn câm bặt, ngưng đáp lời hoàn toàn.
+Thế nhưng, câu trả lời từ họ chỉ toàn sự cộc cằn, ngắn gọn và dứt khoát: “Không”, “Chắc chắn không”, hay “Tôi không nhớ”. Chẳng mót được lấy một mẩu manh mối giá trị, và sau cùng nữ Tiên Luận Sư thậm chí còn câm bặt, ngưng đáp lời hoàn toàn.
 
 Rốt cuộc, chúng tôi cũng tới khu chuồng chim, một tòa tháp tròn cao vút sừng sững ở phía tây bắc trang viên. Tôi đã ngửi thấy mùi của nơi này trước cả khi gã Thăng Hoa Thể của Fayazi mở cửa: mùi rơm rạ mục nồng ngái, hơi ẩm quánh lại, và dĩ nhiên, cả mùi phân chim hăng hắc xộc thẳng vào mũi.
 
@@ -48,7 +48,7 @@ Tôi siết chặt suy luận trong đầu. “Vậy nếu cả hai con chim đ�
 
 Sắc mặt gã Khắc Ký Sư lúc này thoáng biến đổi, lộ rõ vẻ bối rối. “Chà… vâng. Tôi cho là đúng như vậy.”
 
-“Và nếu các người đã phong tỏa trang viên ngay sau cái chết của Kaygi Haza, thì lẽ ra không thể có tin nhắn nào của người chép thuê bị thất lạc hay mới chuyển đến.”
+“Và nếu các người đã phong tỏa trang viên ngay sau cái chết của Kaygi Haza, thì lẽ ra không thể có tin nhắn nào của chim bưu tá bị thất lạc hay mới chuyển đến.”
 
 “Vâng…?”
 
@@ -139,11 +139,11 @@ Tôi vạch xong nét cuối cùng, đặt cược toàn bộ vào trí nhớ c�
 
 Còn bốn cặp: ba cặp rỗng tuếch, một cặp có hai con chim, tức là đã có bốn thư phát đi và một thư gửi tới. Tại mỗi tấm thẻ đồng, tôi lại hít sâu một hơi bạc hà rồi miết ngón tay theo từng nét khắc kim loại, đánh cược rằng nếu tâm trí không thể dung nạp thì cơ thể sẽ phải tự động lưu lại quỹ đạo chuyển động này.
 
-Vừa dứt điểm nét cuối cùng, một bàn tay nặng trịch thình lình ập xuống vai tôi, những ngón tay siết chặt cứng như gông sắt. Tôi giật bắn người quay phắt lại. Gã Tiên Luận Sư đã đứng sát phía sau từ lúc nào, khuôn mặt xương xẩu, lạnh tanh của gã đang nhìn chòng chọc xuống tôi.
+Vừa dứt điểm nét cuối cùng, một bàn tay nặng trịch thình lình ập xuống vai tôi, những ngón tay siết chặt cứng như gông sắt. Tôi giật bắn người quay phắt lại. Gã Tiên Luận Sư đã đứng sát phía sau từ lúc nào, khuôn mặt xương xẩu, lạnh tanh của cô ta đang nhìn chòng chọc xuống tôi.
 
-“Cậu xong việc ở đây rồi,” gã rít qua kẽ răng. “Đúng như lời quý cô yêu cầu.”
+“Cậu xong việc ở đây rồi,” cô ta rít qua kẽ răng. “Đúng như lời quý cô yêu cầu.”
 
-Toàn thân vẫn còn căng cứng, tôi gượng đứng dậy, phủi vội lớp bụi bám trên áo rồi bước xuống cầu thang dưới sự bám sát không rời của gã Tiên Luận Sư.
+Toàn thân vẫn còn căng cứng, tôi gượng đứng dậy, phủi vội lớp bụi bám trên áo rồi bước xuống cầu thang dưới sự bám sát không rời của nữ Tiên Luận Sư.
 
 Điên rồ. Quá đỗi điên rồ. Tôi vừa sải bước gấp gáp xuống bậc thang vừa nghiến răng nghĩ. Phải mã hóa ký ức này rồi lén lút giấu kín trong người, biến nó thành từng chuyển động cơ học để bấu víu, dù chính tôi cũng chẳng dám chắc trò này có tác dụng hay không. Rất có thể khi quay về diện kiến Anagosa Dolabra, mọi nỗ lực vẽ lại những ký tự ấy lên giấy da sẽ chỉ hóa thành vài vệt nguệch ngoạc vô nghĩa.
 
@@ -159,7 +159,7 @@ Tôi bước ra cửa, mồ hôi đầm đìa, sức cùng lực kiệt sau màn
 
 Ánh mắt màu thạch anh tím lạnh buốt của cô ta xoáy sâu vào mặt tôi, dò xét từng sợi cơ. “Được thôi,” cô ta lên tiếng. “Đi theo tôi, chúng tôi sẽ dẫn đường.”
 
-Tôi cất bước bám sát sau gã Tiên Luận Sư và Khắc Ký Sư, nhưng Fayazi lại áp sát ngay sau lưng tôi. Mỗi lần tôi liếc qua vai, cô ta đều đang dán chặt ánh nhìn vào từng cử động của tôi.
+Tôi cất bước bám sát sau nữ Tiên Luận Sư và Khắc Ký Sư, nhưng Fayazi lại áp sát ngay sau lưng tôi. Mỗi lần tôi liếc qua vai, cô ta đều đang dán chặt ánh nhìn vào từng cử động của tôi.
 
 
 

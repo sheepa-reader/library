@@ -126,7 +126,7 @@ Fayazi đờ người.
 
 Tôi phớt lờ cô ta, quay sang Fayazi. “Đó là một đơn hàng cực lớn, thưa tiểu thư. Lớp giấy dán tường dương xỉ vẫn còn mới nguyên. Điều đó làm tôi phải bận tâm.”
 
-Một khoảng lặng gượng gạo bao trùm. Fayazi liếc gã Tiên Luận Sư của mình rồi nhún vai. “Dinh cơ và gia nhân của tôi quá đông,” cô ta nói. “Tôi không thể kiểm soát từng hành động ở đây. Có thể ai đó đã đặt hàng. Nhưng nếu có, tôi chịu, không biết nó giấu ở đâu. Cậu có dám chắc mình nắm trọn mọi việc diễn ra trong Bộ Tư pháp, hay trên toàn Đế quốc này không, Hiệu úy?”
+Một khoảng lặng gượng gạo bao trùm. Fayazi liếc nữ Tiên Luận Sư của mình rồi nhún vai. “Dinh cơ và gia nhân của tôi quá đông,” cô ta nói. “Tôi không thể kiểm soát từng hành động ở đây. Có thể ai đó đã đặt hàng. Nhưng nếu có, tôi chịu, không biết nó giấu ở đâu. Cậu có dám chắc mình nắm trọn mọi việc diễn ra trong Bộ Tư pháp, hay trên toàn Đế quốc này không, Hiệu úy?”
 
 “Và tiểu thư vẫn phủ nhận việc mười kỹ sư tử nạn từng hiện diện ở đây?” tôi truy hỏi.
 
@@ -175,6 +175,8 @@ Lần đầu tiên, Fayazi lộ rõ sự hoảng loạn. “Nhưng… làm sao n
 “Bình tĩnh nào,” Tiên Luận Sư cất giọng dịu nhẹ. “Bình tĩnh lại đi, thưa tiểu thư…” Một lần nữa, cô ta lại đặt tay lên tay Fayazi, siết nhẹ.
 
 Tôi tính toán lại tình hình. Khu dinh thự này quá rộng. Bất chấp lời Fayazi khẳng định, một khuôn viên mênh mông như thế luôn tồn tại hàng rào lỗ hổng, nhưng kẻ thủ ác đã đột nhập từ đâu?
+
+Tôi nhớ lại lời Ana từng dặn sau khi bắt được Uxos: *Suy đoán động cơ là trò ngu ngốc. Nhưng* cách *họ ra tay, đó lại là chuyện của vật chất, của việc dịch chuyển những thứ có thật trong không gian thực.*
 
 “Gia nhân lên đây bằng đường nào?” tôi truy vấn. “Họ có đi cùng con đường chúng ta vừa qua không?”
 
@@ -264,7 +266,7 @@ Một lần nữa, vị Tiên Luận Sư lại nắm lấy tay chủ nhân mình
 
 “Vậy thì bằng cách nào?” Fayazi gặng hỏi.
 
-“Tôi nghĩ nó đã được đưa tới từ trước,” tôi nói. “Chất độc vốn đã ở sẵn đây, chỉ chờ đến lúc đem ra dùng. Kẻ sát nhân chỉ việc tham dự bữa tiệc, lấy nó đi và đem tới vị trí thích hợp. Mà một thứ nhỏ như cọng cỏ thì tuồn vào dinh cơ của tiêu thư đâu có gì khó.”
+“Tôi nghĩ nó đã được đưa tới từ trước,” tôi nói. “Chất độc vốn đã ở sẵn đây, chỉ chờ đến lúc đem ra dùng. Kẻ sát nhân chỉ việc tham dự bữa tiệc, lấy nó đi và đem tới vị trí thích hợp. Mà một thứ nhỏ như cọng cỏ thì tuồn vào dinh cơ của tiểu thư đâu có gì khó.”
 
 Tôi khựng lại một nhịp. Những điều tôi vừa nói ra đều là suy đoán mà tôi thực sự tin tưởng; nhưng giờ đây, tôi sắp sửa phải bịa chuyện. Bịa đặt chưa bao giờ là thế mạnh của tôi.
 
@@ -306,6 +308,6 @@ Fayazi đắn đo trong thoáng chốc. “Tôi cho cậu vài phút.”
 
 “Trong đó chẳng có gì cho cậu ta xem đâu, thưa tiểu thư,” Tiên Luận Sư vội vàng can ngăn. “Chúng ta không thể…”
 
-“Người ta bảo với tôi cậu trẻ này chính là kẻ đã điều tra vụ sát hại Blas,” Fayazi cất giọng sắc lẹm, quay sang quắc mắt nhìn gã người hầu. “Biết đâu cậu ta lại giúp được chúng ta.” Cô nhìn thẳng vào mắt tôi. “Năm phút, Hiệu úy. Tuyệt đối không hơn.”
+“Người ta bảo với tôi cậu trẻ này chính là kẻ đã điều tra vụ sát hại Blas,” Fayazi cất giọng sắc lẹm, quay sang quắc mắt nhìn nữ gia nhân của mình. “Biết đâu cậu ta lại giúp được chúng ta.” Cô nhìn thẳng vào mắt tôi. “Năm phút, Hiệu úy. Tuyệt đối không hơn.”
 
 Cô dứt khoát xoay người rảo bước, tôi cùng đoàn tùy tùng của cô lập tức nối gót bám theo sau.

@@ -4,7 +4,7 @@
 
 “Một quy luật đáng sợ đang lộ diện,” Uhad nói, giọng khàn đặc mệt mỏi.
 
-Tôi đảo mắt quanh phòng. Cả nhóm điều tra chủ lực tụ họp giữa những cỗ máy âm u của xưởng giấy nhỏ. Uhad ủ rũ tựa vào đầu bàn làm việc, bất động như một bóng ma; ngồi bên phải ông là Ana, mắt bịt kín, người hơi cúi xuống, những ngón tay gầy guộc đang rà soát tỉ mỉ từng vết lõm và sẹo sâu trên mặt gỗ. Đối diện Ana là Nusis, dù đêm đã muộn nhưng cô vẫn giữ vẻ tỉnh táo sắc sảo, chiếc áo khoác đỏ phẳng phiu không một nếp nhăn. Phía sâu trong xưởng, ẩn hiện giữa những bó giấy dương xỉ đang phơi khô, Kalista đứng đó, lộng lẫy một cách lạc lõng giữa bầu không khí u ám, miệng ngậm chiếc tẩu đất nung, gương mặt lộ rõ vẻ bất mãn lạnh lùng vì bị kéo vào vũng bùn này.
+Tôi đảo mắt quanh phòng. Cả nhóm điều tra chủ lực tụ họp giữa những cỗ máy âm u của xưởng giấy nhỏ. Uhad ủ rũ tựa vào đầu bàn làm việc, như một con cò xanh đói mồi nhìn chằm chằm xuống dòng suối cạn cá; ngồi bên phải ông là Ana, mắt bịt kín, người hơi cúi xuống, những ngón tay gầy guộc đang rà soát tỉ mỉ từng vết lõm và sẹo sâu trên mặt gỗ. Đối diện Ana là Nusis, dù đêm đã muộn nhưng cô vẫn giữ vẻ tỉnh táo sắc sảo, chiếc áo khoác đỏ phẳng phiu không một nếp nhăn. Phía sâu trong xưởng, ẩn hiện giữa những bó giấy dương xỉ đang phơi khô, Kalista đứng đó, lộng lẫy một cách lạc lõng giữa bầu không khí u ám, miệng ngậm chiếc tẩu đất nung, gương mặt lộ rõ vẻ bất mãn lạnh lùng vì bị kéo vào vũng bùn này.
 
 “Đến nước này, chúng ta có thể khẳng định đang truy lùng hai tên sát thủ,” Uhad nói. “Một kẻ dùng độc Cỏ Vảy Kính, kẻ còn lại dùng cọc nhọn đâm xuyên sọ. Kẻ dùng độc đã ẩn mình, nhưng tên đồ tể mới này vẫn lảng vảng quanh đây… và ra tay tàn bạo hơn.” Ông khựng lại, mắt nheo đầy toan tính. “Trước khi suy đoán thêm, tôi cần một người có chuyên môn khám nghiệm cái xác mới nhất này.” Ông nhìn thẳng vào Nusis. “Với tư cách Học sĩ Sinh dược, cô không lạ gì việc giải phẫu tử thi…”
 
@@ -217,7 +217,7 @@ Tôi chậm rãi tiến lại, giơ chiếc đĩa sinh dược của Bộ Công 
 
 Một cảm giác quen thuộc ớn lạnh chạy ngang sống lưng. Y hệt cái ngày ở Daretana, khi tôi đứng trước thi thể co giật của Blas.
 
-Ánh mắt tôi ghim chặt vào cổng bệ đậu chim phía trước dinh thự. Biểu tượng khắc trên đó: một chiếc lông vũ cắm giữa hai vệt cây thân trắng cao vút.
+Ánh mắt tôi ghim chặt vào cổng bệ đậu chim phía trước dinh thự. Biểu tượng khắc trên đó: một chiếc lông vũ cắm giữa hai thân cây cao trắng muốt cao vút.
 
 Tôi chớp mắt. Mới chỉ vài tuần trước, hình ảnh đó đã được ghim chặt vào ký ức tôi.
 

@@ -69,7 +69,7 @@ Sống lưng tôi lạnh ngắt.
 
 Gã kiểm tra lại. “Ngày… à, mùng bảy và mùng tám tháng đó.”
 
-Tôi khựng lại. Rút lọ tinh dầu khai tâm thoảng mùi tro củi ra, tôi đưa lên mũi hít một hơi sâu.
+Tôi khựng lại. Rút lọ tinh dầu khai tâm thoảng mùi nước tro kiềm ra, tôi đưa lên mũi hít một hơi sâu.
 
 Đôi mắt tôi giật mạnh. Mọi chi tiết của vụ thảm sát ở Daretana dội về điên cuồng, tựa như hộp sọ tôi hóa thành một bóng nước chật chội chứa đầy những con cá đang quẫy đạp cuồng loạn.
 
@@ -150,7 +150,7 @@ Mắt tôi lại giật nhẹ. Ký ức ùa về: tôi đang rảo bước trong
 
 Vartas bất động. “Cái gì?”
 
-“Chỉ huy Taqtasa Blas đang ở phía bắc lãnh hạt này để kiểm tra các cây cầu từ mùng mười sáu đến mùng tám. Tôi đã xem nhật ký của ông ta. Mốc thời gian anh đưa ra hoàn toàn là bịa đặt, Vartas.”
+“Chỉ huy Taqtasa Blas đang ở phía bắc lãnh hạt này để kiểm tra các cây cầu từ mùng 6 đến mùng 8. Tôi đã xem nhật ký của ông ta. Mốc thời gian anh đưa ra hoàn toàn là bịa đặt, Vartas.”
 
 Đôi mắt hắn đờ ra. Hắn thong thả ngậm tẩu rít một hơi khói. “Thế thì tôi nhớ nhầm. Cô ta đi cùng Blas vào ngày khác.”
 
@@ -281,7 +281,7 @@ Gã gật đầu lia lịa. “Đó là toàn bộ những gì tôi biết. Các
 
 Tôi soi xét hắn. Không một nét dối trá. Gã hoàn toàn không biết gì thêm.
 
-“Chì huy Blas chết rồi,” tôi nói.
+“Chỉ huy Blas chết rồi,” tôi nói.
 
 “Ông ấy… cái gì cơ?” Vartas chết đứng.
 
@@ -349,7 +349,7 @@ Miljin đợi tiếng rít nghiến răng của chiếc xe tắt hẳn. Gã gầ
 
 
 
-Phòng Loveh nằm ở cánh tây. Căn phòng nhỏ gọn gàng gồm giường, rương gỗ, tủ áo và kệ sách, nhưng mắt nghề nghiệp nhận ra ngay sự xa hoa ngầm. Ga giường bằng lụa mịn. Lọ xà phòng sủi bọt thơm lừng trên bệ cửa. Tủ quần áo chật nệm những bộ cánh xa xỉ vượt xa tiêu chuẩn cấp phát của các Bộ.
+Phòng Loveh nằm ở cánh tây. Căn phòng nhỏ gọn gàng gồm giường, rương gỗ, tủ áo và kệ sách, nhưng mắt nghề nghiệp nhận ra ngay sự xa hoa ngầm. Ga giường bằng lụa mịn. Lọ xà phòng sủi bọt thơm lừng trên bệ cửa. Tủ quần áo chật ních những bộ cánh xa xỉ vượt xa tiêu chuẩn cấp phát của các Bộ.
 
 Tôi dạo mắt khắp phòng. “Một đồng xu nhỏ thế này,” tôi nhận định, “có thể giấu ở bất cứ nơi đâu…”
 

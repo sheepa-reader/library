@@ -75,19 +75,19 @@ Dãy sĩ quan đăm đăm nhìn tôi đầy kỳ vọng. Tôi ngoảnh lại tì
 
 Cuối cùng, một tên lính tiến lại gần Thống lĩnh Vashta, ghé tai thì thầm báo cáo tin tức từ phía tường biển. Bà ta ban cho tôi một lời cảm ơn rồi cho phép tôi lui. Đêm đã về khuya. Đám đông thưa thớt dần, những ngọn đèn lồng cạn dầu cũng lụi tắt. Tôi kiệt sức, tự thấy bản thân tởm lợm như một kẻ bịp bợm sau tất cả những trò chúc tụng giả tạo vừa rồi. Tôi quay lưng bước đi, nhưng đột ngột khựng lại.
 
-Một người lính đứng trơ trọi dưới bức tượng Hoàng đế, nơi vầng trán đá từng được ba vị thánh đồ chạm vào và khắc lên nụ hôn ban phước. Anh đứng đó, nét mặt u uất chìm trong đám đông đang tan rã, gương mặt nhem nhuốc máu thánh, dầu bôi và vết sơn. Đôi vai anh khoác chằng chịt dải ruy băng cùng những mảng vải đủ màu sắc kỳ dị.
+Một người lính đứng trơ trọi dưới bức tượng Hoàng đế, chính là người lính có vầng trán từng được ba vị thánh đồ chạm vào và hôn lên ban phước. Anh đứng đó, nét mặt u uất chìm trong đám đông đang tan rã, gương mặt nhem nhuốc máu thánh, dầu bôi và vết sơn. Đôi vai anh khoác chằng chịt dải ruy băng cùng những mảng vải đủ màu sắc kỳ dị.
 
 Anh ngước mắt nhìn tôi. Đó là Đại úy Strovi.
 
 Anh khựng người khi nhận ra tôi. Tôi lặng lẽ nhìn lại. Chỉ đến khoảnh khắc này, khi anh trút bỏ lớp vỏ bọc quân hàm và vẻ phô trương nhảm nhí, tôi mới nhận ra cái nhìn Strovi dành cho mình, cái nhìn ám ảnh mà có lẽ anh đã giấu kín suốt bấy lâu.
 
-Tôi khẽ mỉm cười. Anh đáp lại, cơ mặt giãn ra đôi chút. Anh chỉ vào bộ lễ phục kệch kợm trên người rồi nhún vai, như muốn nói, Cậu tin nổi họ bắt tôi khoác cái thứ dị hợm này không?
+Tôi khẽ mỉm cười. Anh đáp lại, cơ mặt giãn ra đôi chút. Anh chỉ vào bộ lễ phục kệch cỡm trên người rồi nhún vai, như muốn nói, Cậu tin nổi họ bắt tôi khoác cái thứ dị hợm này không?
 
 Tôi bật cười, chút căng thẳng trên nét mặt dần biến mất. Tôi đặt cốc rượu xuống bàn rồi sải bước về phía anh.
 
 Strovi gãi đầu gượng gạo khi tôi tiến lại. “Cậu biết đấy, họ nhồi vào đầu chúng tôi đủ loại quy tắc thiêng liêng khi khoác cái mớ này lên người,” anh nói. “Nhưng tuyệt nhiên không ai dạy cách cởi nó ra cả.”
 
-Tôi quan sát anh sắc lẹm. Vết máu trên mặt anh đã khô lại, nứt nẻ thành từng vệt. Dù vậy, nét xẻn gai góc trên gương mặt anh vẫn không thể bị che lấp bởi lớp hóa trang kệch kợm này.
+Tôi quan sát anh sắc lẹm. Vết máu trên mặt anh đã khô lại, nứt nẻ thành từng vệt. Dù vậy, nét sắc gai góc trên gương mặt anh vẫn không thể bị che lấp bởi lớp hóa trang kệch cỡm này.
 
 “Trông anh ra dáng lắm, Đại úy,” tôi cất tiếng.
 

@@ -21,7 +21,7 @@ Thật mỉa mai: Suốt cả sự nghiệp, tôi luôn đóng vai một sĩ qua
 
 
 
-“Hiệu úy, cậu sao thế?” Học sĩ Nusis cất tiếng. “Trông cậu bồn chồn như kẻ vừa giấu xác vậy.”
+“Hiệu úy, cậu sao thế?” Học sĩ Nusis cất tiếng. “Trông cậu bồn chồn một chút đấy.”
 
 “T-thưa Học sĩ, cô nói gì cơ?” Tôi giật thót, lau vệt mồ hôi rịn trên trán rồi dáo dác nhìn quanh văn phòng, nơm nớp sợ có kẻ đang soi xét sự bất thường của mình. “Ồ. Tôi xin lỗi.”
 

@@ -6,7 +6,7 @@
 
 Mí mắt tôi giật liên hồi. Tôi nhớ lại vệt máu bắn tung tóe lên mặt, vị mặn chát của muối xộc vào khoang miệng. Cú co giật đần độn trên mặt kẻ thủ ác dưới ánh đèn, đôi mắt gã trợn ngược đầy bàng hoàng và đau đớn. Mọi thớ thịt trên cơ thể tôi đang bết dính và khô khốc lại vì máu đông. Tốt nhất là không nên cử động vào lúc này.
 
-Strovi quay lại, giơ cao chiếc đèn sao mai. Anh đảo mắt quét một vòng quanh phòng rồi đặt đèn lên bàn. Gương mặt nhễ nhại mồ hôi hiện lên sắc lạnh giữa đêm tối.
+Strovi quay lại, giơ cao chiếc đèn sâu mai. Anh đảo mắt quét một vòng quanh phòng rồi đặt đèn lên bàn. Gương mặt nhễ nhại mồ hôi hiện lên sắc lạnh giữa đêm tối.
 
 “Cậu có thấy đường xuống không, Kol?” anh hỏi.
 

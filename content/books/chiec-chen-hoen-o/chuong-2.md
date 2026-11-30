@@ -99,7 +99,7 @@ Tôi lên tiếng: “Trưởng quan biết đấy…” rồi dừng lại đ�
 
 “Chính xác. Chưa một ai nhận ra. Nhưng tôi đã bóc tách điều đó từ sáu mươi hai đối tượng mà tôi thẩm vấn dạo gần đây. Mười hai kẻ thường xuyên uống nước giếng đó đã vô tình tiết lộ các dấu hiệu: đau nhức nhẹ, mất ngủ và mùi nước tiểu bất thường, toàn bộ triệu chứng đặc trưng của Irida. Tôi đã cảnh báo viên Đại úy và bảo gã cho sục rửa giếng.” Bà siết nhẹ một sợi dây thép. “Đó là thành quả từ những cuộc đối thoại này đấy, Din. Tôi chỉ cần đủ dữ liệu để truy xuất quy luật.”
 
-“Đó là lý do Trưởng quan xoáy sâu vào mùi nước tiểu của viên Đại úy sao?”
+“Đó là lý do Trưởng quan xoáy sâu vào mùi nước tiểu của viên chỉ huy Quân đoàn kia sao?”
 
 “Ôi, không hề. Tình huống đó tôi chỉ thuần túy tò mò.”
 
@@ -213,7 +213,7 @@ Và câu trả lời hợp lý duy nhất: bà bị giáng chức đày ải. Ch
 
 Điều đó hoàn toàn có lý. Tôi mới làm việc cho Ana được bốn tháng, nhưng chỉ cần ở cạnh bà một phút là đủ hiểu bà có tài năng thiên bẩm trong việc chọc tức người khác. Thật dễ hiểu khi giới chóp bu của Đế quốc đã quá ngán ngẩm bà, nên mới tống khứ bà đến cái Lãnh hạt hẻo lánh này, nơi bà chỉ có thể vơ vét được đúng một trợ lý duy nhất từ danh sách những Thăng Hoa Thể tại địa phương.
 
-Và tôi chính là Thăng Hoa Thể đó. Trợ lý Điều tra là vị trí duy nhất tôi giành được. Tôi sẽ tiếp tục cày cuốc dưới sự giám sát của Ana để nhận khoản phụ cấp cho đến khi kiệt sức. Trừ khi, dĩ nhiên, bà khiến tôi dính vào một vụ phạm pháp đủ để bị tống cổ ngay lập tức.
+Và tôi chính là Thăng Hoa Thể đó. Trợ lý Điều tra là vị trí duy nhất tôi giành được. Tôi sẽ tiếp tục cày cuốc dưới sự giám sát của Ana để nhận khoản phụ cấp cho đến khi không còn đủ sức lĩnh nữa. Trừ khi, dĩ nhiên, bà khiến tôi dính vào một vụ phạm pháp đủ để bị tống cổ ngay lập tức.
 
 “Trưởng quan có muốn dùng chút trà không?” tôi hỏi.
 
@@ -249,4 +249,4 @@ Bà đeo lại dải băng bịt mắt rồi nhe răng cười. Nụ cười man
 
 “Kể cho tôi mọi thứ,” bà nói. “Mọi thứ cậu đã khắc ghi bên trong cái hộp sọ xinh xắn đó, Dinios Kol. Bắt đầu đi.”
 
-Tôi mở túi tinh dầu khai tâm, rút ra lọ tinh dầu khai tâm nồng mùi kiềm, bật nút rồi hít một hơi thật sâu. Một cơn rung động nhẹ khẽ dội lên phía sau hốc mắt, và tôi bắt đầu cất lời.
+Tôi mở túi đồ Khắc Ký Sư, rút ra lọ tinh dầu khai tâm nồng mùi kiềm, bật nút rồi hít một hơi thật sâu. Một cơn rung động nhẹ khẽ dội lên phía sau hốc mắt, và tôi bắt đầu cất lời.

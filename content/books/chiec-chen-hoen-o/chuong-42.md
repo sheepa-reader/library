@@ -82,9 +82,9 @@ Tôi trừng mắt nhìn bà. “Vị… quan chấp chính Bộ Tư pháp ư? �
 
 “Cậu chẳng biết gì về cô ta cả,” Ana khịt mũi. “Mạng sống của cô ta là chuyện riêng tư. Tôi sẽ không hé lộ dù chỉ nửa lời về tình trạng của cô ta, bất kể cậu có tinh ranh hay hữu dụng đến đâu, Din.”
 
-Tôi chết lặng. Việc một quan chấp chính — thực thể tối cao, bất tử, nắm quyền sinh sát chỉ sau Hoàng đế — đang chờ Ana ở biên giới là điều vượt quá sức tưởng tượng của tôi.
+Tôi chết lặng. Việc một quan chấp chính, thực thể tối cao bất tử nắm quyền sinh sát chỉ sau Hoàng đế, đang chờ Ana ở biên giới là điều vượt quá sức tưởng tượng của tôi.
 
-“Vậy sau khi ngài đối chất với quan chấp chính, chuyện gì sẽ xảy ra?” tôi chậm rãi hỏi.
+“Vậy sau khi ngài nói chuyện với quan chấp chính, chuyện gì sẽ xảy ra?” tôi chậm rãi hỏi.
 
 “Chà… ông ta sẽ giao cho tôi một hồ sơ mới,” bà nói. “Tôi là điều tra viên, nhưng thuộc một nhánh công tác vô cùng… đặc biệt. Tôi chỉ xử lý những thảm họa tối mật, những vụ án u ám nhất, hoặc cả hai cùng lúc. Nói cách khác, tôi làm cái công việc ghê tởm mà những kẻ khác đều tìm cách né tránh trong Đế quốc Khanum thiêng liêng này: giữ cho guồng máy sinh tồn tiếp tục vận hành, hy vọng ngăn nền móng khỏi sụp đổ. Xong việc với quan chấp chính, tôi sẽ lại lao vào bóng tối. Vụ án mới, xác chết mới và một vụ phản bội khác.”
 

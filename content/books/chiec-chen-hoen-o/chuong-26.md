@@ -10,7 +10,7 @@ Nhưng điều đó không biến đây thành một chuyến đi dễ chịu. K
 
 Tọa giữa hai kẻ đó là chủ nhân của họ: Fayazi Haza. Cô ta nằm nghiêng trên đệm như chiếc áo khoác vắt hờ trên ghế, dò xét tôi cẩn trọng và đầy bí ẩn. Đôi mắt màu thạch anh tím to tròn, quyến rũ nhưng bất định, khiến tôi có cảm giác mình đang bị một con búp bê khổng lồ dòm ngó.
 
-Nhưng tôi vẫn bị cô ta cuốn hút, bởi làn da trắng sứ sáng ngời, bởi chiếc cổ mảnh mai thanh tú. Tôi chưa từng bị hấp dẫn bởi một người phụ nữ nào đến mức này, và bản năng đủ tỉnh táo để cảnh báo tôi rằng thứ ma lực này rất bất thường. Dù vậy, tôi vẫn thấy mình thật ngệch ngạc khi ngồi đối diện cô ta trong chiếc áo khoác Bộ Tư pháp dính đầy bùn đất, đầu đội chiếc nón lá lệch xệch.
+Nhưng tôi vẫn bị cô ta cuốn hút, bởi làn da trắng sứ sáng ngời, bởi chiếc cổ mảnh mai thanh tú. Tôi chưa từng bị hấp dẫn bởi một người phụ nữ nào đến mức này, và bản năng đủ tỉnh táo để cảnh báo tôi rằng thứ ma lực này rất bất thường. Dù vậy, tôi vẫn thấy mình thật nghệch ngạc khi ngồi đối diện cô ta trong chiếc áo khoác Bộ Tư pháp dính đầy bùn đất, đầu đội chiếc nón lá lệch xệch.
 
 “Cậu,” cuối cùng Fayazi cất tiếng, “rất cao.” Giọng cô ta phảng phất vẻ phật ý, như thể tôi vừa khoác lên người một bộ trang phục không đúng lễ nghi.
 

@@ -102,7 +102,7 @@ Tôi rợn sống lưng khi bắt kịp suy nghĩ của bà. “Ý Trưởng qua
 
 “Phải,” bà hạ thấp giọng. “Đến nay, cuộc điều tra này có dấu hiệu bị bóp méo. Blas đáng lẽ phải dính tầm ngắm từ lâu. Cái xác của Aristan lẽ ra phải phát hiện sớm hơn. Nhưng tôi chưa muốn quy chụp sự phản trắc khi sự bất tài vẫn là một cái cớ hợp lý… Hừm. Đưa tôi sổ thông hành tường biển.”
 
-Tôi trao cuốn sổ. Bà lật lạch xạch, những ngón tay gầy lướt qua từng trang. “Một mạng lưới giao dịch dơ bẩn! Thương vụ này buộc Blas phải giấu tiền ở nơi phi chính thống, thay vì rải vào két sắt Ngân hàng Kho bạch Đế quốc, nơi một chỉ huy sở hữu món tiền khổng lồ chắc chắn bị đưa vào kính hiển vi. Và nếu Aristan liên tục di chuyển giữa Talagray và bốn lãnh hạt xa xôi này, Qabirga, Juldiz, Bekinis, và Mitral… Ồ.” Bà gập sầm sổ thông hành nghe một tiếng tách. “Ả chính là kẻ vận chuyển tiền bẩn.”
+Tôi trao cuốn sổ. Bà lật lạch xạch, những ngón tay gầy lướt qua từng trang. “Một mạng lưới giao dịch dơ bẩn! Thương vụ này buộc Blas phải giấu tiền ở nơi phi chính thống, thay vì rải vào két sắt Ngân hàng Kho bạc Đế quốc, nơi một chỉ huy sở hữu món tiền khổng lồ chắc chắn bị đưa vào kính hiển vi. Và nếu Aristan liên tục di chuyển giữa Talagray và bốn lãnh hạt xa xôi này, Qabirga, Juldiz, Bekinis, và Mitral… Ồ.” Bà gập sầm sổ thông hành nghe một tiếng tách. “Ả chính là kẻ vận chuyển tiền bẩn.”
 
 “Kẻ… kẻ vận chuyển sao, thưa Trưởng quan?”
 

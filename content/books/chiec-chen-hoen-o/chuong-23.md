@@ -78,7 +78,7 @@ Kalista quẫn trí đến mức lẩm bẩm trong miệng những câu vô ngh�
 
 “Chúng tôi đã thẩm tra toàn bộ lịch trình sinh hoạt của họ suốt mấy ngày qua!” Uhad khịt mũi, giọng đầy vẻ tự ái. “Nếu họ có mặt, làm sao tôi lại bỏ sót cho được!”
 
-“Nhưng ở đây, kể cả Tuwey,” bà gằn giọng, “có ai thực sự biết rõ mặt mũi của mười kỹ sư đã chết đó không?”
+“Nhưng ở đây, kể cả Uhad,” bà gằn giọng, “có ai thực sự biết rõ mặt mũi của mười kỹ sư đã chết đó không?”
 
 “Tôi… tôi thuộc lòng danh tính của họ!” Uhad phản ứng dữ dội. “Bổn phận của tôi là ghi nhớ điều đó.”
 
@@ -96,7 +96,7 @@ Cả phòng bàng hoàng chết lặng, kể cả tôi. Từ trước tới nay,
 
 “Tại sao?” Uhad run giọng hỏi.
 
-“Như tôi đã nói, các vị chính là nhân chứng!” Ana gằn giọng. “Các vị không thể tự điều tra, càng không thể tự thẩm vấn chính mình. Nhất là khi tất cả các vị đều có mối quan hệ mật thiết với chủ nhân dinh thự – nơi các nạn nhân bị hạ độc!” Bà ngoái đầu qua vai, lạnh lùng gọi: “Đại úy Miljin!”
+“Như tôi đã nói, các vị chính là nhân chứng!” Ana gằn giọng. “Các vị không thể tự điều tra, càng không thể tự thẩm vấn chính mình. Nhất là khi tất cả các vị đều có mối quan hệ mật thiết với chủ nhân dinh thự, nơi các nạn nhân bị hạ độc!” Bà ngoái đầu qua vai, lạnh lùng gọi: “Đại úy Miljin!”
 
 “Có tôi, thưa Học sĩ,” gã đáp.
 

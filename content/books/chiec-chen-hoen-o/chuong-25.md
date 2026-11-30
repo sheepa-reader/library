@@ -194,7 +194,7 @@ Tôi nghiêng đầu lắng nghe. Tiếng rì rầm vọng ra từ các phòng b
 
 “Cô gái trong đó đã sáu mươi tuổi rồi sao?”
 
-“Cô gái đó… Ha! Tôi đoán cậu bị ả mê hoặc rồi. Chẳng có gì ngạc nhiên. Mọi bộ phận trên cơ thể người phụ nữ đó đều đã qua chỉnh sửa. Lại thêm tin đồn rằng một số kẻ dòng họ Haza sở hữu mảnh ghép pheromone, tất nhiên không tinh vi bằng kỹ nữ hoàng cung, nhưng cũng mấp mé ngưỡng cấm của luật pháp. Mùi hương của nhà Haza có thể làm tê liệt lý trí của bất kỳ ai ở gần. Khi Fayazi bước vào phòng, cậu gần như có thể nghe thấy tiếng vải sột soạt khi gã đàn ông nào cũng phải căng cứng người. Thực ra tôi khá bất ngờ khi chính ả xuất hiện ở đây. Chỉ là con gái của người con trai thứ ba, vốn chẳng có thực quyền gì trong cái gia tộc độc hại đó… Dù sao, giờ chúng ta bắt buộc phải làm việc với ả để tìm hiểu xem tại sao Jolgalgan lại tốn công tốn sức sát hại cha ả, cùng với mười kỹ sư mà ả khẳng định là không hề có mặt ở đó!” Bà khịt mũi. “Sẽ không dễ dàng đâu. Nếu thực sự là Jolgalgan ra tay, gã chẳng hề tham gia vào bất kỳ nhóm lợi ích khép kín nào cả. Mối thù với nhà Haza thì nhiều không kể xiết.”
+“Cô gái đó… Ha! Tôi đoán cậu bị ả mê hoặc rồi. Chẳng có gì ngạc nhiên. Mọi bộ phận trên cơ thể người phụ nữ đó đều đã qua chỉnh sửa. Lại thêm tin đồn rằng một số kẻ dòng họ Haza sở hữu mảnh ghép pheromone, tất nhiên không tinh vi bằng kỹ nữ hoàng cung, nhưng cũng mấp mé ngưỡng cấm của luật pháp. Mùi hương của nhà Haza có thể làm tê liệt lý trí của bất kỳ ai ở gần. Khi Fayazi bước vào phòng, cậu gần như có thể nghe thấy tiếng vải sột soạt khi gã đàn ông nào cũng phải căng cứng người. Thực ra tôi khá bất ngờ khi chính ả xuất hiện ở đây. Chỉ là con gái của người con trai thứ ba, vốn chẳng có thực quyền gì trong cái gia tộc độc hại đó… Dù sao, giờ chúng ta bắt buộc phải làm việc với ả để tìm hiểu xem tại sao Jolgalgan lại tốn công tốn sức sát hại cha ả, cùng với mười kỹ sư mà ả khẳng định là không hề có mặt ở đó!” Bà khịt mũi. “Sẽ không dễ dàng đâu. Nếu thực sự là Jolgalgan ra tay, ả cũng chẳng phải ngoại lệ duy nhất đâu. Mối thù với nhà Haza thì nhiều không kể xiết.”
 
 “Liệu Học sĩ cũng nằm trong số đó, thưa Trưởng quan?” tôi hỏi.
 
@@ -216,7 +216,7 @@ Nụ cười của bà giãn rộng thành một cú nhếch môi đầy ẩn ý
 
 “Họ đã sát hại người trợ lý tiền nhiệm của Học sĩ?”
 
-Trước sự ngạc nhiên của tôi, nụ cười của bà không hề nao núi. “Chuyện đó cũng không hoàn toàn đúng.”
+Trước sự ngạc nhiên của tôi, nụ cười của bà không hề nao núng. “Chuyện đó cũng không hoàn toàn đúng.”
 
 “Rốt cuộc điều gì mới không đúng? Việc nhà Haza ra tay, hay việc người trợ lý của Học sĩ bị sát hại?”
 
@@ -286,7 +286,7 @@ Tôi sững sờ, họng nghẹn đắng. Tôi nhìn sang Miljin, gã cũng đan
 
 Ana im lặng suy tính. Rồi bà thốt lên: “Thư từ!”
 
-“Bà mất trí rồi à?” tôi hỏi thẳng.
+“Sao cơ ạ?” tôi hỏi.
 
 “Thư từ! Tin tức liên lạc. Những lá thư! Đó chính xác là thứ chúng ta cần. Tin tức về vụ ám sát Blas chắc chắn đã đến tai cha cô ta ngay khi chúng ta bắt đầu điều tra ở Daretana. Vậy lão ta đã liên lạc với ai sau khi Blas chết? Gửi thư cho những ai? Nội dung là gì? Đó mới là thứ cậu phải đào xới cho bằng được.”
 

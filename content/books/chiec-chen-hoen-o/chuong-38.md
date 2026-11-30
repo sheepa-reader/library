@@ -4,7 +4,7 @@
 
 Tôi không kịp nhìn rõ Quỷ Ảnh ra tay bằng cách nào. Chuyển động của ả nhanh đến mức nhòe đi, chớp nhoáng như bóng ma vút qua khoảng tối. Nhưng rồi một tiếng thét xé ruột vang lên. Khi tôi ngoảnh lại, máu đã lênh láng khắp mặt sàn.
 
-Nữ binh sĩ Quân đoàn đứng bên trái ả gục xuống, máu từ cuống họng phun xối xả. Binh sĩ bên phải hớp lấy hớp để những luồng khí tàn héo, ho sặc sụa khi vết sẫm màu lan rộng trên ngực rồi quỵ sụp bằng cả hai đầu gối. Qua màn mưa máu, tôi thấy ả, một bóng đen với đôi mắt lạnh ngắt, chiếc còng tay tổ hợp của tôi vẫn đung đay ở một bên cổ tay. Tay còn lại lăm lăm thanh dao găm stiletto lưỡi mỏng như sợi tóc. Tôi không rõ ả giấu vũ khí ở đâu; ả di chuyển quá nhanh, vượt ngoài tầm mắt.
+Nữ binh sĩ Quân đoàn đứng bên trái ả gục xuống, máu từ cuống họng phun xối xả. Binh sĩ bên phải hớp lấy hớp để những luồng khí tàn héo, ho sặc sụa khi vết sẫm màu lan rộng trên ngực rồi quỵ sụp bằng cả hai đầu gối. Qua màn mưa máu, tôi thấy ả, một bóng đen với đôi mắt lạnh ngắt, chiếc còng tay tổ hợp của tôi vẫn đung đưa ở một bên cổ tay. Tay còn lại lăm lăm thanh dao găm stiletto lưỡi mỏng như sợi tóc. Tôi không rõ ả giấu vũ khí ở đâu; ả di chuyển quá nhanh, vượt ngoài tầm mắt.
 
 Miljin vung lưỡi kiếm xanh thẫm bổ gắt xuống, chém rạch mặt sàn làm bằng dây leo Fretvine dễ như cắt rơm rạ. Nhưng ả đã biến mất. Ả phóng người nhảy vọt, vạt áo dài uốn lượn theo cú né tránh hoàn hảo. Một ánh thép lóe lên. Binh sĩ Quân đoàn thứ ba gục xuống, ghim trên thân thể là hàng loạt lỗ thủng phun máu xối xả. Khắc Ký Sư của Fayazi gào lên điên loạn, nhoài người chui rúc tìm chỗ nấp, hai tay bịt chặt lấy tai.
 
@@ -76,7 +76,7 @@ Miljin cùng dàn binh sĩ Quân đoàn giăng thành hàng ngang, tuốt kiếm
 
 Quỷ Ảnh lao vút tới.
 
-Tôi tưởng ả đã phế bỏ vì độc tính Cỏ Vảy Kính, nhưng nhầm to. Ả tung người nhún nhảy qua đầu Miljin cùng hàng binh sĩ, đáp gạt ngay sau lưng họ, rồi xộc thẳng tới vị trí của Ana và tôi.
+Tôi tưởng ả đã phế bỏ vì độc tính Cỏ Vảy Kính, nhưng nhầm to. Ả tung người phóng vọt qua đầu Miljin cùng hàng binh sĩ, đáp gọn ngay sau lưng họ, rồi xộc thẳng tới vị trí của Ana và tôi.
 
 Tôi xô mạnh Ana ra sau, đem thân mình làm lá chắn chắn ngang gã sát thủ. Ả lao tới như một bóng ma đẫm máu, dịch bệnh và cuồng sát ộc ra từ mắt, mũi và họng.
 
@@ -102,7 +102,7 @@ Cơ thể tôi tiếp tục vận động theo bản năng.
 
 Tôi giật phắt thanh kiếm khỏi vai ả, vung lên cao rồi bổ xuống đanh thép.
 
-Cú chém trệch hướng đầy vụng về. Lưỡi kiếm không cắt đứt họng ả như tính toán, mà nện thẳng vào thái dương và hốc mắt. Gương mặt bết máu của ả chết khựng lại trong sự bàng hoàng đẫn đờ khi lưỡi thép xuyên qua hốc mắt, xé rách nhãn cầu. Tôi lặng đi vì kinh hãi nhìn con mắt bị vỡ nát thành thứ dịch sền sệch chảy dọc xuống má. Ả chớp nhẹ con mắt còn lại một lần duy nhất rồi gục trần xuống sàn, kéo văng thanh kiếm khỏi tay tôi.
+Cú chém trệch hướng đầy vụng về. Lưỡi kiếm không cắt đứt họng ả như tính toán, mà nện thẳng vào thái dương và hốc mắt. Gương mặt bết máu của ả chết khựng lại trong sự bàng hoàng đẫn đờ khi lưỡi thép xuyên qua hốc mắt, xé rách nhãn cầu. Tôi lặng đi vì kinh hãi nhìn con mắt bị vỡ nát thành thứ dịch sền sệch chảy dọc xuống má. Ả chớp nhẹ con mắt còn lại một lần duy nhất rồi gục hẳn xuống sàn, kéo văng thanh kiếm khỏi tay tôi.
 
 Fayazi lại bắt đầu gào thét điên dại. Tiếng chuông báo động rú lên liên hồi, hối thúc sự hoảng loạn, bắt tháo chạy, thúc giục di tản và cầu nguyện. Vashta đang gào lên điều gì đó, nhưng đầu óc tôi đã hoàn toàn tê liệt.
 

@@ -8,13 +8,13 @@ Khi tôi dứt lời, căn phòng rơi vào khoảng lặng ngột ngạt giữa
 
 “Cậu làm tốt lắm, Din,” Anagosa Dolabra khẽ cất lời. “Quan sát và ghi nhận được như thế là rất sắc sảo… Càng đáng khen hơn khi cậu không sập bẫy cám dỗ của Fayazi.” Bà lắc đầu, lộ rõ vẻ ghê tởm. “Chủ nghĩa hoài nghi luôn là bình phong đắc lực của những kẻ suy đồi. Chúng rêu rao rằng thế gian này vốn mục ruỗng và dối trá, để rồi tự cho mình quyền đắm chìm vào tội ác, bởi thêm một chút bất công thì có hề gì? Cậu rất tỉnh táo khi bịt tai trước những lời lẽ độc hại đó.” Bà ngưng lại giây lát rồi tiếp tục: “Giờ thì, nhắc lại cho tôi loạt câu hỏi đầu tiên của Fayazi Haza.”
 
-Tôi hít sâu rồi thuật lại: “Cô đã tìm thấy gì chưa? Dolabra đã tìm thấy gì chưa? Bất cứ thứ gì?”
+Tôi hít sâu rồi thuật lại: “Cậu đã tìm thấy gì chưa? Dolabra đã tìm thấy gì chưa? Bất cứ thứ gì?”
 
 “Ta hiểu rồi… Còn loạt câu hỏi thứ hai?”
 
 Tôi lặp lại: “Học sĩ của cô biết gì về cha tôi? Ông ấy đã làm gì? Cô ta biết gì về ông ấy và Taqtasa Blas?”
 
-“Phải… và ngay khoảnh khắc đó, trước khi cậu đi kiểm tra tường biển, cô ta mời cậu dùng bữa, nhưng cậu từ chối,” Anagosa Dolabra nói. “Đúng chứ? Và rồi cô ta…”
+“Phải… và ngay khoảnh khắc đó, trước khi cậu đi kiểm tra tường bao, cô ta mời cậu dùng bữa, nhưng cậu từ chối,” Anagosa Dolabra nói. “Đúng chứ? Và rồi cô ta…”
 
 Tôi gật đầu. “Cô ta lộ rõ vẻ kinh hãi. Một sự sợ hãi tột cùng, như thể nhận ra mình vừa phạm phải một sai lầm chết người. Dù tôi chưa rõ đó là gì, thưa Trưởng quan, nhưng nét mặt đó vẫn nguyên vẹn khi tôi nhìn thấy cô ta lần cuối trên đỉnh cầu thang.”
 

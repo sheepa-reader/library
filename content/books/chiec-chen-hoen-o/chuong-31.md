@@ -26,7 +26,7 @@ Ana im lặng chờ đợi. Tôi đứng phía sau, chắp tay sau lưng, dốc 
 
 “Tôi đi theo anh ấy,” Kalista nói. “Hắn mới là kẻ có thiệp mời. Nên chắc chắn là có. Ít nhất là thân thiết hơn tôi.”
 
-Ana gật đầu. Con rết tiết lộ thông tin cho nhà Haza đã lộ diện. “Tốt lắm. Giờ thì, hãy mô tả lại toàn bộ bữa tiệc đó đi, Kalista,” Ana dồn ép. “Cô đi những đâu, giáp mặt những ai, và chính xác vào lúc nào?”
+Ana gật đầu. Kẻ tiết lộ thông tin cho nhà Haza đã lộ diện. “Tốt lắm. Giờ thì, hãy mô tả lại toàn bộ bữa tiệc đó đi, Kalista,” Ana dồn ép. “Cô đi những đâu, giáp mặt những ai, và chính xác vào lúc nào?”
 
 Kalista bắt đầu khai báo. Tôi tập trung cao độ, hít một hơi sâu từ lọ tinh dầu khai tâm phảng phất hương bạc hà, ghi nhớ không bỏ sót một từ.
 
@@ -119,7 +119,7 @@ Một khoảng lặng căng thẳng bao trùm phòng điều tra.
 
 “Tôi đã làm điều tra viên cho Bộ Tư pháp ở cái thành phố này quá lâu để không nhận ra điều đó. Nhà Haza sẽ tìm cách tấn công bà. Bà có thể nghĩ đây là nước đi thản nhiên của họ, đến đây thông báo về một vụ sát hại bị che giấu ngay trên bàn đàm phán, nhưng chắc chắn họ còn giấu những âm mưu khác.”
 
-“Ông thực sự phải nhắc cho tôi nhớ sao, Tuwey,” Ana nói, “rằng trong số tất cả mọi người, nhà Haza vốn là kẻ có bản tính thích bày mưu tính kế?”
+“Ông thực sự phải nhắc cho tôi nhớ sao, Uhad,” Ana nói, “rằng trong số tất cả mọi người, nhà Haza vốn là kẻ có bản tính thích bày mưu tính kế?”
 
 “Một điểm hợp lý. Giờ thì, bà có muốn nghe… bà đã nói thế nào với cậu Kol trẻ tuổi ở đây nhỉ… toàn bộ sự thật không? Tôi không neo giữ ký ức đó bằng mùi hương, nên những gì tôi cung cấp có thể sẽ hơi rời rạc đấy.”
 
@@ -258,7 +258,7 @@ Ana nghiêng đầu. “Lạ thật… Chỉ huy Blas có bao giờ can thiệp 
 
 “Blas ư?” Nusis hỏi lại, vẻ mặt kinh ngạc. “Không. Không, theo tôi biết thì không. Sao bà lại hỏi vậy?”
 
-“Chỉ tò mò thôi,” Ana đáp, khẽ cười mệt mỏi. “Tuy nhiên, còn một điểm nữa khiến tôi lưu tâm… Cô vừa nhắc rằng có vài Lãnh hạt đã đưa ra những lời phản đối bất thường đối với phương thuốc trị Cỏ Vảy Kính.”
+“Chỉ tò mò thôi,” Ana đáp, khẽ cười mệt mỏi. “Tuy nhiên, còn một điểm nữa khiến tôi lưu tâm… Cô vừa nhắc rằng có vài Lãnh hạt đã chuẩn bị sẵn những lời phản đối bất thường đối với phương thuốc trị Cỏ Vảy Kính.”
 
 “Vâng?” Nusis đáp.
 

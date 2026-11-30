@@ -32,7 +32,7 @@ Cô ta nhổ toẹt một bãi nước bọt đanh gọn xuống đất khiến 
 
 Cả đội thúc ngựa phi thẳng về hướng đông, xé gió băng qua Bình nguyên Đại Hải Trình theo lộ trình dẫn tới trạm xá tiền tiêu mấy ngày trước. Tuy nhiên, tốc độ hành quân nhanh chóng bị chặn đứng. Con lộ huyết mạch phía đông nghẽn đặc các đoàn xe kéo, ngựa, bò, và những con lười cường hoá khổng lồ, tất cả đang oằn mình vận chuyển khí tài khổng lồ hướng về tường biển. Xác thực hơn là các bộ phận tháo rời của một cỗ máy chiến tranh đồ sộ. Ban đầu, tôi ngỡ đó là hệ thống đường ống uốn cong khổng lồ trên rơ-moóc tải nặng, nhưng sự thật nhanh chóng lộ diện.
 
-Đó là một khẩu đại pháo. Từng đốt nòng pháo thép đen trườn đi chậm chạp về phía chân trời mù mịt. Một cỗ pháo diệt kích khổng lồ và phức tạp vượt ngoài sức tưởng tượng của bất kỳ bộ óc bình thường nào.
+Đó là một khẩu đại pháo. Từng đốt nòng pháo thép đen trườn đi chậm chạp về phía chân trời mù mịt. Một cỗ pháo diệt khổng lồ và phức tạp vượt ngoài sức tưởng tượng của bất kỳ bộ óc bình thường nào.
 
 “Khủng khiếp thật,” tôi thì thầm. “Pháo diệt khổng lồ. Đúng như lời Đại úy Strovi.”
 
@@ -142,7 +142,7 @@ Kitlan và Miljin dẫn đầu, thúc ngựa nhưng vẫn cẩn trọng bám sá
 
 Tôi đội mũ, bóp chốt định vị. Thế giới xung quanh lập tức ngột ngạt, nóng hổi và tối sầm. Lớp bong bóng kính dày khiến tầm nhìn bị biến dạng. Tôi chỉ hy vọng mình không mất phương hướng rồi bỏ mạng giữa vùng đất thảm họa này.
 
-Kitlan vẫy tay. Cả đội tiếp tục áp sát bóng người đang lê bước qua vùng hoang vu chết chóc. Ở cự cự ly gần, kích thước đồ sộ của mục tiêu mới thực sự gây ngột thở. Hắn khổng lồ, cao gần gấp rưỡi tôi, bề ngang rộng bằng ba người tôi gộp lại, mà tôi vốn không phải kẻ nhỏ con. Tấm lưng bọc đồ đen của hắn rộng như thùng xe ngựa; đôi bốt cày xới cỏ bùn, nện xuống mặt Đồng bằng những tiếng thịch nặng trịch.
+Kitlan vẫy tay. Cả đội tiếp tục áp sát bóng người đang lê bước qua vùng hoang vu chết chóc. Ở cự ly gần, kích thước đồ sộ của mục tiêu mới thực sự gây ngột thở. Hắn khổng lồ, cao gần gấp rưỡi tôi, bề ngang rộng bằng ba người tôi gộp lại, mà tôi vốn không phải kẻ nhỏ con. Tấm lưng bọc đồ đen của hắn rộng như thùng xe ngựa; đôi bốt cày xới cỏ bùn, nện xuống mặt Đồng bằng những tiếng thịch nặng trịch.
 
 Hắn đang chảy máu. Máu ứa ra từ một vết thương bí ẩn trước ngực. Tôi nhìn thấy từng giọt máu đỏ thẫm liên tục nhỏ xuống từ khoảng giữa hai đầu gối, vạch thành những vệt dài rùng rợn xuống tận bắp chân.
 
@@ -238,7 +238,7 @@ Tôi phóng tầm mắt về phía bắc, hướng mà Ditelus vừa kéo lê nh
 
 “Chúng ta phải thiêu hủy mầm bệnh này trước đã, thưa Đại úy!” Kitlan vội vã can. “Đó là quy định bắt buộc!”
 
-“Thế thì để vài đứa ngoan ngoãn ở lại dọn dẹp. Số còn lại biến ngay, mẹ kiếp!” Gã ngoảnh lại, gầm qua vai.
+“Thế thì để vài đứa ngoan ngoãn ở lại dọn dẹp. Số còn lại theo tôi ngay, mẹ kiếp!” Gã ngoảnh lại, gầm qua vai.
 
 
 

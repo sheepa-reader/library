@@ -18,7 +18,7 @@ Bà hít một hơi thật sâu, lồng ngực phập phồng như thể vừa t
 
 Bà bắt đầu dồn dập tung ra những câu hỏi kỳ quái. Tôi mất bao nhiêu bước chân để đi hết căn nhà? Gennadios thuận tay trái hay tay phải? Uxos có vết sẹo đặc trưng nào trên tay không? Có dấu vết đất mới bị xới lên ở rìa tường trang viên, kiểu như lớp mùn ẩm ướt bị lật ngược dưới gót một đôi ủng thô bạo vừa đi qua?
 
-Với mỗi câu hỏi, mùi kiềm đặc trưng lại xộc lên mũi tôi, đi kèm một cơn rung chấn nhè nhẹ ngay sau hốc mắt. Những câu trả lời tuôn ra khỏi miệng trơn tru, lạnh lùng như một phản xạ nôn mửa: tám mươi chín bước chân; Gennadios đặt tay phải lên trên tay trái khi khoanh tay trước ngực, gã thuận tay phải; Uxos có hai vết sẹo trắng, mỏng dính trên khớp ngón cái tay phải, các khớp ngón tay lão bầm tím chỉ vì những vết chai lâu ngày bị nứt nẻ; và không, chẳng có lớp mùn nào bị xới tung, ngoại trừ vài vệt xáo trộn nhỏ do một con chim hoét bới tìm mồi.
+Với mỗi câu hỏi, mùi kiềm đặc trưng lại xộc lên mũi tôi, đi kèm một cơn rung chấn nhè nhẹ ngay sau hốc mắt. Những câu trả lời tuôn ra khỏi miệng trơn tru, lạnh lùng như một phản xạ nôn mửa: tám mươi chín bước chân; Gennadios đặt tay phải lên trên tay trái trong lòng, bà ta thuận tay phải; Uxos có hai vết sẹo trắng, mỏng dính trên khớp ngón cái tay phải, các khớp ngón tay lão bầm tím chỉ vì những vết chai lâu ngày bị nứt nẻ; và không, chẳng có lớp mùn nào bị xới tung, ngoại trừ vài vệt xáo trộn nhỏ do một con chim hoét bới tìm mồi.
 
 Bà im lặng. Sự im lặng kéo dài đến nghẹt thở. Rồi bà cất tiếng: “Cảm ơn vì những chi tiết đó, Din.” Những ngón tay bà khẽ giật trong nếp gấp của vạt váy. “Gia tộc Haza… Cậu không biết họ là ai đúng không?”
 
@@ -46,7 +46,7 @@ Bản đồ Đế quốc lập tức hiện rõ trong đầu tôi: một bánh x
 
 “Nó… nó mọc xuyên từ bên trong cơ thể người sao, thưa Học sĩ?” tôi kinh ngạc hỏi.
 
-“Chính xác, Din. Tốt lắm! Hầu hết các bụi cỏ ký sinh có thể cắt bỏ bằng phẫu thuật, nhưng một số trường hợp khác… chà, họ không may mắn được như thế. Bào tử của loài cỏ này thậm chí còn tìm cách bám rễ, phát triển trên cả tường và cửa làm bằng giấy dương xỉ, thứ vật liệu mà như cậu đã nhận xét rất chính xác, vốn có khả năng kháng nấm mốc cực tốt. Phần lớn các tấm giấy dương xỉ sẽ tự thối rữa và chuyển sang màu đen để ngăn bào tử cắm rễ. Chỉ cần Cỏ Vảy Kính xuất hiện gần đó, vách giấy dương xỉ sẽ nổi đốm đen chỉ trong vài giờ. Nhưng…” Bà đứng dậy, bắt đầu đi lại trong căn nhà gỗ nhỏ của mình. “Tôi chưa từng nghe nói Cỏ Vảy Kính có thể phát triển bùng phát một cách cuồng sát đến mức này. Càng chưa từng nghe đến chuyện nó đủ sức tàn phá cả trần nhà lẫn tường kiên cố. Biến thể này rất khác… và nguy hại hơn gấp bội.”
+“Chính xác, Din. Tốt lắm! Hầu hết các bụi cỏ ký sinh có thể cắt bỏ bằng phẫu thuật, nhưng một số trường hợp khác… chà, họ không may mắn được như thế. Bào tử của loài cỏ này thậm chí còn tìm cách bám rễ, phát triển trên cả tường và cửa làm bằng giấy dương xỉ, thứ vật liệu mà như cậu đã nhận xét rất chính xác, vốn có khả năng kháng nấm mốc cực tốt. Phần lớn các tấm giấy dương xỉ sẽ tự thối rữa và chuyển sang màu đen để ngăn bào tử cắm rễ. Chỉ cần Cỏ Vảy Kính xuất hiện gần đó, vách giấy dương xỉ sẽ nổi đốm đen chỉ trong vài giờ. Nhưng…” Bà đứng dậy, bắt đầu đi lại trong căn nhà nhỏ của mình. “Tôi chưa từng nghe nói Cỏ Vảy Kính có thể phát triển bùng phát một cách cuồng sát đến mức này. Càng chưa từng nghe đến chuyện nó đủ sức tàn phá cả trần nhà lẫn tường kiên cố. Biến thể này rất khác… và nguy hại hơn gấp bội.”
 
 “Bà đã từng giáp mặt loài cây này bao giờ chưa, thưa Học sĩ?” tôi hỏi.
 

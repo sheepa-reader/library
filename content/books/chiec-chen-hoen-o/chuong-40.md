@@ -18,13 +18,13 @@ Tôi bước tới, nép mình sau lưng Học sĩ Dolabra, thầm hy vọng mù
 
 “Fayazi?” Tôi kinh ngạc. “Ả ta sẽ tiếp quản toàn bộ gia tộc Haza sao?”
 
-Thống lĩnh Vashta nhếch vai đầy lạnh lùng. “Ả đã giao nộp toàn bộ thư từ mật thư của đám trưởng tộc, bằng chứng đao phủ không thể chối cãi. Đất đai nhà Haza là mồi ngon vô giá, buộc phải có kẻ đứng ra quản lý. Tốt nhất là giao cho một con rối mà chúng ta dễ dàng giật dây. Thời gian sẽ trả lời tất cả. Nhưng chiến thắng ở vết nứt chỉ là sự khởi đầu cho một mớ bòng bong kéo dài. Đáng tiếc, chúng ta vẫn chưa tìm thấy độc bản phương thuốc chữa Cỏ Vảy Kính thật sự. Có được nó, chúng ta đã đập tan kẻ thù trong chớp mắt. Chúng ta sẽ tiếp tục xới tung mọi thứ, dù hy vọng mong manh.”
+Thống lĩnh Vashta nhếch vai đầy lạnh lùng. “Ả đã giao nộp toàn bộ mật thư của đám trưởng tộc, bằng chứng đao phủ không thể chối cãi. Đất đai nhà Haza là mồi ngon vô giá, buộc phải có kẻ đứng ra quản lý. Tốt nhất là giao cho một con rối mà chúng ta dễ dàng giật dây. Thời gian sẽ trả lời tất cả. Nhưng chiến thắng ở vết nứt chỉ là sự khởi đầu cho một mớ bòng bong kéo dài. Đáng tiếc, chúng ta vẫn chưa tìm thấy độc bản phương thuốc chữa Cỏ Vảy Kính thật sự. Có được nó, chúng ta đã đập tan kẻ thù trong chớp mắt. Chúng ta sẽ tiếp tục xới tung mọi thứ, dù hy vọng mong manh.”
 
 “Dù vậy, đã có tin đồn từ Thánh điện Hoàng gia,” Học sĩ Uhad hạ thấp giọng. “Hoàng đế chuẩn bị tước bỏ mọi đặc quyền của nhà Haza, và có thể là toàn bộ giới quý tộc.”
 
 Tôi liếc sang Học sĩ Dolabra. Bà vẫn im lìm tuyệt đối, lưng tựa lệch trên ghế, đầu hơi gục xuống. Một gương mặt lạnh như đá, hoàn toàn bất động.
 
-“Hệ thống bảo trợ đó rất khó bị xóa bỏ,” Vashta nói, “nhưng chúng ta sẽ đập tan nó. Sẽ còn nhiều sĩ quan phản bội như Blas ẩn nấp trong hàng ngũ. Để chứng minh sự sắt đá của Hoàng đế, một quan chức cao cấp từ Bộ Tư pháp sắp hạ giáng xuống Lãnh hạt này. Đã gần nửa thế kỷ qua, Lãnh hạt mới lại đón một nhân vật quyền lực như vậy. Hắn chưa đưa ra sắc lệnh, nhưng thừa nhận mục tiêu là bóc tách từng vòi ốc bạch độc hại của nhà Haza ra khỏi các Bộ ngành.”
+“Hệ thống bảo trợ đó rất khó bị xóa bỏ,” Vashta nói, “nhưng chúng ta sẽ đập tan nó. Sẽ còn nhiều sĩ quan phản bội như Blas ẩn nấp trong hàng ngũ. Để chứng minh sự sắt đá của Hoàng đế, một quan chức cao cấp từ Bộ Tư pháp sắp hạ giáng xuống Lãnh hạt này. Đã gần nửa thế kỷ qua, Lãnh hạt mới lại đón một nhân vật quyền lực như vậy. Hắn chưa đưa ra sắc lệnh, nhưng thừa nhận mục tiêu là bóc tách từng vòi bạch tuộc độc hại của nhà Haza ra khỏi các Bộ ngành.”
 
 Tôi không giấu nổi sự bàng hoàng. Bọn quan chức cấp cao trong Đế quốc là những kẻ quái thai giống như thần thánh: đúng như Fayazi từng tiết lộ, chúng không bao giờ già đi mà chỉ không ngừng to lớn ra. Nhiều kẻ trướng to như gã khổng lồ, khiến việc di chuyển trở thành gánh nặng. Có những kẻ đã sống hàng thế kỷ. Việc một con quái vật quyền lực như thế đang áp sát Lãnh hạt làm tôi lạnh sống lưng.
 
@@ -48,7 +48,7 @@ Một khoảng lặng ngột ngạt và căng thẳng bao trùm căn phòng.
 
 “Bà… đừng nói là bà muốn gạt Jolgalgan ra khỏi danh sách đấy chứ?” Vashta nhíu mày.
 
-“Ồ, Jolgalgan vương tội sâu như quỷ dữ, nhưng ả không bao giờ đơn độc,” Ana phản biện. “Sự thật đó đã phơi bày ngay từ đầu. Thứ nhất, nắm bắt chi tiết đường đi nước bước của Chỉ huy Blas là điều một đại úy Bộ Sinh dược nằm mơ cũng không tới lượt. Thứ hai, vấn đề hậu cần và vận chuyển số nấm Kirpis. Tôi đã từng chỉ ra điểm vô lý này cho ngài, thưa Thống lĩnh.”
+“Ồ, Jolgalgan vương tội sâu như quỷ dữ, nhưng ả không bao giờ đơn độc,” Ana phản biện. “Sự thật đó đã phơi bày ngay từ đầu. Thứ nhất, nắm bắt chi tiết đường đi nước bước của Chỉ huy Blas là điều một đại úy Bộ Sinh dược nằm mơ cũng không tới lượt. Thứ hai, vấn đề hậu cần và vận chuyển số nấm vược đen. Tôi đã từng chỉ ra điểm vô lý này cho ngài, thưa Thống lĩnh.”
 
 “Phải…” Vashta gật đầu, ánh mắt tối sầm. “Bà từng nói nghi ngờ có kẻ thứ hai xuất hiện tại yến tiệc nhà Haza, kẻ đã quăng mớ nấm độc vào lò sưởi để đánh lạc hướng tất cả.”
 
@@ -81,7 +81,7 @@ Uhad im bặt.
 
 “Bà ta lọt vào mắt xanh của Kaygi Haza,” bà bóc trần từng lớp sự thật. “Và tôi đoán trong một bữa tiệc thác loạn nào đó, bà ta đã vô tình nghe lỏm được… một vài điều. Một lời lỡ miệng bâng quơ đã thôi thúc bà ta bắt đầu đào bới dữ liệu trong Bộ ngành của mình, dò hỏi khắp nơi, xâu chuỗi từng mảnh ghép. Sau đó, bà ta tìm đến ông. Dù gì đi nữa, một tội ác tày trời đã diễn ra, và ông là một sĩ quan của Bộ. Nhưng ông có thể làm được gì? Chẳng làm được gì cả. Nếu vội vã đưa vụ này ra ánh sáng, gia tộc Haza sẽ nghiền nát ông. Thế nhưng khi ấy, Uhad à, ông đã quá già. Thân xác thì rệu rã vì bệnh tật. Quỹ thời gian chẳng còn bao lâu. Vậy còn cách nào tuyệt vời hơn để kết thúc cuộc đời bằng việc quét sạch lũ ác quỷ mà ông đã trơ mắt nhìn chúng tiệc tùng, chém giết và vơ vét ngay trong lãnh hạt của mình?”
 
-“Ông đã vạch sẵn mưu mô. Ông câu kết với Jolgalgan và lôi kéo cả Ditelus, một người Oypati khác. Dù hơi phiền toái khi Jolgalgan đòi hỏi một sự trừng phạt mang tính biểu tượng, muốn hạ sát chúng bằng chính thứ dịch bệnh đã xóa sổ Oypat… nhưng ông vẫn dàn xếp êm đẹp. Ông tận dụng mạng lưới tình báo và quyền hạn của mình để lần ra dấu vết của Blas, rồi chỉ đạo Jolgalgan xử lý hắn. Với Kaygi Haza thì nan giải hơn, nhưng ông cũng đã ra tay trợ giúp, đúng chứ? Vào hôm diễn ra bữa tiệc, ông chỉ xuất hiện chớp nhoáng, vừa đủ để ném một cây nấm Blackperch vào đống lửa, tạo ra một màn khói che mắt hoàn hảo để Jolgalgan lẻn vào tẩm độc bồn tắm của hắn.”
+“Ông đã vạch sẵn mưu mô. Ông câu kết với Jolgalgan và lôi kéo cả Ditelus, một người Oypati khác. Dù hơi phiền toái khi Jolgalgan đòi hỏi một sự trừng phạt mang tính biểu tượng, muốn hạ sát chúng bằng chính thứ dịch bệnh đã xóa sổ Oypat… nhưng ông vẫn dàn xếp êm đẹp. Ông tận dụng mạng lưới tình báo và quyền hạn của mình để lần ra dấu vết của Blas, rồi chỉ đạo Jolgalgan xử lý hắn. Với Kaygi Haza thì nan giải hơn, nhưng ông cũng đã ra tay trợ giúp, đúng chứ? Vào hôm diễn ra bữa tiệc, ông chỉ xuất hiện chớp nhoáng, vừa đủ để ném một cây nấm vược đen vào đống lửa, tạo ra một màn khói che mắt hoàn hảo để Jolgalgan lẻn vào tẩm độc bồn tắm của hắn.”
 
 Bà khẽ bật cười khẩy. “Thế nhưng vết nứt định mệnh xuất hiện. Mười Công binh thiệt mạng. Và ông nhận ra kế hoạch tinh vi của mình đã trượt khỏi tầm kiểm soát. Rồi vận may trớ trêu ập đến, ông được chỉ định làm trưởng ban điều tra về chính vụ án do mình chủ mưu! Quá dễ dàng để ông lái hướng điều tra sang bất cứ ngõ ngách nào miễn là không chạm tới ông. Âm mưu phá tường chắn biển, phục kích ám sát Công binh… dựng lên bất cứ thứ gì cốt để không lần ra sảnh đường nhà Haza và sự hiện diện ngắn ngủi của ông tại đó.”
 
@@ -95,7 +95,7 @@ Uhad khẽ thở hắt ra một hơi. “Nhưng… rồi cô lại xuất hiện
 
 Uhad nhắm chặt mắt. Một khoảng lặng nặng nề, ngột ngạt nuốt chửng căn phòng.
 
-“Ông có muốn tự bào chữa gì không?” Ana gằn từng chữ. “Hay muốn Din sục sạo vào phòng ông, lôi ra liều thuốc giải cùng toàn bộ lũ độc dược kinh kẹp mà ông giấu giếm?”
+“Ông có muốn tự bào chữa gì không?” Ana gằn từng chữ. “Hay muốn Din sục sạo vào phòng ông, lôi ra liều thuốc giải cùng toàn bộ lũ độc dược kinh tởm mà ông giấu giếm?”
 
 “Hắn thậm chí chẳng buồn giấu giếm…” Uhad thì thào, giọng run rẩy. “Bà tin nổi không?”
 

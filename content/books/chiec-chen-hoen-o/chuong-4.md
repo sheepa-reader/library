@@ -120,7 +120,7 @@ Vì đây không phải là một câu hỏi, tôi im lặng.
 
 “Theo đúng chỉ thị của trưởng quan, thưa ngài.”
 
-“Thế thì tại sao ta lại nhận được hàng tá lời phàn nàn chính thức,” hắn nói, “từ một vài nhân vật đáng kính hả Kol? Họ nói rằng mày chẳng làm nên tích sự gì cả! Bởi vì nghe có vẻ như mày, giống như mọi khi, lại phá hỏng mọi chuyện đến mức không thể cứu vãn nổi!”
+“Thế thì tại sao ta lại nhận được hàng tá lời phàn nàn chính thức,” hắn nói, “từ một vài nhân vật đáng kính hả, Kol? Họ nói rằng mày chẳng làm nên tích sự gì cả! Bởi vì nghe có vẻ như mày, giống như mọi khi, lại phá hỏng mọi chuyện đến mức không thể cứu vãn nổi!”
 
 Khuôn mặt của Quản gia Gennadios thoáng qua trong ký ức tôi.
 
@@ -160,7 +160,7 @@ Hắn bắt đầu đi vòng quanh tôi trong phạm vi hẹp. Cảnh tượng n
 
 Máu trong người tôi sôi lên. Sẽ tuyệt vời biết bao nếu được cắm một con dao vào một bên mắt ti hí của Thalamis.
 
-“Thế rồi,” Thalamis nói tiếp, “Hội đồng Bảo tồn bổ nhiệm một Học sĩ điều tra của Bộ Tư pháp đến Lãnh hạt Daretana. Và bà ta yêu cầu một Khắc Ký Sư. Một vị trí chuyên biệt, đòi hỏi một Thăng Hoa Thể tài năng xuất chúng để đảm nhận. Nhưng rồi… tại sao, đột nhiên từ đâu ra, tên Thăng Hoa Thể trẻ tuổi này lại nghênh ngang bước vào và đạt điểm số cao nhất trong kỳ thi của Bộ Tư pháp? Một màn thể hiện phi thường đến mức kinh ngạc, đến nỗi người ta phải bắt hắn làm một bài kiểm tra khác của Bộ Tư pháp để xác nhận xem đó có phải là thực lực hay không. Và một lần nữa, hắn lại đạt điểm tối đa. Thế là, Học sĩ điều tra đó đã chọn hắn. Ta định nói chuyện này thật đáng chú ý… nhưng đó không phải là từ chính xác, đúng không? Ta nghĩ từ đúng hơn phải là không thể tin nổi. Hoặc có lẽ là bất khả thi.”
+“Thế rồi,” Thalamis nói tiếp, “Thượng viện bổ nhiệm một Học sĩ điều tra của Bộ Tư pháp đến Lãnh hạt Daretana. Và bà ta yêu cầu một Khắc Ký Sư. Một vị trí chuyên biệt, đòi hỏi một Thăng Hoa Thể tài năng xuất chúng để đảm nhận. Nhưng rồi… tại sao, đột nhiên từ đâu ra, tên Thăng Hoa Thể trẻ tuổi này lại nghênh ngang bước vào và đạt điểm số cao nhất trong kỳ thi của Bộ Tư pháp? Một màn thể hiện phi thường đến mức kinh ngạc, đến nỗi người ta phải bắt hắn làm một bài kiểm tra khác của Bộ Tư pháp để xác nhận xem đó có phải là thực lực hay không. Và một lần nữa, hắn lại đạt điểm tối đa. Thế là, Học sĩ điều tra đó đã chọn hắn. Ta định nói chuyện này thật đáng chú ý… nhưng đó không phải là từ chính xác, đúng không? Ta nghĩ từ đúng hơn phải là không thể tin nổi. Hoặc có lẽ là bất khả thi.”
 
 Tôi tập trung vào nhịp thở, vào tư thế đứng, vào bất cứ thứ gì ngoại trừ khuôn mặt đang vặn vẹo trước mắt.
 

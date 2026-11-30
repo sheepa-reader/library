@@ -56,7 +56,7 @@ Kèm một tiếng càu nhàu, Miljin tháo đai bao kiếm bên hông và nhìn
 
 Tôi sững sờ nhìn bao kiếm, chuôi kiếm cơ khí lấp lánh phản chiếu ánh sáng tàn tạ của ngọn lửa thiêu.
 
-“Ta sẽ không ở lại Bộ Tư pháp nữa đâu, Kol,” Miljin nói. “Nơi này không còn dành cho ta. Ta sẽ quay về với Quân đoàn, về với những gì ta hiểu rõ nhất. Những bức tường, lũ thủy quái, pháo bắn đá và đại dương.”
+“Ta sẽ không ở lại Bộ Tư pháp nữa đâu, Kol,” Miljin nói. “Nơi này không còn dành cho ta. Ta sẽ quay về với Quân đoàn, về với những gì ta hiểu rõ nhất. Những bức tường, lũ thủy quái, cự pháo và đại dương.”
 
 “Thưa Đại úy, tôi…”
 

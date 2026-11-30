@@ -8,7 +8,7 @@ Chúng tôi thúc ngựa quay về thành Talagray trong bầu không khí đặ
 
 “Ý ngài là sao, Đại úy?” Tôi hỏi.
 
-“Mấy cái trò luồn lách quỷ quyệt này,” gã siết ngón tay, vỗ mạnh lên chuôi kiếm. “Xưa kia, giữ gìn trật tự ở đây chỉ cần dựa vào thép lạnh. Cho đến khi toàn bộ trật tự bị đảo lộn. Ý tôi là, nơi này từng là một pháo đài quân sự thuần túy. Nhưng rồi Đế quốc đánh hơi thấy mùi lợi nhuận, chúng nhét tiền bẩn vào mọi ngóc ngách, biến tướng tất cả. Mọi thứ phình to ra, phức tạp và thối rữa. Giờ thì lũ quan trên lại cần những bộ óc non nớt như cậu… quỷ tha ma bắt, tôi chịu không biết trong sọ cậu đang toan tính cái gì nữa, nhóc con.”
+“Mấy cái trò luồn lách quỷ quyệt này,” gã siết ngón tay, vỗ mạnh lên chuôi kiếm. “Xưa kia, giữ gìn trật tự ở đây chỉ cần dựa vào thép lạnh. Cho đến khi toàn bộ mọi người đều chịu vào khuôn phép. Ý tôi là, nơi này từng là một pháo đài quân sự thuần túy. Nhưng rồi Đế quốc đánh hơi thấy mùi lợi nhuận, chúng nhét tiền bẩn vào mọi ngóc ngách, biến tướng tất cả. Mọi thứ phình to ra, phức tạp và thối rữa. Giờ thì lũ quan trên lại cần những bộ óc non nớt như cậu… quỷ tha ma bắt, tôi chịu không biết trong sọ cậu đang toan tính cái gì nữa, nhóc con.”
 
 Tôi liếc nhìn góc nghiêng sắc lạnh của gã. “Vậy ra… ngài không phải…”
 
@@ -16,7 +16,7 @@ Tôi liếc nhìn góc nghiêng sắc lạnh của gã. “Vậy ra… ngài kh�
 
 “Trưởng quan Ana từng khẳng định ngài là một anh hùng chiến tranh, thưa Đại úy,” tôi trầm giọng.
 
-Gã bật cười khẩy, âm thanh khô khốc như tiếng kim loại rỉ sét cọ vào nhau. “Chiến tranh là trò hề trớ trêu nhất trần đời, nhóc ạ. Khi họng súng gầm vang, cậu chẳng biết rốt cuộc chuyện quái quỷ gì đang diễn ra, đến khi khói súng tan rẫy, những kẻ đứng ngoài lại dành cả phần đời còn lại để vẽ ra cho cậu xem cậu đã giết chóc thế nào.” Gã hất cằm về phía những tháp canh vươn cao sừng sững của Talagray. “Thành phố này không cần thêm anh hùng rỗng tuếch. Nó cần những bộ óc quỷ quyệt biết bày mưu giăng bẫy. Giống như Học sĩ Dolabra của cậu. Bất chấp việc bà ta đã đạp trúng đuôi không ít kẻ nắm quyền sinh sát.”
+Gã bật cười khẩy, âm thanh khô khốc như tiếng kim loại rỉ sét cọ vào nhau. “Chiến tranh là trò hề trớ trêu nhất trần đời, nhóc ạ. Khi chiến trận nổ ra, cậu chẳng biết rốt cuộc chuyện quái quỷ gì đang diễn ra, đến khi tàn cuộc, người đời lại dành cả phần đời còn lại của cậu để kể cho cậu nghe cậu đã làm những gì.” Gã hất cằm về phía những tháp canh vươn cao sừng sững của Talagray. “Thành phố này không cần thêm anh hùng rỗng tuếch. Nó cần những bộ óc quỷ quyệt biết bày mưu giăng bẫy. Giống như Học sĩ Dolabra của cậu. Bất chấp việc bà ta đã đạp trúng đuôi không ít kẻ nắm quyền sinh sát.”
 
 “Bà ấy chọc giận ai cơ?”
 
@@ -44,7 +44,7 @@ Cảm giác ớn lạnh bò dọc sống lưng. Tôi nhìn thẳng vào mắt g�
 
 Cơ tim tôi giật thót. Một khoảng trống logic chết người bấy lâu nay giờ mới lộ diện. Tôi chưa từng bận tâm chất vấn điều này, mặc định rằng trợ lý cũ của bà ta đã ở lại tổng bộ.
 
-“Tin mật nội bộ rò rỉ thế này,” Miljin hạ giọng thì thào, sát khí ẩn hiện trong từng âm tiết. “Tên phụ tá điều tra tiền nhiệm của Học sĩ Dolabra đã ‘xui xẻo’ tự đâm ngực mình vào một lưỡi kiếm găm độc. Nếu đứng ở vị trí của cậu, nhóc con, tôi sẽ vắt kiệt sức học cách giết người để tự vệ, và tốt nhất là nên mọc thêm mắt sau gáy.” Gã nhổ toẹt một bãi nước bọt xuống bụi đường khô khốc, rồi ngước nhìn bầu trời. “Nếu muốn tận mắt thấy thứ đó, thì cơ hội đến rồi đấy.”
+“Tin mật nội bộ rò rỉ thế này,” Miljin hạ giọng thì thào, sát khí ẩn hiện trong từng âm tiết. “Tên phụ tá điều tra tiền nhiệm của Học sĩ Dolabra đã ‘xui xẻo’ tự đâm ngực mình vào một lưỡi kiếm. Nếu đứng ở vị trí của cậu, nhóc con, tôi sẽ vắt kiệt sức học cách giết người để tự vệ, và tốt nhất là nên mọc thêm mắt sau gáy.” Gã nhổ toẹt một bãi nước bọt xuống bụi đường khô khốc, rồi ngước nhìn bầu trời. “Nếu muốn tận mắt thấy thứ đó, thì cơ hội đến rồi đấy.”
 
 Não bộ tôi còn đang căng cứng phân tích lời cảnh báo chết chóc gã vừa hé lộ. “Ngài nói… cái gì cơ?”
 
@@ -99,4 +99,4 @@ Tôi mỉm cười nhìn theo bóng gã. Rồi tôi đứng nguyên tại chỗ,
 
 Xung quanh tôi, thành phố bắt đầu co quắp lại. Mấy hàng ăn lề đường và quán trọ cất lên những tiếng rao muộn màng. Không khí ẩm ướt, nồng nặc mùi mỡ xào và gia vị gắt mũi. Các toán tuần tra của Quân đoàn rảo bước, đèn lồng giơ cao, sẵn sàng cho tiếng chuông giới nghiêm. Kẻ nào la cà ngoài đường sau giờ gõ chuông sẽ phải trả giá rất nặng, nhưng tôi vẫn còn một mục tiêu cuối cùng phải hoàn tất.
 
-Tôi truy xuất bản đồ Talagray trong ký ức khi tiến sâu hơn vào nội thành. Rona Aristan, thuộc Bộ Công Binh, thư ký riêng của cố Chỉ huv Blas suốt mười hai năm qua. Địa chỉ của cô ta đã găm chặt vào não tôi như đúc bằng chì nóng chảy. Cô ta sống ở phía tây thành phố, gần Khu Tam Tòa. Nếu khẩn trương, tôi có thể mò đến đó rồi rút êm trước giờ giới nghiêm.
+Tôi truy xuất bản đồ Talagray trong ký ức khi tiến sâu hơn vào nội thành. Rona Aristan, thuộc Bộ Công Binh, thư ký riêng của cố Chỉ huy Blas suốt mười hai năm qua. Địa chỉ của cô ta đã găm chặt vào não tôi như đúc bằng chì nóng chảy. Cô ta sống ở phía tây thành phố, gần Khu Tam Tòa. Nếu khẩn trương, tôi có thể mò đến đó rồi rút êm trước giờ giới nghiêm.

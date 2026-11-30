@@ -34,7 +34,7 @@ Hai viên sĩ quan quay sang nhìn tôi. Strovi thoáng nở một nụ cười 
 
 “Ồ?” Mắt Dolabra lóe sáng. “Con ngựa thì sao?”
 
-Đại úy Strovi hắng giọng, nuốt khan. “Chết rồi, thưa Học sĩ. Bị xé toạc.”
+Đại úy Strovi hắng giọng, nuốt khan. “À, nó chết rồi, thưa Học sĩ.”
 
 “Thế à.” Bà gật đầu cụt hứng, như thể vừa hụt mất một chi tiết giải phẫu thú vị. “Có mối liên hệ nào giữa mười tử thi không? Dùng chung phòng tắm hơi? Hay cùng xuất hiện ở một khu vực sương ẩm nào đó?”
 
@@ -54,15 +54,15 @@ Hai viên sĩ quan quay sang nhìn tôi. Strovi thoáng nở một nụ cười 
 
 Dolabra rơi vào trầm mặc, đôi mắt sắc lạnh xoáy sâu vào khoảng không.
 
-“Chúng tôi cần biết phương thức gây án, Dolabra,” Vashta thúc ép. “Phải lôi kẻ giật dây ra ánh sáng trước khi đợt tấn công tiếp theo giáng xuống. Hàng ngàn sinh mạng đã bị chôn vùi dưới đống đổ nát. Cả Lãnh hạt đang trên bờ vực diệt vong, kéo theo sự sụp đổ của toàn Đế quốc. Chúng tôi không thể vá tường thành hay tử thủ trước thủy quái khi chưa chặt đứt mối hiểm họa nội gián này. Bà là người duy nhất từng đối đầu và xử lý gọn loại độc chất này chỉ trong một ngày. Chúng tôi cần cái đầu sắc bén của bà.”
+“Chúng tôi cần biết phương thức gây án, Dolabra,” Vashta thúc ép. “Phải lôi kẻ giật dây ra ánh sáng trước khi đợt tấn công tiếp theo giáng xuống. Hàng trăm, nếu không muốn nói là hàng ngàn người đã bị thương tật hoặc thiệt mạng. Cả Lãnh hạt đang trên bờ vực diệt vong, kéo theo sự sụp đổ của toàn Đế quốc. Chúng tôi không thể vá tường thành hay tử thủ trước thủy quái khi chưa chặt đứt mối hiểm họa nội gián này. Bà là người duy nhất từng đối đầu và xử lý gọn loại độc chất này chỉ trong một ngày. Chúng tôi cần cái đầu sắc bén của bà.”
 
-Những ngón tay của Ana gõ lách cách dồn dập xuống mặt bàn, nhịp điệu nhanh và đanh thép như tiếng đếm ngược. “Tôi không thể phá án từ đằng xa. Tôi cần Din phụ tá, nhưng đưa tôi tới Talagray vào lúc này là một canh bạc rủi ro.”
+Những ngón tay của Ana gõ lách cách dồn dập xuống mặt bàn, nhịp điệu nhanh và đanh thép như tiếng đếm ngược. “Tôi không thể phá án từ đằng xa. Tôi cần Din phụ tá, nhưng đi đi về về từ đây tới Talagray thì hơi quá sức.”
 
 “Đã được tính trước,” Vashta đáp gọn. “Cỗ xe chuyên dụng đang trên đường đến đây. Nó sẽ có mặt trước hừng đông.”
 
 “Thế còn rào cản hành chính và quyền tài phán?” Ana hỏi vặn. “Tôi không thuộc Bộ Tư pháp tại Lãnh hạt đó. Din chỉ là Hiệu úy tập sự, về luật không được phép rời Daretana khi chưa có lệnh chính thức.”
 
-“Tình trạng thiết quân luật đã được kích hoạt trên toàn Vành Đai Ngoài,” Vashta đanh thép tuyên bố. “Mọi luật lệ thông thường đều bị đình chỉ. Chúng tôi có quyền dẹp bỏ mọi chướng ngại vật cản đường bà, và Học sĩ điều tra của Bộ Tư pháp tại Talagray buộc phải phối hợp vô điều kiện. Ưu tiên duy nhất lúc này là sinh tồn.”
+“Tình trạng thiết quân luật đã được kích hoạt trên toàn Vành Đai Ngoài,” Vashta đanh thép tuyên bố. “Mọi luật lệ thông thường đều bị đình chỉ. Chúng tôi có quyền dẹp bỏ mọi chướng ngại vật cản đường bà, và Học sĩ điều tra của Bộ Tư pháp tại Talagray rất vui lòng được hỗ trợ. Ưu tiên duy nhất lúc này là sinh tồn.”
 
 “Và… cơ hội sống sót là bao nhiêu?” Ana hỏi, khóe mắt nheo lại.
 

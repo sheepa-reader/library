@@ -98,7 +98,7 @@ Tôi gật đầu cứng nhắc. Lời khen từ một sĩ quan cấp cao thuộ
 
 “Chính xác, thưa Học sĩ,” Strovi đáp. “Toàn bộ những gì thu thập được.”
 
-“Mục tiêu là các đơn hàng lớn, chốt vào khoảng tám ngày trước vụ sụp tường biển, đúng ngày đầu độc.” Bà bĩu môi, trèo trẹo nhai miếng sụn cứng ngắc rồi phán: “Có bốn khả năng.”
+“Mục tiêu là các đơn hàng lớn, chốt vào khoảng tám ngày trước vụ sụp tường biển, đúng ngày đầu độc.” Bà bĩu môi, nhóp nhép nhai miếng sụn cứng ngắc rồi phán: “Có bốn khả năng.”
 
 Gương mặt Strovi sững sờ. “H-Học sĩ đã quét sạch đống này rồi?”
 
@@ -152,7 +152,7 @@ Strovi nhổm người về phía trước, vẻ lo ngại.
 
 “Đúng vậy, thưa Học sĩ,” anh đáp.
 
-“Vậy thì tôi muốn nhờ Đại úy hộ tống cậu Din trẻ tuổi đây đến xưởng giấy dương xỉ của Suberek để kiểm tra gã xem sao. Cậu cũng mang theo chiếc chìa khóa sinh dược thứ ba của bên Công binh nhé, Din, phòng trường hợp cậu tìm ra nơi đơn hàng đó được giao đến.” Bà giơ một ngón tay lên. “Nhưng trước khi đi, Din, cho tôi nói một lời đã?”
+“Vậy thì tôi muốn nhờ Đại úy hộ tống cậu Din trẻ tuổi đây đến xưởng giấy dương xỉ của Suberek để kiểm tra gã xem sao. Cậu cũng mang theo chiếc đĩa sinh dược của bên Công binh nhé, Din, phòng trường hợp cậu tìm ra nơi đơn hàng đó được giao đến.” Bà giơ một ngón tay lên. “Nhưng trước khi đi, Din, cho tôi nói một lời đã?”
 
 
 

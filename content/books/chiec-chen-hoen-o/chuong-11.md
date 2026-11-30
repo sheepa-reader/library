@@ -2,7 +2,7 @@
 
 # Chương 11
 
-Từ những tấm bản đồ, tôi biết rằng tại trung tâm thành phố ngự trị một khu phức hợp gọi là Khu Tam Tòa: trụ sở của các Bộ Quân đoàn, Bộ Tư pháp và Bộ Công Binh, nơi các văn phòng ban ngành khác quy tụ xung quanh như một chòm sao nhỏ. Người đánh xe thuộc Bộ Quân đoàn điều khiển cỗ xe đưa chúng tôi hướng về phía đó, len lỏi qua dòng giao thông hỗn loạn cuộn trào quanh những ngọn tháp dây leo Fretvine. Thật khó để nắm bắt bản chất của thành phố từ bên trong cỗ xe, nhưng nơi đây toát lên vẻ chắp vá tạm bợ: những ngôi nhà bằng giấy dương xỉ dựng vội vã rung rinh quanh chúng tôi tựa như đàn bướm đêm mỏng manh, với những biển hiệu giấy dương xỉ treo trên những cây cọc xiêu vẹo đề tên lò rèn, nhà trọ, quán rượu sotwine. Thứ duy nhất có vẻ kiên cố là những con đường và nền móng được đẽo gọt từ đá và gạch. Mọi thứ còn lại đều bấp bênh và cẩu thả. Tựa như một bức phác thảo nguệch ngoạc về nền văn minh, vội vã vẽ lên một tấm toan bằng đá sũng nước.
+Từ những tấm bản đồ, tôi biết rằng tại trung tâm thành phố ngự trị một khu phức hợp gọi là Khu Tam Tòa: trụ sở của các Bộ Quân đoàn, Bộ Tư pháp và Bộ Công Binh, nơi các văn phòng ban ngành khác quy tụ xung quanh như một chòm sao nhỏ. Người đánh xe thuộc Bộ Quân đoàn điều khiển cỗ xe đưa chúng tôi hướng về phía đó, len lỏi qua dòng giao thông hỗn loạn cuộn trào quanh những ngọn tháp dây leo Fretvine. Thật khó để nắm bắt bản chất của thành phố từ bên trong cỗ xe, nhưng nơi đây toát lên vẻ chắp vá tạm bợ: những ngôi nhà bằng giấy dương xỉ dựng vội vã rung rinh quanh chúng tôi tựa như đàn bướm đêm mỏng manh, với những biển hiệu giấy dương xỉ treo trên những cây cọc xiêu vẹo đề tên lò rèn, nhà trọ, quán rượu bình dân. Thứ duy nhất có vẻ kiên cố là những con đường và nền móng được đẽo gọt từ đá và gạch. Mọi thứ còn lại đều bấp bênh và cẩu thả. Tựa như một bức phác thảo nguệch ngoạc về nền văn minh, vội vã vẽ lên một tấm toan bằng đá sũng nước.
 
 Cuối cùng, Khu Tam Tòa cũng hiện ra trước mắt: ba ngọn tháp dây leo Fretvine hình nón cao vút, mỗi tháp được trát kín bằng đất sét rêu và khoác lên mình sắc đen, lam hoặc đỏ đại diện cho Bộ ngành của mình.
 
@@ -18,9 +18,9 @@ Cuối cùng, Khu Tam Tòa cũng hiện ra trước mắt: ba ngọn tháp dây 
 
 Cỗ xe nghiến bánh rầm rập tiến vào sân trong của Khu Tam Tòa. Một nhóm người nhỏ đang tụ tập đón đợi chúng tôi trước tòa nhà Bộ Tư pháp, không quá nửa tá gồm các kỹ sư Công binh, y sĩ Sinh dược và các sĩ quan trong sắc phục xanh lam đậm của Bộ Tư pháp.
 
-Tôi chú ý nhiều nhất đến các sĩ quan Bộ Tư pháp khi cỗ xe dừng lại. Có hai người: một người đàn ông cao gầy, gương mặt xám ngoét, ngực áo đeo hai vạch quân hàm biểu thị thân phận học sĩ điều tra; và bên cạnh phù hiệu đó là biểu tượng con mắt nằm trong hình vuông, minh chứng ông ta là một Khắc Ký Sư, giống như tôi. Đứng cạnh ông ta là một gã đàn ông vạm vỡ dạn dày sương gió như một khối gạch đặc với bờ vai hộ pháp, cao sáu sải tay và bề ngang cũng rộng tới sáu sải, đang nheo mắt nhìn chúng tôi khi xe đỗ xịch. Gã này rõ ràng đã trải qua dung hợp sinh học để cường hóa thể lực, đồ sộ đến mức hoàn toàn có thể chém ngọt một người làm đôi. Trên ngực áo gã, tôi thoáng thấy ánh kim lấp lánh: biểu tượng thanh ngang và nhành hoa, dấu hiệu của một trợ lý điều tra.
+Tôi chú ý nhiều nhất đến các sĩ quan Bộ Tư pháp khi cỗ xe dừng lại. Có hai người: một người đàn ông cao gầy, gương mặt xám ngoét, ngực áo đeo hai vạch quân hàm biểu thị thân phận học sĩ điều tra; và bên cạnh phù hiệu đó là biểu tượng con mắt nằm trong hình vuông, minh chứng ông ta là một Khắc Ký Sư, giống như tôi. Đứng cạnh ông ta là một gã đàn ông vạm vỡ dạn dày sương gió như một khối gạch đặc với bờ vai hộ pháp, cao sáu gang tay và bề ngang cũng rộng tới sáu gang, đang nheo mắt nhìn chúng tôi khi xe đỗ xịch. Gã này rõ ràng đã trải qua dung hợp sinh học để cường hóa thể lực, đồ sộ đến mức hoàn toàn có thể chém ngọt một người làm đôi. Trên ngực áo gã, tôi thoáng thấy ánh kim lấp lánh: biểu tượng thanh ngang và nhành hoa, dấu hiệu của một trợ lý điều tra.
 
-Tôi trân trối nhìn gã. Cỗ máy sinh học sắc nhọn, chằng chịt sẹo và thô bạo này chính là người đồng cấp của tôi tại Talagray. Dù tôi cao hơn gã gần một sải tay, chưa bao giờ trong đời tôi cảm thấy mình non nớt và nhỏ bé đến thế.
+Tôi trân trối nhìn gã. Con người đầy sẹo, to lớn và thô bạo này chính là người đồng cấp của tôi tại Talagray. Dù tôi cao hơn gã gần một gang tay, chưa bao giờ trong đời tôi cảm thấy mình non nớt và nhỏ bé đến thế.
 
 Khi cỗ xe dừng hẳn, tôi mở cửa, trèo xuống và đỡ Ana bước ra. Dù đám đông đón tiếp không đông, tôi vẫn cảm nhận rõ từng ánh mắt găm lên người mình nặng trĩu như những khối chì.
 
@@ -103,7 +103,7 @@ Nusis co rúm người lại. “À… Tôi nghĩ là vậy?”
 
 Kalista hắng giọng. “Tôi không nghĩ có nhiều hơn mười người này bị nở hoa đâu,” cô nói bằng giọng kéo lê uể oải. Một lọn khói thuốc uốn lượn bên má cô theo âm tiết cuối cùng. “Công binh không bao giờ làm việc trên tường biển một mình vì lý do an toàn. Nếu ai đó bị thương hay cần trợ giúp, không thể để họ đơn độc được. Chúng tôi thống kê rất chặt chẽ số người chết và bị thương. Tôi tin danh sách chỉ dừng lại ở mười người.”
 
-“Bốn trong số các kỹ sư thiệt mạng chết ngay bên trong tường biển,” Uhad nói. “Cụ thể là tại vị trí gọi là Đỉnh Khanum. Đó là một trong những đoạn tường biển dày và kiên cố nhất toàn tuyến phòng thủ, do nó nằm sát cửa ngõ của Bình nguyên Đại Hải Trình dẫn sâu vào nội địa.”
+“Bốn trong số các kỹ sư thiệt mạng chết ngay bên trong tường biển,” Uhad nói. “Cụ thể là tại vị trí gọi là Đỉnh Khanum. Đó là một trong những đoạn tường biển dày và kiên cố nhất toàn tuyến phòng thủ, do nó nằm sát cửa ngõ của Con Đường Titan dẫn sâu vào nội địa.”
 
 “Còn những ca tử vong khác?” Ana hỏi dồn.
 
@@ -268,7 +268,7 @@ Ana xoa hai bàn tay vào nhau, những đầu ngón tay hồng hào miết nh�
 
 Miljin gật đầu. “Chúng ta có thể thử cách đó, thưa Học sĩ. Tôi có thể nhờ Đại úy Strovi của Quân đoàn giúp một tay, phó tá của Vashta. Cậu ta đã được phân công hỗ trợ khi cần.”
 
-“Vậy tôi đề xuất chúng ta cứ tiến hành theo hướng đó,” Ana nói. “Nếu tìm thấy một đơn đặt hàng lượng lớn ván gỗ bất thường, đó rất có thể là hiện trường xảy ra vụ đầu độc, hoặc là nơi cất giấu, điều chế độc chất.” Bà xoay khuôn mặt bịt kín về phía Uhad. “Dù sao thì, tất nhiên, đây không hẳn là sân chơi của tôi…”
+“Vậy tôi đề xuất chúng ta cứ tiến hành theo hướng đó,” Ana nói. “Nếu tìm thấy một đơn đặt hàng lượng lớn tấm giấy dương xỉ bất thường, đó rất có thể là hiện trường xảy ra vụ đầu độc, hoặc là nơi cất giấu, điều chế độc chất.” Bà xoay khuôn mặt bịt kín về phía Uhad. “Dù sao thì, tất nhiên, đây không hẳn là sân chơi của tôi…”
 
 Uhad mỉm cười mệt mỏi. “Bà khách khí quá. Đúng vậy, cứ làm thế đi, Miljin. Trong lúc chờ triển khai, Ana, khi nào bà mới có danh sách đối tượng cần thẩm vấn?”
 

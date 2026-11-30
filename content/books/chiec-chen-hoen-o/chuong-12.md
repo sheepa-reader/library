@@ -56,7 +56,7 @@ Tôi gật đầu.
 
 “Tại sao lại là hy vọng, thưa Học sĩ?”
 
-“Hầu hết các Khắc Ký Sư đều không phát điên thì cũng bỏ mạng ở Talagray. Cậu biết đấy, quá nhiều ký ức đen tối. Đặc biệt là những kẻ từng sống sót trở về từ Bình nguyên Đại Hải Trình. Nhưng cậu còn trẻ. Chắc chưa đến mức vỡ vụn đâu.”
+“Hầu hết các Khắc Ký Sư đều không phát điên thì cũng bỏ mạng ở Talagray. Cậu biết đấy, quá nhiều ký ức đen tối. Đặc biệt là những kẻ từng từng ghé qua Bình nguyên Con Đường. Nhưng cậu còn trẻ. Chắc chưa đến mức vỡ vụn đâu.”
 
 Tôi chằm chằm nhìn vào thứ dung dịch sánh đặc xám nâu, gương mặt hằn sâu những vết nứt kiệt quệ của Học sĩ Uhad hiện về trong tâm trí. Tôi ngửa cổ, ừng ực nuốt trọn không chừa một giọt.
 
@@ -67,7 +67,7 @@ XONG XUÔI ĐỢT TRỊ LIỆU, tôi khập khiễng lê cái thân xác rệu r
 
 Tôi đưa tay xoa cằm, cảm nhận những sợi râu lởm chởm đâm vào da thịt rát buốt. Ánh mắt tôi chuyển hướng sang chiếc gương đồng đánh bóng treo trên tường. Cởi trần đến thắt lưng, tôi cầm lấy dao cạo, đứng sững trước gương và bắt đầu cạo râu.
 
-Gió đêm rít qua tháp dây leo Fretvine khiến khung cảnh rung rinh chao đảo, nhưng bàn tay tôi vẫn lạnh ngắt và vững chãi. Lưỡi thép cạo sạch lớp râu xơ xác trên cằm và má. Cảm giác bám víu vào một hành động tầm thường giữa một không gian quái đản mang lại sự dễ chịu hiếm hoi. Cạo xong, tôi chằm chằm rà soát mọi dấu hiệu biến chứng mà Nusis đã cảnh báo. Không có gì. Gương mặt tôi trong gương vẫn lặng lẽ như một cái xác.
+Gió đêm rít qua tháp dây leo Fretvine khiến khung cảnh rung rinh chao đảo, nhưng bàn tay tôi vẫn lạnh ngắt và vững chãi. Lưỡi thép cạo sạch lớp râu xơ xác trên cằm và má. Cảm giác bám víu vào một hành động tầm thường giữa một không gian quái đản mang lại sự dễ chịu hiếm hoi. Cạo xong, tôi chằm chằm rà soát mọi dấu hiệu biến chứng mà Nusis đã cảnh báo. Không có gì. Gương mặt tôi vẫn là của chính tôi.
 
 Tôi xoáy sâu vào đôi đồng tử của chính mình trong gương, những mảnh ký ức vụt dội về.
 

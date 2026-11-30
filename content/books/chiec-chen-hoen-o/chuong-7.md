@@ -12,7 +12,7 @@ Cơn mưa đầu mùa ập xuống, kéo theo bầu không khí ẩm mốc ngộ
 
 Một tiếng khịt mũi giễu cợt vang lên. “Thật thế cơ à,” bà lạnh giọng. “Nói tiếp đi.”
 
-“Ả nói rất muốn trực tiếp đối chất với Học sĩ về lịch trình di chuyển của ông ta, nhưng vì mùa mưa sắp tới…”
+“Ả nói rất muốn trực tiếp ra làm chứng trước Học sĩ về lịch trình di chuyển của ông ta, nhưng vì mùa mưa sắp tới…”
 
 “Tất cả thành viên của Bộ Công Binh đều có lệnh cấm di chuyển,” bà uể oải ngắt lời. “Ý ả là thế đúng không?”
 
@@ -42,7 +42,7 @@ Nét mặt bà đanh lại trong giây lát. “Hừm. Có lẽ tôi phải đ�
 
 “Học sĩ muốn điều tôi đến thành Talagray sao?” Tôi giật mình hỏi.
 
-“Mơ đi. Ngon ăn thế này sao tôi bỏ qua được, tôi phải đi cùng cậu. Nhìn thực tế chút đi, tôi không hề lạc quan rằng chúng ta sẽ nhận được hồi đáp trong vài tháng tới đâu. Mùa mưa là một đống hỗn loạn. Chẳng ai rảnh rỗi bận tâm đến một vụ án mạng, kể cả nạn nhân có là gã Chỉ huy khốn kiếp của Bộ Công Binh đột tử vì dịch bệnh. Nhất là khi đám thủy quái Leviathan đang lởn vởn ngay ngoài tường biển.”
+“Mơ đi. Gặp chuyện thế này tôi phải đi cùng cậu chứ. Nhìn thực tế chút đi, tôi không hề lạc quan rằng chúng ta sẽ nhận được hồi đáp trong vài tháng tới đâu. Mùa mưa là một đống hỗn loạn. Chẳng ai rảnh rỗi bận tâm đến một vụ án mạng, kể cả nạn nhân có là gã Chỉ huy khốn kiếp của Bộ Công Binh đột tử vì dịch bệnh. Nhất là khi đám thủy quái Leviathan đang lởn vởn ngay ngoài tường biển.”
 
 Bà nhận ra sự thất vọng hiện rõ trên gương mặt tôi. “Có chuyện gì với cậu thế, Din?”
 
@@ -52,6 +52,6 @@ Bà nhận ra sự thất vọng hiện rõ trên gương mặt tôi. “Có chu
 
 “Một đoàn… đoàn gì cơ, thưa Trưởng quan?”
 
-“Vũ công plaizaier,” bà gằn giọng. “Vũ công hoàng cung. Những kẻ được cường hóa pheromone mà chỉ sự xuất hiện của chúng thôi cũng đủ khiến người ta phát điên vì khao khát. Nhân danh Thánh điện, cái lãnh hạt này thực sự kém văn minh đến thế sao? Dù sao đi nữa, Din à, chúng ta vẫn chưa khép lại vụ án này đâu. Nói đúng hơn là chỉ mới bắt đầu. Và chúng ta sẽ giậm chân tại chỗ nếu cậu không chịu tống bức thư quái đản này đi!”
+“Vũ công plaizaier,” bà gằn giọng. “Vũ công hoàng cung. Những kẻ được cường hóa pheromone mà chỉ sự xuất hiện của chúng thôi cũng đủ khiến người ta phát điên vì khao khát. Nhân danh Thánh điện, cái lãnh hạt này thực sự kém văn minh đến thế sao? Dù sao đi nữa, Din à, chúng ta vẫn chưa phá xong vụ án này đâu. Nói đúng hơn là chúng ta vẫn đang phá án. Và chúng ta sẽ giậm chân tại chỗ nếu cậu không chịu tống bức thư quái đản này đi!”
 
 Bà ấn bức thư vào tay tôi. Tôi cầm lấy rồi bước đi, tự nhủ mọi chuyện tạm thời êm đẹp, ít nhất là trong vài ngày tới.

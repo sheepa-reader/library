@@ -16,7 +16,7 @@ Tôi bật dậy. Đó tuyệt đối không phải sấm chớp.
 
 “Tiếng pháo kích, chết tiệt!” Tôi hét thẳng vào mặt gã rồi lao vụt ra cửa. “Ra ngoài ngay, nhanh lên!”
 
-Lao ra giữa màn mưa tầm tã, tôi nhận ra mình không phải kẻ duy nhất phát giác hiểm họa. Trong bóng đêm ướt sũng, hàng loạt bóng người đang túa ra khỏi khu cư xá, tất cả đều điên cuồng dồn về phía công sự phòng thủ phía đông. Họ bấm chân lên sườn đồi, bấu chặt vào từng bụi cỏ để lôi cơ thể trượt ngã trên con dốc đầy bùn đất, quyết trèo lên bờ rìa phía đông để nhìn về hướng nam.
+Lao ra giữa màn mưa tầm tã, tôi nhận ra mình không phải kẻ duy nhất phát giác hiểm họa. Trong bóng đêm ướt sũng, hàng loạt bóng người đang túa ra khỏi khu cư xá, tất cả đều điên cuồng dồn về phía công sự phòng thủ phía đông. Chúng tôi chạy lên sườn đồi, bấu chặt vào từng bụi cỏ để kéo mình lên cao trên con dốc trơn trượt, quyết trèo lên bờ rìa phía đông để nhìn về hướng nam.
 
 Tôi nheo mắt. Màn đêm nhòe nhoẹt vì nước mưa, nhưng phía chân trời đằng nam đang nhấp nháy liên hồi những tia chớp trắng vàng chói lọi. Ánh chớp đanh thép của pháo kích, rực rỡ và chết chóc.
 
@@ -26,7 +26,7 @@ Tôi nheo mắt. Màn đêm nhòe nhoẹt vì nước mưa, nhưng phía chân t
 
 “Hoặc họ đang nã pháo thẳng từ tường biển,” một giọng thì thào lạnh gáy. “Nếu thế thì đồng nghĩa với…”
 
-Mưa như trút nước, quất rát rạt vào mặt và xoáy thành từng vũng dưới chân họ.
+Mưa như trút nước, quất rát rạt vào mặt và xoáy thành từng vũng dưới chân chúng tôi.
 
 “Nếu tường biển vỡ,” tôi gằn giọng, “chúng ta sẽ thấy lửa hiệu.” Ký ức tức khắc kích hoạt tấm bản đồ khu vực từng lướt qua. Tôi chỉ thẳng tay vào khoảng không tối tăm mịt mù. “Nó sẽ bùng lên ở đằng kia.”
 
@@ -38,13 +38,13 @@ Rồi nó xuất hiện. Xé toạc bóng tối: một vệt lửa vàng hẹp, 
 
 Một tiếng thét xé toạc màn mưa: “Tường biển vỡ rồi! Tường biển vỡ rồi!”
 
-Thực tại sụp đổ thành một đống hỗn loạn. Tiếng chuông báo động réo liên hồi, đinh tai nhức óc. Đuốc được thắp vội vã, những chiếc đèn sâu Mai phát ra thứ ánh sáng nhợt nhạt ma quái. Các Khắc Ký Sư phát huy tác dụng: chúng tôi nhớ chuẩn xác từng bước trong quy trình ứng phó khẩn cấp, biết rõ điểm đến và nhiệm vụ. Chẳng mấy chốc, họ đã tập hợp toàn bộ Thăng Hoa Thể, binh lính cùng bất kỳ ai có mặt tại cánh đồng phía bắc Lãnh hạt Daretana, dàn hàng dưới cơn mưa xối xả.
+Thực tại sụp đổ thành một đống hỗn loạn. Tiếng chuông báo động réo liên hồi, đinh tai nhức óc. Đuốc được thắp vội vã, những chiếc đèn sâu Mai phát ra thứ ánh sáng nhợt nhạt ma quái. Các Khắc Ký Sư phát huy tác dụng: chúng tôi nhớ chuẩn xác từng bước trong quy trình ứng phó khẩn cấp, biết rõ điểm đến và nhiệm vụ. Chẳng mấy chốc, chúng tôi đã tập hợp toàn bộ Thăng Hoa Thể, binh lính cùng bất kỳ ai có mặt tại cánh đồng phía bắc Lãnh hạt Daretana, dàn hàng dưới cơn mưa xối xả.
 
 Khoảng thời gian chờ đợi dài như một thế kỷ. Tiếng xì xào lẫn trong tiếng khóc nghẹn ngào. Tôi liếc nhìn dáng đứng thẳng tắp, bất động như tượng đá của một Thăng Hoa Thể cạnh bên; mắt gã nhắm nghiền, môi cắn chặt đến mức rỉ máu.
 
 Cuối cùng, một chỉ huy của Bộ Quân đoàn cũng xuất hiện, mũ giáp có mào lóe lên dưới ánh đèn lồng. Giới sĩ quan cấp cao lập tức ban bố mệnh lệnh: toàn bộ sĩ quan Bộ Công Binh và Bộ Quân đoàn phải thu dọn quân tư trang, cấp tốc hành quân về phía nam hướng tới thành Talagray. Lực lượng binh lính còn lại hỗ trợ hậu cần nhanh nhất có thể, sau đó đóng quân tại chỗ, sẵn sàng sơ tán toàn bộ Lãnh hạt Daretana khi có lệnh.
 
-Cảnh tượng tiếp theo là một chuỗi hỗn loạn điên cuồng trong bùn lầy nhơ nhớp. Đoàn xe quân nhu rầm rập tràn vào thị trấn. Chúng tôi ùa ra đường, khuân vác các bao tải và rương hòm chất lên những cỗ xe cao ngất, chộp lấy khí tài từ tay các binh sĩ Bộ Công Binh và Bộ Quân đoàn khi họ vội vã thắt lại dây lưng. Không khí căng thẳng đến nghẹt thở; ai nấy đều mang vẻ mặt đanh thép, lạnh lùng chuẩn bị cho những con người này, bạn bè, người quen, kẻ thù, hay người xa lạ, lao thẳng vào bóng tối để đối đầu với hiểm họa khôn lường. Tôi cố đảo mắt tìm kiếm những người bạn từ khóa huấn luyện Thăng Hoa Thể đầu tiên, nhưng màn mưa dày đặc cùng sự hỗn loạn điên cuồng đã biến mọi gương mặt thành những chiếc bóng vô danh.
+Cảnh tượng tiếp theo là một chuỗi hỗn loạn điên cuồng trong bùn lầy nhơ nhớp. Đoàn xe quân nhu rầm rập tràn vào thị trấn. Chúng tôi ùa ra đường, khuân vác các bao tải và rương hòm chất lên những cỗ xe cao ngất, chộp lấy khí tài từ tay các binh sĩ Bộ Công Binh và Bộ Quân đoàn khi họ vội vã thắt lại dây lưng. Không khí căng thẳng đến nghẹt thở; ai nấy đều mang vẻ mặt đanh thép, lạnh lùng chuẩn bị cho những con người này, người quen, bạn bè, người tình, kẻ thù, hay người xa lạ, lao thẳng vào bóng tối để đối đầu với hiểm họa khôn lường. Tôi cố đảo mắt tìm kiếm những người bạn từ khóa huấn luyện Thăng Hoa Thể đầu tiên, nhưng màn mưa dày đặc cùng sự hỗn loạn điên cuồng đã biến mọi gương mặt thành những chiếc bóng vô danh.
 
 Cuối cùng đợt điều động cũng kết thúc. Không ai cảm thấy công việc đã hoàn tất, nhưng tiếng gầm hạ lệnh dừng lại đã vang lên. Chúng tôi dạt vào lề đường, đứng trân trân quan sát. Dưới ánh đuốc chập chờn, các binh sĩ Bộ Công Binh và Bộ Quân đoàn bắt đầu xuất quân, một hàng dài dằng dặc gồm chiến mã, xe chở và những hình bóng ướt sũng; giáp trụ của họ thỉnh thoảng lóe lên lạnh lẽo dưới những tia chớp xé trời.
 
@@ -67,7 +67,7 @@ Khi tôi tới được tư gia của Học sĩ Dolabra, cơn mưa đã giảm x
 
 “Cậu đấy à, Din,” Trưởng quan gọi vọng ra từ phòng họp.
 
-Tôi nặng nề rảo bước qua gian nhà tối om và thấy bà đang quỳ phục trước cỗ máy đo địa chấn, thứ đang rung lên bần bật, kêu leng keng lách cách điên cuồng. Tôi lần tìm chiếc đèn sâu mai của bà và lắc mạnh. Lũ ấu trùng phát quang bên trong bừng tỉnh, tỏa ra thứ ánh sáng xanh lam lạnh lẽo bao trùm khắp căn phòng.
+Tôi nặng nề rảo bước qua gian nhà tối om và thấy bà đang quỳ phục trước cỗ máy đo địa chấn, thứ đang rung lên bần bật, kêu leng keng lách cách điên cuồng. Bên trong tối om, tôi lần tìm chiếc đèn sâu mai của bà và lắc mạnh. Lũ ấu trùng phát quang bên trong bừng tỉnh, tỏa ra thứ ánh sáng xanh lam lạnh lẽo bao trùm khắp căn phòng.
 
 “Thưa Trưởng quan,” tôi thở dốc. “Tường biển đã vỡ. Tôi tới để chuẩn bị di tản cho ngài.”
 
@@ -114,7 +114,7 @@ Bà nhún vai: “Chờ đợi. Và quan sát.”
 
 
 
-Tôi thức trắng đêm cùng Học sĩ Dolabra. Căn phòng chỉ còn tiếng lách cách vô hồi kỳ trận của cỗ máy địa chấn và những lời lầm bầm của bà giáo sư. Bà lùng sục khắp phòng, giật tung từng cuốn tài liệu, nghiêng đầu miết chặt ngón tay lên từng dòng cổ tự, chốc chốc lại buột miệng thốt ra những giả thuyết kỳ quặc.
+Tôi thức trắng đêm cùng Học sĩ Dolabra. Căn phòng chỉ còn tiếng lách cách vô hồi kỳ trận của cỗ máy địa chấn và những lời lầm bầm của Học sĩ Dolabra. Bà lùng sục khắp phòng, giật tung từng cuốn tài liệu, nghiêng đầu miết nhẹ ngón tay lên từng trang sách, chốc chốc lại buột miệng thốt ra những giả thuyết kỳ quặc.
 
 “Ở vành đai ba, họ dùng cá kíp biển để lai dắt sà lan,” bà đột ngột lên tiếng. “Loài sinh vật dị dạng lai giữa cá heo phù nề và mõm chó. Nhưng hình như vừa xảy ra một tai nạn dung hợp sinh học. Bên Bộ Sinh dược đã cấy ghép một giống hàu đột biến cỡ đại, nhưng loài này lại tiết độc tố mầm bệnh vào dòng nước, khiến lũ cá kíp rơi vào trạng thái phát dục cuồng loạn không thể kiểm soát. Chúng giao phối đến kiệt lực mà chết.”
 
@@ -147,7 +147,7 @@ Rồi, khi trời ngả bóng chiều tà, tin tức rốt cuộc cũng giáng x
 
 Không một tiếng reo hò nào cất lên. Sắc mặt lạnh băng, căng thẳng cực độ của cô ta đã bóp nghẹt mọi niềm vui mừng vừa chớm nở.
 
-“Ảo thú bị hạ gục ở phía nam,” cô ta tiếp tục, giọng đanh lại. “Ngay phía đông thị trấn Sapfir. Nó đã xé toạc tường biển, tạo nên một vết nứt rộng hơn một dặm.”
+“Con thủy quái bị hạ gục ở phía nam,” cô ta tiếp tục, giọng đanh lại. “Ngay phía đông thị trấn Sapfir. Nó đã xé toạc tường biển, tạo nên một vết nứt rộng hơn một dặm.”
 
 Cả đám đông đồng loạt nín thở, kinh hoàng rợn gáy. Sapfir nằm sát vách thành Talagray, đồng nghĩa với việc con quái vật suýt chút nữa đã xóa sổ đại đô thị lớn nhất Vành Đai Ngoài. Nhưng hung tin tồi tệ hơn cả chính là vết nứt: một lỗ hổng dài hơn một dặm, quy mô tàn phá vượt xa mọi tiền lệ trong lịch sử ghi nhận.
 
@@ -310,4 +310,4 @@ Những ngón tay của Học sĩ Dolabra gõ nhịp dứt khoát xuống mặt 
 
 Thống lĩnh Vashta trố mắt nhìn chằm chằm Học sĩ Dolabra, hoàn toàn chết lặng. “Đúng là như vậy,” bà thì thào, cổ họng nghẹn đắng. “Chính xác… đến từng chi tiết.”
 
-“Tôi đã nắm được toàn bộ bức tranh,” Học sĩ Dolabra gật đầu dứt khoát. Bà ngả người ra sau lưng ghế, khịt mũi một tiếng lạnh tanh rồi buông lời mỉa mai: “Chà. Một màn thanh trừng tàn độc thật.”
+“Tôi đã nắm được toàn bộ bức tranh,” Học sĩ Dolabra gật đầu dứt khoát. Bà ngả người ra sau lưng ghế, khịt mũi một tiếng lạnh tanh rồi buông một tiếng: “Chà. Chết tiệt thật.”

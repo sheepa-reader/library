@@ -6,9 +6,9 @@ Sáng hôm sau, tôi áp giải ba nhân chứng miễn cưỡng đến nhà Ana
 
 Sau quãng đường đi bộ dài dằng dặc, cả nhóm cũng đến trước hiên nhà Học sĩ Dolabra. “Tôi phải chắc chắn không ai trong các người mang theo vũ khí,” tôi lạnh lùng chặn họ lại.
 
-Đôi mắt ti hí của Gennadios trợn trừng, long lên sòng sọc. “Cậu không có quyền chạm một ngón tay vào tôi. Hay người của tôi,” gã rít qua kẽ răng.
+Đôi mắt ti hí của Gennadios trợn trừng, long lên sòng sọc. “Cậu không có quyền chạm một ngón tay vào tôi. Hay người của tôi,” bà rít qua kẽ răng.
 
-“Tôi chỉ khám qua lớp áo choàng, thưa ông,” tôi dửng dưng.
+“Tôi chỉ khám qua lớp áo choàng, thưa bà,” tôi dửng dưng.
 
 “Tuyệt đối không!” Gennadios gầm lên.
 
@@ -20,7 +20,7 @@ Ephinas và Gennadios giật mạnh vạt áo, ghì chặt lớp vải sát vào
 
 “Vừa lòng chưa?” Gennadios hằn học.
 
-Tôi phớt lờ gã, gõ mạnh lên cánh cửa gỗ nhà Anagosa Dolabra. Một tiếng “Vào đi!” cộc lốc vọng ra. Tôi đẩy cửa, dẫn đầu bước vào.
+Tôi phớt lờ bà ta, gõ mạnh lên cánh cửa gỗ nhà Anagosa Dolabra. Một tiếng “Vào đi!” cộc lốc vọng ra. Tôi đẩy cửa, dẫn đầu bước vào.
 
 Anagosa Dolabra đã dọn sạch căn phòng. Sách vở, tài liệu nghiên cứu biến mất không dấu vết. Giữa phòng họp trống trải là một chiếc bàn làm việc nhỏ. Bà ngồi đó, trên chiếc ghế đệm thấp, mắt bịt kín bằng một dải băng đen, tĩnh lặng chờ đợi.
 
@@ -32,13 +32,13 @@ Ba gia nhân trố mắt nhìn dải băng bịt mắt của bà. Tôi bước n
 
 “Xin lỗi,” Gennadios lên tiếng, giọng đầy mỉa mai. “Nhưng… Học sĩ điều tra bị mù à?”
 
-“Chỉ thỉnh thoảng thôi, ông Gennadios,” Anagosa Dolabra bình thản đáp. “Tước đi một giác quan là cách tốt nhất để thanh lọc tạp âm, tập trung vào sự thật. Ngồi đi.”
+“Chỉ thỉnh thoảng thôi, bà Gennadios,” Anagosa Dolabra bình thản đáp. “Tước đi một giác quan là cách tốt nhất để thanh lọc tạp âm, tập trung vào sự thật. Ngồi đi.”
 
 Họ rụt rè ngồi xuống. Uxos khép nép đặt mông lên chồng sách.
 
 “Cảm ơn vì đã có mặt,” Anagosa Dolabra mở lời, giọng lạnh tanh. “Việc này bất thường, nhưng cái chết của Chỉ huy Blas còn bất thường hơn. Một mạng người đã mất, bị tước đoạt theo cách tàn bạo và kỳ dị nhất. Tôi cần câu trả lời trực tiếp từ các vị.”
 
-Gennadios lại bày ra cái tư thế khinh khỉnh quen thuộc: hai gối khép chặt lệch sang một bên, nửa thân người quay đi như thể người đối diện không xứng tầm để gã liếc nhìn. Tôi siết chặt tay. Gã dám coi thường một quan chức của Bộ ngành Đế quốc. Nhưng tôi sực nhớ lời Học sĩ Dolabra: lũ quý tộc và tay sai của chúng luôn ảo tưởng mình đứng trên luật pháp.
+Gennadios lại bày ra cái tư thế khinh khỉnh quen thuộc: hai gối khép chặt lệch sang một bên, nửa thân người quay đi như thể người đối diện không xứng tầm để bà liếc nhìn. Tôi siết chặt tay. Gã dám coi thường một quan chức của Bộ ngành Đế quốc. Nhưng tôi sực nhớ lời Học sĩ Dolabra: lũ quý tộc và tay sai của chúng luôn ảo tưởng mình đứng trên luật pháp.
 
 “Sẽ bớt phiền hà hơn,” Gennadios hừ lạnh, “nếu bà tự hạ mình đến trang viên.”
 
@@ -56,7 +56,7 @@ Gennadios lại bày ra cái tư thế khinh khỉnh quen thuộc: hai gối kh�
 
 “Và cũng không có bất kỳ quan chức Bộ ngành hay sĩ quan Đế quốc nào khác xuất hiện tại đó.”
 
-“Không,” gã đáp, giọng đanh lại.
+“Không,” bà đáp, giọng đanh lại.
 
 “Blas cũng không hề gặp gỡ bất kỳ ai thuộc Bộ ngành hay quân đội tại Daretana.”
 
@@ -64,7 +64,7 @@ Gennadios lại bày ra cái tư thế khinh khỉnh quen thuộc: hai gối kh�
 
 “Vậy là,” Ana nghiêng đầu, giọng sắc như dao cạo, “Blas hoàn toàn cô lập trong một dinh thự vắng chủ, không một đồng nghiệp nào ở Daretana hay biết, xung quanh chỉ có đám gia nhân các người.”
 
-Thớ cơ dưới lớp phấn dày trên mũi gã giật mạnh. “Đó là một dinh thự lộng lẫy,” gã chống chế. “Chúng tôi phải lao dịch cật lực để duy trì nó. Tôi tin có kẻ sẵn sàng lặn lội qua các lãnh hạt chỉ để được ngủ lại một đêm ở đó.”
+Thớ cơ dưới lớp phấn dày trên mũi bà giật mạnh. “Đó là một dinh thự lộng lẫy,” bà chống chế. “Chúng tôi phải lao dịch cật lực để duy trì nó. Tôi tin có kẻ sẵn sàng lặn lội qua các lãnh hạt chỉ để được ngủ lại một đêm ở đó.”
 
 “Có lẽ.” Ana nhếch môi, nụ cười không chút ấm áp. “Nhưng thật kỳ lạ. Blas là Chỉ huy Bộ Công Binh, thừa tiêu chuẩn ở khu nhà sĩ quan cao cấp ngay tại Daretana này, một nơi cực kỳ tiện nghi. Vậy mà ông ta lại ngó lơ, thậm chí không thèm đặt chân đến.”
 
@@ -72,13 +72,13 @@ Thớ cơ dưới lớp phấn dày trên mũi gã giật mạnh. “Đó là m�
 
 “Tất nhiên. Nhưng Blas thuộc Bộ Công Binh, chịu trách nhiệm tối cao về hệ thống tường chắn biển. Mùa bão lũ đang cận kề. Một kẻ gác lại trọng trách quốc gia chỉ có thể là vì mật vụ của Bộ ngành. Mà nếu là mật vụ, ông ta phải ở lại khu sĩ quan để hội ý với các đồng sự chứ? Ông nghĩ sao, Gennadios?”
 
-Không khí đông cứng. Vẻ ngạo mạn trên mặt Gennadios nứt vỡ, lộ ra sự hoang mang tột độ. Tôi dán chặt mắt vào gã, tim đập nhanh vì tò mò, không còn tâm trí đâu để tận hưởng sự bẽ bàng của kẻ đối diện.
+Không khí đông cứng. Vẻ ngạo mạn trên mặt Gennadios nứt vỡ, lộ ra sự hoang mang tột độ. Tôi dán chặt mắt vào bà ta, tim đập nhanh vì tò mò, không còn tâm trí đâu để tận hưởng sự bẽ bàng của kẻ đối diện.
 
 “Có phải còn một vị khách khác sắp đến trang viên không, Gennadios?” Giọng Ana hạ thấp, lạnh lẽo và đầy áp lực. “Một kẻ đến… để thỏa mãn vị chỉ huy?”
 
 “Việc của chủ nhân là chuyện riêng của họ,” Gennadios lắp bắp. “Tôi… tôi không có nghĩa vụ phải khai báo thêm với bà.”
 
-“Ông có nghĩa vụ đấy,” Ana cắt ngang, giọng lạnh như băng. “Bởi đây là lệnh triệu tập chính thức từ Bộ Tư pháp. Tôi vốn thiếu kiên nhẫn, nên hãy vào thẳng vấn đề: Tôi đoán có một người phụ nữ chuẩn bị đến gặp vị chỉ huy. Hoặc nhiều hơn một. Có thể là cả một đoàn tùy tùng kiều diễm. Dù sao thì, ngài chỉ huy đây nổi tiếng cuồng dâm. Đến mức gã chẳng thể giữ nổi đôi tay bẩn thỉu của mình rời khỏi các cô hầu gái.”
+“Bà có nghĩa vụ đấy,” Ana cắt ngang, giọng lạnh như băng. “Bởi đây là lệnh triệu tập chính thức từ Bộ Tư pháp. Tôi vốn thiếu kiên nhẫn, nên hãy vào thẳng vấn đề: Tôi đoán có một người phụ nữ chuẩn bị đến gặp vị chỉ huy. Hoặc nhiều hơn một. Có thể là cả một đoàn tùy tùng kiều diễm. Dù sao thì, ngài chỉ huy đây nổi tiếng cuồng dâm. Đến mức gã chẳng thể giữ nổi đôi tay bẩn thỉu của mình rời khỏi các cô hầu gái.”
 
 Gennadios quay sang lườm Ephinas, người đang dán chặt mắt xuống sàn nhà, rồi gầm lên qua kẽ răng: “Mày đã khai những gì với bọn họ?”
 
@@ -110,15 +110,15 @@ Ba tên gia nhân co rúm trước mặt Ana, hoang mang và tột cùng khiếp
 
 “Đó là một hành động? Hay thông tin mật?”
 
-“Tôi không biết!” Gã gào lên, hoàn toàn vỡ mộng hoảng loạn. “Tôi không biết! Tôi thực sự không biết gì cả!”
+“Tôi không biết!” Bà gào lên, hoàn toàn vỡ mộng hoảng loạn. “Tôi không biết! Tôi thực sự không biết gì cả!”
 
-“Tôi hiểu rồi. Vậy thì, Gennadios, ông phải dâng ra toàn bộ lịch trình di chuyển của vị chỉ huy trước khi gã đặt chân đến trang viên này,” Ana ra điều kiện. “Bao gồm cả mốc thời gian của mọi chuyến viếng thăm trước đó. Tôi tin chắc ông nắm rõ, sẽ là một quân bài tống tiền hoàn hảo nếu nắm trong tay hồ sơ ghi lại thời gian, địa điểm một kẻ quyền lực đắm mình vào sắc dục. Nếu ông không giao ra, tôi sẽ bắn tin cho nhà Haza rằng ông đã khai nát những bí mật ghê tởm hơn thế gấp nhiều lần. Một lời bịa đặt, nhưng bảo đảm họ sẽ tin sái cổ.”
+“Tôi hiểu rồi. Vậy thì, Gennadios, bà phải giao nộp toàn bộ lịch trình di chuyển của vị chỉ huy trước khi ông ta đặt chân đến trang viên này,” Ana ra điều kiện. “Bao gồm cả mốc thời gian của mọi chuyến viếng thăm trước đó. Tôi tin chắc ông nắm rõ, sẽ là một quân bài tống tiền hoàn hảo nếu nắm trong tay hồ sơ ghi lại thời gian, địa điểm một kẻ quyền lực đắm mình vào sắc dục. Nếu ông không giao ra, tôi sẽ bắn tin cho nhà Haza rằng ông đã khai nát những bí mật ghê tởm hơn thế gấp nhiều lần. Một lời bịa đặt, nhưng bảo đảm họ sẽ tin sái cổ.”
 
 Gennadios run rẩy bần bật. “Bà… bà không thể tàn nhẫn như thế.”
 
 “Tất nhiên là tôi sẽ làm.” Môi Ana nhếch lên nụ cười của kẻ săn mồi. “Tôi không sở hữu tấm lòng đạo đức thánh thiện như Din ở đây. Ông giao thứ tôi cần, tôi sẽ ngậm miệng.”
 
-“Nhưng… chỉ riêng việc hiện diện ở đây,” gã mếu mạo, “chỉ riêng thảm họa này thôi… tôi đã cầm chắc án tử rồi.”
+“Nhưng… chỉ riêng việc hiện diện ở đây,” bà mếu mạo, “chỉ riêng thảm họa này thôi… tôi đã cầm chắc án tử rồi.”
 
 “Tôi nghĩ nhà Haza sẽ bỏ qua sai lầm nhỏ này thôi,” Ana lạnh lùng. “Một khi phương thức hạ sát Blas được phơi bày ra ánh sáng.”
 
@@ -155,7 +155,7 @@ Một vệt mồ hôi lạnh toát loang rộng trên lưng áo Uxos.
 
 Một khoảng lặng chết chóc bao trùm. Toàn bộ ánh mắt dồn về phía Uxos. Gã đứng chôn chân tại chỗ, mắt trợn trừng vô hồn, trán vã mồ hôi hột như tắm.
 
-“Tôi đoán lão đã vớ được một món hời béo bở cho phi vụ này,” bà lạnh lùng nói. “Và lão đinh ninh chúng tôi không nắm được bằng chứng. Nhưng… Cỏ Vảy Kính kháng lửa thông thường cực kỳ dai dẳng. Bản chất nó là một mầm bệnh. Lửa thường chỉ khiến các bào tử phát tán lơ lửng theo làn khói, dù có làm chậm thời gian phát tác đôi chút. Mà túp lều của lão cũng dựng bằng giấy dương xỉ, đúng không hả Uxos?” Bà khẽ nghiêng đầu, nở một nụ cười sắc lạnh. “Vậy nên… khi hai binh sĩ của Bộ Tư pháp mà tôi cử đến trang viên ập vào khám xét túp lều nơi lão thiêu hủy cánh cửa, tôi tự hỏi… giấy dương xỉ ở đó sẽ đổi sang màu gì nh…”
+“Tôi đoán lão đã vớ được một món hời béo bở cho phi vụ này,” bà lạnh lùng nói. “Và lão đinh ninh chúng tôi không nắm được bằng chứng. Nhưng… Cỏ Vảy Kính kháng lửa thông thường cực kỳ dai dẳng. Bản chất nó là một mầm bệnh. Lửa thường chỉ khiến các bào tử phát tán lơ lửng theo làn khói, dù có làm chậm thời gian phát tác đôi chút. Mà túp lều của lão cũng dựng bằng giấy dương xỉ, đúng không hả Uxos?” Bà khẽ nghiêng đầu, nở một nụ cười sắc lạnh. “Vậy nên… khi hai binh sĩ của Bộ Tư pháp mà tôi cử đến trang viên ập vào khám xét túp lều nơi lão thiêu hủy cánh cửa, tôi tự hỏi… giấy dương xỉ ở đó sẽ đổi sang màu gì nhỉ…”
 
 Ngay khoảnh khắc đó, Uxos rú lên một tiếng the thé man dại, chồm người lao thẳng về phía bà.
 
@@ -176,7 +176,7 @@ Lưỡi kiếm rít gió quét ngang, nện thẳng vào cẳng tay cầm dao c�
 
 Cả hai ngã nhào xuống sàn ngay sát chân bà. Tôi kịp gác ngang thanh kiếm tập làm lá chắn chẹn giữa hai người. Lão già trúng đòn choáng váng nhưng vẫn gầm rú man dại, giương cao mũi dao định cắm thẳng vào yết hầu tôi; tôi lập tức xoay thanh kiếm như đoản côn, thúc mạnh chuôi kiếm dập thẳng vào mặt lão, một cú thúc tàn bạo, nát vụn và dứt khoát hơn nhiều.
 
-Uxos bật ngửa ra sau, con dao găm văng khỏi tay keng một tiếng khô khốc. Cả căn phòng vỡ òa trong tiếng thét hỗn loạn của Gennadios và Ephinas. Trong tích tắc, tôi lật người đè nghiến Uxos xuống sàn, tay trái siết chặt túm tóc lão giật ngược, tay phải gồng cứng, dồn toàn lực nện những quả đấm như búa tạ liên tiếp giáng xuống mặt kẻ thủ ác.
+Uxos bật ngửa ra sau, con dao găm văng khỏi tay keng một tiếng khô khốc. Cả căn phòng vỡ òa trong tiếng thét hỗn loạn của tôi, Gennadios và Ephinas. Trong tích tắc, tôi lật người đè nghiến Uxos xuống sàn, tay trái siết chặt túm tóc lão giật ngược, tay phải gồng cứng, dồn toàn lực nện những quả đấm như búa tạ liên tiếp giáng xuống mặt kẻ thủ ác.
 
 “Din!” Ana quát lên.
 
@@ -241,7 +241,7 @@ Không. Uxos lắc đầu tuyệt vọng. Lão chỉ biết mình nhận trướ
 
 Tôi lập tức tháo chiếc còng bên hông, quỳ một gối xuống rồi bập mạnh vào cổ tay Uxos với một tiếng tách đanh gọn. Lão già vẫn gục đầu rên rỉ, hoàn toàn tê liệt trước thực tại rằng mình đã trở thành tù nhân.
 
-Lão đã quá già cỗi để gánh vác vị trí quản gia trang viên này, tôi thầm nghĩ khi nhớ lại khoảnh khắc đầu tiên chạm mặt lão. Lẽ ra một sơ hở sơ đẳng như vậy phải được nhận diện từ sớm.
+Lão đã quá già cỗi để gánh vác vị trí người làm vườn trang viên này, tôi thầm nghĩ khi nhớ lại khoảnh khắc đầu tiên chạm mặt lão. Lẽ ra một sơ hở sơ đẳng như vậy phải được nhận diện từ sớm.
 
 
 
@@ -288,7 +288,7 @@ Tôi nheo mắt quan sát bà. Trên nét mặt người phụ nữ thoáng hi�
 
 “Tôi…” Tôi khẽ hắng giọng, đệm một nhịp thở dài. “Tôi hiểu rồi, thưa Trưởng quan. Nhưng tôi vẫn thắc mắc, đó có phải lý do bà bắt tôi áp giải Gennadios tới đây?”
 
-“Chỉ là phụ thôi. Tôi đâu cần gã to mồm xác nhận linh cảm của mình. Tôi bắt cậu lôi gã đến chỉ để hủy hoại một ngày của gã. Giọng gã chướng tai gai mắt làm sao.”
+“Chỉ là phụ thôi. Tôi đâu cần bà ta to mồm xác nhận linh cảm của mình. Tôi bắt cậu lôi bà ta đến chỉ để hủy hoại một ngày của bà ta. Giọng bà ta chướng tai gai mắt làm sao.”
 
 “Thế còn người hầu gái? Tại sao phải đưa cả cô ta theo?”
 
@@ -319,7 +319,7 @@ Bà hắt ra một hơi thở mệt mỏi. “Gì nữa đây, Din?”
 
 “Chuyện gì đã thực sự xảy ra với Lãnh hạt Oypat? Lãnh hạt bị tiêu diệt bởi Cỏ Vảy Kính?”
 
-“Ồ, vụ đó…” bà thoáng trầm xuống. “Bên Sinh dược và Bộ Công Binh từng cố cứu vãn. Nhưng họ chần chừ quá lâu. Đến khi đưa ra quyết định thì mọi thứ đã nằm ngoài tầm kiểm soát. Phía Sinh dược đành thiêu rụi tất cả, không phải bằng lửa thường, mà bằng dầu phalm, thứ dùng để phân hủy xác thủy quái Leviathan. Toàn bộ Lãnh hạt đó giờ là vùng đất chết, bị Bộ Công Binh phong tỏa nghiêm ngặt. Cư dân thành kẻ tị nạn, sống dật dờ trong các khu tạm cư hoặc bám rấu vào các gia tộc nhỏ. Và tôi cá là trong đầu họ đang chất chứa những câu hỏi cực kỳ nhức nhối.”
+“Ồ, vụ đó…” bà thoáng trầm xuống. “Bên Sinh dược và Bộ Công Binh từng cố cứu vãn. Nhưng họ chần chừ quá lâu. Đến khi đưa ra quyết định thì mọi thứ đã nằm ngoài tầm kiểm soát. Phía Sinh dược đành thiêu rụi tất cả, không phải bằng lửa thường, mà bằng dầu phalm, thứ dùng để phân hủy xác thủy quái Leviathan. Toàn bộ Lãnh hạt đó giờ là vùng đất chết, bị Bộ Công Binh phong tỏa nghiêm ngặt. Cư dân thành kẻ tị nạn, sống dật dờ trong các khu tạm cư hoặc bám víu vào các gia tộc nhỏ. Và tôi cá là trong đầu họ đang chất chứa những câu hỏi cực kỳ nhức nhối.”
 
 “Ý bà là gì?”
 
