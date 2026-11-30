@@ -3,8 +3,7 @@
 # Chương Bảy
 
 <div class="epigraph">
-  <p class="noindent">Trong một tòa tháp tràn ngập những lời tiễn biệt, những lời chào từ biệt đầy hùng biện là điều vô cùng hiếm hoi. Nhiều cuộc chia tay diễn ra lặng lẽ giữa một quá trình ly biệt từ từ, giống như đường chân tóc lùi dần hay một hình xăm phai mờ. Dù vậy, vẫn có những cuộc chia tay vĩ đại phóng vút đi như một chiếc răng lung lay bị nhổ bỏ: đột ngột, ngọng nghịu và nhức nhối.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel dành cho Mọi người</i>, III. IX</p>
+  <p class="noindent">Trong một tòa tháp tràn ngập những lời tiễn biệt, những lời chào từ biệt đầy hùng biện là điều vô cùng hiếm hoi. Nhiều cuộc chia tay diễn ra lặng lẽ giữa một quá trình ly biệt từ từ, giống như đường chân tóc lùi dần hay một hình xăm phai mờ. Dù vậy, vẫn có những cuộc chia tay vĩ đại phóng vút đi như một chiếc răng lung lay bị nhổ bỏ: đột ngột, ngọng nghịu và nhức nhối.<br/>—<i>Cẩm nang Tháp Babel cho Mọi người</i>, III. IX</p>
 </div>
 
 Trong những khoảnh khắc trước khi Iren theo chân Thuyền trưởng rời khỏi chiến hạm <i>State of Art</i> để bước vào màn sương mù bao phủ đỉnh Tháp, Ann bỗng trở nên khó nắm bắt một cách kỳ lạ. Iren đi tìm cô ngay cả khi Thuyền trưởng giục cô phải khẩn trương lên, bảo rằng thời gian đang vô cùng cấp bách. Cứ như thể Iren, một người phụ nữ không còn trẻ trung đang bước vào trận chiến sau khi vừa mới chìm đắm trong tình yêu lần đầu tiên trong đời, lại không thấu hiểu sự khan hiếm của thời gian vậy. Cô sục sạo khắp các cabin, phòng tắm và tủ đồ để tìm Ann chính vì cô thừa biết một phút ngắn ngủi có thể quý giá đến nhường nào.
@@ -33,7 +32,8 @@ Iren đứng dậy, nhấc bổng Ann lên, một tay đỡ dưới hông, một
 
 Ann bật cười trong một tiếng nấc nghẹn ngào rồi đáp: “Chị hùng biện đủ rồi. Nào, để em đọc khẩu hình miệng của chị xem nào.”
 
-<hr class="scene-break"/>
+
+---
 
 Khi họ cuối cùng cũng đặt chân tới nơi mà Đại úy Dyre gọi là bến chuyển tiếp The Fundament, Edith cảm thấy như thể mình lại một lần nữa bị giật ngược từ sự kinh ngạc sang nỗi vỡ mộng, một cú sốc tinh thần mà cô đã phải trải qua vài lần kể từ khi đặt chân đến thành phố đỉnh tháp. Cô từng choáng ngợp trước những cỗ pháo phóng điện chớp nhoáng cùng lớp vỏ giáp bất khả xâm phạm của Lãnh địa Vành Đai, nhưng lại thất vọng trước những ngọn tháp hào nhoáng trông rườm rà chẳng khác nào bộ móng tay của một bà quý tộc vùng quê. Những khu vườn là một nguồn ngạc nhiên tột độ, tươi tốt như một nhà kính và trải dài như một trang trại, thế nhưng những đường hầm ngầm, nơi dòng lũ trẻ em khốn khổ đang tuôn chảy, lại khiến cô ngập tràn sự phẫn nộ và ghê tởm. Hành trình đi xuống mê cung ngầm The Warren trên chiếc xe lướt hai bánh lao vút qua những bức tranh khảm lóa mắt về các loài động vật ngoại lai, được dẫn lối bởi những ống thủy tinh chứa đầy chất lỏng màu xanh sủi bọt, quả thực hoành tráng vô cùng. Cảm giác ấy giống như đang cưỡi trên một cây cọ vẽ băng qua một bức tranh vậy.
 
@@ -49,7 +49,7 @@ Câu trả lời của Ossian vẫn y như cũ, nhưng lần này ông áp đôi
 
 “Chính xác thì nó là cái gì vậy?” Edith hỏi.
 
-“Tôi không nghĩ có ai biết chính xác bản chất của Lò xoáy Nautilus, nhưng nó đóng vai trò là một bể chứa cho một hiện tượng rất kỳ lạ và hiếm có. Hạt Hư Vô Allonomia là một…”
+“Tôi không nghĩ có ai biết <i>chính xác</i> bản chất của Lò xoáy Nautilus, nhưng nó đóng vai trò là một bể chứa cho một hiện tượng rất kỳ lạ và hiếm có. Allonomia là một…”
 
 Voleta ngắt lời bằng một giọng mang âm hưởng mơ màng của một bài thơ được tụng đọc: “Một đốm sáng đáy sâu phàm ăn mạnh mẽ như mặt trời.”
 
@@ -57,9 +57,9 @@ Voleta ngắt lời bằng một giọng mang âm hưởng mơ màng của một
 
 “Chuyện gì đã xảy ra ở đây thế? Một cuộc giao tranh chăng?” Reddleman lướt tay qua tấm biển số bị tàn phá trông như thể vừa bị rìu chém nát. “Không. Là phá hoại ư?”
 
-Buông Voleta ra, Ossian chĩa luồng sáng chiếc đèn lồng về phía trước, thổi sức sống vào những góc tối âm u bằng những chiếc bóng đang vươn dài. “Nơi này từng là cơ quan nhập cư đẹp đẽ và hiếu khách nhất mà Tháp Babel từng biết tới. Ta từng đọc về những văn phòng Cục Hải quan Nhà Tắm đầy ác mộng ở các vành đai dưới: những chiếc vòng cổ bằng sắt và lồng giam, những vụ trấn lột và hối lộ. Nơi này vốn được thiết kế để trở thành một chốn mang tính chúc tụng, một lời Chào Mừng Trở Về dành cho những lữ khách mệt mỏi, một vạch đích. Nhưng đó là khi vẫn còn một cây cầu, một đại lộ dành riêng nối liền Con đường Đen với đỉnh tháp. Ta chắc rằng các cháu đã nhận thấy The Warren trống trải đến nhường nào. Nó vốn không nên như vậy. Thế nhưng những kẻ bản địa thừa hưởng nhiệm vụ này, những bậc cha chú đời trước của ta, đã quyết định rằng Nebos sẽ được bảo vệ tốt hơn và Tháp sẽ được phục vụ tốt hơn nếu mặt đất lầy lội và thiên đường mây mù của chúng ta bị tách rời. Họ đã tàn phá nơi này, biến nó thành nhà để xe cho một chiếc xà lan, thứ vừa đủ lớn để chuyên chở kho báu vượt qua một vực thẳm của những lời hứa vỡ vụn.”
+Buông Voleta ra, Ossian chĩa luồng sáng chiếc đèn lồng về phía trước, thổi sức sống vào những góc tối âm u bằng những chiếc bóng đang vươn dài. “Nơi này từng là cơ quan nhập cư đẹp đẽ và hiếu khách nhất mà Tháp Babel từng biết tới. Ta từng đọc về những văn phòng hải quan đầy ác mộng ở các Lãnh địa Vành Đai dưới: những chiếc vòng cổ bằng sắt và lồng giam, những vụ trấn lột và hối lộ. Nơi này vốn được thiết kế để trở thành một chốn mang tính chúc tụng, một lời Chào Mừng Trở Về dành cho những lữ khách mệt mỏi, một vạch đích. Nhưng đó là khi vẫn còn một cây cầu, một đại lộ dành riêng nối liền Đường Mòn Đen với đỉnh tháp. Ta chắc rằng các cháu đã nhận thấy The Warren trống trải đến nhường nào. Nó vốn không nên như vậy. Thế nhưng những kẻ bản địa thừa hưởng nhiệm vụ này, những bậc cha chú đời trước của ta, đã quyết định rằng Nebos sẽ được bảo vệ tốt hơn và Tháp sẽ được phục vụ tốt hơn nếu mặt đất lầy lội và thiên đường mây mù của chúng ta bị tách rời. Họ đã tàn phá nơi này, biến nó thành nhà để xe cho một chiếc xà lan, thứ vừa đủ lớn để chuyên chở kho báu vượt qua một vực thẳm của những lời hứa vỡ vụn.”
 
-Edith đá vào một chiếc hộp đựng thuốc hít, một trong số vô vàn món đồ trang sức và y phục vương vãi trên sàn nhà. Nơi xung quanh cô trông giống như một bãi biển bị bày biện bởi một vụ đắm tàu. “Chúng tôi sẽ mở cửa lại nơi này. Chúng tôi sẽ xây dựng lại cây cầu và làm mới cam kết của Thợ Đặt Gạch đối với tầng lớp phu kiệu khổ sai và Con đường Đen. Thật không phải khi để quá nhiều người phải chịu đựng vì sự thoải mái của một nhúm người. Nhưng hiện tại, chúng tôi phải tiến lên. Chúng tôi cần xuống sâu hơn nữa.”
+Edith đá vào một chiếc hộp đựng thuốc hít, một trong số vô vàn món đồ trang sức và y phục vương vãi trên sàn nhà. Nơi xung quanh cô trông giống như một bãi biển bị bày biện bởi một vụ đắm tàu. “Chúng tôi sẽ mở cửa lại nơi này. Chúng tôi sẽ xây dựng lại cây cầu và làm mới cam kết của Người Đặt Gạch đối với các phu hồ. Thật không phải khi để quá nhiều người phải chịu đựng vì sự thoải mái của một nhúm người. Nhưng hiện tại, chúng tôi phải tiến lên. Chúng tôi cần xuống sâu hơn nữa.”
 
 “Tôi e rằng đây là điểm thấp nhất rồi.”
 
@@ -79,7 +79,7 @@ Cánh cửa hầm bật mở với một tiếng rên rỉ vang dội của hệ
 
 Nhưng cơn lốc xoáy đã không xuất hiện.
 
-Không khí bên ngoài thật điềm tĩnh, lặng câm và tối mịt, ngoại trừ miệng của Con đường Đen nơi những vệt sương mù mờ ảo tỏa sáng yếu ớt như một dải thiên hà xa xôi.
+Không khí bên ngoài thật điềm tĩnh, lặng câm và tối mịt, ngoại trừ miệng của Con Đường Đen nơi những vệt sương mù mờ ảo tỏa sáng yếu ớt như một dải thiên hà xa xôi.
 
 Cằm của Ossian bặm lại vì không thể tin được. “Điều đó là bất khả thi. Chính mắt ta đã nhìn thấy trận cuồng phong đó vào ngày hôm qua mà.”
 
@@ -121,11 +121,12 @@ Bấu chặt lấy thanh chắn tay vịn trước mặt, Iren nói: “Nếu an
 
 Hướng về người dẫn đường của họ, Edith nói với Ossian: “Hãy niêm phong cửa lại sau khi chúng tôi đi. Hãy giúp đỡ lũ trẻ trong khả năng của ông. Tôi hy vọng chúng tôi sẽ sớm quay lại, hoặc không bao giờ nữa.”
 
-<hr class="scene-break"/>
 
-Bất chấp màn khởi hành không mấy suôn sẻ, chuyến đi xuống bằng xà lan lướt gió của họ lại vô cùng ôn hòa. Họ trôi dạt qua màn u tối giống như một chiếc mồi câu thả xuống hồ. Voleta nhận ra rằng chỉ cần nheo mắt lại một chút, bóng tối sẽ mờ đi đối với cô bé, và cô có thể nhận ra những bức tường từ xa đang bao bọc lấy họ. Cô bé nhìn thấy đường cong của những khối đá thô nguyên khối cùng những lỗ thông hơi khổng lồ phá vỡ chúng. Những cánh quạt bằng sắt đó có vẻ đủ lớn để chứa vừa sự di chuyển của một con khinh khí cầu, mặc dù việc tưởng tượng ra chiếc <i>tàu Mây Đá</i> lướt qua bộ hàm cá voi quái dị đó khiến cô bé phải rùng mình.
+---
 
-Cô bé chia sẻ những quan sát của mình với những người khác. Reddleman, người dường như có thị lực tương tự, nói: “Tôi từng cho rằng chiếc mũ lông cừu của Tháp xuất phát từ cùng một ổ hơi nước đã làm đầy Cục Hải quan Nhà Tắm. Thật là một sự đối xứng đẹp đẽ làm sao! Cứ nghĩ rằng màn sương khoác lên mặt đất lại được cắt ra từ cùng một tấm vải mà thiên đường mặc!”
+Bất chấp màn khởi hành không mấy suôn sẻ, chuyến đi xuống bằng xà lan lướt gió của họ lại vô cùng ôn hòa. Họ trôi dạt qua màn u tối giống như một chiếc mồi câu thả xuống hồ. Voleta nhận ra rằng chỉ cần nheo mắt lại một chút, bóng tối sẽ mờ đi đối với cô bé, và cô có thể nhận ra những bức tường từ xa đang bao bọc lấy họ. Cô bé nhìn thấy đường cong của những khối đá thô nguyên khối cùng những lỗ thông hơi khổng lồ phá vỡ chúng. Những cánh quạt bằng sắt đó có vẻ đủ lớn để chứa vừa sự di chuyển của một con khinh khí cầu, mặc dù việc tưởng tượng ra chiếc <i>Stone Cloud</i> lướt qua bộ hàm cá voi quái dị đó khiến cô bé phải rùng mình.
+
+Cô bé chia sẻ những quan sát của mình với những người khác. Reddleman, người dường như có thị lực tương tự, nói: “Tôi từng cho rằng chiếc mũ lông cừu của Tháp xuất phát từ cùng một ổ hơi nước đã làm đầy Nhà Tắm. Thật là một sự đối xứng đẹp đẽ làm sao! Cứ nghĩ rằng màn sương khoác lên mặt đất lại được cắt ra từ cùng một tấm vải mà thiên đường mặc!”
 
 “Nhưng sự thật không phải vậy sao?” Edith hỏi.
 
@@ -133,7 +134,7 @@ Cô bé chia sẻ những quan sát của mình với những người khác. Re
 
 “Nhưng nếu ngọn lửa của Phòng Khách không thổi bùng Vành Đai Thiên Đường, thì cái gì đã làm điều đó?”
 
-“Thợ Đặt Gạch nói rằng Hạt Hư Vô Allonomia đang được giữ ở trạng thái lơ lửng bởi một thứ gọi là ‘nước chậm’,” Voleta nói.
+“Người Đặt Gạch nói rằng Allonomia đang được giữ ở trạng thái lơ lửng bởi một thứ gọi là ‘nước chậm’,” Voleta nói.
 
 Reddleman giơ lên và lắc một ngón tay để nhấn mạnh điều vừa được hé lộ. “Chà, thế là rõ rồi nhé! Cô sẽ nhận được gì khi dội nước lên một hòn than nóng như mặt trời?”
 
@@ -151,7 +152,7 @@ Giống như ánh hoàng hôn làm cho phong cảnh ửng đỏ, ánh sáng đ�
 
 Reddleman lái chiếc xà lan lướt gió vào một thung lũng đầy những mảnh vụn sinh hoạt gần trung tâm của Tháp, mặc dù không giống như các Lãnh địa Vành Đai bên dưới, ở đây không có cột sống nào để đánh dấu vị trí.
 
-Ngay cả trước khi gã giảm ga động cơ, Voleta đã lao từ trên boong xuống mặt dưới của một chiếc bàn bị lật ngửa. Chiếc bè của cô bé chao đảo bên dưới chân, và cô phải nhún nhảy để tránh rơi vào đống đồ chơi, bát đĩa và rèm cửa hỗn độn. Cô bé kinh ngạc khi nghĩ rằng từng đường kim mũi chỉ trang phục và từng món đồ nội thất trong vùng đất hoang vu bao quanh họ đều đã được mang từ mặt đất lên trên lưng của một phu kiệu khổ sai: một sinh linh được sinh ra và mòn mỏi chỉ để ném một viên ngọc duy nhất lên một kho báu không ai muốn.
+Ngay cả trước khi gã giảm ga động cơ, Voleta đã lao từ trên boong xuống mặt dưới của một chiếc bàn bị lật ngửa. Chiếc bè của cô bé chao đảo bên dưới chân, và cô phải nhún nhảy để tránh rơi vào đống đồ chơi, bát đĩa và rèm cửa hỗn độn. Cô bé kinh ngạc khi nghĩ rằng từng đường kim mũi chỉ trang phục và từng món đồ nội thất trong vùng đất hoang vu bao quanh họ đều đã được mang từ mặt đất lên trên lưng của một phu hồ: một sinh linh được sinh ra và mòn mỏi chỉ để ném một viên ngọc duy nhất lên một kho báu không ai muốn.
 
 Bước xuống đất, Edith giẫm lên một ngọn đồi sứ vỡ kêu lạo xạo, giơ ngọn đèn lên để quan sát bãi rác. “Tôi đã hy vọng tìm thấy một nắp hầm. Tôi không biết phải đi đâu từ đây nữa.”
 
@@ -175,13 +176,14 @@ Bước xuống đất, Edith giẫm lên một ngọn đồi sứ vỡ kêu l�
 
 Cởi chiếc áo khoác đại cán và xắn tay áo lên, Edith nói: “Chưa bao giờ trong đời tôi nghĩ đến chuyện mang xẻng đi đánh kiếm cả.”
 
-<hr class="scene-break"/>
 
-Nửa giờ hì hục bới móc sau đó, họ gần như đã muốn bỏ cuộc. Sau khi khoét một cái giếng sâu bảy hoặc tám thước xuống đống đổ nát, một quá trình đòi hỏi phải cắt xuyên qua những tấm thảm, bẻ gãy các thanh chắn của một chiếc cũi trẻ em, và gia cố các bức tường của cái hố đang sâu dần bằng những chiếc giá treo áo khoác cùng gậy chơi khúc côn cầu trên cỏ, Iren hỏi Reddleman xem gã có chắc chắn hoàn toàn rằng con bướm của mình không bị lỗi không. Khi gã tái khẳng định niềm tin thận trọng của mình vào thiết bị này, Iren gợi ý rằng có lẽ con bướm sẽ không phiền khi giúp họ đào đất lúc này đâu.
+---
+
+Nửa giờ hì hục bới móc sau đó, họ gần như đã muốn bỏ cuộc. Sau khi khoét một cái giếng sâu chừng hai mét xuống đống đổ nát, một quá trình đòi hỏi phải cắt xuyên qua những tấm thảm, bẻ gãy các thanh chắn của một chiếc cũi trẻ em, và gia cố các bức tường của cái hố đang sâu dần bằng những chiếc giá treo áo khoác cùng gậy chơi khúc côn cầu trên cỏ, Iren hỏi Reddleman xem gã có chắc chắn hoàn toàn rằng con bướm của mình không bị lỗi không. Khi gã tái khẳng định niềm tin thận trọng của mình vào thiết bị này, Iren gợi ý rằng có lẽ con bướm sẽ không phiền khi giúp họ đào đất lúc này đâu.
 
 Edith hẳn đã gọi dừng việc này từ sớm hơn nếu cô có bất kỳ phương án thay thế nào trong đầu, nhưng nếu cách này thất bại, họ sẽ không còn lựa chọn nào khác ngoài việc quay trở lại và thử gõ cửa Nhân Sư bằng mũi tàu của chiến hạm <i>State of Art</i>.
 
-Vì vậy, không phải vì quá mức lạc quan mà là vì quá ít lựa chọn nên cuối cùng họ cũng khai quật được chiếc khóa bánh xe lớn bị chôn vùi bên dưới lớp vỏ bọc bằng rác rưởi đó. Vì cái nắp cống rộng bằng vô lăng tàu, họ mất thêm nửa giờ nữa mới mở rộng được cái lỗ để dọn sạch lối vào và đảm bảo các bức tường của cái hố sẽ không sụp xuống cổng sau khi nó được mở ra, một chiến tích mà Edith thất vọng khi phát hiện ra rằng nó không thể thực hiện được dù chỉ một chút bằng cái phất tay của cánh tay cơ khí Người Thức Tỉnh. Cuối cùng, cả bốn người họ phải hợp sức mới làm bung ra được con ốc vít cổ xưa đó.
+Vì vậy, không phải vì quá mức lạc quan mà là vì quá ít lựa chọn nên cuối cùng họ cũng khai quật được chiếc khóa bánh xe lớn bị chôn vùi bên dưới lớp vỏ bọc bằng rác rưởi đó. Vì cái nắp cống rộng bằng vô lăng tàu, họ mất thêm nửa giờ nữa mới mở rộng được cái lỗ để dọn sạch lối vào và đảm bảo các bức tường của cái hố sẽ không sụp xuống cổng sau khi nó được mở ra, một chiến tích mà Edith thất vọng khi phát hiện ra rằng nó không thể thực hiện được dù chỉ một chút bằng cái phất tay của cánh tay sắt. Cuối cùng, cả bốn người họ phải hợp sức mới làm bung ra được con ốc vít cổ xưa đó.
 
 Nâng chiếc nắp lên, họ bị bao vây bởi tiếng gầm trầm đục của thứ nghe giống như một ngọn thác nước, và bên dưới đó là tiếng trống máy hồi hộp. Một sự xáo trộn kỳ lạ tràn ngập bầu không khí; tĩnh điện dường như bám dính giữa những sợi lông trên tay Edith. Cô chỉ có thể nghĩ đến việc mô tả cảm giác đó như một dạng độ ẩm mang năng lượng.
 

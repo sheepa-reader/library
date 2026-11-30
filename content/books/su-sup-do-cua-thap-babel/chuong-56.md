@@ -3,8 +3,7 @@
 # Chương Sáu
 
 <div class="epigraph">
-  <p class="noindent">Sự mập mờ là bà đỡ của hạnh phúc. Đừng đưa ra những lời hứa khi chỉ một cái nhún vai là đủ.</p>
-  <p class="attribution">Theo <i>Cẩm nang Tháp Babel dành cho Mọi người</i>, IV. XVI</p>
+  <p class="noindent">Sự mập mờ là bà đỡ của hạnh phúc. Đừng đưa ra những lời hứa khi chỉ một cái nhún vai là đủ.<br/>—<i>Cẩm nang Tháp Babel cho Mọi người</i>, IV. XVI</p>
 </div>
 
 Marya có chút ngạc nhiên khi bị cánh cửa giống như hầm mộ của Lãnh địa Vành Đai từ chối phũ phàng. Khi viên đại úy tiến lại gần, Marya đã chứng kiến cánh cổng tự động mở toang chỉ bằng một cái vẫy tay.
@@ -31,7 +30,8 @@ Dường như bối rối trước lời đề nghị hoặc cảnh tượng m�
 
 “Ồ, tôi nghĩ tất cả các loài cây đều biết nói, chỉ là hầu như chẳng ai thèm lắng nghe mà thôi.”
 
-<hr class="scene-break"/>
+
+---
 
 Mặc dù quãng đường đi bộ khá ngắn, sự kinh ngạc của Marya vẫn kéo dài thêm từng phút. Lãnh địa Vành Đai trên đỉnh Tháp dường như giống một ngôi nhà kính hơn là một thành phố; mật độ sinh trưởng, sự đa dạng và sức sống của thảm thực vật không giống bất cứ thứ gì cô từng chiêm ngưỡng. Giữa các luống bí và đậu là những cỗ máy bước đi, thanh thản như loài bọ que nhưng to lớn như giàn giáo. Vì những lý do chẳng thể diễn tả thành lời, cô không thấy sự hiện diện của chúng đáng sợ mà chỉ mang nét siêu thực. Cô có cảm giác như mình vừa đi lạc vào một vở kịch cổ tích kỳ quặc nào đó. Các đạo cụ rõ ràng là kỳ dị, nhưng dù sao chúng vẫn chỉ là đạo cụ mà thôi.
 
@@ -41,7 +41,7 @@ Thế nhưng thật kỳ lạ, cô nhận thấy mình chẳng hề có mong mu�
 
 Cô ngắt một đóa loa kèn đỏ từ luống hoa rậm rạp. Bông hoa lớn đến mức có thể dùng làm mũ đội cho Olivet. Marya giắt cuống hoa ra sau tai, hít hà hương thơm tuyệt diệu của nó khi ngước nhìn những nhánh cây uốn cong như ngà voi của một cây sồi cổ thụ uy nghi.
 
-“Con biết đấy, mẹ của con là một tay leo trèo cừ khôi. Bà ngoại Berks cũng vậy… và cả hai người dì lớn cùng hầu hết các anh chị em họ của con nữa. Nhà Berks có lẽ là một gia tộc sinh ra để leo trèo.” Không rảnh tay, Marya dùng mũi chân này đạp gót chân kia để cởi ủng ra. Cô nhảy lò cò, chao đảo và nhún nhảy trong lúc làm vậy, tất cả đều khiến Olivet thích thú. “Nào, bí quyết để trèo cây là trước tiên, con phải quan sát thật kỹ từ trên xuống dưới.” Đôi chân trần giờ đây đã chạm hẳn xuống thảm cỏ mềm mại như lông thú. “Con phải hình dung ra quỹ đạo di chuyển của mình, lên kế hoạch cho cuộc leo trèo. Chuẩn bị trước bao giờ cũng tốt. Dĩ nhiên, có một số rủi ro mà con không thể lường trước khi còn đứng trên mặt đất: cành cây gãy, hay con bị tuột tay bám.”
+“Con biết đấy, mẹ của con là một tay leo trèo cừ khôi. Bà ngoại Berks cũng vậy… và cả hai người dì lớn cùng hầu hết các anh chị em họ của con nữa. Nhà Berks có lẽ là một gia tộc sinh ra để leo trèo.” Với bàn tay rảnh rỗi, Marya nắm lấy gót ủng mà kéo ra. Cô nhảy lò cò, chao đảo và nhún nhảy trong lúc làm vậy, tất cả đều khiến Olivet thích thú. “Nào, bí quyết để trèo cây là trước tiên, con phải quan sát thật kỹ từ trên xuống dưới.” Đôi chân trần giờ đây đã chạm hẳn xuống thảm cỏ mềm mại như lông thú. “Con phải hình dung ra quỹ đạo di chuyển của mình, lên kế hoạch cho cuộc leo trèo. Chuẩn bị trước bao giờ cũng tốt. Dĩ nhiên, có một số rủi ro mà con không thể lường trước khi còn đứng trên mặt đất: cành cây gãy, hay con bị tuột tay bám.”
 
 Olivet nhíu mày và nhai trệu trạo bằng lợi.
 
@@ -53,21 +53,21 @@ Cô siết chặt bé Olivet vào ngực rồi trừng trừng nhìn cái cây n
 
 “Cô có thể giúp chúng cháu không ạ?” một giọng nói nhỏ bé vang lên.
 
-Quay người lại, Marya nhận ra hai đứa trẻ mắt mở to đang tiến lại gần. Chúng nắm tay nhau theo cái cách kiên quyết của những đứa trẻ cùng một nhà. Đứa lớn chắc không quá bảy hoặc tám tuổi; đứa nhỏ có lẽ khoảng năm tuổi, dẫu rất khó để đoán chính xác tuổi vì cũng giống như anh trai, con bé phải chịu đựng vẻ già nua do suy dinh dưỡng. Thế nhưng, làn da hốc hác và vàng vạc của chúng lại hoàn toàn tương phản với trang phục quý phái đang khoác trên người. Chúng mặc đồng phục của các học viện tư tháp: tất chân màu đen, cổ áo trắng và những chiếc cà vạt kẻ sọc được thắt vụng về.
+Quay người lại, Marya nhận ra hai đứa trẻ mắt mở to đang tiến lại gần. Chúng nắm tay nhau theo cái cách kiên quyết của những đứa trẻ cùng một nhà. Đứa lớn chắc không quá bảy hoặc tám tuổi; đứa nhỏ có lẽ khoảng năm tuổi, dẫu rất khó để đoán chính xác tuổi vì cũng giống như anh trai, con bé phải chịu đựng vẻ già nua do suy dinh dưỡng. Thế nhưng, làn da hốc hác và vàng vạc của chúng lại hoàn toàn tương phản với trang phục quý phái đang khoác trên người. Chúng mặc đồng phục của các học viện tư thục: tất chân màu đen, cổ áo trắng và những chiếc cà vạt kẻ sọc được thắt vụng về.
 
 “Tất nhiên là cô có thể giúp các cháu rồi. Có chuyện gì thế? Các cháu bị lạc đường à?”
 
-“À, người đàn ông đó bảo chúng cháu nên đi theo lối này, để tìm một ngôi nhà mang số 4… 9… 0… 8 Đại lộ Peony.” Thằng bé đọc lại địa chỉ với sự cẩn trọng của một người đã tốn không ít công sức để ghi nhớ nó.
+“À, người đàn ông đó bảo chúng cháu nên đi theo lối này, để tìm một ngôi nhà mang số 4… 9… 0… 8 Đường Peony.” Thằng bé đọc lại địa chỉ với sự cẩn trọng của một người đã tốn không ít công sức để ghi nhớ nó.
 
 “Ồ, các cháu đang đến thăm ai đó à? Một người họ hàng hay ông bà chẳng hạn?”
 
-“Không ạ. Bọn cháu vừa mới đến đây. Bọn cháu đi ra từ con đường mòn, và người đàn ông đó nói rằng số 4… 9… 0… 8 Đại lộ Peony chính là nơi chúng cháu sẽ sống từ bây giờ.”
+“Không ạ. Bọn cháu vừa mới đến đây. Bọn cháu đi ra từ con đường mòn, và người đàn ông đó nói rằng số 4… 9… 0… 8 Đường Peony chính là nơi chúng cháu sẽ sống từ bây giờ.”
 
 “Ồ, đó là một địa chỉ rất đẹp đấy chứ. Khi các cháu nói ‘con đường mòn’, ý các cháu là…?”
 
-“Con đường Đen, thưa cô.”
+“Con Đường Đen, thưa cô.”
 
-Một cơn rùng mình chạy dọc sống lưng khi Marya nhớ lại việc công tước từng thường xuyên dùng mối đe dọa về Con đường Đen để bóp nghẹt hy vọng hoặc trừng trị sự bất tuân của cô như thế nào. Hắn từng gằn giọng: “Cô biết đấy, lúc nào cũng vẫn còn chỗ cho hai kẻ nữa trên Huyết Mạch Cũ. Cô nghĩ ta là kẻ tàn bạo ư? Tầng lớp phu kiệu khổ sai ngủ trên những chiếc giường bằng xương, uống nước tiểu của chính mình và gặm nhấm những gì còn sót lại từ lũ trẻ của chúng. Hãy thách thức ta lần nữa đi. Ta cầu xin cô đấy. Hãy thách thức ta đi.”
+Một cơn rùng mình chạy dọc sống lưng khi Marya nhớ lại việc công tước từng thường xuyên dùng mối đe dọa về Con Đường Đen để bóp nghẹt hy vọng hoặc trừng trị sự bất tuân của cô như thế nào. Hắn từng gằn giọng: “Cô biết đấy, lúc nào cũng vẫn còn chỗ cho hai kẻ nữa trên Đường Mòn Đen. Cô nghĩ ta là kẻ tàn bạo ư? Tầng lớp phu hồ ngủ trên những chiếc giường bằng xương, uống nước tiểu của chính mình và gặm nhấm những gì còn sót lại từ lũ trẻ của chúng. Hãy thách thức ta lần nữa đi. Ta cầu xin cô đấy. Hãy thách thức ta đi.”
 
 “Tên của các cháu là gì?” Marya hỏi qua khối nghẹn cứng đã hình thành trong cổ họng. Cô lập tức nhận ra câu hỏi đó khiến cậu bé trở nên căng thẳng. Mái tóc của cậu trông có vẻ vừa mới được cắt một cách cẩu thả, lấp lánh một lớp sáp mới bôi bóng loáng như móng tay khi cậu cúi nhìn xuống thảm cỏ. Cố gắng xua tan sự dằn vặt trong lòng cậu bé, cô nói: “Tên cô là Marya, còn đây là bé Olivet.” Cô xoay nhẹ tấm vải quấn để lộ ra gương mặt có phần thờ ơ của đứa con nhỏ.
 
@@ -75,7 +75,7 @@ Dường như lấy lại được can đảm, cậu bé liền đáp: “Cháu 
 
 “Chào Kapil. Chào Nia.” Marya quỳ xuống rồi chìa tay ra. Cậu bé nắm lấy tay cô bằng một cái siết cứng ngắc, nhưng Nia lại vuốt ve nó một cách nhẹ nhàng, cẩn trọng, tựa như thể đó là mõm của một chú chó lạ. Bàn tay của Nia sẫm màu, hằn rõ như nét chữ in trên làn da mỏng manh như tờ giấy của Marya. Con bé thẹn thùng mỉm cười với cô. Không phải cười với cô, mà là cười với Olivet, đứa bé vừa thổi phồng và giữ được một bong bóng nước miếng trên môi.
 
-“Mẹ con cô cũng là những người mới đến đây. Sao chúng ta không cùng nhau tìm số nhà 4908 Đại lộ Peony nhỉ? Hôm nay là một ngày đẹp trời để đi dạo đấy chứ.”
+“Mẹ con cô cũng là những người mới đến đây. Sao chúng ta không cùng nhau tìm số nhà 4908 Đường Peony nhỉ? Hôm nay là một ngày đẹp trời để đi dạo đấy chứ.”
 
 “Trời sáng quá ạ. Lúc nào ở đây cũng sáng thế này hả cô?” Kapil hỏi.
 
@@ -93,7 +93,8 @@ Marya cảm thấy những cánh chim lo âu trong lòng mình lại được v�
 
 Trong khi bé Olivet đang ngáy khò khò trong chiếc địu, Marya đưa tay ra cho bọn trẻ, và cất tiếng hát theo giai điệu của riêng chúng, hai đứa trẻ nắm lấy tay cô bằng một sự can đảm khiến lòng cô ấm áp lạ thường.
 
-<hr class="scene-break"/>
+
+---
 
 “Cô nghĩ đây chính là nó rồi,” Marya nói, nhìn qua bãi cỏ được cắt tỉa gọn gàng hướng về một ngôi nhà vòm bằng vàng với hai khung cửa sổ giống như đôi mắt đang mỉm cười. Cô cố gắng tỏ ra bình thản vì lợi ích của lũ trẻ, nhưng thực chất trong lòng cô đang vô cùng kinh ngạc.
 
@@ -105,7 +106,7 @@ Cảm nhận được rằng mình đã tình cờ bước vào một dòng ch�
 
 Marya lên tiếng: “Có lẽ không có ai ở nhà.”
 
-Kapil đáp: “Họ đã bảo đây là nhà của chúng ta cơ mà.”
+Kapil đáp: “Họ đã bảo đây là nhà <i>của chúng ta</i> cơ mà.”
 
 “Thế sao?” Cô xoay tay nắm cửa bằng vàng, thò đầu vào trong rồi cất tiếng chào hỏi thân thiện đã được luyện tập trước.
 

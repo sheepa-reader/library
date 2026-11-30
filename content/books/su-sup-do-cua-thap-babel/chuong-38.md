@@ -3,11 +3,10 @@
 # Chương Mười Một
 
 <div class="epigraph">
-  <p class="noindent">Những du khách nhầm lẫn sự bất tiện thành thảm họa hay xem đường vòng như một tai nạn trật bánh sẽ chỉ làm suy kiệt nhuệ khí của bản thân. Chẳng có lý do gì phải tô vẽ thêm cho khó khăn; bản thân gian khổ đã rất hào hứng tự thêu dệt chính mình.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel dành cho Mọi người</i>, Quyển II. Phần V</p>
+  <p class="noindent">Những du khách nhầm lẫn sự bất tiện thành thảm họa hay xem đường vòng như một tai nạn trật bánh sẽ chỉ làm suy kiệt nhuệ khí của bản thân. Chẳng có lý do gì phải tô vẽ thêm cho khó khăn; bản thân gian khổ đã rất hào hứng tự thêu dệt chính mình.<br/>—<i>Cẩm nang Tháp Babel cho Mọi người</i>, II. V</p>
 </div>
 
-Vung chiếc hộp như một cây gậy bằng kim cương, Voleta đập mạnh hết sức vào chiếc lồng kính hình chuông. Con quái vật lai lật nhào và trượt dài trên một bên mình, đôi chân mềm oặt và kêu lách cách như những thanh ống của một chuông gió bị rơi. Nhìn thấy cỗ máy thẫm màu, sần sùi ở mặt dưới của sinh vật đang phơi bày, Voleta nhặt khẩu súng lục của Iren lên rồi bắn cả hai viên đạn vào tổ hợp các thanh kim loại và ống dẫn. Một tia chất lỏng màu hồng ngọc quen thuộc phun ra từ một trong những lỗ thủng. Đôi chân của ác ma quặp vào trong, mô phỏng tư thế co quắp khi chết của một con nhện. Voleta vứt khẩu súng lục và dùng cả hai tay ôm lấy phần thân của chiếc ống tinh thể. Byron đã đoan chắc với cô rằng nó không thể vỡ, dù bây giờ cô vẫn muốn thử xem sao. Voleta cảm thấy dòng máu trong huyết quản mình hóa thành những thác ghềnh khi cô giơ cao cây gậy lên đầu rồi giáng mạnh xuống.
+Vung chiếc hộp như một cây gậy bằng kim cương, Voleta đập mạnh hết sức vào chiếc lồng kính hình chuông. Con quái vật lai lật nhào và trượt dài trên một bên mình, đôi chân mềm oặt và kêu lách cách như những thanh ống của một chuông gió bị rơi. Nhìn thấy cỗ máy thẫm màu, sần sùi ở mặt dưới của sinh vật đang phơi bày, Voleta nhặt khẩu súng ngắn của Iren lên rồi bắn cả hai viên đạn vào tổ hợp các thanh kim loại và ống dẫn. Một tia chất lỏng màu hồng ngọc quen thuộc phun ra từ một trong những lỗ thủng. Đôi chân của ác ma quặp vào trong, mô phỏng tư thế co quắp khi chết của một con nhện. Voleta vứt khẩu súng ngắn và dùng cả hai tay ôm lấy phần thân của chiếc ống tinh thể. Byron đã đoan chắc với cô rằng nó không thể vỡ, dù bây giờ cô vẫn muốn thử xem sao. Voleta cảm thấy dòng máu trong huyết quản mình hóa thành những thác ghềnh khi cô giơ cao cây gậy lên đầu rồi giáng mạnh xuống.
 
 Cô chỉ đánh trúng mặt đất, làm vỡ tung một đoạn gạch lát. Vào giây phút cuối cùng, ả khốn đã tự đẩy mình sang một bên. Voleta quay lại và nhìn thấy một cặp càng ghê rợn đang mở ra từ phần đế của con quái vật lai. Một chiếc có đầu mút là chiếc vuốt ba ngón. Chiếc còn lại thuôn nhọn thành một lưỡi dao tựa dao găm. Con ác ma dùng cả hai để trước tiên chống người đứng dậy, rồi sau đó trở lại tư thế trụ vững bằng chân. Ả lảo đảo từ bên này sang bên kia trong cơn choáng váng. Đưa tay áp vào hai bên chiếc lồng kính của mình, ả cúi gằm đầu, khuôn mặt bị che khuất bởi tấm khăn tang bằng những lọn tóc.
 
@@ -39,7 +38,8 @@ Iren chậm lại một nhịp khi con mồi của cô chạy trốn nhanh hơn.
 
 Iren thả rơi chiếc chân giả xuống sàn kêu lảng choảng.
 
-<hr class="scene-break"/>
+
+---
 
 Voleta thở dốc với những nhịp thở nông và gấp gáp. Cô bé cảm thấy kiệt sức và choáng váng. Vì một lý do mà cô bé lúc ấy không tài nào hiểu thấu hay nghĩ ngợi nổi, toàn bộ sự chú ý của cô bé đều dồn vào chiếc hộp đựng bằng kim cương trong tay. Bức tranh đã bị xê dịch khỏi hộp một chút. Cô bé dùng cổ tay đẫm máu ấn nó trở lại, rồi bắt đầu đảo mắt tìm kiếm chiếc nắp hộp. Nhưng chiếc nắp hoàn toàn không thấy tăm tích đâu. Ả khốn đó đã mang nó đi mất rồi. Byron chắc chắn sẽ nổi đóa lên mất. Chiếc hộp này là độc nhất vô nhị. Không thể thay thế được. Cô bé lau mồ hôi lạnh trên môi trên. Răng cô bé đập vào nhau lập cập khi cô bé quay người một vòng nhỏ, dò tìm khắp mặt sàn dẫu biết rằng nó đã mất toi rồi.
 
@@ -47,9 +47,10 @@ Iren ôm chầm lấy cô bé và kéo vào ngực mình. Voleta nhìn xuống b
 
 Iren xoa dịu cô bé rồi bảo: “Nhân Sư đòi hỏi ở chúng ta quá nhiều. Ngài đòi hỏi quá nhiều rồi.”
 
-<hr class="scene-break"/>
 
-Edith không lấy gì làm hy vọng cho lắm. Cô đang nằm bẹp dí nghiêng đầu trên cát. Thế giới trở nên nhòe nhoẹt. Tất cả các màu sắc đều loang lổ vượt qua cả đường viền của chúng. Hai gã Người Thức Tỉnh đang lê bước tiến về phía cô và thản nhiên bàn tán xem chúng sẽ xử lý cô ra sao, liệu có nên chừa lại chút gì cho Hodder Luc tra hỏi hay không. Edith biết rằng vẫn còn hàng trăm tay súng nữa đang chờ sẵn trong khoang của cỗ máy Vua Phu Kiệu và có lẽ còn có cả những Người Thức Tỉnh khác. Marat chỉ phái đến ít người như vậy bởi vì hắn không hề nhìn nhận ra mối đe dọa nào.
+---
+
+Edith không lấy gì làm hy vọng cho lắm. Cô đang nằm bẹp dí nghiêng đầu trên cát. Thế giới trở nên nhòe nhoẹt. Tất cả các màu sắc đều loang lổ vượt qua cả đường viền của chúng. Hai gã Người Canh Gác đang lê bước tiến về phía cô và thản nhiên bàn tán xem chúng sẽ xử lý cô ra sao, liệu có nên chừa lại chút gì cho Hodder Luc tra hỏi hay không. Edith biết rằng vẫn còn hàng trăm tay súng nữa đang chờ sẵn trong khoang của cỗ máy Vua Phu Kiệu và có lẽ còn có cả những Người Canh Gác khác. Marat chỉ phái đến ít người như vậy bởi vì hắn không hề nhìn nhận ra mối đe dọa nào.
 
 Edith rất ghét phải nghĩ rằng hắn đã đúng trong chuyện đó.
 
@@ -59,9 +60,9 @@ Ngay sau đó, Thornton lùi chân lao tới, bị đẩy bởi một vật gì 
 
 Tên Cael tay dài giơ tay che mặt. “Mày muốn lấy con ả đó hay bọn chúng?” gã hỏi.
 
-“Tao sẽ lấy con ả này,” Thornton nói, quẹt mu bàn tay xám xịt lên miệng khi Cael quay lại đối mặt với những người bản địa mà Edith chỉ thấy thương hại. Thornton nhìn xuống cô, cơ hàm chuyển động để ép chất độc tiết ra từ cục thuốc nhai. Hắn nhổ bọt. “Mày chính là con mụ đã trốn khỏi Vườn Thú Hoàng Kim phải không?”
+“Tao sẽ lấy con ả này,” Thornton nói, quẹt mu bàn tay xám xịt lên miệng khi Cael quay lại đối mặt với những người bản địa mà Edith chỉ thấy thương hại. Thornton nhìn xuống cô, cơ hàm chuyển động để ép chất độc tiết ra từ cục thuốc nhai. Hắn nhổ bọt. “Mày chính là con mụ đã trốn khỏi Vườn Thú Vàng phải không?”
 
-“Gọi là Thuyền trưởng đi cho chuẩn.” Lời nói của cô dính chặt vào nhau.
+“Gọi tôi là Thuyền trưởng Bint.” Lời nói của cô dính chặt vào nhau.
 
 “Mày đã hạ sát rất nhiều người tốt và tử tế vào ngày hôm đó.”
 
@@ -91,11 +92,11 @@ Thornton chồm tới, còn cô lách người sang một bên, lăn ngược l�
 
 “Chà, thế này thì vui đấy, nhưng trời sắp đến giờ vui vẻ rồi. Nào cùng nâng ly thôi. Mày có thể ngồi lên đùi tao,” Thornton nói, thủ thế như một võ sĩ quyền Anh với đôi quyền giơ trước mặt.
 
-Edith với tay vào chiếc xuồng bên cạnh và vớ lấy đống lưới đánh cá được chất ở đó. Xoay người từ phần hông, cô vung tấm lưới về phía gã Người Thức Tỉnh mang dáng vóc tượng tạc. Dù được ném một cách không mấy thanh thoát, tấm lưới vẫn bật mở giữa không trung, với các mép được kéo căng bởi những quả chì nặng. Tấm lưới trúng thẳng người Thornton, quấn chặt lấy hắn từ cổ xuống đầu gối. Được may vá để chịu đựng những cú vùng vẫy của một con lươn voi, tấm lưới đã chống lại nỗ lực xé rách nó ngay lần đầu tiên của hắn. Edith không cho hắn cơ hội thứ hai. Cô dồn phần chuôi của một cây mái chèo thẳng vào ngực hắn. Hắn lảo đảo và lùi lại, cố gắng xoay sở với một bàn chân bị thương, những mảnh vỏ sò lổn nhổn và sự vướng víu của tấm lưới. Mọi thứ quá tải. Hắn ngã ngửa, đập mạn lưng xuống lớp sóng bờ. Nước nông nhưng vẫn đủ sâu để ngập qua mặt hắn. Edith lao chồm lên người hắn, dạng chân đè nặng ngực hắn, gí chặt tấm lưới vào tay hắn, một bàn tay sắt ấn lên cổ hắn còn bàn tay kia đặt trên trán hắn. Đôi chân hắn giãy giụa; thân hình hắn oằn lên dưới thân cô. Xuyên qua lớp nước nông, cô nhìn thấy những tròng mắt đỏ ngầu của hắn, những mạch máu vỡ nát và đôi đồng tử giãn to vì khiếp sợ. Cô không hề rời mắt.
+Edith với tay vào chiếc xuồng bên cạnh và vớ lấy đống lưới đánh cá được chất ở đó. Xoay người từ phần hông, cô vung tấm lưới về phía gã Người Canh Gác mang dáng vóc tượng tạc. Dù được ném một cách không mấy thanh thoát, tấm lưới vẫn bật mở giữa không trung, với các mép được kéo căng bởi những quả chì nặng. Tấm lưới trúng thẳng người Thornton, quấn chặt lấy hắn từ cổ xuống đầu gối. Được may vá để chịu đựng những cú vùng vẫy của một con lươn voi, tấm lưới đã chống lại nỗ lực xé rách nó ngay lần đầu tiên của hắn. Edith không cho hắn cơ hội thứ hai. Cô dồn phần chuôi của một cây mái chèo thẳng vào ngực hắn. Hắn lảo đảo và lùi lại, cố gắng xoay sở với một bàn chân bị thương, những mảnh vỏ sò lổn nhổn và sự vướng víu của tấm lưới. Mọi thứ quá tải. Hắn ngã ngửa, đập mạn lưng xuống lớp sóng bờ. Nước nông nhưng vẫn đủ sâu để ngập qua mặt hắn. Edith lao chồm lên người hắn, dạng chân đè nặng ngực hắn, gí chặt tấm lưới vào tay hắn, một bàn tay sắt ấn lên cổ hắn còn bàn tay kia đặt trên trán hắn. Đôi chân hắn giãy giụa; thân hình hắn oằn lên dưới thân cô. Xuyên qua lớp nước nông, cô nhìn thấy những tròng mắt đỏ ngầu của hắn, những mạch máu vỡ nát và đôi đồng tử giãn to vì khiếp sợ. Cô không hề rời mắt.
 
 Rồi giữa khoảnh khắc bạo lực quái đản đó, cô tưởng tượng ra cảnh Senlin đang đứng tại một ô cửa sổ tròn nào đó trên cỗ máy của Vua Phu Kiệu, quan sát cô dìm chết một con người một cách vô cảm. Thấy cô đã trở nên tàn nhẫn đến nhường nào, liệu anh có cảm thấy nhẹ nhõm vì đã thoát khỏi cô không? Có lẽ anh, với cung cách cao thượng của mình, sẽ cố tìm cách bào chữa cho cô rằng cô không hề độc ác, mà chỉ bị vấy bẩn bởi cái Tháp mà thôi! Liệu anh có còn suy nghĩ như vậy nếu biết rằng cô có ý định đập nát lớp vỏ của cỗ máy Vua Phu Kiệu, ngay cả khi điều đó giết chết tất cả mọi người trên tàu, bao gồm cả anh?
 
-Họ sẽ không cùng nhau kề vai chiến đấu trong cuộc chiến này. Sự thật là, nếu anh không thể được cứu rỗi, thì anh cũng không được phép tha thứ. Cô sẽ lao xuyên qua tro tàn của anh và giẫm lên xương cốt anh để cứu lấy thế giới cho những tâm hồn nhỏ bé hơn.
+Họ sẽ không cùng nhau kề vai chiến đấu trong cuộc chiến này. Sự thật là, nếu anh ấy không thể được cứu, thì cũng không được tha mạng cho anh ấy. Cô sẽ lao xuyên qua tro tàn của anh và giẫm lên xương cốt anh để cứu lấy thế giới cho những tâm hồn nhỏ bé hơn.
 
 Dưới sức nặng từ đôi tay cô, những cơn co giật của gã đàn ông dần yếu đi. Mặt nước sủi bọt với những hơi thở cuối cùng của hắn. Xuyên qua dòng nước sủi tăm đó, cô tưởng như nhìn thấy khuôn mặt của Tom hiện lên với đôi mắt nhân hậu, chiếc mũi cao quý và đôi gò má hốc hác. Đôi môi anh hé mở như thể anh sắp nói điều gì đó. Đôi mắt anh mất đi tiêu cự khi anh phóng tầm nhìn xuyên qua cô để hướng về một bờ bến xa xôi nào đó.
 
@@ -107,19 +108,20 @@ Một bàn tay giống như cái bẫy gấu siết chặt lấy cẳng tay củ
 
 Đứng dậy một cách lảo đảo trên bàn chân không có khớp nối, Thornton khua một tay với cử động ra hiệu đầy thiếu kiên nhẫn. “Đây. Giao con ả cho tao. Giao đây.”
 
-Cael chìa Edith về phía đồng bọn của mình. Tóm lấy vai và đùi cô, gã Người Thức Tỉnh phủ bạc nhấc bổng cô lên quá đầu giống như một quả tạ. Edith chỉ có đủ thời gian để kêu lên bảo hắn chờ đợi trước khi hắn quăng cô vượt qua thềm bãi biển rồi ném thẳng xuống vùng nước sâu ngập tràn ánh sao.
+Cael chìa Edith về phía đồng bọn của mình. Tóm lấy vai và đùi cô, gã Người Canh Gác phủ bạc nhấc bổng cô lên quá đầu giống như một quả tạ. Edith chỉ có đủ thời gian để kêu lên bảo hắn chờ đợi trước khi hắn quăng cô vượt qua thềm bãi biển rồi ném thẳng xuống vùng nước sâu ngập tràn ánh sao.
 
-<hr class="scene-break"/>
 
-Iren thừa sức nhận ra trạng thái sốc khi cô tận mắt chứng kiến nó. Cô đỡ Voleta ngồi xuống một chiếc ghế dài rồi bắt đầu xé một chiếc chăn quăng thành những dải dài. Trong khi Voleta huyên thiên về một chiếc nắp hộp bị thất lạc và việc Byron sẽ khó chịu ra sao, Iren nhặt lại bàn tay đứt lìa của cô bé, nâng niu nó nhẹ nhàng như một chú gà con rơi khỏi tổ. Nó đã lạnh ngắt nhưng vẫn còn mềm mại. Dòng máu rỉ ra tối sẫm như rượu vang và đặc quánh như nhựa đường. Đặt cánh tay của Voleta lên một chiếc gối, cô căn chỉnh bàn tay bị mất khớp với vị trí ban đầu của nó một cách khéo léo nhất có thể, rồi bắt đầu dùng những dải băng vừa xé để buộc chặt hai phần lại với nhau. Iren quấn nó giống như cách băng tay của một vận động viên quyền Anh, cố định từ cẳng tay cho đến từng ngón tay. Voleta lẩm bẩm điều gì đó về cô bé nọ, một chiếc thuyền giấy và những đứa trẻ mồ côi trong Tháp.
+---
+
+Iren thừa sức nhận ra trạng thái sốc khi cô tận mắt chứng kiến nó. Cô đỡ Voleta ngồi xuống một chiếc ghế dài rồi bắt đầu xé một chiếc chăn mỏng thành những dải dài. Trong khi Voleta huyên thiên về một chiếc nắp hộp bị thất lạc và việc Byron sẽ khó chịu ra sao, Iren nhặt lại bàn tay đứt lìa của cô bé, nâng niu nó nhẹ nhàng như một chú gà con rơi khỏi tổ. Nó đã lạnh ngắt nhưng vẫn còn mềm mại. Dòng máu rỉ ra tối sẫm như rượu vang và đặc quánh như nhựa đường. Đặt cánh tay của Voleta lên một chiếc gối, cô căn chỉnh bàn tay bị mất khớp với vị trí ban đầu của nó một cách khéo léo nhất có thể, rồi bắt đầu dùng những dải băng vừa xé để buộc chặt hai phần lại với nhau. Iren quấn nó giống như cách băng tay của một vận động viên quyền Anh, cố định từ cẳng tay cho đến từng ngón tay. Voleta lẩm bẩm điều gì đó về cô bé nọ, một chiếc thuyền giấy và những đứa trẻ mồ côi trong Tháp.
 
 Iren lục lọi chiếc áo khoác của cô thiếu nữ, thứ vốn từng là một kho tàng du lịch chứa đầy bánh kẹo cho Squit cùng tất cả những món bảo vật tò mò mà Voleta thu lượm được trong các cuộc phiêu lưu của mình: vỏ đạn súng trường, những viên đá nhẵn nhụi, những mảnh giấy vụn và những cuộn dây thừng. Thật kỳ lạ khi thấy tất cả các túi áo của cô bé đều trống rỗng ngoại trừ bộ dụng cụ đựng các ống tinh chất bằng da mà Byron đã chuẩn bị cho cô. Anh chàng đầu hươu đã nằng nặc đòi cô không được rời khỏi tàu nếu không mang theo nguồn tinh chất đủ dùng trong ba ngày, với nhận xét rằng: “Cái Tháp đầy rẫy những ngõ cụt và đường vòng. Thà mang nặng một chút còn hơn là quá nhẹ.”
 
 Anh ấy mới đúng làm sao.
 
-Khi Voleta nhìn thấy bộ dụng cụ, sự lơ đễnh của cô bé bỗng tan biến. Cô bé cố gắng ngồi thẳng người lại trên ghế. “Chúng ta đã sang liều thứ sáu rồi phải không? Từ bốn lên năm rồi sáu trong một ngày. Cứ đà này chắc em phải uống nguyên vạc thứ này cho bữa sáng mất.”
+Khi Voleta nhìn thấy bộ dụng cụ, sự lơ đễnh của cô bé bỗng tan biến. Cô bé cố gắng ngồi thẳng người lại trên ghế. “Chúng ta đã sang liều thứ sáu rồi phải không? Từ bốn lên năm rồi sáu trong một ngày. Cứ đà này chắc em phải uống vài nửa lít thứ này cho bữa sáng mất.”
 
-“Im đi,” Iren nói, vừa rút tinh chất Huyết Thời Gian từ trong một ống thuốc ra. “Chị đang phẫu thuật đây.”
+“Im đi,” Iren nói, vừa rút tinh chất từ trong một ống thuốc ra. “Chị đang phẫu thuật đây.”
 
 “Vâng, thưa bác sĩ.”
 

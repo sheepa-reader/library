@@ -3,8 +3,7 @@
 # Chương Bảy
 
 <div class="epigraph">
-  <p class="noindent">Bất kỳ ai từng dòm vào ống kính viễn vọng và phát hiện ra không gian vô tận chưa được khám phá được cất giấu bên trong đều hiểu rằng sự kinh ngạc chỉ chấm dứt khi việc nghiên cứu kết thúc.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel dành cho Mọi người</i>, VII. XII</p>
+  <p class="noindent">Bất kỳ ai từng dòm vào ống kính viễn vọng và phát hiện ra không gian vô tận chưa được khám phá được cất giấu bên trong đều hiểu rằng sự kinh ngạc chỉ chấm dứt khi việc nghiên cứu kết thúc.<br/>—<i>Cẩm nang Tháp Babel cho Mọi người</i>, VII. XII</p>
 </div>
 
 Edith chần chừ bên ngoài phòng của Marya. Cô bận tâm sửa lại cổ áo để kéo dài thêm chút thời gian. Cô có cảm giác y hệt như hồi mười bốn tuổi, khi bị cha bắt quả tang đang giấu một viên đường ăn cắp. Ông đã phát hiện ra thỏi đường ngọt ngào đó sau khi yêu cầu cô dọn sạch các túi áo khoác mùa đông vào một ngày quá ấm áp để mặc nó. Hình phạt sơ bộ dành cho cô là phải tự mình đem trả món hàng cấm ấy lại cho cửa hàng tạp hóa của ông Goretti mà không có sự can thiệp hay giúp đỡ từ ông. Việc có nên dính líu đến quan chức tòa án trong chuyện này hay không hoàn toàn do ông Goretti quyết định. Vào lúc đó, Edith đã cãi rằng cha cô đang tỏ ra tàn nhẫn một cách vô lý. Cô không lấy viên đường cho bản thân, mà là để chia cho những con ngựa của cha.
@@ -31,7 +30,7 @@ Edith cười khô khốc. “Không, cô không hề gây ra chuyện đó đâ
 
 “Chắc hẳn phải là một con chuột khá lớn đấy! Giả sử chúng ta là con mèo, đương nhiên rồi.” Khi Edith mỉm cười vui vẻ nhưng không chịu giải thích thêm câu trả lời của mình, đôi mày thanh tú của Marya nhíu lại vì lo lắng. “Cô không tin tưởng tôi sao?”
 
-“Tôi không muốn làm cô vướng bận. Một vài nỗi lo để lại vết nhám. Chẳng có lý do gì để lan truyền sự khốn khổ đó đi khắp nơi cả.”
+“Tôi không muốn làm cô vướng bận. Một vài nỗi lo để lại vết ố. Chẳng có lý do gì để lan truyền sự khốn khổ đó đi khắp nơi cả.”
 
 “Ồ, tôi hiểu rồi. Cô đang cố gắng bảo vệ tôi. Tôi hy vọng cô không làm thế vì lợi ích của Tom. Chúng tôi luôn thành thật với nhau, ngay cả khi sự thật có phần… khó chịu.”
 
@@ -43,7 +42,7 @@ Marya cắt ngang: “Thứ lỗi cho tôi, Thuyền trưởng, nhưng tôi khô
 
 “Tại sao cô lại không muốn kể cho tôi nghe bất cứ điều gì trong số này?”
 
-“Tôi không muốn cô trở nên giống như tôi: nhẫn tâm, tàn nhẫn, đầy máu lạnh. Tôi đang đứng đây phàn nàn rằng mình đã không thể tước đoạt mạng sống của hàng tá, có lẽ là hàng trăm phu kiệu khổ sai, mà rất nhiều người trong số họ có thể cũng giống như tất cả chúng ta, bị cuốn vào âm mưu của kẻ khác, hoàn toàn vô tội nếu không vì hoàn cảnh đưa đẩy. Dù vậy đi nữa, tôi vẫn ước tất cả bọn chúng đều chết hết cho rồi.”
+“Tôi không muốn cô trở nên giống như tôi: nhẫn tâm, tàn nhẫn, đầy máu lạnh. Tôi đang đứng đây phàn nàn rằng mình đã không thể tước đoạt mạng sống của hàng tá, có lẽ là hàng trăm phu hồ, mà rất nhiều người trong số họ có thể cũng giống như tất cả chúng ta, bị cuốn vào âm mưu của kẻ khác, hoàn toàn vô tội nếu không vì hoàn cảnh đưa đẩy. Dù vậy đi nữa, tôi vẫn ước tất cả bọn chúng đều chết hết cho rồi.”
 
 “Tất cả chúng ta đều ẩn chứa một chút sự tàn nhẫn bên trong, Thuyền trưởng. Nếu tôi có cánh tay của cô, tôi đã nghiền nát nhiều hơn là chỉ bàn tay của chồng mình rồi.”
 
@@ -83,7 +82,7 @@ Cô siết chặt tay để buông bỏ giấc mơ đó.
 
 Ann đã học được cách phớt lờ một mức độ kỳ quặc nhất định từ rất lâu trước đây. Nhiều người chủ trước đây của cô đều có những thói quen lạ lùng và sở thích bất thường của riêng họ. Ngài hầu tước, người thích hít khí ête cho đến khi trở thành một khối thịt khổng lồ nằm dài trên đi văng, không phải là người kỳ lạ nhất trong số đó. Cô từng làm việc trong một trang viên thường xuyên tổ chức các cuộc đua ngựa giả định, nơi những con ngựa do các ông chồng thủ vai và những kỵ mã do các bà vợ đảm nhận, mặc dù ngựa và người cưỡi hiếm khi là vợ chồng chính thức của nhau. Cô từng phục vụ một nữ công tước đã thay thế nhà vệ sinh và hệ thống ống nước bằng một khay cát được đặt ở góc phòng. Vị trí đầu tiên của Ann là tại điền trang của một vị bá tước sống ẩn dật, một nhà chế tạo đồ chơi lớn tuổi vẫn đang nuôi dưỡng hoài bão, người đã thừa kế một đứa trẻ mồ côi không mong muốn từ một người họ hàng xa. Trong khi Ann nuôi nấng đứa trẻ, vị bá tước dành cả ngày để sáng tạo ra một loạt các món đồ chơi mới lạ, điểm chung duy nhất của chúng là đều phục vụ một chức năng: tự hủy diệt. Ông chế tạo những con khỉ bằng thiếc leo lên tận đỉnh rèm cửa rồi tự lao mình xuống, những vũ công ba lê bằng thạch cao quay tít như con quay và vỡ vụn khi ngã xuống, cùng một pháo thủ bằng sáp tự thọc đầu vào nòng pháo có thể được châm ngòi để xé xác hắn thành từng mảnh.
 
-Và trong mọi hoàn cảnh, ở mỗi gia đình, Ann vẫn luôn đón nhận những điều kỳ lạ ấy như thể chúng là những thứ chẳng cần hiểu cũng có thể dung nạp được. Con người luôn đầy rẫy sự huyền bí, và những điều huyền bí nhìn chung chẳng có gì thú vị đối với cô. Thậm chí, nếu ai đó hỏi cô chỉ một tuần trước rằng cô nghĩ gì về nhân sư huyền thoại, cô hẳn sẽ đáp rằng: “Tôi cho là mình nghĩ về nó cũng thường xuyên như cách nó nghĩ về tôi vậy.”
+Và trong mọi hoàn cảnh, ở mỗi gia đình, Ann vẫn luôn đón nhận những điều kỳ lạ ấy như thể chúng là những thứ chẳng cần hiểu cũng có thể dung nạp được. Con người luôn đầy rẫy sự huyền bí, và những điều huyền bí nhìn chung chẳng có gì thú vị đối với cô. Thậm chí, nếu ai đó hỏi cô chỉ một tuần trước rằng cô nghĩ gì về Nhân Sư huyền thoại, cô hẳn sẽ đáp rằng: “Tôi cho là mình nghĩ về ông ta cũng thường xuyên như cách ông ta nghĩ về tôi vậy.”
 
 Thế nên, cô hoàn toàn tự nhiên chấp nhận những dị thường trong hoàn cảnh hiện tại của mình. Người quản lý con tàu là một con hươu đực chỉ có một chiếc sừng, khinh khí cầu là một thanh ray bạc không có lụa là, và tiểu thư trẻ tuổi cần được tiêm đều đặn một loại chất lỏng rực lửa vừa duy trì sự sống vừa từ từ giết chết cô bé.
 
@@ -113,7 +112,7 @@ Các tĩnh mạch của Voleta bắt đầu ửng đỏ dưới lớp da khi tin
 
 Voleta ngắm nhìn bàn tay mình, mỉm cười dịu dàng và ngây thơ, tựa như ai đó đang trầm trồ ngắm nhìn chiếc nhẫn đính hôn.
 
-Reddleman bước vào đài quan sát với dáng đi lê lết, ôm trọn một cuốn sách mở to đùng trên cả hai tay. Ann nhận ra đó là một trong những cuốn cẩm nang của con tàu mà gã rất thích đọc. Gã xoay người trong trạng thái lơ mơ, ánh mắt lướt qua những người phụ nữ đang ngồi, dù có vẻ như gã chẳng nhìn thấy họ. Gã lẩm bẩm: “Chiffchaff, chiffchaff, chiffchaff,” giống như một cỗ xe lửa hơi nước đang giảm tốc khi tiến vào nhà ga.
+Reddleman bước vào đài quan sát với dáng đi lê lết, ôm trọn một cuốn sách mở to đùng trên cả hai tay. Ann nhận ra đó là một trong những cuốn sách hướng dẫn của con tàu mà gã rất thích đọc. Gã xoay người trong trạng thái lơ mơ, ánh mắt lướt qua những người phụ nữ đang ngồi, dù có vẻ như gã chẳng nhìn thấy họ. Gã lẩm bẩm: “Chiffchaff, chiffchaff, chiffchaff,” giống như một cỗ xe lửa hơi nước đang giảm tốc khi tiến vào nhà ga.
 
 Ann hỏi: “Chiffchaff là gì thế, thưa ông Reddleman?”
 
@@ -129,13 +128,13 @@ Gã dùng một ngón tay dò dẫm trên bức tường với vẻ đăm chiêu
 
 “Một tấm bản đồ trong đài quan sát ư? Nghe có vẻ khó xảy ra đấy,” Edith nói, dừng lại và nhìn chằm chằm đầy khó chịu vào bàn tay đẫm máu của Voleta.
 
-“Trong sơ đồ của con tàu, nơi này được chú thích là phòng hải đồ. À, Thầy Chiffchaff! Ngài đây rồi!” Reddleman ấn mạnh vào phần thân nổi lên của một con chim chích có vẻ khá bình thường nằm trên một cành cây đông đúc. Khối gỗ tối màu lún xuống dưới ngón tay hắn kèm theo một tiếng <i>cách</i>, và căn phòng bắt đầu biến đổi giữa tiếng bánh răng nghiến vào nhau nhè nhẹ.
+“Trong sơ đồ của con tàu, nơi này được chú thích là phòng hải đồ. À, Thầy Chiffchaff! Ngài đây rồi!” Reddleman ấn mạnh vào phần thân nổi lên của một con chim chích có vẻ khá bình thường nằm trên một cành cây đông đúc. Khối gỗ tối màu lún xuống dưới ngón tay hắn kèm theo một tiếng cách, và căn phòng bắt đầu biến đổi giữa tiếng bánh răng nghiến vào nhau nhè nhẹ.
 
 Các vòng tròn đồng tâm ở sàn nhà bắt đầu mở rộng giống như một chiếc váy khung được kéo lên từ mặt đất. Vòng tròn này kéo vòng tròn tiếp theo lên, chiếc vòng nhỏ nhất nằm trọn ở đỉnh trên cùng. Ann mất một lúc mới nhận ra thứ đang hình thành trước mặt họ: đó chính là một mô hình của Tòa Tháp. Những chiếc vẩy và bản mỏng bằng bạc nhỏ xíu rơi xuống giữa các vòng dây, tạo nên một lớp mặt tiền chi tiết đến ngạc nhiên, bao gồm cả những ô cửa sổ nhô ra và các họa tiết tượng đài hoa mỹ. Lớp vỏ không hề đục, mà được đục lỗ giống như một tấm lưới, cho phép người ta nhìn lờ mờ qua cỗ máy đang quay cuồng bên trong. Khi mô hình vươn lên hướng về phía chùm đèn hào quang, đặc điểm của ánh sáng liền thay đổi, chiếu rọi mạnh mẽ hơn từ một phía trong khi dịu đi ở phía bên kia. Ánh sáng này, theo như họ dần nhận ra, mô phỏng lại hành trình của mặt trời trên bầu trời.
 
 Bị cuốn hút bởi sự mê hoặc, Ann rời khỏi vị trí của Voleta để rảo bước quanh mô hình. Dù chỉ là phiên bản thu nhỏ, Tòa Tháp vẫn cao gấp ba lần chiều cao của cô. Cô tìm thấy Cảng Virtue, cảng uy nghiêm nhất của Pelphia, vẫn còn nguyên vẹn và nằm ở độ cao ngang đầu gối cô. Cô luôn thấy Pelphia giống như một đô thị choáng ngợp. Dù đã dành toàn bộ cuộc đời mình ở đó, đôi lúc cô vẫn bị mất phương hướng khi băng qua những con hẻm rắc rối như mê cung của nơi này. Nhưng đột nhiên, nó trở nên nhỏ bé và kỳ lạ. Cô cảm thấy nhói lòng trắc ẩn dành cho Marya, người có chồng bị lạc không phải ở bất kỳ Lãnh địa Vành Đai đơn lẻ nào, mà là giữa tất cả chúng. Anh ấy đang lang thang bên trong một ngọn núi đầy những mê cung.
 
-Có cái gì đó lướt qua đùi Ann, vướng nhẹ vào váy cô. Cô cúi xuống và kinh ngạc trước thứ mình nhìn thấy: một mô hình thu nhỏ của tàu <i>State of Art</i>, không lớn hơn chiếc kẹp tóc của một đứa trẻ. Nó trôi nổi dọc theo một sợi dây nhô ra từ khe hở trên mô hình. Cô thu hút sự chú ý của thuyền trưởng vào chi tiết đó. Edith cúi xuống kiểm tra con tàu thu nhỏ của mình, rồi tiến đến chiếc ống truyền thanh ở lối ra vào của căn phòng và gọi lớn lên đài chỉ huy: “Iren, hãy leo lên năm trăm feet.” Mệnh lệnh vừa dứt, Ann cảm nhận được sức nặng của quá trình họ đang bay lên trong cảm giác nhộn nhạo nơi bụng dưới và quan sát cánh tay mang mô hình con tàu khẽ kêu cách một tiếng vào rãnh thẳng đứng, chuyển động hướng lên trên.
+Có cái gì đó lướt qua đùi Ann, vướng nhẹ vào váy cô. Cô cúi xuống và kinh ngạc trước thứ mình nhìn thấy: một mô hình thu nhỏ của tàu <i>State of Art</i>, không lớn hơn chiếc kẹp tóc của một đứa trẻ. Nó trôi nổi dọc theo một sợi dây nhô ra từ khe hở trên mô hình. Cô thu hút sự chú ý của thuyền trưởng vào chi tiết đó. Edith cúi xuống kiểm tra con tàu thu nhỏ của mình, rồi tiến đến chiếc ống truyền thanh ở lối ra vào của căn phòng và gọi lớn lên đài chỉ huy: “Mister Iren, hãy leo lên một trăm năm mươi mét.” Mệnh lệnh vừa dứt, Ann cảm nhận được sức nặng của quá trình họ đang bay lên trong cảm giác nhộn nhạo nơi bụng dưới và quan sát cánh tay mang mô hình con tàu khẽ kêu cách một tiếng vào rãnh thẳng đứng, chuyển động hướng lên trên.
 
 “Thật không thể tin nổi,” Edith nói, chạm vào phần mũi tàu đầy gai góc của tàu <i>State of Art</i> thu nhỏ. “Tôi nghĩ anh nói đúng, phi công. Điều này sẽ giúp ích cho cuộc tìm kiếm của chúng ta.” Cô ngồi xổm xuống, đếm các vòng từ dưới đáy lên, rồi chỉ vào một cảng có vẻ tương đối bình thường. “Nó đã được xây dựng thêm kể từ đó, nhưng tôi tin đó chính là Cảng May Mắn. Điều đó có nghĩa là cỗ máy Vua Phu Kiệu đã trồi lên ở đây, bò lên trên rồi qua bên kia, và lại lặn xuống ở chỗ này.” Cô chỉ vào một tấm bạc dập nổi trông giống như một con mèo có nhiều đuôi.
 
@@ -143,7 +142,7 @@ Có cái gì đó lướt qua đùi Ann, vướng nhẹ vào váy cô. Cô cúi 
 
 “Tôi không biết, nhưng chúng ta càng theo dõi nó tốt bao nhiêu, thì càng có nhiều khả năng nhận ra một quy luật bấy nhiêu. Giả sử là có quy luật. Vào lúc này, tôi nghĩ chúng vẫn đang thu thập các bức tranh. Điều đó giúp thu hẹp danh sách các mục tiêu tiềm năng.”
 
-Reddleman ngẩng mũi ra khỏi cuốn cẩm nang. “Hoặc đơn giản là chúng đang gieo rắc sự khủng bố và hỗn loạn. Chúng đã tấn công Cảng May Mắn mà không hề có lý do khiêu khích nào.”
+Reddleman ngẩng mũi ra khỏi cuốn sách hướng dẫn. “Hoặc đơn giản là chúng đang gieo rắc sự khủng bố và hỗn loạn. Chúng đã tấn công Cảng May Mắn mà không hề có lý do khiêu khích nào.”
 
 Edith gật đầu theo một cách vòng vo không hẳn là đồng tình. “Không có cách nào để biết được. Chưa phải lúc này.”
 
@@ -157,17 +156,17 @@ Cả bọn cùng nhau dành vài phút quờ quạng quanh bức tường và �
 
 Một bảng điều khiển mở ra gần đó, làm lộ ra một chiếc kệ thụt sâu gồm các mặt số mạ vàng và các dãy số đang chuyển động, một số trong đó quay nhanh chẳng khác nào kim giây của một chiếc đồng hồ. Ann thoáng thấy những tấm biển tên được khắc những chữ cái cầu kỳ và uốn lượn như một lời mời hoàng gia.
 
-Reddleman tiến đến trạm điều khiển trong trạng thái phấn khích thấy rõ, kẹp cuốn cẩm nang dày trên cẳng tay. Vừa lầm bầm một mình, hắn vừa vuốt ve một số nút gạt trước khi bật ra một tiếng cười khúc khích đầy thích thú: “Một chiếc râu điện từ!”
+Reddleman tiến đến trạm điều khiển trong trạng thái phấn khích thấy rõ, kẹp cuốn sách hướng dẫn dày trên cẳng tay. Vừa lầm bầm một mình, hắn vừa vuốt ve một số nút gạt trước khi bật ra một tiếng cười khúc khích đầy thích thú: “Một chiếc râu điện từ!”
 
 “Cái gì cơ?” Ann lên tiếng.
 
-“Nó giống như một chiếc râu mèo bằng điện vậy. Nó bắt và ghi lại bức xạ từ tất cả các ngọn hải đăng của <i>Nhân Sư</i>.” Khi thấy rõ ràng câu trả lời của mình vẫn chưa làm dịu bớt sự bối rối, Reddleman tiếp tục giải thích: “Nhiều công cụ của <i>Nhân Sư</i> phát ra tín hiệu có thể theo dõi được, ít nhất là chừng nào nguồn điện của bộ phát chưa cạn kiệt và động cơ chưa bị hư hỏng. Râu điện từ cho <i>Nhân Sư</i> biết mọi thứ đang ở đâu. Tôi cứ nghĩ chiếc duy nhất còn tồn tại nằm trong xưởng của ông ta, nhưng hóa ra lại có chiếc thứ hai ở đây. Thật không thể tin nổi! Hãy xem chúng ta có thể thấy những gì!” Hắn tham khảo cuốn cẩm nang của mình, xác định một số công tắc và bật từng cái lên với một cử động cổ tay đầy uyển chuyển.
+“Nó giống như một chiếc râu điện từ vậy. Nó bắt và ghi lại bức xạ từ tất cả các ngọn hải đăng của Nhân Sư.” Khi thấy rõ ràng câu trả lời của mình vẫn chưa làm dịu bớt sự bối rối, Reddleman tiếp tục giải thích: “Nhiều công cụ của Nhân Sư phát ra tín hiệu có thể theo dõi được, ít nhất là chừng nào nguồn điện của bộ phát chưa cạn kiệt và động cơ chưa bị hư hỏng. Râu điện từ cho Nhân Sư biết mọi thứ đang ở đâu. Tôi cứ nghĩ chiếc duy nhất còn tồn tại nằm trong xưởng của ông ta, nhưng hóa ra lại có chiếc thứ hai ở đây. Thật không thể tin nổi! Hãy xem chúng ta có thể thấy những gì!” Hắn tham khảo cuốn sách hướng dẫn của mình, xác định một số công tắc và bật từng cái lên với một cử động cổ tay đầy uyển chuyển.
 
 Những điểm sáng nhỏ bằng đầu kim tuôn trào từ chân Tòa Tháp giống như những tàn lửa bay lên qua ống khói. Những tia lửa màu vàng chạy dọc qua các thanh và bánh răng. Phải mất nửa phút để những ánh đèn xuất hiện khắp mô hình, nhưng dường như tất cả chúng đều đang di chuyển có mục đích và hướng về một điểm được định sẵn trước. Thậm chí một đốm sáng còn bắt đầu tỏa sáng từ đỉnh của mô hình tàu <i>State of Art</i>. Ann nhìn kỹ hơn, và nhận ra ánh sáng đó được mang trên phần bụng của một con côn trùng nhỏ màu đen.
 
 “Nhện cơ khí ư? Thật khó tin. Chắc phải có hàng ngàn con ở đây,” cô nói.
 
-“Mỗi con đại diện và tương ứng với một trong những con bướm của Nhân Sư, chính là đôi mắt và đôi tai của ông ta trên Tháp.” Reddleman lại gạt các công tắc, và những đốm sáng vàng vụt tắt. Ann nhìn con nhện giờ đã tối đen rời khỏi mô hình con tàu và bò ngược lên cánh tay đang giữ nó. Một đợt ánh sáng mới trồi lên từ sàn nhà. Luồng thứ hai chiếu rọi như những ngôi sao màu lục nhạt và số lượng ít hơn hẳn. Khi chúng ổn định ở vị trí của mình, viên phi công nói: “Đây là tất cả những tiên nữ gạch còn sót lại. Và đây…” Gã dừng lại để triệu hồi luồng thứ ba thậm chí còn nhỏ hơn luồng trước. Chúng phát ra một sắc đỏ rực rỡ. “Đây là những Người Thức Tỉnh còn lại.”
+“Mỗi con đại diện và tương ứng với một trong những con bướm của Nhân Sư, chính là đôi mắt và đôi tai của ông ta trên Tháp.” Reddleman lại gạt các công tắc, và những đốm sáng vàng vụt tắt. Ann nhìn con nhện giờ đã tối đen rời khỏi mô hình con tàu và bò ngược lên cánh tay đang giữ nó. Một đợt ánh sáng mới trồi lên từ sàn nhà. Luồng thứ hai chiếu rọi như những ngôi sao màu lục nhạt và số lượng ít hơn hẳn. Khi chúng ổn định ở vị trí của mình, viên phi công nói: “Đây là tất cả những tiên nữ gạch còn sót lại. Và đây…” Gã dừng lại để triệu hồi luồng thứ ba thậm chí còn nhỏ hơn luồng trước. Chúng phát ra một sắc đỏ rực rỡ. “Đây là những Người Canh Gác còn lại.”
 
 Edith liền phấn chấn trước điều này. “Đợi đã, nếu chúng ta tìm ra điểm nào trong số này là Marat, liệu chúng ta có thể dùng thứ này để theo dõi hắn không?”
 
@@ -175,11 +174,11 @@ Edith liền phấn chấn trước điều này. “Đợi đã, nếu chúng t
 
 Edith thở dài khi hy vọng vừa nhen nhóm đã vụt tắt. Một lần nữa, một con nhện lại bò lên mô hình con tàu của họ. Quan sát con nhện có thân hình bằng hồng ngọc nhỏ xíu đó, Edith hỏi viên phi công của mình: “Đó là anh hay tôi vậy?”
 
-“Tôi tin đó là cô,” Reddleman nói. “Không giống như cô và những Người Thức Tỉnh khác, tôi không có động cơ nào cả.”
+“Tôi tin đó là cô,” Reddleman nói. “Không giống như cô và những Người Canh Gác khác, tôi không có động cơ nào cả.”
 
 “Vậy ra, Nhân Sư đang theo dõi tôi chứ không phải anh?” Edith nấc lên một tiếng cười đầy khinh miệt. “Thật là một lá phiếu tín nhiệm làm sao.”
 
-“Đừng sợ! Tôi vẫn nằm trong tầm ảnh hưởng của ông ta một cách vô cùng chắc chắn. Ông ta đã phải sử dụng một tín hiệu khác trên người tôi, một tín hiệu ít vĩnh viễn hơn và phải được thay thế vài tuần một lần. Ông ta gọi nó là quyền truy cập của khách. Rõ ràng là ông ta thường đưa chúng cho những vị khách để đảm bảo không ai bị lạc trong nhà mình.” Reddleman tham khảo cuốn cẩm nang của mình, sau đó nheo mắt nhìn các tấm bảng khắc chữ uốn lượn. “Đây rồi.” Tất cả các nút màu đỏ đều chớp tắt, và sau một thoáng, một ánh sáng trắng kim cương duy nhất tỏa ra từ bóng đèn của một con nhện đen như mực đậu trên mô hình con tàu của họ. “Đó là tôi. Tôi đoán điều đó biến tôi thành vị khách cuối cùng của Nhân Sư,” Reddleman nói, vừa vỗ nhẹ vào cái bụng của mình.
+“Đừng sợ! Tôi vẫn nằm trong tầm ảnh hưởng của ông ta một cách vô cùng chắc chắn. Ông ta đã phải sử dụng một tín hiệu khác trên người tôi, một tín hiệu ít vĩnh viễn hơn và phải được thay thế vài tuần một lần. Ông ta gọi nó là quyền truy cập của khách. Rõ ràng là ông ta thường đưa chúng cho những vị khách để đảm bảo không ai bị lạc trong nhà mình.” Reddleman tham khảo cuốn sách hướng dẫn của mình, sau đó nheo mắt nhìn các tấm bảng khắc chữ uốn lượn. “Đây rồi.” Tất cả các nút màu đỏ đều chớp tắt, và sau một thoáng, một ánh sáng trắng kim cương duy nhất tỏa ra từ bóng đèn của một con nhện đen như mực đậu trên mô hình con tàu của họ. “Đó là tôi. Tôi đoán điều đó biến tôi thành vị khách cuối cùng của Nhân Sư,” Reddleman nói, vừa vỗ nhẹ vào cái bụng của mình.
 
 “Reddleman, quyền truy cập của khách này trông như thế nào khi Nhân Sư đưa cho anh? Nó không trông giống một viên thuốc đen nhỏ biến thành nhện chứ hả?” Voleta hỏi.
 
@@ -197,7 +196,7 @@ Edith đăm đăm nhìn vào đốm sáng, cảm thấy một chút hy vọng nh
 
 Reddleman di chuyển tay sang một phần mới của bảng điều khiển, nơi có một vòng quay giống như ổ khóa của chiếc két sắt nằm bên dưới những tấm bảng vàng lật mở của một chiếc đồng hồ. Gã xoay vòng quay, và việc lật trang dừng lại rồi bắt đầu đảo ngược, các tấm bảng chỉ phút và giờ chẳng mấy chốc mờ đi vì tốc độ. Edith quan sát con nhện có phần thân phồng trắng (dường như đại diện cho vị trí của Senlin) di chuyển khắp mô hình, leo trước tiên về phía đông, sau đó là phía tây, rồi bất ngờ đi xuống. Đốm sáng đầy hứa hẹn bật ra khỏi tấm bảng có khắc hình con báo chín đuôi và bò dọc theo mặt Tháp đến cảng Oyodin, nơi nó lại biến mất vào những góc khuất của mô hình.
 
-Edith đứng thẳng người dậy như một chiếc lò xo.
+Edith đứng thẳng người dậy như một cái then cửa.
 
 “Ồ hố,” Voleta nói. “Điều đó có nghĩa là những gì em đang nghĩ phải không?”
 

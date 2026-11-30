@@ -3,11 +3,10 @@
 # Chương Mười Một
 
 <div class="epigraph">
-  <p class="noindent"><i>Kẻ sợ hãi sự điêu tàn của một trái tim tan vỡ; người lại kinh hoàng nỗi đau nhức mỏi kinh niên của một tấm lưng bị thương. Cả hai nỗi khổ ấy đều nhẹ đi nhờ sự sẻ chia gánh nặng. Hãy nâng đỡ những nỗi buồn của bạn bằng một đôi tai thân thiện và hành lý của bạn bằng một gã phu vác vạm vỡ.</i></p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel dành cho Mọi người</i>, VII. I</p>
+  <p class="noindent">Kẻ sợ hãi sự điêu tàn của một trái tim tan vỡ; người lại kinh hoàng nỗi đau nhức mỏi kinh niên của một tấm lưng bị thương. Cả hai nỗi khổ ấy đều nhẹ đi nhờ sự sẻ chia gánh nặng. Hãy nâng đỡ những nỗi buồn của bạn bằng một đôi tai thân thiện và hành lý của bạn bằng một gã phu vác vạm vỡ.<br/>—<i>Cẩm nang Tháp Babel cho Mọi người</i>, VII. I</p>
 </div>
 
-Đối với một bà cụ nằm trên đĩa, Nhân Sư hóa ra lại nặng hơn người ta tưởng rất nhiều. Ban đầu, Edith đã nghĩ rằng cô sẽ tự mình khiêng người hộ vệ của Thợ Đặt Gạch. Cô hình dung ra một cuộc hành trình tang lễ trang nghiêm và cô độc lên những bậc thang xoắn ốc và xuống phòng trưng bày những điều kỳ diệu của Nhân Sư, một cử chỉ thích hợp, theo Edith nghĩ, để đánh dấu sự chuyển giao gánh nặng hiện sinh của việc cai quản Tháp.
+Đối với một bà cụ nằm trên đĩa, Nhân Sư hóa ra lại nặng hơn người ta tưởng rất nhiều. Ban đầu, Edith đã nghĩ rằng cô sẽ tự mình khiêng tín đồ của Người Đặt Gạch. Cô hình dung ra một cuộc hành trình tang lễ trang nghiêm và cô độc lên những bậc thang xoắn ốc và xuống phòng trưng bày những điều kỳ diệu của Nhân Sư, một cử chỉ thích hợp, theo Edith nghĩ, để đánh dấu sự chuyển giao gánh nặng hiện sinh của việc cai quản Tháp.
 
 Nhưng sau vài bước chân gồng mình, rõ ràng là dù cử chỉ ấy có khả thi đi chăng nữa thì nó cũng chẳng khôn ngoan tẹo nào. Edith không muốn mạo hiểm rước lấy chấn thương cho bản thân ngay trước thềm cuộc giáp lá cà với kẻ thù không đội trời chung của mình, thế nên cô quyết định chia sẻ gánh nặng này với Iren.
 
@@ -35,7 +34,8 @@ Iren hắng giọng với một sự thành thạo đầy quen thuộc. “Tôi 
 
 Iren nhún vai dửng dưng. “Hừm. Tôi thấy ổn chán.”
 
-<hr class="scene-break"/>
+
+---
 
 Khi cuối cùng họ cũng đặt được Nhân Sư vào vị trí bục trưng bày đơn độc ở cuối phòng triển lãm u ám, Edith nhận ra mình chẳng thể nghĩ ra được lời nào cho phải phép. Đứng xoa bóp cánh tay và vươn vai trước vị chủ nhân cũ đang gục đầu dưới ánh đèn sân khấu kém xinh, Edith thầm ao ước có được một chút cảm hứng điếu văn nào đó. Vì chẳng có lấy một chữ, cô đành nhẹ nhàng sắp xếp lại tư thế của Nhân Sư trông cho cân đối hơn: vai ngang bằng, đầu cúi xuống, hai tay đan vào nhau đặt trên đùi cùng cây quyền trượng.
 
@@ -53,11 +53,12 @@ Iren đan chặt hai tay vào nhau rồi nhắm nghiền mắt, ngẩng cao cằ
 
 Iren khựng lại, và trong một khoảnh khắc, Edith cứ ngỡ thế là hết. Rồi người bạn đồng hành số một của cô lại cất lời qua thứ giọng nghẹn ngào vì xúc động. “Tôi cũng muốn nói với bà rằng, bà đã đúng về tôi. Tôi từng có rất nhiều thứ để mất, và giờ thì tôi còn có nhiều hơn thế nữa. Nhưng tôi không còn sợ hãi như trước nữa. Tôi nghĩ mình đã học được cách chiến đấu bằng cả trái tim cũng như bằng những cú đấm. Tôi hạnh phúc vì điều đó. Thế nên, cảm ơn bà. Và tạm biệt.”
 
-<hr class="scene-break"/>
+
+---
 
 Trong xưởng làm việc của Nhân Sư, Reddleman đang có những phút giây vô cùng tuyệt vời.
 
-Phần lớn dụng cụ của Nhân Sư tự thân chúng đã là những tuyệt tác kỳ diệu. Nào là búa lò xo, tua vít tự động, kìm điện, cùng những mũi hàn tự nung nóng chẳng lớn hơn cây kim khâu là bao, có thể làm nóng chảy vàng ngay khi chạm vào. Dùng những công cụ ấy để sửa chữa một kỳ tích công nghệ khác thì chẳng khác nào kéo đàn cello bằng chiếc kèn piccolo hay khai hỏa đại bác bằng một phát súng lục. Đó là một công việc đầy phấn khích.
+Phần lớn dụng cụ của Nhân Sư tự thân chúng đã là những tuyệt tác kỳ diệu. Nào là búa lò xo, tua vít tự động, kéo cắt điện, cùng những mũi hàn tự nung nóng chẳng lớn hơn cây kim khâu là bao, có thể làm nóng chảy vàng ngay khi chạm vào. Dùng những công cụ ấy để sửa chữa một kỳ tích công nghệ khác thì chẳng khác nào kéo đàn cello bằng chiếc kèn piccolo hay khai hỏa đại bác bằng một phát súng ngắn. Đó là một công việc đầy phấn khích.
 
 Dẫu vậy, không thể chối cãi rằng tiến trình thực hiện đang vô cùng bế tắc. Thông điệp cuối cùng của Nhân Sư gần như chắc chắn là không thể khôi phục.
 
@@ -81,15 +82,15 @@ Một tia lửa nhỏ xẹt lên tại điểm tiếp xúc, và một giọng n�
 
 “Ta cứ nghĩ mình còn nhiều thời gian hơn. Không, nói thế không đúng lắm: ta đã muốn có thêm thời gian. Nhưng có những chiếc đồng hồ chẳng thể nào vặn ngược lại được.
 
-“Lẽ ra ta phải bắt đầu sắp xếp từ nhiều năm trước, nhưng từ bỏ một công trình dang dở thật quá khó khăn. Rồi ngươi cũng sẽ hiểu điều đó vào một ngày nào đó, nếu như ngươi chưa từng trải qua.
+“Lẽ ra ta phải bắt đầu sắp xếp từ nhiều năm trước, nhưng từ bỏ một công trình dang dở thật quá khó khăn. Rồi ngươi cũng sẽ hiểu điều đó vào một ngày nào đó, nếu như ngươi chưa hiểu.
 
-“Tất nhiên, ta không biết lúc này mình đang nhắm lời đến <i>ngươi</i> nào. Nếu đây là ngươi, Luc, như ta e rằng rất có thể là thế, chắc hẳn ngươi đang vênh váo và kiêu ngạo tung hô chiến thắng của mình. Ngươi lúc nào cũng là một kẻ trẻ tuổi ngạo mạn quá đà. Nhưng ta muốn ngươi ghi nhớ hai điều: Thứ nhất, ta vẫn nhìn thấy tiềm năng ở ngươi. Ngươi hãy còn cơ hội thay đổi hướng đi cuộc đời mình và cả quỹ đạo lịch sử nữa. Ta nghĩ ngươi đã làm được một vài điều tốt đẹp khi gióng lên hồi chuông về khốn cảnh của giai cấp phu kiệu khổ sai và Đường mòn Đen, khi đưa nỗi thống khổ của họ lọt vào tầm mắt của những Lãnh địa Vành Đai ích kỷ. Thứ vốn khởi đầu bằng một mưu đồ ích kỷ, hỡi chàng trai trẻ, vẫn có thể trở nên bình đẳng. Ngươi có thể hoàn thành tầm nhìn của Thợ Đặt Gạch: mở tung các Lãnh địa Vành Đai cho giai cấp phu kiệu khổ sai, dọn sạch Đường mòn Đen và bịt kín nó lại. Nơi đó vốn được định hình là chiếc thang dẫn tới sự thịnh vượng, chứ không phải một ngõ cụt không lối thoát. Thay vì ra vẻ làm cứu thế chủ, ngươi hoàn toàn có thể cư xử như một đấng cứu thế thực thụ.
+“Tất nhiên, ta không biết lúc này mình đang nhắm lời đến <i>ngươi</i> nào. Nếu đây là ngươi, Luc, như ta e rằng rất có thể là thế, chắc hẳn ngươi đang vênh váo và kiêu ngạo tung hô chiến thắng của mình. Ngươi lúc nào cũng là một kẻ trẻ tuổi ngạo mạn quá đà. Nhưng ta muốn ngươi ghi nhớ hai điều: Thứ nhất, ta vẫn nhìn thấy tiềm năng ở ngươi. Ngươi hãy còn cơ hội thay đổi hướng đi cuộc đời mình và cả quỹ đạo lịch sử nữa. Ta nghĩ ngươi đã làm được một vài điều tốt đẹp khi gióng lên hồi chuông về khốn cảnh của các phu hồ, khi đưa nỗi thống khổ của họ lọt vào tầm mắt của những Lãnh địa Vành Đai thiển cận. Thứ vốn khởi đầu bằng một mưu đồ ích kỷ, hỡi chàng trai trẻ, vẫn có thể trở nên bình đẳng. Ngươi có thể hoàn thành tầm nhìn của Người Đặt Gạch: mở tung các Lãnh địa Vành Đai cho các phu hồ, dọn sạch Con Đường Đen và bịt kín nó lại. Nơi đó vốn được định hình là chiếc thang dẫn tới sự thịnh vượng, chứ không phải một ngõ cụt không lối thoát. Thay vì ra vẻ làm cứu thế chủ, ngươi hoàn toàn có thể cư xử như một đấng cứu thế thực thụ.
 
 “Thứ hai, ngươi nên biết rằng nếu ngươi chọn làm một kẻ bạo chúa, ngươi đang tự tòng quân vào một cuộc đời ngập tràn hoang tưởng và cô lập. Triều đại của ngươi sẽ bị định hình bởi sự phản bội, nổi loạn và nỗi kinh hoàng trước chính năng lực đang lụi tàn của bản thân. Ta đã tiến hành khảo sát lịch sử và nhận ra rằng những nguyên nhân tử vong phổ biến nhất ở các nhà độc tài là bị chặt đầu, phanh thây, mổ bụng, treo cổ và đầu độc. Đã bao giờ ngươi tự hỏi tại sao những kẻ chuyên bắt nạt trong quá khứ lúc nào cũng xanh xao, bất lực, đồi bại, loạn luân, dị dạng và hay đái dầm chưa? Ấy là bởi vì cáo phó của chúng được viết bởi chính những nạn nhân của chúng, được viết bởi chính những người đàn ông và đàn bà đã tụt quần chúng xuống và chém đứt đầu chúng. Ngươi cũng sẽ chịu chung số phận đó. Ngươi sẽ sống trong sợ hãi, chết trong bạo lực, và tên tuổi ngươi sẽ bị nguyền rủa qua nhiều thế hệ.
 
 “Hãy ngẫm nghĩ thật kỹ về số phận của mình đi, hỡi chàng trai trẻ. Đó là tất cả những gì ta muốn nói với ngươi.
 
-“Và nếu <i>ngươi</i> mà ta đang nhắm lời tới chính là Thuyền trưởng Winters, như ta hết lòng mong đợi, ta rất tiếc vì đã để lại cho cô một mớ hỗn độn thế này. Trước khi ban cho cô lời chúc phúc và lời khuyên chia tay, trước hết ta phải đưa ra một cảnh báo. Đừng mở Cầu Babel cho đến khi cô đặt chân vào thành phố đỉnh tháp và đảm bảo rằng Lò xoáy Nautilus đã được bịt kín. Nếu cánh cửa đó còn hé mở, thì cả quốc gia sẽ tiêu vong. Cô cũng phải bịt kín mọi Cổng van phong áp dẫn vào Nebos và dọn sạch vùng vành đai xung quanh. Bất cứ thứ gì nằm bên ngoài cổng thành đều sẽ bị bỏ lại và vĩnh viễn không thể cứu vãn.
+“Và nếu <i>cô</i> mà ta đang nhắm lời tới chính là Thuyền trưởng Winters, như ta hết lòng mong đợi, ta rất tiếc vì đã để lại cho cô một mớ hỗn độn thế này. Trước khi ban cho cô lời chúc phúc và lời khuyên chia tay, trước hết ta phải đưa ra một cảnh báo. Đừng mở Cầu Babel cho đến khi cô đặt chân vào thành phố đỉnh tháp và đảm bảo rằng Lò xoáy Nautilus đã được bịt kín. Nếu cánh cửa đó còn hé mở, thì cả quốc gia sẽ tiêu vong. Cô cũng phải bịt kín mọi Cổng van phong áp dẫn vào Nebos và dọn sạch vùng vành đai xung quanh. Bất cứ thứ gì nằm bên ngoài cổng thành đều sẽ bị bỏ lại và vĩnh viễn không thể cứu vãn.
 
 “Giờ thì, đến lời khuyên của ta. Edith, khi cô...”
 

@@ -3,9 +3,7 @@
 # Chương Mười Sáu
 
 <div class="epigraph">
-  <p class="noindent"><i>Và rồi tôi mơ thấy Ngọn Tháp trơ trụi và run rẩy đến tận gốc rễ,</i></p>
-  <p class="noindent"><i>Khi mùa thu mang đến chiếc bàn của mùa đông một thứ quả kỳ lạ nhất.</i></p>
-  <p class="attribution">Trích <i>Bản nhạc cho những bước chân ngã cầu thang</i> của Jumet</p>
+  <p class="noindent">Và rồi tôi mơ thấy Ngọn Tháp trơ trụi và run rẩy đến tận gốc rễ,<br/>Khi mùa thu mang đến chiếc bàn của mùa đông một thứ quả kỳ lạ nhất.<br/>—<i>Bản nhạc cho những bước chân ngã cầu thang</i> của Jumet</p>
 </div>
 
 Họ trồi lên từ chốn ngầm tối tăm hang hóc để bước vào một thành phố đang trong cơn hỗn loạn. Người ta chạy rầm rập qua các con phố, la hét trong hoảng loạn và ngước cổ nhìn trân trân như thể đang đón chờ một quả đạn pháo. Cái chuông bằng pha lê vốn đã bị bao bọc trong lớp sương mù dày đặc suốt bao thế hệ giờ đây đã được vén mở. Bầu trời xanh ngắt trần trụi rực cháy phía trên những mũi nhọn và chùm ngọn tháp dát vàng. Đám chim chóc tụ tập bay lượn ở rìa bầu trời của chúng, tìm kiếm lối thoát nhưng chẳng thấy đâu. Mặt đất tiếp tục rung chuyển ầm ầm như một đoàn tàu chạy trên đường ray gồ ghề. Những chiếc lá run rẩy trên các thân cây cổ thụ; quả ngọt rơi lã chã từ những giàn cây nặng trĩu.
@@ -20,7 +18,7 @@ Họ chạy bộ thành một nhóm, Senlin cứ nảy người qua lại giữa
 
 “Chuyện gì đang xảy ra vậy?” Senlin hỏi.
 
-“Tôi không biết. Nhưng tôi nghĩ Thợ Đặt Gạch cuối cùng cũng đạt được điều ước của ông ấy rồi,” Edith nói.
+“Tôi không biết. Nhưng tôi nghĩ Người Đặt Gạch cuối cùng cũng đạt được điều ước của ông ấy rồi,” Edith nói.
 
 Họ tìm thấy cổng van phong áp phía tây không có lính canh nhưng đã đóng cửa. Ngay từ một khoảng cách khá xa, họ đã có thể nhìn thấy một bóng người đang vung vẩy hai tay và đập bình bịch lên tấm kính bên cạnh nhà gác bằng thép, cố gắng thu hút sự chú ý của ai đó, bất kỳ ai cũng được.
 
@@ -50,13 +48,15 @@ Senlin định cất lời nhưng thấy hơi thở của mình bị đánh bậ
 
 Anh lồm cồm bò dậy, và trong trạng thái hoàn toàn hoang mang, áp khuôn mặt mình vào ô cửa sổ tròn bằng thủy tinh đang lồi lên ở trung tâm căn hầm. Khi nhìn thấy biểu cảm của Edith, đôi môi mím chặt, đường nét kiên quyết của hàng chân mày tối màu, ánh mắt linh hoạt, anh đã hiểu được ý định của cô.
 
-Cô giơ cánh tay cơ khí Người Thức Tỉnh lên, nắm lại thành đấm, và gõ lên tấm thép ba tiếng. Nhà gác vang lên tiếng gõ quen thuộc: mạnh, nhẹ, mạnh. Senlin áp những đốt ngón tay của mình lên ô cửa kính và tái hiện lại tín hiệu nói lên những điều không thể nói, thừa nhận những điều không thể diễn tả, tha thứ cho những điều không thể lãng quên.
+Cô giơ cánh tay cơ khí lên, nắm lại thành đấm, và gõ lên tấm thép ba tiếng. Nhà gác vang lên tiếng gõ quen thuộc: mạnh, nhẹ, mạnh. Senlin áp những đốt ngón tay của mình lên ô cửa kính và tái hiện lại tín hiệu nói lên những điều không thể nói, thừa nhận những điều không thể diễn tả, tha thứ cho những điều không thể lãng quên.
 
-<hr class="scene-break"/>
+
+---
 
 Edith quay đầu bước vào cơn cuồng phong đang mạnh dần, một tay giữ chặt vành mũ, tay kia kề sát cánh tay cơ khí vào thanh kiếm của kẻ cuồng tín.
 
-<hr class="scene-break"/>
+
+---
 
 Senlin tóm lấy cánh tay của một người đang chạy bộ theo chiều ngược lại trên con đường vàng. Dù Senlin không thể nhận ra cấp bậc của người đó, nhưng qua bộ đồng phục vàng trắng, anh đoán đây là một người có chức sắc. Bằng giọng đứt quãng, anh nói: “Tôi cần tìm một người, mới đến gần đây thôi. Anh có thể giúp tôi được không?” Chỉ đến lúc đó, Senlin mới nhận ra vẻ hoảng loạn trợn tròn mắt cùng sự non trẻ của thanh niên ấy, những nét biểu cảm khiến khả năng trấn tĩnh phần nào để trả lời yêu cầu của Senlin càng trở nên ấn tượng hơn.
 
@@ -104,7 +104,8 @@ Với giọng nói khàn đi vì xúc động, anh thổ lộ: “Anh đã lang 
 
 Trong lúc Olivet đang ê a giữa hai người, Marya thì thầm bên tai anh: “Em đã bảo anh rồi mà, Tom. Em đã bảo rằng đây là nơi chúng ta sẽ hội ngộ, ở tận đỉnh điểm của vạn vật, tại tận cùng thế giới.”
 
-<hr class="scene-break"/>
+
+---
 
 Trên boong tàu <i>State of Art</i>, Edith vừa đặt chân lên một đài chỉ huy chật kín người thì sàn tàu chúi hẳn về phía mũi, và lớp vỏ tàu vang lên những âm thanh đinh tai, thoạt đầu là tiếng va chạm rầm rầm rồi đến tiếng kim loại cọ xát khi phần mũi tiếp tục lê lết trên bình nguyên rộng lớn của Lãnh địa Vành Đai.
 
@@ -112,7 +113,7 @@ Tại cần lái, hai vai của Iren gần như rụt cả lại sát tai do ph�
 
 “Hơi giống việc bấm chuông cửa ngay lúc bước ra ngoài nhỉ?”
 
-Sải những bước chân rộng tiến về phía ghế thuyền trưởng của mình, Edith vừa định hỏi tại sao tàu lại va phải phần đáy thì John Tarrou từ trạm pháo thủ bỗng hét lớn: “Cây! Cây kìa!” đồng thời chỉ tay về phía thân của một chiếc ăng-ten bằng bạc đang hiện ra ngày một to hơn trong khung kính hiển thị quang học phía trước.
+Sải những bước chân rộng tiến về phía ghế thuyền trưởng của mình, Edith vừa định hỏi tại sao tàu lại va phải phần đáy thì John Tarrou từ trạm pháo thủ bỗng hét lớn: “Cây! Cây kìa!” đồng thời chỉ tay về phía thân của một chiếc ăng-ten bằng bạc đang hiện ra ngày một to hơn trong khung kính hiển thị từ tính phía trước.
 
 Iren quát lớn trả lời: “Tôi thấy rồi!” rồi bẻ ngoặt tay lái để tránh cột trụ. Thao tác đó khiến phần đuôi tàu sập xuống và cày sâu vào mặt đất. Tựa như một cỗ xe ngựa bị văng đuôi trên một vũng băng, họ chao đảo đâm sầm vào cột trụ, san phẳng nó bằng mạn phải của con tàu, một cú va đập khiến Edith lảo đảo ngã lùi về phía vừa bước ra và suýt văng ngược ra ngoài cửa sập.
 
@@ -122,11 +123,11 @@ Iren nghiến chặt hàm khi đang vật lộn với hai tay cầm của con t�
 
 “Đừng làm thế! Nó đang dâng lên quá nhanh. Chúng ta không thể vượt qua nổi đâu. Chúng ta chẳng khác nào một con ruồi đang cưỡi trên cây vợt muỗi cả. Hãy giữ tàu ở mức thăng bằng. Tiến lên với tốc độ tối đa, Mister Iren.” Edith bước nện gót quay lại ghế ngồi của mình. “Còn bao lâu nữa thì chúng ta mới thoát khỏi đây?”
 
-Byron đáp: “Còn một trăm hai mươi thước và đang rút ngắn lại, thưa Thuyền trưởng.”
+Byron đáp: “Còn ba mươi sáu mét và đang rút ngắn lại, thưa Thuyền trưởng.”
 
-Edith quét mắt nhìn qua các màn hình quang học. Những ngọn núi đã bị che khuất hoàn toàn bởi đường viền của chiếc đĩa đang dâng lên, giờ đây trông giống như một chân trời bạc đang gác lên bầu trời màu chàm.
+Edith quét mắt nhìn qua các màn hình từ tính. Những ngọn núi đã bị che khuất hoàn toàn bởi đường viền của chiếc đĩa đang dâng lên, giờ đây trông giống như một chân trời bạc đang gác lên bầu trời màu chàm.
 
-Tiếng kim loại cọ xát vào nhau lại vang lên khi phần sống tàu keel tiếp xúc với mặt đất, không phải tại một điểm riêng lẻ nào, mà là dọc theo toàn bộ chiều dài của nó. Chúng nghiến ken két trên bề mặt tựa như lưỡi dao cọ vào đá mài. Edith có thể cảm thấy đà tiến của họ đang cạn dần ngay cả khi bầu trời quanh họ vẫn tiếp tục tối sầm lại. Nếu con tàu mắc cạn ở đây, cô tự hỏi liệu có còn chút hy vọng cứu trợ nào không hay họ sẽ phải mòn mỏi ở chốn này mãi mãi, tựa như một con hàu bám trên lườn chiếc xuồng của Thợ Đặt Gạch.
+Tiếng kim loại cọ xát vào nhau lại vang lên khi phần sống tàu keel tiếp xúc với mặt đất, không phải tại một điểm riêng lẻ nào, mà là dọc theo toàn bộ chiều dài của nó. Chúng nghiến ken két trên bề mặt tựa như lưỡi dao cọ vào đá mài. Edith có thể cảm thấy đà tiến của họ đang cạn dần ngay cả khi bầu trời quanh họ vẫn tiếp tục tối sầm lại. Nếu con tàu mắc cạn ở đây, cô tự hỏi liệu có còn chút hy vọng cứu trợ nào không hay họ sẽ phải mòn mỏi ở chốn này mãi mãi, tựa như một con hàu bám trên lườn chiếc xuồng của Người Đặt Gạch.
 
 Họ đã ở quá gần rìa đến mức thậm chí không thể nhìn thấy mép vực khi con tàu cuối cùng cũng khựng lại. Họ đã bị kẹt cứng. Tốc độ bay lên của Nebos quá nhanh so với động cơ của họ.
 
@@ -138,7 +139,7 @@ Tiếng nổ đinh tai của bốn khẩu pháo phía đuôi khiến con tàu ru
 
 Iren thông báo: “Đang nạp đạn. Pháo đuôi số hai và số ba không phản hồi. Khai hỏa.” Loạt đạn thứ hai yếu hơn loạt đạn đầu, nhưng con tàu lại một lần nữa rung lên. Bên ngoài, một vầng trăng đang cười hiện ra trong tầm nhìn. “Đang nạp đạn. Pháo số hai, số ba và số bốn không phản hồi. Khai hỏa.” Phát đạn cuối cùng có vẻ chỉ là một tiếng vang yếu ớt của phát đạn đầu tiên. Một cơn run rẩy mỏng manh chạy dọc qua vách ngăn. Bên ngoài, các vì sao chớp nháy tựa như ánh đèn của một thành phố ở tận nơi xa với tới. Một sự im lặng như chôn vùi bao trùm lấy họ.
 
-Rồi tiếng kim loại rên rỉ và con tàu chúi hẳn về phía trước, bẩy lên trên cạnh sắc của Lãnh địa Vành Đai. Những đỉnh núi lại nhô lên trong các màn hình quang học. Tiếp theo là những ngọn đồi thấp, rồi đến sa mạc và khu Chợ Vành Đai khi con tàu trượt khỏi điểm tựa và bắt đầu lao xuống mặt đất bên dưới.
+Rồi tiếng kim loại rên rỉ và con tàu chúi hẳn về phía trước, bẩy lên trên cạnh sắc của Lãnh địa Vành Đai. Những đỉnh núi lại nhô lên trong các màn hình từ tính. Tiếp theo là những ngọn đồi thấp, rồi đến sa mạc và khu chợ khi con tàu trượt khỏi điểm tựa và bắt đầu lao xuống mặt đất bên dưới.
 
 Iren, người vẫn chưa kịp thắt chặt đai an toàn, suýt bị hất văng khỏi trạm điều khiển. Cô kịp bám lấy một sợi dây đai để giữ mình lại. Ngay cả khi đang chật vật thắt lại dây an toàn, cô vẫn hô lớn: “John, kéo cần lái đi! Kéo mạnh vào!”
 
@@ -156,7 +157,8 @@ Khi ấy, Ngọn Tháp bỗng hóa thành một chiếc kèn trombone và trái 
 
 Nhưng khi tiếng gầm rú nhỏ dần và ngọn lửa không hề lao xuống thiêu rụi họ, họ mở mắt ra và nhận ra phần đỉnh nổi của Ngọn Tháp đã biến mất, không để lại gì ngoài một trận mưa ngắn ngủi không tài nào lý giải nổi.
 
-<hr class="scene-break"/>
+
+---
 
 Vẫn đang run rẩy trước thềm nhà Marya, Senlin lo sợ rằng câu nói “tận thế” của cô sẽ mang ý nghĩa điềm báo cho một lời điếu văn. Và quả thực, nếu đây là tận thế, thì lần đầu tiên sau một thời gian dài, anh không còn cảm thấy mình lạc lõng nữa.
 

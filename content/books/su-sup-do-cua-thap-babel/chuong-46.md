@@ -3,8 +3,7 @@
 # Chương Mười Tám
 
 <div class="epigraph">
-  <p class="noindent">Những hàng rào vượt qua đã làm hỏng không ít chiếc quần. Thường thì chính lúc đang tìm cách né tránh những điều bất tiện, chúng ta lại đâm đầu vào thảm họa.</p>
-  <p class="attribution">Theo <i>Cẩm nang Tháp Babel dành cho Mọi người</i>, II. I</p>
+  <p class="noindent">Những hàng rào vượt qua đã làm hỏng không ít chiếc quần. Thường thì chính lúc đang tìm cách né tránh những điều bất tiện, chúng ta lại đâm đầu vào thảm họa.<br/>—<i>Cẩm nang Tháp Babel cho Mọi người</i>, II. I</p>
 </div>
 
 Khi nhìn thấy nữ thuyền trưởng lao đầu xuống từ đỉnh tường, Voleta lại một lần nữa trải qua cảm giác thời gian bị kéo giãn kỳ lạ, khi mỗi giây trôi qua dài dằng dặc như cả một phút đồng hồ. Khi những chiếc đồng hồ từng có vẻ ì ạch trên sàn cá cược ở Oyodin, cô bé đã cảm thấy bản thân tràn đầy sức mạnh nhờ sự chậm rãi mà chúng mang lại. Cô bé có thể bước đi trên đầu đám đông như thể họ là những hòn đá kê chân cố định giữa dòng suối chứ không phải một đám bọt nước nhấp nhô, bất kham trên mặt biển. Thật là một món quà tuyệt diệu làm sao!
@@ -13,13 +12,13 @@ Thế nhưng giờ đây, khi chứng kiến Edith rơi xuống, cô bé nhận 
 
 Và vì thế, khi trong một khoảnh khắc, cú rơi của Edith dường như khựng lại hoàn toàn, Voleta tự hỏi liệu mình có vừa bước vào một cõi luyện ngục mới, nơi thời gian đã ngưng trệ, để mặc nữ thuyền trưởng cứ thế treo lơ lửng trước cửa tử thần đến vĩnh hằng hay không. Nhưng rồi Voleta nhận ra cú rơi của Edith thực sự đã bị chặn lại. Một cánh tay giơ lên của cô đang cắm sâu vào tán lá rậm rạp phía trên. Cô đã tóm được một dây leo.
 
-Thời gian lại bắt đầu phi nước đại khi Edith đung đưa với cánh tay máy của mình bên trên vực thẳm. Đôi chân cô đạp loạn vào không trung, cố với lấy gờ tường, nhưng chỉ sượt qua nó bằng những ngón chân dính đầy nhựa nho. Voleta định trèo lên tường và chạy ra cứu thì chiếc phao cứu sinh của Edith bắt đầu tơi ra như sợi chỉ rút từ chiếc áo len. Cả bọn trân trân nhìn cô rơi xuống thêm chục thước trong khi quả và lá cây trút ào ào lên đầu cô. Khi dây leo tuột khỏi điểm bám trên trần, nó đưa cô văng ra xa cung điện hơn, bay vút qua vùng nước đen ngòm của khu phố ngập lụt bên dưới.
+Thời gian lại bắt đầu phi nước đại khi Edith đung đưa với cánh tay máy của mình bên trên vực thẳm. Đôi chân cô đạp loạn vào không trung, cố với lấy gờ tường, nhưng chỉ sượt qua nó bằng những ngón chân dính đầy nhựa nho. Voleta định trèo lên tường và chạy ra cứu thì chiếc phao cứu sinh của Edith bắt đầu tơi ra như sợi chỉ rút từ chiếc áo len. Cả bọn trân trân nhìn cô rơi xuống thêm 3 m trong khi quả và lá cây trút ào ào lên đầu cô. Khi dây leo tuột khỏi điểm bám trên trần, nó đưa cô văng ra xa cung điện hơn, bay vút qua vùng nước đen ngòm của khu phố ngập lụt bên dưới.
 
 Ngay cả khi Voleta đang cố tính toán xem họ cần một chiếc sào dài bao nhiêu để kéo cô quay lại, sợi dây nối ngày càng dài ra của nữ thuyền trưởng vẫn tiếp tục xé toạc tán lá. Cô lại rơi xuống, văng ra xa hơn, rồi lại văng ngược về, và cuối cùng vượt qua cả khuôn viên cung điện để hướng thẳng về phía tòa nhà liền kề. Ngay cả khi họ gắn một chiếc móc vào cột cờ đi nữa, nó cũng chẳng đủ dài để với tới cô. Iren nện chân thình thịch xuống cầu thang, và Voleta bám theo cô ra ban công rộng lớn ở tầng bốn, nơi họ vòng qua góc cung điện. Không xa lắm, họ nghe thấy tiếng thứ gì đó đập tõm xuống nước, dù chẳng dám chắc đó là nữ thuyền trưởng hay chỉ là trái cây rụng xuống, bởi Edith đã rơi khuất tầm nhìn. Iren trèo lên lan can. Mái nhà bên cạnh gần như ngang bằng với ban công, trên sân thượng bày la liệt ghế mây và bàn cà phê.
 
 Khi Iren tiếp đất, cô hất lật gần một nửa số bàn và làm gãy chân bốn hoặc năm chiếc ghế. Voleta và Reddleman theo sau với ít thiệt hại hơn rồi nhập bọn với nữ chiến binh ở phía trước tòa nhà, nơi cô đang đứng trân trân nhìn ra ngoài.
 
-Edith treo lơ lửng cách mặt nước đen ngòm chỉ vài bước chân. Dây leo mà cô đang bám vào nhúng mình trong làn nước đục ngầu, dường như cuối cùng nó đã tìm được một điểm bám vững chắc trên phần trần vòm. Đôi ủng của cô đã ướt sũng. Voleta đoán rằng cô đã chạm chân xuống nước, rồi leo ngược lên dây leo để thoát thân. Cô lủng lẳng, mắc kẹt trên vùng nước trống trải cách mặt tiền tòa nhà mà họ đang đứng chừng ba mươi hoặc bốn mươi thước.
+Edith treo lơ lửng cách mặt nước đen ngòm chỉ vài bước chân. Dây leo mà cô đang bám vào nhúng mình trong làn nước đục ngầu, dường như cuối cùng nó đã tìm được một điểm bám vững chắc trên phần trần vòm. Đôi ủng của cô đã ướt sũng. Voleta đoán rằng cô đã chạm chân xuống nước, rồi leo ngược lên dây leo để thoát thân. Cô lủng lẳng, mắc kẹt trên vùng nước trống trải cách mặt tiền tòa nhà mà họ đang đứng chừng 9 hoặc 12 m.
 
 Qua đôi bàn tay khum lại, Iren hét lớn: “Cô có sao không, Thuyền trưởng?”
 
@@ -41,7 +40,8 @@ Tiếng kính vỡ vụn và tiếng nước bắn tung tóe nhanh chóng bị �
 
 Ngay bên ngoài khung cửa sổ, phần ghế của một chiếc băng dài nhô lên khỏi vùng nước tối. Ngay một bên của nó, một trụ đèn trang trí thắp sáng vùng nước đục đủ để họ nhìn thấy những cái bóng đang lao vút qua, di chuyển để gia nhập vào đám đông tụ tập ngay dưới bóng râm của Edith.
 
-<hr class="scene-break"/>
+
+---
 
 “Chúng ta cần một chiếc bè,” Iren nói, đảo mắt nhìn quanh. “Hay là dùng một trong những thùng rượu nhỉ?”
 
@@ -127,17 +127,17 @@ Cả khu phố chìm vào bóng tối. Và giữa khung cảnh đó, phần đ�
 
 Khi Công tước lao sầm khỏi căn phòng để đuổi theo Ann, Marya đã trải qua một thoáng phẫn nộ bất ngờ. Sao hắn vẫn có thể tin rằng cô vô hại đến thế sau khi đã liệt kê chỉ một vài trong số những lần cô từng cố mưu sát hắn chứ? Cô đã suýt thành công hơn một lần. Hắn sống sót sau những âm mưu ám sát của cô chỉ nhờ vào may mắn, bè phái và một đám gia nhân đã bị khủng bố đến mức phải trung thành. Hắn đã uống cạn ly rượu vang độc mà cô chuẩn bị nếu không vì hắn đang tiếp một vị khách có khả năng đánh hơi được chất xyanua một cách khó tin. Con dao giấu dưới gối cô không phải do Công tước phát hiện ra mà bởi một người hầu gái lên dọn lại ga giường vào lúc muộn trong ngày sau khi thói quen buổi sáng của cô bị xáo trộn bởi sự quan tâm không mong muốn từ Công tước. Vẫn còn những lần suýt chết khác nữa, và chưa có bất kỳ thất bại nào làm mòn mỏi quyết tâm của cô.
 
-Và điều mà Công tước đã hoàn toàn bỏ sót chính là việc Marya Senlin từng tha mạng cho hắn khi cô rời khỏi dinh thự của hắn dưới sự bảo bọc của Thuyền trưởng Winters. Cô sẽ không còn nhân từ như thế thêm lần nữa.
+Và điều mà Công tước đã hoàn toàn bỏ sót chính là việc cô từng tha mạng cho hắn khi cô rời khỏi dinh thự của hắn dưới sự bảo bọc của Thuyền trưởng Winters. Cô sẽ không còn nhân từ như thế thêm lần nữa.
 
-Tà áo choàng của Công tước vừa khuất sau vách ngăn, ý nghĩ của Marya Senlin đã hướng ngay về chiếc nỏ bị hắn vứt bỏ. Cảnh Wil mân mê cây nỏ vào buổi tối đã giúp cô nắm bắt cách nạp đạn, ngắm bắn và khai hỏa, những kiến thức mà cô dự định sẽ mang ra áp dụng ngay lúc này.
+Tà áo choàng của Công tước vừa khuất sau vách ngăn, ý nghĩ của cô đã hướng ngay về chiếc nỏ bị hắn vứt bỏ. Cảnh Wil mân mê cây nỏ vào buổi tối đã giúp cô nắm bắt cách nạp đạn, ngắm bắn và khai hỏa, những kiến thức mà cô dự định sẽ mang ra áp dụng ngay lúc này.
 
-Marya Senlin chạy đến bên Byron, hàm bậm chặt để nuốt nghẹn nỗi đau đớn. Bây giờ không phải lúc để khóc thương. Dù cô đã có trong tay vũ khí, nhưng mũi tên duy nhất có thể dùng ngay lại đang cắm sâu vào lồng ngực Byron. Với vẻ mặt hối lỗi cùng đôi mắt quay đi, Marya Senlin đặt một tay lên áo gile của anh và dùng tay kia nắm lấy phần chuôi mũi tên. Cô giật mạnh hết sức rồi nhanh chóng chồm cả tay còn lại vào hỗ trợ. Rướn người đứng dạng chân qua người anh, cô bứt mạnh như thể đang nhổ một nhược thảo cứng đầu. Lồng ngực vạm vỡ của Byron nhô lên nửa inch khỏi mặt sàn, nhưng mũi tên vẫn găm chặt không suy suyển. Cô buông tay, bật ra một tiếng càu nhàu đầy tức tối.
+Cô chạy đến bên Byron, hàm bậm chặt để nuốt nghẹn nỗi đau đớn. Bây giờ không phải lúc để khóc thương. Dù cô đã có trong tay vũ khí, nhưng mũi tên duy nhất có thể dùng ngay lại đang cắm sâu vào lồng ngực Byron. Với vẻ mặt hối lỗi cùng đôi mắt quay đi, cô đặt một tay lên áo gile của anh và dùng tay kia nắm lấy phần chuôi mũi tên. Cô giật mạnh hết sức rồi nhanh chóng chồm cả tay còn lại vào hỗ trợ. Rướn người đứng dạng chân qua người anh, cô bứt mạnh như thể đang nhổ một nhược thảo cứng đầu. Lồng ngực vạm vỡ của Byron nhô lên 1 cm khỏi mặt sàn, nhưng mũi tên vẫn găm chặt không suy suyển. Cô buông tay, bật ra một tiếng càu nhàu đầy tức tối.
 
-Qua chiếc loa truyền thanh ở buồng lái, Marya Senlin nghe thấy tiếng Olivet ê a trong giấc ngủ. Con bé sẽ sớm tỉnh giấc vì đói và sẽ cất tiếng khóc gọi Công tước đến bên chiếc nôi.
+Qua chiếc loa truyền thanh ở buồng lái, cô nghe thấy tiếng Olivet ê a trong giấc ngủ. Con bé sẽ sớm tỉnh giấc vì đói và sẽ cất tiếng khóc gọi Công tước đến bên chiếc nôi.
 
-Từ bỏ ý định rút mũi tên ra khỏi lồng ngực Byron, Marya Senlin vội vã chạy đến tủ vũ khí, đẩy bật cánh cửa không kính mà Iren đã chắp vá lại. Những khẩu súng lục treo trên móc phía trên các giá đựng súng trường và súng săn. Không khẩu nào được nạp đạn, dù cô cũng chẳng chắc mình có thể bóp cò một cách chính xác hay không. Cô lục lọi qua các hàng kiếm vỏ, kiếm ngắn và kiếm rapier, dẫu trong đầu vẫn đang mường tượng cảnh mình vung kiếm chém giết. Đây rõ ràng không phải lúc cho trí tưởng tượng. Cô cần thứ gì đó đơn giản, thô mộc nhưng chí mạng. Phía sau những tầng kiếm xếp lớp, một thân giáo dài và uy dũng đang tựa vào vách tủ. Khi Marya Senlin rút nó ra, cô nghe thấy tiếng dây nỏ bật tanh tách từ đằng xa.
+Từ bỏ ý định rút mũi tên ra khỏi lồng ngực Byron, cô vội vã chạy đến tủ vũ khí, đẩy bật cánh cửa không kính mà Iren đã chắp vá lại. Những khẩu súng ngắn treo trên móc phía trên các giá đựng súng trường và súng săn. Không khẩu nào được nạp đạn, dù cô cũng chẳng chắc mình có thể bóp cò một cách chính xác hay không. Cô lục lọi qua các hàng kiếm vỏ, kiếm ngắn và kiếm rapier, dẫu trong đầu vẫn đang mường tượng cảnh mình vung kiếm chém giết. Đây rõ ràng không phải lúc cho trí tưởng tượng. Cô cần thứ gì đó đơn giản, thô mộc nhưng chí mạng. Phía sau những tầng kiếm xếp lớp, một thân giáo dài và uy dũng đang tựa vào vách tủ. Khi cô rút nó ra, cô nghe thấy tiếng dây nỏ bật tanh tách từ đằng xa.
 
-Siết chặt ngọn lao trong tay như một cây giáo chiến, Marya Senlin lao đi theo những tiếng bước chân đang rút lui của kẻ săn mồi.
+Siết chặt ngọn lao trong tay như một cây giáo chiến, Cô lao đi theo những tiếng bước chân đang rút lui của kẻ săn mồi.
 
 Kinh nghiệm làm việc qua nhiều hoàn cảnh gia đình khác nhau đã phơi bày trước mắt Ann một sự thật ít ai dám bàn về những mái ấm. Các nhà thơ chuyên viết về điền viên thường rất hay tô vẽ khái niệm <i>nhà</i> bằng sự sướt mướt và những lời sáo rỗng. Vết nhơ của một ngôi nhà luôn được làm cho duyên dáng, mùi hôi thối bị che đậy, còn đống bừa bộn thì trở nên cổ kính.
 
@@ -187,6 +187,6 @@ Marya đối mặt với vị Công tước, kẻ đang đứng cúi nhìn vết
 
 “Xin lỗi anh, nhưng anh đánh rơi thứ này.”
 
-Vị Công tước quay phắt lại và thấy Byron đang đứng sừng sững phía trên mình. Anh chĩa khẩu nỏ nhỏ vào đầu vị Công tước. “Nhưng tao đã bắn trúng tim mày rồi cơ mà,” Wilhelm thốt lên.
+Vị Công tước quay phắt lại và thấy Byron đang đứng sừng sững phía trên mình. Anh chĩa khẩu nỏ nhỏ vào đầu vị Công tước. “Nhưng ta đã bắn trúng tim anh rồi cơ mà,” Wilhelm thốt lên.
 
 “Tôi làm gì có trái tim,” Byron đáp, rồi bóp cò, phóng thẳng mũi tên mà anh vừa rút ra từ ngực mình vào thẳng con mắt xanh ngắt của vị Công tước.

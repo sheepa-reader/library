@@ -3,9 +3,7 @@
 # Chương Mười
 
 <div class="epigraph">
-  <p class="noindent"><i>Những con sóng hung tợn và khổng lồ nhất</i></p>
-  <p class="noindent"><i>luôn được giương cờ chào đón bởi những bầu trời trong xanh nhất.</i></p>
-  <p class="attribution"><i>Bản nhạc cho những bước chân ngã cầu thang</i>, Jumet</p>
+  <p class="noindent">Những con sóng hung tợn và khổng lồ nhất<br/>luôn được giương cờ chào đón bởi những bầu trời trong xanh nhất.<br/>—<i>Bản nhạc cho những bước chân ngã cầu thang</i> của Jumet</p>
 </div>
 
 Bầu trời bên trên thành phố Nebos đã chuyển sang một sắc màu vô cùng lạ lùng.
@@ -60,7 +58,7 @@ Khoảnh khắc Adam gạt cần, chẳng có chuyện gì xảy ra, và có v�
 
 Nhắm nghiền mắt lại, Adam nín thở và vặn ổ khóa khởi động thêm lần nữa.
 
-Anh từng đinh ninh rằng nếu có một màn hồi sinh nào diễn ra, nó phải thật hoành tráng, đầy tiếng ì à ì ạch nổ tung cùng những cuộn khói đen mịt mù, bởi đó mới là sự ồn ào dữ dội thường thấy trong các xưởng cơ khí ở New Babel. Thế nên, khi cỗ máy cẩu khổng lồ của Thợ Đặt Gạch chỉ cất lên tiếng ù ù nho nhỏ, Adam chẳng biết phải phán đoán thế nào. Âm thanh ấy vô hại hệt như tiếng mèo gừ khi được vuốt ve. Anh thận trọng đẩy nhẹ một trong các cần ga.
+Anh từng đinh ninh rằng nếu có một màn hồi sinh nào diễn ra, nó phải thật hoành tráng, đầy tiếng ì à ì ạch nổ tung cùng những cuộn khói đen mịt mù, bởi đó mới là sự ồn ào dữ dội thường thấy trong các xưởng cơ khí ở New Babel. Thế nên, khi cỗ máy cẩu khổng lồ của Người Đặt Gạch chỉ cất lên tiếng ù ù nho nhỏ, Adam chẳng biết phải phán đoán thế nào. Âm thanh ấy vô hại hệt như tiếng mèo gừ khi được vuốt ve. Anh thận trọng đẩy nhẹ một trong các cần ga.
 
 Cả anh lẫn Runa đều không chuẩn bị tâm lý cho cú chòng chành từ mặt sàn bên dưới. Họ vội bấu lấy nhau ngay cả khi buồng lái xoay ngoắt đi, khiến móc cẩu vạch nên một đường cong trên thảm cỏ.
 

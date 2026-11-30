@@ -3,21 +3,20 @@
 # Chương Chín
 
 <div class="epigraph">
-  <p class="noindent"><i>Đêm bủa vây những bóng ma. Tôi không tài nào chợp mắt khi cứ nghĩ về quê nhà, nơi con trai tôi vẫn đang ngủ say trong nôi, nơi mái tóc người tôi yêu vẫn đỏ rực như lông chim gô đỏ. Vườn nhà ta xanh ngát. Mùa xuân không có điểm dừng. Tôi già đi giữa bầu bạn là những bóng ma thời trẻ.</i></p>
-  <p class="attribution"><i>…trích nhật ký của Joram Brahe, thuyền trưởng tàu Natchez King</i></p>
+  <p class="noindent">Đêm bủa vây những bóng ma. Tôi không tài nào chợp mắt khi cứ nghĩ về quê nhà, nơi con trai tôi vẫn đang ngủ say trong nôi, nơi mái tóc người tôi yêu vẫn đỏ rực như lông chim gô đỏ. Vườn nhà ta xanh ngát. Mùa xuân không có điểm dừng. Tôi già đi giữa bầu bạn là những bóng ma thời trẻ.<br/>—trích nhật ký của Joram Brahe, thuyền trưởng tàu <i>Natchez King</i></p>
 </div>
 
-Bầu trời đã ngả màu tím thẫm khi họ rời khỏi Thư viện Mingler. Ida Allod bước đi với một đoàn tùy tùng bám theo sau khoảng chừng một chục người, hầu hết trong mắt vẫn còn ánh lên nét rạng ngời của giới hàn lâm, và tất cả dường như đều hy vọng có thể tạo được ấn tượng trước một nhân vật vĩ đại. Khi nhà danh nhân đi ngang qua cô con gái và Adam đang đứng đợi trên đường, bà dừng lại đủ lâu để tuyên bố rằng bà muốn họ bám sát ngay phía sau. Bà không muốn họ la cà, kẻo sự uể oải của họ lại làm chậm trễ niềm vui sướng của đám đông người hâm mộ đang ngưỡng mộ bà. Adam nghiến chặt hàm đến mức phát ra tiếng kít kít nhưng vẫn kịp gật đầu để tuân lệnh.
+Bầu trời đã ngả màu tím thẫm khi họ rời khỏi nhà ăn Mingler. Ida Allod bước đi với một đoàn tùy tùng bám theo sau khoảng chừng một chục người, hầu hết trong mắt vẫn còn ánh lên nét rạng ngời của giới hàn lâm, và tất cả dường như đều hy vọng có thể tạo được ấn tượng trước một nhân vật vĩ đại. Khi nhà danh nhân đi ngang qua cô con gái và Adam đang đứng đợi trên đường, bà dừng lại đủ lâu để tuyên bố rằng bà muốn họ bám sát ngay phía sau. Bà không muốn họ la cà, kẻo sự uể oải của họ lại làm chậm trễ niềm vui sướng của đám đông người hâm mộ đang ngưỡng mộ bà. Adam nghiến chặt hàm đến mức phát ra tiếng kít kít nhưng vẫn kịp gật đầu để tuân lệnh.
 
 “Tôi biết cái nét mặt đó đấy. Mẹ vừa nói gì với anh thế?” Runa hỏi khi mẹ cô tiếp tục sải bước.
 
-“Ồ, em biết đấy. Bà ấy vừa gọi anh là một mụ phù thủy phình hơi mờ ảo, đại loại thế.”
+“Ồ, em biết đấy. Bà ấy vừa gọi anh là một cô gái mờ ảo hay đánh rắm, đại loại thế.”
 
 “Nghe chẳng giống tính mẹ chút nào cả. Bình thường mẹ luôn rất ủng hộ người khác mà. Có lần mẹ từng gọi tác phẩm của tôi là ‘xơ xác quá mức’ và ‘một tiếng kêu cứu nhỏ bé đáng thương’.”
 
 “Nghe có vẻ công bằng đấy chứ,” Adam nói. “Anh đoán mình nên thấy biết ơn mới phải. Anh nợ bà ấy cả mạng sống mà, đúng không?”
 
-Runa bỗng tỏ vẻ ủ rũ. Để vực dậy tinh thần cho cô, Adam thò tay vào túi và chìa ra một ít chiến lợi phẩm của mình. “Đổi lấy một thìa suy ngẫm của thưa ngài nhé?”
+Runa bỗng tỏ vẻ ủ rũ. Để vực dậy tinh thần cho cô, Adam thò tay vào túi và chìa ra một ít chiến lợi phẩm của mình. “Đổi lấy một thìa suy ngẫm của thưa bà nhé?”
 
 Cô nở nụ cười gượng gạo khi cầm lấy chiếc thìa và ngắm nghía nó, dường như để tránh phải đối mặt với ánh mắt anh khi đáp lời: “Anh chẳng nợ bà ấy một xu cắc ké nào hết.”
 
@@ -35,17 +34,18 @@ Adam linh cảm mình vừa chạm vào nỗi đau của cô, và vì không mu�
 
 Adam bật cười khẩy. Đúng là một thứ chủ nghĩa ái kỷ kỳ quặc! Đi vòng quanh với một chiếc gương soi áp chặt vào mặt quả là đỉnh cao của sự tự mãn, anh nghĩ thầm.
 
-Giữa một thành phố toàn những tòa tháp vàng nạm ngọc, Nhà hát Cavaedium lại tỏ ra vô cùng khiêm nhường một cách đáng ngạc nhiên. Adam cứ ngóng chờ một điện thờ dát vàng khác, nhưng thay vào đó, trước mắt anh lại là một công trình bằng gỗ, công trình duy nhất tại Nebos theo lời Runa. Kiến trúc này thấp lè tè, hình tròn và hoàn toàn không có lấy một cái cửa sổ nào. Một lối vào duy nhất hẹp thắt lại, được viền bằng vỏ cây, nằm dưới tấm biển chạm khắc thủ công với dòng chữ NHÀ HÁT CAVAEDIUM: HÃY CẨN THẬN ÁNH SÁNG.
+Giữa một thành phố toàn những tòa tháp vàng nạm ngọc, Nhà hát Cavaedium lại tỏ ra vô cùng khiêm nhường một cách đáng ngạc nhiên. Adam cứ ngóng chờ một điện thờ dát vàng khác, nhưng thay vào đó, trước mắt anh lại là một công trình bằng gỗ, công trình duy nhất tại Nebos theo lời Runa. Kiến trúc này thấp lè tè, hình tròn và hoàn toàn không có lấy một cái cửa sổ nào. Một lối vào duy nhất hẹp thắt lại, được viền bằng vỏ cây, nằm dưới tấm biển chạm khắc thủ công với dòng chữ THE CAVAEDIUM: MIND THE LIGHT.
 
 Bên trong cũng khiêm nhường không kém. Adam đã chuẩn bị tinh thần cho một nhà hát, nhưng chẳng có tiền sảnh, chẳng có sân khấu hay hàng ghế nào cả. Những bức tường tròn vo của Nhà hát Cavaedium chỉ bao bọc một thung lũng cỏ xanh mướt, tối màu. Phần lớn mặt đất đã sớm bị chiếm chỗ bởi các nhóm người và cặp đôi đang ngồi trên chăn hoặc nằm dài trên sườn dốc trong đủ loại trang phục dạ hội lộng lẫy. Một thấu kính mờ làm bằng thủy tinh bán trong suốt che kín đỉnh Nhà hát Cavaedium, làm dịu bớt thứ ánh sáng chạng vạng vốn đã nhạt nhòa. Đâu đó trong không gian, những đốm xanh chớp nháy của loài đom đóm thắp sáng.
 
 Đặc điểm duy nhất phá vỡ không gian bãi cỏ ấy là một cỗ súng cối mạ vàng nằm ở lòng chảo thung lũng. Nòng của khẩu đại bác lực lưỡng chĩa thẳng lên trời.
 
-Ở vùng ngoại vi của thung lũng, nép sát vào các bức tường, ban nhạc đang khởi động nhạc cụ. Một nhạc trưởng da tái nhợt với búi tóc tết dài đứng giữa hai người mà Adam đoán là ca sĩ. Chàng trai trẻ và nữ thiếu phụ đang chăm chú lướt qua những trang bản phổ với tư thế cứng nhắc và biểu cảm điềm tĩnh.
+Ởvùng ngoại vi của thung lũng, nép sát vào các bức tường, ban nhạc đang khởi động nhạc cụ. Một nhạc trưởng da tái nhợt với bím tóc tết dài buông xuống đứng giữa hai người mà Adam đoán là ca sĩ. Chàng trai trẻ và nữ thiếu phụ đang chăm chú lướt qua những trang bản phổ với tư thế cứng nhắc và biểu cảm điềm tĩnh.
 
 Runa dẫn anh đến một chỗ trống trên sườn dốc, và họ ngồi xuống thảm cỏ mát lạnh. Adam dõi theo Ida Allod đang bước xuống đồi. Bà liên tục bị chặn lại bởi các thành viên khán giả muốn bắt tay hoặc nói vài lời với bà. Bà xoa dịu họ bằng những câu nói xã giao rập khuôn và những cử động chừng mực. Điều này dường như cũng là một phần của buổi biểu diễn, chuỗi thử thách từ những người ngưỡng mộ, tôn sùng người nghệ sĩ đang chìm đắm trong cõi riêng khi bà tiến bước lên sân khấu.
 
-<hr class="scene-break"/>
+
+---
 
 Ngay khi Ida bước tới chỗ khẩu súng cối, bà liền bắt đầu vặn vẹo các cần quay và nút xoay chi chít trên bệ pháo.
 
@@ -65,7 +65,7 @@ Trước khi anh kịp cất lời thắc mắc, phần miệng của khẩu sú
 
 Đứng bên chân khẩu đại bác đang chiếu ánh sáng chói lọi, tạo dáng với một tay đút túi quần và một tay khum khum giữa không trung, Ida Allod cất giọng với quyền uy vang dội, đều đều quen thuộc của mình. “Chào mừng các bạn. Chào mừng đến với buổi biểu diễn tối nay. Đây là một sự kiện chỉ có một lần trong đời đối với tôi, đối với các bạn, đối với tất cả chúng ta. Bởi vì lần đầu tiên, tôi sẽ sẻ chia tầm nhìn của mình với chính đối tượng truyền cảm hứng cho tôi. Lần đầu tiên, kỹ nghệ nhân tạo và cổ vật sẽ hòa quyện làm một.” Bà đan chặt các ngón tay vào nhau, một biểu tượng của sự đoàn kết, rồi vung một bàn tay mở rộng về phía Adam hệt như muốn ôm trọn anh trong lòng bàn tay. “Đêm nay, cuối cùng thì, một kiệt tác cũng được ngắm nhìn chính mình.”
 
-Khán giả vỗ tay vang dội. Allod gật đầu về phía không trung sắc lẹm đến mức trông như thể bà đang mổ lấy tràng pháo tay của họ, rồi rút từ trong túi áo khoác ra một quả đạn pháo nhỏ mạ vàng mà tuyên bố: “Tôi xin gửi đến quý vị tác phẩm <i>Người Anh Em Của Kẻ Liều Mạng</i>!”
+Khán giả vỗ tay vang dội. Allod gật đầu về phía không trung sắc lẹm đến mức trông như thể bà đang mổ lấy tràng pháo tay của họ, rồi rút từ trong túi áo khoác ra một quả đạn pháo nhỏ mạ vàng mà tuyên bố: “Tôi xin gửi đến quý vị tác phẩm <i>Người anh trai liều lĩnh</i>!”
 
 Allod nâng khối cầu lên miệng khẩu súng cối. Nó tạo ra một tiếng thịch trầm đục khi rơi khớp vào vị trí.
 
@@ -79,7 +79,7 @@ Một giọng nói vang lên từ rìa Nhà hát Cavaedium: “Tên tôi là Ada
 
 Adam ngẩng đầu khỏi thảm cỏ vừa đủ lâu để nhìn xem ai vừa lên tiếng: Đó là chàng trai trẻ mà anh đã nhầm tưởng là ca sĩ. Ngay sau đó, những luồng màu sắc đang trôi nổi phía trên lại thu hút toàn bộ sự chú ý của Adam.
 
-Ở đó, sự hỗn loạn của những đám mây tụ lại trên tấm kính phẳng của một cửa hiệu. Tủ trưng bày của cửa hàng tổng hợp chứa đầy những chiếc thùng được bịt kín bằng nhựa thông dán nhãn <i>bắp</i>, <i>gạo</i> và <i>bột mì</i>. Một chiếc hộp thiếc màu đỏ tươi dựng đứng, tựa vào một chiếc ván giặt bằng kẽm. Món đồ chơi trông có vẻ lạc lõng giữa những bao đường, những tháp bánh xà phòng và các hũ trứng muối.
+Ởđó, sự hỗn loạn của những đám mây tụ lại trên tấm kính phẳng của một cửa hiệu. Tủ trưng bày của cửa hàng tổng hợp chứa đầy những chiếc thùng được bịt kín bằng nhựa thông dán nhãn <i>bắp</i>, <i>gạo</i> và <i>bột mì</i>. Một chiếc trống thiếc màu đỏ tươi dựng đứng, tựa vào một chiếc ván giặt bằng kẽm. Món đồ chơi trông có vẻ lạc lõng giữa những bao đường, những tháp bánh xà phòng và các hũ trứng muối.
 
 Ngay khi Adam chìm đắm trong cơn buồn nôn của sự thật đang dần hé lộ, khung hình bỗng chuyển từ cửa hàng sang hai bóng người phản chiếu trên tấm kính.
 
@@ -111,7 +111,7 @@ Adam hét lớn, giọng khản đặc vì cảm xúc: “Cái quái gì thế n
 
 Ai đó dưới bãi cỏ xuỵt một tiếng yêu cầu anh giữ im lặng. Từ lòng chảo của thung lũng, Ida Allod đưa một ngón tay lên môi. Adam lảo đảo bước xuống sườn đồi xuyên qua đám đông khán giả đang khó chịu để tiến về phía vị Giảng sư. Anh chưa bao giờ cảm thấy xa rời chính mình đến thế. Đó không phải là đôi tay của anh đang túm lấy chiếc áo khoác đỏ rực của Ida, không phải đôi tay của anh đang lay mạnh bà, cũng chẳng phải giọng nói của anh, dù nó vang lên từ cổ họng anh, đang gầm lên: “Đó là tôi! Đó là cuộc đời tôi!”
 
-“Đúng vậy, chính là nó,” Ida đáp lại với sự bình thản đến phát bực. Adam cố dùng sự hung hăng để đánh tan vẻ điềm tĩnh đó. Dao nĩa từ các túi áo khoác dạ của anh rơi lả tả, đâm phập xuống lớp đất mềm. Tiếng nhạc vụt tắt, dẫu cho luồng ánh sáng từ khẩu pháo vẫn tiếp tục bùng cháy lặng lẽ hướng lên trần nhà phía sau hai con người đang vật lộn. Những người trong khán giả đứng dậy và tụ tập lại. Họ có vẻ định kéo Adam ra khỏi Allod, nhưng nữ Giảng sư xua tay ra hiệu ngăn lại. “Không, không! Cứ để mặc anh ta! Cứ để mặc anh ta bộc lộ cơn giận. Adam chưa bao giờ có cơ hội để trút hết nỗi lòng. Khúc này, <i>chính là khúc này</i> mới là Adam mà tôi biết.”
+“Đúng vậy, chính là nó,” Ida đáp lại với sự bình thản đến phát bực. Adam cố dùng sự hung hăng để đánh tan vẻ điềm tĩnh đó. Dao nĩa từ các túi áo khoác dạ của anh rơi lả tả, đâm phập xuống lớp đất mềm. Tiếng nhạc vụt tắt, dẫu cho luồng ánh sáng từ khẩu pháo vẫn tiếp tục bùng cháy lặng lẽ hướng lên trần nhà phía sau hai con người đang vật lộn. Những người trong khán giả đứng dậy và tụ tập lại. Họ có vẻ định kéo Adam ra khỏi Allod, nhưng nữ Giảng sư xua tay ra hiệu ngăn lại. “Không, không! Cứ để mặc anh ta! Cứ để mặc anh ta bộc lộ cơn giận. Adam chưa bao giờ có cơ hội để trút hết nỗi lòng. Đây, <i>chính là đây</i> mới là Adam mà tôi biết.”
 
 Adam cảm nhận rõ trái tim mình đang đập thình thịch trong hai nắm đấm. “Bằng cách nào mà bà làm được điều này?”
 

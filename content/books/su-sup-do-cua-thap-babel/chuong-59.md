@@ -3,8 +3,7 @@
 # Chương Chín
 
 <div class="epigraph">
-  <p class="noindent"><i>Khách hành hương nên khắc ghi rằng đối tượng tiêu thụ cừu chủ yếu không phải bầy sói, mà chính là những kẻ chăn cừu.</i></p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel dành cho Mọi người</i>, IV. IX</p>
+  <p class="noindent">Khách hành hương nên khắc ghi rằng đối tượng tiêu thụ cừu chủ yếu không phải bầy sói, mà chính là những kẻ chăn cừu.<br/>—<i>Cẩm nang Tháp Babel cho Mọi người</i>, IV. IX</p>
 </div>
 
 Khu vườn kính lạnh ngắt như thể vừa ngâm nước. Đống tro xám xịt là thứ duy nhất phá vỡ bóng tối trong lò sưởi. Ánh sáng rỉ ra từ chiếc bát cam trên trần nhà nhuộm mọi thứ thành sắc màu thu úa. Những chiếc cành thưa thớt lá trên cây dường như rụng đầy mặt sàn. Một chiếc bình tưới cây gắn vòi sen nằm chỏng chơ trên mặt bảng cộng hưởng đã vỡ nát của một cây đàn piano, bị xuyên thủng bởi một thân cây sần sùi cằn cỗi vì năm tháng. Ngay bên dưới, lọt thỏm giữa những rễ cây đâm tua tủa, là một cụ già trông như đang ngủ gật trên chiếc đĩa bạc dát vàng.
@@ -39,13 +38,14 @@ Giữa khoảng lặng trong cuộc trò chuyện, tiếng tích tắc của chi
 
 Một tiếng rên rỉ trầm đục, kỳ quái dội lên ngập tràn căn phòng.
 
-<hr class="scene-break"/>
+
+---
 
 Khi Voleta lần đầu thám hiểm các đường ống dẫn khí trong cơ ngơi của Nhân Sư vài tuần trước, cô cảm thấy mình thật gan dạ, ngổ ngáo và có phần hưng phấn. Những mép tôn sắc lẹm là những cạm bẫy thú vị. Những khúc cua gấp khúc cô bắt gặp là cơ hội để cô trổ tài uốn dẻo. Cô chẳng bận tâm nếu chiếc áo ngủ của mình bị vướng vào một cái đinh lỏng vì nó có thể dễ dàng giật đứt ra. Và vì cô chỉ cần chiều theo sự tò mò của bản thân, nếu một đoạn đường quá dốc, quá tối, hoặc bám đầy mạng nhện, cô hoàn toàn có thể chọn lối đi khác.
 
 Giờ thì cô không còn sự xa xỉ đó nữa. Con bướm đang dắt mũi cô.
 
-Khi nó lướt xuống một con dốc hiểm trở, cô phải lao đầu theo ngay sau, cào toạc cả da thịt ở lòng bàn tay dọc đường đi. Con bướm không hề giảm tốc độ nảy tưng tưng khi gặp một loạt khúc cua ngoằn ngoèo, cũng chẳng thèm đợi cô ở những ngã rẽ tối tăm, nơi ánh sáng từ các khe thoáng bên ngoài mờ nhạt nhất. Có lúc cô nhận ra mình chẳng thể rảnh tay để cầm chiếc đèn pin điện, thế nên nó đành nằm trong túi áo khi cô hoàn toàn mất dấu con bướm và buộc phải dò dẫm một quãng ở cả ba đường ống khác nhau. Ngay khi cô bắt đầu hoảng loạn vì nghĩ rằng mình đã đánh mất người dẫn đường và cũng là niềm hy vọng duy nhất của Thomas Senlin, thì cô lại tìm thấy con bướm đang mắc kẹt và giãy giụa trong một ổ nhện. Cô phải kìm nén sự bốc đồng muốn đập bẹp nó như một con muỗi.
+Khi nó lướt xuống một con dốc hiểm trở, cô phải lao đầu theo ngay sau, cào toạc cả da thịt ở lòng bàn tay dọc đường đi. Con bướm không hề giảm tốc độ nảy tưng tưng khi gặp một loạt khúc cua ngoằn ngoèo, cũng chẳng thèm đợi cô ở những ngã rẽ tối tăm, nơi ánh sáng từ các khe thoáng bên ngoài mờ nhạt nhất. Có lúc cô nhận ra mình chẳng thể rảnh tay để cầm chiếc đèn pin điện, thế nên nó đành nằm trong túi áo khi cô hoàn toàn mất dấu con bướm và buộc phải dò dẫm một quãng ở cả ba đường ống khác nhau. Ngay khi cô bắt đầu hoảng loạn vì nghĩ rằng mình đã đánh mất người dẫn đường và cũng là niềm hy vọng duy nhất của Senlin, thì cô lại tìm thấy con bướm đang mắc kẹt và giãy giụa trong một ổ nhện. Cô phải kìm nén sự bốc đồng muốn đập bẹp nó như một con muỗi.
 
 Điều tích cực duy nhất mà Voleta có thể nói về trải nghiệm này là ít nhất nó kéo cô bám chặt vào thực tại. Chẳng có thời gian để mà mơ mộng vẩn vơ về quá khứ khi đang phải trầy trật bám theo một con bướm vô tâm.
 
@@ -53,7 +53,7 @@ Nhưng cô láng thoáng nhận ra không chỉ sự cuồng loạn của cuộc
 
 Mới chỉ vài tuần trôi qua kể từ lần cuối cùng cô bò trườn qua những bức tường trong cơ ngơi của Nhân Sư, thế mà cô cảm thấy mình đã thay đổi hoàn toàn. Bản thân điều đó đã thật kỳ lạ. Cô cảm thấy mọi chuyện vẫn thế hoặc xấp xỉ như vậy trong suốt bao nhiêu năm qua: Cô là Voleta liều lĩnh, Voleta bất khả chiến bại, Voleta bậc thầy vượt ngục! Thế nhưng rồi cô đã thất bại trong việc tẩu thoát. Cô đã rơi xuống. Cô đã chết.
 
-Đột nhiên, cô ước gì mình đã không tách đoàn với những người còn lại, cũng chẳng nên hời hợt như thế trong cuộc hội ngộ với Adam. Sự thật là, cô đã bị ngấm quá nhiều thuốc mê, tâm trí lúc ấy thực sự lơ đễnh đến mức cô không thể thể hiện đầy đủ sự nhẹ nhõm của mình khi được gặp lại anh. Cô tự hỏi anh sẽ còn quan tâm đến một người em gái thường xuyên hờ hững, vô tâm và lạnh nhạt đến bao giờ. Cô đã mặc định sự kiên nhẫn và tình yêu thương anh dành cho mình sẽ chẳng bao giờ cạn vơi, nhưng tại sao lại phải như thế? Tại sao anh phải kiên trì chịu đựng khi cô đã thể hiện rõ mười mươi rằng cô thích ở một mình hơn là ở bên anh?
+Đột nhiên, cô ước gì mình đã không tách đoàn với những người còn lại, cũng chẳng nên hời hợt như thế trong cuộc hội ngộ với Adam. Sự thật là, cô đã bị ngấm quá nhiều tinh chất, tâm trí lúc ấy thực sự lơ đễnh đến mức cô không thể… à không, <i>đã không</i> thể hiện đầy đủ sự nhẹ nhõm của mình khi được gặp lại anh. Cô tự hỏi anh sẽ còn quan tâm đến một người em gái thường xuyên hờ hững, vô tâm và lạnh nhạt đến bao giờ. Cô đã mặc định sự kiên nhẫn và tình yêu thương anh dành cho mình sẽ chẳng bao giờ cạn vơi, nhưng tại sao lại phải như thế? Tại sao anh phải kiên trì chịu đựng khi cô đã thể hiện rõ mười mươi rằng cô thích ở một mình hơn là ở bên anh?
 
 Cô không muốn trốn chạy nữa; cô muốn hội tụ lại, muốn gắn kết, muốn thắt chặt lại với nhau. Cô ước có thể tạo ra một tâm điểm an toàn hơn giữa tất cả bọn họ, một thứ gì đó rực rỡ và ấm áp như một đống lửa trại, một thứ đủ sức đẩy lùi bóng tối vô tận và hình như vẫn đang lan rộng kia. Bản thân cô một mình chẳng thể thấy an toàn chút nào, nhất là khi ý thức mới mẻ về sự mong manh của sinh mệnh mang theo sự chắc chắn tuyệt đối rằng cô không hề muốn chết cô độc.
 
@@ -61,7 +61,8 @@ Cô không muốn trốn chạy nữa; cô muốn hội tụ lại, muốn gắn
 
 Với một tiếng thét chói tai giật mình, Voleta lao đầu ngã xuống một vực sâu tối đen như mực.
 
-<hr class="scene-break"/>
+
+---
 
 Con bướm đêm do thám cơ khí trong tay Reddleman vẫn tiếp tục kêu rống lên như một con bò ốm.
 
@@ -83,7 +84,7 @@ Dù phát hiện này có vẻ làm người lái phi thuyền của cô hài l�
 
 Edith cảm thấy ý nghĩ về việc Nhân Sư đang rên rỉ những lời trăn trối cuối cùng vào căn phòng trống trong lúc năng lượng cạn kiệt dần như một chiếc đồng hồ lên dây cót quá mức phiền muộn để có thể bận tâm thêm. Cô lắc đầu để xua đi hình ảnh đó. “Anh có thể... tôi không biết nữa... tua nhanh nó lên được không?”
 
-“Một ý tưởng thú vị thật đấy, Mister Winters! Tôi có thể táy máy thử xem sao.” Viên hoa tiêu của cô gần như vừa nhảy chân sáo quay lại xưởng vừa gọi với qua vai: “Ít nhất Nhân Sư cũng đâu có tiếc gì công cụ làm việc!” Sự vô tâm đó khiến Edith cảm thấy ghê tởm, và cô không sao giấu nổi vẻ nhăn nhó trên mặt. Sao gã có thể dửng dưng đến thế trước cái chết của một người đã cứu mạng mình, không chỉ một, mà tận hai lần?
+“Một ý tưởng thú vị thật đấy, Thuyền trưởng! Tôi có thể táy máy thử xem sao.” Viên hoa tiêu của cô gần như vừa nhảy chân sáo quay lại xưởng vừa gọi với qua vai: “Ít nhất Nhân Sư cũng đâu có tiếc gì công cụ làm việc!” Sự vô tâm đó khiến Edith cảm thấy ghê tởm, và cô không sao giấu nổi vẻ nhăn nhó trên mặt. Sao gã có thể dửng dưng đến thế trước cái chết của một người đã cứu mạng mình, không chỉ một, mà tận hai lần?
 
 Hoặc có lẽ sự thiếu tế nhị ấy chỉ phản ánh một sự thật cay đắng: Nhân Sư, vì muốn giữ cho mình vỏ bọc bí ẩn, đã tự biến bản thân thành một kẻ xa lạ đối với những người xung quanh. Edith có thể tự biện minh rằng nỗi buồn của cô được chính đáng hóa bởi sự gắn bó; chắc chắn, nó cũng không tránh khỏi chút màu sắc của lòng thương thân trách phận. Nếu có thứ gọi là niềm tiếc thương chính đáng, thì cô chẳng có tư cách gì để nhận lấy nó. Thế nhưng, cô vẫn không thể kìm lòng mà cảm thấy mình có trách nhiệm với ký ức về Nhân Sư và muốn bảo vệ bi kịch của bà.
 
@@ -93,7 +94,8 @@ Quỳ xuống trước mặt Nhân Sư, Iren vươn tay ra như muốn mơn tr�
 
 Edith lấy lại bình tĩnh bằng một hơi thở sâu. “Làm đúng những gì bà ấy yêu cầu.”
 
-<hr class="scene-break"/>
+
+---
 
 Cảm giác ấy tựa như việc rơi từ trên cây xuống, một cảm giác mà Voleta đã có đôi chút kinh nghiệm. Và bất cứ ai từng ngã lăn cù từ một cây sồi hay cây mộc lan đều biết rõ: Đau không phải lúc rơi, mà là tất cả những lần va đập giữa chừng.
 
@@ -119,7 +121,8 @@ Khi đã chắc chắn đôi chân mình đủ vững vàng và thăng bằng đ
 
 “Được rồi,” cô lẩm bẩm, quay vòng luồng sáng để xác định phương hướng. “Bây giờ thì mình đã cất chiếc xích đu nhào lộn ở đâu rồi nhỉ...”
 
-<hr class="scene-break"/>
+
+---
 
 Bố cục của Tủ quần áo Fardrobe tựa như một hệ thống tuần hoàn, nơi các tuyến đường nhỏ uốn lượn dẫn về những đại lộ thênh thang hơn. Các đường ray được vận hành bởi đội ngũ xúc tu cơ khí, thứ mà Byron từng gọi là “những chiếc vây thời trang”. Những cánh tay này tóm lấy các trang phục bằng cách kẹp chặt chiếc móc áo với tốc độ nhanh nhẹn chẳng khác nào loài bạch tuộc. Sau đó, chúng đặt chiếc móc lên đúng đường ray để chuyển đến tủ quần áo trong phòng thử đồ của Byron. Những thanh treo chắc chắn này trượt xuống các đường ray bôi mỡ uốn khúc, cuộn xoắn và được kéo lên các con dốc nhờ một hệ thống bánh răng cùng xích truyền động kêu lách cách phức tạp. Những điểm giao cắt thường xuyên nơi các đường ray chụm lại và rẽ nhánh cũng được điều khiển bởi những chiếc xúc tu thông minh ấy. Voleta đã phát hiện ra rằng các ngã tư này còn bao gồm cả một “cơ chế điều khiển thủ công”, mà cô gọi là hành động đá văng cần gạt đường ray ra khỏi tầm kìm kẹp của xúc tu.
 
@@ -133,7 +136,7 @@ Voleta rơi xuống đáy Tủ quần áo Fardrobe trong một cú ngã nhào, m
 
 Nằm giữa đống hỗn độn gồm váy rách và móc áo, Voleta dõi theo vầng sáng vàng hình chóp đang lăn lóc của chiếc đèn pin cho đến khi nó soi rọi một vòng sáng lên tấm lưới tản nhiệt gắn trên tường. Con bướm đang bám chặt vào khe thông gió, đôi cánh khẽ run rẩy theo dòng không khí đang thổi qua.
 
-Vừa dùng đầu mũi dao vặn lỏng những chiếc ốc vít giữ tấm lưới tản nhiệt, cô vừa cất lời: “Tôi chắc chắn mình đã tự chuốc lấy bài học nhớ đời này, nhưng nếu không quá phiền hà, anh có thể vui lòng chậm lại một chút được không? Sao không ngắm nghía cảnh vật, thưởng hoa ngửi cỏ và làm một tách trà nhỉ?”
+Vừa dùng đầu mũi dao vặn lỏng những chiếc ốc vít giữ tấm lưới tản nhiệt, cô vừa cất lời: “Tôi chắc chắn mình đã tự chuốc lấy bài học nhớ đời này, nhưng nếu không <i>quá</i> phiền hà, anh có thể vui lòng chậm lại một chút được không? Sao không ngắm nghía cảnh vật, thưởng hoa ngửi cỏ và làm một tách trà nhỉ?”
 
 Ngay khoảnh khắc cô gạt tấm lưới sang một bên, con bướm lao vút vào đường ống dẫn.
 

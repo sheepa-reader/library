@@ -8823,8 +8823,8 @@
     "downloads": {
       "epub": "content/downloads/su-sup-do-cua-thap-babel.epub",
       "pdf": "",
-      "bilingual": "",
-      "bilingualEpub": ""
+      "bilingual": "content/downloads/su-sup-do-cua-thap-babel-song-ngu.epub",
+      "bilingualEpub": "content/downloads/su-sup-do-cua-thap-babel-song-ngu.epub"
     },
     "publishedAt": "2026-11-15",
     "rating": {
@@ -9255,9 +9255,15 @@
       },
       {
         "id": "chuong-70",
+        "title": "Hồi kết",
+        "part": "",
+        "path": "content/books/su-sup-do-cua-thap-babel/chuong-70.md"
+      },
+      {
+        "id": "chuong-71",
         "title": "Lời cảm ơn",
         "part": "",
-        "path": "content/books/su-sup-do-cua-thap-babel/chuong-70.md",
+        "path": "content/books/su-sup-do-cua-thap-babel/chuong-71.md",
         "noDropcap": true
       }
     ],
@@ -9266,7 +9272,8 @@
       "Phiêu Lưu",
       "Kỳ Ảo"
     ],
-    "teaser": "https://pub-96fe040e00e641018903ac7208976e0f.r2.dev/content/books/su-sup-do-cua-thap-babel/video/teaser.mp4"
+    "teaser": "https://pub-96fe040e00e641018903ac7208976e0f.r2.dev/content/books/su-sup-do-cua-thap-babel/video/teaser.mp4",
+    "hasBilingual": true
   },
   {
     "id": "the-wedding-people",

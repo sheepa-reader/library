@@ -3,8 +3,7 @@
 # Chương Mười Lăm
 
 <div class="epigraph">
-  <p class="noindent"><i>Mặt đất ngập tràn những bộ xương tự xưng là chính nghĩa, nhưng chúng ta nên nhớ rằng chính mục đích, chứ không phải sự mất mát, mới làm cao quý thêm sự hy sinh.</i></p>
-  <p class="attribution"><i>Khảo luận, Tập II</i> của Jumet</p>
+  <p class="noindent">Mặt đất ngập tràn những bộ xương tự xưng là chính nghĩa, nhưng chúng ta nên nhớ rằng chính mục đích, chứ không phải sự mất mát, mới làm cao quý thêm sự hy sinh.<br/>—<i>Tôn kính, Tập II</i> của Jumet</p>
 </div>
 
 Giống như loài thằn lằn khi bị móng vuốt hay chiếc mỏ của kẻ săn mồi tóm lấy liền chấp nhận bỏ lại chiếc đuôi phía sau, Reddleman quyết định tự dứt bỏ bàn tay của mình để bảo toàn tính mạng.
@@ -15,7 +14,7 @@ Việc cú vồ không gặp chút kháng cự nào khiến Cael mất thăng b�
 
 Khuôn mặt nhăn nhúm lại vì căm phẫn tột độ, Cael lặc lè lao theo gã.
 
-Reddleman không muốn mạo hiểm hứng chịu thêm một cơn ngất ngưởng vô thời điểm nào nữa khi đang giáp lá cà, thế nên gã chọn cách dụ kẻ tấn công vào một cuộc rượt đuổi bằng chân, hy vọng rằng gánh nặng của cặp tay người khổng lồ sớm muộn gì cũng khiến tên ngốc này kiệt sức. Để giữ chân Cael tiếp tục bám đuổi, Reddleman không ngại vài phen thử lửa sát sạt tử thần. Gã để Cael suýt tóm được gót chân khi tung người bay qua đầu một con hà mã máy, thứ trông tựa những đài phun nước rỉ nước bọt của Nhà Tắm; gã cúi sát người né suýt sạt tiếng sấm từ đôi bàn tay của Cael khi luồn dưới gầm một cỗ xe voi cơ khí có chiếc vòi hình chiếc xẻng; và khi Cael lao thấp xuống nhằm bẻ gãy đầu gối gã, Reddleman liền phóng phắt lên khung vuông bao quanh tang cuốn của một chiếc máy lu hơi.
+Reddleman không muốn mạo hiểm hứng chịu thêm một cơn ngất ngưởng vô thời điểm nào nữa khi đang giáp lá cà, thế nên gã chọn cách dụ kẻ tấn công vào một cuộc rượt đuổi bằng chân, hy vọng rằng gánh nặng của cặp tay người khổng lồ sớm muộn gì cũng khiến gã ăn mày này kiệt sức. Để giữ chân Cael tiếp tục bám đuổi, Reddleman không ngại vài phen thử lửa sát sạt tử thần. Gã để Cael suýt tóm được gót chân khi tung người bay qua đầu một con hà mã máy, thứ trông tựa những đài phun nước rỉ nước bọt của Nhà Tắm; gã cúi sát người né suýt sạt tiếng sấm từ đôi bàn tay của Cael khi luồn dưới gầm một cỗ xe voi cơ khí có chiếc vòi hình chiếc xẻng; và khi Cael lao thấp xuống nhằm bẻ gãy đầu gối gã, Reddleman liền phóng phắt lên khung vuông bao quanh tang cuốn của một chiếc máy lu hơi.
 
 Reddleman chỉ phát hiện chiếc máy lu vẫn đang hoạt động khi phần khung chòng chành ngay dưới chân gã. Ngước nhìn lên, gã nhận ra mình vừa trèo lên bệ phóng của cỗ máy hơi nước đầu bò mang tên Horace. Trục lăn tua tủa gai nhọn của cỗ máy nghiền nát mặt sàn nhẵn bóng, vỡ vụn dễ dàng như vỏ trứng luộc chín.
 
@@ -27,13 +26,14 @@ Ngay khi Reddleman đang ráo riết tìm kiếm một chiến lược khả thi
 
 Cael vươn tay chộp lấy Reddleman, buộc gã phải nhảy cẫng lên không trung. Ngay khoảnh khắc đó, tang lăn của Horace đột ngột đổi hướng và bắt đầu chuyển động tiến lên, đẩy những ngón tay của Cael thẳng vào các thanh gờ của tang cuốn. Gã khổng lồ suýt nữa đã rút tay về kịp thời nếu Reddleman không hạ cánh ngay xuống các khớp ngón tay của gã. Sức nặng đó đủ để đẩy đầu ngón tay của Cael lọt thỏm vào khoảng trống giữa trục lăn và khung máy. Và khi ngón tay đã lọt, tiếp theo là bàn tay, cẳng tay, rồi đến khuỷu tay bị cuốn vào trong tiếng rít kinh hoàng khi Horace tiếp tục tiến tới. Không muốn dâng khúc xương của mình cho cỗ máy nghiền độc ác, Reddleman liều mình lao ngược xuống lưng Cael và ngã chỏng gọng một cách nhục nhã xuống sàn nhà.
 
-<hr class="scene-break"/>
+
+---
 
 Không phải lần đầu tiên, Reddleman kinh ngạc nhận ra bản chất con người thật dễ dấn sâu vào thảm họa bởi chính bản năng tự vệ. Chuyện nạn nhân đuối nước vô thức dìm chết kẻ đến cứu mình là điều hoàn toàn tự nhiên, cũng tự nhiên như việc kẻ bị thiêu đốt lại tự quạt bùng ngọn lửa trên người khi cố cắm cổ chạy trốn. Cứ như thể, một khi đã khơi dậy cơn thèm khát của sự hủy diệt, giống loài người chẳng thể kìm lòng mà cứ thế dâng mình cho vực thẳm.
 
 Cael cũng hành động theo sự hoảng loạn vô thức đó khi chống bàn tay còn nguyên vẹn lên tang cuốn nhằm chặn đứng đà tiến của nó. Nhưng thay vì cứu lấy phần chi đã mất, gã chỉ chuốc lấy kết cục kẹt luôn cánh tay còn lại. Gặm nhấm qua những khúc xương sắt và dòng máu sền sệt, chẳng mấy chốc bánh răng nghiền đã ngoạm tới phần cằm trần của Cael.
 
-Khoảnh khắc ấy, tưởng chừng đặc vụ Tổ chức Người Thức Tỉnh sẽ bị nuốt chửng qua cỗ máy ép ác nghiệt từ đầu đến chân, nhưng khi cỗ máy nghiền chạm tới vùng vai của Cael, động cơ bỗng khựng lại rồi dừng hẳn trong một tiếng gầm rung chuyển.
+Khoảnh khắc ấy, tưởng chừng Người Canh Gác sẽ bị nuốt chửng qua cỗ máy ép ác nghiệt từ đầu đến chân, nhưng khi cỗ máy nghiền chạm tới vùng vai của Cael, động cơ bỗng khựng lại rồi dừng hẳn trong một tiếng gầm rung chuyển.
 
 Hệt như một tử tù bị khóa chân tay trong gông cùm, Cael chẳng thể làm gì khác ngoài việc cúi gằm đầu chờ đợi được giải thoát.
 
@@ -109,11 +109,11 @@ Marat cười lớn. “Được rồi. <i>Thuyền trưởng.</i> Chúng ta đ�
 
 Voleta khoanh tay trước ngực. “Chúng ta có thể liệt kê theo bảng chữ cái, hoặc để tiết kiệm thời gian thì cứ kể ra những tội ác mà anh chưa phạm phải.”
 
-Tên vũ phu mang giày vàng chẳng thèm đếm xỉa đến cô bé. Thay vào đó, gã hướng về phía Edith như thể chỉ có hai người bọn họ. “Em không chán ngấy cảnh sống chung với quá nhiều câu hỏi hay sao? Chúng chẳng khác nào những bóng ma ư? Chúng không ám ảnh suy nghĩ của em ngày lẫn đêm đấy chứ? Người ta có thể thấy thỏa mãn với những câu đố thay vì đáp án, những lời ngụ ngôn thay vì kế hoạch đến bao giờ? Em không mệt mỏi vì phải đi xin xỏ ý nghĩa, mục đích sống và cả... <i>xin lỗi đời</i>, quyền tự chủ hay sao? Tại sao em lại phải phục vụ một kẻ sẵn sàng tước đoạt chính thứ duy trì sự sống của em ngay khoảnh khắc em dám hoài nghi hắn? Chúng ta đâu cần phải sống bám vào những vụn bánh mì thừa thãi. Câu trả lời nằm trong tầm với. Phần thưởng đang phơi bày ngay trước mắt! Chẳng có bí ẩn nào hết! Sự rắc rối vòng vo chính là một lời dối trá. Anh đã mở Cầu Babel ra và thứ hiện ra là gì? Lại một cánh cửa giả. Lại một màn kịch lố bịch. Lại thêm một khoảng thời gian hoài phí. Lẽ ra anh không nên tin vào điều đó. Cả hai chúng ta đều không nên.”
+Tên đầy tớ mang giày vàng chẳng thèm đếm xỉa đến cô bé. Thay vào đó, gã hướng về phía Edith như thể chỉ có hai người bọn họ. “Em không chán ngấy cảnh sống chung với quá nhiều câu hỏi hay sao? Chúng chẳng khác nào những bóng ma ư? Chúng không ám ảnh suy nghĩ của em ngày lẫn đêm đấy chứ? Người ta có thể thấy thỏa mãn với những câu đố thay vì đáp án, những lời ngụ ngôn thay vì kế hoạch đến bao giờ? Em không mệt mỏi vì phải đi xin xỏ ý nghĩa, mục đích sống và cả... <i>đừng dại mà nghĩ tới</i>, quyền tự chủ hay sao? Tại sao em lại phải phục vụ một kẻ sẵn sàng tước đoạt chính thứ duy trì sự sống của em ngay khoảnh khắc em dám hoài nghi hắn? Chúng ta đâu cần phải sống bám vào những vụn bánh mì thừa thãi. Câu trả lời nằm trong tầm với. Phần thưởng đang phơi bày ngay trước mắt! Chẳng có bí ẩn nào hết! Sự rắc rối vòng vo chính là một lời dối trá. Anh đã mở Cầu Babel ra và thứ hiện ra là gì? Lại một cánh cửa giả. Lại một màn kịch lố bịch. Lại thêm một khoảng thời gian hoài phí. Lẽ ra anh không nên tin vào điều đó. Cả hai chúng ta đều không nên.”
 
 Mặc kệ gã huyên man tuôn ra những lời tràng giang đại hải, Edith chỉnh lại phần cổ áo khoác, vuốt phẳng vạt áo và phủi sạch tà áo. Thấy đã đến lượt mình lên tiếng, cô điềm nhiên đáp: “Anh nói về mục đích sống và sự độc lập, nhưng thực chất thứ anh muốn là sự thống trị lên trên người khác. Anh không hề muốn thấu hiểu Tháp Babel, anh chỉ muốn cai trị nó.”
 
-“Anh chỉ gợi ý rằng chúng ta nên đòi lại nguồn sức mạnh vốn nằm trong huyết quản của mỗi người. Sao lại không tận hưởng món quà trời cho ấy cơ chứ? <i>Ồ, nhưng hãy nghĩ đến trách nhiệm của mình đi!</i> Nhân Sư sẽ nói thế đấy, <i>Hãy nghĩ đến tương lai!</i> Xì! Tương lai chẳng hề mong manh, và Tháp Babel cũng chẳng dễ vỡ đến thế. Thế giới này đã chín muồi quá rồi! Nó sẽ thối rữa trong tay một vị vua nhút nhát. Tháp Babel đang khát khao một vị vua đầy bản lĩnh.” Một nụ cười đầy tham vọng thoáng hiện nơi khóe môi gã. “Hoặc, nếu em thích, một vị vua <i>và</i> hoàng hậu đầy bản lĩnh.”
+“Anh chỉ gợi ý rằng chúng ta nên đòi lại nguồn sức mạnh vốn nằm trong chúng ta. Sao lại không tận hưởng món quà trời cho ấy cơ chứ? <i>Ồ, nhưng hãy nghĩ đến trách nhiệm của mình đi!</i> Nhân Sư sẽ nói thế đấy, <i>Hãy nghĩ đến tương lai!</i> Xì! Tương lai chẳng hề mong manh, và Tháp Babel cũng chẳng dễ vỡ đến thế. Thế giới này đã chín muồi quá rồi! Nó sẽ thối rữa trong tay một vị vua nhút nhát. Tháp Babel đang khát khao một vị vua đầy bản lĩnh.” Một nụ cười đầy tham vọng thoáng hiện nơi khóe môi gã. “Hoặc, nếu em thích, một vị vua <i>và</i> hoàng hậu đầy bản lĩnh.”
 
 Edith đảo mắt ngán ngẩm. “Anh còn chẳng nhường nổi một chiếc bập bênh chứ đừng nói đến ngai vàng.” Cô bước lên một bước, và Marat lùi lại đúng khoảng cách ấy.
 
@@ -133,7 +133,8 @@ Edith vươn tay giữ cửa thang máy trước khi cất giọng qua vai: “G
 
 “Hoàn toàn chắc chắn.” Edith bước vào trong thang máy và để cửa tự khép lại sau lưng.
 
-<hr class="scene-break"/>
+
+---
 
 Voleta chứng kiến nỗi lo lắng của Iren dành cho Thuyền trưởng dần đanh lại thành một sự quyết tâm, một vẻ chắc chắn mãnh liệt đến mức hóa thành bình tĩnh. Đôi vai rộng của cô hạ thấp và thả lỏng trong lúc cô duỗi cổ và xòe rộng các ngón tay, mắt không rời mụ khốn khổ đang giãy giụa điên cuồng bên khung cửa.
 
@@ -145,7 +146,8 @@ Nheo mắt với vẻ tinh quái, Voleta hất ngón cái qua vai.
 
 Khi Iren nhìn thấy thứ mà Voleta đang chỉ, cô bật cười cụt ngủn. “Em không đùa đấy chứ,” cô nói, dù thừa biết rõ rằng Voleta hoàn toàn có thể đùa và chắc chắn là đang đùa thật.
 
-<hr class="scene-break"/>
+
+---
 
 Senlin hối hận vì đã để bản thân bị Delyth dồn vào chân tường trong căn phòng trông có vẻ như là phòng thay đồ dành cho hải cẩu. Những bộ đồ cao su màu sẫm treo dọc một bức tường đối diện với một dãy tủ đựng đồ mảnh mai. Chẳng có thứ nào cung cấp cho anh chút chỗ ẩn nấp nào. Một chiếc ghế dài chắn ngang căn phòng, tạo ra vô số cơ hội để vấp ngã khi anh nhảy qua nhảy lại nhằm né tránh những nhát quật độc địa của Delyth.
 
@@ -155,29 +157,30 @@ Không phải là anh có dư dả thời gian để ném bất cứ thứ gì v
 
 Trong lúc ả ta chật vật gỡ vũ khí của mình ra, Senlin đảo mắt quét nhanh qua những món đồ bên trong tủ. Các kệ tủ chật ních những công cụ kỳ lạ với mặt số bằng pha lê, ăng-ten đồng, các bề mặt màu sắc của những ngọn đèn chưa thắp sáng, cùng đủ loại núm xoay và cò súng. Mỗi món đều là một kiệt tác tinh xảo về kỹ thuật và gia công cơ khí, thế mà anh sẵn sàng đổi tất cả bọn chúng lấy một khúc gậy.
 
-Ả ta lao sầm vào khung cửa với một sức mạnh mới, làm vỡ tung lớp vữa bên trên lanh tô và xé toạc gần như đôi nửa thanh gỗ ở khung cửa. Senlin cảm thấy một luồng tuyệt vọng nhói lên khi nhìn thấy tuyến phòng thủ duy nhất của mình bắt đầu sụp đổ, nhưng rồi anh nhìn thấy thứ đứng sau cú húc vừa rồi, hay chính xác hơn là ai đứng sau nó.
+Ảta lao sầm vào khung cửa với một sức mạnh mới, làm vỡ tung lớp vữa bên trên lanh tô và xé toạc gần như đôi nửa thanh gỗ ở khung cửa. Senlin cảm thấy một luồng tuyệt vọng nhói lên khi nhìn thấy tuyến phòng thủ duy nhất của mình bắt đầu sụp đổ, nhưng rồi anh nhìn thấy thứ đứng sau cú húc vừa rồi, hay chính xác hơn là ai đứng sau nó.
 
 Iren và Voleta ngồi chen chúc bên trong một khối cầu pha lê được đỡ bởi tám chiếc chân mạ vàng. Con nhện máy của họ đã kẹp chặt ả ta vào cánh cửa mở toang, khiến những chiếc chân của ả vùng vẫy và cào cấu trong vô vọng.
 
 Vặn người lại nhưng không thể xoay chiếc xe hướng về phía trước, ả ta luồn chiếc xúc tu qua giữa hai chân. Ả tấn công các chi trước của con nhện mạ vàng, chém đứt phăng một chân ngay đầu gối chỉ trong vài giây trước sự kinh hoàng thấy rõ của những kẻ ngồi bên trong cỗ máy. Iren, người đang ngồi co gối sát cằm, giằng co với Voleta để giành quyền kiểm soát cần ga điều khiển. Cô gái trẻ đét tay Iren ra và rụt vai lại để bảo vệ chiến tuyến của mình. Cuộc cãi vã của họ đã hướng sự chú ý của ả ta vào cửa ra vào của chiếc xe, và ả chĩa mũi dao nhọn vào phần đế mà cả hai đang ngồi. Lưỡi dao của ả đâm thủng lớp thép nằm giữa hai chân Iren, và nữ chiến binh giật mình trượt ngược lên thành quả cầu, ôm chặt lấy Voleta vào mạn sườn và bỏ mặc bộ điều khiển không người lái.
 
-Nhìn chằm chằm qua vai ả ta, trong khoảnh khắc, Voleta đã quên bẵng đi Thomas Senlin, và anh chớp lấy cơ hội xông tới lục soát những chiếc tủ còn lại để tìm kiếm một thứ vũ khí hữu dụng. Anh tìm thấy chiếc rìu chữa cháy được treo trong chiếc tủ thứ ba mà mình lục soát. Chộp lấy nó, Thomas Senlin vặn tay cầm như thể đang lên dây cót cho sự can đảm của bản thân. Anh lao thẳng vào lớp vỏ bọc đen kỳ dị của ả ta, cây rìu giơ cao trên đầu, đôi mắt dán chặt vào mục tiêu: phần gốc của chiếc xúc tu quái ác. Anh vung rìu hết sức bình sinh. Tiếng kim loại va đập chói tai rít lên bên tai anh, trong khi phần cán gỗ trong tay rung lên bần bật dữ dội đến mức anh có cảm giác như mình vừa bị điện giật.
+Nhìn chằm chằm qua vai ả ta, trong khoảnh khắc, Delyth đã quên bẵng đi Senlin, và anh chớp lấy cơ hội xông tới lục soát những chiếc tủ còn lại để tìm kiếm một thứ vũ khí hữu dụng. Anh tìm thấy chiếc rìu chữa cháy được treo trong chiếc tủ thứ ba mà mình lục soát. Chộp lấy nó, Senlin vặn tay cầm như thể đang lên dây cót cho sự can đảm của bản thân. Anh lao thẳng vào lớp vỏ bọc đen kỳ dị của ả ta, cây rìu giơ cao trên đầu, đôi mắt dán chặt vào mục tiêu: phần gốc của chiếc xúc tu quái ác. Anh vung rìu hết sức bình sinh. Tiếng kim loại va đập chói tai rít lên bên tai anh, trong khi phần cán gỗ trong tay rung lên bần bật dữ dội đến mức anh có cảm giác như mình vừa bị điện giật.
 
 Bên trong chiếc lồng kính, đầu ả ta giật phắt về phía sau. Đôi mắt nheo lại gần như biến mất giữa đám băng gạc đã ngả vàng.
 
-Thomas Senlin cúi xuống và nhận ra lưỡi rìu của mình đã cắm phập vào phần khung ngay sát gốc chiếc xúc tu. Anh đã đánh trượt mục tiêu.
+Senlin cúi xuống và nhận ra lưỡi rìu của mình đã cắm phập vào phần khung ngay sát gốc chiếc xúc tu. Anh đã đánh trượt mục tiêu.
 
-Anh lắc mạnh phần cán để rút rìu ra ngay khi ả ta há hốc miệng gào thét không thành tiếng và đấm thình thịch vào lớp kính. Thomas Senlin nghe thấy tiếng sột soạt sắc lạnh của lưỡi dao khi nó lê lết qua những tấm thảm rách tả tơi, quét ngang qua sàn thép lộ thiên. Con dao trượt ra khỏi gầm bệ đỡ với một đường lao vút xé gió sượt qua sát tai anh. Mũi dao đâm phập vào khoảng không phía sau. Thomas Senlin vung rìu thêm một lần nữa.
+Anh lắc mạnh phần cán để rút rìu ra ngay khi ả ta há hốc miệng gào thét không thành tiếng và đấm thình thịch vào lớp kính. Senlin nghe thấy tiếng sột soạt sắc lạnh của lưỡi dao khi nó lê lết qua những tấm thảm rách tả tơi, quét ngang qua sàn thép lộ thiên. Con dao trượt ra khỏi gầm bệ đỡ với một đường lao vút xé gió sượt qua sát tai anh. Mũi dao đâm phập vào khoảng không phía sau. Senlin vung rìu thêm một lần nữa.
 
 Chiếc xúc tu rơi xuống bất động, đập bộp vào chiếc băng ghế rồi rơi bịch xuống sàn trong lúc dòng dầu đen rỉ ra từ phần cuống cụt bên dưới lưỡi rìu. Ả ta nhổ nước bọt lên tấm kính và vẽ một hình giải phẫu quen thuộc.
 
-Thay vì cảm thấy bị xúc phạm, hành động thô tục ấy chỉ khiến Thomas Senlin thêm kiệt sức. Lương tâm anh nhói lên một nỗi niềm bất công, và anh cảm thấy giống như tâm trạng của mình trong những lần hiếm hoi gặp gỡ phụ huynh của một đứa trẻ cá biệt ở lớp học, để rồi phát hiện ra chính người cha hoặc người mẹ mới là lò luyện tạo nên sự phẫn nộ, oán hận và bạo lực của đứa trẻ. Những kẻ bắt nạt được nuôi dưỡng chứ không phải bẩm sinh.
+Thay vì cảm thấy bị xúc phạm, hành động thô tục ấy chỉ khiến Senlin thêm kiệt sức. Lương tâm anh nhói lên một nỗi niềm bất công, và anh cảm thấy giống như tâm trạng của mình trong những lần hiếm hoi gặp gỡ phụ huynh của một đứa trẻ cá biệt ở lớp học, để rồi phát hiện ra chính người cha hoặc người mẹ mới là lò luyện tạo nên sự phẫn nộ, oán hận và bạo lực của đứa trẻ. Những kẻ bắt nạt được nuôi dưỡng chứ không phải bẩm sinh.
 
 Anh chạm tay lên mặt kính nơi vết nước bọt của ả đang chảy dài, và cất lời: “Tôi không muốn làm thế này đâu. Nhưng tôi biết cô sẽ không chịu thả tôi ra khỏi đây đâu. Tôi xin lỗi, Delyth. Cô xứng đáng nhận được những điều tốt đẹp hơn. Nhưng tôi có một nơi phải đến; có một người tôi buộc phải gặp.”
 
-Nghiến chặt hàm răng với quyết tâm sục sôi, Thomas Senlin giơ cao chiếc rìu lên trên cặp chân đầu tiên của Delyth và thét lên một tiếng rồi giáng mạnh lưỡi rìu xuống.
+Nghiến chặt hàm răng với quyết tâm sục sôi, Senlin giơ cao chiếc rìu lên trên cặp chân đầu tiên của Delyth và thét lên một tiếng rồi giáng mạnh lưỡi rìu xuống.
 
-<hr class="scene-break"/>
+
+---
 
 Lớp huyết tương rực hồng liếm láp dọc theo thanh kiếm rapier của Edith khi cô đâm thốc mũi kiếm vào nách của Marat, một điểm yếu vừa lộ ra sau một cú vung quá đà đầy tham vọng khác. Thanh kiếm của cô tìm trúng huyệt đạo, và kẻ cuồng tín gầm lên đầy phẫn nộ cùng đau đớn khi bàn tay gã co giật. Con mắt không mí trang trí trên tấm giáp ngực của gã có vẻ như đang trợn trừng vì ngạc nhiên hơn là điềm báo trước. Thanh mã tấu rơi loảng xoảng xuống sàn thang máy, mà chẳng để lại nổi một ngọn lửa hay giọt máu nào trên người Edith.
 
@@ -187,29 +190,30 @@ Nếu họ vẫn ở lại trong cabin thang máy giữa những tinh linh ánh 
 
 Thế nhưng thay vào đó, cô lại hít một hơi lấy lại sức và cho phép gã làm điều tương tự.
 
-Cửa thang máy mở ra sau lưng cô đối diện với một nhịp cầu hẹp nối liền buồng thang với lối đi bao quanh ngọn tháp quan sát. Một tia chớp giật lóe lên đầy bạo liệt ở khóe mắt khiến cô hướng tầm nhìn ra ngoài vùng biển đang cạn kiệt dần. Cô nhìn thấy những bức tường sắt trần trụi rỗ hoa đang uốn cong lên quanh họ. Một ngấn nước cao tối màu cho thấy phần lớn chất lỏng đã rút đi từ lúc nào. Phần tinh chất còn lại trong hồ chứa giờ đây đang cuồn cuộn tạo thành một vòng hào quang rực lửa bao quanh ngọn tháp. Những tia chớp phóng điện xẹt ra từ dòng nước cuồn cuộn ấy trông giống như những con cá đang mùa sinh sản.
+Cửa thang máy mở ra sau lưng cô đối diện với một nhịp cầu hẹp nối liền buồng thang với lối đi bao quanh ngọn tháp quan sát. Một tia chớp giật lóe lên đầy bạo liệt ở khóe mắt khiến cô hướng tầm nhìn ra ngoài vùng biển đang cạn kiệt dần. Cô nhìn thấy những bức tường sắt trần trụi rỗ hoa đang uốn cong lên quanh họ. Một ngấn nước cao tối màu cho thấy phần lớn tinh chất đã rút đi từ lúc nào. Phần tinh chất còn lại trong hồ chứa giờ đây đang cuồn cuộn tạo thành một vòng hào quang rực lửa bao quanh ngọn tháp. Những tia chớp phóng điện xẹt ra từ dòng nước cuồn cuộn ấy trông giống như những con cá đang mùa sinh sản.
 
 Sự phân tâm của cô, dù chỉ trong chốc lát, nhưng đã chứng tỏ là quá mức dư thừa. Gót giày của Marat đá thẳng vào ngực cô, hất văng cô ngã nhào ra tận thanh chắn ngoài của lối đi vòng quanh. Các thanh sắt va đập mạnh bạo, lệch lạc vào người cô, và thanh rapier tuột khỏi tay cô, bay vút đi trong khi xoay tít rồi rơi tõm xuống vùng xoáy nước ma quái bên dưới. Khi nó chạm vào bề mặt dòng nước cuồng động, thanh kiếm liền bốc hơi biến mất cùng với một lóe sáng chói lọi.
 
-Edith Winters vẫn đang cố ngẩng đầu lên thì nghe thấy tiếng bước chân nện thình thịch của Luc Marat lao tới. Những tấm sàn lưới sắt rung lên bần bật và đập bôm bốp dưới chân gã. Cô lăn sang một bên dọc theo thành lan can sắt ngay đúng khoảnh khắc gót chân gã đập rầm vào tay vịn, bẻ cong nó gần đến mức gãy gập và làm bật tung các mối hàn giữ những thanh chắn xung quanh. Luc Marat vung tay quật thẳng vào cô, nẹp tay giáp sắt nện trúng hàm và tai cô, khiến đầu cô ù đi và buốt nhói như lửa đốt. Cô lảo đảo ngã nhào ra xa, đôi chân không còn theo kịp nửa thân trên đang chao đảo. Khi đang ngã, cô với tay túm lấy thanh chắn phía trong và kéo giật người bò mù quáng về phía trước, tiến lên, thoát ra, nhận ra mình đã mất đi bao nhiêu lợi thế khi bước ra khỏi buồng thang máy. Giờ đây không thể vòng ra sau lưng gã được nữa, cũng chẳng thể né tránh những đòn tấn công của gã. Gã đã dồn cô vào một lối đi chật hẹp, và sải chân của gã thì vượt xa tầm với của tay cô.
+Edith vẫn đang cố ngẩng đầu lên thì nghe thấy tiếng bước chân nện thình thịch của Marat lao tới. Những tấm sàn lưới sắt rung lên bần bật và đập bôm bốp dưới chân gã. Cô lăn sang một bên dọc theo thành lan can sắt ngay đúng khoảnh khắc gót chân gã đập rầm vào tay vịn, bẻ cong nó gần đến mức gãy gập và làm bật tung các mối hàn giữ những thanh chắn xung quanh. Marat vung tay quật thẳng vào cô, nẹp tay giáp sắt nện trúng hàm và tai cô, khiến đầu cô ù đi và buốt nhói như lửa đốt. Cô lảo đảo ngã nhào ra xa, đôi chân không còn theo kịp nửa thân trên đang chao đảo. Khi đang ngã, cô với tay túm lấy thanh chắn phía trong và kéo giật người bò mù quáng về phía trước, tiến lên, thoát ra, nhận ra mình đã mất đi bao nhiêu lợi thế khi bước ra khỏi buồng thang máy. Giờ đây không thể vòng ra sau lưng gã được nữa, cũng chẳng thể né tránh những đòn tấn công của gã. Gã đã dồn cô vào một lối đi chật hẹp, và sải chân của gã thì vượt xa tầm với của tay cô.
 
-Gã giẫm mạnh lên rìa tấm sàn lưới mà cô đang lê người bò qua. Tấm sàn chấn động mạnh, hất ngược cằm cô lên và chấm dứt luôn quá trình gượng đứng dậy yếu ớt của cô. Giờ đây, nằm sấp trên sàn, cô chỉ có thể lết thân đi, nước mắt tràn mi, biến những tia lửa bắn ra từ ống thoát nước dưới chân ngọn tháp thành những sinh vật đơn bào mờ ảo. Cô tưởng rằng mình sẽ bị giẫm nát dưới gót chân gã, nhưng cô vẫn muốn đối mặt với cái kết của đời mình, muốn nhắc nhở Luc Marat về thứ mà gã không bao giờ có thể tiêu diệt: ý chí kháng cự.
+Gã giẫm mạnh lên rìa tấm sàn lưới mà cô đang lê người bò qua. Tấm sàn chấn động mạnh, hất ngược cằm cô lên và chấm dứt luôn quá trình gượng đứng dậy yếu ớt của cô. Giờ đây, nằm sấp trên sàn, cô chỉ có thể lết thân đi, nước mắt tràn mi, biến những tia lửa bắn ra từ ống thoát nước dưới chân ngọn tháp thành những sinh vật đơn bào mờ ảo. Cô tưởng rằng mình sẽ bị giẫm nát dưới gót chân gã, nhưng cô vẫn muốn đối mặt với cái kết của đời mình, muốn nhắc nhở Marat về thứ mà gã không bao giờ có thể tiêu diệt: ý chí kháng cự.
 
-Lăn ngửa người lại, cô thấy gã đang lừng lững trùm lên trên mình. Hút dịch đờm lẫn máu từ trong má, gã trườn cổ về phía trước và nhổ một bãi nước bọt đặc quánh vào mặt cô. Cô không hề chớp mắt. Gã giơ cao gót chân định giáng xuống đầu cô, và cô dùng cánh tay cơ khí của mình để chặn lại, túm chặt lấy vòm bàn chân gã. Áp lực cô phải chịu đựng là không thể lay chuyển, không tài nào chống đỡ nổi. Cô cố vặn xoắn bàn chân gã ra, tìm cách lệch hướng thứ mà cô không thể ngăn chặn, nhưng Luc Marat bám chặt hai tay vào hai bên lan can, lao người cúi gằm xuống cô và ép ngược những khớp ngón tay bằng sắt của chính cô đập thẳng vào mặt cô. Nhận ra gã định đập nát đầu cô bằng chính đôi tay của cô, Edith nghiến chặt hàm để ngăn mình không thét lên. Cô có cảm giác giống như hồi lâu lắm rồi, khi cô phi ngựa nước đại qua một màn sương mù dày đặc không một bóng người: sự phấn khích cuồng nhiệt, nỗi kinh hoàng tột độ, và sự ngoan cố không chịu dừng lại cho đến khi một ngọn giáo nào đó hất văng cô khỏi yên ngựa. Cuộc đời này sinh ra để làm gì nếu không phải để lao thẳng vào màn đêm, để cho cõi vô định thấy rằng cô chẳng hề sợ hãi?
+Lăn ngửa người lại, cô thấy gã đang lừng lững trùm lên trên mình. Hút dịch đờm lẫn máu từ trong má, gã trườn cổ về phía trước và nhổ một bãi nước bọt đặc quánh vào mặt cô. Cô không hề chớp mắt. Gã giơ cao gót chân định giáng xuống đầu cô, và cô dùng cánh tay cơ khí của mình để chặn lại, túm chặt lấy vòm bàn chân gã. Áp lực cô phải chịu đựng là không thể lay chuyển, không tài nào chống đỡ nổi. Cô cố vặn xoắn bàn chân gã ra, tìm cách lệch hướng thứ mà cô không thể ngăn chặn, nhưng Marat bám chặt hai tay vào hai bên lan can, lao người cúi gằm xuống cô và ép ngược những khớp ngón tay bằng sắt của chính cô đập thẳng vào mặt cô. Nhận ra gã định đập nát đầu cô bằng chính đôi tay của cô, Edith nghiến chặt hàm để ngăn mình không thét lên. Cô có cảm giác giống như hồi lâu lắm rồi, khi cô phi ngựa nước đại qua một màn sương mù dày đặc không một bóng người: sự phấn khích cuồng nhiệt, nỗi kinh hoàng tột độ, và sự ngoan cố không chịu dừng lại cho đến khi một ngọn giáo nào đó hất văng cô khỏi yên ngựa. Cuộc đời này sinh ra để làm gì nếu không phải để lao thẳng vào màn đêm, để cho cõi vô định thấy rằng cô chẳng hề sợ hãi?
 
-Sức nặng của gã đột ngột biến mất. Luc Marat có vẻ chao đảo ngã khuỵu ra khỏi người cô. Gã hừ mũi một cách kỳ lạ, giống như một kẻ nuốt phải con ruồi và đang cố khạc nó ra khỏi cổ họng. Edith lắng nghe tiếng bước chân rút lui lộn xộn, mất nhịp của gã trong lúc cô dùng tay gạt nước mắt và cuối cùng cũng nhìn rõ thứ đang bám lấy gã.
+Sức nặng của gã đột ngột biến mất. Marat có vẻ chao đảo ngã khuỵu ra khỏi người cô. Gã hừ mũi một cách kỳ lạ, giống như một kẻ nuốt phải con ruồi và đang cố khạc nó ra khỏi cổ họng. Edith lắng nghe tiếng bước chân rút lui lộn xộn, mất nhịp của gã trong lúc cô dùng tay gạt nước mắt và cuối cùng cũng nhìn rõ thứ đang bám lấy gã.
 
-Bàn Tay Đỏ đang ngồi trên vai Luc Marat với đôi chân bắt chéo trước cằm gã. Đầu của người hoa tiêu đẫm máu, biến dạng dài ra như quả trứng. Một bên mắt lồi hẳn ra khỏi hốc; bàn tay mà gã áp vào bên chiếc mũ giáp mạ vàng của Luc Marat chỉ còn là một mớ thịt bầy nhầy đẫm máu. Dù cơ thể tơi tả đến đâu, nụ cười của gã vẫn vẹn nguyên như ngày nào. Hàm răng của gã, chiếc nào cũng to tròn như một chiếc móng tay, gợi lên một vẻ cuồng loạn tựa ánh trăng.
+Reddleman đang ngồi trên vai Marat với đôi chân bắt chéo trước cằm gã. Đầu của người hoa tiêu đẫm máu, biến dạng dài ra như quả trứng. Một bên mắt lồi hẳn ra khỏi hốc; bàn tay mà gã áp vào bên chiếc mũ giáp mạ vàng của Marat chỉ còn là một mớ thịt bầy nhầy đẫm máu. Dù cơ thể tơi tả đến đâu, nụ cười của gã vẫn vẹn nguyên như ngày nào. Hàm răng của gã, chiếc nào cũng to tròn như một chiếc móng tay, gợi lên một vẻ cuồng loạn tựa ánh trăng.
 
-Gã áp bầu tay cầm của chiếc dùi da vào khóe mắt Luc Marat. Một giọt máu dài rỉ ra chảy dọc trên má kẻ cuồng tín. Marat thẫn thờ ngước nhìn lên trên như thể đang kinh ngạc trước thiên đường mà chỉ mình gã nhìn thấy.
+Gã áp bầu tay cầm của chiếc dùi da vào khóe mắt Marat. Một giọt máu dài rỉ ra chảy dọc trên má kẻ cuồng tín. Marat thẫn thờ ngước nhìn lên trên như thể đang kinh ngạc trước thiên đường mà chỉ mình gã nhìn thấy.
 
-Bàn Tay Đỏ thì thầm: “Nào, nào. Giờ thì yên lặng hết rồi, bình tĩnh lại rồi. Đúng rồi đấy. Cậu được tự do rồi, Luc. Nhẹ nhàng thôi nào. Nhẹ nhàng thôi.”
+Reddleman thì thầm: “Nào, nào. Giờ thì yên lặng hết rồi, bình tĩnh lại rồi. Đúng rồi đấy. Cậu được tự do rồi, Luc. Nhẹ nhàng thôi nào. Nhẹ nhàng thôi.”
 
-Bị một cơn co giật bệnh hoạn quật lấy, Luc Marat giật nảy người ra sau. Đùi gã va vào thanh chắn bảo vệ, và nó sập xuống dưới sức nặng của gã. Nhận ra điều gì đang xảy ra, Bàn Tay Đỏ cố thoát khỏi cỗ chiến mã đã tận số của mình. Gã nhảy tung khỏi vai Luc Marat, ngay cả khi kẻ cuồng tín ngã nhào qua mép vực. Edith lao theo gã. Theo bản năng, Bàn Tay Đỏ với tay về phía cô bằng cánh tay cụt lủn của mình. Gã rơi theo Luc Marat, cả hai quấn lấy nhau trong một vòng xoáy lộn nhào.
+Bị một cơn co giật bệnh hoạn quật lấy, Marat giật nảy người ra sau. Đùi gã va vào thanh chắn bảo vệ, và nó sập xuống dưới sức nặng của gã. Nhận ra điều gì đang xảy ra, Reddleman cố thoát khỏi cỗ chiến mã đã tận số của mình. Gã nhảy tung khỏi vai Marat, ngay cả khi kẻ cuồng tín ngã nhào qua mép vực. Edith lao theo gã. Theo bản năng, Reddleman với tay về phía cô bằng cánh tay cụt lủn của mình. Gã rơi theo Marat, cả hai quấn lấy nhau trong một vòng xoáy lộn nhào.
 
 Khi cơ thể họ va đập vào vùng biển cuồng nộ dưới đáy sâu, chúng vỡ vụn tựa như tia chớp thành hàng vạn tia lửa đan quyện vào nhau.
 
-<hr class="scene-break"/>
+
+---
 
 Nằm sấp trên sàn, cánh tay vẫn vươn dài hướng về cõi hư không, Edith ngẩn ngơ nhìn theo người hoa tiêu đã tan thành tro bụi, không thể tin rằng anh ta đã thực sự rời đi.
 
@@ -217,15 +221,16 @@ Cô không biết mình đã quơ tay trong vô vọng hướng về phía anh t
 
 Khi đồng đội tìm thấy cô, cô đang tự kiểm tra lại xương cốt của mình. Cô thấy nhiều chỗ bầm tím, nhưng không có chiếc xương nào bị gãy. Cô lần lượt ôm lấy từng người bạn của mình, cảm thấy vừa tê dại vừa nhói đau quặn thắt. Iren đưa cho cô thanh kiếm mà họ tìm thấy bị bỏ lại trong thang máy: chiếc mã tấu của kẻ cuồng tín. Trớ trêu thay, khi nằm trong tay cô, nó trông có vẻ nhỏ hơn so với lúc ở trong tay gã.
 
-Edith thuật lại một cách ngắn gọn và ngắt quãng về cái kết cho tham vọng của Luc Marat cùng cái chết cao cả của Reddleman, tin tức khiến Voleta đau lòng hơn những người khác rất nhiều. Edith an ủi cô bé, nói rằng: “Anh ấy đã cứu mạng tôi, giống như anh ấy từng cứu mạng cháu. Giờ là lúc chúng ta phải đảm bảo rằng sự hy sinh của anh ấy là hoàn toàn xứng đáng.”
+Edith thuật lại một cách ngắn gọn và ngắt quãng về cái kết cho tham vọng của Marat cùng cái chết cao cả của Reddleman, tin tức khiến Voleta đau lòng hơn những người khác rất nhiều. Edith an ủi cô bé, nói rằng: “Anh ấy đã cứu mạng tôi, giống như anh ấy từng cứu mạng cháu. Giờ là lúc chúng ta phải đảm bảo rằng sự hy sinh của anh ấy là hoàn toàn xứng đáng.”
 
-<hr class="scene-break"/>
+
+---
 
 Khi Iren lái chiếc xà lan lướt gió trở về bến Fundament và Edith dùng cánh tay cơ khí mở tung cánh cửa sập nặng nề, họ vô tình bắt gặp một thanh niên trẻ tuổi mặc đồng phục của Vệ binh Ánh sáng. Dựa lưng vào một bức tường trống trải bên cạnh chiếc đèn lồng và một cây sáo trúc, cậu ta nuốt ngược khúc ca của mình vào trong với một tiếng reo hắt giật mình và nhanh chóng đút giấu nhạc cụ vào túi.
 
 Cậu ta được phái đến để đợi họ quay về và dẫn dắt họ băng qua mê cung những hành lang và buồng thang máy để trở lại mặt đất. Dù không ai trong số họ mặn mà gì với một cuộc đi bộ dài dặc như vậy, họ vẫn cố gắng hết sức để giảm bớt gánh nặng cho nhau. Voleta khoác chiếc thắt lưng xích của Iren như một dải khăn để tránh cho nữ thuyền phó khỏi những vết bầm tím đang hằn trên hông và lưng. Dù Edith có thể tự đi, cú va đập vào thanh vịn đã làm tổn thương một dây thần kinh ở chân cô, thế nên cô vui vẻ chấp nhận lời đề nghị khi Senlin tự nguyện làm một chiếc nạng sống.
 
-Tựa như hai người cùng che chung một chiếc ô, khoảng cách gần gũi ấy buộc họ phải trò chuyện. Dù có vô vàn điều cần phải giãi bày, Thomas Senlin biết đây chưa phải lúc để nói chuyện nghiêm trọng, thế nên anh chọn sự chân thành. “Tôi chưa nói lời cảm ơn vì vụ giải cứu. Vậy nên, cảm ơn cô.”
+Tựa như hai người cùng che chung một chiếc ô, khoảng cách gần gũi ấy buộc họ phải trò chuyện. Dù có vô vàn điều cần phải giãi bày, Senlin biết đây chưa phải lúc để nói chuyện nghiêm trọng, thế nên anh chọn sự chân thành. “Tôi chưa nói lời cảm ơn vì vụ giải cứu. Vậy nên, cảm ơn cô.”
 
 Cô khiến anh ngạc nhiên khi bật cười. Đó có vẻ là sự bộc phát của sự kiệt sức và nỗi nhẹ nhõm hơn là vì cô nghĩ anh vừa nói điều gì buồn cười. “Ồ, đây đâu phải một vụ giải cứu. Anh là tù nhân của tôi cơ mà.”
 
@@ -235,7 +240,7 @@ Cô khiến anh ngạc nhiên khi bật cười. Đó có vẻ là sự bộc ph
 
 “Tất nhiên rồi. Nhưng sao chúng ta không bắt đầu từ cô nhỉ?”
 
-“Anh thực sự nghĩ tôi sẽ để anh chuồn mất mà không bắt anh nghe từng chi tiết đau đầu về những cuộc phiêu lưu gần đây của tôi chắc? Không, không, Thầy hiệu trưởng ạ. Tôi sẽ tra tấn tai anh bằng những chuyện nhàm chán cho đến khi anh phải quỳ lạy xin được bước lên ván nhảy tử thần. Nhưng trước tiên, chúng ta phải đưa anh đến gặp người bạn đồng hành và những người thân yêu của anh,” cô nói, và Thomas Senlin mỉm cười, cảm nhận một dòng suối lòng biết ơn và niềm vui trào dâng khiến anh không sao thốt nên lời. Cô nói tiếp: “Rồi sau đó, khi mọi giọt nước mắt và nụ hôn đã cạn khô, tôi sẽ kể cho anh nghe về khoảnh khắc tôi ngăn không cho cái Tháp này sụp đổ.”
+“Anh thực sự nghĩ tôi sẽ để anh chuồn mất mà không bắt anh nghe từng chi tiết đau đầu về những cuộc phiêu lưu gần đây của tôi chắc? Không, không, Thầy hiệu trưởng ạ. Tôi sẽ tra tấn tai anh bằng những chuyện nhàm chán cho đến khi anh phải quỳ lạy xin được bước lên ván nhảy tử thần. Nhưng trước tiên, chúng ta phải đưa anh đến gặp người bạn đồng hành và những người thân yêu của anh,” cô nói, và Senlin mỉm cười, cảm nhận một dòng suối lòng biết ơn và niềm vui trào dâng khiến anh không sao thốt nên lời. Cô nói tiếp: “Rồi sau đó, khi mọi giọt nước mắt và nụ hôn đã cạn khô, tôi sẽ kể cho anh nghe về khoảnh khắc tôi ngăn không cho cái Tháp này sụp đổ.”
 
 Với vẻ kinh ngạc khoa trương, anh há hốc miệng và thốt lên: “Thật không thể tin nổi! Cô làm cách nào thế? Bí quyết của cô là gì? Có phải chiếc mũ của tôi không?”
 

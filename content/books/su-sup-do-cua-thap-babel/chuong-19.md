@@ -3,15 +3,14 @@
 # Chương Mười Lăm
 
 <div class="epigraph">
-  <p class="noindent"><i>Dẫn dắt là chấp nhận về đích cuối cùng. Đầu bếp chỉ ăn khi mọi món ăn đã hoàn tất, và thuyền trưởng phải chìm cùng con tàu.</i></p>
-  <p class="attribution"><i>…trích nhật ký của Joram Brahe, thuyền trưởng tàu Natchez King</i></p>
+  <p class="noindent">Dẫn dắt là chấp nhận về đích cuối cùng. Đầu bếp chỉ ăn khi mọi món ăn đã hoàn tất, và thuyền trưởng phải chìm cùng con tàu.<br/>—trích nhật ký của Joram Brahe, thuyền trưởng tàu <i>Natchez King</i></p>
 </div>
 
-Sáng hôm sau, Adam và Runa ngồi trên chiếc xe lướt hai bánh của cô và phóng vút xuống phố trước cả khi đám ruồi phục vụ bữa tối kịp mang sữa buổi sáng đến. Vì đây là ngày không tuần tra The Fundament của Vệ binh Ánh sáng, hai kẻ đồng lõa vừa mới kết nạp hy vọng sẽ đến được khu The Warren trước khi có ai thức dậy để để ý đến họ. Adam nghĩ rằng nếu bị bắt gặp xuống khu vực ngầm ngay sau cuộc chạm trán với giới phu kiệu khổ sai và Đường Mòn Đen, điều đó có thể gây ra sự nghi ngờ.
+Sáng hôm sau, Adam và Runa ngồi trên chiếc xe lướt hai bánh của cô và phóng vút xuống phố trước cả khi đám ruồi phục vụ bữa tối kịp mang sữa buổi sáng đến. Vì đây là ngày không tuần tra The Fundament của Vệ binh Ánh sáng, hai kẻ đồng lõa vừa mới kết nạp hy vọng sẽ đến được khu The Warren trước khi có ai thức dậy để để ý đến họ. Adam nghĩ rằng nếu bị bắt gặp xuống khu vực ngầm ngay sau cuộc chạm trán với giới phu hồ, điều đó có thể gây ra sự nghi ngờ.
 
 Cổng phía đông dẫn vào khu The Warren vừa lọt vào tầm mắt thì Runa phanh gấp đến mức Adam suýt bay qua bảng điều khiển để rơi xuống đường. Sự bực bội đầy ngạc nhiên của anh nhanh chóng biến thành hoảng hốt khi nhận ra lý do cô dừng lại. Đại úy Dyre đang đứng trong bộ đồ ngủ màu trắng trước một giá vẽ, gần như chặn cả lối vào có độ dốc dẫn xuống phần ngầm của thành phố. Ông đeo một cặp kính lúp ở sống mũi. Chúng trông giống loại dụng cụ mà một thợ sửa đồng hồ hay dùng. Ông cầm một chiếc cọ vẽ mà thoạt nhìn chỉ có một sợi lông duy nhất ở đầu chổi.
 
-Adam sau này sẽ hiểu rằng Đại úy Dyre thích vẽ các bức tranh tiểu họa về thành phố vào những giờ khắc tĩnh lặng trước khi ca trực của ông bắt đầu. Mỗi năm một lần, ông sẽ trưng bày những phong cảnh nhỏ bằng con tem của mình trong một buổi triển lãm nghệ thuật, nơi khoảng mười hai tác phẩm tí xíu được bày trải dài trên năm mươi thước tường. Ai cũng đồng ý rằng sự kiện đó là đỉnh cao của sự tẻ nhạt, nhưng mọi người nếu còn chút khôn ngoan thì vẫn tham dự để bày tỏ lời khen ngợi.
+Adam sau này sẽ hiểu rằng Đại úy Dyre thích vẽ các bức tranh tiểu họa về thành phố vào những giờ khắc tĩnh lặng trước khi ca trực của ông bắt đầu. Mỗi năm một lần, ông sẽ trưng bày những phong cảnh nhỏ bằng con tem của mình trong một buổi triển lãm nghệ thuật, nơi khoảng mười hai tác phẩm tí xíu được bày trải dài trên 15 mét tường. Ai cũng đồng ý rằng sự kiện đó là đỉnh cao của sự tẻ nhạt, nhưng mọi người nếu còn chút khôn ngoan thì vẫn tham dự để bày tỏ lời khen ngợi.
 
 Viên đại úy với phần hàm rộng tháo kính lúp ra, chớp đôi mắt đỏ ngầu, rồi cất tiếng: “Chào buổi sáng,” theo cách gợi ý rằng mọi chuyện chỉ vừa mới tốt đẹp cho đến gần đây. Runa và Adam đồng thanh đáp lại lời chào. “Ta thấy các ngươi đang đi xuống khu The Warren đấy. Tại sao vậy?”
 
@@ -27,7 +26,7 @@ Runa há miệng, nhưng tất cả những gì phát ra chỉ là một tiếng
 
 “Tôi nghe nói dòng nước chậm kích thích các giác quan, và làm tăng cảm giác về…”
 
-“Được rồi, được rồi, chàng trai trẻ. Thế là đủ rồi.” Viên đại úy nhìn Runa, trán ông nhăn lại tận chân tóc. “Hạ sĩ, trong đơn xin nghỉ phép khẩn cấp của cô, ở mục Lý do, ta tin là cô đã ghi là Chăm sóc người thân.”
+“Được rồi, được rồi, chàng trai trẻ. Thế là đủ rồi.” Viên đại úy nhìn Runa, trán ông nhăn lại tận chân tóc. “Hạ sĩ, trong đơn xin nghỉ phép khẩn cấp của cô, ở mục <i>Lý do</i>, ta tin là cô đã ghi là “Chăm sóc người thân.””
 
 “Vâng, thưa ngài. Và theo kỹ thuật thì đúng là vậy.”
 
@@ -47,7 +46,7 @@ Vì họ sẽ không có kính bảo hộ của Vệ binh Ánh sáng để đi�
 
 Runa, người đã quen thuộc với các nút điều khiển lập trình hành trình cho chiếc xà lan lướt gió, quỳ xuống trước bảng điều khiển. Adam đứng canh chừng sau vai cô khi cô khởi động nó, điều chỉnh thời gian quay về, và kiểm tra hải trình đã vạch sẵn.
 
-“Và em chắc chắn rằng việc làm bác Ossian bất ngờ với hai mươi đứa trẻ từ Trại trẻ mồ côi Huyết Mạch Cũ là cách hay hơn sao?” anh hỏi.
+“Và em chắc chắn rằng việc làm bác Ossian bất ngờ với hai mươi đứa trẻ mồ côi từ Con Đường Đen là cách hay hơn sao?” anh hỏi.
 
 Cô đóng bảng điều khiển lại rồi nhảy lên xà lan. “Em chắc chắn bác ấy sẽ muốn giúp chúng ta, nhưng bác ấy có thể rụt rè. Em nghĩ bác ấy sẽ ngại ngùng trước một yêu cầu trừu tượng hơn là một ô cửa đầy những vị khách đã sẵn sàng.”
 
@@ -65,7 +64,7 @@ Anh chẳng mảy may bận tâm đến ngoại hình của mình. Anh vẫn m�
 
 Từ lan can của chiếc xà lan lướt gió đang ổn định dần, Adam đăm đăm nhìn vào biển khuôn mặt, hy vọng tìm thấy một người quen thuộc. “Xin chào! Vài ngày trước, tôi đã nói chuyện với một người trong số các bạn. Ông ấy là một người lớn tuổi. Tôi chưa kịp hỏi tên.”
 
-Đám đông dịch chuyển một chút, tách ra tinh tế giống như bãi cỏ lùn bị một con chuột chạy qua đẩy lệch. Người lớn tuổi thuộc giới phu kiệu khổ sai bước lên phía trước, vẫn chống tay lên cán rìu và bế một đứa trẻ trên một bên vai, nơi nó đang thiu thiu ngủ trên lớp tóc mai mềm mại, bạc phếch của ông. “Cậu không biết vì cậu có hỏi đâu. Tên tôi là Faruq.”
+Đám đông dịch chuyển một chút, tách ra tinh tế giống như bãi cỏ lùn bị một con chuột chạy qua đẩy lệch. Người lớn tuổi thuộc giới phu hồ bước lên phía trước, vẫn chống tay lên cán rìu và bế một đứa trẻ trên một bên vai, nơi nó đang thiu thiu ngủ trên lớp tóc mai mềm mại, bạc phếch của ông. “Cậu không biết vì cậu có hỏi đâu. Tên tôi là Faruq.”
 
 “Tôi là Adam, còn đây là Runa,” anh vừa nói vừa đu người bước qua lan can.
 
@@ -73,7 +72,7 @@ Từ lan can của chiếc xà lan lướt gió đang ổn định dần, Adam �
 
 Runa xoay nhẹ bầu thủy tinh để làm giảm độ sáng của chiếc đèn.
 
-Vị phu kiệu khổ sai già thở dài và cử động hàm để làm dịu đôi mắt. “Đỡ hơn rồi đấy. Cảm ơn nhé.”
+Vị phu hồ già thở dài và cử động hàm để làm dịu đôi mắt. “Đỡ hơn rồi đấy. Cảm ơn nhé.”
 
 “Có vẻ như số lượng các bạn đã đông hơn trước.”
 
@@ -89,7 +88,7 @@ Faruq lắng nghe với cái đầu hơi nghiêng sang một bên như để d�
 
 “Vậy ý ông đề xuất thế nào?”
 
-“Tôi sẽ đi cùng hai người. Hai người cho tôi thấy nơi định đưa chúng tôi đến, cách hai người định cho chúng tôi ăn và cho chúng tôi chỗ ở ra sao. Nếu tôi không quay lại, thì bạn bè của tôi sẽ có câu trả lời, và thế giới này cũng chỉ mất đi một lão phu kiệu khổ sai già mà thôi.”
+“Tôi sẽ đi cùng hai người. Hai người cho tôi thấy nơi định đưa chúng tôi đến, cách hai người định cho chúng tôi ăn và cho chúng tôi chỗ ở ra sao. Nếu tôi không quay lại, thì bạn bè của tôi sẽ có câu trả lời, và thế giới này cũng chỉ mất đi một lão phu hồ già mà thôi.”
 
 “Em muốn đi,” một cô bé nói, dù trông rõ ràng còn rất trẻ nhưng lại cao hơn Faruq gần một cái đầu.
 
@@ -103,7 +102,7 @@ Với quá nhiều đứa trẻ tham gia, cuộc tranh cãi này có lẽ sẽ m
 
 Adam cứ ngỡ chúng sẽ la ó hoặc chế nhạo cô, nhưng lũ trẻ lại tiếp thu lời cô với đôi mày nhíu lại và cái miệng bặm chặt.
 
-Anh nhìn lại cô với nụ cười ngập tràn ngạc nhiên. Về sau, anh sẽ hỏi lý do vì sao cô lại nghĩ ra cách nói chuyện với một đám đông trẻ em như vậy. Runa giải thích rằng suốt cả tuổi thơ, mẹ cô luôn nói chuyện với cô như thể cô là một đứa ngốc, như thể cô hoàn toàn không thể hiểu được bất cứ điều gì. Và dù thực tế là cô không hiểu được bản chất của phần lớn những gì mẹ mình nói, Runa vẫn luôn nhận ra khi nào bản thân đang bị đối xử theo kiểu bề trên. Cô căm ghét cảm giác đó đến mức trở nên cực kỳ nhạy cảm với những sắc thái của sự trịch thượng. Cô có thể nhận ra ngay khoảnh khắc ai đó bắt đầu nói chuyện với giọng điệu kẻ cả với mình, và cô sẽ trở nên thù địch y như một con chuột bị nhốt trong bao tải. Cô cho rằng mọi đứa trẻ ít nhiều đều giống nhau. Thế nên, dù Runa không mong đợi chúng hiểu hết mọi điều cô đang nói, thì ít nhất chúng cũng biết rằng cô không hề coi thường chúng.
+Anh nhìn lại cô với nụ cười ngập tràn ngạc nhiên. Về sau, anh sẽ hỏi lý do vì sao cô lại nghĩ ra cách nói chuyện với một đám đông trẻ em như vậy. Runa giải thích rằng suốt cả tuổi thơ, mẹ cô luôn nói chuyện với cô như thể cô là một đứa ngốc, như thể cô hoàn toàn không thể hiểu được bất cứ điều gì. Và dù thực tế là cô *không* hiểu được bản chất của phần lớn những gì mẹ mình nói, Runa vẫn luôn nhận ra khi nào bản thân đang bị đối xử theo kiểu bề trên. Cô căm ghét cảm giác đó đến mức trở nên cực kỳ nhạy cảm với những sắc thái của sự trịch thượng. Cô có thể nhận ra ngay khoảnh khắc ai đó bắt đầu nói chuyện với giọng điệu kẻ cả với mình, và cô sẽ trở nên thù địch y như một con chuột bị nhốt trong bao tải. Cô cho rằng mọi đứa trẻ ít nhiều đều giống nhau. Thế nên, dù Runa không mong đợi chúng hiểu hết mọi điều cô đang nói, thì ít nhất chúng cũng biết rằng cô không hề coi thường chúng.
 
 Adam trèo lên thanh chắn giữa của chiếc xà lan lướt gió để có thể phóng tầm mắt nhìn sâu hơn vào đám đông.
 
@@ -127,7 +126,7 @@ Khi họ đến vịnh hoang phế và tối tăm, Adam cảm nhận được s�
 
 Khi lũ trẻ đã xuống hết, Adam và Runa dọn dẹp bãi chiến trường hết mức có thể, dùng những chiếc chăn bảo vệ để làm giẻ lau, trước khi ném đống đồ dơ bẩn đó ra ngoài cho cơn gió lốc cuốn đi. Adam chỉ có thể hy vọng rằng họ sẽ không bao giờ phải nhìn thấy những tấm vải đó thêm lần nào nữa.
 
-Không có cách nào đưa tất cả bọn trẻ đi bằng xe bọc thép được cả. Ngay cả khi họ có chiếc xe thứ hai và một đôi rơ-moóc, thì chừng đó cũng không bao giờ là đủ. Đi bộ trên con đường dẫn đến Lò Hơi sẽ ngốn của một người khỏe mạnh ít nhất một tiếng đồng hồ, và với một nhóm trẻ em đang hoảng loạn thì thời gian có lẽ phải gấp đôi. May mắn thay, Runa trước đó từng dò la được một lối tắt vào dịp cô muốn đi thẳng từ việc tuần tra ở khu vực The Fundament đến thăm bác Ossian. Họ vẫn phải đi bộ lên con đường dốc hẹp quanh co, thứ chỉ khiến cho cái dạ dày của những nhà thám hiểm dễ say sóng thêm phần cồn cào, nhưng ngay khi họ lên đến con đường rộng hơn và bằng phẳng hơn, Runa đã dẫn họ vượt qua bậc lề đường để bước vào một hành lang ngoằn ngoèo chỉ đủ chỗ để đi nối đuôi nhau. Con hẻm có vẻ sẽ mang lại cảm giác u ám dưới ánh đèn mờ ảo, nhưng một loạt các ngọn đèn tường điện vui tươi đã thắp sáng lối đi và những bức tường màu bạc được chạm khắc một khung cảnh dưới đại dương. Một đàn cá thu khổng lồ bơi lội dọc theo một bức tường, lướt qua trần nhà và tiếp tục kéo dài xuống phía bên kia. Lũ trẻ khúc khích cười khi chúng vuốt ve hình ảnh của những con lươn, rùa và cá voi. Chúng yêu cầu Adam gọi tên những sinh vật đó, và anh đã làm thế, hoặc ít nhất là với những loài mà anh còn nhớ được từ những bài học của mình.
+Không có cách nào đưa tất cả bọn trẻ đi bằng xe lướt hai bánh được cả. Ngay cả khi họ có chiếc xe thứ hai và một đôi xe đẩy, thì chừng đó cũng không bao giờ là đủ. Đi bộ trên con đường dẫn đến Lò Hơi sẽ ngốn của một người khỏe mạnh ít nhất một tiếng đồng hồ, và với một nhóm trẻ em đang hoảng loạn thì thời gian có lẽ phải gấp đôi. May mắn thay, Runa trước đó từng dò la được một lối tắt vào dịp cô muốn đi thẳng từ việc tuần tra ở khu vực The Fundament đến thăm bác Ossian. Họ vẫn phải đi bộ lên con đường dốc hẹp quanh co, thứ chỉ khiến cho cái dạ dày của những nhà thám hiểm dễ say sóng thêm phần cồn cào, nhưng ngay khi họ lên đến con đường rộng hơn và bằng phẳng hơn, Runa đã dẫn họ vượt qua bậc lề đường để bước vào một hành lang ngoằn ngoèo chỉ đủ chỗ để đi nối đuôi nhau. Con hẻm có vẻ sẽ mang lại cảm giác u ám dưới ánh đèn mờ ảo, nhưng một loạt các ngọn đèn tường điện vui tươi đã thắp sáng lối đi và những bức tường màu bạc được chạm khắc một khung cảnh dưới đại dương. Một đàn cá thu khổng lồ bơi lội dọc theo một bức tường, lướt qua trần nhà và tiếp tục kéo dài xuống phía bên kia. Lũ trẻ khúc khích cười khi chúng vuốt ve hình ảnh của những con lươn, rùa và cá voi. Chúng yêu cầu Adam gọi tên những sinh vật đó, và anh đã làm thế, hoặc ít nhất là với những loài mà anh còn nhớ được từ những bài học của mình.
 
 Sau khi đi qua vài hành lang được trang trí tương tự, họ bước vào một sảnh rộng với tấm thảm trải sàn đầu tiên mà Adam nhìn thấy ở khu The Warren. Những họa tiết hình giọt nước màu xanh dương và xanh lá nổi bật trên nền màu tím mận. Sảnh dài uốn lượn về cả hai phía. Nằm trên sàn và tựa vào tấm ốp chân tường là hàng trăm bức tranh có khung đủ mọi kích cỡ, chủ đề và phong cách. Nơi đây trông giống như một phòng trưng bày nghệ thuật chưa hoàn chỉnh. Nhưng các tác phẩm nghệ thuật không thu hút lũ trẻ bằng một nửa tấm thảm, thứ mà chúng vô cùng thích thú. Chúng lê bước trên lớp lông thảm mềm mại và nhảy từ họa tiết này sang họa tiết khác. Một dãy thang máy lớn với mặt bằng mạ vàng nằm đối diện với chúng. Chúng có vẻ được thiết kế để chở hàng hóa hoặc đám đông lớn. Ban đầu, lũ trẻ không thể hiểu tại sao tất cả phải bỏ lại tấm thảm tuyệt vời đằng sau để nhồi nhét vào một căn phòng nhỏ với sàn nhà trống trơn, rồi đứng đó trong khi cửa đóng lại và căn phòng bắt đầu tự phát ra tiếng vo ve như có ý riêng. Để làm gương cho lũ trẻ, Faruq tỏ ra hết sức bình thản trước cái tủ kỳ lạ này. Ông cất lời: “Ta đoán đây sẽ là phòng ngủ của chúng ta nhỉ? Chúng ta có nên nằm chất đống lên nhau không?”
 
@@ -145,7 +144,7 @@ Lũ trẻ bắt đầu ngoảnh đầu và hít hà không khí giống như m�
 
 Khoảnh khắc tiếp theo, cánh cửa bật mở giữa tiếng kẽo kẹt của bộ nẹp chân Ossian. Người thợ lò thực hiện một màn kịch câm bắt đầu bằng cái cau mày nhe nanh như chó sục, rồi giãn ra thành nụ cười tròn vo má như quả táo khi nhìn thấy Runa, sau đó đông cứng lại trong sự bối rối, tiếp đến là lo lắng, và cuối cùng là kinh hoàng khi ông nhận ra lũ trẻ, rồi số lượng của chúng, và cuối cùng là tình trạng của chúng.
 
-“Giới phu kiệu khổ sai,” ông khàn giọng thốt lên.
+“Giới phu hồ,” ông khàn giọng thốt lên.
 
 “Bạn bè,” Runa nói. “Chúng cháu vào được chứ?”
 
@@ -159,9 +158,9 @@ Adam từng lo lắng rằng Ossian sẽ chùn bước trước âm mưu này, r
 
 Thế mà, Adam lại quên mất một thực tế rằng bản thân bác Ossian cũng là một đứa trẻ mồ côi, và khi đối mặt với cơ hội giúp những đứa trẻ mồ côi khác thoát khỏi cuộc sống khốn khổ bươn chải, ông không hề do dự. Ông nói rằng ông có đủ chỗ trong hai chiếc túi áo của mình cho hai mươi mốt đứa trẻ. Khi Runa nói sẽ còn nhiều hơn thế nữa, ông đáp rằng ông còn rất nhiều túi áo khác. Khi cô nói có thể lên tới năm nghìn đứa, Ossian đã ngẩn người giống như một ông bố mới nhậm chức đầy ngạc nhiên trước tin sinh ba, nhưng ông nhanh chóng tuyên bố họ sẽ tìm được chỗ cho từng đứa một không sót đứa nào.
 
-Nhưng lũ trẻ mồ côi sẽ phải được che giấu ở một nơi nào đó khác. Kho hàng của bác Ossian có lẽ là điểm đến duy nhất ở khu The Warren, ngoài khu Delectus và The Fundament, thường xuyên thu hút khách ghé thăm từ thành phố vàng. Vệ binh Ánh sáng giao nộp các vật phẩm dâng cúng từ Đường Mòn Đen cách nhật, chưa kể những vị khách đến tìm kiếm đủ thứ đồ linh tinh, đồ trang trí nhỏ và những tấm thảm mới cho sàn nhà của họ. Không, nếu họ muốn che giấu năm nghìn đứa trẻ, họ sẽ có nhiều may mắn hơn ở các dãy hành lang khu dân cư thuộc các tầng dưới. Ossian đã lui tới những hành lang đó trong nhiều năm, đó là nơi ông cất giữ phần lớn các tác phẩm nghệ thuật thuộc quyền sở hữu của mình, và ông chưa từng nhìn thấy một người Nebos nào ở đó một lần nào. Điều đó có lẽ là bởi vì mặc dù các hành lang, vốn chạy theo các vòng tròn đồng tâm được nối với nhau bởi thỉnh thoảng vài con hẻm, chứa hàng trăm nếu không muốn nói là hàng nghìn cánh cửa, tất cả chúng đều bị khóa. Nhưng riêng các hành lang cũng có thể chứa tới hàng nghìn người.
+Nhưng lũ trẻ mồ côi sẽ phải được che giấu ở một nơi nào đó khác. Kho hàng của bác Ossian có lẽ là điểm đến duy nhất ở khu The Warren, ngoài Thư khố Delectus và The Fundament, thường xuyên thu hút khách ghé thăm từ thành phố vàng. Vệ binh Ánh sáng giao nộp các vật phẩm dâng cúng từ Con Đường Đen cách nhật, chưa kể những vị khách đến tìm kiếm đủ thứ đồ linh tinh, đồ trang trí nhỏ và những tấm thảm mới cho sàn nhà của họ. Không, nếu họ muốn che giấu năm nghìn đứa trẻ, họ sẽ có nhiều may mắn hơn ở các dãy hành lang khu dân cư thuộc các tầng dưới. Ossian đã lui tới những hành lang đó trong nhiều năm, đó là nơi ông cất giữ phần lớn các tác phẩm nghệ thuật thuộc quyền sở hữu của mình, và ông chưa từng nhìn thấy một người Nebos nào ở đó một lần nào. Điều đó có lẽ là bởi vì mặc dù các hành lang, vốn chạy theo các vòng tròn đồng tâm được nối với nhau bởi thỉnh thoảng vài con hẻm, chứa hàng trăm nếu không muốn nói là hàng nghìn cánh cửa, tất cả chúng đều bị khóa. Nhưng riêng các hành lang cũng có thể chứa tới hàng nghìn người.
 
-Khi Faruq nêu lên vấn đề về nước và các nhu yếu phẩm, Ossian giải thích rằng các dãy hành lang khu dân cư đều thông với mười hai trạm xe lửa vòng cung, tất cả đều có một đài phun nước và một cống thoát nước. Về phần thức ăn, Ossian có một lượng lớn thực phẩm đóng lọ, đóng hộp, phơi khô và muối chua đủ để nuôi năm nghìn người trong một năm. Dường như thật phù hợp làm sao khi những đứa trẻ mồ côi thuộc Trại trẻ mồ côi Huyết Mạch Cũ sẽ được nuôi sống bằng những lễ vật mà cha mẹ chúng từng mang đến.
+Khi Faruq nêu lên vấn đề về nước và các nhu yếu phẩm, Ossian giải thích rằng các dãy hành lang khu dân cư đều thông với mười hai trạm xe lướt hai bánh, tất cả đều có một đài phun nước và một cống thoát nước. Về phần thức ăn, Ossian có một lượng lớn thực phẩm đóng lọ, đóng hộp, phơi khô và muối chua đủ để nuôi năm nghìn người trong một năm. Dường như thật phù hợp làm sao khi những đứa trẻ mồ côi của Con Đường Đen sẽ được nuôi sống bằng những lễ vật mà cha mẹ chúng từng mang đến.
 
 Khi những người lớn thảo luận về lương thực và lịch trình, nỗi sợ hãi của lũ trẻ đối với loài mèo ống khói đã giảm bớt, và chúng bắt đầu khám phá những món quà phong phú trong kho hàng. Cô bé nhỏ tuổi nhất xuất hiện trở lại với một chiếc bát đội trên đầu. Đứng gần như sát dưới cằm Ossian, con bé ngửa đầu ra sau, dùng cả hai tay giữ cố định chiếc mũ sắt bằng sứ của mình. Con bé nở một nụ cười sún răng khi hỏi rằng liệu mình có thể giữ nó lại không. Ossian nói rằng con bé dĩ nhiên có thể giữ, nhưng Faruq đã can thiệp và nói rằng: “Anh nhận ra đấy, nếu anh cho một đứa cái bát, tất cả bọn chúng cũng sẽ muốn có một cái.”
 

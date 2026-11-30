@@ -3,8 +3,7 @@
 # Chương Bảy
 
 <div class="epigraph">
-  <p class="noindent"><i>Một số thuyền viên của tôi đinh ninh rằng một sợi thừng cũ sẽ tiếp tục chịu lực đơn giản vì nó đã trụ vững suốt bấy lâu nay. Cứ như thể con tàu được neo giữ bởi tiền lệ. Cứ như thể quá khứ hứa hẹn một tương lai vậy.</i></p>
-  <p class="attribution"><i>…trích nhật ký của Joram Brahe, thuyền trưởng tàu Natchez King</i></p>
+  <p class="noindent">Một số thuyền viên của tôi đinh ninh rằng một sợi thừng cũ sẽ tiếp tục chịu lực đơn giản vì nó đã trụ vững suốt bấy lâu nay. Cứ như thể con tàu được neo giữ bởi tiền lệ. Cứ như thể quá khứ hứa hẹn một tương lai vậy.<br/>—trích nhật ký của Joram Brahe, thuyền trưởng tàu <i>Natchez King</i></p>
 </div>
 
 Khi Runa lái chiếc xe lướt hai bánh xuyên qua ánh sáng lạnh lẽo của những đại lộ ngầm, tâm trí Adam vẫn vương vấn mãi về Lò Hơi Nautilus. Khi nhắm mắt lại, anh vẫn thấy cái bóng ma của nó. Đó có phải là một cỗ máy không? Nếu phải, thì piston và bánh răng của nó đâu rồi? Nếu nó là một tuốc-bin, thì nó cung cấp năng lượng cho cái gì? Có lẽ nó chẳng phải là cỗ máy nào cả. Có lẽ nó là một chiếc máy khuấy, cối xay hoặc nồi chưng cất phức tạp dùng để ngưng tụ nước chậm. Hoặc có lẽ Lò Hơi Nautilus chỉ đơn thuần là một cái bình chứa, một nhà tù giam cầm một tia lửa dị biệt và khát máu.
@@ -21,15 +20,15 @@ Runa khịt mũi. “Còn lâu nhé. Cứ một người chúng ta thì có tớ
 
 Cô ngập ngừng như đang suy nghĩ lại, rồi cất giọng với vẻ ít bất cần hơn hẳn: “Làm ơn, đừng chạm vào bất cứ thứ gì.”
 
-Adam lùi lại một bước. “Đợi đã nào. Này, tôi từng là thành viên của một thủy thủ đoàn với một nữ đại phu vô cùng tuyệt vời, đáng sợ và rất giỏi công việc của mình, nhưng cô ấy tuyệt đối không muốn bất kỳ ai bén mảng vào cabin của mình. Tất cả chúng tôi đều hiểu điều đó. Chẳng ai thấy mếch lòng cả. Mọi chuyện vốn là vậy mà. Tôi rất vui lòng đợi ở đây.”
+Adam lùi lại một bước. “Đợi đã nào. Này, tôi từng là thành viên của một thủy thủ đoàn với một nữ thuyền phó vô cùng tuyệt vời, đáng sợ và rất giỏi công việc của mình, nhưng cô ấy tuyệt đối không muốn bất kỳ ai bén mảng vào cabin của mình. Tất cả chúng tôi đều hiểu điều đó. Chẳng ai thấy mếch lòng cả. Mọi chuyện vốn là vậy mà. Tôi rất vui lòng đợi ở đây.”
 
 Cô đăm đăm quan sát nét mặt anh một hồi lâu, dường như đang dò tìm một tia phản trắc trong ánh mắt anh hay một nét cười ma mãnh nào đó. Adam hiểu sự nghi ngờ của cô. Hơn ai hết, anh thừa biết sự hoài nghi không phải lúc nào cũng là dấu hiệu của sự thù địch.
 
 “Chùi chân đi,” cuối cùng cô cũng cất lời rồi bước vào nhà.
 
-Không gian bên trong tòa tháp phản ánh đúng vẻ bề ngoài của nó: ấm cúng, mộc mạc và có phần xiêu vẹo. Chẳng có bức tường ngăn nào cả. Một chiếc cầu thang xương cá dẫn lên ô cửa sập mở toang trên trần nhà thấp đến mức có thể chạm tới. Các bức tường ken dày tranh vẽ, phần lớn không có khung. Adam hỏi có phải cô là họa sĩ không, và Runa đáp rằng đúng vậy. Một chú chó lông xám xù xì đang ngủ trên chiếc ghế dài đã bị gặm tơi tả. Con chó săn có vẻ đã rất già, ngẩng đầu lên và hé miệng cười kiểu loài chó. Runa lập tức tiến lại gần, dụi đầu vào con vật và thì thầm hàng loạt lời khen ngợi. Cái đuôi dài như thừng của nó đập thình thịch vào đệm ghế vì sung sướng.
+Không gian bên trong tòa tháp phản ánh đúng vẻ bề ngoài của nó: ấm cúng, mộc mạc và có phần xiêu vẹo. Chẳng có bức tường ngăn nào cả. Một chiếc cầu thang trơ khung dẫn lên ô cửa sập mở toang trên trần nhà thấp đến mức có thể chạm tới. Các bức tường ken dày tranh vẽ, phần lớn không có khung. Adam hỏi có phải cô là họa sĩ không, và Runa đáp rằng đúng vậy. Một chú chó lông xám xù xì đang ngủ trên chiếc ghế dài đã bị gặm tơi tả. Con chó săn có vẻ đã rất già, ngẩng đầu lên và hé miệng cười kiểu loài chó. Runa lập tức tiến lại gần, dụi đầu vào con vật và thì thầm hàng loạt lời khen ngợi. Cái đuôi dài như thừng của nó đập thình thịch vào đệm ghế vì sung sướng.
 
-Nhận ra đây là một nghi thức riêng tư mà sự hiện diện của mình chẳng thể làm cho tốt đẹp hơn, Adam tự tìm cách giết thời gian bằng cách ngắm nhìn các tác phẩm nghệ thuật. Đề tài trong các bức tĩnh vật của cô đều chung một chủ đề. Bức nào cũng chứa đựng một yếu tố u ám nào đó, một chiếc đầu lâu, một con chim bất động, hay một con thỏ bị treo ngược chân sau, và đối lập với nó là một vật thể tràn trề sức sống như một bát trái cây, một bình hoa hay những quả trứng nằm trên chiếc khăn trải bàn thêu ren. Tác phẩm đầu tiên lọt vào mắt anh là một chiếc sừng bò ôm lấy một chùm nho vẫn còn bám chặt vào cành. Nền tranh đen kịt nhưng lớp dầu bóng lại khiến sắc đen ấy như tỏa sáng. Đó là một thứ bóng tối rực rỡ. “Cô vẽ giỏi thật đấy,” Adam nói, rướn người để ngắm kỹ đường nét pha trộn dọc theo mép một quả nho căng mọng. “Đẹp quá.”
+Nhận ra đây là một nghi thức riêng tư mà sự hiện diện của mình chẳng thể làm cho tốt đẹp hơn, Adam tự tìm cách giết thời gian bằng cách ngắm nhìn các tác phẩm nghệ thuật. Đề tài trong các bức tĩnh vật của cô đều chung một chủ đề. Bức nào cũng chứa đựng một yếu tố u ám nào đó, một chiếc đầu lâu, một con chim bất động, hay một con thỏ bị treo ngược chân sau, và đối lập với nó là một vật thể tràn trề sức sống như một bát trái cây, một bình hoa hay những quả trứng nằm trên tấm lót ren. Tác phẩm đầu tiên lọt vào mắt anh là một chiếc sừng bò ôm lấy một chùm nho vẫn còn bám chặt vào cành. Nền tranh đen kịt nhưng lớp dầu bóng lại khiến sắc đen ấy như tỏa sáng. Đó là một thứ bóng tối rực rỡ. “Cô vẽ giỏi thật đấy,” Adam nói, rướn người để ngắm kỹ đường nét pha trộn dọc theo mép một quả nho căng mọng. “Đẹp quá.”
 
 Sau khi hoàn tất màn chào hỏi chú chó săn, Runa quay sang nói: “Tôi có thể kể tên năm mươi họa sĩ sống cách đây chỉ một ném đá sở hữu tay nghề còn đỉnh hơn.”
 
@@ -41,7 +40,8 @@ Anh cảm nhận cô đã bước đến đứng sát bên cạnh mình. “<i>N
 
 “Có tự động hóa lo hết cho những việc đó. Đã có máy cắt cỏ hồi chuyển để cắt cỏ, thùng rác tự động để gom rác, nhện cơ khí thu hoạch để hái trái cây và ruồi phục vụ cơ khí để mang bữa ăn đến, chỉ những bữa tiệc xa hoa nhất mới do con người chuẩn bị thôi, những đầu bếp tự coi mình là nghệ sĩ và ẩm thực là chất liệu nghệ thuật. Nghĩa vụ duy nhất bắt buộc phải tham gia là Vệ binh Ánh sáng.”
 
-<hr class="scene-break"/>
+
+---
 
 “Đó không phải là một sự đánh đổi tồi.” Anh quay đầu nhưng ánh mắt vẫn không rời đi khi đáp lời. Anh không tài nào dời nổi sự chú ý khỏi những đường gân trên một chiếc lá nho. Suốt cả ngày, anh đã chật vật để nắm bắt tâm can của người chủ nhà kiệm lời này. Nhưng giờ đây, khi nhìn ngắm thế giới được tái hiện qua lăng kính của cô, với từng chi tiết tinh xảo đến tuyệt mỹ, vẻ huy hoàng kỳ quái đến rợn ngợp, anh chợt nghi ngờ rằng một phần tính cách của cô đã vô tình đọng lại bên trong những lớp sơn màu, giống như một con côn trùng bị kẹt trong nhựa hổ phách.
 
@@ -51,7 +51,7 @@ Giọng Runa bỗng trở nên lạnh lùng và khách sáo khi cô cất lời:
 
 “Tôi thấy nó thú vị đấy. Đặt một vật đã chết, trống rỗng bên cạnh một sinh vật đang sống… Bằng cách nào đó, nó khiến cả hai trông có vẻ tràn đầy sức sống hơn.”
 
-Runa đặt bát thức ăn xuống trước mặt con chó săn rồi bước trở lại bên cạnh anh, bề ngoài là để cùng anh ngắm nghía bức họa, dẫu anh hồ nghi rằng thực chất cô đang săm soi mình. “Hầu hết mọi người đều bảo rằng nó nhắc họ nhớ về việc phải lập di chúc hoặc đi thăm một người bà đang đau ốm.”
+Runa đặt bát thức ăn xuống trước mặt con chó săn rồi bước trở lại bên cạnh anh, bề ngoài là để cùng anh ngắm nghía bức họa, dẫu anh hồ nghi rằng thực chất cô đang săm soi mình. “Hầu hết mọi người đều bảo rằng nó nhắc họ nhớ về việc phải lập di chúc hoặc đi thăm một người dì đang đau ốm.”
 
 Adam khẽ hừ mũi rồi quay sang nhìn thẳng vào cô. “Cô có biết nó gợi cho tôi nhớ đến điều gì không?” Anh khẽ chạm vào miếng bịt mắt của mình. “Thứ thối rữa và thứ chín mọng, tất cả nằm trên cùng một chiếc đĩa.”
 
@@ -67,7 +67,7 @@ Có cái gì đó dường như vừa nứt toác bên trong lồng ngực anh, 
 
 Rồi Celeste, kẻ chỉ một khoảnh khắc trước còn cắm chặt mõm vào bát, bỗng hú lên, ho sặc sụa và lại hú lên lần nữa. Runa vội vã lao đến bên cạnh để dỗ dành con chó, cất lời: “Nào, ngoan đi cưng. Suỵt. Mọi chuyện ổn cả mà.”
 
-Adam cảm thấy lòng mình dịu lại trước sự ân cần của cô. Thật tuyệt vời khi được ở bên trong chốn dung thân của một ai đó. Đã quá lâu rồi anh luôn sống như một kẻ chõ mõm vào đời người khác. Anh mỉm cười khi con chó đã bình tĩnh trở lại.
+Adam cảm thấy lòng mình dịu lại trước sự ân cần của cô. Thật tuyệt vời khi được ở bên trong chốn dung thân của một ai đó. Đã quá lâu rồi anh luôn sống như một kẻ xâm nhập không mời. Anh mỉm cười khi con chó đã bình tĩnh trở lại.
 
 Và rồi mặt đất bắt đầu chòng chành và rung chuyển dữ dội giống như một tấm ván cầu bắc qua vực thẳm.
 
@@ -79,9 +79,9 @@ Khi Adam mới đến tòa Tháp, anh từng bị ấn tượng mạnh bởi s�
 
 Đó là một ảo tưởng mang lại sự an ủi lớn lao.
 
-Những chiếc tách trà của Runa lách cách va vào nhau trên kệ và những bức tranh đập mạnh vào bức tường đá. Tin rằng công trình kiên cố này sắp sụp đổ, Adam lao về phía Runa, khiến cô giật mình đứng phắt dậy. Anh vội bốc con chó săn lên và tháo chạy qua cửa, lớn tiếng giục cô chạy đi, chạy lấy người. Nhưng ngay khoảnh khắc đôi chân chạm xuống thảm cỏ, anh nhận ra chẳng có nơi nào để chạy cả. Tán lá xanh um phía trên chao đảo và trút xuống những trận mưa lá. Cả thành phố vang lên những âm thanh lanh lảnh như tiếng chuông. Đâu đó ở đằng xa, một ô cửa kính nổ tung, những mảnh thủy tinh bắn tung tóe.
+Những chiếc tách trà của Runa lách cách va vào nhau trên kệ và những bức tranh đập mạnh vào bức tường đá. Tin rằng công trình kỳ quặc vô nghĩa này sắp sụp đổ, Adam lao về phía Runa, khiến cô giật mình đứng phắt dậy. Anh vội bốc con chó săn lên và tháo chạy qua cửa, lớn tiếng giục cô chạy đi, chạy lấy người. Nhưng ngay khoảnh khắc đôi chân chạm xuống thảm cỏ, anh nhận ra chẳng có nơi nào để chạy cả. Tán lá xanh um phía trên chao đảo và trút xuống những trận mưa lá. Cả thành phố vang lên những âm thanh lanh lảnh như tiếng chuông. Đâu đó ở đằng xa, một ô cửa kính nổ tung, những mảnh thủy tinh bắn tung tóe.
 
-Tòa Tháp đang sụp đổ. Adam ôm chặt lấy con chó săn già và thầm ước gì nó là em gái mình. Anh cầu mong Voleta đã ở an toàn trên một con tàu. Anh ước gì mình đã không úp mở trong lời từ biệt. Tại sao anh lại không nhờ Thuyền trưởng Winters nhắn lại rằng anh yêu con bé? Đã bao giờ anh nói điều đó chưa? Khi anh không còn nữa, liệu con bé có tin rằng anh từng coi nó là một kẻ phiền phức và một gánh nặng? Làm sao anh có thể hy sinh quá nhiều phần đời của mình mà vẫn trao đi quá ít ỏi như thế?
+Tòa Tháp đang sụp đổ. Adam ôm chặt lấy con chó săn già và thầm ước gì nó là em gái mình. Anh cầu mong Voleta đã ở an toàn trên một con tàu. Anh ước gì mình đã không úp mở trong lời từ biệt. Tại sao anh lại không nhờ Mister Winters nhắn lại rằng anh yêu con bé? Đã bao giờ anh nói điều đó chưa? Khi anh không còn nữa, liệu con bé có tin rằng anh từng coi nó là một kẻ phiền phức và một gánh nặng? Làm sao anh có thể hy sinh quá nhiều phần đời của mình mà vẫn trao đi quá ít ỏi như thế?
 
 Anh nhắm nghiền con mắt còn lại và gồng mình chờ đợi cú rơi xuống vực sâu vô tận.
 
@@ -89,13 +89,15 @@ Nhưng rồi, những dư chấn dần dịu xuống. Cơn chấn động dườ
 
 Adam giật mình hét lên khi Runa đặt tay lên vai anh. Anh quay phắt người lại và bắt gặp ánh mắt vừa lo lắng lại vừa có chút buồn cười của cô. “Không sao đâu,” cô nói. “Không sao cả. Chuyện này vẫn xảy ra suốt mà. Chỉ là một cơn rung lắc nhỏ thôi. Chúng ta hoàn toàn ổn. Thật đấy.” Dịu dàng, cô đón lấy Celeste từ tay anh. Con chó săn già liếm lên mặt cô. “Con vừa có một chuyến phiêu lưu nhỏ phải không? Đúng thế rồi.”
 
-“Một trận… rung lắc á?” Adam nói, vẫn chưa hết bàng hoàng. “Cái Tháp này đã rung lắc như thế từ bao giờ rồi?”
+“Một trận… <i>rung lắc</i> á?” Adam nói, vẫn chưa hết bàng hoàng. “Cái Tháp này đã rung lắc như thế từ bao giờ rồi?”
 
 “Ồ, nhiều năm nay rồi. Thỉnh thoảng nó lại bị thế. Tất nhiên, lần đầu tiên thì tất cả chúng tôi đều sợ chết khiếp. Mọi người tranh nhau chạy đi lấy dù rồi lao ra các cổng van phong áp. Đứa nào đứa nấy đứng chới với trên mép vực. Nhưng rồi cơn chấn động cũng qua đi. Chẳng có chuyện gì xảy ra cả. Lát sau, một cơn chấn động nữa lại tới, và một lần nữa chúng tôi lại đeo dù, chạy thục mạng ra mép vực. Nhưng rồi chúng tôi cũng đâu có rơi xuống. Thế nên, giờ thì chúng tôi gọi đơn giản đó là một trận rung lắc thôi.”
 
+Thái độ dửng dưng của cô khi nói về cơn chấn động khiến anh bình tĩnh lại đôi chút. Dù anh không thể tin rằng những cơn chấn động lại vô hại như cô nói, ít nhất chúng dường như không báo hiệu cái chết sắp đến của họ.
+
 “Dù sao thì, cảm ơn anh vì đã cứu Celeste,” Runa nói.
 
-“Cứu á?” Adam ngẩn người đáp, rồi cố lấy lại vẻ điềm tĩnh, anh tiếp lời, “À, không, cô hiểu lầm rồi. Tôi định bắt trộm nó đấy chứ. Nó trông có vẻ là một con chó săn lấy lông rất tốt.”
+“Cứu á?” Adam ngẩn người đáp, rồi cố lấy lại vẻ điềm tĩnh, anh tiếp lời, “À, không, cô hiểu lầm rồi. Tôi định bắt trộm nó đấy chứ. Nó trông có vẻ là một con chó rất tốt.”
 
 “Nó đúng là thế! Ôi, tuyệt vời lắm chứ. Nhưng anh đừng hòng đòi lấy nó.” Runa rúc đầu vào lớp lông xoăn của con chó săn. Ngược lại, Celeste trông có vẻ hơi ngái ngủ. “Nào, đi thôi, chúng ta còn phải lo bữa tối nữa. Hy vọng là anh thích mấy màn xoay đĩa.”
 

@@ -3,17 +3,16 @@
 # Chương Mười Chín
 
 <div class="epigraph">
-  <p class="noindent"><i>Đừng vội vã gửi bưu thiếp về nhà. Hãy la cà đủ lâu để những lời kể về cuộc phiêu lưu của các em đến nơi trước cả các em. Hãy để chúng loan báo sự hiện diện của các em và đặt nền móng cho truyền thuyết về các em.</i></p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel dành cho Mọi người</i>, I. I</p>
+  <p class="noindent">Đừng vội vã gửi bưu thiếp về nhà. Hãy la cà đủ lâu để những lời kể về cuộc phiêu lưu của các em đến nơi trước cả các em. Hãy để chúng loan báo sự hiện diện của các em và đặt nền móng cho truyền thuyết về các em.<br/>—<i>Cẩm nang Tháp Babel cho Mọi người</i>, I. I</p>
 </div>
 
 “Em có chắc là mình muốn làm việc này không?” Runa hỏi, đây không phải là lần đầu tiên trong buổi sáng hôm nay cô hỏi câu đó. Cô nhìn Adam để xem liệu anh có đồng tình với quan điểm của mình hay không. Không có lý do gì phải vội vàng lao vào mọi chuyện cả. Quá nhiều thứ đã bị đảo lộn trong những ngày gần đây. Tại sao lại không để một điều bí ẩn được nghỉ ngơi trong một hoặc hai ngày chứ?
 
-Runa đã có mặt ở đó khi cặp song sinh đến gặp Đại úy Dyre để thú nhận về việc họ vô tình được thăng chức, khiến cho khu vực đài chỉ huy khó hiểu của con tàu chỉ có thể tiếp cận được bởi chính họ. Dyre đã lắng nghe lời kể của họ về đoạn thông điệp được ghi lại của Thợ Đặt Gạch với vẻ mặt đầy lo lắng và đôi mắt mở trừng trừng. Voleta chia sẻ những giả thuyết của cô bé về mục đích tối thượng của con tàu <i>Nebos</i> như một chiếc tàu vũ trụ thời tiền sử hoặc có thể là một chiến hạm được triển khai, những ý niệm chỉ càng làm cho Dyre thêm phiền muộn.
+Runa đã có mặt ở đó khi cặp song sinh đến gặp Đại úy Dyre để thú nhận về việc họ vô tình được thăng chức, khiến cho khu vực đài chỉ huy khó hiểu của con tàu chỉ có thể tiếp cận được bởi chính họ. Dyre đã lắng nghe lời kể của họ về đoạn thông điệp được ghi lại của Người Đặt Gạch với vẻ mặt đầy lo lắng và đôi mắt mở trừng trừng. Voleta chia sẻ những giả thuyết của cô bé về mục đích tối thượng của con tàu <i>Nebos</i> như một con tàu cứu thế trên trời hoặc có thể là một chiến hạm được triển khai, những ý niệm chỉ càng làm cho Dyre thêm phiền muộn.
 
 Khi Adam đề nghị họ triệu tập một hội nghị để chọn ra một phi công và hoa tiêu thích hợp hơn, Dyre lắc đầu và nói: “Chúng ta đừng làm mọi người quá tải với các câu hỏi vào lúc này, đặc biệt là khi chúng ta chưa nắm được toàn bộ sự thật. Chúng ta đang phải bận rộn với lũ trẻ ngay lúc này đây.”
 
-Voleta khi đó đã đề xuất một cuộc thám hiểm xuống các tầng dưới của con tàu. “Thợ Đặt Gạch đã nói rằng phi công và hoa tiêu có thẩm quyền mở thêm nhiều tầng phụ hơn. Tại sao lại không thử đi xem xét xung quanh cơ chứ? Chúng ta có thể thu thập thông tin, quay lại, bàn bạc với ngài, và quyết định khi nào nên trình bày những phát hiện của mình cho mọi người.”
+Voleta khi đó đã đề xuất một cuộc thám hiểm xuống các tầng dưới của con tàu. “Người Đặt Gạch đã nói rằng phi công và hoa tiêu có thẩm quyền mở thêm nhiều tầng phụ hơn. Tại sao lại không thử đi xem xét xung quanh cơ chứ? Chúng ta có thể thu thập thông tin, quay lại, bàn bạc với ngài, và quyết định khi nào nên trình bày những phát hiện của mình cho mọi người.”
 
 Dyre đã đồng ý, và đó là lý do họ đang đứng trước một cánh cửa kiên cố nằm sâu bên trong mê cung ngầm The Warren. Cánh cửa sập này rỗ như đá bọt và đen sì như đá bazan. Nó không hề phát ra âm thanh nào khi Adam gõ vào bằng phần đuôi khẩu súng dianastra của mình. Nó có vẻ như là một vật được rèn ra với mục đích ngăn cản, một hàng rào phong tỏa như muốn nói <i>hãy biến đi</i>. Điểm trang trí duy nhất của nó là một vết hằn bàn tay nhẵn nhụi được đặt ngang tầm mắt, phá vỡ đi sự thô ráp đều đặn của phiến đá.
 
@@ -31,9 +30,10 @@ Voleta ngoảnh lại nhìn Runa. Đôi mắt cô bé dường như sáng hơn m
 
 “Có thể có bất cứ thứ gì ở trong đó,” Adam nói, dán mắt qua khe ngắm của vũ khí.
 
-“Đó là lý do tại sao chúng ta phải đi xem.” Voleta bật cười một tiếng nhỏ khi bước trở lại với họ, buộc người anh trai phải hạ khẩu súng cầm tay xuống. Khi anh làm vậy, cô bé nắm lấy bàn tay trống không của anh, rồi với lấy tay của Runa. Runa đưa tay ra đáp lại và cảm thấy như thể mình đang chạm vào những sợi dây đàn hạc đang rung lên. Voleta tỏa ra một nguồn năng lượng kỳ lạ như vậy. “Chúng ta muốn biết sự thật, phải không? Sự thật về con tàu này, về Thợ Đặt Gạch, về nơi chúng ta đang đến, và những gì họ mong đợi ở chúng ta khi đặt chân tới đó. Ý em là, hai người không chán ngấy việc chờ đợi những bí mật rò rỉ ra ngoài rồi sao? Em thì có đấy. Nếu Tháp đã dạy cho chúng ta bất cứ điều gì thì đó là nếu cứ chờ đợi ai đó nói cho biết mọi thứ có ý nghĩa gì, người ta sẽ sống và chết đi mà chẳng có gì ngoài những câu hỏi, những điều bí ẩn, và những lời dối trá. Em đã chấm dứt việc chờ đợi câu trả lời tự tìm đến với mình rồi. Đã quá muộn để chúng ta tự mình đi tìm chúng.”
+“Đó là lý do tại sao chúng ta phải đi xem.” Voleta bật cười một tiếng nhỏ khi bước trở lại với họ, buộc người anh trai phải hạ khẩu súng cầm tay xuống. Khi anh làm vậy, cô bé nắm lấy bàn tay trống không của anh, rồi với lấy tay của Runa. Runa đưa tay ra đáp lại và cảm thấy như thể mình đang chạm vào những sợi dây đàn hạc đang rung lên. Voleta tỏa ra một nguồn năng lượng kỳ lạ như vậy. “Chúng ta muốn biết sự thật, phải không? Sự thật về con tàu này, về Người Đặt Gạch, về nơi chúng ta đang đến, và những gì họ mong đợi ở chúng ta khi đặt chân tới đó. Ý em là, hai người không chán ngấy việc chờ đợi những bí mật rò rỉ ra ngoài rồi sao? Em thì có đấy. Nếu Tháp đã dạy cho chúng ta bất cứ điều gì thì đó là nếu cứ chờ đợi ai đó nói cho biết mọi thứ có ý nghĩa gì, người ta sẽ sống và chết đi mà chẳng có gì ngoài những câu hỏi, những điều bí ẩn, và những lời dối trá. Em đã chấm dứt việc chờ đợi câu trả lời tự tìm đến với mình rồi. Đã quá muộn để chúng ta tự mình đi tìm chúng.”
 
-<hr class="scene-break"/>
+
+---
 
 Chiếc bảng đen mới của thầy hiệu trưởng nhỏ hơn một chút so với mức mà Senlin mong muốn. Các chân bảng cắm sâu xuống bãi cỏ một cách khập khiễng và bướng bỉnh chống lại mọi nỗ lực làm phẳng chúng. Chiếc bảng có thể lật mặt được, một tính năng tuyệt vời về mặt lý thuyết, nhưng vì chốt bản lề bị thiếu, anh buộc phải giữ chặt khung khi viết lên bảng để ngăn nó đổ tất cả số phấn vụn quý giá của mình xuống đám cỏ ba lá.
 
@@ -41,7 +41,7 @@ Nhưng đây chỉ là những chuyện vặt vãnh cỏn con. Thực tế là a
 
 Dù kho báu của Ossian sâu đến đâu, người tích trữ cũng không chuẩn bị sẵn sàng để trang bị cho hàng chục phòng học cùng một lúc, thế nên người dân đã được kêu gọi chung tay để lấp đầy những khoảng trống. Các nghệ sĩ địa phương đã quyên góp giá vẽ cho nỗ lực này. Những thợ gốm của thành phố nung những viên gạch không tráng men có thể dùng làm bảng đá. Thợ mộc chuyển đổi cánh cửa tủ thành bàn viết di động. Túi xách và ví được nhồi đầy bút chì và thước kẻ; thắt lưng da được tận dụng để kẹp và mang theo sách.
 
-Những lời phàn nàn về sự hy sinh này rất hiếm khi xảy ra, không nghi ngờ gì nữa, đó là kết quả của hiệp ước được thông qua ngay sau sự thăng thiên bất ngờ của thành phố. Hiệp ước đó đã dẫn đến hai quyết định quan trọng. Đầu tiên, không còn phu kiệu nào ở Nebos nữa; chỉ có những công dân Nebos. Thứ hai, hiệp ước quy định rằng sau khi các vấn đề về nơi ở, sinh kế và sự giám hộ được giải quyết, ưu tiên tiếp theo của thành phố phải là giáo dục cho những công dân mới nhất của họ. Vì mục đích này, hàng trăm người Nebos kỳ cựu hơn, trong đó có Senlin, đã tình nguyện hỗ trợ trong lớp học với tư cách là giáo viên, gia sư và giám thị.
+Những lời phàn nàn về sự hy sinh này rất hiếm khi xảy ra, không nghi ngờ gì nữa, đó là kết quả của hiệp ước được thông qua ngay sau sự thăng thiên bất ngờ của thành phố. Hiệp ước đó đã dẫn đến hai quyết định quan trọng. Đầu tiên, không còn phu hồ nào ở Nebos nữa; chỉ có những công dân Nebos. Thứ hai, hiệp ước quy định rằng sau khi các vấn đề về nơi ở, sinh kế và sự giám hộ được giải quyết, ưu tiên tiếp theo của thành phố phải là giáo dục cho những công dân mới nhất của họ. Vì mục đích này, hàng trăm người Nebos kỳ cựu hơn, trong đó có Senlin, đã tình nguyện hỗ trợ trong lớp học với tư cách là giáo viên, gia sư và giám thị.
 
 Bọn trẻ được chia nhóm theo độ tuổi nhằm thích ứng với khả năng tiếp thu hướng dẫn của chúng, hoặc trong trường hợp của những đứa nhỏ tuổi nhất là sự không chịu ngồi yên. Senlin được phân công dạy một tá đứa trẻ mười ba tuổi, một độ tuổi khó bảo theo cách nói của một số người, mặc dù anh thích nghĩ rằng mọi giai đoạn phát triển của con người đều đi kèm với cả khó khăn lẫn cơ hội. Chẳng có lợi lộc gì khi kỳ thị giai đoạn phát triển này hơn giai đoạn phát triển khác.
 
@@ -53,7 +53,7 @@ Mặc dù những thứ để đánh lạc hướng thì không hề thiếu.
 
 Các bài học của anh không chỉ phải cạnh tranh với tuổi dậy thì mà còn với cả khung cảnh xa hoa và khó hiểu xung quanh chúng. Bất cứ khi nào tâm trí của một học sinh lang thang khỏi bài giảng của anh để ngắm nhìn sự uy nghi của một cây liễu, hay hương thơm của hoa lan dạ hương, hay những bầy quản gia máy móc vo ve từ nhà này sang nhà khác, hay những ngọn tháp điêu khắc của thành phố, hay khối kim tự tháp giống như mặt trời có ánh sáng duy trì chỉ che khuất một phần các dải thiên hà của những vì sao chảy xiết bên ngoài quả cầu kim cương của chúng... chà, anh hầu như có thể hiểu tại sao tân ngữ của một giới từ lại có thể bị nhầm lẫn là tẻ nhạt.
 
-Sau đó là những nét kỳ dị của cá tính cần phải đối phó. Bất chấp sự ảm đạm khôn lường trong cuộc sống trước đây của chúng trên Đường Mòn Đen, tính cách của những học sinh mới của anh không đồng nhất. Nếu có thì sự đa dạng và cung cách trong tính khí của chúng gợi cho anh nhớ đến những học sinh mà anh từng dạy ở Isaugh. Một số đứa rất nhanh mỉa mai và cũng rất nhanh chạnh lòng. Một số đứa sẽ nổi khùng khi bị sửa sai; những đứa khác sẽ héo mòn khi được khen ngợi. Một số đứa mang theo khao khát ngầm là làm hài lòng anh; những đứa khác lại coi thường mọi thứ quyền lực dưới bất kỳ hình thức nào.
+Sau đó là những nét kỳ dị của cá tính cần phải đối phó. Bất chấp sự ảm đạm khôn lường trong cuộc sống trước đây của chúng trên Con Đường Đen, tính cách của những học sinh mới của anh không đồng nhất. Nếu có thì sự đa dạng và cung cách trong tính khí của chúng gợi cho anh nhớ đến những học sinh mà anh từng dạy ở Isaugh. Một số đứa rất nhanh mỉa mai và cũng rất nhanh chạnh lòng. Một số đứa sẽ nổi khùng khi bị sửa sai; những đứa khác sẽ héo mòn khi được khen ngợi. Một số đứa mang theo khao khát ngầm là làm hài lòng anh; những đứa khác lại coi thường mọi thứ quyền lực dưới bất kỳ hình thức nào.
 
 Tuy nhiên, lớp học mới được tập hợp của anh có thể rất tử tế, thông minh và tò mò... khi chúng không đảo mắt ngán ngẩm với anh.
 
@@ -113,11 +113,12 @@ Senlin gật đầu. “Đúng là nó rất đau lòng! Nhưng hãy nói cho th
 
 “Lý do chúng ta học tập và trau dồi hiểu biết, lý do chúng ta chỉ nhận lấy những gì mình thực sự cần thiết, chính là bởi vì tất cả chúng ta đã được ban tặng một món quà vô giá, đó là món quà của nền văn minh, món quà của sự thấu hiểu, món quà của quyền làm chủ môi trường sống. Nếu chúng ta lạm dụng những điều này, nếu chúng ta xem những thứ đó là hiển nhiên, thì những kẻ phải chịu đựng nhiều nhất chính là các thế hệ con cháu của chúng ta. Chẳng có gì sai trái khi tận hưởng thành quả lao động từ tổ tiên để lại. Chúng ta hoàn toàn có quyền thưởng thức món bánh pudding ngọt ngào. Nhưng đặc quyền đó không hề miễn trừ trách nhiệm của chúng ta trong việc trở thành những người gìn giữ trung thành cho thế giới mà chúng ta để lại cho con em mình.”
 
-<hr class="scene-break"/>
+
+---
 
 Senlin đã đến thăm Marya vào mỗi buổi chiều kể từ sau cuộc hội ngộ đầu tiên của họ. Cô vẫn đón tiếp anh một cách lịch thiệp, cho phép anh bồng bế Olivet, dĩ nhiên là dưới sự giám sát chặt chẽ. Những chuyến viếng thăm của họ thường diễn ra ở bậc thềm cửa, trên bãi cỏ, hoặc đôi khi ở khu vườn phía sau nhà cô, nhưng tuyệt đối chưa bao giờ bước vào bên trong. Anh chẳng bận tâm đến việc họ trò chuyện ở đâu, anh chỉ khao khát được lắng nghe giọng nói của cô, được thoáng nhìn thấy cuộc sống của cô, để có được một khung cửa sổ nhỏ bé nhìn vào thế giới nội tâm sâu thẳm của cô.
 
-Họ tán gẫu về chỗ ở của anh và đùa cợt về suy nghĩ ngây ngô trước kia của anh rằng một vành đai không có khách du lịch thì chẳng có lý do gì phải cần đến khách sạn cả. Họ chìm đắm trong trò tiêu khiển phổ biến là suy đoán vơ vẩn, trao đổi các giả thuyết về bến cảng mà họ sắp hướng tới và những ai có thể sẽ đón chào họ ở đó. Anh tin rằng họ đang được triệu tập để diện kiến chủng tộc thiên tài, những kẻ đã thiết kế nên Tòa Tháp và nuôi dưỡng giai cấp phu kiệu cùng Đường Mòn Đen đáng kinh ngạc của nơi này. Marya lại tự hỏi liệu có phải họ chỉ đang ngồi trong một chiếc thang máy hoành tráng để đi thẳng lên đỉnh thực sự của Tòa Tháp, nơi mà khả năng cao sẽ tràn ngập những con người khó chịu và hư hỏng nhất mà vũ trụ từng sản sinh ra.
+Họ tán gẫu về chỗ ở của anh và đùa cợt về suy nghĩ ngây ngô trước kia của anh rằng một Lãnh địa Vành Đai không có khách du lịch thì chẳng có lý do gì phải cần đến khách sạn cả. Họ chìm đắm trong trò tiêu khiển phổ biến là suy đoán vơ vẩn, trao đổi các giả thuyết về bến cảng mà họ sắp hướng tới và những ai có thể sẽ đón chào họ ở đó. Anh tin rằng họ đang được triệu tập để diện kiến chủng tộc thiên tài, những kẻ đã thiết kế nên Tòa Tháp và cho ra đời những cuốn sách quái thú đáng kinh ngạc của nơi này. Marya lại tự hỏi liệu có phải họ chỉ đang ngồi trong một chiếc thang máy hoành tráng để đi thẳng lên đỉnh thực sự của Tòa Tháp, nơi mà khả năng cao sẽ tràn ngập những con người khó chịu và hư hỏng nhất mà vũ trụ từng sản sinh ra.
 
 Vào những dịp mà những dòng suy ngẫm đó bắt đầu khơi mào quá nhiều nỗi sợ hãi hư ảo, họ sẽ chuyển sang chủ đề nhẹ nhàng hơn về những gia đình vừa được mở rộng của mình. Senlin đã được cấp cho một căn hộ nhỏ không khác mấy so với nhà cô và phải chịu trách nhiệm quản lý hai thiếu niên gọi anh là giám thị, mặc dù anh tự thấy mình giống kẻ cầm đầu của một gánh xiếc không an toàn hơn. Marya sẽ hỏi han về các lớp học của anh, về việc anh có ăn uống đầy đủ không, và liệu anh đã tìm được bộ trang phục nào khác để thay thế bộ đồ vải lanh trắng và chiếc áo sơ mi hồng đó chưa. Anh sẽ đáp lại rằng các học trò của mình đều ngoan ngoãn, sức ăn ở mức bình thường, và khả năng anh kiếm được một bộ cánh mới trong tương lai gần là vô cùng thấp.
 
@@ -180,7 +181,3 @@ Vừa dạo bước thong thả xuống con hẻm, Senlin vừa quan sát đỉn
 Anh xoay người con bé lại trong vòng tay để có thể nhìn khuôn mặt Olivet, và con bé có thể quan sát bước tiến của hai cha con tới rào chắn bằng pha lê. Khi anh chạm vào má Olivet, con bé siết chặt ngón tay cái của anh bằng những chiếc móng tay sáng lấp lánh như ngọc trai.
 
 Và cứ thế, với bàn tay non nớt nắm lấy đốt ngón tay chai sạn, hai cha con bước thẳng về phía những vì sao.
-
-<hr class="scene-break"/>
-
-<b>HẾT</b>

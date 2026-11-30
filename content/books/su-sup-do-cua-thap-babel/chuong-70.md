@@ -1,15 +1,72 @@
-# Lời cảm ơn
+# Hồi kết
 
-Tôi bắt đầu viết <i>The Fall of Babel</i> ngay sau khi đứa con đầu lòng của chúng tôi ra đời, một sự kiện thiêng liêng mang đến cả thảm họa lẫn niềm vui ngập tràn (cả hai thứ đều không thể trì hoãn), và tôi hoàn thành bản thảo trong thời kỳ phong tỏa kéo dài hai mươi tám tháng sau đó. Chắp bút viết một cuốn tiểu thuyết kỳ ảo giữa thời kỳ biến động và hỗn loạn đóng băng ấy thường mang lại cảm giác có phần vô lý, thậm chí đôi khi bất khả thi.
+## PRIYA
 
-Tôi dám chắc mình không thể hoàn thành công việc này nếu thiếu đi sự hỗ trợ và giúp đỡ từ một nhóm nhỏ những con người tuyệt vời, tất cả đều xứng đáng nhận được sự ghi nhận và ngợi ca lớn lao hơn nhiều so với những gì tôi có thể bày tỏ ở đây.
+Chắc chắn đã có một nhân vật quan trọng bị giết trong đêm.
 
-Tôi vô cùng biết ơn những chuyên gia kỳ cựu đã giúp đưa cỗ xe cọc cạch này ra được thị trường. Nhà xuất bản của tôi, Orbit, đã vô cùng rộng lượng trước những lời xin gia hạn thời gian nộp bản thảo liên tục của tôi. Các biên tập viên của tôi, Bradley Englert và Emily Byron, lại một lần nữa đóng vai trò không thể thiếu trong việc gọt giũa viên ngọc thô mà tôi giao phó cho họ trong một chiếc túi giấy. Người đại diện của tôi, Ian Drury, cùng tất cả những thành viên đáng kính của Sheil Land Associates đã cung cấp những lời khuyên sâu sắc và sự hỗ trợ mạnh mẽ. Người biên tập bản thảo của tôi, Kelley Frodel, đã cứu tôi khỏi việc bị vạch mặt vừa là kẻ tàn phá ngôn từ vừa là kẻ vụng về trong việc sử dụng dấu gạch nối. Trong một chặng đường đời đầy sóng gió như thế, tôi không thể ước mong có được những người đồng hành nào thấu cảm và tài năng hơn thế.
+Priya chắc chắn về điều đó ngay từ khoảnh khắc cô nghe thấy tiếng vó ngựa dồn dập trên con đường phía sau lưng. Cô bước dạt sang lề đường khi một toán lính gác mặc đồng phục trắng và vàng của Parijati phi ngựa vụt qua, những thanh kiếm của họ leng keng va vào thắt lưng dập nổi. Cô kéo tà khăn pallu lên che mặt — một phần vì họ hẳn sẽ mong đợi một cử chỉ tỏ lòng tôn kính như thế từ một người đàn bà thường dân, và một phần để tránh nguy cơ một trong số họ nhận ra cô — rồi dõi theo họ qua khe hở giữa những ngón tay và tấm vải.
 
-Ngay cả khi vũ trụ của Tháp Babel mở rộng để lấp đầy tập truyện cuối cùng này, thế giới trong đời sống cá nhân của tôi lại thu hẹp lại. Nếu không có Ian Leino, người chưa từng ngớt gọi điện để mang lại những góc nhìn sâu sắc, tình bằng hữu và sự vui vẻ, tôi chắc chắn mình đã mọc râu dài dại như một gã phù thủy và bỏ trốn đến một hang động bên bờ biển. Tôi không thể tưởng tượng những cuộc điện thoại đó lại là những dịp dễ chịu đối với anh, vì anh luôn thấy tôi trong trạng thái chán nản kiệm lời hoặc cuồng loạn vì bực bội. Thế nhưng, anh vẫn kiên trì, khiến tôi chẳng còn sự lựa chọn nào khác ngoài việc bước theo bước chân anh.
+Khi họ đã khuất khỏi tầm mắt, cô không chạy. Nhưng cô bắt đầu bước đi rất, rất nhanh. Bầu trời đã chuyển từ màu xám sữa sang màu xanh ngọc trai của buổi bình minh, mà cô vẫn còn một quãng đường dài phải đi.
 
-Cha mẹ tôi, Josiah và Barbara Bancroft, những người cùng chia sẻ lời đề tặng của cuốn sách này với con gái tôi, là một nguồn khích lệ vô tận và luôn sẵn sàng giúp đỡ giữa thời kỳ chớm nở của Maddie. Họ chính là những người khơi dậy tình yêu văn học của tôi, niềm mê đắm của tôi với ngôn ngữ và cổ vật, cùng niềm tin rằng cuộc đời này còn có một sứ mệnh cao cả hơn việc làm phình to bản ngã và tư bản của chính mình. Robert và Carol Bricker, bố mẹ vợ tôi, đã nhiệt tình mang lại sự hài hòa, bình yên, việc chăm sóc con cái và những bữa ăn do chính tay gia đình nấu vào thời điểm mà tất cả những điều đó đều vô cùng khan hiếm. Tôi tự thấy mình may mắn gấp đôi khi được là một phần của hai gia đình đầy yêu thương với nhân phẩm cao đẹp cùng sự khôn ngoan đã tôi luyện nên con người tôi.
+Chợ Cũ nằm ở ngoại ô thành phố. Nó đủ xa cung điện của vị nhiếp chính để Priya nuôi một hy vọng mong manh rằng nó vẫn chưa bị đóng cửa. Và hôm nay, cô gặp may. Khi cô tới nơi, hơi thở hổn hển, mồ hôi thấm ướt sau lưng áo, cô có thể thấy các con phố vẫn còn sôi sục người qua lại: những bậc cha mẹ dắt theo con nhỏ; những người buôn gánh những bao bột mì hay gạo lớn trên đầu; những kẻ ăn mày gầy gò lảng vảng quanh rìa chợ với bát khất thực trên tay; và những người phụ nữ như Priya, những người đàn bà bình thường trong những bộ sari còn bình thường hơn, bướng bỉnh chen lấn qua đám đông để tìm những quầy rau tươi với giá cả phải chăng.
 
-Bên cạnh đó, tôi vô cùng biết ơn Jesse, em gái tôi, vì sự thành thật, lòng thân thiện và sự nhạy bén của em. Nổi bật và tài năng, em là một mạch nguồn dung chứa những điều thiện lương giữa một thế giới lầm đường lạc lối, và tôi hy vọng em biết điều đó. Nhà Batstone, gồm Jeffrey, Liam, Charlie và Gabriella, là một gia đình quý hiếm tràn ngập tài năng và tinh thần phơi phới, và tôi đã vô cùng thích thú khi ngắm nhìn họ khám phá bản thân cũng như thế giới xung quanh, tự khắc những con đường mới qua những đồng cỏ xưa.
+Nếu có gì khác thì dường như chợ hôm nay còn <i>đông hơn</i> thường lệ — và trong không khí phảng phất một nỗi hoảng loạn chua chát rất rõ. Tin tức về các cuộc tuần tra rõ ràng đã lan từ nhà này sang nhà khác với tốc độ thường thấy của nó.
 
-Thật khó có thể phóng đại vai trò mà vợ tôi, Sharon, đã đảm nhận trong quá trình phù phép dài đằng đẵng và nhọc nhằn này. Nếu tôi không gặp cô ấy, nếu cô ấy không thu nhận tôi vào trái tim mình, tôi chắc chắn rằng mình đã dành cả cuộc đời để lang thang trong các xó xỉnh, mân mê mấy miếng lót cốc, và phàn nàn về những thứ lẽ ra tôi có thể thay đổi nếu chỉ có một chút ít sự tự tin và kiên định. Những viên gạch của Tháp Babel đã được nung trong lò kiên nhẫn của cô ấy và được lắp ghép dưới ánh sáng tình yêu của cô ấy.
+Mọi người đều sợ hãi.
+
+Ba tháng trước, một thương nhân Parijati quan trọng đã bị sát hại ngay trên giường của mình, cổ họng bị cắt, thi thể bị vứt trước ngôi đền của các bà mẹ lửa ngay trước buổi cầu nguyện lúc bình minh. Suốt hai tuần sau đó, người của vị nhiếp chính đã tuần tra các con phố cả đi bộ lẫn cưỡi ngựa, đánh đập hoặc bắt giữ những người Ahiranyi bị nghi ngờ có hoạt động nổi loạn và phá hủy bất cứ quầy chợ nào dám mở cửa bất chấp lệnh cấm nghiêm ngặt của vị nhiếp chính.
+
+Các thương nhân Parijatdvipa đã từ chối cung cấp gạo và ngũ cốc cho Hiranaprastha trong những tuần tiếp theo. Người Ahiranyi đã phải chịu đói.
+
+Giờ đây, dường như chuyện đó lại sắp xảy ra. Người ta nhớ lại và sợ hãi là điều tự nhiên; nhớ lại, rồi vội vã mua những gì có thể trước khi các khu chợ lại bị đóng cửa bằng vũ lực một lần nữa.
+
+Priya tự hỏi lần này ai đã bị giết, vừa lắng nghe xem có ai nhắc tới tên nào không vừa lao vào dòng người, hướng về phía lá cờ xanh trên những cây sào ở đằng xa đánh dấu quầy thuốc. Cô đi qua những chiếc bàn oằn mình dưới chồng rau củ và hoa quả ngọt, những cuộn vải lụa và những bức tượng yaksa chạm khắc duyên dáng dành cho bàn thờ gia đình, những vại dầu vàng và ghee. Ngay cả trong ánh sáng mờ nhạt của buổi sáng sớm, khu chợ vẫn rực rỡ sắc màu và ồn ào náo nhiệt.
+
+Sự chen lấn của đám đông ngày càng trở nên đau đớn hơn.
+
+Cô đã gần tới quầy thuốc, mắc kẹt giữa biển người đang xô đẩy, đẫm mồ hôi, thì một gã đàn ông phía sau chửi rủa rồi đẩy cô ra khỏi đường đi. Gã xô cô thật mạnh bằng toàn bộ sức nặng cơ thể, bàn tay nặng nề ấn lên cánh tay cô, khiến cô hoàn toàn mất thăng bằng. Ba người xung quanh cô bị hất văng ra. Trong khoảnh khắc áp lực đột ngột được giải tỏa, cô ngã nhào xuống đất, hai bàn chân trượt trên nền đất ướt.
+
+Khu chợ lộ thiên, và mặt đất đã bị giày xéo thành một lớp bùn sủi bọt bởi bàn chân, xe cộ và cơn mưa gió mùa đêm qua. Cô cảm thấy hơi ẩm thấm qua lớp sari, từ gấu váy lên tới đùi, ngấm qua lớp vải cotton buông rủ tới tận chiếc váy lót bên trong. Gã đàn ông đã xô cô loạng choạng ngã vào người cô; nếu cô không kịp rút nhanh bắp chân lại, sức nặng của chiếc ủng gã dẫm lên chân cô hẳn đã đau đớn vô cùng. Gã liếc xuống nhìn cô — ánh mắt trống rỗng, khinh miệt, miệng thoáng nhếch lên một nụ cười khinh khỉnh — rồi lại ngoảnh đi.
+
+Tâm trí cô lặng đi.
+
+Trong sự tĩnh lặng ấy, một giọng nói duy nhất thì thầm: <i>Cô có thể khiến hắn phải hối hận vì chuyện đó</i>.
+
+Ký ức thời thơ ấu của Priya có những khoảng trống, những lỗ hổng đủ lớn để đút vừa một nắm đấm. Nhưng mỗi khi có ai gây đau đớn cho cô — nỗi nhục nhã của một cú đánh, cú xô vô tâm của một gã đàn ông, tiếng cười tàn nhẫn của một người hầu khác — cô lại cảm thấy kiến thức về cách gây ra nỗi đau tương đương từ từ mở ra trong tâm trí mình. Những lời thì thầm ma quái, bằng giọng nói kiên nhẫn của anh trai cô.
+
+<i>Đây là cách con véo một dây thần kinh đủ mạnh để bẻ gãy một cái nắm tay. Đây là cách con bẻ gãy một khúc xương. Đây là cách con móc một con mắt. Nhìn kỹ đây, Priya. Cứ như thế này này.</i>
+
+<i>Đây là cách con đâm một người xuyên qua tim.</i>
+
+Cô mang một con dao ở thắt lưng. Đó là một con dao rất tốt, thiết thực, với bao và chuôi đơn giản, và cô luôn giữ lưỡi dao sắc bén để dùng trong bếp. Chỉ với con dao nhỏ của mình và một cú trượt cẩn thận của ngón tay và ngón cái, cô có thể nhanh chóng lột trần phần ruột của bất cứ thứ gì — rau củ, thịt chưa lột da, trái cây mới hái từ vườn cây của vị nhiếp chính — để lại lớp vỏ ngoài thành một cuộn vỏ trơn nhẵn trong lòng bàn tay.
+
+Cô ngước nhìn lại gã đàn ông và cẩn thận để ý nghĩ về con dao trôi đi. Cô thả lỏng những ngón tay đang run rẩy của mình.
+
+<i>Anh thật may mắn</i>, cô nghĩ, <i>vì tôi không phải là thứ mà người ta đã nuôi dạy tôi trở thành</i>.
+
+Đám đông phía sau và phía trước cô ngày càng dày đặc. Priya thậm chí không còn nhìn thấy lá cờ xanh của quầy thuốc nữa. Cô dồn trọng tâm về phía sau trên đầu ngón chân, rồi đứng dậy thật nhanh. Không nhìn lại gã đàn ông lần nữa, cô nghiêng người luồn qua giữa hai người lạ phía trước, tận dụng vóc dáng nhỏ bé của mình và chen lên phía trước đám đông. Việc khéo léo dùng khuỷu tay và đầu gối cùng một chút luồn lách cuối cùng cũng đưa cô tới đủ gần quầy thuốc để nhìn thấy khuôn mặt của người bán thuốc, nhăn nhó vì mồ hôi và bực bội.
+
+Quầy hàng lộn xộn, những lọ thuốc nằm nghiêng ngả, những chiếc bình đất nung bị lật úp. Người bán thuốc đang thu dọn hàng hóa nhanh nhất có thể. Phía sau cô, xung quanh cô, cô có thể nghe thấy tiếng ồn ào của đám đông ngày càng trở nên căng thẳng.
+
+“Làm ơn,” cô nói lớn. “Chú ơi, <i>xin chú</i>. Nếu chú còn hạt gỗ thiêng nào để dư, cháu xin mua lại.”
+
+Một người lạ bên trái cô khịt mũi rõ to. “Cô tưởng ông ấy còn à? Anh ơi, nếu anh còn, tôi trả gấp đôi giá cô ấy đưa.”
+
+“Bà cháu đang ốm,” một cô gái hét lên, đứng cách họ ba người về phía sau. “Thế nên nếu chú giúp cháu được thì —”
+
+Priya cảm thấy gỗ của quầy hàng bắt đầu bong tróc dưới sức ép mạnh của móng tay cô.
+
+“Làm ơn,” cô nói, giọng trầm xuống để át đi tiếng ồn ào.
+
+Nhưng sự chú ý của người bán thuốc đã hướng về phía sau đám đông. Priya không cần quay đầu lại cũng biết ông ấy đã nhìn thấy những bộ đồng phục trắng và vàng của người của vị nhiếp chính, cuối cùng cũng tới để đóng cửa khu chợ.
+
+“Tôi đóng cửa rồi!” ông hét lên. “Chẳng còn gì cho các người nữa đâu. Cút hết đi!” Ông đập mạnh tay xuống, rồi đẩy nốt chỗ hàng còn lại ra xa và lắc đầu.
+
+Đám đông bắt đầu tản ra từ từ. Một vài người ở lại, vẫn nài nỉ xin người bán thuốc giúp đỡ, nhưng Priya không nhập bọn với họ. Cô biết mình sẽ chẳng được gì ở đây.
+
+Cô quay người luồn lách trở ra khỏi đám đông, chỉ dừng lại để mua một túi nhỏ bánh kachori từ một người bán hàng mắt mệt mỏi. Chiếc váy lót ướt sũng của cô dính chặt vào chân. Cô gỡ tấm vải ra, kéo nó khỏi đùi, rồi sải bước đi về hướng ngược lại với đám lính.
+
+
+---
+
+<b>HẾT</b>

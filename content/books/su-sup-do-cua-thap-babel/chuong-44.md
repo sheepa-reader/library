@@ -3,8 +3,7 @@
 # Chương Mười Sáu
 
 <div class="epigraph">
-  <p class="noindent">Bên trong những bức tường của khối đá nguyên khối, nước thải đen được tích trữ trong các bồn chứa khổng lồ dưới áp suất cực lớn để ngăn chúng tràn vào các tầng ngậm nước vốn đã quá tải bên dưới. Sự sắp xếp này khiến một số người gọi Tháp là nhà vệ sinh không xả nước lớn nhất của Ur.</p>
-  <p class="attribution">Theo <i>Cẩm nang Tháp Babel dành cho Mọi người</i>, VI. I</p>
+  <p class="noindent">Bên trong những bức tường của khối đá nguyên khối, nước thải đen được tích trữ trong các bồn chứa khổng lồ dưới áp suất cực lớn để ngăn chúng tràn vào các tầng ngậm nước vốn đã quá tải bên dưới. Sự sắp xếp này khiến một số người gọi Tháp là nhà vệ sinh không xả nước lớn nhất của Ur.<br/>—<i>Cẩm nang Tháp Babel cho Mọi người</i>, VI. I</p>
 </div>
 
 Từ đằng xa, Lãnh địa Vành Đai Cilicia trông giống như một bồn hoa treo cửa sổ vào mùa xuân. Những chiếc lá rộng như tán ô bung nở từ các ban công ngoài, hứng lấy ánh sáng mặt trời và truyền nhựa sống cho những dây leo đang bò phía trên thành phố của những người làm rượu vang. Những dây leo đó, dày đặc như hàng rào và bám chặt như mạng nhện, cho hai vụ thu hoạch mỗi năm. Khi những mùa ra quả ấy đến, những quả mọng rơi lộp bộp trên mái nhà, nước ép rỉ ra từ các ống thoát nước, còn hạt và vỏ tụ lại trong các máng xối bên dưới. Dòng bùn sền sệt này chảy vào Hành lang Pigeage trung tâm, nơi những ống dẫn lớn hút thứ nước ngọt ấy vào các thùng đầy nho vừa thu hoạch. Ở đó, tất cả được nghiền nát cùng nhau dưới bàn chân của những thiếu niên háo hức. Những người làm rượu vang địa phương gọi giống nho này, vốn không mọc ở bất kỳ nơi nào khác trên thế giới, là Noir Cilicandry. Còn những kẻ nát rượu gọi nó là Quả Mọng Mực vì nó nhuộm môi và răng thành một màu xanh lam cứng đầu.
@@ -39,13 +38,13 @@ Viên sĩ quan có những đường nét trẻ trung thanh tú và mái tóc nh
 
 Viên sĩ quan cúi xuống tháo một sợi dây thừng khỏi chiếc cọc buộc tàu, ném nó lên boong rồi bắt đầu cởi sợi tiếp theo. “Đèn tắt từ một tuần trước. Máy bơm ngừng hoạt động. Quạt ngừng chạy. Không khí trở nên ngột ngạt. Sau đó, rắc rối thực sự mới bắt đầu.” Cậu nói nhanh như một phản xạ máy móc, rồi ném sợi dây cuối cùng lên chiếc chiến thuyền đã bắt đầu trôi dạt, và ngay khoảnh khắc đó, cậu chợt nhìn thấy một cặp binh lính đang đứng trên boong tàu sắp rời đi. Cả hai trông vô cùng lạc lõng và ngượng ngùng. “Boyard! Stockley! Các anh đang làm gì thế? Các anh không được phép rời đi, lũ hèn nhát này!” Cặp đôi nhún vai rồi ngồi xuống giữa đám quý tộc đang co ro. “Có mà phải đưa nửa hải quân ra tòa án quân sự trước khi chuyện này kết thúc,” cậu cằn nhằn.
 
-“Các anh đang bỏ hoang Cilicia sao?” Edith hỏi, sự kinh ngạc lộ rõ trên gương mặt. Việc bỏ rơi một Lãnh địa Vành Đai, đặc biệt là một nơi nổi bật như Cilicia, là chuyện chưa từng nghe thấy bao giờ.
+“Các anh đang bỏ rơi Cilicia sao?” Edith hỏi, sự kinh ngạc lộ rõ trên gương mặt. Việc bỏ rơi một Lãnh địa Vành Đai, đặc biệt là một nơi nổi bật như Cilicia, là chuyện chưa từng nghe thấy bao giờ.
 
 “Giống như chúng tôi đang trốn chạy để giữ lấy mạng sống thì đúng hơn. Ngay khi Lãnh địa chìm trong bóng tối, kỹ sư thành phố đã dẫn theo đám thợ rèn tia lửa đến Pelphia để giúp khắc phục sự cố hệ thống điện. Ông ta tin đó là nguyên nhân gây ra sự gián đoạn. Nữ hoàng Hortensia thì không nghĩ vậy, và quyết định tự mình làm cho hệ thống đèn sáng trở lại. Với việc kỹ sư thành phố đã vắng mặt, bà ta tha hồ thao túng theo ý mình, và thật không may cho tất cả chúng ta, bà ta điên khùng chẳng khác gì một con ruồi mòng. Nữ hoàng Hortie tự tưởng tượng bản thân là một nhà tiên tri. Bà ta có một cây đũa thần. Trông nó y như một cái gậy. Thực chất nó đúng là một cái gậy, nhưng bà ta cứ gọi nó là đũa thần. Bà ta cầm nó lang thang suốt nửa ngày trời, rồi chỉ vào một điểm trên tường và lớn tiếng tuyên bố rằng đó là nơi dòng điện bị tắc nghẽn bởi một linh hồn bị thu hút bởi dòng điện ấy. Quá hiển nhiên rồi còn gì. Khi công việc đào bới diễn ra không đủ nhanh, bà ta ra lệnh cho họ cho nổ mìn. Họ đã làm vỡ ống dẫn chịu trách nhiệm xử lý nước thải cho một nửa Tháp Babel và làm sập đường ống thoát nước chính của thành phố. Chỉ trong một vố, bà ta đã biến cả Lãnh địa thành một cái hố phân.”
 
 Mí mắt Edith khẽ giật với vẻ hoài nghi không tin nổi. “Khoan đã, bà ta đã làm gì cơ?”
 
-“Tất cả chúng tôi túm tụm lại quanh những ngọn nến, chờ đợi đèn sáng trở lại, nhưng thay vào đó lại nghe thấy một tiếng nổ lớn, tiếp theo là mùi hôi thối tồi tệ nhất mà tôi từng ngửi thấy trong đời. Nữ hoàng thậm chí còn cả gan bảo chúng tôi đừng hoảng sợ, ngay cả khi nước thải bắt đầu tràn đến bậc cửa và chảy tràn vào phòng khách của chúng tôi. Sau đó, dưới sự che chở của bóng đêm, bà ta thu dọn mọi thứ, chất tất cả lên hạm đội hoàng gia, bảo viên trưởng cảng cho lũ thú cưng ăn, và bỏ rơi chúng tôi trong lúc thủy triều đen của bà ta vẫn đang dâng lên. Bộ chỉ huy đã điều động một nửa hải quân để đón bà ta về, nhưng họ vẫn chưa quay lại. Chẳng có ai quay lại cả. Rồi hai ngày trước, đèn sáng trở lại và quạt bắt đầu quay. Mặc dù vậy, mọi thứ vẫn ngập chìm trong hai thước nước bùn lầy. Thành phố sẽ không thể ở được cho đến khi máy bơm được dọn sạch, nếu như chúng còn dùng được, chưa kể đến đám giun cống.”
+“Tất cả chúng tôi túm tụm lại quanh những ngọn nến, chờ đợi đèn sáng trở lại, nhưng thay vào đó lại nghe thấy một tiếng nổ lớn, tiếp theo là mùi hôi thối tồi tệ nhất mà tôi từng ngửi thấy trong đời. Nữ hoàng thậm chí còn cả gan bảo chúng tôi đừng hoảng sợ, ngay cả khi nước thải bắt đầu tràn đến bậc cửa và chảy tràn vào phòng khách của chúng tôi. Sau đó, dưới sự che chở của bóng đêm, bà ta thu dọn mọi thứ, chất tất cả lên hạm đội hoàng gia, bảo viên trưởng cảng cho lũ thú cưng ăn, và bỏ rơi chúng tôi trong lúc thủy triều đen của bà ta vẫn đang dâng lên. Bộ chỉ huy đã điều động một nửa hải quân để đón bà ta về, nhưng họ vẫn chưa quay lại. Chẳng có ai quay lại cả. Rồi hai ngày trước, đèn sáng trở lại và quạt bắt đầu quay. Mặc dù vậy, mọi thứ vẫn ngập chìm trong 0,6 m nước bùn lầy. Thành phố sẽ không thể ở được cho đến khi máy bơm được dọn sạch, nếu như chúng còn dùng được, chưa kể đến đám giun cống.”
 
 “Giun cống ư,” Iren nói, vẻ cau có thường ngày trên mặt càng nhân lên gấp bội.
 
@@ -79,7 +78,8 @@ Edith gật đầu nghiêm nghị. “Tôi đoán chúng tôi sẽ quay lại v�
 
 “Có một cái bếp lò trong nhà gác. Tôi sẽ chuẩn bị sẵn một ấm trà đợi các vị, Thuyền trưởng.”
 
-<hr class="scene-break"/>
+
+---
 
 Edith đã từng trong một lần lang thang thời trẻ bắt gặp một con cừu cái đã chết nửa chìm nửa nổi trong một đầm lầy than bùn. Phần đầu và đôi vai phơi bày ra ngoài của nó đã bị lũ cáo róc thịt, nội tạng bị lũ kền kền rải ra khắp nơi, kết quả là được đám ruồi hoan hỉ tổ chức hẳn một thế hệ sinh sôi để vinh danh bữa tiệc ấy.
 
@@ -103,7 +103,7 @@ Thực tế đây là một vết thương do chính họ tự gây ra khiến E
 
 “Khoảng bằng đuôi một con chuột. Nhưng có nhiều răng hơn.”
 
-“Anh có nghĩ ủng của chúng ta đủ dày để ngăn chúng khỏi…” Edith định nói tiếp thì bị gián đoạn bởi một thứ gì đó đang quằn quại bò lên bậc thang đầu tiên trên mực nước. Nó béo ngậy như đùi của một người đàn ông, và dài ít nhất tám feet. Nó giống như một con rắn màu xám nhạt không đầu. Phần da cao su của nó hoàn toàn không có đặc điểm gì ngoại trừ sự hiện diện của những chiếc râu ngắn, nhiều thịt đang khua khoắng khi con quái vật quằn quại bò từ bậc thang dưới lên bậc thang tiếp theo. Thay vì hộp sọ, nó có một cái hàm rộng giống như con đỉa, một lỗ hổng tròn hoạt động liên tục đầy những dãy răng khủng khiếp, một số được định hình để xé, một số để nghiền, một số để ngoạm lấy cổ họng. Chậm rãi, nó với lấy chiếc khăn choàng lông chồn đang nằm bỏ quên trên cầu thang. Con giun cống nuốt chửng món trang phục đó như một sợi mì, rồi cuộn tròn trườn trở lại vào vùng nước đục ngầu.
+“Anh có nghĩ ủng của chúng ta đủ dày để ngăn chúng khỏi…” Edith định nói tiếp thì bị gián đoạn bởi một thứ gì đó đang quằn quại bò lên bậc thang đầu tiên trên mực nước. Nó béo ngậy như đùi của một người đàn ông, và dài ít nhất 2,4 m. Nó giống như một con rắn màu xám nhạt không đầu. Phần da cao su của nó hoàn toàn không có đặc điểm gì ngoại trừ sự hiện diện của những chiếc râu ngắn, nhiều thịt đang khua khoắng khi con quái vật quằn quại bò từ bậc thang dưới lên bậc thang tiếp theo. Thay vì hộp sọ, nó có một cái hàm rộng giống như con đỉa, một lỗ hổng tròn hoạt động liên tục đầy những dãy răng khủng khiếp, một số được định hình để xé, một số để nghiền, một số để ngoạm lấy cổ họng. Chậm rãi, nó với lấy chiếc khăn choàng lông chồn đang nằm bỏ quên trên cầu thang. Con giun cống nuốt chửng món trang phục đó như một sợi mì, rồi cuộn tròn trườn trở lại vào vùng nước đục ngầu.
 
 Tất cả bọn họ sững sờ nhìn theo nó. Cuối cùng, Voleta hỏi, “Iren, những con chuột của chị lớn cỡ nào vậy?”
 
@@ -125,17 +125,18 @@ Reddleman rút từ túi áo khoác trong ra một tấm bản đồ gấp nếp
 
 Reddleman vỗ nhẹ lên đỉnh chiếc túi xách. “Chà, sẽ không cần cả bốn người chúng ta để giao một bưu kiện nhỏ như vậy đâu. Có lẽ chúng ta có thể đóng cho tôi một chiếc thuyền.”
 
-<hr class="scene-break"/>
+
+---
 
 Cuối cùng, chính Reddleman là người đã đề xuất phương án vô hiệu hóa cỗ máy Vua Phu Kiệu. Việc nghiên cứu các bản vẽ kỹ thuật của cỗ máy đã nhanh chóng thuyết phục gã rằng họ không có cơ hội xuyên thủng phần đầu để đến đài chỉ huy, nơi được gia cố bằng các tấm thép. Toàn bộ sàn trung tâm của cỗ máy, kéo dài từ đài chỉ huy, được bọc bên trong một bộ khung phụ, bao quanh bởi các trụ chống có hình dáng kỳ lạ. Có sự thiếu vắng rõ rệt các chi tiết xung quanh giữa thân tàu, cho thấy sự tồn tại của một bộ sơ đồ bổ sung. Dù vậy, Reddleman chỉ có thể phỏng đoán rằng lớp phòng thủ phụ này đã được đưa vào để bảo vệ các trạm quan trọng của cỗ máy khai thác. Tất nhiên họ có thể tấn công các ô cửa sập xung quanh các cỗ pháo và đài quan sát, nhưng điều đó có vẻ giống như việc túm lấy răng một con hổ vậy.
 
 Reddleman sau đó chuyển sự chú ý sang phần gầm của cỗ máy và sáu mươi bốn chiếc chân của nó. Xét riêng lẻ, các chi tiết chân có vẻ hơi dễ bị tổn thương, nhưng vấn đề là họ sẽ phải bẻ gãy bao nhiêu cái trước khi con nhện sắt ấy khụy ngã? Thật bất khả thi để biết chắc chắn, nhưng phỏng đoán hợp lý nhất của gã là họ sẽ phải vô hiệu hóa ít nhất bốn bộ. Với khoảng thời gian quá ngắn ngủi, việc mưu tính một vụ phá hoại phức tạp như vậy có vẻ là một hành động thiếu thận trọng.
 
-Giải pháp xuất hiện khi Reddleman suy ngẫm về khoảnh khắc gã nhìn thấy cỗ máy Vua Phu Kiệu đang chuyển động. Các chân của cỗ máy di chuyển theo một làn sóng, giống như sải bước của một con cuốn chiếu. Những cái chân được vận hành độc lập bước đi với sự đồng bộ hoàn hảo. Nhưng làm thế nào mà những người điều khiển đó lại ăn ý đến vậy? Phải có ai đó chỉ đạo họ, cung cấp nhịp điệu và nhịp độ, giống như người đánh trống trên chiến thuyền dromon ra hiệu cho những tay chèo biết khi nào nên kéo mái chèo. Ý nghĩ về chiếc trống gợi cho Reddleman nhớ đến dòng chữ khá bình thường ở phần đầu của khoang chèo, ghi rằng: MSTR. OF BELLS.
+Giải pháp xuất hiện khi Reddleman suy ngẫm về khoảnh khắc gã nhìn thấy cỗ máy Vua Phu Kiệu đang chuyển động. Các chân của cỗ máy di chuyển theo một làn sóng, giống như sải bước của một con cuốn chiếu. Những cái chân được vận hành độc lập bước đi với sự đồng bộ hoàn hảo. Nhưng làm thế nào mà những người điều khiển đó lại ăn ý đến vậy? Phải có ai đó chỉ đạo họ, cung cấp nhịp điệu và nhịp độ, giống như người đánh trống trên chiến thuyền dromon ra hiệu cho những tay chèo biết khi nào nên kéo mái chèo. Ý nghĩ về chiếc trống gợi cho Reddleman nhớ đến dòng chữ khá bình thường ở phần đầu của khoang chèo, ghi rằng: M<span class="small-caps">STR. OF</span> B<span class="small-caps">ELLS</span>.
 
 Giải pháp lóe lên trong đầu gã ngay lập tức.
 
-Khi gã đến gặp Thuyền trưởng Winters, gã đã mất một chút thời gian để thuyết phục cô rằng ký hiệu mơ hồ này, vốn chỉ có thể là viết tắt của “Nhạc trưởng Chuông”, đánh dấu một vị trí và người chịu trách nhiệm điều hòa nỗ lực của từng người vận hành riêng lẻ.
+Khi gã đến gặp thuyền trưởng, gã đã mất một chút thời gian để thuyết phục cô rằng ký hiệu mơ hồ này, vốn chỉ có thể là viết tắt của “Nhạc trưởng Chuông”, đánh dấu một vị trí và người chịu trách nhiệm điều hòa nỗ lực của từng người vận hành riêng lẻ.
 
 “May cho chúng ta là sàn tàu tương đối mỏng. Chúng ta có thể đặt một khối thuốc nổ lên lớp vỏ ngay tại đây,” gã nói, chỉ vào một trong những sơ đồ được chụp lại đang trải dài khắp một chiếc bàn trong phòng ăn của tàu <i>State of Art</i>. “Nó không cần phải là một quả bom lớn. Tôi có thể tự chế tạo nó một cách dễ dàng. Chúng ta có rất nhiều thuốc súng. Có lẽ tôi có thể gắn nó vào một miếng nam châm. Điều đó chắc chắn sẽ làm cho việc gài bom dễ dàng hơn nhiều. Tôi chỉ cần lách qua đám chân, châm ngòi nổ và chuồn đi.”
 
@@ -143,7 +144,8 @@ Khi gã đến gặp Thuyền trưởng Winters, gã đã mất một chút th�
 
 “Chà, tất nhiên là không có gì chắc chắn cả, nhưng tôi có năng khiếu biết phải chọc vào đâu để khiến đầu gối của một người khuỵu xuống. Nếu cô muốn con quái vật này phải quỳ gối, thưa Thuyền trưởng, tất cả những gì chúng ta phải làm là tiêu diệt Nhạc trưởng Chuông.”
 
-<hr class="scene-break"/>
+
+---
 
 Mỗi sân thượng họ đi qua đều giống hệt như nơi đầu tiên: một sự hỗn độn của đồ đạc và những dấu chân, vừa lấm lem bùn đất vừa đẫm máu. Thỉnh thoảng, họ lại đến một cấu trúc cao hơn buộc họ phải ra vào qua một ô cửa sổ hoặc ban công nhỏ. Việc băng qua những phòng ngủ trong những ngôi nhà lạ và những gác xép riêng tư phía trên các cửa hàng mang lại cho Edith cảm giác khó chịu của một kẻ đột nhập, một cảm giác chẳng hề khá hơn khi Reddleman rút một cặp đèn nến điện từ trong ba lô của gã, một cây gã tự bật sáng trước khi đưa cây kia cho Iren. Các thiết bị này chiếu ra một luồng ánh sáng vàng khiến những khung cảnh riêng tư mà họ bước qua trông giống như những sân khấu được rọi đèn chiếu trong một nhà hát.
 
@@ -151,7 +153,7 @@ Tuy nhiên, cô vẫn cố gắng quan sát môi trường xung quanh ít nhất
 
 Khi Iren đề nghị bịt mắt Voleta lại để chặn đứng những thứ gây xao nhãng, Voleta nằng nặc đòi rằng làm thế chỉ khiến mọi chuyện tồi tệ hơn vì nó sẽ để cô bé rơi vào chính những ký ức của mình, những thứ vốn khó trốn thoát hơn rất nhiều. Quá khứ ngập tràn những cái bẫy của sự tội lỗi, nỗi sợ hãi và sự bối rối. Tốt hơn là nên bị phân tâm bởi cuộc sống của những người khác; tốt hơn là tiếp tục di chuyển; tốt hơn là chạy trốn.
 
-Dẫu vậy, khi họ đến cung điện của Lãnh địa Vành Đai, một cấu trúc sáu tầng được đội vương miện bằng những máng xối hình cổ ngỗng ở các góc và có mặt tiền với những cửa sổ vòm cuốn cao, Edith nhận ra rằng việc bước qua nội thất xa hoa của nó sẽ thử thách cả sự tập trung của cô bé thiếu niên lẫn thần kinh của Iren. Để đơn giản hóa mọi thứ, cô ra lệnh cho họ đi lên mái nhà, nơi có thể tiếp cận từ ban công tầng ba bằng một cầu thang bên ngoài. Những bậc thang đó đưa họ đến một cánh cổng làm bằng những dây leo sắt rèn. Nhìn xuyên qua rào chắn, họ phát hiện toàn bộ chiều dài của mái nhà được bao quanh bởi một bức tường chắn cao tám feet.
+Dẫu vậy, khi họ đến cung điện của Lãnh địa Vành Đai, một cấu trúc sáu tầng được đội vương miện bằng những máng xối hình cổ ngỗng ở các góc và có mặt tiền với những cửa sổ vòm cuốn cao, Edith nhận ra rằng việc bước qua nội thất xa hoa của nó sẽ thử thách cả sự tập trung của cô bé thiếu niên lẫn thần kinh của Iren. Để đơn giản hóa mọi thứ, cô ra lệnh cho họ đi lên mái nhà, nơi có thể tiếp cận từ ban công tầng ba bằng một cầu thang bên ngoài. Những bậc thang đó đưa họ đến một cánh cổng làm bằng những dây leo sắt rèn. Nhìn xuyên qua rào chắn, họ phát hiện toàn bộ chiều dài của mái nhà được bao quanh bởi một bức tường chắn cao 2,4 m.
 
 Trèo qua cánh cổng này, họ thấy rằng, không giống như những sân thượng khác mà họ từng thấy, mái nhà của cung điện trống hoác và cằn cỗi ngoại trừ sự tích tụ của những quả nho rơi rụng. Khoảng không gian dài được lát bằng những viên gạch trắng nhỏ. Phá vỡ mặt phẳng tráng men này là một loạt các cấu trúc, tổng cộng có mười sáu cái, mỗi cái cách nhau một khoảng có lẽ chừng mười bước chân. Chúng trông đối với Edith giống như những lăng mộ, và cô tự hỏi liệu đây có phải là nơi an nghỉ của những cựu cai trị Lãnh địa Vành Đai hay không. Các hầm mộ được bao quanh bởi những bức tường đá vôi và một cánh cửa duy nhất nạm sắt. Cánh cửa của hầm mộ đầu tiên họ đi qua hé mở, để lộ một khe hở của nội thất không có đèn bên trong. Đó là một lời mời gọi dường như vẫy gọi Voleta; cô bé bắt đầu đi lang thang về phía khe hở.
 
@@ -173,7 +175,7 @@ Ngay khi Iren bắt đầu tháo khẩu súng săn ra, một con thiên nga th�
 
 Edith định ra lệnh cho Iren giữ cò súng, vì sợ rằng tiếng nổ có thể kích động đàn chim, nhưng báng súng săn đã nằm gọn vào vai Iren. Khẩu súng vang lên một loạt đạn chùm.
 
-Những viên đạn bắn trúng ngực con thiên nga. Nó vỗ cánh vì khó chịu, nhưng rõ ràng là không bị thương. Edith nghe thấy tiếng chì rơi lộp bộp trên mái ngói. Con chim ngửa đầu ra sau qua thân mình như thể để hít một hơi thật sâu. Đầu của nó lao vào không trung, nhanh như một con rắn lục. Edith không nhìn thấy cái phi tiêu mà nó phun ra cho đến khi Voleta tóm lấy nó từ không trung cách mắt Iren không xa. Chiếc gai dài sáu inch có màu đen và được phủ một lớp gì đó sền sệt và có màu vàng. Voleta bất ngờ thả nó xuống, giũ các ngón tay và lau chúng vào áo khoác của mình.
+Những viên đạn bắn trúng ngực con thiên nga. Nó vỗ cánh vì khó chịu, nhưng rõ ràng là không bị thương. Edith nghe thấy tiếng chì rơi lộp bộp trên mái ngói. Con chim ngửa đầu ra sau qua thân mình như thể để hít một hơi thật sâu. Đầu của nó lao vào không trung, nhanh như một con rắn lục. Edith không nhìn thấy cái phi tiêu mà nó phun ra cho đến khi Voleta tóm lấy nó từ không trung cách mắt Iren không xa. Chiếc gai dài 15 cm có màu đen và được phủ một lớp gì đó sền sệt và có màu vàng. Voleta bất ngờ thả nó xuống, giũ các ngón tay và lau chúng vào áo khoác của mình.
 
 “Nó bỏng đấy,” cô bé nói.
 

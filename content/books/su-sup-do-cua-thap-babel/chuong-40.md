@@ -1,16 +1,16 @@
 *Phần II: Chim Sắt, Sâu Gang*
 
 # Từ Trong Bụng Quái Thú 3
+
 <div class="epigraph">
-  <p class="noindent">Chúng ta đã trỗi dậy từ những ống khói của lịch sử, chúng ta là muội than của đế quốc, là tro tàn của nỗi thống khổ. Thế nhưng các vị vua của Tháp lại muốn đổ lỗi cho chúng ta về trận đại hồng thủy này. Họ bảo chúng ta là làn khói đã châm ngòi cho ngọn lửa; chúng ta là tro tàn đã khiến cả thế giới bốc cháy.</p>
-  <p class="attribution">trích từ các bài giảng của Luc Marat (dịch từ tiếng Hoddish)</p>
+  <p class="noindent">Chúng ta đã trỗi dậy từ những ống khói của lịch sử, chúng ta là muội than của đế quốc, là tro tàn của nỗi thống khổ. Thế nhưng các vị vua của Tháp lại muốn đổ lỗi cho chúng ta về đám cháy lớn này. Họ bảo chúng ta là làn khói đã châm ngòi cho ngọn lửa; chúng ta là tro tàn đã khiến cả thế giới bốc cháy.<br/>—Trích từ các bài giảng của Luc Marat (dịch từ tiếng Hoddish)</p>
 </div>
 
 
-<hr class="scene-break"/>
+---
 
 <div class="epigraph">
-  <p class="noindent"><del>Một vị vua được vây quanh bởi những kẻ xu nịnh có thể cảm thấy an toàn, nhưng con ngỗng trong bữa tiệc cũng cảm thấy được cho ăn đầy đủ bởi gã đồ tể. Sự nịnh bợ nên bị trừng phạt giống như phản quốc, với một án tử hình chớp nhoáng và không nao núng, bởi vì nó tấn công vào đôi mắt của vị quân vương. Sự tâng bốc làm mù lòa một con người từ từ, nhưng mãi mãi. Ban phát tất cả</del></p>
+  <p class="noindent"><span class="st"><del>Một vị vua được vây quanh bởi những kẻ xu nịnh có thể cảm thấy an toàn, nhưng con ngỗng trong bữa tiệc cũng cảm thấy được cho ăn đầy đủ bởi gã đồ tể. Sự nịnh bợ nên bị trừng phạt giống như phản quốc, với một án tử hình chớp nhoáng và không nao núng, bởi vì nó tấn công vào đôi mắt của vị quân vương. Sự tâng bốc làm mù lòa một con người từ từ, nhưng mãi mãi. Ban phát tất cả</del></span></p>
 </div>
 
 Senlin đứng với phần gót chân trần chống chặt ở hai bên khung cửa của phòng chứa dụng cụ thoát nước. Việc phải thích ứng với độ nghiêng dốc đứng của boong tàu đã đè nặng lên các cơ lưng và cơ bụng của anh, biến những công việc vốn dĩ có thể tĩnh lặng thành một hoạt động đòi hỏi thể lực. Thật may mắn, cỗ máy Vua Phu Kiệu lúc này đang đứng yên và hoàn toàn im lặng, ngoại trừ tiếng tích tắc của hệ thống ống nước đang nguội dần.
@@ -21,11 +21,11 @@ Senlin đứng với phần gót chân trần chống chặt ở hai bên khung 
 
 Màn ra mắt không mấy vẻ vang của cỗ máy Vua Phu Kiệu đã đẩy Marat vào sự thương xót của cơn thịnh nộ do chính gã gây ra. Không ai được tha khỏi dòng mật đắng tuôn trào của gã. Sau khi trút xong những lời quở trách lên đầu ông Gedge vì những thất bại của một kỹ sư, Marat liền quay sang trút cơn giận dữ lên Senlin, quy kết rằng việc anh có mặt ở đài chỉ huy chính là nguyên nhân gây ra sự phân tâm gần như tai họa. Dù Senlin không rõ bản thân đã làm phân tâm ai hay bằng cách nào, anh vẫn đủ khôn ngoan để không tự bào chữa. Anh hiểu rằng những lời buộc tội được thốt ra trong cơn thịnh nộ xuất phát từ bằng chứng của cảm xúc chứ không phải từ bản chất của sự thật, và vì thế chúng là không thể tranh cãi. Khi Marat tuyên bố rằng Senlin vĩnh viễn bị cấm bước lên đài chỉ huy, tất cả những gì Tom có thể làm là cúi đầu chấp nhận.
 
-Nhưng việc bị loại khỏi buồng lái một cách bất ngờ này lại đặt ra một vấn đề lớn cho Senlin. Mặc dù bất kỳ ai trên tàu cũng có thể dễ dàng nhận ra thời điểm chiếc máy đào đang hoạt động—tiếng gầm rú và náo động đủ sức làm rung lập cập cả hàm răng của ai đó—thì việc xác định khoảng thời gian của bất kỳ đợt đào nào là điều bất khả thi. Một số đường hang khá dài khi cỗ máy đục xuyên qua các bức tường bên ngoài khổng lồ của Tháp; những cuộc đào bới khác thì ngắn ngủi khi cỗ máy Vua Phu Kiệu lao từ lối đi này sang lối đi khác của Đường Mòn Đen. Nếu Senlin và những kẻ đồng mưu muốn chôn vùi con quái vật này, họ sẽ cần phải kích hoạt quả bom khi cỗ máy đã chui sâu vào lòng Tháp, và để làm được điều đó, họ cần phải tiếp cận được đài chỉ huy.
+Nhưng việc bị loại khỏi buồng lái một cách bất ngờ này lại đặt ra một vấn đề lớn cho Senlin. Mặc dù bất kỳ ai trên tàu cũng có thể dễ dàng nhận ra thời điểm chiếc máy đào đang hoạt động—tiếng gầm rú và náo động đủ sức làm rung lập cập cả hàm răng của ai đó—thì việc xác định khoảng thời gian của bất kỳ đợt đào nào là điều bất khả thi. Một số đường hang khá dài khi cỗ máy đục xuyên qua các bức tường bên ngoài khổng lồ của Tháp; những cuộc đào bới khác thì ngắn ngủi khi cỗ máy Vua Phu Kiệu lao từ lối đi này sang lối đi khác của Con Đường Đen. Nếu Senlin và những kẻ đồng mưu muốn chôn vùi con quái vật này, họ sẽ cần phải kích hoạt quả bom khi cỗ máy đã chui sâu vào lòng Tháp, và để làm được điều đó, họ cần phải tiếp cận được đài chỉ huy.
 
 Trong lúc các ngón tay của Senlin đang tách lớp vỏ bọc khỏi đám gián điệp của Nhân Sư, tâm trí anh vẫn miên man tìm kiếm một giải pháp. Và thế là anh hoàn toàn bị cuốn vào suy nghĩ cho đến khi cỗ máy Vua Phu Kiệu đột ngột bắt đầu lắc lư và chao đảo bên dưới anh. Cỗ máy khoan khổng lồ lại gầm lên một lần nữa tựa như sóng vỗ vào vách đá. Họ lại tiếp tục di chuyển.
 
-Một sự hỗn loạn trong phòng họp sĩ quan khiến Senlin ngẩng phắt đầu lên. Những Người Thức Tỉnh của Marat đang cãi vã, không phải một cách bâng quơ như họ vẫn thường làm, mà là với vẻ khẩn cấp. Đã có chuyện xảy ra.
+Một sự hỗn loạn trong phòng họp sĩ quan khiến Senlin ngẩng phắt đầu lên. Những Người Canh Gác của Marat đang cãi vã, không phải một cách bâng quơ như họ vẫn thường làm, mà là với vẻ khẩn cấp. Đã có chuyện xảy ra.
 
 Bấu chặt lấy bệ cửa và tay quay cửa sập để giữ thăng bằng, Senlin rảo bước dọc theo hành lang hướng về phía khung cảnh hỗn loạn đang gầm rú của phòng họp sĩ quan.
 
@@ -45,7 +45,7 @@ Nhưng thiên tài của Vua Phu Kiệu lại chẳng hề ấn tượng. “Ồ
 
 “Chuyện gì đã xảy ra vậy?”
 
-Thornton lảo đảo đâm sầm vào chiếc bàn tròn khi hắn bước về phía cửa khoang tàu của mình. “Chúng đánh úp chúng ta trở tay không kịp. Cứ tưởng đó chỉ là một thị trấn nhỏ buồn ngủ. Mấy ngàn thổ dân, không có quân đội thường trực, không có pháo binh. Toàn là ủng cao su với vỏ đạn. <i>Vào rồi ra</i>, Luc đã bảo thế. <i>Nhanh gọn và dễ dàng.</i>” Senlin bước theo gã Người Thức Tỉnh có đôi tay cơ khí bằng bạc khi hắn khập khiễng bước đi trên cái cổ chân vẹo vọ để về khoang của mình. Bên trong, Thornton đặt chiếc bình gốm xuống chiếc rương đựng đồ trước khi ngã oằn lên giường tầng của hắn. Lò xo kêu cót két và lún sâu xuống dưới sức nặng khổng lồ của hắn. Hắn thò tay xuống dưới gối và rút ra một túi thuốc lá đã sờn. “Để tôi nói cho anh nghe, cái gọi là ‘nhanh gọn và dễ dàng’ lại đá đau điếng như một con la đấy.”
+Thornton lảo đảo đâm sầm vào chiếc bàn tròn khi hắn bước về phía cửa khoang tàu của mình. “Chúng đánh úp chúng ta trở tay không kịp. Cứ tưởng đó chỉ là một thị trấn nhỏ buồn ngủ. Mấy ngàn thổ dân, không có quân đội thường trực, không có pháo binh. Toàn là ủng cao su với vỏ đạn. <i>Vào rồi ra</i>, Luc đã bảo thế. <i>Nhanh gọn và dễ dàng.</i>” Senlin bước theo gã Người Canh Gác có đôi tay cơ khí bằng bạc khi hắn khập khiễng bước đi trên cái cổ chân vẹo vọ để về khoang của mình. Bên trong, Thornton đặt chiếc bình gốm xuống chiếc rương đựng đồ trước khi ngã oằn lên giường tầng của hắn. Lò xo kêu cót két và lún sâu xuống dưới sức nặng khổng lồ của hắn. Hắn thò tay xuống dưới gối và rút ra một túi thuốc lá đã sờn. “Để tôi nói cho anh nghe, cái gọi là ‘nhanh gọn và dễ dàng’ lại đá đau điếng như một con la đấy.”
 
 “Anh bị chặn đánh sao?”
 
@@ -89,17 +89,17 @@ Biết rằng câu trả lời của mình sẽ bị soi xét kỹ lưỡng, Sen
 
 Senlin vờ như đang trầm ngâm suy nghĩ về cái tên đó. “Ý anh là Edith hả? Tóc đen? Tay sắt? Cô ta ấy á?”
 
-Marat nhăn mặt. “Ừ, cô ta. Tôi cứ ngỡ hai người rất thân thiết chứ. Trông hai người đúng là như vậy khi còn chung chăn gối trong Vườn Thú Hoàng Kim của tôi đấy.”
+Marat nhăn mặt. “Ừ, cô ta. Tôi cứ ngỡ hai người rất thân thiết chứ. Trông hai người đúng là như vậy khi anh còn trú ngụ trong Vườn Thú Vàng của tôi đấy.”
 
 Senlin nhăn mặt. “Chắc anh cũng biết là cô ấy đã nẫng tay trên chức vụ của tôi chứ? Giật lấy nó ngay trước mũi tôi đấy. Lẽ ra tôi phải làm thuyền trưởng của tàu <i>State of Art</i>, nhưng cô ấy… chà, cô ấy đã chơi xấu sau lưng tôi. Nói với Nhân Sư rằng tôi là kẻ không đáng tin cậy, là một người lãnh đạo tồi. Lúc đó tôi cứ tưởng chúng tôi là bạn bè cơ đấy.”
 
 “Và bây giờ thì sao?” Marat dường như dịch chuyển lại cái nắm tay đối với thứ gì đó mà gã đang cầm giấu sau lưng.
 
-“Chà, giờ thì tôi nhận ra sự tham vọng vốn dĩ chỉ chừa chỗ cho một người duy nhất mà thôi. Nếu sự tham vọng mà có thể chia sẻ được, thì giống loài của chúng ta đã ở một vị thế tốt hơn nhiều rồi!” Nụ cười của Senlin thắt lại khi nhận ra Marat không hề thích cái hàm ý đó. Kẻ cuồng tín dường như không đánh giá cao cái quan niệm cho rằng một thế giới tốt đẹp hơn thậm chí là có thể hình dung được nếu nằm ngoài sự can thiệp của gã. Senlin vội vã nói tiếp: “Nhưng sự trả thù thì lại có tính cộng đồng đấy chứ, phải không nào? Ngay cả khi anh và tôi có tranh đua xem ai căm ghét Nhân Sư nhiều hơn đi nữa, thì cả hai chúng ta đều sẽ là người chiến thắng nếu ông ta phải chịu đau khổ và bỏ mạng.”
+“Chà, giờ thì tôi nhận ra sự tham vọng vốn dĩ chỉ chừa chỗ cho một người duy nhất mà thôi. Nếu sự tham vọng mà có thể chia sẻ được, thì giống loài của chúng ta đã ở một vị thế tốt hơn nhiều rồi!” Nụ cười của Tom thắt lại khi nhận ra Marat không hề thích cái hàm ý đó. Kẻ cuồng tín dường như không đánh giá cao cái quan niệm cho rằng một thế giới tốt đẹp hơn thậm chí là có thể hình dung được nếu nằm ngoài sự can thiệp của gã. Senlin vội vã nói tiếp: “Nhưng sự trả thù thì lại có tính cộng đồng đấy chứ, phải không nào? Ngay cả khi anh và tôi có tranh đua xem ai căm ghét Nhân Sư nhiều hơn đi nữa, thì cả hai chúng ta đều sẽ là người chiến thắng nếu ông ta phải chịu đau khổ và bỏ mạng.”
 
 Marat nheo mắt nhìn anh đầy suy tư và đẩy không khí qua lại giữa hai bên má giống như một chiếc đòn bẩy bập bênh. Senlin chỉ có thể cầu mong màn trình diễn của mình vừa rồi đã đủ sức thuyết phục.
 
-Sau một thoáng, Marat đưa bàn tay từ đằng sau lưng vòng ra phía trước. Senlin suýt chút nữa không kìm được mà rụt người lại. Một chiếc bút máy có nắp đang nằm gọn trong lòng bàn tay của kẻ cuồng tín; phần thân bằng bạc phúng phính được chạm trổ những vòng vàng, và Senlin phát hiện ra rằng một trong số đó có khắc dòng chữ: KỶ NIỆM THĂNG CỨC CỦA TRUNG TÁ EDMUND H. PAPPERMAN TỪ NGƯỜI EM GÁI YÊU QUÝ CORDELIA W. P.
+Sau một thoáng, Marat đưa bàn tay từ đằng sau lưng vòng ra phía trước. Senlin suýt chút nữa không kìm được mà rụt người lại. Một chiếc bút máy có nắp đang nằm gọn trong lòng bàn tay của kẻ cuồng tín; phần thân bằng bạc phúng phính được chạm trổ những vòng vàng, và Senlin phát hiện ra rằng một trong số đó có khắc dòng chữ: K<span class="small-caps">Ỷ</span> N<span class="small-caps">IỆM</span> T<span class="small-caps">HĂNG</span> C<span class="small-caps">ỨC</span> C<span class="small-caps">ỦA</span> T<span class="small-caps">RUNG</span> T<span class="small-caps">Á</span> E<span class="small-caps">DMUND</span> H<span class="small-caps">.</span> P<span class="small-caps">APPERMAN</span> T<span class="small-caps">Ừ</span> N<span class="small-caps">GƯỜI</span> E<span class="small-caps">M</span> G<span class="small-caps">ÁI</span> Y<span class="small-caps">ÊU</span> Q<span class="small-caps">UÝ</span> C<span class="small-caps">ORDELIA</span> W<span class="small-caps">.</span> P<span class="small-caps">.</span>
 
 “Đôi khi, do quá nôn nóng muốn nhổ tận gốc lũ gián điệp của Nhân Sư, đám tay chân của tôi lại mang về những món đồ vô hại. Tôi nghĩ anh nên có một dụng cụ tốt hơn cho công việc hằng đêm của mình.”
 
@@ -123,15 +123,15 @@ Senlin thoáng tỏ ra lúng túng, nhưng vẫn cố chấp. “Anh có thể t
 
 “Kỹ năng hàng hải của anh thế nào?”
 
-“Tôi nắm vững các nguyên lý vật lý và có thể học cách sử dụng các dụng cụ. Tôi đã tự chế một chiếc thước đo độ từ gỗ vụn và dùng nó để vượt qua hàng dặm Đường Mòn Đen. Tôi chẳng thiếu kinh nghiệm làm việc dưới áp lực đâu. Xin anh đấy, Luc. Bình chứa đã đầy chín mươi hai phần trăm rồi. Chừng đó chắc chắn là đủ. Và nếu chưa đủ, tôi có thể đập thêm nhiều bướm đêm do thám cơ khí vào thời gian rảnh.”
+“Tôi nắm vững các nguyên lý vật lý và có thể học cách sử dụng các dụng cụ. Tôi đã tự chế một chiếc thước đo độ từ gỗ vụn và dùng nó để vượt qua hàng dặm Con Đường Đen. Tôi chẳng thiếu kinh nghiệm làm việc dưới áp lực đâu. Xin anh đấy, Luc. Bình chứa đã đầy chín mươi hai phần trăm rồi. Chừng đó chắc chắn là đủ. Và nếu chưa đủ, tôi có thể đập thêm nhiều bướm đêm do thám cơ khí vào thời gian rảnh.”
 
-Marat có vẻ xuôi theo ý tưởng này, dù gã vẫn chưa hoàn toàn bị thuyết phục. “Anh cảm thấy thế nào về việc giẫm đạp lên lũ phu kiệu khổ sai?”
+Marat có vẻ xuôi theo ý tưởng này, dù gã vẫn chưa hoàn toàn bị thuyết phục. “Anh cảm thấy thế nào về việc giẫm đạp lên lũ phu hồ?”
 
 “Tôi xin lỗi, anh nói gì cơ?”
 
-“Một trong những hậu quả của việc bị đuổi khỏi tuyến đường công cộng là giờ đây chúng ta không còn cách nào khác ngoài việc phá vỡ và đôi khi phải di chuyển dọc theo Đường Mòn Đen. Đã và sẽ tiếp tục có thương vong, tôi e là vậy.”
+“Một trong những hậu quả của việc bị đuổi khỏi tuyến đường công cộng là giờ đây chúng ta không còn cách nào khác ngoài việc phá vỡ và đôi khi phải di chuyển dọc theo Con Đường Đen. Đã và sẽ tiếp tục có thương vong, tôi e là vậy.”
 
-“Còn tất cả những phu kiệu khổ sai sẽ phải bỏ mạng nếu anh để bản thân bị lay chuyển khỏi mục tiêu thì sao? Khi lửa bén đến một trang trại, người nông dân chẳng phải sẽ đốt một phần hoa màu của mình để tạo ra rào cản và cứu phần còn lại hay sao? Chúng ta cũng phải hành động như vậy. Những cái chết mà chúng ta gây ra hôm nay sẽ ngăn chặn một tổn thất lớn hơn rất nhiều vào ngày mai.”
+“Còn tất cả những phu hồ sẽ phải bỏ mạng nếu anh để bản thân bị lay chuyển khỏi mục tiêu thì sao? Khi lửa bén đến một trang trại, người nông dân chẳng phải sẽ đốt một phần hoa màu của mình để tạo ra rào cản và cứu phần còn lại hay sao? Chúng ta cũng phải hành động như vậy. Những cái chết mà chúng ta gây ra hôm nay sẽ ngăn chặn một tổn thất lớn hơn rất nhiều vào ngày mai.”
 
 Cơ mày nhướng lên của Marat ra hiệu rằng gã đã tìm được câu trả lời chính xác. Gã chép miệng rồi nói: “Thế này nhé Tom, tạm thời tôi sẽ phong anh làm hoa tiêu thứ hai của mình. Nhưng tôi cảnh cáo anh, khi chúng ta xuất hiện trước mặt các thuyền viên, tôi sẽ không xưng hô thân mật với anh thế này đâu. Không đùa cợt. Không tranh cãi. Chỉ có sự phục tùng nhanh chóng thôi.”
 
@@ -143,13 +143,14 @@ Anh luôn có biệt tài giải quyết một vấn đề bằng cách tạo ra
 
 Ngay khi Senlin đang suy ngẫm về điều này, Thornton bắt đầu ọc ọc và ho sặc sụa trên giường của hắn. Hắn có vẻ như đang nghẹn thở. Nhìn thấy bọt nâu đọng lại ở khóe miệng hắn, Senlin bèn lật tên bợm nhậu nằm nghiêng sang một bên, một nỗ lực ngốn cạn toàn bộ sức lực của anh. Với vẻ mặt nhăn nhó đầy quyết tâm, anh móc cục thuốc lá bám chặt ở cổ họng Thornton ra.
 
-Senlin búng cục đờm đen xuống sàn rồi lau ngón tay lên ga giường. Anh tận hưởng một thoáng phấn khích vì sự ưu việt về mặt đạo đức của mình khi cứu được một sinh linh thảm hại như vậy, trước khi nhớ lại cả thỏa thuận mà anh vừa đạt được lẫn âm mưu đang diễn ra của mình. Anh sẽ giẫm đạp lên những phu kiệu khổ sai vô tội nếu điều đó đưa anh đến gần hơn với mục tiêu phá hoại cỗ máy Vua Phu Kiệu, một hành động sẽ dẫn đến cái chết của tất cả mọi người trên tàu.
+Senlin búng cục đờm đen xuống sàn rồi lau ngón tay lên ga giường. Anh tận hưởng một thoáng phấn khích vì sự ưu việt về mặt đạo đức của mình khi cứu được một sinh linh thảm hại như vậy, trước khi nhớ lại cả thỏa thuận mà anh vừa đạt được lẫn âm mưu đang diễn ra của mình. Anh sẽ giẫm đạp lên những phu hồ vô tội nếu điều đó đưa anh đến gần hơn với mục tiêu phá hoại cỗ máy Vua Phu Kiệu, một hành động sẽ dẫn đến cái chết của tất cả mọi người trên tàu.
 
 Anh nhanh chóng tìm lý do để biện minh cho sự cần thiết của những thương vong bất đắc dĩ này, nhưng anh không thể không nhận ra rằng mọi lời bào chữa mà anh đưa ra lại kỳ lạ thay rất giống với những lý lẽ mà Marat dùng để biện hộ cho sự tàn bạo của chính mình.
 
 Senlin tự ngạc nhiên vì lương tâm của mình ngày càng trở nên rạch ròi đến mức cáo già, và lúc nào cũng bênh vực cho một vị khách hàng khát máu nhường ấy.
 
-<hr class="scene-break"/>
+
+---
 
 Trở về giường của mình, Senlin nằm với phần gót bàn tay ấn chặt vào đôi mắt.
 
@@ -157,7 +158,7 @@ Anh không thể tin rằng Edith đã ra đi. Hình bóng cô vẫn còn rất 
 
 Senlin cảm thấy giống như kẻ tìm mãi không thấy túi tiền của mình, vẫn tiếp tục vỗ vào những chiếc túi trống rỗng. Cứ như thể sự hoài nghi từng có thể cứu vãn được một mất mát vậy.
 
-Ý nghĩ của anh bay về những ngày tháng hạnh phúc hơn, trở về quãng thời gian bất tận và đôi khi nhàn rỗi trên tàu Mây Đá khi họ tận hưởng bầu bạn tốt, những tiếng cười sảng khoái và cả sự sắp xếp chỗ ngủ đầy ngượng ngùng. Họ đã trở nên khéo léo thế nào trong việc giả vờ điếc đặc! Edith không nghe thấy anh lẩm bẩm chửi rủa sách vở hay ngáy vang qua bức vách mỏng của phòng hải đồ, và Senlin cũng chẳng nghe thấy cô lầm bầm một mình, cả trong lẫn ngoài những giấc mơ. Đó là một sự điếc lác lịch sự mà đôi khi họ phá vỡ khi chẳng tài nào ngủ được. Khi ấy, họ nằm trên giường và trò chuyện xuyên qua bức tường trong lúc gió thổi vù vù qua lớp vỏ tàu rỗng tuếch giống như tiếng sáo.
+Ýnghĩ của anh bay về những ngày tháng hạnh phúc hơn, trở về quãng thời gian bất tận và đôi khi nhàn rỗi trên tàu <i>Stone Cloud</i> khi họ tận hưởng bầu bạn tốt, những tiếng cười sảng khoái và cả sự sắp xếp chỗ ngủ đầy ngượng ngùng. Họ đã trở nên khéo léo thế nào trong việc giả vờ điếc đặc! Edith không nghe thấy anh lẩm bẩm chửi rủa sách vở hay ngáy vang qua bức vách mỏng của phòng hải đồ, và Senlin cũng chẳng nghe thấy cô lầm bầm một mình, cả trong lẫn ngoài những giấc mơ. Đó là một sự điếc lác lịch sự mà đôi khi họ phá vỡ khi chẳng tài nào ngủ được. Khi ấy, họ nằm trên giường và trò chuyện xuyên qua bức tường trong lúc gió thổi vù vù qua lớp vỏ tàu rỗng tuếch giống như tiếng sáo.
 
 Hiếm khi cuộc trò chuyện của họ chuyển hướng sang lịch sử của chính mình. Việc bàn về quá khứ dường như là hành động thách thức số phận, thế nên họ điểm lại hàng ngàn chứng bệnh của con tàu già cỗi: những giằng néo đang mục nát, bể chứa nước rò rỉ, lũ mối trong hầm tàu…
 
@@ -185,21 +186,22 @@ Khoanh tay dưới đầu, Senlin đáp: “Tôi sẽ dạy cái gì đây? Môn
 
 Senlin nhếch mép cười với những tấm ván trần trơ trụi. “À. Vậy ra đây là hệ quả của việc suy dinh dưỡng đang lên tiếng à?”
 
-Cô ngáp dài và giọng nói mang theo một vẻ thành thật đầy ngái ngủ. “Có lẽ tôi đã quen với tầm nhìn ngắn hạn, sống qua ngày đoạn tháng rồi. Viễn cảnh cứ phải ám ảnh về tương lai quá mức xem chừng có vẻ hơi, tôi cũng không biết nữa, ngây thơ chừng nào. Chắc chắn là Tháp Babel đã làm lệch lạc ý thức thận trọng của tôi rồi.” Cô lại ngáp dài lần nữa. “Tất cả những gì tôi biết là tôi rất biết ơn ngày hôm nay, và tôi chấp nhận rằng có lẽ sẽ chẳng có màn biểu diễn encore nào nữa đâu.”
+Cô ngáp dài và giọng nói mang theo một vẻ thành thật đầy ngái ngủ. “Có lẽ tôi đã quen với tầm nhìn ngắn hạn, sống qua ngày đoạn tháng rồi. Viễn cảnh cứ phải ám ảnh về tương lai quá mức xem chừng có vẻ hơi, tôi cũng không biết nữa, <i>ngây thơ chừng nào</i>. Chắc chắn là Tháp Babel đã làm lệch lạc ý thức thận trọng của tôi rồi.” Cô lại ngáp dài lần nữa. “Tất cả những gì tôi biết là tôi rất biết ơn ngày hôm nay, và tôi chấp nhận rằng có lẽ sẽ chẳng có màn biểu diễn encore nào nữa đâu.”
 
 “Tất cả những cuốn sách phiêu lưu mà tôi từng đọc, cô có biết điểm chung sai lầm của chúng là gì không? Bản chất của sự sinh tồn. Những người hùng sống sót sau thử thách luôn bước ra khỏi chặng đường đó mà không hề thay đổi. Có lẽ họ mang theo một vết sẹo nhỏ xinh trên má hay một chòm tóc bạc hợp mốt. Nhưng về bản chất, trong mọi khía cạnh quan trọng, họ xuất hiện y hệt như trước đây.” Senlin tặc lưỡi và lắc đầu trên gối. “Tuy nhiên, thực tế lại không phải như vậy đúng không? Sự sinh tồn biến cô thành một kẻ xa lạ với chính mình.”
 
 “Vậy thì chúng ta có thể cùng nhau làm những kẻ xa lạ.”
 
-Senlin giơ tay lên thành giường và gõ ra ký hiệu quen thuộc của họ gồm mạnh, nhẹ, mạnh—một điệu gõ đơn giản đã mang ý nghĩa là <i>chúc ngủ ngon</i> và <i>anh rất mừng vì có em ở gần bên</i> và <i>xin đừng rời đi</i> cùng hàng trăm thứ khác mà họ vẫn chưa tìm được từ ngữ hay dũng khí để thốt lên.
+Tom giơ tay lên thành giường và gõ ra ký hiệu quen thuộc của họ gồm mạnh, nhẹ, mạnh—một điệu gõ đơn giản đã mang ý nghĩa là <i>chúc ngủ ngon</i> và <i>anh rất mừng vì có em ở gần bên</i> và <i>xin đừng rời đi</i> cùng hàng trăm thứ khác mà họ vẫn chưa tìm được từ ngữ hay dũng khí để thốt lên.
 
-<hr class="scene-break"/>
+
+---
 
 <div class="epigraph">
-  <p class="noindent"><del>tất cả bằng chứng đều tựa như những vật phẩm của vị giác, giống như thứ trái cây chưa được kiểm chứng nơi hoang dã; và đúng như những con người tiên phong từng nếm thử loại trái cây mới lạ chốn sa mạc ấy, những vĩ nhân rồi cũng sẽ phát hiện ra rằng có những hư cấu sẽ đầu độc ông ta và có những hư cấu sẽ cứu rỗi ông ta. Nếu một hư cấu là trung thực, nếu nó được kiểm duyệt bởi</del></p>
+  <p class="noindent"><span class="st"><del>tất cả bằng chứng đều tựa như những vật phẩm của vị giác, giống như thứ trái cây chưa được kiểm chứng nơi hoang dã; và đúng như những con người tiên phong từng nếm thử loại trái cây mới lạ chốn sa mạc ấy, những vĩ nhân rồi cũng sẽ phát hiện ra rằng có những hư cấu sẽ đầu độc ông ta và có những hư cấu sẽ cứu rỗi ông ta. Nếu một hư cấu là trung thực, nếu nó được kiểm duyệt bởi</del></span></p>
 </div>
 
-Senlin tỉnh dậy trong tư thế gục đầu bên chiếc bồn rửa đang thoát nước, với mùi hăng nồng nặc của tinh chất Huyết Thời Gian bám chặt trong mũi.
+Senlin tỉnh dậy trong tư thế gục đầu bên chiếc bồn rửa đang thoát nước, với mùi hăng nồng nặc của tinh chất bám chặt trong mũi.
 
 Má anh nhức nhối vì phần thép lạnh ngắt; một bên chân tê cứng như thể bị nhồi đầy rơm rạ đâm chích. Anh không tài nào đoán được bây giờ là mấy giờ, nhưng dựa vào tiếng vo ve từ đằng xa của các tuabin và sự tĩnh mịch của phòng họp sĩ quan ở phía sau, anh đoán chắc trời đã khuya lắm rồi. Ca làm việc thứ hai của anh ở buồng lái sẽ sớm bắt đầu. Càu nhàu trước ý nghĩ đó, anh đứng dậy và suýt ngã quỵ bởi cái chân tê dại của mình.
 
@@ -215,29 +217,30 @@ Trải nghiệm của Senlin tại buồng lái của cỗ máy Vua Phu Kiệu v
 
 Nhưng ngay khoảnh khắc họ khởi hành và các mệnh lệnh bắt đầu đổ về, tất cả các mặt đồng hồ đang mỉm cười đều nheo mắt lại và các cần gạt liền bĩu môi chế nhạo anh, một kẻ giả mạo! Đồ ngốc! Khi người giữ bánh lái hỏi về tọa độ, Senlin trước tiên chết trân, rồi lắp bắp phun ra một đống các con số và hiệu chỉnh rối rắm: “Sáu mươi lăm… ừm, năm mươi sáu. Chỉ là con số thứ hai thôi. Ý tôi là, một trăm năm mươi sáu… ý tôi là, <i>một trường hợp duy nhất</i> của con số năm mươi sáu.” Thật là bất khả thi để tập trung khi thế giới thì kêu lách cách và máy khoan thì gầm rú. Anh liên tục phải được hướng dẫn hết lần này đến lần khác về vị trí của từng dụng cụ cũng như phương pháp để giải mã âm cao kỳ lạ của kim đồng hồ. Đôi khi, khi đang tìm kiếm tọa độ, anh áp mắt vào thấu kính của ống ngắm góc rộng, và tất nhiên, chẳng thấy gì cả. Chẳng có đường chân trời, chẳng có phong cảnh. Chỉ là một không gian tối đen vô tận.
 
-Đến lúc người hoa tiêu yêu cầu đếm ngược đến điểm mốc tiếp theo, Senlin bấn loạn đến mức thốt lên rằng: “Mười bốn thước, mười ba, mười hai… mười, mười một… mười…” Dường như là một phép màu nhỏ khi anh đã không thốt tiếp lên là mười… mười.
+Đến lúc người hoa tiêu yêu cầu đếm ngược đến điểm mốc tiếp theo, Senlin bấn loạn đến mức thốt lên rằng: “Mười bốn mét, mười ba, mười hai mươi, mười một mươi…” Dường như là một phép màu nhỏ khi anh đã không thốt tiếp lên là mười mươi.
 
 Cơn nhục nhã cứ thế tiếp diễn mãi. Nếu anh không bị buộc chặt vào ghế và lơ lửng ở một góc độ nguy hiểm trong căn phòng đầy những mép thép, có lẽ anh đã tìm cách trốn chạy. Cảnh ngộ lúc đó chẳng cho phép gì hơn ngoài việc cắn răng chịu đựng.
 
 Và cũng phải công nhận rằng, trong suốt ca làm việc của mình, anh đã có sự tiến bộ khiêm tốn. Ít ra thì anh cũng nhớ lại cách đếm số, và bắt đầu ghi nhớ tầm quan trọng đặc biệt của từng mặt đồng hồ không được đánh dấu.
 
-Thế nhưng, ngay khoảnh khắc mọi chuyện kết thúc, và cỗ máy Vua Phu Kiệu dừng lại trong trạng thái nửa nhô lên bên ngoài một trạm gác Đường Mòn Đen vừa mới bỏ hoang, Tom liền lui về bồn rửa của mình, bề ngoài là để đập một mẻ côn trùng mới, nhưng thực chất là để tránh khỏi sự soi mói của Marat. Và trên chiếc ghế đẩu cứng nhắc ấy, anh cứ ẩn mình qua buổi lễ tôn sùng khó hiểu, qua bữa tối, và qua buổi tiếp khách tối thường lệ với tên cuồng tín trong tư thất của gã. Tom đập vỡ từng con ruồi phục vụ cơ khí này đến con khác, cứ như thể thêm vài giọt chất lỏng có thể chuộc lỗi cho anh. Anh làm việc miệt mài cho đến khi chìm vào giấc ngủ, hoàn toàn không cần sự cho phép hay để ý nào của chính mình.
+Thế nhưng, ngay khoảnh khắc mọi chuyện kết thúc, và cỗ máy Vua Phu Kiệu dừng lại trong trạng thái nửa nhô lên bên ngoài một trạm gác Con Đường Đen vừa mới bỏ hoang, Tom liền lui về bồn rửa của mình, bề ngoài là để đập một mẻ côn trùng mới, nhưng thực chất là để tránh khỏi sự soi mói của Marat. Và trên chiếc ghế đẩu cứng nhắc ấy, anh cứ ẩn mình qua buổi lễ tôn sùng khó hiểu, qua bữa tối, và qua buổi tiếp khách tối thường lệ với tên cuồng tín trong tư thất của gã. Tom đập vỡ từng con ruồi phục vụ cơ khí này đến con khác, cứ như thể thêm vài giọt chất lỏng có thể chuộc lỗi cho anh. Anh làm việc miệt mài cho đến khi chìm vào giấc ngủ, hoàn toàn không cần sự cho phép hay để ý nào của chính mình.
 
-<hr class="scene-break"/>
+
+---
 
 Vừa đi khập khiễng trên một bàn chân tê cứng dọc theo hành lang trống trải hướng về phía khoang ngủ thoáng đãng hơn, Senlin tự hỏi bên nào sẽ thắng trong cuộc chiến trên chiếc giường: cơn kiệt sức buồn ngủ hay sự lúng túng đang vực dậy tinh thần của anh. Rồi anh thấy cửa xưởng của ông Gedge đang mở toang, và cả sự mệt mỏi lẫn sự xấu hổ đều bị thay thế bởi sự tò mò. Một ánh sáng ấm áp và mờ ảo như tàn tro của một ngọn lửa trại lọt vào hành lang tối tăm. Khi Senlin giảm tốc độ, anh nghe thấy những tiếng nói trầm ngầm, và anh nhận ra nhịp điệu giọng nói ngay lập tức: ai đó đang đọc sách lớn tiếng.
 
 Hầu như đinh ninh rằng mình sẽ phải đối mặt với những tiếng hét, tiếng súng, hoặc tệ hơn thế, Senlin ló đầu nhìn quanh mép cánh cửa bị cấm ra vào.
 
-Một hiệp sĩ kỳ dị trong bộ giáp đen xỉn màu đứng lù lù ngay bên trong cửa. Gã cao tới tám feet và bề ngang ở vai rộng gần bằng một nửa, với đôi chân gầy guộc mềm mại như cành liễu và đôi bàn chân giống loài chim, mỗi bàn có ba ngón dài thuôn nhọn. Tấm khiên che mặt của gã có phần chỏm giống như loài chim sa mạc và cái mỏ của một loài chim săn mồi.
+Một hiệp sĩ kỳ dị trong bộ giáp đen xỉn màu đứng lù lù ngay bên trong cửa. Gã cao tới 2,4 m và bề ngang ở vai rộng gần bằng một nửa, với đôi chân gầy guộc mềm mại như cành liễu và đôi bàn chân giống loài chim, mỗi bàn có ba ngón dài thuôn nhọn. Tấm khiên che mặt của gã có phần chỏm giống như loài chim sa mạc và cái mỏ của một loài chim săn mồi.
 
 Senlin cảm thấy vô cùng hoảng sợ trước hình ảnh của tên hiệp sĩ đến mức anh không nhận ra việc đọc sách đã dừng lại cho đến khi người đọc trước đó, với giọng nói giờ đây đã rõ ràng, cất lời với anh. “Có ai ở đó phải không?” Luc Marat hỏi.
 
 “Chỉ là tôi thôi, Tom. Tôi đang trên đường đi ngủ thì nghe thấy tiếng người.” Senlin tiếp tục trân trân nhìn vị hiệp sĩ có khuôn mặt quạ và chiếc rìu chiến hiểm ác của gã trong lúc lắng nghe tiếng lạch cạch quen thuộc từ bước chân đang đến gần của Marat.
 
-Nhô người ra nhìn, Marat mỉm cười trước vẻ đứng hình của Senlin. “À, tôi thấy anh đã gặp Ngài Khoác Lác rồi đấy,” Marat vừa nói vừa vẫy tay về phía bộ giáp. Tấm giáp ngực của gã tròn vo như một cái lò sưởi bụng phệ, và đôi tay của gã giống như những piston: thon nhỏ ở chỗ giáp với vai và phình to như cái trống ở phía trên găng tay, một trong số đó đang cầm một cây giáo xà mâu mang đầu rìu hoang dã và tua tủa gai góc như túi trứng của một con cá đuối.
+Nhô người ra nhìn, Marat mỉm cười trước vẻ đứng hình của Senlin. “À, tôi thấy anh đã gặp Mr. Grudge rồi đấy,” Marat vừa nói vừa vẫy tay về phía bộ giáp. Tấm giáp ngực của gã tròn vo như một cái lò sưởi bụng phệ, và đôi tay của gã giống như những piston: thon nhỏ ở chỗ giáp với vai và phình to như cái trống ở phía trên găng tay, một trong số đó đang cầm một cây giáo xà mâu mang đầu rìu hoang dã và tua tủa gai góc như túi trứng của một con cá đuối.
 
-“Ngài Khoác Lác?”
+“Mr. Grudge?”
 
 “Dù sao thì tôi cũng gọi hắn như thế. Gedge không thích điều đó.” Marat gõ nhẹ vào tấm giáp ngực của bộ giáp bằng gáy của một cuốn sách. Miếng kim loại phát ra tiếng kêu đục ngầu như một cái thùng dầu rỗng. “Hắn định mặc bộ này khi đi giết Nhân Sư.”
 
@@ -245,21 +248,21 @@ Nhô người ra nhìn, Marat mỉm cười trước vẻ đứng hình của Se
 
 “Khoa trương á? Có lẽ hắn có hơi làm quá, nhưng vì Nhân Sư không ban cho hắn một tấm giáp ngực hay một thứ vũ khí nào, Gedge cảm thấy bắt buộc phải tự chế lấy một bộ. Tôi không biết hắn đã nhắc đến chuyện này trước đây chưa, nhưng ông Gedge nhà chúng ta quả là một kẻ rất thông minh.”
 
-Senlin cười khẩy qua mũi. “Thực ra hắn đã nhắc đến rồi. Thôi, chúc Luc ngủ ngon, và chúc cả Ngài Khoác Lác ngủ ngon nhé.” Senlin cúi đầu chào bộ giáp đang lù lù hiện diện.
+Senlin cười khẩy qua mũi. “Thực ra hắn đã nhắc đến rồi. Thôi, chúc Luc ngủ ngon, và chúc cả Mr. Grudge ngủ ngon nhé.” Senlin cúi đầu chào bộ giáp đang lù lù hiện diện.
 
 “Đợi một chút đã. Anh thực sự không muốn xem thứ đằng sau ô cửa sập trông thế nào sao? Gedge đang ngủ rồi mà, anh biết đấy. Nào, Tom. Tôi biết anh rất muốn ngó một cái mà.” Marat giơ một ngón tay lên miệng để ra hiệu giữ bí mật và dẫn đường mà không đợi xem Senlin có đi theo hay không. Dĩ nhiên là anh có theo sau.
 
 Xưởng của Gedge dài và hẹp như nhà bếp trên tàu thủy, và cũng giống như trên tàu, Gedge đã tận dụng không gian một cách rất khôn ngoan. Một chiếc bàn làm việc dài chiếm trọn bức tường phía trong và ngập tràn những dụng cụ khó hiểu, các bộ truyền động cùng những thiết bị mới lắp ráp được một nửa, bao gồm cả bàn chân bị thương của Thornton mà Gedge vừa mới thay thế xong. Những chiếc tủ đang kêu rừ rừ nâng đỡ những chiếc ăng-ten phân nhánh đang tung bay những dải lụa chớp sáng đã được thuần hóa. Đôi mắt đỏ và vàng của các đi-ốt phát sáng từ bên dưới gầm bàn, đi kèm với những âm thanh sền sệt như đầm lầy của các máy bơm và tiếng rít của hệ thống thủy lực. Phía bên kia lối đi hẹp, bức tường phía trong chật cứng các kệ chứa đồ đang tràn ngập dây điện, ống nước và phế liệu. Sự bừa bộn rõ mồn một này gợi cho Senlin nhớ đến chiếc bàn làm việc của Nhân Sư, mặc dù anh không chắc sự lộn xộn này là một sự tri ân hay chỉ là một đặc điểm chung của thiên tài.
 
-Ở tận cùng của phòng làm việc là một cỗ máy phát điện kỳ lạ cạo sát trần nhà và chạm tới cả hai bức tường. Bất chấp sự chật chội này, vẻ đẹp điêu khắc của nó vẫn không hề bị lu mờ. Về hình dáng, nó gợi cho Senlin nhớ đến một cỗ máy khâu khổng lồ. Một chiếc bánh xe có nhiều nan hoa tinh xảo nằm tựa sát vào một cánh tay nằm ngang, uốn lượn như cổ thiên nga, cong qua hai piston có vỏ bọc bằng thủy tinh, mỗi chiếc đều có rãnh giống như một chiếc gậy lấy mật ong. Các bể chứa được đánh bóng đứng thành một hàng bên dưới cánh tay, và chính ở mặt trước của chiếc bể chứa ở vị trí đầu tiên, Senlin đã phát hiện ra một ống hút dài có vỏ bọc bằng thép, bị cắt ngang bởi một tia sáng màu đỏ thẫm.
+Ởtận cùng của phòng làm việc là một cỗ máy phát điện kỳ lạ cạo sát trần nhà và chạm tới cả hai bức tường. Bất chấp sự chật chội này, vẻ đẹp điêu khắc của nó vẫn không hề bị lu mờ. Về hình dáng, nó gợi cho Senlin nhớ đến một cỗ máy khâu khổng lồ. Một chiếc bánh xe có nhiều nan hoa tinh xảo nằm tựa sát vào một cánh tay nằm ngang, uốn lượn như cổ thiên nga, cong qua hai piston có vỏ bọc bằng thủy tinh, mỗi chiếc đều có rãnh giống như một chiếc gậy lấy mật ong. Các bể chứa được đánh bóng đứng thành một hàng bên dưới cánh tay, và chính ở mặt trước của chiếc bể chứa ở vị trí đầu tiên, Senlin đã phát hiện ra một ống hút dài có vỏ bọc bằng thép, bị cắt ngang bởi một tia sáng màu đỏ thẫm.
 
-Anh hạ giọng nói nhỏ: “Tinh chất Huyết Thời Gian. Đợi đã. Đợi đã, <i>đây</i> chính là thứ mà tôi đã và đang làm đầy phải không? Đây là nơi mà những giọt rỉ ra từ tất cả những con bọ bị nứt vỡ đó đã chảy xuống.” Senlin chờ Marat trả lời, nhưng gã cuồng tín chỉ nhếch mép cười và nhún đôi vai lực lưỡng của mình. Hắn rất thích chơi trò ú tim, Senlin nghĩ. “Nó là cái gì vậy?”
+Anh hạ giọng nói nhỏ: “Tinh chất. Đợi đã. Đợi đã, <i>đây</i> chính là thứ mà tôi đã và đang làm đầy phải không? Đây là nơi mà những giọt rỉ ra từ tất cả những con bọ bị nứt vỡ đó đã chảy xuống.” Senlin chờ Marat trả lời, nhưng gã cuồng tín chỉ nhếch mép cười và nhún đôi vai lực lưỡng của mình. Hắn rất thích chơi trò ú tim, Senlin nghĩ. “Nó là cái gì vậy?”
 
-Vẫn thì thầm, Marat đáp: “Tôi gọi nó là chiếc thuyền cứu sinh. Nhưng ông Gedge gọi nó là chiếc Ardennes.”
+Vẫn thì thầm, Marat đáp: “Tôi gọi nó là chiếc thuyền cứu sinh. Nhưng Mr. Grudge gọi nó là chiếc Ardennes.”
 
 Senlin lầm bầm: “Thật không thể tin nổi,” khi một chuyển động nhẹ nhàng phía sau Marat thu hút ánh nhìn của anh. Cuộn tròn ở đó giữa cỗ tuabin đầy gợi cảm và phần cuối của các kệ hàng, đôi tay bị bó chặt của Delyth trôi dạt như một người đang tắm trong làn nước trong vắt như pha lê. Senlin kịp kìm lại tiếng kêu hoảng hốt trước khi nó thốt ra. Sự quen thuộc hầu như không làm cho diện mạo của ả bớt phần kinh ngạc. Anh đã không gặp lại ả kể từ khi ả gầm giận dữ vào bức tường phòng bệnh và Gedge lấp đầy chiếc bong bóng của ả bằng một thứ sương mù gây tê.
 
-Marat lại giơ cuốn sách gã đang cầm lên, và giờ đây Senlin có thể đọc được bìa sách. “Hóa ra cuốn <i>Cẩm nang Tháp Babel dành cho Mọi người</i> không chỉ dùng để nhóm lửa; nó còn là một thứ thuốc an thần hữu ích nữa. Cô ta vừa mới thiu thiu ngủ rồi kìa. <i>Tất cả bằng chứng đều tựa như những vật phẩm của vị giác, giống như thứ trái cây chưa được kiểm chứng…</i>”
+Marat lại giơ cuốn sách gã đang cầm lên, và giờ đây Senlin có thể đọc được bìa sách. “Hóa ra cuốn <i>Cẩm nang Tháp Babel cho Mọi người</i> không chỉ dùng để nhóm lửa; nó còn là một thứ thuốc an thần hữu ích nữa. Cô ta vừa mới thiu thiu ngủ rồi kìa.”
 
 Senlin quan sát dáng điệu của ả. Gedge đã thay thế chiếc chi mà Iren đã giật đứt, dù nó không khớp với những chiếc chân đen còn lại. Thép nhạt màu nổi bật hẳn lên so với phần còn lại giống như một vầng trăng lưỡi liềm giữa bầu trời đêm. Cảnh tượng về ả đã kéo trận giao tranh tại Bể Chứa và sự mất mát Edith trồi lên tận đầu óc anh trong một làn sóng tội lỗi cùng đau thương.
 
@@ -269,9 +272,9 @@ Marat nhìn ả với một biểu cảm dịu dàng hơn hẳn so với những
 
 “Anh quan tâm đến cô ấy.”
 
-“Tôi quan tâm đến tất cả thành viên trong đoàn của mình,” Marat nói với một nụ cười nhếch mép khiêm nhường. “Nhưng phải, Delyth là một cá thể độc nhất vô nhị. Để thấu hiểu cô ấy, trước tiên anh phải hiểu văn hóa của loài nhện di cư, vốn không khác biệt lắm với loài kiến, tôi nghĩ vậy. Chúng là một tập đoàn, một thể thống nhất: một cơ thể gồm nhiều sinh linh nhưng chung một tâm trí. Cô ấy đã bị mắc kẹt trên Rạn Lụa suốt <i>nhiều thập kỷ</i>. Lãnh địa Vành Đai càng chìm đắm trong sự lãng quên, hệ thực vật càng phát triển tươi tốt, loài nhện di cư càng sinh sôi nảy nở, và quái thú xơi nhện càng trở nên béo tốt.” Marat vuốt ve lớp kính trên vầng trán được băng bó của Delyth. “Thuở ban đầu, cô ấy cũng là một điểm thu hút chẳng kém gì Vườn Thú Hoàng Kim: một kỳ quan về kỹ thuật và sự sinh tồn.
+“Tôi quan tâm đến tất cả thành viên trong đoàn của mình,” Marat nói với một nụ cười nhếch mép khiêm nhường. “Nhưng phải, Delyth là một cá thể độc nhất vô nhị. Để thấu hiểu cô ấy, trước tiên anh phải hiểu văn hóa của loài nhện di cư, vốn không khác biệt lắm với loài kiến, tôi nghĩ vậy. Chúng là một tập đoàn, một thể thống nhất: một cơ thể gồm nhiều sinh linh nhưng chung một tâm trí. Cô ấy đã bị mắc kẹt trên Rạn Lụa suốt <i>nhiều thập kỷ</i>. Lãnh địa Vành Đai càng chìm đắm trong sự lãng quên, hệ thực vật càng phát triển tươi tốt, loài nhện di cư càng sinh sôi nảy nở, và quái thú xơi nhện càng trở nên béo tốt.” Marat vuốt ve lớp kính trên vầng trán được băng bó của Delyth. “Thuở ban đầu, cô ấy cũng là một điểm thu hút chẳng kém gì Vườn Thú Vàng: một kỳ quan về kỹ thuật và sự sinh tồn.
 
-“Nhưng những năm tháng cô lập đã xói mòn ý thức về bản ngã của cô ấy. Cô ấy đi theo bầy nhện di cư bởi chúng báo cho cô ấy biết sự hiện diện của quái thú xơi nhện, và cuối cùng cô ấy đã chuyển từ vị thế cái bóng của chúng sang việc trở thành tín đồ, một thành viên của gia tộc. Đó là lúc tôi tìm thấy cô ấy. Cô ấy hoang dã và nhút nhát. Tôi mất một khoảng thời gian để thuyết phục cô ấy rằng tôi không phải kẻ thù và không bao giờ có thể là kẻ thù, bởi bầy nhện di cư cũng là một phần trong tôi, giống như các phu kiệu khổ sai vậy, giống như tất cả sự sống trong hệ sinh thái đang chết dần này đều là phần kéo dài từ linh hồn tôi. Với mỗi cánh tay mà Nhân Sư có, tôi có tới tám chiếc chân!”
+“Nhưng những năm tháng cô lập đã xói mòn ý thức về bản ngã của cô ấy. Cô ấy đi theo bầy nhện di cư bởi chúng báo cho cô ấy biết sự hiện diện của quái thú xơi nhện, và cuối cùng cô ấy đã chuyển từ vị thế cái bóng của chúng sang việc trở thành tín đồ, một thành viên của gia tộc. Đó là lúc tôi tìm thấy cô ấy. Cô ấy hoang dã và nhút nhát. Tôi mất một khoảng thời gian để thuyết phục cô ấy rằng tôi không phải kẻ thù và không bao giờ có thể là kẻ thù, bởi bầy nhện di cư cũng là một phần trong tôi, giống như các phu hồ vậy, giống như tất cả sự sống trong hệ sinh thái đang chết dần này đều là phần kéo dài từ linh hồn tôi. Với mỗi cánh tay mà Nhân Sư có, tôi có tới tám chiếc chân!”
 
 Nhận thức được cơ hội để nịnh nọt một chút, Senlin liền nói: “Thật đúng vậy! Nhưng làm thế nào mà anh phát hiện ra cô ấy thích được đọc truyện cho nghe cơ chứ?”
 
@@ -305,11 +308,11 @@ Marat chắp hai tay ra sau lưng. “Anh có biết tại sao Nhân Sư lại �
 
 Nhận ra khoảng lặng, Senlin vội vàng lấp đầy nó: “Tôi không hề nghĩ vậy!”
 
-Marat mỉm cười. “… nhưng những người đi theo tôi nhìn nhận tôi như một phu kiệu khổ sai, một kẻ không khác họ là bao. Có lý do khi những Người Thức Tỉnh của Nhân Sư hết lần này đến lần khác bị ruồng bỏ và cự tuyệt bởi chính những kẻ mà họ bảo vệ. Giống như Nhân Sư, họ quá kỳ quái, quá… xa cách.” Senlin thấy thật có ý nghĩa khi trong mắt Marat, sai lầm của Nhân Sư không nằm ở chính sách, mà là ở cách thể hiện. Tên cuồng tín nói tiếp: “Nếu tôi đi lại trên những chiếc cọc bằng vàng có thể giẫm bẹp một kẻ thành bùn nhão, tôi sẽ bị nguyền rủa chẳng kém gì Nhân Sư. Đám phu kiệu khổ sai sẽ chẳng đời nào đi theo tôi, chiến đấu vì tôi, hay chết vì tôi. Không, điều cốt yếu là phải để lũ ngu ngốc ấy nhìn thấy một phần hình ảnh của chính chúng ở nơi tôi.”
+Marat mỉm cười. “… nhưng những người đi theo tôi nhìn nhận tôi như một phu hồ, một kẻ không khác họ là bao. Có lý do khi những Người Canh Gác của Nhân Sư hết lần này đến lần khác bị ruồng bỏ và cự tuyệt bởi chính những kẻ mà họ bảo vệ. Giống như Nhân Sư, họ <i>quá</i> kỳ quái, quá… xa cách.” Senlin thấy thật có ý nghĩa khi trong mắt Marat, sai lầm của Nhân Sư không nằm ở chính sách, mà là ở cách thể hiện. Tên cuồng tín nói tiếp: “Nếu tôi đi lại trên những chiếc cọc bằng vàng có thể giẫm bẹp một kẻ thành bùn nhão, tôi sẽ bị nguyền rủa chẳng kém gì Nhân Sư. Đám phu hồ sẽ chẳng đời nào đi theo tôi, chiến đấu vì tôi, hay chết vì tôi. Không, điều cốt yếu là phải để lũ ngu ngốc ấy nhìn thấy một phần hình ảnh của chính chúng ở nơi tôi.”
 
 Kìm nén sự kinh ngạc trước việc tên cuồng tín thản nhiên lăng mạ chính những kẻ đi theo mình, Senlin mỉm cười và nói: “Anh đang nịnh họ đấy.”
 
-“Đúng vậy. Và màn kịch này sẽ không kéo dài mãi đâu. Không, đây chỉ là… mấy nhà hàn lâm sẽ gọi nó là gì nhỉ… bài diễn văn mở màn của tôi. Thú thật là nó hơi tẻ nhạt, nhưng lại cần thiết. Để chiếm lấy ngai vàng, ngươi không thể bắt đầu bằng cách ra oai như một vị vua. Đầu tiên ngươi phải giới thiệu mình như một kẻ tôi tớ: <i>Ồ, ngai vàng này không phải của ta, mà là của chúng ta</i>, vân vân và mây mây. Đó là lý do tại sao tôi giữ cho những Người Thức Tỉnh của mình tách biệt khỏi phần còn lại của trại và thủy thủ đoàn. Nếu họ biết sức mạnh thực sự của chúng ta, họ sẽ sợ hãi. Họ sẽ hoảng loạn và bỏ chạy, đúng như lẽ ra họ phải làm. Còn quá sớm để nỗi kinh hoàng như vậy phát huy tác dụng. Trước hết, quần chúng phải được nuông chiều và khiến cho mang ơn, rồi đẩy vào thế không còn lựa chọn nào khác, và cuối cùng, khi sự sợ hãi của họ mạnh mẽ chẳng kém gì lòng kính sợ, họ sẽ quên sạch mọi ảo tưởng rằng họ từng là kẻ ngang hàng với tôi. Đừng nghi ngờ điều đó, Tom, tôi sẽ đứng thẳng trong lễ đăng quang của mình, và toàn bộ Tháp sẽ phải quỳ gối.”
+“Đúng vậy. Và màn kịch này sẽ không kéo dài mãi đâu. Không, đây chỉ là… mấy nhà hàn lâm sẽ gọi nó là gì nhỉ… <i>bài diễn văn mở màn</i> của tôi. Thú thật là nó hơi tẻ nhạt, nhưng lại cần thiết. Để chiếm lấy ngai vàng, ngươi không thể bắt đầu bằng cách ra oai như một vị vua. Đầu tiên ngươi phải giới thiệu mình như một kẻ tôi tớ: <i>Ồ, ngai vàng này không phải của ta, mà là của chúng ta</i>, vân vân và mây mây. Đó là lý do tại sao tôi giữ cho những Người Canh Gác của mình tách biệt khỏi phần còn lại của trại và thủy thủ đoàn. Nếu họ biết sức mạnh thực sự của chúng ta, họ sẽ sợ hãi. Họ sẽ hoảng loạn và bỏ chạy, đúng như lẽ ra họ phải làm. Còn quá sớm để nỗi kinh hoàng như vậy phát huy tác dụng. Trước hết, quần chúng phải được nuông chiều và khiến cho mang ơn, rồi đẩy vào thế không còn lựa chọn nào khác, và cuối cùng, khi sự sợ hãi của họ mạnh mẽ chẳng kém gì lòng kính sợ, họ sẽ quên sạch mọi ảo tưởng rằng họ từng là kẻ ngang hàng với tôi. Đừng nghi ngờ điều đó, Tom, tôi sẽ <i>đứng thẳng</i> trong lễ đăng quang của mình, và toàn bộ Tháp sẽ phải quỳ gối.”
 
 Khi Senlin lắng nghe Marat một lần nữa bộc lộ sự phù phiếm xa hoa của gã, anh chợt nhận ra thế giới này đơn giản biết bao trong mắt một kẻ cuồng tín. Mọi người hoặc là một công cụ, hoặc là một kẻ ngốc, hoặc là một bậc thang, hoặc là một vật cản, và cái Tháp chẳng qua chỉ là món đồ chơi mà gã tự hứa sẽ chiếm lấy. Triết học của gã không hề phức tạp, mà giống một kiểu trẻ con kiêu kỳ hơn. Sự lịch thiệp, trí tuệ và sự đồng cảm đòi hỏi sự trưởng thành, sự hy sinh, sự sẵn sàng thay đổi, nhưng cái ác thì chẳng bao giờ lớn lên. Cái ác ngây ngô và dại dột vào lúc cáo chung cũng y hệt như lúc khởi đầu.
 

@@ -3,8 +3,7 @@
 # Chương Mười Hai
 
 <div class="epigraph">
-  <p class="noindent"><i>Sự bất bình, cũng như lòng bác ái, sẽ ngọt ngào hơn biết bao khi có cả một khán phòng ngắm nhìn.</i></p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel dành cho Mọi người</i>, IV. VIII</p>
+  <p class="noindent">Sự bất bình, cũng như lòng bác ái, sẽ ngọt ngào hơn biết bao khi có cả một khán phòng ngắm nhìn.<br/>—<i>Cẩm nang Tháp Babel cho Mọi người</i>, IV. VIII</p>
 </div>
 
 Senlin từng nghĩ bản thân sẽ chẳng thể nào mỉm cười được nữa trong suốt quãng đời ít ỏi còn lại của mình. Thế nhưng lúc này, anh đang phải kìm nén rất vất vả để không toét miệng cười trước khung cảnh bày ra trước mắt. Chưa bao giờ một chiến thắng lại nhanh chóng biến vị thành cay đắng đến thế.
@@ -43,7 +42,7 @@ Càng đến gần miệng ống thông gió, Senlin càng cảm thấy nó nh�
 
 Hy vọng rằng bản thân sẽ không phải hối hận vì quyết định này, Senlin lao thẳng vào miệng ống với hai tay giơ cao qua đầu y như thể đang phóng mình xuống lòng đại dương.
 
-Dẫu đã lách qua được, ống thông gió bên ngoài cũng chật hẹp chẳng kém gì khe hở, và nó nhanh chóng siết chặt lấy anh, triệt tiêu mọi đà tiến. Thomas Senlin trườn mình vào bóng tối như một con kỳ giông, hai lòng bàn tay áp phẳng bám vào lớp tôn thiếc, ngón chân cào bới lên thảm rồi lại trượt dài trên bề mặt kim loại. Anh chẳng thể thấy mình đang đi về đâu, nhưng điều đó chẳng hề quan trọng. Anh sẽ không dừng lại cho đến khi có thứ gì đó tóm lấy anh từ phía sau hoặc chặn đứng anh ở phía trước.
+Dẫu đã lách qua được, ống thông gió bên ngoài cũng chật hẹp chẳng kém gì khe hở, và nó nhanh chóng siết chặt lấy anh, triệt tiêu mọi đà tiến. Senlin trườn mình vào bóng tối như một con kỳ giông, hai lòng bàn tay áp phẳng bám vào lớp tôn thiếc, ngón chân cào bới lên thảm rồi lại trượt dài trên bề mặt kim loại. Anh chẳng thể thấy mình đang đi về đâu, nhưng điều đó chẳng hề quan trọng. Anh sẽ không dừng lại cho đến khi có thứ gì đó tóm lấy anh từ phía sau hoặc chặn đứng anh ở phía trước.
 
 Tiếng gầm rú của những giọng nói đuổi theo sau ban đầu chỉ là một thứ âm thanh hỗn độn, nhưng chẳng mấy chốc đã hợp lại từ một nguồn duy nhất. Giọng của Marat vây lấy anh, làm nổi da gà khắp người như thể hơi thở của gã đang phả sát bên tai.
 
@@ -57,7 +56,7 @@ Khi cuối cùng anh cũng luồn lách thoát ra được khỏi ống thông g
 
 Dưới ánh đèn pin điện chói lọi, với cái đầu cạo trọc được bao quanh bởi lớp vải tuyn của một chân váy trông như vầng hào quang, anh trông chẳng khác nào một bóng ma. Cô suýt thì không nhận ra anh.
 
-Anh phát ra một âm thanh nằm lửng lơ giữa tiếng nức nở đầy đau đớn và tiếng cười khan vì nhẹ nhõm. Cô tự hỏi liệu anh có đang ngả sang một cơn cuồng nộ nào không, tự hỏi liệu Marat có thành công trong việc bẻ gãy một con người mà tinh thần vẫn luôn tỏ ra bất khuất hay không. Đã có những giọt nước mắt lăn dài trong mắt khi anh nắm chặt lấy khuỷu tay đang gập lại của cô và thốt lên: “Voleta... cô bé thực sự ở đây! Có khoảnh khắc, tôi cứ nghĩ mình lại bị chuốc bột Crumb một lần nữa, nhưng cháu là thật. Voleta, cháu đã cứu mạng tôi. Cháu...” Cạnh bàn tay anh chạm phải vành cứng của chiếc nẹp bằng đồng trên cổ tay cô. Anh nhấc cổ tay cô lên và ống tay áo tuột xuống, để lộ ra món vũ khí từng tiếp lửa cho cuộc tàn sát của Bàn Tay Đỏ. Anh giật mình buông tay ra như thể vừa chạm phải vật nóng. Cô ngẩng lên nhìn thẳng vào mắt anh, mỉm cười yếu ớt trước nỗi kinh hoàng của anh. “Đôi mắt... đôi mắt của cháu. Không, Voleta. Không phải cháu. Chuyện gì đã xảy ra thế? Kẻ nào...”
+Anh phát ra một âm thanh nằm lửng lơ giữa tiếng nức nở đầy đau đớn và tiếng cười khan vì nhẹ nhõm. Cô tự hỏi liệu anh có đang ngả sang một cơn cuồng nộ nào không, tự hỏi liệu Marat có thành công trong việc bẻ gãy một con người mà tinh thần vẫn luôn tỏ ra bất khuất hay không. Đã có những giọt nước mắt lăn dài trong mắt khi anh nắm chặt lấy khuỷu tay đang gập lại của cô và thốt lên: “Voleta... em <i>thực sự</i> ở đây! Có khoảnh khắc, tôi cứ nghĩ mình lại bị chuốc bột Crumb một lần nữa, nhưng cháu là thật. Voleta, cháu đã cứu mạng tôi. Cháu...” Cạnh bàn tay anh chạm phải vành cứng của chiếc nẹp bằng đồng trên cổ tay cô. Anh nhấc cổ tay cô lên và ống tay áo tuột xuống, để lộ ra món vũ khí từng tiếp lửa cho cuộc tàn sát của Bàn Tay Đỏ. Anh giật mình buông tay ra như thể vừa chạm phải vật nóng. Cô ngẩng lên nhìn thẳng vào mắt anh, mỉm cười yếu ớt trước nỗi kinh hoàng của anh. “Đôi mắt... đôi mắt của cháu. Không, Voleta. Không phải cháu. Chuyện gì đã xảy ra thế? Kẻ nào...”
 
 “Thực ra chúng ta không còn nhiều thời gian cho việc đó lúc này đâu, Mr. Senlin. Thuyền trưởng đang đợi chúng ta ở trên lầu.”
 
@@ -69,7 +68,7 @@ Anh phát ra một âm thanh nằm lửng lơ giữa tiếng nức nở đầy �
 
 “Nhưng Thuyền trưởng đang rất cần chúng ta lúc này. Cô ấy và Iren đang đi tìm Nhân Sư. Chúng tôi đang hy vọng bà ấy sẽ biết chúng ta phải làm gì với Marat. Chúng ta nên mau quay lại thôi.”
 
-Với một nỗ lực thấy rõ, Thomas Senlin lấy lại bình tĩnh, quẹt đi những giọt nước mắt và hắng giọng. “Ừ. Đúng, tất nhiên rồi. Voleta dẫn đường đi.”
+Với một nỗ lực thấy rõ, Senlin lấy lại bình tĩnh, quẹt đi những giọt nước mắt và hắng giọng. “Ừ. Đúng, tất nhiên rồi. Voleta dẫn đường đi.”
 
 “Nhưng cháu nghĩ chúng ta vẫn có thời gian để ghé qua một chỗ.”
 
@@ -83,11 +82,11 @@ Chiếc ghế sofa bọc tua rua tung bốc lên không trung, phần tựa lưn
 
 Tên cuồng tín đang tự thỏa mãn cơn thịnh nộ của mình. Gã vẫn hoàn toàn làm chủ được bản thân; gã có thể chấm dứt cuộc tàn phá này bất cứ lúc nào gã muốn. Nhưng gã không muốn thế. Vẫn chưa đâu. Gã chém đứt đôi phần tựa lưng hình bầu dục của một chiếc ghế bành, rồi vung lưỡi mã tấu nhắm thẳng vào chiếc ghế đôi bên cạnh.
 
-Khi Tom trườn người vào trong bức tường, ban đầu Marat đã trút mọi cơn cuồng nộ lên cánh cửa của căn hầm cứng đầu đó. Dẫu mũi giày kim loại của gã đá vào lớp cửa vang lên những tiếng leng keng nho nhỏ, nhưng những nhát chém của gã chẳng để lại lấy một vết xước. Bực bội vì sự kiên cố đến mức khó chịu ấy, gã bắt đầu trút cơn thịnh nộ lên những món đồ nội thất ở sảnh chờ. Vì không thể trừng phạt trực tiếp Thợ Đặt Gạch, gã sẽ trừng phạt ngôi nhà của Thợ Đặt Gạch vì dám làm gã chướng mắt.
+Khi Tom trườn người vào trong bức tường, ban đầu Marat đã trút mọi cơn cuồng nộ lên cánh cửa của căn hầm cứng đầu đó. Dẫu mũi giày kim loại của gã đá vào lớp cửa vang lên những tiếng leng keng nho nhỏ, nhưng những nhát chém của gã chẳng để lại lấy một vết xước. Bực bội vì sự kiên cố đến mức khó chịu ấy, gã bắt đầu trút cơn thịnh nộ lên những món đồ nội thất ở sảnh chờ. Vì không thể trừng phạt trực tiếp Người Đặt Gạch, gã sẽ trừng phạt ngôi nhà của Người Đặt Gạch vì dám làm gã chướng mắt.
 
 Gã thừa biết rằng đám thuộc hạ đang đứng nhìn mình. Từ khóe mắt, gã thấy bọn chúng đang túm tụm lại với nhau, đầy sợ hãi và khép nép. <i>Tốt.</i> Gã muốn chúng phải hoảng sợ, muốn nhắc nhở chúng về hậu quả của việc làm gã thất vọng, muốn cho chúng thấy thêm một lần nữa sự sẵn sàng trừng phạt mạnh tay của gã đối với những nỗ lực kém cỏi và kết quả không thể chấp nhận được. Gã sẽ không đời nào cho phép những sự lóng ngóng và sai sót của chúng làm vấy bẩn hào quang của mình. Đặc biệt là vào ngày hôm nay, ngày quan trọng nhất!
 
-Luc đột ngột dừng lại như một vũ công vừa bước đến nốt nhạc kết thúc bản hòa tấu. Gã thu gươm vào vỏ, bước ngược qua bãi chiến trường do chính mình tạo ra rồi cất tiếng gọi thuộc hạ như thể đang tiếp nối một cuộc trò chuyện dang dở. “Tính đi tính lại thì tôi đang có sẵn một chiếc máy xúc trong tay. Việc gì phải gõ cửa khi chúng ta có thể xuyên tường mà vào chứ?” Marat đấm nhẹ một tay vào lòng bàn tay kia. Mr. Gedge, Thornton và Delyth đều lặng lẽ gật đầu.
+Marat đột ngột dừng lại như một vũ công vừa bước đến nốt nhạc kết thúc bản hòa tấu. Gã thu gươm vào vỏ, bước ngược qua bãi chiến trường do chính mình tạo ra rồi cất tiếng gọi thuộc hạ như thể đang tiếp nối một cuộc trò chuyện dang dở. “Tính đi tính lại thì tôi đang có sẵn một chiếc máy xúc trong tay. Việc gì phải gõ cửa khi chúng ta có thể xuyên tường mà vào chứ?” Marat đấm nhẹ một tay vào lòng bàn tay kia. Mr. Gedge, Thornton và Delyth đều lặng lẽ gật đầu.
 
 Chỉ có Cael là đứng im bất động. Gã mang vẻ mặt trợn trừng, căng thẳng hệt như một gã đang cạo râu ở phần mép trên. Nhận ra đây là bộ mặt đang suy tư của thuộc cấp, Luc thở dài rồi hỏi: “Có chuyện gì thế, hả Cael?”
 

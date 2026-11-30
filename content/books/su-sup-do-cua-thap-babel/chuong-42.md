@@ -3,21 +3,20 @@
 # Chương Mười Bốn
 
 <div class="epigraph">
-  <p class="noindent">Một danh tiếng bị hủy hoại trên trang nhất sẽ không bao giờ được khôi phục bằng một lời đính chính ở trang cuối. Máy chém không bao giờ hoàn lại tiền, và báo chí cũng vậy.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel dành cho Mọi người</i>, XII. I</p>
+  <p class="noindent">Một danh tiếng bị hủy hoại trên trang nhất sẽ không bao giờ được khôi phục bằng một lời đính chính ở trang cuối. Máy chém không bao giờ hoàn lại tiền, và báo chí cũng vậy.<br/>—<i>Cẩm nang Tháp Babel cho Mọi người</i>, XII. I</p>
 </div>
 
-“Tôi có cảm giác chúng ta vừa thu hút được một kẻ ngưỡng mộ, thưa Thuyền trưởng.” Reddleman bĩu cái môi dưới về phía màn hình râu điện từ ngay trên trạm lái của gã. Chiếc phi cơ đang nhắc tới trông chẳng lớn hơn một vết mực là bao.
+“Tôi có cảm giác chúng ta vừa thu hút được một kẻ ngưỡng mộ, thưa Thuyền trưởng.” Reddleman bĩu cái môi dưới về phía máy quan sát từ tính ngay trên trạm lái của gã. Chiếc phi cơ đang nhắc tới trông chẳng lớn hơn một vết mực là bao.
 
-Edith rời khỏi ghế chỉ huy để xem gã đang bĩu môi vì điều gì. Ồ, một chiếc tàu có hình thù kỳ quặc thật. Cô với tay qua vai Reddleman để tinh chỉnh một núm xoay nạm thạch lựu, giúp chiếc phi cơ hiện lên rõ nét hơn.
+Edith rời khỏi ghế chỉ huy để xem gã đang bĩu môi vì điều gì. “Ồ, một chiếc tàu có hình thù kỳ quặc thật.” Cô với tay qua vai Reddleman để tinh chỉnh một núm xoay nạm thạch lựu, giúp chiếc phi cơ hiện lên rõ nét hơn.
 
-Lớp vỏ khổng lồ màu xanh lục của nó phồng rộp và túm lại giống như tán của một cây sồi già. Hình bóng của phần khoang lái nhỏ hơn nhiều lủng lẳng bên dưới đích thị là một quả sồi, dù rằng nó được ghép từ những ô kính màu sữa hàn gắn bằng chì và ôm lấy bởi những vòng đồng xỉn màu. Trông nó gợi liên tưởng đến một chiếc đèn lòe loẹt, thứ mà người ta có thể bắt gặp ở sảnh của một nhà thổ. “Anh đang đùa chắc.”
+Bầu khí khổng lồ màu xanh lục của nó phồng lên và túm lại giống như tán của một cây sồi già. Hình bóng của phần khoang lái nhỏ hơn nhiều lủng lẳng bên dưới đích thị là một quả sồi, dù rằng nó được ghép từ những ô kính màu sữa hàn gắn bằng chì và ôm lấy bởi những vòng đồng xỉn màu. Trông nó gợi liên tưởng đến một chiếc đèn lòe loẹt, thứ mà người ta có thể bắt gặp ở sảnh của một nhà thổ. “Anh đang đùa chắc.”
 
 “Đó là tàu <i>The Acorn</i> sao? Định đến gây sự đấy à? Có vẻ hơi quá sức thì phải. Tôi có nên gọi cô Iren không?”
 
 “Không, chị ấy cần phải bù lại giấc ngủ đã mất. Hơn nữa, tôi nghĩ chúng ta có thể tự xoay xở vụ này. Anh có thấy những lá cờ trên giàn dầm kia không?” Edith bẻ khớp lưng và vung hai tay để thả lỏng cơ bắp. “Hắn đang xin phép được lên boong tàu đấy.”
 
-Reddleman bật cười đầy hoài nghi. “Quá sức thật đấy! Tôi có nên nổ một phát súng cảnh cáo không?”
+Reddleman bật cười đầy hoài nghi. “<i>Quá</i> sức thật đấy! Tôi có nên nổ một phát súng cảnh cáo không?”
 
 “Không cần đâu.” Edith hất ngược mái tóc ra sau và nhét nó gọn gàng dưới chiếc mũ ba góc đang đội lệch. Cô sải bước tiến thẳng về phía tủ vũ khí.
 
@@ -25,7 +24,7 @@ Reddleman bật cười đầy hoài nghi. “Quá sức thật đấy! Tôi có
 
 “Tôi chuẩn bị ra chào đón hắn trên boong với một con dao, một cái nĩa và một chiếc khăn ăn giắt trước ngực đây. Tôi chưa bao giờ bỏ lỡ một bữa ăn miễn phí cả.”
 
-Edith đứng một mình trên boong tàu. Một cơn gió lạnh thổi buốt qua chóp chiếc mũ ba góc và làm dựng cả tóc gáy cô lên. Cô tận hưởng cảm giác ấy, một xúc cảm bay lượn ngập tràn phấn khích. Cảm giác đó đã phần nào bị mai một sau những ngày dài bó mình trong buồng lái kín mít chỉ để đăm đăm nhìn vào một bầu trời vẽ.
+Edith đứng một mình trên boong tàu. Một cơn gió lạnh thổi buốt qua chóp chiếc mũ ba góc và làm dựng cả tóc gáy cô lên. Cô tận hưởng cảm giác ấy, một xúc cảm bay lượn ngập tràn phấn khích. Cảm giác đó đã phần nào bị mai một sau những ngày dài bó mình trong buồng lái kín mít chỉ để đăm đăm nhìn vào một bầu trời được vẽ nên.
 
 Ngay sau lưng cô, Tháp Babel sừng sững nhô lên từ lòng đất như mũi tàu của một xác tàu đắm, một tượng đài của sự kiêu ngạo, cảnh báo và mất mát. Trước mặt cô, dãy núi cắt những đám mây thành từng dải rách tả tơi tràn xuống các khe đá rồi tụ lại dọc theo bìa rừng. Ngay cả giữa mùa hè, cô vẫn có thể nhận ra thoang thoảng mùi tuyết lạnh.
 
@@ -39,7 +38,8 @@ Phần giữa boong của tàu <i>The Acorn</i> phình ra quanh một cặp cử
 
 Ngay khi chiếc kiệu hạ xuống boong tàu, Edith nhận ra cỗ xe nhỏ trông đã khá cũ kỹ. Những vết nứt làm hỏng các họa tiết cuộn bằng gỗ mun, những lỗ thủng làm biến dạng tấm màn mạ vàng của cánh cửa, và rỉ sét bám đầy trên các bản lề. Những tiếng ho khúc khích khẽ vang lên báo hiệu sự hiện diện của người bên trong, một cơn ho kéo dài khi cánh cửa mở ra và một người phụ nữ mảnh khảnh khoác chiếc áo lụa xám bước xuống. Tóc cô đen như nhọ nồi, làn da tái nhợt như sáp nến. Cô lết theo một chiếc gậy chống cồng kềnh có vẻ như khiến bước đi của cô chậm lại hơn là trợ giúp. Sau đó, nhờ cái gạt công tắc đầy kín đáo, chiếc gậy của vị chủ bút bỗng mọc ra những chiếc chân. Cô mở bung phần đệm ngồi phía trên và an tọa trên chiếc ghế của mình.
 
-<hr class="scene-break"/>
+
+---
 
 “Xin lỗi vì tôi phải ngồi,” cô nói giữa những cơn ho sặc sụa. Cô đưa khăn tay lên miệng, chuyển thứ gì đó vào khăn, lau môi rồi giấu tiệt nó vào một trong những ống tay áo rộng thùng thình. Dù trông trẻ hơn Edith chừng một thập kỷ, đôi mắt cô lại trũng sâu và làn da tái nhợt. Chiếc cằm nhô cao như mũi giày bốt. Edith thầm đoán cô từng rất xinh đẹp, trước khi căn bệnh lao phổi tàn phá cơ thể.
 
@@ -115,7 +115,7 @@ Edith khoanh tay trước ngực thay cho câu trả lời.
 
 “Cô muốn gì? Sự thương hại à?”
 
-“Tôi muốn cô phải cảnh giác. Danh tiếng bảo vệ cô trước hải quân của Tháp, nhưng không bảo vệ được trước hắn ta. Wilhelm điên cuồng, giàu có và có thể dựng lên cả một hạm đội chống lại cô. Nếu hắn không thể có được cô ấy cho riêng mình, tôi nghĩ Wilhelm sẽ giết cả cô ấy lẫn đứa bé.”
+“Tôi muốn cô phải cảnh giác. Danh tiếng bảo vệ cô trước hải quân của Tháp, nhưng không bảo vệ được trước hắn ta. Hắn điên cuồng, giàu có và có thể dựng lên cả một hạm đội chống lại cô. Nếu hắn không thể có được cô ấy cho riêng mình, tôi nghĩ hắn sẽ giết cả cô ấy lẫn đứa bé.”
 
 Hiểu biết của cô về Olivet dường như là bằng chứng cho thấy nữ chủ bút này rất giỏi khai thác những bí mật. Edith không thể gạt lời cảnh báo ấy đi như thể đó chỉ là chuyện giật gân tầm thường. “Tại sao cô không viết về hắn ta? Kéo tên công tước đó xuống bùn nhơ ấy?”
 

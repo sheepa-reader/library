@@ -3,14 +3,12 @@
 # Chương Mười Chín
 
 <div class="epigraph">
-  <p class="noindent">Lưỡi rìu bền hơn cán gỗ,</p>
-  <p class="noindent">và con tàu sống lâu hơn muôn vạn cánh buồm.</p>
-  <p class="attribution"><i>Music for Falling Down Stairs</i> tác giả Jumet</p>
+  <p class="noindent">Lưỡi rìu bền hơn cán gỗ,<br/>và con tàu sống lâu hơn muôn vạn cánh buồm.<br/>—<i>Music for Falling Down Stairs</i> tác giả Jumet</p>
 </div>
 
-Cơn đau buốt xé thấu xương tủy siết chặt lấy Voleta, mạnh mẽ như một trận cuồng phong không sao kìm lại được.
+Cơn đau buốt xé thấu xương tủy siết chặt lấy Voleta, mạnh mẽ như một cơn rùng mình không chịu dứt.
 
-Một ngọn lửa bùng lên từ đôi chân cô bé, biến dòng máu thành hơi nước sôi sục. Voleta cảm thấy mình chẳng khác nào một chiếc lò hơi bị đun quá nhiệt, chực chờ phát nổ. Cô bé há miệng toan thét lên nhưng nhận ra các cơ trên mặt đã cứng đờ, bám chặt vào xương.
+Một ngọn lửa bùng lên từ đôi chân cô bé, biến dòng máu thành hơi nước sôi sục. Voleta cảm thấy mình chẳng khác nào một chiếc lò hơi bị đun quá nhiệt, chực chờ phát nổ. Cô bé há miệng toan thét lên nhưng nhận ra các cơ đã cứng đờ, bám chặt vào xương.
 
 Rồi, nhanh như lúc xuất hiện, cơn đau dịu xuống.
 
@@ -22,19 +20,19 @@ Thứ duy nhất hầu như không thay đổi chính là kiến trúc. Những 
 
 Voleta không sao đoán nổi mình đã rơi qua bao nhiêu năm tháng. Cô bé chợt nhận ra mình phải tìm cách làm chậm lại quá trình trôi ngược này. Cô bé dán chặt ánh mắt vào tấm biển hiệu, cố gắng gạt bỏ dòng người mờ ảo đang trào dâng và rút lui theo thủy triều của những ngày tháng qua đi. Cô bé dõi theo nét chữ <i>A</i> uốn lượn trên bảng hiệu của quán Fat Abbot, vuốt ve nó bằng ánh nhìn như thể đang chạm vào một chú mèo, thầm cầu mong nó đừng biến đổi. Chỉ một thoáng trước đó, những ngọn đèn đường vốn mờ đi vào ban đêm và lóe sáng ban ngày dường như đang bị kẹt trong một thứ chạng vạng ảm đạm, nhưng giờ đây cô bé đã có thể nhận ra nhịp chớp nháy của chúng, và chúng bắt đầu chậm dần đều.
 
-Một vật gì đó chao lượn trước mặt, kéo sự chú ý của cô bé rời khỏi tấm biển. Đó là một con bướm đêm. Không, không phải bướm thật, mà là một trong những con côn trùng cơ khí của Nhân Sư. Đôi cánh bằng giấy trắng của nó để mộc không tô vẽ; cái đầu bằng đồng mọc đầy râu tua tủa như lông vũ, một đặc điểm mà cô bé chưa từng thấy trước đây. Nó có vẻ như định đậu xuống ngực cô bé, nhưng khi Voleta cúi đầu nhìn xuống, cô bé nhận ra mình không thể cử động nổi cổ. Dẫu vậy, cô bé vẫn cảm nhận được những chiếc chân của con bướm đêm chạm vào hõm cổ rồi bò trượt xuống chiếc huy hiệu mặt trăng cô bé đeo trên cổ.
+Một vật gì đó chao lượn trước mặt, kéo sự chú ý của cô bé rời khỏi tấm biển. Đó là một con bướm đêm. Không, không phải bướm thật, mà là một trong những con côn trùng cơ khí của Nhân Sư. Đôi cánh bằng giấy trắng của nó để mộc không tô vẽ; cái đầu bằng đồng mọc đầy râu tua tủa như lông vũ, một đặc điểm mà cô bé chưa từng thấy trước đây. Nó có vẻ như định đậu xuống ngực cô bé, nhưng khi Voleta cúi đầu nhìn xuống, cô bé nhận ra mình không thể cử động nổi cổ. Dẫu vậy, cô bé vẫn cảm nhận được những chiếc chân của con bướm đêm chạm vào hõm cổ rồi bò trượt xuống chiếc mề đay mặt trăng cô bé đeo trên cổ.
 
 Ngay lúc đó, dòng người trên phố bắt đầu di chuyển với nhịp độ bình thường. Họ tỏ ra phớt lờ cô bé, trôi đi giữa đám đông. Thật kỳ lạ khi cảm thấy bản thân quá đỗi nổi bật mà lại dễ dàng bị ngó lơ đến thế.
 
-Rồi, từ khóe mắt, cô bé nhìn thấy Nhân Sư đang tiến đến với Thợ Đặt Gạch ở bên cạnh.
+Rồi, từ khóe mắt, cô bé nhìn thấy Nhân Sư đang tiến đến với Người Đặt Gạch ở bên cạnh.
 
-Nhân Sư trông giống hệt như khi bà xuất hiện trước mắt Voleta trong khu nhà kính trên tàu. Đôi chân bọc tất đen lấp ló qua đường xẻ của chiếc áo choàng tối màu, và khuôn mặt bà bị che khuất bởi một chiếc mặt nạ nhỏ, chỉ bằng cỡ một chiếc gương cầm tay. Thợ Đặt Gạch vẫn ăn mặc giản dị như mọi khi và có lẽ sẽ hoàn toàn chìm nghỉm giữa đám đông nếu không sải bước với một chiếc kính lúp kẹp chặt vào mắt nhờ sức ép của hàng chân mày rậm rạp.
+Nhân Sư trông giống hệt như khi bà xuất hiện trước mắt Voleta trong khu nhà kính trên tàu. Đôi chân bọc tất đen lấp ló qua đường xẻ của chiếc áo choàng tối màu, và khuôn mặt bà bị che khuất bởi một chiếc mặt nạ nhỏ, chỉ bằng cỡ một chiếc gương cầm tay. Người Đặt Gạch vẫn ăn mặc giản dị như mọi khi và có lẽ sẽ hoàn toàn chìm nghỉm giữa đám đông nếu không sải bước với một chiếc kính lúp kẹp chặt vào mắt nhờ sức ép của hàng chân mày rậm rạp.
 
 Cả hai tiến thẳng về phía cô bé với vẻ quyết đoán đến mức Voleta chắc mẩm họ đã nhìn thấy cô bé từ trước khi cất lời.
 
 “Đó là con bé phải không?” Nhân Sư lên tiếng, giọng nói vẫn vương vấn nét thanh xuân trong trẻo, chẳng mảy may gợi chút khàn đặc mà Voleta từng gán cho bà.
 
-“Chính là cô bé,” Thợ Đặt Gạch đáp. “Ta đã tìm cháu đấy, cô bé. Cháu chuồn mất trước khi chúng ta kịp trò chuyện xong xuôi.”
+“Chính là cô bé,” Người Đặt Gạch đáp. “Ta đã tìm cháu đấy, cô bé. Cháu chuồn mất trước khi chúng ta kịp trò chuyện xong xuôi.”
 
 “Bắt lấy cô bé!” Reddleman hét lên ngay khi đèn trong tòa nhà vụt tắt.
 
@@ -46,7 +44,7 @@ Edith tóm lấy cô bé ngay sát bên trên những xác giun không màu đan
 
 “Nhanh lên! Lũ khác có thể kéo đến đấy!” Reddleman giục giã.
 
-Edith chuyền Voleta cho Iren rồi tự mình trèo qua bệ cửa sổ. Iren liếm ngón tay cái rồi đưa lên đặt sát dưới mũi đang tỏa sáng rực rỡ của Voleta. “Em ấy vẫn đang thở,” cô nói. “Sao em ấy vẫn chưa tỉnh lại?”
+Edith chuyền Voleta cho Iren rồi tự mình trèo qua bệ cửa sổ. Iren liếm khớp ngón tay rồi đưa lên đặt sát dưới mũi đang tỏa sáng rực rỡ của Voleta. “Em ấy vẫn đang thở,” cô nói. “Sao em ấy vẫn chưa tỉnh lại?”
 
 “Con bé sẽ ổn thôi. Nó đang tìm đường quay lại với chúng ta. Cho nó một chút…”
 
@@ -56,7 +54,8 @@ Quay đầu nhìn lại khung cửa sổ không còn kính, Edith thấy dòng n
 
 “Nó đến rồi,” cô nói.
 
-<hr class="scene-break"/>
+
+---
 
 “Tôi nghĩ chúng ta nên rời khỏi cửa sổ,” Reddleman nói, và vừa dứt lời thì dòng nước bỗng dâng trào, bị đẩy ngược lên bởi một khối đá vụn đang nứt toác. Mũi đinh ba hùng mạnh của cỗ máy đào đâm thủng lớp sóng sủi bọt ấy, ngay khi một con sóng đen ngòm cuồn cuộn trườn tới mọi hướng, bao gồm cả vị trí của họ.
 
@@ -70,11 +69,12 @@ Iren quỳ xuống bên cạnh, hôn lên vầng trán tái nhợt của Voleta 
 
 Rồi tất cả lao lên mái nhà để tận mắt chứng kiến con quái vật bọc thép.
 
-<hr class="scene-break"/>
+
+---
 
 “Nhưng con bé là ai?” Nhân Sư hỏi.
 
-Thợ Đặt Gạch khoanh tay trước ngực, cúi sát hơn chút nữa để quan sát đôi mắt khép hờ của Voleta. Những nếp nhăn trên trán ông khiến Voleta liên tưởng đến một thửa ruộng vừa được cày xới. “Có lẽ biết ít về con bé thì tốt hơn. Chúng ta không muốn dây dưa phiền phức. Cô đã tin tưởng trao chiếc vòng cổ cho nó; thế là đủ với tôi rồi.”
+Người Đặt Gạch khoanh tay trước ngực, cúi sát hơn chút nữa để quan sát đôi mắt khép hờ của Voleta. Những nếp nhăn trên trán ông khiến Voleta liên tưởng đến một thửa ruộng vừa được cày xới. “Có lẽ biết ít về con bé thì tốt hơn. Chúng ta không muốn dây dưa phiền phức. Cô đã tin tưởng trao chiếc vòng cổ cho nó; thế là đủ với tôi rồi.”
 
 “Nhỡ tôi không trao thì sao? Nhỡ nó ăn cắp thì sao?”
 
@@ -84,41 +84,42 @@ Thợ Đặt Gạch khoanh tay trước ngực, cúi sát hơn chút nữa để
 
 “Làm sao chúng ta biết cháu là bạn?” Nhân Sư hỏi.
 
-“Cháu suýt giết ngài một lần,” Voleta nói, câu nói khiến lông mày Thợ Đặt Gạch giật nảy lên. Chiếc kính lúp rớt ra, may là ông kịp đỡ lấy nó vào khoảng tay áo khoác rồi nhét lại vào mắt. “Ngài dẫn cháu đi xem nhà trẻ lôi điện của ngài, bảo cháu thay pin. Cháu đã rất căng thẳng. Tia chớp làm cháu giật mình. Cháu làm rơi những ống thủy tinh. Ánh mắt ngài nhìn cháu bằng con mắt lành lặn đó… cháu sẽ không bao giờ quên. Khi cháu cuối cùng cũng lắp pin vào xong, ngài bảo tất cả đồng hồ của ngài đã ngừng chạy. Nó làm cháu phát khóc. Cháu vẫn chưa tha lỗi cho ngài đâu.”
+“Cháu suýt giết ngài một lần,” Voleta nói, câu nói khiến lông mày Người Đặt Gạch giật nảy lên. Chiếc kính lúp rớt ra, may là ông kịp đỡ lấy nó trong vòng tay khoanh lại rồi nhét lại vào mắt. “Ngài dẫn cháu đi xem nhà trẻ lôi điện của ngài, bảo cháu thay pin. Cháu đã rất căng thẳng. Tia chớp làm cháu giật mình. Cháu làm rơi những ống thủy tinh. Ánh mắt ngài nhìn cháu bằng con mắt lành lặn đó… cháu sẽ không bao giờ quên. Khi cháu cuối cùng cũng lắp pin vào xong, ngài bảo tất cả đồng hồ của ngài đã ngừng chạy. Nó làm cháu phát khóc. Cháu vẫn chưa tha lỗi cho ngài đâu.”
 
-“Chà, tôi thì thấy thỏa mãn rồi. Còn cô thì sao?” Thợ Đặt Gạch nói.
+“Chà, tôi thì thấy thỏa mãn rồi. Còn cô thì sao?” Người Đặt Gạch nói.
 
-“Tôi cũng vậy,” Nhân Sư đáp khẽ. Một quý ông béo đeo dây đai quần với bộ râu hệt như hai con chim bồ câu đang hôn nhau dừng lại trân trân nhìn vị Thợ Đặt Gạch thấp lùn và Nhân Sư mảnh khảnh, hai người trông có vẻ như đang thẩm vấn một bóng ma giữa đường. “Đi tiếp đi, chủ tiệm rượu,” Nhân Sư nói với giọng kiên quyết hơn.
+“Tôi cũng vậy,” Nhân Sư đáp khẽ. Một quý ông béo đeo dây đai quần với bộ râu hệt như hai con chim bồ câu đang hôn nhau dừng lại trân trân nhìn vị Người Đặt Gạch thấp lùn và Nhân Sư mảnh khảnh, hai người trông có vẻ như đang thẩm vấn một bóng ma giữa đường. “Đi tiếp đi, chủ tiệm rượu,” Nhân Sư nói với giọng kiên quyết hơn.
 
-“Trông có vẻ như cháu đang ngã đấy,” Thợ Đặt Gạch nói, nghiêng đầu nhìn Voleta, người nhận ra mình không còn đứng thẳng nữa mà đang trôi dạt sang một bên. “Hừm. Lạ thật. Thôi, không thể phí thời gian nữa. Còn quá nhiều điều phải nói.”
+“Trông có vẻ như cháu đang ngã đấy,” Người Đặt Gạch nói, nghiêng đầu nhìn Voleta, người nhận ra mình không còn đứng thẳng nữa mà đang trôi dạt sang một bên. “Hừm. Lạ thật. Thôi, không thể phí thời gian nữa. Còn quá nhiều điều phải nói.”
 
 Voleta chỉ biết trân trân nhìn đôi tay mình dâng lên gần khuôn mặt, bắt chéo trước cổ tay, rồi khép hờ trên ngực. Có cảm giác như mình đang được ôm ấp bởi những cánh tay vô hình, cô bé trôi dạt về phía cánh cửa của quán Fat Abbot. “Cháu không biết ngài đã chết thế nào,” cô bé nói, đoán rằng đó là điều ông sắp hỏi.
 
-“Và ta không muốn biết. Xin hãy lắng nghe thật kỹ, Voleta. Cháu không cần phải hiểu hết mọi điều ta sắp nói, nhưng cháu phải ghi nhớ chúng và truyền đạt lại cho những ai cần biết. Việc cháu không được mở cầu trước khi hồ chứa nước trên gác mái đầy nước là tối quan trọng. Nếu làm vậy, cuối cùng cháu sẽ bị kẹt lại trên một vùng biển vô tận. Ánh sáng của đỉnh tháp sẽ lụi tàn. Cháu sẽ chết đói, chết cóng hoặc phát điên trong bóng tối.”
+“Và ta không muốn biết. Xin hãy lắng nghe thật kỹ, Voleta. Cháu không cần phải hiểu hết mọi điều ta sắp nói, nhưng cháu phải ghi nhớ chúng và truyền đạt lại cho những ai cần biết. Việc cháu không được mở cầu trước khi hồ chứa nước trên gác mái đầy nước là tối quan trọng. Nếu làm vậy, cuối cùng cháu sẽ bị kẹt lại trên một vùng biển vô tận. Ánh sáng của đỉnh kim tự tháp sẽ lụi tàn. Cháu sẽ chết đói, chết cóng hoặc phát điên trong bóng tối.”
 
 Voleta thấy thông tin này, dẫu rõ ràng là cực kỳ nguy cấp, lại quá khó hiểu để có thể hoảng sợ. Ông thà bảo cô bé rằng có cá mập trên cánh đồng ngô hay đạn đại bác trong bồn tắm thì hơn. Cô bé cố tập trung vào một phần thông điệp có vẻ quen thuộc. “Hồ chứa nước ư? Ý ngài là biển sấm sét sao? Thuyền trưởng gọi nó thế. Thuyền trưởng bảo biển đang sôi. Nó có thể phát nổ.”
 
-Tin tức rõ ràng khiến Thợ Đặt Gạch lo lắng. “Vậy thì đã quá muộn rồi. Cháu phải hành động, và phải thật nhanh.”
+Tin tức rõ ràng khiến Người Đặt Gạch lo lắng. “Vậy thì đã quá muộn rồi. Cháu phải hành động, và phải thật nhanh.”
 
 “Nhân Sư không trả lời chúng cháu. Các cổng đã bị phong tỏa. Chúng cháu bị chặn ngoài cửa rồi.”
 
-Voleta lướt xuyên qua cánh cửa đóng kín của quán Fat Abbot như một cái bóng. Một phần tư số ghế quầy bar có khách ngồi tì khuỷu tay nhấm nháp những ly rượu nhỏ. Tất cả các bàn đều trống không. Nhân Sư và Thợ Đặt Gạch đẩy cửa bước theo cô bé. Không thèm ngẩng đầu lên, người pha chế hét lớn rằng anh ta sắp đóng cửa quán vào buổi chiều. Rồi anh ta nhìn thấy những kẻ mình vừa quát tháo và bắt đầu xin lỗi cho đến khi Nhân Sư cuối cùng cũng phất tay ra hiệu cho anh ta im lặng. Nhân Sư cúi xuống thì thầm vào tai Voleta.
+Voleta lướt xuyên qua cánh cửa đóng kín của quán Fat Abbot như một cái bóng. Một phần tư số ghế quầy bar có khách ngồi tì khuỷu tay nhấm nháp những ly rượu nhỏ. Tất cả các bàn đều trống không. Nhân Sư và Người Đặt Gạch đẩy cửa bước theo cô bé. Không thèm ngẩng đầu lên, người pha chế hét lớn rằng anh ta sắp đóng cửa quán vào buổi chiều. Rồi anh ta nhìn thấy những kẻ mình vừa quát tháo và bắt đầu xin lỗi cho đến khi Nhân Sư cuối cùng cũng phất tay ra hiệu cho anh ta im lặng. Nhân Sư cúi xuống thì thầm vào tai Voleta.
 
 Khi nghe xong, Voleta lẩm bẩm: “Một cơn bão trong chai? Một ô cửa trời? Cái gì…”
 
 Nhân Sư chạm vào trán Voleta bằng một ngón tay bọc nhung. “Hãy ghi nhớ lấy.”
 
-Voleta lơ lửng ở độ cao vừa đủ để người thợ đặt gạch nhỏ thó có thể nhìn thẳng vào mặt cô bé khi ông lùi bước, va vào những chiếc ghế, rút lui theo từng nhịp tiến lên của cô bé. Giọng nói của ông bỗng trở nên vô cùng gần gũi, lan tỏa và không thể trốn chạy. Giọng ông mang cảm giác giống như nước bị kẹt sâu trong tai cô bé.
+Voleta lơ lửng ở độ cao vừa đủ để Người Đặt Gạch nhỏ thó có thể nhìn thẳng vào mặt cô bé khi ông lùi bước, va vào những chiếc ghế, rút lui theo từng nhịp tiến lên của cô bé. Giọng nói của ông bỗng trở nên vô cùng gần gũi, lan tỏa và không thể trốn chạy. Giọng ông mang cảm giác giống như nước bị kẹt sâu trong tai cô bé.
 
-Ông tuôn ra một tràng trong sự tuyệt vọng: “Nghe ta đây! Trước khi cháu mở cầu, các cổng van phong áp phải được đóng lại; Lò xoáy Nautilus phải được bịt kín. Hạt Hư Vô Allonomia đang được duy trì ở trạng thái lơ lửng nhờ Nước chậm, nhưng một khi cháu làm ngập Lò xoáy Nautilus, nó sẽ thức tỉnh. Khi điều đó xảy ra, sẽ không thể bắt nó ngủ lại được nữa. Cháu phải sẵn sàng. Cháu phải…”
+Ông tuôn ra một tràng trong sự tuyệt vọng: “Nghe ta đây! Trước khi cháu mở cầu, các cổng van phong áp phải được đóng lại; Nautilus phải được bịt kín. Allonomia đang được duy trì ở trạng thái lơ lửng nhờ Nước chậm, nhưng một khi cháu làm ngập Nautilus, nó sẽ thức tỉnh. Khi điều đó xảy ra, sẽ không thể bắt nó ngủ lại được nữa. Cháu phải sẵn sàng. Cháu phải…”
 
 Ông biến mất, giọng nói tan biến khỏi đầu cô bé. Những ánh đèn phía trên bắt đầu chớp nháy; những vị khách mờ đi như những vệt nhòe. Cô bé tiếp tục hành trình bồng bềnh, chậm rãi hướng về phía cầu thang bộ, rồi bay ngược lên xuyên qua một tầng thác của những bóng ma. Cô bé lướt qua sự tấn công dồn dập của thời gian, cuộn tròn người lại như một bào thai trong dạ con.
 
-<hr class="scene-break"/>
+
+---
 
 Từ mái nhà của quán trọ Maundering Benison, Edith ló đầu qua bức lan can dày ở phần đầu của con bọ ba thùy bằng sắt. Nó nhô lên từ dòng nước đen ngòm như một con giun đang chết đuối, oằn mình ngoi lên từ cái hố của nó. Những tấm giáp trên lớp vỏ khớp nối dịch chuyển, và cỗ máy uốn cong xuống, những chiếc chân của nó khua khoắng trong không gian để tìm kiếm mặt đất mà nó vẫn chưa thể chạm tới. Mũi khoan của nó tiếp tục gầm rú, quăng bùn đất vào các hồ nước của đài phun nước và quật nát những chiếc Cốc Sung Túc bằng thứ chất thải bẩn thỉu. Mũi khoan sượt qua một trong những thùng chứa lớn được chạm trổ. Những gương mặt đang cười vụn vỡ thành sỏi đá khi cỗ máy Vua Phu Kiệu tiếp tục vùng vẫy điên cuồng.
 
-Cuối cùng, những chiếc chân nhọn như giáo của cỗ máy cũng chạm tới mặt đất, và cỗ máy Vua Phu Kiệu rút phần đuôi của nó ra khỏi lỗ khoan. Khi nó trồi lên, dòng nước cũng rút theo, đổ ào xuống cái giếng đầy sỏi nhanh đến mức sủi bọt trắng xóa như lợn dại sùi bọt mép. Khi dòng nước lũ rút đi, những con giun không màu tháo chạy tứ tung để tìm nước, mặc dù rất nhiều con bị mắc kẹt lại, đập bẹp dí trong các vũng nước nhỏ.
+Cuối cùng, những chiếc chân nhọn như giáo của cỗ máy cũng chạm tới mặt đất, và cỗ máy Vua Phu Kiệu rút phần đuôi của nó ra khỏi lỗ khoan. Khi nó trồi lên, dòng nước cũng rút theo, đổ ào xuống cái giếng đầy sỏi nhanh đến mức sủi bọt trắng xóa như cái mõm của con chó dại. Khi dòng nước lũ rút đi, những con giun không màu tháo chạy tứ tung để tìm nước, mặc dù rất nhiều con bị mắc kẹt lại, đập bẹp dí trong các vũng nước nhỏ.
 
 Động tác khuấy đảo của chiếc đinh ba chậm dần; tiếng nghiến răng của nó lịm hẳn. Cỗ máy rỉ nước quay tròn tại chỗ, có vẻ như đang rà soát lại thành phố nhơ nhớp và chết chóc.
 
@@ -144,7 +145,8 @@ Reddleman rút cây nến điện ra khỏi túi. “Có lẽ cô cứ làm đơ
 
 “Cứ chuẩn bị sẵn quả bom đi,” Edith nói, rồi giật phăng cây nến điện khỏi tay gã giống như một vị khách khó tính đang cầm lấy hóa đơn.
 
-<hr class="scene-break"/>
+
+---
 
 Không muốn chuốc lấy cơn thịnh nộ của cỗ máy Vua Phu Kiệu lên người Voleta đang chìm trong trạng thái mộng du, Edith cố gắng tạo ra khoảng cách xa nhất có thể giữa họ trước khi bật cây nến điện lên. Cô lẩn trốn qua những mái nhà tối thui, lén lút như một con cáo, lắng nghe tiếng hút nước ừng ực từ máy bơm của cỗ máy Vua Phu Kiệu. Âm thanh ấy làm những chiếc lá phía trên đầu cô rung lên bần bật và khiến những quả nho chín mọng nhất rơi rụng. Chúng ném thẳng vào vai và vành chiếc mũ ba góc của cô khi cô băng qua những bức tường lửng giữa các sân thượng và rón rén bước qua những cây cầu tự chế. Cô giữ cho Hành lang Pigeage nằm bên phải và luôn trong tầm mắt. Cỗ máy Vua Phu Kiệu cao gần bằng tòa nhà bốn tầng.
 
@@ -154,11 +156,11 @@ Kể từ khi Nhân Sư giao cho cô quyền chỉ huy tàu <i>State of Art</i>,
 
 Cha của Edith từng dạy cô về những mối nguy hiểm khi vắt kiệt sức của đất mẹ. Hoàn toàn có thể rút cạn mọi sự sống khỏi đất đai, thậm chí việc đó gần như rất dễ dàng, khiến nó cằn cỗi đến mức ngay cả cỏ dại cũng không thể mọc nổi. Cha cô đã dạy rằng để giữ cho một mảnh đất luôn tràn đầy sinh lực, đôi khi người nông dân phải cất hạt giống vào kho, cày xới đất đai và để thửa ruộng nghỉ ngơi. Có lẽ điều tương tự cũng đúng với ngọn Tháp. Có lẽ sự lơ đễnh mà cô đang chứng kiến khắp nơi không phải là một âm mưu độc ác nào cả, mà đúng hơn là bản năng cổ xưa muốn cày xới mặt đất, để trái đất được nghỉ ngơi vì lợi ích của các thế hệ mai sau. Có lẽ sẽ tốt hơn nếu cái thân cây già cỗi ấy bị đốn hạ.
 
-Nhưng khi nhìn những giàn dây leo rũ rượi kia, cô không hề cảm thấy sự hoài nghi hay tuyệt vọng. Không, cô cảm thấy tức giận. Sự ngu ngốc, phớt lờ và tính kiêu ngạo của Nữ hoàng Hortensia sẽ chẳng thể mang lại một mùa xuân xanh tươi hơn. Sau khi trốn tránh mọi hậu quả, mụ nữ hoàng sẽ nhởn nhơ trên một tầng mây cho đến khi viên quản lý thành phố, những phi công bị trưng dụng và những phu kiệu khổ sai kém may mắn dọn dẹp xong bãi chiến trường của mụ. Sau đó mụ sẽ quay lại, với những khẩu đại bác tầm xa của hạm đội lăm lăm chĩa phía sau lưng, và quả quyết với những thần dân còn lại rằng tất cả bọn họ đều đã chịu đựng sự bất tiện này như nhau. Mụ sẽ thoái thác mọi trách nhiệm về vụ tai nạn nhưng chắc chắn sẽ nhận hết công trạng cho công cuộc khôi phục.
+Nhưng khi nhìn những giàn dây leo rũ rượi kia, cô không hề cảm thấy sự hoài nghi hay tuyệt vọng. Không, cô cảm thấy tức giận. Sự ngu ngốc, phớt lờ và tính kiêu ngạo của Nữ hoàng Hortensia sẽ chẳng thể mang lại một mùa xuân xanh tươi hơn. Sau khi trốn tránh mọi hậu quả, mụ nữ hoàng sẽ nhởn nhơ trên một tầng mây cho đến khi viên quản lý thành phố, những phi công bị trưng dụng và những phu hồ kém may mắn dọn dẹp xong bãi chiến trường của mụ. Sau đó mụ sẽ quay lại, với những khẩu đại bác tầm xa của hạm đội lăm lăm chĩa phía sau lưng, và quả quyết với những thần dân còn lại rằng tất cả bọn họ đều đã chịu đựng sự bất tiện này như nhau. Mụ sẽ thoái thác mọi trách nhiệm về vụ tai nạn nhưng chắc chắn sẽ nhận hết công trạng cho công cuộc khôi phục.
 
 Mọi chuyện vẫn diễn ra như vậy. Xưa nay vẫn thế.
 
-Từ khi nhận lấy sứ mệnh của Tổ chức Người Thức Tỉnh, Edith chỉ cảm thấy gánh nặng trách nhiệm đối với ngọn Tháp, nhưng khi liếc nhìn mùa màng bội thu và căng mọng phía trên đầu, cô chợt nhận ra lý do vì sao mình lại phẫn nộ đến vậy. Cô tức giận bởi vì cô thực sự quan tâm, và cô căm ghét những kẻ thờ ơ. Ngọn Tháp không chỉ đơn thuần là một công trình kiến trúc, cũng giống như một nông trại không chỉ là một mảnh đất. Một nông trại còn bao gồm hoa màu và gia súc, cùng nguồn sinh dưỡng mà chúng cung cấp cho những người phụ nữ và đàn ông đã hiến dâng cả cuộc đời mình cho chúng. Một nông trại chính là những đứa trẻ lớn lên nơi đây, niềm hạnh phúc mà chúng khơi gợi, khúc nhạc chúng cất lên, những truyền thống chúng học hỏi. Một nông trại là tình yêu đối với đất đai và sự chú tâm sắc bén đối với các chòm sao xoay chuyển trên bầu trời, dẫn dắt các mùa sinh sôi, phát triển, lụi tàn và tái sinh. Ngọn Tháp không phải là một công trình; nó là một nông trại.
+Từ khi nhận lấy sứ mệnh của Người Canh Gác, Edith chỉ cảm thấy gánh nặng trách nhiệm đối với ngọn Tháp, nhưng khi liếc nhìn mùa màng bội thu và căng mọng phía trên đầu, cô chợt nhận ra lý do vì sao mình lại phẫn nộ đến vậy. Cô tức giận bởi vì cô thực sự quan tâm, và cô căm ghét những kẻ thờ ơ. Ngọn Tháp không chỉ đơn thuần là một công trình kiến trúc, cũng giống như một nông trại không chỉ là một mảnh đất. Một nông trại còn bao gồm hoa màu và gia súc, cùng nguồn sinh dưỡng mà chúng cung cấp cho những người phụ nữ và đàn ông đã hiến dâng cả cuộc đời mình cho chúng. Một nông trại chính là những đứa trẻ lớn lên nơi đây, niềm hạnh phúc mà chúng khơi gợi, khúc nhạc chúng cất lên, những truyền thống chúng học hỏi. Một nông trại là tình yêu đối với đất đai và sự chú tâm sắc bén đối với các chòm sao xoay chuyển trên bầu trời, dẫn dắt các mùa sinh sôi, phát triển, lụi tàn và tái sinh. Ngọn Tháp không phải là một công trình; nó là một nông trại.
 
 Dẫu từng hy vọng tìm thấy tình cảm ở một nơi nào đó, cô vẫn cảm thấy nhẹ nhõm phần nào khi nhận ra trong trái tim mình vẫn còn tình yêu và một mục đích xứng đáng với niềm đam mê ấy.
 

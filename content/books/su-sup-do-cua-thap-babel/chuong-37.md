@@ -3,11 +3,10 @@
 # Chương Mười
 
 <div class="epigraph">
-  <p class="noindent">Một lời xin lỗi nửa vời chẳng khác nào một que diêm đánh lửa dở dang.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel dành cho Mọi người</i>, III. I</p>
+  <p class="noindent">Một lời xin lỗi nửa vời chẳng khác nào một que diêm đánh lửa dở dang.<br/>—<i>Cẩm nang Tháp Babel cho Mọi người</i>, III. I</p>
 </div>
 
-Chiếc thang máy đi xuống đài quan sát chật chội đến mức khó chịu nhưng may mắn là hành trình rất ngắn. Cánh cửa mở ra với một tiếng thở dài, hé lộ một hành lang trông giống như thứ gì đó bước ra từ một khách sạn. Sự thay đổi về không gian thật đột ngột. Sàn nhà được trải thảm, các bức tường được trang trí bằng những hàng khung tranh bằng gỗ mun. Khung tranh đầu tiên bao bọc bức tranh màu nước vẽ một người phụ nữ mặc chiếc váy ngắn đang nhấm nháp ánh nắng từ một ly rượu vang. Cô ngồi đầu gối trần trong chiếc nôi hình trăng lưỡi liềm dưới một huy hiệu được vẽ đậm dòng chữ AMBROSIA KRILL. Đó là một tấm biển quảng cáo. Thế nhưng, khi Voleta đăm đăm nhìn vào đó, cô cảm thấy áp lực của ký ức dâng trào trong lòng, hình ảnh về cùng người người mẫu đó, nhưng ở dạng sống, và không ngồi trên mặt trăng, mà ở trên một chiếc ghế bành kém phần lộng lẫy trong một xưởng vẽ đầy khói thuốc. Cổ cô ấy dày hơn, đôi chân không còn thon thả nữa, và ly rượu cô cầm không chứa đầy ánh sáng, mà là rượu mạnh, thứ mà người họa sĩ đã rót đầy rồi lại rót đầy, giục giã cô hãy <i>uống đi, uống đi nào!</i> Người họa sĩ mặc chiếc áo blouse lem luốc bảy màu và búi tóc củ tỏi. Họ sẽ ăn mừng hợp đồng đặt hàng tại căn gác xép, hắn ta nói thế. Nhưng không, cô nói, điều đó không nằm trong thỏa thuận, khi hắn ta dốc chai rượu quá đà khiến chất có cồn trào ra tay cô và chảy xuống cánh tay cô…
+Chiếc thang máy đi xuống đài quan sát chật chội đến mức khó chịu nhưng may mắn là hành trình rất ngắn. Cánh cửa mở ra với một tiếng thở dài, hé lộ một hành lang trông giống như thứ gì đó bước ra từ một khách sạn. Sự thay đổi về không gian thật đột ngột. Sàn nhà được trải thảm, các bức tường được trang trí bằng những hàng khung tranh bằng gỗ mun. Khung tranh đầu tiên bao bọc bức tranh màu nước vẽ một người phụ nữ mặc chiếc váy ngắn đang nhấm nháp ánh nắng từ một ly rượu vang. Cô ngồi đầu gối trần trong chiếc nôi hình trăng lưỡi liềm dưới một huy hiệu được vẽ đậm dòng chữ A<span class="small-caps">MBROSIA</span> K<span class="small-caps">RILL</span>. Đó là một tấm biển quảng cáo. Thế nhưng, khi Voleta đăm đăm nhìn vào đó, cô cảm thấy áp lực của ký ức dâng trào trong lòng, hình ảnh về cùng người người mẫu đó, nhưng ở dạng sống, và không ngồi trên mặt trăng, mà ở trên một chiếc ghế bành kém phần lộng lẫy trong một xưởng vẽ đầy khói thuốc. Cổ cô ấy dày hơn, đôi chân không còn thon thả nữa, và ly rượu cô cầm không chứa đầy ánh sáng, mà là rượu mạnh, thứ mà người họa sĩ đã rót đầy rồi lại rót đầy, giục giã cô hãy <i>uống đi, uống đi nào!</i> Người họa sĩ mặc chiếc áo blouse lem luốc bảy màu và búi tóc củ tỏi. Họ sẽ ăn mừng hợp đồng đặt hàng tại căn gác xép, hắn ta nói thế. Nhưng không, cô nói, điều đó không nằm trong thỏa thuận, khi hắn ta dốc chai rượu quá đà khiến chất có cồn trào ra tay cô và chảy xuống—
 
 Iren lay vai Voleta, và ký ức lại một lần nữa chìm vụt khỏi tâm trí cô.
 
@@ -25,9 +24,10 @@ Cảnh tượng dưới nước bị kẹt lại phía sau một lớp kính con
 
 Phải mất một lúc Voleta mới có thể ngừng trố mắt nhìn gánh xiếc dưới nước đủ lâu để tìm ra bức tranh của Nhân Sư. Nó được treo trên tường ở hành lang bên phải, nép giữa bức tranh về một cuộc đua khinh khí cầu và một bức tranh khác vẽ cảnh phòng khiêu vũ đầy những vũ công.
 
-“Kia rồi,” Voleta nói, trượt quai của ống đựng bằng bê tông kim cương khỏi vai.
+“Kia rồi,” Voleta nói, trượt quai của ống hình kim cương khỏi vai.
 
-<hr class="scene-break"/>
+
+---
 
 Iren cau mày nhìn cái lỗ trên sàn với vẻ bất mãn. Cô có vẻ mong đợi một con lươn sẽ lao ra bất cứ lúc nào. “Lấy nó đi. Tớ sẵn sàng đi rồi đây.”
 
@@ -37,13 +37,13 @@ Iren khịt mũi. “Cậu nghĩ tớ hối hận vì cậu còn sống chắc?�
 
 “Cậu nghĩ tớ là một kẻ xa lạ,” Voleta nói, gỡ khung tranh ra khỏi tường.
 
-“Không, tớ không nghĩ thế. Cậu vẫn là Voleta. Cậu chỉ là… tớ không biết nữa… <i>nặng đô hơn</i> thôi.”
+“Không, tớ không nghĩ thế. Cậu vẫn là Voleta. Cậu chỉ là… tớ không biết nữa… <i>mãnh liệt hơn</i> thôi.”
 
 “Tớ chẳng thấy nặng đô hơn chút nào cả. Tớ chỉ thấy hay quên thôi. Tớ bị lạc mất mạch suy nghĩ, tớ bị trôi khỏi hiện tại, và mọi thứ bị che lấp bởi những bóng tối, những giọng nói, những ký ức, mà không phải cái nào cũng là của tớ.” Cô đặt úp bức tranh xuống tấm thảm rồi bắt đầu dùng đầu dao cạy những chiếc đinh ghim giữ tấm toan vẽ vào khung gỗ.
 
-“Tớ không hối hận vì cậu sống sót. Tớ hối hận vì cậu đã chết. Tớ suýt chút nữa thì…” Giọng Iren có vẻ nghẹn lại ở cổ họng. Voleta nhìn cô qua các thanh lan can, mặc dù Iren vẫn tiếp tục đăm đăm nhìn vào tấm gương nước tĩnh lặng. “Tớ suýt chút nữa đã đến kịp lúc. <i>Nhưng</i>… tớ đã bị lừa. Nữ chiến binh Amazon của Tân Babel, Thiếu Nữ Xiềng Xích, Chiếc Búa của Goll, lại bị nhốt trong một chiếc tủ áo khoác. Đó là lý do tại sao cậu chết. Tớ đã không đủ thông minh.”
+“Tớ không hối hận vì cậu sống sót. Tớ hối hận vì cậu đã chết. Tớ suýt chút nữa thì…” Giọng Iren có vẻ nghẹn lại ở cổ họng. Voleta nhìn cô qua các thanh lan can, mặc dù Iren vẫn tiếp tục đăm đăm nhìn vào tấm gương nước tĩnh lặng. “Tớ suýt chút nữa đã đến kịp lúc. <i>Nhưng</i>… tớ đã bị lừa. Nữ chiến binh Amazon của New Babel, Thiếu Nữ Xiềng Xích, Chiếc Búa của Goll, lại bị nhốt trong một chiếc tủ áo khoác. Đó là lý do tại sao cậu chết. Tớ đã không đủ thông minh.”
 
-Voleta ngừng nhổ đinh ghim, đứng thẳng lên và tựa người vào lan can, con dao vẫn lủng lẳng trên tay. “Iren, thôi nào. Nhìn tớ đi. Cậu thông minh hơn tớ nhiều. Cậu nhìn thấu tâm can người khác. Cậu nhìn thấu cả Francis. Cả đời này tớ chưa gặp ai giỏi nhìn người hơn cậu. Cũng chưa từng thấy người bạn nào tử tế và trung thành hơn.” Cô nhìn xuống lưỡi dao mà mình vừa rút ra khỏi lưng cách đây chưa lâu. “Gần đây tớ cũng đã nếm mùi đau khổ do chính mình gây ra. Và tớ không hề thích chút nào. Tớ thấy hoảng sợ với cách mà mình lao vào tên phu kiệu khổ sai đó. Tớ biết mình đang làm gì nhưng lại không thể dừng lại. Tớ sẽ tự chui vào cái lỗ đó và bị nghiền nát bởi cỗ máy quái ác kia nếu cậu không kịp túm lấy tớ. Lại một lần nữa. Như cậu vẫn luôn làm. Đừng có hiểu nhầm: tớ chết là vì hoàng tử đã giết tớ. Tớ sống sót là vì cậu đã cứu tớ.”
+Voleta ngừng nhổ đinh ghim, đứng thẳng lên và tựa người vào lan can, con dao vẫn lủng lẳng trên tay. “Iren, thôi nào. Nhìn tớ đi. Cậu thông minh hơn tớ nhiều. Cậu nhìn thấu tâm can người khác. Cậu nhìn thấu cả Francis. Cả đời này tớ chưa gặp ai giỏi nhìn người hơn cậu. Cũng chưa từng thấy người bạn nào tử tế và trung thành hơn.” Cô nhìn xuống lưỡi dao mà mình vừa rút ra khỏi lưng cách đây chưa lâu. “Gần đây tớ cũng đã nếm mùi đau khổ do chính mình gây ra. Và tớ không hề thích chút nào. Tớ thấy hoảng sợ với cách mà mình lao vào tên phu hồ đó. Tớ biết mình đang làm gì nhưng lại không thể dừng lại. Tớ sẽ tự chui vào cái lỗ đó và bị nghiền nát bởi cỗ máy quái ác kia nếu cậu không kịp túm lấy tớ. Lại một lần nữa. Như cậu vẫn luôn làm. Đừng có hiểu nhầm: tớ chết là vì hoàng tử đã giết tớ. Tớ sống sót là vì cậu đã cứu tớ.”
 
 Iren đứng với hai tay buông thõng bên sườn. “Cậu không hối hận vì tớ đã làm thế chứ?”
 
@@ -55,17 +55,18 @@ Iren bật cười. “Mấy ngón chân của cậu đúng là đồ ngốc.”
 
 “Đừng có nói thế.”
 
-“Tớ xin lỗi, tớ xin lỗi mà. <i>Ngài</i> Thiếu Nữ Xiềng Xích.”
+“Tớ xin lỗi, tớ xin lỗi mà. <i>Mister</i> Thiếu Nữ Xiềng Xích.”
 
-<hr class="scene-break"/>
 
-Cỗ máy Vua Phu Kiệu khổng lồ cắm phập xuống hồ chứa nước, quẫy tung nước lên thành bọt trắng xóa. Phần đầu thùn lụt giống như loài gián của cỗ máy theo sau, khi những chiếc chân trước nhô ra khỏi lỗ khoan, móng vuốt cào sâu vào bờ cát. Edith cứ nghĩ phần còn lại của cỗ máy sẽ tiến theo, nhưng chỉ với tám trong số rất nhiều chiếc chân cắm xuống bờ, đà tiến của nó đã khựng lại. Mũi khoan đang quay vù vù bỗng chậm lại rồi dừng hẳn. Cỗ máy đào trông giống như một con dã thú to lớn đến bên vũng nước để uống.
+---
 
-Từ phần đế của đầu cỗ máy, một tấm ván rộng mở ra như cái miệng, đặt phần rìa xuống bờ cát. Một bộ ba kỳ lạ bước xuống cầu tàu. Kẻ đi đầu là một bức tượng hình người cân đối, sáng chói như thủy ngân, trần truồng nhưng không rõ giới tính. Gắn trên chiếc cổ hoàn hảo đó là đầu của một lão già. Kẻ thứ hai là một gã đàn ông thấp lùn với đôi vai giống như lò sưởi bụng phệ, và đôi tay bằng sắt dài gần như lê lết trên mặt đất. Kẻ cuối cùng trong ba người là một phụ nữ bị quấn kín mít, hay đúng hơn là một nửa cơ thể ả, được đặt bên trong một chiếc chuông thủy tinh. Ả di chuyển trên một cỗ xe có những chiếc chân nhện. Edith nhận ra ngay thân phận của bọn chúng: chúng là những Người Thức Tỉnh. Rõ ràng Georgine không phải là người duy nhất bị dụ dỗ bởi những lời hứa hẹn của Marat.
+Chiếc đinh ba khổng lồ của cỗ máy Vua Phu Kiệu cắm phập xuống hồ chứa nước, quẫy tung nước lên thành bọt trắng xóa. Phần đầu thùn lụt giống như loài gián của cỗ máy theo sau, khi những chiếc chân trước nhô ra khỏi lỗ khoan, móng vuốt cào sâu vào bờ cát. Edith cứ nghĩ phần còn lại của cỗ máy sẽ tiến theo, nhưng chỉ với tám trong số rất nhiều chiếc chân cắm xuống bờ, đà tiến của nó đã khựng lại. Mũi khoan đang quay vù vù bỗng chậm lại rồi dừng hẳn. Cỗ máy đào trông giống như một con dã thú to lớn đến bên vũng nước để uống.
+
+Từ phần đế của đầu cỗ máy, một tấm ván rộng mở ra như cái miệng, đặt phần rìa xuống bờ cát. Một bộ ba kỳ lạ bước xuống cầu tàu. Kẻ đi đầu là một bức tượng hình người cân đối, sáng chói như thủy ngân, trần truồng nhưng không rõ giới tính. Gắn trên chiếc cổ hoàn hảo đó là đầu của một lão già. Kẻ thứ hai là một gã đàn ông thấp lùn với đôi vai giống như lò sưởi bụng phệ, và đôi tay bằng sắt dài gần như lê lết trên mặt đất. Kẻ cuối cùng trong ba người là một phụ nữ bị quấn kín mít, hay đúng hơn là một nửa cơ thể ả, được đặt bên trong một chiếc chuông thủy tinh. Ả di chuyển trên một cỗ xe có những chiếc chân nhện. Edith nhận ra ngay thân phận của bọn chúng: chúng là những Người Canh Gác. Rõ ràng Georgine không phải là người duy nhất bị dụ dỗ bởi những lời hứa hẹn của Marat.
 
 Người phụ nữ có chân nhện bước thẳng xuống vùng nước nông, đôi bàn chân giống như cái cuốc khua trên nền đất gồ ghề với vẻ uyển chuyển mượt mà. Nước dâng lên đến hai bên thành chiếc chuông thủy tinh cho đến khi tất cả những gì có thể nhìn thấy chỉ là một mảnh nhỏ của chiếc mái vòm. Nó khuấy lên một dòng xoáy nhỏ khi biến mất vào làn nước đen ngòm.
 
-Edith đã bị cuốn vào đám đông đang hoảng loạn tháo chạy, và giờ đây cô đang bơi ngược dòng người ấy, hướng ánh mắt về phía hai Người Thức Tỉnh đang đứng gác tại cửa hầm. Bọn chúng có vẻ khá thản nhiên đối với một nhóm kẻ xâm lược. Bức tượng mạ bạc đang uống nước từ một chiếc bình đá giơ lên ở khuỷu tay. Tên đồng bọn có cánh tay vượn đang ngồi xổm xuống để kiểm tra những viên ngọc trai rải rác trên bãi biển. Ngay khi thoát khỏi đám đông, Edith rút súng lục ra và bắn thẳng vào đầu gã Người Thức Tỉnh cao kều.
+Edith đã bị cuốn vào đám đông đang hoảng loạn tháo chạy, và giờ đây cô đang bơi ngược dòng người ấy, hướng ánh mắt về phía hai Người Canh Gác đang đứng gác tại cửa hầm. Bọn chúng có vẻ khá thản nhiên đối với một nhóm kẻ xâm lược. Bức tượng mạ bạc đang uống nước từ một chiếc bình đá giơ lên ở khuỷu tay. Tên đồng bọn có cánh tay vượn đang ngồi xổm xuống để kiểm tra những viên ngọc trai rải rác trên bãi biển. Ngay khi thoát khỏi đám đông, Edith rút súng ngắn ra và bắn thẳng vào đầu gã Người Canh Gác cao kều.
 
 Chiếc bình trên môi gã phát nổ, làm nước uống văng tung tóe lên mặt. Gã lảo đảo lùi lại phía sau, mù lòa vì chất cồn cay xè. Gã dụi mu bàn tay vào đôi mắt đỏ ngầu đang sưng húp, lớn tiếng chửi rủa, ngay cả khi bắp chân gã vướng vào cầu tàu của con thuyền và ngã nhào lên đó với một tiếng động vang trời.
 
@@ -75,23 +76,24 @@ Viên đạn sượt qua phía ngoài đùi gã. Gã đưa tay với lấy vết
 
 Cú đánh hụt khiến gã mất thăng bằng và cô thấy gã ngã dúi dụi xuống bãi biển. Vai gã cày xới qua lớp vỏ sò, tạo ra một làn bụi trắng phủ lên khuôn mặt và mái tóc dày tối màu của gã.
 
-Thấy rằng gã Người Thức Tỉnh giống tượng vẫn đang nằm ngửa trên cầu dẫn, Edith chống bàn tay sắt xuống và dùng lực đẩy mình đứng dậy trước khi cú trượt kết thúc. Nếu cô có thể vòng ra phía sau bọn chúng và đột nhập lên cỗ máy Vua Phu Kiệu, biết đâu cô có thể đánh úp thủy thủ đoàn. Cô biết mình có ít nhất một đồng minh trên tàu. Cô và Tom sẽ chiến đấu sát cánh bên nhau, từ mũi tàu cho đến đuôi tàu và ngược lại.
+Thấy rằng gã Người Canh Gác giống tượng vẫn đang nằm ngửa trên cầu dẫn, Edith chống bàn tay sắt xuống và dùng lực đẩy mình đứng dậy trước khi cú trượt kết thúc. Nếu cô có thể vòng ra phía sau bọn chúng và đột nhập lên cỗ máy Vua Phu Kiệu, biết đâu cô có thể đánh úp thủy thủ đoàn. Cô biết mình có ít nhất một đồng minh trên tàu. Cô và Tom sẽ chiến đấu sát cánh bên nhau, từ mũi tàu cho đến đuôi tàu và ngược lại.
 
-Cô tiếp cận tên bợm nhậu có đôi tay bằng bạc ngay lúc gã đang ngồi dậy và chớp mắt qua dòng nước mắt đặc quánh. Cô tung cú đấm vào đầu gã bằng cánh tay máy. Miệng gã nứt nẻ há hốc vì kinh ngạc khi thị lực cuối cùng dường như đã hồi phục. Cánh tay gã vung lên vù vù, gạt phắt cú đấm của cô sang một bên. Xoay ngược khẩu súng lục trong tay, cô nắm lấy phần nòng dày và vung quả cầu bằng đồng ở chuôi súng nhắm thẳng vào thái dương gã. Gã tóm lấy khẩu súng bằng tay kia, giật phăng nó khỏi tay cô và đập mạnh xuống cầu tàu, khiến nó gãy vụn ngay tại khớp bản lề.
+Cô tiếp cận tên bợm nhậu có đôi tay bằng bạc ngay lúc gã đang ngồi dậy và chớp mắt qua dòng nước mắt đặc quánh. Cô tung cú đấm vào đầu gã bằng cánh tay máy. Miệng gã nứt nẻ há hốc vì kinh ngạc khi thị lực cuối cùng dường như đã hồi phục. Cánh tay gã vung lên vù vù, gạt phắt cú đấm của cô sang một bên. Xoay ngược khẩu súng ngắn trong tay, cô nắm lấy phần nòng dày và vung quả cầu bằng đồng ở chuôi súng nhắm thẳng vào thái dương gã. Gã tóm lấy khẩu súng bằng tay kia, giật phăng nó khỏi tay cô và đập mạnh xuống cầu tàu, khiến nó gãy vụn ngay tại khớp bản lề.
 
 Tốc độ của gã khiến người ta thấy chóng mặt, nhất là với hơi thở nồng nặc mùi rượu và ánh mắt vô hồn trong đôi tròng mắt vẩn đục. Nước bọt rỉ ra từ một khóe miệng chảy xuống chiếc cằm cạo lởm chởm. Từ quai hàm xám xịt hất ngược lên, gã trông giống như một kẻ sắp bị tống cổ khỏi quán rượu tồi tàn nhất thị trấn. Nhưng từ cổ trở xuống, gã lại nhanh nhẹn và uyển chuyển như một vị thần.
 
 Gã nói bằng giọng điệu cục mịch và lắp bắp: “Ngươi trông cũng xinh xắn phết nhỉ.”
 
-Edith liền đáp trả bằng cách húc thẳng đầu vào mũi gã. Gã rít lên như một con mèo rồi vung tay hất cô ra, đánh văng cô khỏi bậc cập tàu. Những mảnh vỏ sò cứa vào gót tay khi cô lổm ngổm bám trụ lại. Nhanh hết mức có thể, cô vùng dậy, nghe rõ tiếng bước chân dồn dập đang đến gần là tiếng kẹp rộp rộp của đôi bốt. Edith ngoảnh đầu lại vừa lúc thấy tên côn đồ lực điền giơ một bên vai lao vào cô như húc một cái vạc. Gã tông thẳng vào người cô, làm xóc tung mọi xương cốt trong cơ thể. Edith lảo đảo ngã nhào, ngửa mặt đập mạnh xuống đất rồi lăn lộn, cuối cùng dừng lại với má bị cào rách bởi bờ biển lởm chởm. Cô không tài nào điều tiết nổi tầm nhìn vào bất cứ thứ gì. Ánh mắt cô cứ liếc lệch sang bên, rơi vào đống ngọc trai bị làn nước sẫm màu vỗ vào.
+Edith liền đáp trả bằng cách húc thẳng đầu vào mũi gã. Gã rít lên như một con mèo rồi vung tay hất cô ra, đánh văng cô khỏi bậc cập tàu. Những mảnh vỏ sò cứa vào gót tay khi cô lổm ngổm bám trụ lại. Nhanh hết mức có thể, cô vùng dậy, nghe rõ tiếng <i>rộp rộp rộp</i> của đôi bốt đang đến gần. Edith ngoảnh đầu lại vừa lúc thấy tên côn đồ lực điền giơ một bên vai lao vào cô như húc một cái vạc. Gã tông thẳng vào người cô, làm xóc tung mọi xương cốt trong cơ thể. Edith lảo đảo ngã nhào, ngửa mặt đập mạnh xuống đất rồi lăn lộn, cuối cùng dừng lại với má bị cào rách bởi bờ biển lởm chởm. Cô không tài nào điều tiết nổi tầm nhìn vào bất cứ thứ gì. Ánh mắt cô cứ liếc lệch sang bên, rơi vào đống ngọc trai bị làn nước sẫm màu vỗ vào.
 
-Máu từ mũi của gã Người Thức Tỉnh mang thân hình bằng bạc vẫn ròng ròng chảy xuống. “Cael, cậu có tin được không? Mũi tao gãy rồi kìa.” Cả hai lúc này đang đứng cạnh nhau.
+Máu từ mũi của gã Người Canh Gác mang thân hình bằng bạc vẫn ròng ròng chảy xuống. “Cael, cậu có tin được không? Mũi tao gãy rồi kìa.” Cả hai lúc này đang đứng cạnh nhau.
 
 Cael hỏi: “Thornton, anh định làm gì thế?”
 
 Gã nhổ một bãi đờm dính máu. “Chà, nếu nó muốn đổi bằng những chiếc xương gãy, thì tao cũng sẵn sàng đáp lễ sòng phẳng thôi.”
 
-<hr class="scene-break"/>
+
+---
 
 Hơi thở của Iren làm mờ lớp kính của chiếc lồng quan sát. Cô lau lớp hơi nước bằng cổ tay rồi lại áp má vào cửa sổ. Iren đang cố nhìn bức tường phía sau họ. Bức tường dốc ngược lên hướng bãi biển phía trên, là một vách đá gồm vỏ sò và hà kết đặc lại, chỗ này chỗ kia điểm xuyết vài nhúm rong biển. Cô ngỡ mình vừa thấy thứ gì đó lấp lánh và khẳng khiu đang bò xuống gò hàu, nhưng chưa kịp nhìn rõ thì sinh vật ấy đã tụt xuống khuất tầm mắt.
 
@@ -121,6 +123,6 @@ Iren vung chiếc móc xích thẳng vào mặt con quái vật nhện với quy
 
 Đòn tấn công đầu tiên nhanh như cái quẫy đuôi của một con bọ cạp. Mũi giáo ở phần chân đâm thủng vai Iren và rụt lại trước khi cô kịp giương vũ khí lên. Ngay khi chiếc chân thứ nhất thụt lùi, chiếc chân kia liền lao tới cắn phập vào xương đòn của cô. Bàn tay Iren co giật vì đau đớn và cô đánh rơi vũ khí phụ xuống đất. Cô giáng mạnh nắm đấm vào khớp nối đang lộ ra của một chiếc chân, ngay cả khi chi còn lại của con quái vật đang đâm xỉa vào các thớ xương sườn của cô. Cảm giác lúc đó giống như cô đang bị cù bằng một cái cuốc chim vậy. Iren kẹp chặt chiếc chân đó vào mạn sườn bằng khuỷu tay, một nỗ lực kéo khuôn mặt cô lại gần chiếc lồng pha lê hơn.
 
-Ả Người Thức Tỉnh áp bàn tay lên lớp kính, một cử chỉ dịu dàng đến kỳ lạ mà Iren đáp trả bằng cách đập trán vào đó, một lần, hai lần và thêm một lần nữa cho đến khi cô để lại một vết máu đỏ tươi trên chiếc bình.
+Ảquái vật thể khảm áp bàn tay lên lớp kính, một cử chỉ dịu dàng đến kỳ lạ mà Iren đáp trả bằng cách đập trán vào đó, một lần, hai lần và thêm một lần nữa cho đến khi cô để lại một vết máu đỏ tươi trên chiếc bình.
 
 Nghiêng người lại gần hơn, con ác mộng cụt nửa thân liền hé miệng. Một chiếc lưỡi sưng phồng, tím tái đẩy qua hàng răng non nớt của ả. Ả liếm lớp kính ngay trên vết máu đang nở rộ của Iren.

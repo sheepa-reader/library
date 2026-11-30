@@ -3,15 +3,14 @@
 # Chương Mười Lăm
 
 <div class="epigraph">
-  <p class="noindent">Tài sản trong phòng Đồ Thất Lạc của Lãnh địa Vành Đai được đem ra đấu giá tùy theo tính chất dễ hỏng của chúng: sữa, bánh mì và hoa cắt cành bị mất được bán sau một ngày; trái cây và rau lá bị mất được bán sau ba ngày; hành tây, củ và trẻ em bị mất sau một tuần; phô mai cứng và thịt hun khói được đưa lên sàn đấu giá sau nửa tháng.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel dành cho Mọi người</i>, I. VII</p>
+  <p class="noindent">Tài sản trong phòng Đồ Thất Lạc của Lãnh địa Vành Đai được đem ra đấu giá tùy theo tính chất dễ hỏng của chúng: sữa, bánh mì và hoa cắt cành bị mất được bán sau một ngày; trái cây và rau lá bị mất được bán sau ba ngày; hành tây, củ và trẻ em bị mất sau một tuần; phô mai cứng và thịt hun khói được đưa lên sàn đấu giá sau nửa tháng.<br/>—<i>Cẩm nang Tháp Babel cho Mọi người</i>, I. VII</p>
 </div>
 
 Marya chồm người lên thanh điều khiển của tàu <i>State of Art</i> tựa như đang bám vào tay lái của một chiếc xe đạp khi cô đang đạp lên dốc. Ở bên cạnh cô, Olivet đang ngủ trong một chiếc nôi bằng liễu gai, vùi sâu đến tận má trong những lớp chăn ấm. Phía trên dãy bảng điều khiển đối diện với họ, những khung tranh mạ vàng đầy những cái bóng động đang hiển thị hình ảnh Tháp Babel bị cắt thành nhiều mảnh qua nhiều con mắt của con tàu. Ở một khung hình, cột trụ vĩ đại của thành Ur sừng sững như một ngọn đồi biệt lập, mọi họa tiết trang trí của nó đã bị khoảng cách làm phẳng đi. Ở một khung hình khác, một con chim ưng đang tỉa lông trên một gờ đá hoang vắng.
 
 “Hãy chú ý đến hướng gió. Nó đang thổi vào mạn trái của cô đấy. Cô đang bị trôi dạt. Cô cần phải bù lại hướng đó. Đúng rồi. Nào. Thẳng như mũi tên vậy,” Reddleman nói.
 
-Chiếc áo khoác sĩ quan màu xanh lá của Marya được cài khuy kín cổ. Từ vạt áo của cô, những tà váy màu kem của bộ đồ buổi sáng buông thướt tha. Cô nhìn qua hộp đựng các chỉ số nạm đá quý lên chiếc ống kính vòm phóng đại ở phía trên, rồi hất cằm về phía chiếc phi thuyền đang lững lờ ở góc khung hình. “Anh ta đang đến khá gần phải không? Em có nên bay vòng qua phía sau anh ta không?”
+Chiếc áo khoác sĩ quan màu xanh lá của Marya được cài khuy kín cổ. Từ vạt áo của cô, những tà váy màu kem của bộ đồ buổi sáng buông thướt tha. Cô nhìn qua hộp đựng các chỉ số nạm đá quý lên chiếc máy quan sát từ tính hình vòm ở phía trên, rồi hất cằm về phía chiếc phi thuyền đang lững lờ ở góc khung hình. “Anh ta đang đến khá gần phải không? Em có nên bay vòng qua phía sau anh ta không?”
 
 Bên khuỷu tay cô, Reddleman nhún chân đứng dậy. “Không, cô làm tốt lắm. Đây là một đường lướt gió tốt.”
 
@@ -19,7 +18,7 @@ Bên khuỷu tay cô, Reddleman nhún chân đứng dậy. “Không, cô làm t
 
 Ngồi rướn người về phía trước trên chiếc ghế thuyền trưởng, Edith phát ra một tiếng kêu nghẹn ngào.
 
-“Vừa rồi là gì vậy, Thuyền trưởng Winters?” Reddleman hỏi qua vai mình.
+“Vừa rồi là gì vậy, Thuyền trưởng?” Reddleman hỏi qua vai mình.
 
 Edith vừa ấn ngón tay cái lên miệng vừa nói: “Không có gì. Tôi đang… Không có gì cả.”
 
@@ -39,7 +38,7 @@ Miệng Marya mím lại với một nụ cười nửa miệng đầy chua chá
 
 “Cảm ơn cô.”
 
-Voleta ngồi trên ghế pháo thủ với tấm lưng quay về phía bảng điều khiển. Mí mắt cô cụp xuống đôi mắt vô hồn. Cằm cô tì lên chồng bàn tay được xếp chồng lên nhau ở phần đầu mở của chiếc ống đựng hình kim cương. Bức họa <i>Cháu Gái Thợ Đặt Gạch</i> hầu như luôn ở bên cô lúc này. Cô dựa vào nó như thể một chiếc gậy chống. Edith nghĩ đến một công tử bột trẻ tuổi mà cô từng biết, kẻ đã dùng một cây gậy như một đạo cụ ra vẻ bảnh chọe, để rồi một ngày nhận ra mình không thể đi lại nếu thiếu nó. Cô cau mày nhìn chiếc cốc thiếc trên tay mình và ngụm rum đọng lại ở đáy cốc. Cô là ai mà dám chê bai chiếc nạng của người khác cơ chứ?
+Voleta ngồi trên ghế pháo thủ với tấm lưng quay về phía bảng điều khiển. Mí mắt cô cụp xuống đôi mắt vô hồn. Cằm cô tì lên chồng bàn tay được xếp chồng lên nhau ở phần đầu mở của chiếc ống đựng hình kim cương. Bức họa <i>Cháu Gái Người Đặt Gạch</i> hầu như luôn ở bên cô lúc này. Cô dựa vào nó như thể một chiếc gậy chống. Edith nghĩ đến một công tử bột trẻ tuổi mà cô từng biết, kẻ đã dùng một cây gậy như một đạo cụ ra vẻ bảnh chọe, để rồi một ngày nhận ra mình không thể đi lại nếu thiếu nó. Cô cau mày nhìn chiếc cốc thiếc trên tay mình và ngụm rum đọng lại ở đáy cốc. Cô là ai mà dám chê bai chiếc nạng của người khác cơ chứ?
 
 Edith không hề lấy làm vui vẻ gì khi thấy Voleta đeo chiếc vòng xiềng khét tiếng của Bàn Tay Đỏ, nhưng lý do của Reddleman về việc tại sao cô bé nên đeo nó thì rất khó để bác bỏ. Họ đã từng không thể cho cô bé dùng đúng liều lượng một lần, một sai lầm suýt chút nữa đã cướp đi mạng sống của cô bé. Và điều gì sẽ xảy ra nếu tất cả bọn họ bị vô hiệu hóa hoặc cô bé bị tách khỏi con tàu? Đeo chiếc vòng xiềng là lựa chọn thận trọng duy nhất. Dù vậy, Edith vẫn thấy thật khó chịu khi nhìn thấy cô thiếu nữ gắn liền với một thứ công cụ đáng sợ như vậy.
 
@@ -47,9 +46,10 @@ Nhưng Voleta không phải là người chiếm ưu thế trong suy nghĩ của
 
 Cô đã nghiền ngẫm khả năng giăng một sợi dây xích bẫy để chặn cỗ máy khi nó đang bước đi, nhưng ngay cả khi họ xoay sở để đánh ngã vài cái chân của nó, thì cỗ máy Vua Phu Kiệu có khuỵu gối xuống không? Liệu có thể làm vấp ngã một con rết không? Điều đó có vẻ khó xảy ra. Cô nảy ra ý định bôi mỡ lên sàn nhà và sống lưng của Tháp Babel để tước đi độ bám và lực kéo của cỗ máy, nhưng chẳng phải một người đàn ông có thể vượt qua những sườn dốc băng ướt lớn với một đôi giày đinh ở dưới chân sao? Một chút dầu mỡ hầu như sẽ chẳng thể cản trở một con thú bước đi trên mũi giáo. Có lẽ khi đó, họ có thể đổ bộ lên con quái vật đó, nhảy lên lưng nó, vòng ra sau các khẩu pháo của nó và ép đường tiến vào bên trong. Bốn người chống lại một trăm người. Ít nhất thì điều đó cũng sẽ tạo nên một vụ tự sát vui vẻ.
 
-<hr class="scene-break"/>
 
-Khi mỗi kịch bản tưởng tượng đều kết thúc trong thất bại, mọi thứ càng trở nên rõ ràng hơn rằng Reddleman đã nói đúng: nếu muốn bảo vệ các tấm kính của cỗ máy zoetrope, họ sẽ phải tấn công phi hành đoàn thay vì con tàu. Họ có thể đánh đuổi đám phu kiệu khổ sai ra ngoài, mặc dù điều đó có lẽ chỉ dời trận chiến bất cân sức từ trên tàu xuống các con đường phố. Nếu Reddleman có cách nào đó kết nối với hệ thống điện của Tòa Tháp, họ có thể phóng điện vào cỗ máy Vua Phu Kiệu, qua đó giáng một luồng sét duy nhất xuống tất cả những kẻ ở trên tàu. Hoặc có lẽ khí độc mới là lựa chọn nhân đạo hơn.
+---
+
+Khi mỗi kịch bản tưởng tượng đều kết thúc trong thất bại, mọi thứ càng trở nên rõ ràng hơn rằng Reddleman đã nói đúng: nếu muốn bảo vệ các tấm kính của cỗ máy zoetrope, họ sẽ phải tấn công phi hành đoàn thay vì con tàu. Họ có thể đánh đuổi đám phu hồ ra ngoài, mặc dù điều đó có lẽ chỉ dời trận chiến bất cân sức từ trên tàu xuống các con đường phố. Nếu Reddleman có cách nào đó kết nối với hệ thống điện của Tòa Tháp, họ có thể phóng điện vào cỗ máy Vua Phu Kiệu, qua đó giáng một luồng sét duy nhất xuống tất cả những kẻ ở trên tàu. Hoặc có lẽ khí độc mới là lựa chọn nhân đạo hơn.
 
 Thật là những suy nghĩ ghê rợn để giải khuây trong lúc một đứa trẻ sơ sinh đang ngáy khò khò gần đó.
 
@@ -63,7 +63,8 @@ Không báo trước, Voleta kéo tấm toan vẽ ra khỏi chiếc ống hình 
 
 Voleta cúi rạp người trên bức tranh như thể muốn uống nước từ một con suối.
 
-<hr class="scene-break"/>
+
+---
 
 Voleta lao qua quá khứ đầy bóng ma. Những năm tháng nhòe nhoạt dường như cuồn cuộn bay lên như khói từ một ống khói nhà máy. Đám khói sùng sục đó mang theo những giọng nói bị đẩy nhanh thành tiếng chim hót và những bộ xương khô trọc đầu đâm chồi da thịt, ban đầu thắt lại rồi căng phồng lên với sự hồi sinh của thời thơ ấu. Toàn bộ thế giới được vẽ lên những đám mây đang trôi đi đó. Cô bé nhìn thấy khối đá nguyên khối của thành Babel nhả ra những chiếc phi thuyền như bào tử, chứng kiến một sườn núi có rừng thu lại thành những cây non và biến đổi trong chớp mắt thành một lùm cây bị sét đánh cháy xém. Cô bé quan sát sự nhấp nháy của các vì sao và mặt trời kéo dài ra giống như một mối hàn mới trên bầu trời chạng vạng. Điều này và nhiều thứ khác nữa cuồn cuộn bên trong một lọn mây len đang lướt qua.
 
@@ -129,7 +130,7 @@ Gã họa sĩ lại bắt đầu cất lời, khuôn mặt nhăn nhó vì lo l�
 
 “Cháu xin lỗi, ông là ai vậy?”
 
-“Ta là Thợ Đặt Gạch.”
+“Ta là Người Đặt Gạch.”
 
 “Ồ. Nhưng ông chết rồi cơ mà.”
 
@@ -137,13 +138,13 @@ Gã họa sĩ lại bắt đầu cất lời, khuôn mặt nhăn nhó vì lo l�
 
 “Đúng vậy, Nhân Sư đã nói thế. Ông đã chết từ lâu lắm rồi.” Vừa thốt lên cái tên Nhân Sư, chẳng chút đắn đo, Voleta chạm tay vào chiếc huy chương mặt trăng đang đeo trên xương quai xanh, món quà từ Nhân Sư, một ngọn hải đăng mà Iren từng lần theo để tìm thấy cô với một viên đạn găm trong đầu.
 
-“Cháu lấy cái đó ở đâu ra vậy?” Thợ Đặt Gạch hỏi.
+“Cháu lấy cái đó ở đâu ra vậy?” Người Đặt Gạch hỏi.
 
 Voleta nâng chiếc mặt dây chuyền lên. Khi nó xoay đi, chiếc huy chương lộ rõ cả hai mặt, một mặt bằng vàng trắng, mặt kia mang sắc thiếc xám u tối. Cả hai bề mặt đều chi chít những hố trũng li ti và những vết sẹo từ những cuộc va chạm cổ xưa. “Nhân Sư đã đưa nó cho cháu đeo. Đó là trước khi bà ấy ngừng nói chuyện với chúng cháu. Có kẻ đang định đột nhập vào nhà bà ấy, và tất cả chúng cháu đều lo lắng rằng bà ấy…”
 
 “Hãy nghe ta nói, thiếu nữ trẻ. Lắng nghe ta đây. Việc này cực kỳ quan trọng. Có một đốm sáng nhỏ trong vương miện của Cái Tháp chứa đựng một vực thẳm vô tận: Hạt Hư Vô Allonomia. Đó là một hố sâu tham lam vô độ, và là một nguồn sức mạnh lớn lao hơn bất cứ thứ gì trên đời mà thế giới từng biết đến; mạnh mẽ hơn tất cả sức gió, tất cả sóng biển và tất cả than đá trong lòng đất. Nó tràn đầy năng lượng hơn cả mặt trời trên bầu trời kia. Allonomia luôn luôn đói khát, nhưng cháu tuyệt đối không được cho nó nuốt thứ gì cho đến khi Lò xoáy Nautilus…”
 
-Không một lời báo trước, phòng tranh biến mất và Thợ Đặt Gạch cũng vậy, bị thay thế bởi một mớ hỗn độn rực rỡ ánh sáng; vạn hoa kính với những sắc màu không viền giống như việc cố nhìn qua đôi mắt đẫm lệ. Voleta bay vút qua năm tháng, băng qua chốn u minh của những lần sinh ra và chết đi, một cơn bão gồm vô số giọng nói, vành đai của mặt trời và vòng hoa quấn quýt của mặt trăng bạc. Thời gian bong tróc ra từng mảng như màn sương mờ bám trên đôi cánh đang đập của một con cú.
+Không một lời báo trước, phòng tranh biến mất và Người Đặt Gạch cũng vậy, bị thay thế bởi một mớ hỗn độn rực rỡ ánh sáng; vạn hoa kính với những sắc màu không viền giống như việc cố nhìn qua đôi mắt đẫm lệ. Voleta bay vút qua năm tháng, băng qua chốn u minh của những lần sinh ra và chết đi, một cơn bão gồm vô số giọng nói, vành đai của mặt trời và vòng hoa quấn quýt của mặt trăng bạc. Thời gian bong tróc ra từng mảng như màn sương mờ bám trên đôi cánh đang đập của một con cú.
 
 Cái gì đó dường như vỡ tung bên trong cơ thể cô. Nó trào dâng ra ngoài dưới lớp da đến từng đầu ngón chân ngón tay trong một cơn triều cường đau đớn. Sức ép của nỗi đau lụi đi rồi lại ập đến, dâng trào, suy giảm và rồi lại phình to thêm lần nữa. Theo từng nhịp đập, cơn ê ẩm vơi dần theo từng cấp độ cho đến khi cuối cùng, tiếng đập của trái tim cô cũng tìm lại được cảm giác thân thuộc trong lồng ngực.
 
@@ -163,11 +164,11 @@ Voleta nhận ra Reddleman và Marya đã rời bỏ vị trí và giờ đang �
 
 “Chị đang nói về ai vậy?” Edith hỏi, sự bực bội trong cô ngày một dâng cao.
 
-“Nhân Sư. Bà ấy là cháu gái của Thợ Đặt Gạch. Thực ra, bà ấy từng bị cha mẹ bỏ rơi, và ông đã nhận nuôi…”
+“Nhân Sư. Bà ấy là cháu gái của Người Đặt Gạch. Thực ra, bà ấy từng bị cha mẹ bỏ rơi, và ông đã nhận nuôi…”
 
 “Nhân Sư là phụ nữ á?” Edith hỏi.
 
-“Một người rất già, vào thời điểm này. Em cũng nhìn thấy Thợ Đặt Gạch nữa. Ông ấy hoàn toàn khác với những gì em từng tưởng tượng.” Voleta nhìn sang Reddleman. “Và ông ấy đã thấy em.”
+“Một người rất già, vào thời điểm này. Em cũng nhìn thấy Người Đặt Gạch nữa. Ông ấy hoàn toàn khác với những gì em từng tưởng tượng.” Voleta nhìn sang Reddleman. “Và ông ấy đã thấy em.”
 
 “Chà, điều đó <i>thì</i> thú vị đấy,” viên phi công nói.
 
@@ -177,9 +178,9 @@ Voleta nhận ra Reddleman và Marya đã rời bỏ vị trí và giờ đang �
 
 Đỡ Voleta đứng dậy, Edith dường như đã cạn kiệt sự kiên nhẫn. “Được rồi, chúng ta đang nói về cái gì thế hả? Em định bảo với chị là em nhìn vào bức tranh rồi, sao nào, quay ngược thời gian á?”
 
-“Chuyện đó cứ lặp đi lặp lại mỗi khi em dùng một liều tinh chất Huyết Thời Gian nặng hoặc khi em vật vã vì hội chứng cai thuốc do bỏ lỡ một mũi tiêm. Em hầu như không thể kiểm soát nó, nhưng việc nhìn vào một hình ảnh hay một vật thể có vẻ giúp đẩy em về hướng một khoảnh khắc cụ thể trong thời gian.”
+“Chuyện đó cứ lặp đi lặp lại mỗi khi em dùng một liều tinh chất nặng hoặc khi em vật vã vì hội chứng cai thuốc do bỏ lỡ một mũi tiêm. Em hầu như không thể kiểm soát nó, nhưng việc nhìn vào một hình ảnh hay một vật thể có vẻ giúp đẩy em về hướng một khoảnh khắc cụ thể trong thời gian.”
 
-“Thợ Đặt Gạch có nói gì khi ông ấy nhìn thấy em không?” Reddleman hỏi.
+“Người Đặt Gạch có nói gì khi ông ấy nhìn thấy em không?” Reddleman hỏi.
 
 “Ông ấy nói gì mà ở trên đỉnh Tháp có một hạt bụi đồng thời cũng là một vực thẳm háu ăn vô độ. Ông ấy gọi nó là Hạt Hư Vô Allonomia. Ông ấy bảo nó mạnh hơn tất cả than đá trên đời và nóng hơn cả mặt trời.”
 

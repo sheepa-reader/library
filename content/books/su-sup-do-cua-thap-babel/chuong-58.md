@@ -3,8 +3,7 @@
 # Chương Tám
 
 <div class="epigraph">
-  <p class="noindent"><i>Tâm trí con người thật tài tình trong việc tìm kiếm sự phản chiếu của chính mình ẩn giấu khắp nơi một cách bí mật. Chúng ta dò thấy những khuôn mặt người trong thớ gỗ, những nét mặt trong đám mây, và những hình dáng trên mặt trăng. Thật dễ chịu khi nghĩ rằng gương mặt của chúng ta có mặt ở khắp mọi nơi; nhưng than ôi, chúng ta chỉ đang tự mãn mà thôi.</i></p>
-  <p class="attribution">Trích <i>Tôn kính, Tập II</i> của Jumet</p>
+  <p class="noindent">Tâm trí con người thật tài tình trong việc tìm kiếm sự phản chiếu của chính mình ẩn giấu khắp nơi một cách bí mật. Chúng ta dò thấy những khuôn mặt người trong thớ gỗ, những nét mặt trong đám mây, và những hình dáng trên mặt trăng. Thật dễ chịu khi nghĩ rằng gương mặt của chúng ta có mặt ở khắp mọi nơi; nhưng than ôi, chúng ta chỉ đang tự mãn mà thôi.<br/>—<i>Tôn kính, Tập II</i> của Jumet</p>
 </div>
 
 Ngọn tháp quan sát nơi Edith lần đầu thoáng thấy hồ chứa sôi sục nằm ngay bên dưới họ, thế nhưng hoàn toàn ngoài tầm với. Cô lẩm bẩm: “Lẽ ra chúng ta nên quay lại lấy dây thừng.”
@@ -23,7 +22,7 @@ Voleta hét lớn át tiếng ồn ào của chất lỏng và tĩnh điện: �
 
 Reddleman lắc đầu. “Tiếng vo ve mà chúng ta nghe thấy ở lồng cầu thang nghe giống tiếng máy bơm hơn. Máy bơm nghĩa là nó đang đi lên, chứ không phải đi xuống.”
 
-“Lên lò Nautilus à?”
+“Lên Lò xoáy Nautilus à?”
 
 “Tôi đoán là thế.”
 
@@ -39,11 +38,11 @@ Reddleman bắt đầu nói: “Tôi không nghĩ đó là phép thuật đâu. 
 
 Edith nhăn mặt trước ngụ ý đó.
 
-Thấy mình đứng trước bảng điều khiển với hai tùy chọn được dán nhãn rõ ràng là MÁI NHÀ và GÁC XÉP, Voleta hỏi: “Chúng ta sẽ xuống gác xép phải không ạ?” Edith gật đầu.
+Thấy mình đứng trước bảng điều khiển với hai tùy chọn được dán nhãn rõ ràng là M<span class="small-caps">ÁI NHÀ</span> và G<span class="small-caps">ÁC XÉP</span>, Voleta hỏi: “Chúng ta sẽ xuống gác xép phải không ạ?” Edith gật đầu.
 
 Chỉ sau khi thang máy bắt đầu di chuyển xuống dưới, những đốm sáng ma trơi ấy mới hoàn toàn tắt ngấm, và sự bất an của Iren mới dịu bớt. Edith nhận thấy ở người thuyền phó của mình một sự cẩn trọng tiệm cận với sự cảnh giác, điều có vẻ không giống với nữ chiến binh điên cuồng từng lao mình từ mũi một chiếc khí cầu để mở cánh cửa sập bị kẹt bằng rìu, từng đâm chết một hoàng tử và giẫm đạp lên một vị đại tướng. Edith ngờ rằng sự kín đáo mới mẻ này có liên quan gì đó đến Ann và mối liên kết ngày càng khăng khít giữa họ.
 
-Edith rút khẩu súng lục bên hông ra, một loại súng ngắn bốn viên đạn với cò súng có chốt mà ban đầu cô đã bỏ sót khi duyệt qua tủ súng của tàu <i>State of Art</i>. Reddleman đã giới thiệu nó, nói rằng kích thước nhỏ bé của nó ẩn chứa uy lực khủng khiếp. Cô hy vọng mình đã không sai lầm khi tin lời gã, nhưng nếu nó thất bại, cô vẫn còn thanh kiếm rapier và cánh tay cơ khí của mình để dựa vào. Cô ngoái lại nói với thủy thủ đoàn qua vai khi tất cả đang đối diện với những cánh cửa thang máy có nắp đậy, tiếng cọt kẹt của các bánh xe ròng rọc hòa lẫn vào lời cô. “Tất cả chúng ta phải cảnh giác. Marat và những kẻ còn sống sót trong đám người của hắn có thể đang ẩn nấp sau bất kỳ góc nào. Nếu chạm trán bọn chúng, hãy cố gắng đừng tản ra bốn phía. Lần trước bọn chúng đã đánh cho chúng ta nhừ tử vì chúng ta bị chia rẽ. Đừng để chúng xé lẻ chúng ta thêm một lần nữa. Nếu có thể tránh đụng độ, chúng ta sẽ tránh, ít nhất là cho đến khi tìm được Nhân Sư và có thời gian thống nhất chiến lược. Hy vọng của tôi là chúng ta sẽ giải cứu được Tom trước khi cuộc chiến bắt đầu. Vì vậy, hãy cố gắng hết sức để giữ bí mật.”
+Edith rút khẩu súng ngắn bên hông ra, một loại súng ngắn bốn viên đạn với cò súng có chốt mà ban đầu cô đã bỏ sót khi duyệt qua tủ súng của tàu <i>State of Art</i>. Reddleman đã giới thiệu nó, nói rằng kích thước nhỏ bé của nó ẩn chứa uy lực khủng khiếp. Cô hy vọng mình đã không sai lầm khi tin lời gã, nhưng nếu nó thất bại, cô vẫn còn thanh kiếm rapier và cánh tay cơ khí của mình để dựa vào. Cô ngoái lại nói với thủy thủ đoàn qua vai khi tất cả đang đối diện với những cánh cửa thang máy có nắp đậy, tiếng cọt kẹt của các bánh xe ròng rọc hòa lẫn vào lời cô. “Tất cả chúng ta phải cảnh giác. Marat và những kẻ còn sống sót trong đám người của hắn có thể đang ẩn nấp sau bất kỳ góc nào. Nếu chạm trán bọn chúng, hãy cố gắng đừng tản ra bốn phía. Lần trước bọn chúng đã đánh cho chúng ta nhừ tử vì chúng ta bị chia rẽ. Đừng để chúng xé lẻ chúng ta thêm một lần nữa. Nếu có thể tránh đụng độ, chúng ta sẽ tránh, ít nhất là cho đến khi tìm được Nhân Sư và có thời gian thống nhất chiến lược. Hy vọng của tôi là chúng ta sẽ giải cứu được Tom trước khi cuộc chiến bắt đầu. Vì vậy, hãy cố gắng hết sức để giữ bí mật.”
 
 Trong hình ảnh phản chiếu méo mó trên cánh cửa thang máy, cô nhìn thấy Voleta điều chỉnh một trong các chốt trên nẹp tay của mình, tự tiêm thêm một lượng tinh chất của Nhân Sư vào cơ thể. Viên chuẩn úy trẻ tuổi tháo chiếc gậy tinh thể ra, phần vật phẩm quý giá bên trong đã được để lại trên tàu. Voleta nhét chiếc dây đeo bằng vải, một món quà từ hộp đựng đồ khâu của Ann, vào túi áo. Reddleman rút khẩu súng tản đạn nòng ngắn ra khỏi bao da đeo giữa hai bả vai, bẻ gập nòng súng và nạp một viên đạn ghém vào cả hai nòng. Tạm thời bỏ qua những sợi xích quanh eo, Iren rút khẩu súng phóng sét ionastra của cô ra và một lần nữa làm quen với cơ chế cò súng kỳ lạ của thứ vũ khí đó.
 
@@ -79,7 +78,8 @@ Reddleman chĩa ampe kế về phía Voleta và đọc thêm một thông số n
 
 Edith hắng giọng. “Cảnh báo trước với mọi người nhé: Căn phòng tiếp theo có chút... <i>gây bất an</i> đấy.”
 
-<hr class="scene-break"/>
+
+---
 
 Đại sảnh phía sau tiền sảnh phần lớn vẫn giống như ký ức của Edith, ngoại trừ việc tối tăm hơn, và có lẽ ám ảnh hơn vì thiếu vắng tiếng lầm bầm vui vẻ của Nhân Sư. Những cỗ máy khổng lồ của bà đứng sừng sững trên các bục trưng bày phía sau những dải dây nhung chùng xuống dưới ánh đèn rọi, càng làm tăng thêm vẻ uy nghiêm kỳ quái của chúng. Edith nhớ lại những cái tên thân mật mà Nhân Sư đặt cho các người máy của mình: Zoë, Penelope, Mr. Ekes. Và cô nhớ lại những người hầu mang hình hài con người với phần đầu là hộp sọ đã được róc sạch thịt của một con sói, một con sư tử và một con cừu đực, những tiền bối của Byron, mà sự hiện diện của chúng trong phòng trưng bày còn vượt quá mức rùng rợn. Nếu Nhân Sư phụ trách tang lễ của Ferdinand, liệu bà có áp dụng kiểu nhồi xác tương tự lên thi thể chú chó săn nằm trong lòng cỗ máy đã chết kia không? Edith khó lòng tưởng tượng ra một cách tưởng niệm nào kém trang nhã hơn thế dành cho một người bạn đồng hành trung thành đến vậy.
 
@@ -151,7 +151,8 @@ Lông mày của Voleta nhướng lên cùng với một ý nghĩ lóe lên tron
 
 Hạ thấp phần vành nhọn của chiếc mũ ba sừng, Edith nói: “Vậy thì tốt nhất chúng ta nên bắt đầu tìm kiếm thôi.”
 
-<hr class="scene-break"/>
+
+---
 
 Quay trở lại xưởng làm việc của Nhân Sư đã khơi dậy trong lòng Edith những ký ức mà cô không hề muốn nhìn lại. Một lần nữa, cô lại cảm thấy Nhân Sư tháo bu lông cánh tay bị hỏng của cô ra và cất nó đi một cách thản nhiên như thể cởi chiếc tay áo khoác, như thể đó không phải là phần mở rộng trong con người của Edith, một phần của chính cô.
 
@@ -159,7 +160,7 @@ Dù Nhân Sư luôn rất tận tụy với những món quà của mình, nhưn
 
 Phòng làm việc của Nhân Sư tạo cho người ta cảm giác mơ hồ về việc nơi này có vừa được sử dụng gần đây hay không. Sách vở, dụng cụ và những cỗ máy mới lắp ráp được nửa chừng chất đầy chiếc bàn rộng lớn đến tận các góc. Phía sau bàn, một chồng đĩa chiếm trọn một ô trống nằm giữa quả trứng ngọc bích đặt trên chiếc đế vàng và một chiếc nhiệt kế kỳ lạ chứa đầy những bọt khí tựa như viên ngọc. Voleta coi đây là những dấu hiệu tích cực cho thấy Nhân Sư đang ở gần đây. Nhưng rồi Reddleman phát hiện trên một chiếc bàn phụ một lớp sáp lạnh đóng thành mảng bên dưới giá nến ba nhánh. Những ngọn nến đã cháy đến cạn kiệt, đây chắc chắn không phải là một điềm lành.
 
-Edith chú ý đến mái vòm đồng đang trống không. Sự vắng bóng của những gián điệp có cánh nhà Nhân Sư cho thấy phán đoán của Byron là hoàn toàn chính xác khi cho rằng ngôi nhà đã bị phong tỏa hoàn toàn và không một thông điệp nào của hắn lọt được đến tay chủ nhân. Cô dừng bước trước tấm thảm cổ treo trên một thanh xà dài bên cạnh cánh cửa trông giống như cửa hầm. Tấm thảm đó dài khoảng mười lăm feet và cao tương đương, miêu tả một cách chi tiết hơn về con dấu của Thợ Đặt Gạch: những người đàn ông và phụ nữ với thân hình uyển chuyển tạo nên vòng hoa hòa hợp của các phu kiệu diễu hành khắp một lục địa đông đúc những loài động vật hiền lành và hoa màu trĩu quả. Tầm nhìn điền viên ấy bị làm cho kém đi đôi chút bởi một lớp bụi dày khiến cho biểu cảm há hốc miệng của những phu kiệu không gợi lên tiếng cười mà là nỗi thống khổ, không phải tiếng hát mà là tiếng thét gào. Thứ từng là một biểu trưng giờ đây lại giống như một tấm vải liệm, một tấm khăn tang phơi bày hình hài của sự thất bại mà cái Tháp đã vấp phải trong việc tôn vinh và đền đáp những kẻ đã dựng xây nên nó. Edith cau mày rồi quay đi nơi khác.
+Edith chú ý đến mái vòm đồng đang trống không. Sự vắng bóng của những gián điệp có cánh nhà Nhân Sư cho thấy phán đoán của Byron là hoàn toàn chính xác khi cho rằng ngôi nhà đã bị phong tỏa hoàn toàn và không một thông điệp nào của hắn lọt được đến tay chủ nhân. Cô dừng bước trước tấm thảm cổ treo trên một thanh xà dài bên cạnh cánh cửa trông giống như cửa hầm. Tấm thảm đó dài khoảng 4,5 mét và cao tương đương, miêu tả một cách chi tiết hơn về con dấu của Người Đặt Gạch: những người đàn ông và phụ nữ với thân hình uyển chuyển tạo nên vòng hoa hòa hợp của các phu hồ diễu hành khắp một lục địa đông đúc những loài động vật hiền lành và hoa màu trĩu quả. Tầm nhìn điền viên ấy bị làm cho kém đi đôi chút bởi một lớp bụi dày khiến cho biểu cảm há hốc miệng của những phu hồ không gợi lên tiếng cười mà là nỗi thống khổ, không phải tiếng hát mà là tiếng thét gào. Thứ từng là một biểu trưng giờ đây lại giống như một tấm vải liệm, một tấm khăn tang phơi bày hình hài của sự thất bại mà cái Tháp đã vấp phải trong việc tôn vinh và đền đáp những kẻ đã dựng xây nên nó. Edith cau mày rồi quay đi nơi khác.
 
 Họ đang chuẩn bị tiến vào khu vườn kính liền kề thì vị hộ tống bị lãng quên của họ bò ra từ dưới vạt áo của Reddleman rồi bay vút lên không trung. Trong sự tĩnh lặng, đôi cánh của con ngài dường như phát sáng như một bóng ma. Họ nối đuôi nhau băng qua phòng làm việc của Nhân Sư trong một trạng thái xuất thần và quây quần lại để xem nó đậu xuống phía sau chiếc ghế tựa lưng cao.
 

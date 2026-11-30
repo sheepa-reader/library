@@ -3,8 +3,7 @@
 # Chương Mười Bảy
 
 <div class="epigraph">
-  <p class="noindent"><i>Nếu nhân loại có ý định thám hiểm và định cư trên các hòn đảo của các vì sao, chúng ta nên giao tàu cho trẻ em lái và đặt những đứa trẻ nhất vào ghế cầm lái.</i></p>
-  <p class="attribution">Trích Nhật ký hành trình của <i>tàu Mây Đá</i>, Thuyền trưởng Tom Mudd</p>
+  <p class="noindent">Nếu nhân loại có ý định thám hiểm và định cư trên các hòn đảo của các vì sao, chúng ta nên giao tàu cho trẻ em lái và đặt những đứa trẻ nhất vào ghế cầm lái.<br/>—Nhật ký hành trình của <i>Stone Cloud</i>, Thuyền trưởng Tom Mudd</p>
 </div>
 
 Khi tòa Tháp vẫn còn rung chuyển, bầu trời xanh dần quang đãng, và người em gái cùng vị Thuyền trưởng vẫn còn nán lại dưới lòng đất, Adam đã quyết định thám thính một chút, bất chấp lẽ thường của bản thân và lời khuyên can hợp lý của Runa.
@@ -25,7 +24,7 @@ Thế là anh đã leo lên các bậc thang một mình, rẽ qua góc của m�
 
 Và ngay tại đó, lòng can đảm của anh đã chùn bước.
 
-Bị kẹt lại ở tiền sảnh, lòng tự ái thúc giục anh bước vào, nhưng lý trí còn lại của anh lại níu kéo anh lại. Lỡ đó là một cái bẫy thì sao? Lỡ anh bước vào và căn hầm nuốt chửng anh thì sao? Lỡ ngôi đền vàng của Thợ Đặt Gạch thèm khát một vật hiến tế là con người thì sao?
+Bị kẹt lại ở tiền sảnh, lòng tự ái thúc giục anh bước vào, nhưng lý trí còn lại của anh lại níu kéo anh lại. Lỡ đó là một cái bẫy thì sao? Lỡ anh bước vào và căn hầm nuốt chửng anh thì sao? Lỡ ngôi đền vàng của Người Đặt Gạch thèm khát một vật hiến tế là con người thì sao?
 
 Một giọng nói, gần sát như những sợi tóc trên gáy anh, cất lên: “Adam?”
 
@@ -51,7 +50,7 @@ Chỉ đến lúc đó cô bé mới có vẻ như nhìn thấy căn phòng ở 
 
 “Anh không biết. Nó mở ra khi chúng ta đặt phiến chóp tháp lên.”
 
-“Thế thì Thợ Đặt Gạch chắc chắn muốn chúng ta tìm thấy nó rồi. Ngọn hải đăng quả thực đủ sáng. Thảo nào ông ấy gọi nó là Bấc Đèn Của Mặt Trời. Nhưng trông nó giống một dạng trạm điều khiển hoặc là...” Cô bé bước tới định đi vào phòng, nhưng anh đã túm lấy tay em gái. “Gì thế?”
+“Thế thì Người Đặt Gạch chắc chắn muốn chúng ta tìm thấy nó rồi. Ngọn hải đăng quả thực đủ sáng. Thảo nào ông ấy gọi nó là Bấc Đèn Của Mặt Trời. Nhưng trông nó giống một dạng trạm điều khiển hoặc là...” Cô bé bước tới định đi vào phòng, nhưng anh đã túm lấy tay em gái. “Gì thế?”
 
 “Nó có thể là một cái bẫy.”
 
@@ -61,9 +60,9 @@ Cô bé nhếch môi đầy vẻ hoài nghi. “Nó hơi cầu kỳ quá cho m�
 
 Voleta trợn tròn mắt. “Lập luận hợp lý đấy. Thôi được, em đề nghị chúng ta cùng vào hoặc bỏ qua luôn. Em nhường quyết định đó cho anh. Đến lượt anh chọn rồi đấy.”
 
-Anh cau mày, sự nhún nhường của em gái khiến anh dấy lên lòng nghi kỵ. Cô bé khẽ cúi đầu và vung tay ra hiệu như muốn nói xin mời đi trước. Anh lại quan sát căn phòng một lần nữa, ngẫm nghĩ lại thứ âm thanh rì rầm tĩnh lặng và khung cửa sổ bề thế trông ra ngoài màn đêm không trăng. Không hiểu sao, có Voleta ở bên cạnh khiến nơi này bớt đi vẻ u ám.
+Anh cau mày, sự nhún nhường của em gái khiến anh dấy lên lòng nghi kỵ. Cô bé khẽ cúi đầu và vung tay ra hiệu như muốn nói <i>“xin mời đi trước”</i>. Anh lại quan sát căn phòng một lần nữa, ngẫm nghĩ lại thứ âm thanh rì rầm tĩnh lặng và khung cửa sổ bề thế trông ra ngoài màn đêm không trăng. Không hiểu sao, có Voleta ở bên cạnh khiến nơi này bớt đi vẻ u ám.
 
-“Anh đoán đây đúng là một cái bẫy vô cùng tinh vi,” anh nói, và cô bé nhìn anh với vẻ dò hỏi. Anh đưa tay ra cho em gái. Cô bé đón lấy, và cả hai cùng bước vào căn hầm.
+“Anh đoán đây đúng là một cái bẫy khá là <i>xa hoa</i>,” anh nói, và cô bé nhìn anh với vẻ dò hỏi. Anh đưa tay ra cho em gái. Cô bé đón lấy, và cả hai cùng bước vào căn hầm.
 
 Họ đi qua một lớp màng tĩnh điện, tương tự như những lớp màng bảo vệ The Warren khỏi côn trùng tò mò. Cảm giác châm chích biến mất nhanh như khi nó xuất hiện. Ngay lập tức, ánh sáng bạc của sàn nhà bừng sáng lên cho đến khi có cảm giác họ đang bước đi trên ánh sáng đặc quánh. Không nao núng, họ tiếp tục tiến lên cho đến khi đứng phía sau những chiếc ghế trong suốt hình bông hoa được đặt sát một dãy núm vặn, cần gạt và nút bấm, chiếc nào cũng được chạm trổ tinh xảo như một bức phù điêu nhỏ, và tất cả đều có một sắc trắng ngà đồng nhất.
 
@@ -77,9 +76,9 @@ Dần dần, đám ánh sáng hỗn độn tụ lại thành một hình thù. B
 
 Vô số mảnh vảy rời rạc của ô cửa sổ hoa hồng, vốn dĩ chỉ có khả năng chiếu ra một màu đơn lẻ tại một thời điểm, đã làm nứt vỡ hình dáng của nhân vật giống như những gợn sóng trên hồ khắc họa một hình ảnh phản chiếu. Mặc dù vậy, Adam vẫn nhận ra đôi tai nổi bật, đôi má hằn nếp cười và ánh nhìn bao trùm.
 
-“Thợ Đặt Gạch,” anh thì thầm gần như cùng lúc với Voleta thốt lên những từ đó. Họ nhìn nhau để chia sẻ sự ngạc nhiên và bối rối của mình. Họ đã có thể bàn bạc nhiều hơn nếu giọng nói của Thợ Đặt Gạch không chặn đứng họ lại. Nó mang bầu không khí giống như tiếng chuông nửa đêm của một chiếc đồng hồ quả lắc lớn.
+“Người Đặt Gạch,” anh thì thầm gần như cùng lúc với Voleta thốt lên những từ đó. Họ nhìn nhau để chia sẻ sự ngạc nhiên và bối rối của mình. Họ đã có thể bàn bạc nhiều hơn nếu giọng nói của Người Đặt Gạch không chặn đứng họ lại. Nó mang bầu không khí giống như tiếng chuông nửa đêm của một chiếc đồng hồ quả lắc lớn.
 
-“Chào mừng các bạn đến với đài chỉ huy của tàu <i>Nebos</i> thuộc Cảng Babel. Đây là một con tàu lớp Tussock có tổng trọng tải ba triệu rưỡi và sức chứa tối đa sáu mươi tư nghìn linh hồn. Bộ truyền động Nautilus của tàu <i>Nebos</i> có tuổi thọ hoạt động là chín trăm bốn mươi năm và tốc độ tối đa là 13.470 hải lý mỗi giây trên mặt nước và 538.000 hải lý mỗi giây khi chìm dưới nước.” Các nét trên khuôn mặt của Thợ Đặt Gạch chuyển động đồng điệu với lời nói của ông, thế nhưng tính chất mờ ảo của kính màu khiến cả hai trông có vẻ hơi lệch nhịp. “Hiện tại các bạn đang lặn và di chuyển ở mức tiêu chuẩn. Vị trí hiện tại của các bạn có thể được nhìn thấy qua các ô quan sát của đài chỉ huy.”
+“Chào mừng các bạn đến với đài chỉ huy của tàu <i>Nebos</i> thuộc Cảng Babel. Đây là một con tàu lớp Tussock có tổng trọng tải ba triệu rưỡi và sức chứa tối đa sáu mươi tư nghìn linh hồn. Bộ truyền động Nautilus của tàu <i>Nebos</i> có tuổi thọ hoạt động là chín trăm bốn mươi năm và tốc độ tối đa là 13.470 hải lý mỗi giây trên mặt nước và 538.000 hải lý mỗi giây khi chìm dưới nước.” Các nét trên khuôn mặt của Người Đặt Gạch chuyển động đồng điệu với lời nói của ông, thế nhưng tính chất mờ ảo của kính màu khiến cả hai trông có vẻ hơi lệch nhịp. “Hiện tại các bạn đang lặn và di chuyển ở mức tiêu chuẩn. Vị trí hiện tại của các bạn có thể được nhìn thấy qua các ô quan sát của đài chỉ huy.”
 
 Những bức tường tối tăm xung quanh họ bắt đầu tràn ngập những khối cầu và chong chóng ánh sáng. Các vì sao vạch ngang khắp nơi quanh họ giống như những tàn lửa bị thổi bay từ đống lửa. Màn trình diễn hỗn độn ấy, bản thân nó đã là một kỳ quan, lại càng được nhân lên bởi sự thật rằng đây không phải là một tạo tác nghệ thuật đẹp đẽ nào đó; đây chính là môi trường hiện tại của họ. Họ đang ngồi trong buồng lái của một con tàu vừa rời khỏi bờ biển trái đất để dấn thân vào những chiều sâu chưa được khám phá của màn đêm.
 
@@ -87,9 +86,9 @@ Adam nhìn sang Voleta và thấy em gái đang nhìn thẳng về phía trướ
 
 “Điều này làm sao có thể xảy ra được?” anh lẩm bẩm.
 
-Voleta hít một hơi như muốn trả lời anh, nhưng rồi giọng nói của Thợ Đặt Gạch lại cất lên lần nữa từ chiếc sàng bên dưới cửa sổ hoa hồng. “Quyền hạn của các bạn đối với các hoạt động của tàu <i>Nebos</i> sẽ bị hạn chế trong suốt chuyến hải trình ngoại trừ các vấn đề liên quan đến việc quản lý hành khách và phi hành đoàn, quản lý tài nguyên, giám sát hàng hóa, bảo trì động cơ, và, nếu hoàn cảnh đòi hỏi, phản ứng với các trường hợp khẩn cấp, bao gồm nhưng không giới hạn ở sự sụp đổ môi trường, va chạm và các cuộc đụng độ thù địch.”
+Voleta hít một hơi như muốn trả lời anh, nhưng rồi giọng nói của Người Đặt Gạch lại cất lên lần nữa từ chiếc sàng bên dưới cửa sổ hoa hồng. “Quyền hạn của các bạn đối với các hoạt động của tàu <i>Nebos</i> sẽ bị hạn chế trong suốt chuyến hải trình ngoại trừ các vấn đề liên quan đến việc quản lý hành khách và phi hành đoàn, quản lý tài nguyên, giám sát hàng hóa, bảo trì động cơ, và, nếu hoàn cảnh đòi hỏi, phản ứng với các trường hợp khẩn cấp, bao gồm nhưng không giới hạn ở sự sụp đổ môi trường, va chạm và các cuộc đụng độ thù địch.”
 
-“Xin lỗi ông.” Lời ngắt lời của Adam trôi qua mà không được chú ý, khi Thợ Đặt Gạch tiếp tục bài diễn văn ảm đạm của ông, nghe ngày càng giống như việc đọc di chúc.
+“Xin lỗi ông.” Lời ngắt lời của Adam trôi qua mà không được chú ý, khi Người Đặt Gạch tiếp tục bài diễn văn ảm đạm của ông, nghe ngày càng giống như việc đọc di chúc.
 
 “Những nhiệm vụ này sẽ được thực hiện bởi phi công và hoa tiêu, những người có mặt và được bầu chọn ở đây, những chức vụ này sau đây chỉ có thể bị bỏ trống và chuyển giao theo lệnh của Người Bảo Tồn. Vì lý do an ninh, chỉ có phi công và hoa tiêu mới được phép tiếp cận đài chỉ huy và được cấp phép mở khóa một số tầng phụ. Các quyết định hạng nhất, chẳng hạn như việc chuyển hướng khẩn cấp khỏi hải trình đã định, sẽ yêu cầu sự hiện diện của cả hai sĩ quan để ban hành.”
 
@@ -97,7 +96,7 @@ Tiếng va đập nặng nề của kim loại khiến họ giật mình quay đ
 
 “Không phải bẫy đâu, em bảo thế đấy,” Adam lầm bầm, cựa quậy trên ghế.
 
-Thợ Đặt Gạch tiếp tục: “Trước khi chúng ta tiến hành bước tiếp theo, các sĩ quan phải liên kết với trạm của mình.” Những vì sao chuyển động xung quanh họ biến mất ngay lập tức khi các bức tường chuyển sang màu hồng nhạt dịu dàng của bầu trời chạng vạng không một gợn mây. “Đề nghị phi công đương nhiệm và hoa tiêu được bầu xin hãy tháo tất cả găng tay, tất và giày ra.”
+Người Đặt Gạch tiếp tục: “Trước khi chúng ta tiến hành bước tiếp theo, các sĩ quan phải liên kết với trạm của mình.” Những vì sao chuyển động xung quanh họ biến mất ngay lập tức khi các bức tường chuyển sang màu hồng nhạt dịu dàng của bầu trời chạng vạng không một gợn mây. “Đề nghị phi công đương nhiệm và hoa tiêu được bầu xin hãy tháo tất cả găng tay, tất và giày ra.”
 
 Adam bật dậy khỏi đóa hoa huệ bằng thủy tinh và nhìn Voleta, mong cô bé làm theo. Ngược lại, anh thấy em gái đang kéo gót của một chiếc ủng.
 
@@ -113,9 +112,9 @@ Adam bật dậy khỏi đóa hoa huệ bằng thủy tinh và nhìn Voleta, mon
 
 Ngữ điệu của câu nói vẫn y như trước, nhưng sao nghe có vẻ thiếu kiên nhẫn hơn. “Nhưng chúng ta có được bầu đâu! Chúng ta chỉ đi lang thang vào đây thôi mà.”
 
-“Được rồi! Nhưng anh đã nghe thấy ông ấy nói rồi đấy: Chúng ta có thể sửa chuyện đó sau. Cứ để Nhà lưu trữ Delectus...”
+“Được rồi! Nhưng anh đã nghe thấy ông ấy nói rồi đấy: Chúng ta có thể sửa chuyện đó sau. Cứ để Người Bảo Tồn…”
 
-“Nhà lưu trữ <i>Delectus</i>.”
+“Người <i>Bảo Tồn</i>.”
 
 “Người <i>gì gì đó</i> -tồn lo việc đó đi.”
 
@@ -123,21 +122,21 @@ Ngữ điệu của câu nói vẫn y như trước, nhưng sao nghe có vẻ th
 
 Ngả người ra sau chiếc ngai thủy tinh, Voleta duỗi thẳng chân và nguẩy nguẩy những ngón chân trần. “Hơn nữa, em không nghĩ ông ấy sẽ để chúng ta rời đi cho đến khi chúng ta làm theo đâu.”
 
-Không hài lòng với tình hình hiện tại, nhưng lại chẳng thấy có lựa chọn nào khác, Adam lại ngồi xuống, nhanh chóng cởi phăng giày và kéo tụt tất khỏi bàn chân. Ngay khoảnh khắc đôi chân trần của anh chạm xuống sàn, đầu của Thợ Đặt Gạch quay phắt về phía anh. Adam hơi co người lại dưới ánh nhìn đó. “Đề nghị phi công đặt hai tay phẳng lên tay vịn và đặt chân lên sàn?” Nhíu mày đầy nghi ngờ, Adam làm theo lời hướng dẫn. “Chuẩn bị liên kết.”
+Không hài lòng với tình hình hiện tại, nhưng lại chẳng thấy có lựa chọn nào khác, Adam lại ngồi xuống, nhanh chóng cởi phăng giày và kéo tụt tất khỏi bàn chân. Ngay khoảnh khắc đôi chân trần của anh chạm xuống sàn, đầu của Người Đặt Gạch quay phắt về phía anh. Adam hơi co người lại dưới ánh nhìn đó. “Đề nghị phi công đặt hai tay phẳng lên tay vịn và đặt chân lên sàn?” Nhíu mày đầy nghi ngờ, Adam làm theo lời hướng dẫn. “Chuẩn bị liên kết.”
 
 Cảm giác như thể anh vừa đặt hai tay và lòng bàn chân lên một chiếc bàn là nóng rực. Dù cảm giác bỏng rát chỉ diễn ra trong chốc lát, nó vẫn đủ khiến anh thét lên một tiếng và vung tay chân ra như một con chó săn lột bì đang kháng cự lại việc tắm rửa. Nhìn thấy vẻ mặt kinh hoàng của Voleta, Adam nhanh chóng giả vờ lấy lại bình tĩnh. “Chỉ đùa chút thôi,” anh nói. “Có gì đâu.”
 
-Thợ Đặt Gạch nhìn sang Voleta, hoa tiêu được bầu, và yêu cầu cô bé chuẩn bị tương tự. Khi sàn nhà và tay vịn ghế của cô bé mang lại cảm giác bỏng rát tương tự, Adam cảm thấy bối rối khi em gái hoàn toàn không có phản ứng gì.
+Người Đặt Gạch nhìn sang Voleta, hoa tiêu được bầu, và yêu cầu cô bé chuẩn bị tương tự. Khi sàn nhà và tay vịn ghế của cô bé mang lại cảm giác bỏng rát tương tự, Adam cảm thấy bối rối khi em gái hoàn toàn không có phản ứng gì.
 
 “Em không thấy đau rát à?” anh hỏi.
 
 Suy ngẫm về câu hỏi, Voleta nhún vai. “Chắc là có đấy.”
 
-Adam rất muốn tìm hiểu thêm một chút về thái độ dửng dưng mới bộc lộ của em gái đối với nỗi đau, nhưng Thợ Đặt Gạch vẫn chưa làm xong việc với họ.
+Adam rất muốn tìm hiểu thêm một chút về thái độ dửng dưng mới bộc lộ của em gái đối với nỗi đau, nhưng Người Đặt Gạch vẫn chưa làm xong việc với họ.
 
 “Hướng dẫn sử dụng các nút điều khiển của đài chỉ huy được lưu trữ trong Nhà lưu trữ Delectus. Quý vị nên tận dụng các tài nguyên đó trước khi thực hiện bất kỳ điều chỉnh nào đối với giao diện. Trước khi chia tay, tôi xin nói rằng tàu <i>Nebos</i> được thiết kế để hành trình với sự can thiệp tối thiểu. Khi nghi ngờ, hãy giữ nguyên trạng. Đây là hải trình hiện tại và thời gian dự kiến của chuyến đi.”
 
-Khuôn mặt của Thợ Đặt Gạch biến mất, thay thế bằng một khoảng không vô sắc, tuy nhiên những đốm đỏ, vàng và xanh nhạt nhanh chóng xuất hiện làm đầy bóng tối. Cũng có những cấu trúc khác; những cụm nhỏ màu hồng và xanh nhạt. Thế nhưng tất cả đều nằm rải rác trong không gian bao trùm sắc đen. Adam nhận ra ngay sự tương đồng của nó với bầu trời đêm, và cũng nhận ra vạch của một hải trình đã được vạch sẵn. Một đường sáng trắng uốn cong từ bên này sang bên kia của mô hình không gian. Ở một đầu, một nút thắt trên đường thẳng tỏa ra ánh sáng trắng rực rỡ hơn; ở đầu kia, một đốm vàng chiếu rọi như mắt mèo.
+Khuôn mặt của Người Đặt Gạch biến mất, thay thế bằng một khoảng không vô sắc, tuy nhiên những đốm đỏ, vàng và xanh nhạt nhanh chóng xuất hiện làm đầy bóng tối. Cũng có những cấu trúc khác; những cụm nhỏ màu hồng và xanh nhạt. Thế nhưng tất cả đều nằm rải rác trong không gian bao trùm sắc đen. Adam nhận ra ngay sự tương đồng của nó với bầu trời đêm, và cũng nhận ra vạch của một hải trình đã được vạch sẵn. Một đường sáng trắng uốn cong từ bên này sang bên kia của mô hình không gian. Ở một đầu, một nút thắt trên đường thẳng tỏa ra ánh sáng trắng rực rỡ hơn; ở đầu kia, một đốm vàng chiếu rọi như mắt mèo.
 
 Chỉ vào dấu chấm trắng, Voleta nói: “Anh có nghĩ đó là chúng ta không? Còn điểm vàng kia, đó là nơi chúng ta sẽ đến phải không?”
 
@@ -145,7 +144,7 @@ Trước khi Adam kịp trả lời, một dãy số thô kệch xuất hiện �
 
 Con số cuối cùng thay đổi liên tục, đếm ngược từng giây trôi qua. Lần ngược qua chuỗi phút, giờ, ngày, tháng và cuối cùng là năm, Adam thở dài trước kết luận duy nhất mà anh có thể đưa ra. “Chúng ta đi hơn hai năm lận.”
 
-Voleta hỏi: “Hai năm đi từ đâu cơ chứ? Chúng ta đang đi đâu vậy?” rồi đứng dậy vẫy tay về phía bản đồ thiên thể như muốn thu hút sự chú ý của bất kỳ ai đang đứng đằng sau nó. “Xin lỗi nhé, ngài Thợ Đặt Gạch! Xin lỗi ngài. Ngài không nói chúng ta sẽ đi đâu cả. Điểm đến của chúng ta là gì vậy, thưa ngài? Chúng ta sẽ hướng đến đâu? Có ai ở đó không?” Khi không có hồi âm và khung cảnh qua cửa sổ kỳ diệu của họ không thay đổi, Voleta bắt đầu quét qua hàng phím trước mặt, mỗi nút bấm trông giống như mặt sau nhợt nhạt của một con sò nằm nửa chìm trong cát trắng.
+Voleta hỏi: “Hai năm đi từ đâu cơ chứ? Chúng ta đang đi đâu vậy?” rồi đứng dậy vẫy tay về phía bản đồ thiên thể như muốn thu hút sự chú ý của bất kỳ ai đang đứng đằng sau nó. “Xin lỗi nhé, ngài Người Đặt Gạch! Xin lỗi ngài. Ngài không nói chúng ta sẽ đi đâu cả. Điểm đến của chúng ta là gì vậy, thưa ngài? Chúng ta sẽ hướng đến đâu? Có ai ở đó không?” Khi không có hồi âm và khung cảnh qua cửa sổ kỳ diệu của họ không thay đổi, Voleta bắt đầu quét qua hàng phím trước mặt, mỗi nút bấm trông giống như mặt sau nhợt nhạt của một con sò nằm nửa chìm trong cát trắng.
 
 Đọc được suy nghĩ của em gái, Adam nhanh chóng can thiệp. “Không, không, không. Em nghe thấy ông ấy nói rồi đấy. Chúng ta không táy máy bất cứ thứ gì cho đến khi tham khảo Nhà lưu trữ Delectus, và ngay cả khi đó, chúng ta chỉ can thiệp khi buộc phải làm vậy.”
 
@@ -187,7 +186,7 @@ Căn phòng trống trải đến mức chỉ cần đảo mắt là thấy cô 
 
 Việc kẻ đang lên tiếng ngày càng đến gần mà vẫn vô hình chỉ càng làm tăng thêm sự lo lắng của Voleta. Cô vung dao chém về phía từng bức tường để tìm kiếm các lỗ thông gió nhưng chẳng thấy cái nào. “Anh là ai?” Cô quát lớn vào khoảng không vắng lặng ở đỉnh phòng.
 
-“Có phải... có phải là cô đấy không, Voleta?” Giọng nói lúc này dường như phát ra ngay trước mặt cô, và sự gần gũi đó mang theo sự quen thuộc rõ mồn một.
+“Có phải... có phải là <i>cô</i> đấy không, Voleta?” Giọng nói lúc này dường như phát ra ngay trước mặt cô, và sự gần gũi đó mang theo sự quen thuộc rõ mồn một.
 
 “Reddleman?” Cô há hốc mồm.
 
@@ -199,7 +198,7 @@ Việc kẻ đang lên tiếng ngày càng đến gần mà vẫn vô hình ch�
 
 “Nhưng anh đã chết rồi mà. Anh rơi xuống bể chứa nước. Thuyền trưởng bảo anh đã... kiểu như phát nổ.”
 
-“Ồ, tôi chết thật rồi chứ lị. Không có gì phải bàn cãi về chuyện đó đâu. Tôi cảm thấy cơ thể mình vỡ tung như một bong bóng xà phòng. Tôi đã tiêu đời, nhưng rõ ràng là chưa bị lãng quên hoàn toàn. Ít nhất thì tôi vẫn nhớ về bản thân mình.” Trong lúc gã nói, Voleta đưa mắt tìm kiếm nguồn phát ra giọng nói. Nó có vẻ phát ra từ chính tấm lưới tản nhiệt nằm bên dưới cửa sổ hoa hồng, nơi vừa phát ra lời tuyên bố của Thợ Đặt Gạch. Reddleman tiếp tục lải nhải trong khi cô trân trân nhìn vào từng hàng lỗ li ti, tự hỏi làm sao mà gã có thể chui lọt vào trong đó được. “Cái môi trường này thật là buồn cười. Nó cứ cố gắng xé toạc tôi ra, còn tôi thì cứ tự gom mình lại. May mắn là tôi đã luyện tập việc đó rất nhiều lần rồi.”
+“Ồ, tôi chết thật rồi chứ lị. Không có gì phải bàn cãi về chuyện đó đâu. Tôi cảm thấy cơ thể mình vỡ tung như một bong bóng xà phòng. Tôi đã tiêu đời, nhưng rõ ràng là chưa bị lãng quên hoàn toàn. Ít nhất thì tôi vẫn nhớ về bản thân mình.” Trong lúc gã nói, Voleta đưa mắt tìm kiếm nguồn phát ra giọng nói. Nó có vẻ phát ra từ chính tấm lưới tản nhiệt nằm bên dưới cửa sổ hoa hồng, nơi vừa phát ra lời tuyên bố của Người Đặt Gạch. Reddleman tiếp tục lải nhải trong khi cô trân trân nhìn vào từng hàng lỗ li ti, tự hỏi làm sao mà gã có thể chui lọt vào trong đó được. “Cái tinh chất này thật là buồn cười. Nó cứ cố gắng xé toạc tôi ra, còn tôi thì cứ tự gom mình lại. May mắn là tôi đã luyện tập việc đó rất nhiều lần rồi.”
 
 Vừa nhét vạt áo vào quần, Voleta vừa hỏi: “Anh có thấy tôi không?”
 
@@ -213,7 +212,7 @@ Vừa nhét vạt áo vào quần, Voleta vừa hỏi: “Anh có thấy tôi kh
 
 “Và còn nói dối về chuyện đó nữa chứ. Thật thú vị. Cô định làm gì thế?”
 
-Kéo khóa chiếc ví lại lần nữa, cô thấy chẳng có lý do gì để tiếp tục che giấu nữa. Rốt cuộc, gã có thể làm gì để ngăn cản cô chứ? “Tôi sắp đi dạo một chuyến xuyên thời gian để có thể hỏi Thợ Đặt Gạch một vài câu.”
+Kéo khóa chiếc ví lại lần nữa, cô thấy chẳng có lý do gì để tiếp tục che giấu nữa. Rốt cuộc, gã có thể làm gì để ngăn cản cô chứ? “Tôi sắp đi dạo một chuyến xuyên thời gian để có thể hỏi Người Đặt Gạch một vài câu.”
 
 “Một cuộc thẩm vấn sao? Ngay lúc này ư? Cô có nghĩ điều đó khôn ngoan không?”
 
@@ -241,7 +240,7 @@ Tại sao bỗng nhiên cô lại quên đi những người mà cô yêu thươ
 
 “Tôi đoán là không,” cô thì thầm, đôi tay buông thõng xuống phần tay vịn của ghế. Cô ước gì mình có thể tan biến vào mặt sàn. Có lẽ việc mất đi thân xác cũng chẳng phải chuyện gì quá tồi tệ. Chắc chắn việc trở thành một kẻ vô danh tiểu tốt cũng có những lợi ích riêng của nó.
 
-Reddleman tiếp tục nói: “Điểm chính là, cô có thực sự nghĩ rằng Thợ Đặt Gạch, sau tất cả những cơ hội mà ông ấy có được, sẽ bất ngờ tiết lộ bí mật của mình cho cô, một bóng ma thời gian không mời mà đến, hay không? Không đâu, nếu ông ấy định nói sự thật cho cô biết, thì ông ấy đã nói từ lâu rồi.”
+Reddleman tiếp tục nói: “Điểm chính là, cô có thực sự nghĩ rằng Người Đặt Gạch, sau tất cả những cơ hội mà ông ấy có được, sẽ bất ngờ tiết lộ bí mật của mình cho cô, một bóng ma thời gian không mời mà đến, hay không? Không đâu, nếu ông ấy định nói sự thật cho cô biết, thì ông ấy đã nói từ lâu rồi.”
 
 “Được rồi, được rồi! Anh đã nói đủ rồi đấy.” Voleta tụt sâu hơn vào chiếc ngai có đường nét uốn lượn của mình. Với hy vọng chấm dứt bài giảng đạo này, cô tìm cách chuyển chủ đề. “Anh có nhớ nó không? Nhớ cảm giác được sống ấy? Anh có nhớ cơ thể của mình không?”
 
@@ -249,9 +248,9 @@ Reddleman tiếp tục nói: “Điểm chính là, cô có thực sự nghĩ r�
 
 “Tôi chưa bao giờ hiểu tại sao anh cứ hay kéo vạt bộ đồng phục của mình mãi.”
 
-Gã bày tỏ sự thích thú bằng một tiếng cười nghe giống như móng tay cào qua răng lược. “Tôi nhận ra rằng một khi đã ý thức được về quần áo trên người, tôi hầu như chẳng thể suy nghĩ được điều gì khác nữa. Mỗi lần tôi thấy mình bị cuốn hút bởi một tư tưởng cao siêu hay một sự bừng ngộ đầy hấp dẫn nào đó, sự tập trung của tôi sẽ lại bị giật phăng trở lại bởi một chiếc cổ áo thô ráp, một chiếc cúc áo chật chội hay một chiếc tất bị vo tròn lại. Giờ thì chẳng còn chuyện đó nữa! Nơi này hoàn toàn <i>trơn tru</i> không ma sát. Dù vẫn còn rất nhiều thứ gây phân tâm. Một là tôi phải để ý xem mình đang lang thang đi đâu. Dường như mọi con đường đều dẫn trở lại Lò xoáy Nautilus, và tôi chắc chắn rằng mình sẽ chẳng thể gắn kết lại bản thân nếu Hạt Hư Vô Allonomia xé nát tôi ra từng mảnh đâu.”
+Gã bày tỏ sự thích thú bằng một tiếng cười nghe giống như móng tay cào qua răng lược. “Tôi nhận ra rằng một khi đã ý thức được về quần áo trên người, tôi hầu như chẳng thể suy nghĩ được điều gì khác nữa. Mỗi lần tôi thấy mình bị cuốn hút bởi một tư tưởng cao siêu hay một sự bừng ngộ đầy hấp dẫn nào đó, sự tập trung của tôi sẽ lại bị giật phăng trở lại bởi một chiếc cổ áo thô ráp, một chiếc cúc áo chật chội hay một chiếc tất bị vo tròn lại. Giờ thì chẳng còn chuyện đó nữa! Nơi này hoàn toàn <i>trơn tru</i> không ma sát. Dù vẫn còn rất nhiều thứ gây phân tâm. Một là tôi phải để ý xem mình đang lang thang đi đâu. Dường như mọi con đường đều dẫn trở lại Lò xoáy Nautilus, và tôi chắc chắn rằng mình sẽ chẳng thể gắn kết lại bản thân nếu Allonomia xé nát tôi ra từng mảnh đâu.”
 
-Voleta nhăn mặt trước hình ảnh đó, đoạn ngồi thẳng người dậy khi một ý nghĩ khác chợt lóe lên trong đầu. “Vậy, giờ anh đã ở bên trong con tàu rồi, điều đó có nghĩa là anh biết tất cả mọi thứ cần biết về Nebos, về Tòa Tháp, về Thợ Đặt Gạch phải không?”
+Voleta nhăn mặt trước hình ảnh đó, đoạn ngồi thẳng người dậy khi một ý nghĩ khác chợt lóe lên trong đầu. “Vậy, giờ anh đã ở bên trong con tàu rồi, điều đó có nghĩa là anh biết tất cả mọi thứ cần biết về Nebos, về Tòa Tháp, về Người Đặt Gạch phải không?”
 
 “Còn lâu mới được như thế! Giống như tôi đang dò dẫm trong một mê cung ngập sương mù thì đúng hơn. Đây là một thứ bóng tối rắc rối phức tạp. Có những... tôi không biết chính xác phải gọi chúng là gì nữa... những <i>điểm nhạy cảm</i> rải rác đây đó. Nếu tôi ấn vào chúng, tôi có thể truy cập vào các phần ghi chép và thiết bị của con tàu, dù chỉ trong chốc lát. Mọi thứ hiện giờ đều rất mong manh. Thú thật là tôi cũng không hoàn toàn chắc chắn làm thế nào mà mình lại kết thúc ở đài chỉ huy này nữa.” Giọng nói của gã phảng phất vẻ kinh ngạc của một du khách lạc đường nhưng vẫn còn quá ngỡ ngàng để mà sợ hãi.
 
@@ -259,7 +258,7 @@ Voleta nhăn mặt trước hình ảnh đó, đoạn ngồi thẳng người d�
 
 “Thực ra thì đúng là vậy. Tôi tìm thấy một số hồ sơ ở đây cho thấy có nhiều hơn một Ngọn Tháp.”
 
-Voleta xua tay. “Ồ, tôi biết điều đó. Thợ Đặt Gạch đã nói với tôi. Điều ông ấy không nói là <i>tại sao</i> lại có nhiều tháp hơn, hoặc có bao nhiêu tháp, hay chúng ở đâu, hoặc thực ra là bất cứ điều gì khác.”
+Voleta xua tay. “Ồ, tôi biết điều đó. Người Đặt Gạch đã nói với tôi. Điều ông ấy không nói là <i>tại sao</i> lại có nhiều tháp hơn, hoặc có bao nhiêu tháp, hay chúng ở đâu, hoặc thực ra là bất cứ điều gì khác.”
 
 “Chà, theo những gì tôi có thể xác định được, đã có, đang có hoặc sẽ có tám Ngọn Tháp khác, mỗi tháp đều có điểm tương đồng ít nhất là về mặt chức năng với Ngọn Tháp của chúng ta. Nhưng tôi không chắc liệu những Ngọn Tháp đó tồn tại cùng thời đại hay chỉ là những mục tiêu hướng tới. Chúng ta có thể đang trên đường đến một buổi họp mặt nào đó. Chẳng phải đó sẽ là một cảnh tượng đáng để chiêm ngưỡng sao: tám con tàu tị nạn khác giống như con tàu của chúng ta! Hoặc có lẽ chúng ta là Ngọn Tháp đầu tiên bước vào giai đoạn phát tán bào tử một cách thành công, gọi là thế, và gieo rắc mầm sống của mình khắp vũ trụ.”
 
@@ -277,7 +276,7 @@ Voleta bóp trán. “Đợi đã, đợi đã. Anh đang nói nhanh quá. Tàu 
 
 “Được rồi. Cứ cho là nó là một con tàu tị nạn đi. Chúng ta hạ cánh xuống một thế giới khác, chúng ta xây dựng một Ngọn Tháp khác, chúng ta xây dựng một Nebos khác, và chúng ta đổ đầy một hồ chứa khác bằng tinh chất đang sôi. Rồi sao nữa?”
 
-Cái sàng phát ra giọng nói của Reddleman lại rè lên tiếng cười. “Chúng ta không thể làm bất cứ điều gì trong số đó nếu không có Thợ Đặt Gạch.”
+Cái sàng phát ra giọng nói của Reddleman lại rè lên tiếng cười. “Chúng ta không thể làm bất cứ điều gì trong số đó nếu không có Người Đặt Gạch.”
 
 Voleta giơ tay chấp nhận thực tế. “Cứ cho là chúng ta có thể làm được đi. Xét đến cùng thì <i>ý nghĩa</i> của việc đó là gì? Để tạo ra vô số con tàu tị nạn ư? Có thể lắm. Hoặc có lẽ ai đó chỉ muốn tạo ra những kho chứa nhỏ gồm các sinh vật yêu thích của họ khắp vũ trụ. Nhưng có lẽ đây <i>không phải</i> là một con tàu tị nạn, hay nói đúng hơn, có lẽ đó không phải là mục đích cuối cùng của nó.”
 
@@ -297,7 +296,7 @@ Vừa đi, Voleta vừa vung tay như thể đang gieo hạt ngoài đồng. “
 
 Cảm thấy một luồng cảm giác ghê tởm dâng lên đột ngột trước toàn bộ viễn cảnh đó, Voleta đưa tay ôm lấy phía sau đầu. “Hoặc có lẽ chúng ta đã hiểu lầm tất cả. Chúng ta đang bịa ra một cuốn tiểu thuyết từ những lá trà ở đây. Tôi biết Nhân Sư, và bà ấy là một người tốt. Bà ấy quan tâm đến việc bảo tồn các Lãnh địa Vành Đai, bà ấy căm ghét sự đau khổ. Tôi không thể tin rằng bà ấy lại biến công sức cả đời mình thành việc làm kẻ tuyển quân cho một cuộc chiến tranh xa lạ nào đó.”
 
-Reddleman phát ra một âm thanh lấp lửng nghe giống như tiếng chuông cửa. “Có lẽ chính bà ấy cũng không biết. Bà ấy chỉ làm những gì mình được bảo phải làm. Điều duy nhất chúng ta biết chắc chắn là Thợ Đặt Gạch rất keo kiệt với những sự thật của ông ấy.”
+Reddleman phát ra một âm thanh lấp lửng nghe giống như tiếng chuông cửa. “Có lẽ chính bà ấy cũng không biết. Bà ấy chỉ làm những gì mình được bảo phải làm. Điều duy nhất chúng ta biết chắc chắn là Người Đặt Gạch rất keo kiệt với những sự thật của ông ấy.”
 
 “Điều đó khiến chúng ta phải hào phóng với những phỏng đoán của mình.” Voleta xoa mặt, cảm thấy chưa sẵn sàng để tiếp thu thêm bất kỳ điều trừu tượng nào nữa. “Chúng ta sẽ phải xem những người khác nghĩ gì về tất cả chuyện này.”
 
@@ -305,7 +304,7 @@ Reddleman phát ra một âm thanh lấp lửng nghe giống như tiếng chuôn
 
 “Anh không nghĩ rằng họ sẽ tự mình suy đoán tất cả sao?”
 
-“Tất nhiên là họ sẽ làm vậy, nhưng cô có thể là một giọng nói trấn an, một sự bình tĩnh có chừng mực. Hãy nói với họ rằng Thợ Đặt Gạch đã có sẵn một điểm đến trong tâm trí dành cho chúng ta. Hãy nhắc nhở họ rằng những món quà từ những công viên, khu vườn và ngôi nhà tráng lệ này dường như hứa hẹn một bến đỗ còn xa hoa hơn nữa, và ít nhất là một người chủ nhà nhân từ.”
+“Tất nhiên là họ sẽ làm vậy, nhưng cô có thể là một giọng nói trấn an, một sự bình tĩnh có chừng mực. Hãy nói với họ rằng Người Đặt Gạch đã có sẵn một điểm đến trong tâm trí dành cho chúng ta. Hãy nhắc nhở họ rằng những món quà từ những công viên, khu vườn và ngôi nhà tráng lệ này dường như hứa hẹn một bến đỗ còn xa hoa hơn nữa, và ít nhất là một người chủ nhà nhân từ.”
 
 “Và điều đó hoàn toàn có thể xảy ra.” Riêng tư mà nói, Voleta không chắc rằng cô và Reddleman có thể đạt được bất kỳ tiến bộ thực sự nào khi chỉ có hai người. Họ đang dò dẫm bước đi, đúng như cách gã đã gọi, trong một bóng tối rắc rối hiểm trở. Ít nhất, cô sẽ nói cho Adam biết. Anh ấy đã quen thuộc với thành phố hơn bất kỳ ai trong số họ. “Còn anh thì sao? Anh có muốn tiếp tục giữ bí mật không?”
 

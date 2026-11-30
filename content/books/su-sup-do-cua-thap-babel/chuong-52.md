@@ -3,17 +3,16 @@
 # Chương Hai
 
 <div class="epigraph">
-  <p class="noindent">Quả thực, điều phân biệt giữa kẻ nghiệp dư và người chuyên nghiệp không phải là một chiến thắng đơn lẻ, mà là sự giáo dục lâu dài từ những thất bại lặp đi lặp lại. Dẫu vậy, du khách vẫn được khuyên nên cảnh giác với những vị thuyền trưởng khoác lác về số lần đắm tàu mà họ đã sống sót qua.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel dành cho Mọi người</i>, II. VI</p>
+  <p class="noindent">Quả thực, điều phân biệt giữa kẻ nghiệp dư và người chuyên nghiệp không phải là một chiến thắng đơn lẻ, mà là sự giáo dục lâu dài từ những thất bại lặp đi lặp lại. Dẫu vậy, du khách vẫn được khuyên nên cảnh giác với những vị thuyền trưởng khoác lác về số lần đắm tàu mà họ đã sống sót qua.<br/>—<i>Cẩm nang Tháp Babel cho Mọi người</i>, II. VI</p>
 </div>
 
-Mặc dù Byron đã nghe thấy tiếng vó ngựa vọng lại từ đằng xa, những người đồng đội và các vị khách của họ vẫn chần chừ chưa bước lên từ khu vực khoang thủy thủ. Thành thật mà nói, anh cảm thấy hơi nhẹ nhõm khi được ở một mình trong chốn ẩn náu là căn bếp của riêng mình. Những chồng bát đĩa ngăn nắp, những mặt bàn sáng bóng cùng các giá treo phới lồng đánh trứng, rây lọc và thìa vét bột đều mang lại tác dụng xoa dịu thần kinh cho anh.
+Mặc dù Byron đã nghe thấy tiếng nói lao xao vọng lại từ đằng xa, những người đồng đội và các vị khách của họ vẫn chần chừ chưa bước lên từ khu vực khoang thủy thủ. Thành thật mà nói, anh cảm thấy hơi nhẹ nhõm khi được ở một mình trong chốn ẩn náu là căn bếp của riêng mình. Những chồng bát đĩa ngăn nắp, những mặt bàn sáng bóng cùng các giá treo phới lồng đánh trứng, rây lọc và thìa vét bột đều mang lại tác dụng xoa dịu thần kinh cho anh.
 
-Anh tự đánh lạc hướng bản thân bằng cách cắt bỏ phần rìa của những lát bánh mì trắng, một việc làm vô thức cho phép anh có khoảng lặng lật giở lại tủ hồ sơ cảm xúc của mình. Nằm ngay phía trước ngăn kéo cảm xúc này là cảm giác hồi hộp vì được sống sót: anh thật may mắn khi vẫn còn giữ được mạng. Phát súng của vị công tước đã làm vỡ một trong những lọ tinh chất cung cấp năng lượng cho tứ chi của anh, nhưng các bình chứa còn lại của Byron vẫn nguyên vẹn và đủ để duy trì sự sống.
+Anh tự đánh lạc hướng bản thân bằng cách cắt bỏ phần rìa của những lát bánh mì trắng, một việc làm vô thức cho phép anh có khoảng lặng lật giở lại tủ hồ sơ cảm xúc của mình. Nằm ngay phía trước ngăn kéo cảm xúc này là cảm giác hồi hộp vì được sống sót: anh thật may mắn khi vẫn còn giữ được mạng. Mũi tên của vị công tước đã làm vỡ một trong những lọ tinh chất cung cấp năng lượng cho tứ chi của anh, nhưng các bình chứa còn lại của Byron vẫn nguyên vẹn và đủ để duy trì sự sống.
 
 Thế nhưng, ngay trước khi Byron mất ý thức, ý nghĩ cuối cùng lướt qua đầu anh lại khá suồng sã: <i>Ô hay, mình chết rồi sao…</i>
 
-Thật may là anh đã nhầm. Byron chỉ có thể hy vọng rằng vị công tước cũng có một sự ngộ ra tầm thường tương tự trên đường rơi xuống địa ngục.
+Thật may là anh đã nhầm. Byron chỉ có thể hy vọng rằng vị công tước cũng có một sự ngộ ra tầm thường tương tự trên đường ra đi.
 
 Suy nghĩ ảm đạm đó có lẽ đã giải thích tại sao ngăn tiếp theo trong tủ hồ sơ cảm xúc của Byron lại chứa đầy sự giận dữ đến thế. Thay vì cảm giác tội lỗi hay hối tiếc, anh chỉ thấy cơn thịnh nộ sục sôi vì kẻ ngốc nghếch, nhỏ nhen và hèn hạ kia lại dồn ép anh vào bước đường cùng phải thực hiện một hành vi tàn sát như vậy. Sao cái tên công tử bột hư hỏng đó lại dám biến anh thành một kẻ sát nhân cơ chứ!
 
@@ -21,7 +20,7 @@ Nhưng tập hồ sơ cuối cùng mà Byron chạm tới khi lục tìm trong k
 
 Khi khóe mắt đã ngấn lệ như một chiếc bồn rửa bị nghẽn, Byron gọt vỏ dưa chuột, phết phô mai kem và thái nhỏ rau thơm, cho đến khi anh cảm thấy toàn bộ các ngăn kéo trong tâm hồn mình đều bật mở cùng lúc, và những trang giấy chứa đựng niềm hy vọng rụt rè cùng nỗi sợ hãi thiếu kín đáo của anh đang bay lượn tung tăng như một đàn chim vui tươi, hỗn độn.
 
-Sau nửa tiếng đồng hồ, Iren ló đầu vào gian bếp, bảo rằng cô đã đuổi tất cả đi tắm ngay lập tức, đồng thời nói thêm rằng tình trạng quần áo của họ nằm ở khoảng giữa sự nực cười và không thể thốt nên lời. “Và em nghĩ Marya có lẽ đã đánh giá thấp vẻ hốc hác của những vị khách này. Trông họ cứ như thể mấy tuần nay không được ăn một bữa đàng hoàng vậy.”
+Sau nửa tiếng đồng hồ, Ann ló đầu vào gian bếp, bảo rằng cô đã đuổi tất cả đi tắm ngay lập tức, đồng thời nói thêm rằng tình trạng quần áo của họ nằm ở khoảng giữa sự nực cười và không thể thốt nên lời. “Và em nghĩ Marya có lẽ đã đánh giá thấp vẻ hốc hác của những vị khách này. Trông họ cứ như thể mấy tuần nay không được ăn một bữa đàng hoàng vậy.”
 
 Byron nhìn lướt qua những lát bánh mì kẹp nhỏ nhợt nhạt mà anh vừa xếp thành hình một tòa tháp ziggurat. “Chà, thế này chắc chắn không đủ để làm dịu cơn đói của một kẻ sắp chết đói đâu. Được rồi. Để xem nào: anh đang ủ một miếng thăn lưng bò, và vẫn còn một ít đậu tươi. A! Anh có thể làm nước sốt béarnaise!”
 
@@ -33,7 +32,7 @@ Byron nhìn lướt qua những lát bánh mì kẹp nhỏ nhợt nhạt mà anh
 
 “Không phải ân cần với họ, mà là ân cần với em, với thủy thủ đoàn của chúng ta và với chính bản thân anh. Chúng ta không thể coi mọi thứ là hiển nhiên được. Mỗi một buổi trà chiều đều có thể là buổi cuối cùng chúng ta ở bên nhau. Sao không biến tất cả những khoảnh khắc ấy trở nên đáng nhớ cơ chứ?”
 
-Iren cúi đầu rồi nhướng mày lên. “Anh cũng có máu nghệ sĩ phết đấy chứ.”
+Ann cúi đầu rồi nhướng mày lên. “Anh cũng có máu nghệ sĩ phết đấy chứ.”
 
 Byron cụp tai xuống. “Anh vừa mới giết người đấy.”
 
@@ -67,7 +66,8 @@ Byron bận rộn bày biện món tiếp theo lên đĩa, nhưng anh vừa mớ
 
 “Họ đang chết đói đấy, Byron. Thái thịt bò đi anh.”
 
-<hr class="scene-break"/>
+
+---
 
 Byron gần như không thể trang trí các món ăn kịp tốc độ ăn của họ. Hai má Ann ửng hồng vì liên tục bưng ra những đĩa sườn cẩm thạch phủ thì là, những đĩa xà lách niçoise, những bát súp nấm kem cùng những khay đầy ắp mứt trái cây và phô mai mềm. Sau khi đầu hàng trước cái dạ dày không đáy của những vị khách, Byron hỏi: “Họ có thích không?”
 
@@ -107,11 +107,12 @@ Cố gắng giữ vẻ lịch thiệp nhất có thể, Byron rút tay ra khỏi
 
 “Đương nhiên rồi! Thưa ngài, tôi sẽ rửa mọi chiếc đĩa mà ngài nấu ra trong suốt phần đời còn lại của tôi! Chúa tôi, đó là bánh su kem phải không? Ngài có phiền không nếu tôi…?”
 
-<hr class="scene-break"/>
+
+---
 
 Cảm thấy hơi choáng váng trước những lời khen ngợi tuôn trào và trên tay cầm một chiếc khay đã trống trơn vì bị những thực khách đói khát cuỗm sạch, Byron lùi về phía Edith và Reddleman, những người vẫn đang thì thầm bàn tán ở quầy bar.
 
-“Không, tôi không nghĩ vậy đâu,” Reddleman nói, giọng yếu ớt nhưng rành mạch, đáp lại một câu hỏi mà Byron đã bỏ lỡ. Gã hoa tiêu đổ ập người lên quầy bar như một kẻ say rượu vào cuối buổi tối, bất chấp thực tế là ly rượu duy nhất có mặt lại nằm ngay trước mặt Edith. “Tôi đã khám tổng quát nhanh cho cả hai sau khi họ tắm rửa. Gã to con, John, gã bị bắn vào đùi gần ba tuần trước. Vết thương không lành tốt, thực tế là hầu như chẳng lành chút nào. Tôi chắc chắn gã ta đang đau đớn dữ dội, và nếu cứ tiếp tục đi lại bằng cái chân đó, gã sẽ mất chân hoặc mất mạng. Kẻ còn lại, Finn, gã có vẻ mắc chứng mà tôi gọi là viêm phổi đi lại, có lẽ do nhiều tháng trời lê bước trên Con đường Đen hoặc đứng quá gần một cái lò đốt thông gió kém. Dù Thuyền trưởng có muốn giao kiếm cho họ tin dùng đi chăng nữa, thì chẳng ai đủ sức để vung lên nổi.” Dứt lời, khuôn mặt Reddleman đập xuống mặt gỗ gụ, một cú gục đầu dường như chẳng mảy may khiến vị thuyền trưởng lo lắng. Một tiếng ngáy xì hơi phát ra từ hai bên gò má xẹp lép của gã.
+“Không, tôi không nghĩ vậy đâu,” Reddleman nói, giọng yếu ớt nhưng rành mạch, đáp lại một câu hỏi mà Byron đã bỏ lỡ. Gã hoa tiêu đổ ập người lên quầy bar như một kẻ say rượu vào cuối buổi tối, bất chấp thực tế là ly rượu duy nhất có mặt lại nằm ngay trước mặt Edith. “Tôi đã khám tổng quát nhanh cho cả hai sau khi họ tắm rửa. Gã to con, John, gã bị bắn vào đùi gần ba tuần trước. Vết thương không lành tốt, thực tế là hầu như chẳng lành chút nào. Tôi chắc chắn gã ta đang đau đớn dữ dội, và nếu cứ tiếp tục đi lại bằng cái chân đó, gã sẽ mất chân hoặc mất mạng. Kẻ còn lại, Finn, gã có vẻ mắc chứng mà tôi gọi là viêm phổi đi lại, có lẽ do nhiều tháng trời lê bước trên Con Đường Đen hoặc đứng quá gần một cái lò đốt thông gió kém. Dù Thuyền trưởng có muốn giao kiếm cho họ tin dùng đi chăng nữa, thì chẳng ai đủ sức để vung lên nổi.” Dứt lời, khuôn mặt Reddleman đập xuống mặt gỗ gụ, một cú gục đầu dường như chẳng mảy may khiến vị thuyền trưởng lo lắng. Một tiếng ngáy xì hơi phát ra từ hai bên gò má xẹp lép của gã.
 
 “Chà, thật đáng thất vọng,” Edith nói, ánh mắt đảo qua chiếc khay trống không của Byron.
 
@@ -129,7 +130,7 @@ Voleta nhượng bộ bằng một cái cúi đầu. “Nhân Sư gọi đó là
 
 “Em nói chuyện với Nhân Sư hồi nào thế?” Byron hỏi.
 
-Voleta nheo mắt nhìn ngực Byron, khiến anh phải tự hỏi liệu trên áo gi-lê của mình có dính vết bẩn nào không. “Thực ra là từ rất lâu rồi. Em vô tình chạm trán bà ấy và Thợ Đặt Gạch ở Cilicia. Em bảo với bà ấy rằng chúng ta bị nhốt ngoài nhà, còn bà ấy chỉ cho em cách đột nhập.” Với một nụ cười tinh nghịch, Voleta chọc vào chiếc khăn quàng cổ của Byron, hay đúng hơn là cô bé móc ngón tay qua cái lỗ mà phát đạn của vị công tước đã xuyên thủng. Byron gạt phắt tay cô bé ra. Cô nhún vai rồi nói: “Có một dạng… cái thang dẫn xuống gác mái, và gác mái thì thông với phòng làm việc của Nhân Sư.”
+Voleta nheo mắt nhìn ngực Byron, khiến anh phải tự hỏi liệu trên áo gi-lê của mình có dính vết bẩn nào không. “Thực ra là từ rất lâu rồi. Em vô tình chạm trán bà ấy và Người Đặt Gạch ở Cilicia. Em bảo với bà ấy rằng chúng ta bị nhốt ngoài nhà, còn bà ấy chỉ cho em cách đột nhập.” Với một nụ cười tinh nghịch, Voleta chọc vào chiếc khăn quàng cổ của Byron, hay đúng hơn là cô bé móc ngón tay qua cái lỗ mà phát đạn của vị công tước đã xuyên thủng. Byron gạt phắt tay cô bé ra. Cô nhún vai rồi nói: “Có một dạng… cái thang dẫn xuống gác mái, và gác mái thì thông với phòng làm việc của Nhân Sư.”
 
 “Và làm sao chúng ta tiếp cận được giếng trời đó?” Edith hỏi.
 
@@ -137,11 +138,11 @@ Voleta nheo mắt nhìn ngực Byron, khiến anh phải tự hỏi liệu trên
 
 “Đúng vậy, Nebos.”
 
-“Đó là nơi Adam đang ở. Em rất mong được gặp anh ấy. Anh ấy đã bỏ lỡ quá nhiều thứ, mà thú thật là em có lẽ cũng bỏ lỡ rất nhiều điều.” Voleta chuyển sự chú ý sang gã phi công đang ngáy ngủ. Cô bé hất vạt áo khoác của Reddleman lên đầu rồi bắt đầu kéo phăng chiếc áo sơ mi lịch sự của gã lên, làm lộ ra phần cột sống giả cùng những bóng đèn đỏ nhỏ xíu đang phát sáng trên đó.
+“Đó là nơi Adam đang ở. Em rất mong được gặp anh ấy. Anh ấy đã bỏ lỡ quá nhiều thứ, mà thú thật là em có lẽ cũng bỏ lỡ rất nhiều điều.” Voleta chuyển sự chú ý sang gã phi công đang ngáy ngủ. Cô bé hất vạt áo khoác của gã lên đầu rồi bắt đầu kéo phăng chiếc áo sơ mi lịch sự của gã lên, làm lộ ra phần cột sống giả cùng những bóng đèn đỏ nhỏ xíu đang phát sáng trên đó.
 
-“Đừng quên những kẻ phu kiệu khổ sai. Bọn chúng cũng ở trên đó,” Edith nói với giọng tối sầm. “Chúng ta có biết liệu người dân ở Lãnh địa Vành Đai đó hiện còn kính nể Nhân Sư nữa không?”
+“Đừng quên những người đàn ông phóng tia lửa. Bọn chúng cũng ở trên đó,” Edith nói với giọng tối sầm. “Chúng ta có biết liệu người dân ở Lãnh địa Vành Đai đó hiện còn kính nể Nhân Sư nữa không?”
 
-Byron chậc lưỡi. “Có lẽ vậy. Trước kia họ từng rất cuồng tín đối với các ý nguyện của Thợ Đặt Gạch, nhưng đã hơn một thế hệ trôi qua kể từ lần cuối Nhân Sư đến thăm nơi đó.”
+Byron chậc lưỡi. “Có lẽ vậy. Trước kia họ từng rất cuồng tín đối với các ý nguyện của Người Đặt Gạch, nhưng đã hơn một thế hệ trôi qua kể từ lần cuối Nhân Sư đến thăm nơi đó.”
 
 “Lãnh địa Vành Đai liệu có còn điện không?” Edith hỏi, vừa quan sát Voleta vặn tháo các ống tinh chất ra khỏi đốt sống của Reddleman.
 
@@ -153,11 +154,11 @@ Byron chậc lưỡi. “Có lẽ vậy. Trước kia họ từng rất cuồng 
 
 “Nếu các cổng của Nebos từng mở ra vì Nhân Sư trong quá khứ, thì chúng có thể sẽ mở ra vì cánh tay đắc lực của bà ấy ở hiện tại.”
 
-“Chính xác thì kế hoạch của cô là gì, Thuyền trưởng? Cô đột nhập vào Nebos, đi qua giếng trời, tiếp cận ngôi nhà, rồi sau đó thì sao?”
+“Chính xác thì kế hoạch của cô <i>là</i> gì, Thuyền trưởng? Cô đột nhập vào Nebos, đi qua giếng trời, tiếp cận ngôi nhà, rồi sau đó thì sao?”
 
-“Tôi đã thấy kích thước cỗ máy đào mới của Marat. Nó hầu như chẳng lớn hơn một chiếc thuyền dài là bao. Hắn không thể có quá hai chục tên thủ hạ ở trong đó. Ngay cả khi hắn xoay xở đào đường vào và mở khóa cây cầu, điều đó cũng không đồng nghĩa với việc hắn đủ sức giữ lấy pháo đài.”
+“Tôi đã thấy con bọ mọt mới của Marat lớn cỡ nào. Nó hầu như chẳng lớn hơn một chiếc thuyền dài là bao. Hắn không thể có quá hai chục tên thủ hạ ở trong đó. Ngay cả khi hắn xoay xở đào đường vào và mở khóa cây cầu, điều đó cũng không đồng nghĩa với việc hắn đủ sức giữ lấy pháo đài.”
 
-“Cô quên lần cuối cùng chúng ta chạm trán bọn tay sai của hắn rồi sao, Thuyền trưởng?” Voleta rút thêm một ống pin đục ngầu từ lưng gã phi công ra. “Hắn sẽ chẳng cần đến cả một đội quân nếu hắn vẫn đang hành trình cùng đám Người Thức Tỉnh đó.”
+“Cô quên lần cuối cùng chúng ta chạm trán bọn tay sai của hắn rồi sao, Thuyền trưởng?” Voleta rút thêm một ống pin đục ngầu từ lưng gã phi công ra. “Hắn sẽ chẳng cần đến cả một đội quân nếu hắn vẫn đang hành trình cùng những Người Canh Gác đó.”
 
 “Lần này chúng ta sẽ sẵn sàng đối phó với chúng. Trước hết, chúng ta tìm Nhân Sư, đảm bảo bà ấy an toàn. Sau đó chúng ta giải cứu Tom, và đánh đuổi tên cuồng tín đó trở về.”
 
@@ -169,11 +170,11 @@ Reddleman hít một hơi sắc lẹm khi ngồi bật dậy thẳng lưng trên
 
 “Chúng ta đã thống nhất sẽ xâm nhập vào bằng đường giếng trời,” Voleta nói, kéo áo sơ mi và áo khoác của gã xuống.
 
-“Được rồi, được rồi! Các người đã giải xong tất cả những câu đố của Thợ Đặt Gạch chưa?”
+“Được rồi, được rồi! Các người đã giải xong tất cả những câu đố của Người Đặt Gạch chưa?”
 
 “Chưa, hoàn toàn chưa.”
 
-Reddleman tuôn một tràng khi đứng dậy rồi bắt đầu sải những bước chân ngắn ngủi, đầy nóng vội. “Cái gọi là ‘biển cả vô tận’ có lẽ ám chỉ cái chết chăng? Và cụm từ khác nữa, ‘phát điên trong bóng tối’, có thể dùng để chỉ việc ở trong một lăng mộ, mặc dù tất nhiên sự điên loạn ngụ ý sự tỉnh táo, và nếu cô hoàn toàn tỉnh táo bên trong một hầm mộ, thì chắc chắn có điều gì đó cực kỳ, cực kỳ tồi tệ đã xảy ra. Bị chôn sống ư? Có gợi lên chút ký ức nào không? Không. Đỉnh tháp chóp nhọn chính là chóp của một kim tự tháp, như chúng ta đều biết, nhưng tôi không hiểu làm thế nào mà một chóp tháp lại có thể thất bại được. Chắc chắn phần đế mới là thứ sụp đổ trước nếu có vấn đề gì xảy ra chứ. Nếu cô làm mất cái chóp của kim tự tháp, phần còn lại vẫn tồn tại cơ mà, đúng không? Và chúng ta không thể quên Lò xoáy Nautilus và Hạt Hư Vô Allonomia được. Tất nhiên chúng ta đều biết động vật chân đầu Nautilus là một loài thân mềm, nhưng còn Allonomia…”
+Reddleman tuôn một tràng khi đứng dậy rồi bắt đầu sải những bước chân ngắn ngủi, đầy nóng vội. “Cái gọi là ‘biển cả vô tận’ có lẽ ám chỉ cái chết chăng? Và cụm từ khác nữa, ‘phát điên trong bóng tối’, có thể dùng để chỉ việc ở trong một lăng mộ, mặc dù tất nhiên sự điên loạn ngụ ý sự tỉnh táo, và nếu cô hoàn toàn tỉnh táo bên trong một hầm mộ, thì chắc chắn có điều gì đó cực kỳ, cực kỳ tồi tệ đã xảy ra. Bị chôn sống ư? Có gợi lên chút ký ức nào không? Không. Đỉnh kim tự tháp chính là chóp của một kim tự tháp, như chúng ta đều biết, nhưng tôi không hiểu làm thế nào mà một chóp tháp lại có thể thất bại được. Chắc chắn phần đế mới là thứ sụp đổ trước nếu có vấn đề gì xảy ra chứ. Nếu cô làm mất cái chóp của kim tự tháp, phần còn lại vẫn tồn tại cơ mà, đúng không? Và chúng ta không thể quên Nautilus và Allonomia được. Tất nhiên chúng ta đều biết động vật chân đầu Nautilus là một loài thân mềm, nhưng còn Allonomia…”
 
 Thuyền trưởng Winters phất tay ngắt lời màn độc thoại cuồng nhiệt của gã. “Reddleman, tất cả những điều này rất thú vị, nhưng nếu anh đã đủ khỏe để thay ca cho Marya trên đài chỉ huy, tôi thực sự cần nói chuyện với cô ấy.”
 
@@ -181,7 +182,7 @@ Thuyền trưởng Winters phất tay ngắt lời màn độc thoại cuồng n
 
 “Em đi cùng anh,” Voleta nói. “Chúng ta có thể vừa đi vừa suy ngẫm.”
 
-“Và làm thế nào để người ta có thể bắt một loài thân mềm đi ngủ nhỉ?” Reddleman nói khi gã và Voleta kề sát đầu vào nhau rồi bước đều về phía lối ra của phòng ăn.
+“Và làm thế nào để người ta <i>có</i> thể bắt một loài thân mềm đi ngủ nhỉ?” Reddleman nói khi gã và Voleta kề sát đầu vào nhau rồi bước đều về phía lối ra của phòng ăn.
 
 “Cô định nói gì với Marya thế?” Byron hỏi khi cặp đôi đó đã đi khuất tầm tai.
 
