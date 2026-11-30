@@ -1,10 +1,8 @@
-*TRƯỚC NGÀY HALLOWEEN - Tháng Tám*
-
 # 16
 
 **Simon**
 
-Tôi rảo bước đi bộ một dặm rưỡi từ trường luật đến Tòa nhà Chicago Title & Trust tọa lạc ngay góc phố Clark và Randolph giữa trung tâm khu Loop. Tôi chủ động chọn lộ trình dài hơn để có thể sải bước dọc theo một trong những cung đường yêu thích nhất của mình: dải đường bộ lát bê tông thoai thoải chạy ven bờ hồ, với làn nước xanh thẳm cuộn sóng bên tay trái và dòng xe cộ vun vút lao đi trên xa lộ Lake Shore Drive bên tay phải. Màn sương khói ô nhiễm xám xịt bao phủ khắp bầu trời thành phố, thế nhưng chừng đó chẳng đủ để ngăn dòng người đạp xe, trượt patin và chạy bộ nườm nượp lướt qua nhau từ cả hai hướng bắc nam ngay phía dưới tầm mắt tôi. Tôi thực sự say đắm thành phố này.
+Tôi rảo bước đi bộ một dặm rưỡi từ trường luật đến Tòa nhà Chicago Title & Trust tọa lạc ngay góc phố Clark và Randolph giữa trung tâm khu Loop[6]. Tôi chủ động chọn lộ trình dài hơn để có thể sải bước dọc theo một trong những cung đường yêu thích nhất của mình: dải đường bộ lát bê tông thoai thoải chạy ven bờ hồ, với làn nước xanh thẳm cuộn sóng bên tay trái và dòng xe cộ vun vút lao đi trên xa lộ Lake Shore Drive bên tay phải. Màn sương khói ô nhiễm xám xịt bao phủ khắp bầu trời thành phố, thế nhưng chừng đó chẳng đủ để ngăn dòng người đạp xe, trượt patin và chạy bộ nườm nượp lướt qua nhau từ cả hai hướng bắc nam ngay phía dưới tầm mắt tôi. Tôi thực sự say đắm thành phố này.
 
 Tòa cao ốc giờ đây đã đổi sang tên gọi mới, nhưng phần lớn cư dân lâu năm vẫn quen miệng gọi nó là Tòa nhà Chicago Title & Trust. Đó chính là cái tên gắn liền với thời kỳ cha tôi từng mở văn phòng luật sư tại đây suốt những năm chín mươi của thế kỷ trước. Đó là cơ ngơi riêng ông tự đứng ra gây dựng sau khi xảy ra bất đồng sâu sắc và dứt áo chia tay các đối tác cũ. Thuở ấy, vô số hãng luật danh tiếng đều chọn tòa nhà này làm đại bản doanh. Và có lẽ cho đến tận bây giờ tình hình vẫn chẳng mấy đổi thay.
 
@@ -88,7 +86,7 @@ Tôi lập tức bấm tắt nguồn chiếc máy, cẩn thận tháo rời th�
 
 Khu phố Wicker Park. Hồi tôi còn mài đũng quần trên giảng đường đại học, nơi đây từng là tụ điểm thời thượng bậc nhất, là chốn mơ ước để sinh sống và là thánh địa tụ tập của giới sành điệu. Đối với nhiều người thì hiện nay vị thế ấy vẫn không thay đổi, thế nhưng nơi này đã dần biến đổi thành khu phố xô bồ nồng nặc mùi yuppie thực dụng đối với giới trẻ; vô số quán bar giàu bản sắc, những phòng hòa nhạc độc lập và các quán cà phê nghệ sĩ năm xưa nay đã bị san phẳng để nhường chỗ cho các cửa hàng đại lý của AT&T, Lululemon cùng những chi nhánh ngân hàng Fifth/Third bóng bẩy.
 
-Tối nay tôi làm việc muộn tại trường luật. Tầm bảy giờ mười lăm, tôi bắt đầu bài tập chạy bộ mười dặm khứ hồi từ khuôn viên trường hướng về Wicker Park rồi quay đầu trở lại. Khi chạm mốc nửa chặng đường, tôi dừng chân nép mình bên ngoài một quán rượu mang tên Viva Mediterránea, tọa lạc trên đường Damen, chếch về phía bắc Đại lộ North của thành phố. Tôi chưa từng đặt chân vào chốn này bao giờ. Khoảng sân vườn phía sau quán, nằm áp sát một con hẻm nhỏ, tối nay ken đặc những thực khách đang say sưa tiệc tùng: đám nhân viên công sở bảnh bao đang tranh thủ tận hưởng giờ khuyến mại kéo dài, lũ sinh viên đại học và học viên cao học mới chớm bước vào cuộc vui tới bến. Những con người này từng bị đại dịch COVID-19 cướp mất hai mùa hè rực rỡ nhất của tuổi trẻ, và giờ đây họ đang điên cuồng bù đắp lại những chuỗi ngày ngột ngạt ấy.
+Tối nay tôi làm việc muộn tại trường luật. Tầm bảy giờ mười lăm, tôi bắt đầu bài tập chạy bộ mười dặm khứ hồi từ khuôn viên trường hướng về Wicker Park rồi quay đầu trở lại. Khi chạm mốc nửa chặng đường, tôi dừng chân nép mình bên ngoài một quán rượu mang tên Viva Mediterránea, tọa lạc trên đường Damen, chếch về phía bắc Đại lộ North của thành phố. Tôi chưa từng đặt chân vào chốn này bao giờ. Khoảng sân vườn phía sau quán, nằm áp sát một con hẻm nhỏ, tối nay ken đặc những thực khách đang say sưa tiệc tùng: đám nhân viên công sở bảnh bao đang tranh thủ tận hưởng giờ khuyến mại kéo dài, lũ sinh viên đại học và học viên cao học mới chớm bước vào cuộc vui tới bến.
 
 Tôi đứng nép mình trong bóng tối tĩnh lặng của con hẻm, mồ hôi đầm đìa khắp cơ thể nhưng mang lại một cảm giác sảng khoái, dễ chịu lạ kỳ, rồi đưa mắt quan sát xung quanh. Bên tay phải tôi là khoảng sân vườn rộn rã tiếng cười nói của quán Viva. Bên tay trái là mặt sau của một khu chung cư nằm ở dãy phố kế bên, vài cư dân đang tụ tập ngoài ban công sau nhà nướng thịt BBQ và cùng nhau nhâm nhi đồ uống riêng.
 
@@ -100,7 +98,7 @@ Quy ước ngầm của hai chúng tôi là sẽ chỉ nhắn tin đúng hai b�
 
 Điều đó đồng nghĩa với việc tôi buộc phải đảo lộn lịch chạy bộ thường nhật của mình, một sự thay đổi khá tiếc nuối bởi tôi vốn nghiện chạy vào sáng sớm tinh sương, nhưng chạy bộ vào buổi tối cũng có những thú vị riêng của nó, và cung đường nối từ trường luật sang quán Viva này kỳ thực cũng không tồi chút nào.
 
-Tôi móc chiếc điện thoại màu xanh lá ra khi đồng hồ vừa vặn điểm đúng 8 giờ tối, và gửi đi dòng tin nhắn:
+Tôi móc chiếc điện thoại màu xanh lá ra khi đồng hồ vừa vặn điểm đúng 8 giờ tối, lắp thẻ SIM vào và gửi đi dòng tin nhắn:
 
 Thử máy, thử máy… ôi thôi dẹp đi. Chúc quý cô xinh đẹp tuyệt trần của anh một buổi tối an lành nhé.
 
@@ -114,7 +112,7 @@ Chỉ đơn thuần là một quý cô *xinh đẹp* thôi sao?
 
 Xinh đẹp theo chuẩn mực tóc vàng hoe truyền thống, nhưng tôi thừa hiểu cô ấy chỉ đang nũng nịu trêu đùa mình mà thôi.
 
-Anh phải đính chính là em còn vượt xa cả hai chữ xinh đẹp. Em gợi cảm, thông minh, luôn mang đến những bất ngờ đầy mê hoặc và khiến trái tim anh đập dồn dập chẳng khác nào đang chạy nước rút. Từng ấy lời khen đã đủ khiến em hài lòng chưa?
+Anh phải đính chính là em còn vượt xa cả hai chữ xinh đẹp. Em gợi cảm, dí dỏm và luôn mang đến những bất ngờ thú vị và khiến trái tim anh đập dồn dập chẳng khác nào đang chạy nước rút. Từng ấy lời khen đã đủ khiến em hài lòng chưa?
 
 Nàng đáp lại rất nhanh:
 

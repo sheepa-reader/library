@@ -1,5 +1,3 @@
-*SAU NGÀY HALLOWEEN*
-
 # 22
 
 **Jane**
@@ -36,7 +34,7 @@ Trưởng đồn Carlyle cầm xấp giấy in lên tay và lật nhanh sang tra
 
 “Tôi đã lập tức phát thông báo khẩn trên toàn hệ thống liên ngành yêu cầu báo cáo về mọi vụ tử vong nghi vấn hoặc tự sát xảy ra trong đêm qua,” Jane đáp rành rọt. “Chúng ta sẽ sớm nhận được tin tức phản hồi thôi.”
 
-Trưởng đồn gật đầu đồng tình. “Còn diễn biến nào cho thấy nguồn cơn bùng nổ dẫn tới cái kết đẫm máu này không?”
+Trưởng đồn cười nhếch mép đầy mỉa mai. “Còn diễn biến nào cho thấy nguồn cơn bùng nổ dẫn tới cái kết đẫm máu này không?”
 
 “Có chứ, đặc biệt là chuỗi tin nhắn nghẹt thở đêm qua,” Jane nói. “Chính là đêm Halloween định mệnh ấy. Sếp vui lòng lật ngược lại hai trang.”
 
@@ -45,67 +43,67 @@ Trưởng đồn Carlyle lật giở lại hai trang tài liệu. Jane cùng ôn
 THUÊ BAO KHÔNG XÁC ĐỊNH >>> ĐIỆN THOẠI NẠN NHÂN (VẬT CHỨNG SỐ 1)
 
 *Thứ Hai, ngày 31 tháng 10, 20:09*
-
+
 Cho kẹo hay bị ghẹo đây em?
 
 *Thứ Hai, ngày 31 tháng 10, 20:12*
-
+
 Alo? Em có nhà không? Anh cần phải nói chuyện rõ ràng với em.
 
 *Thứ Hai, ngày 31 tháng 10, 20:14*
-
+
 Alo… nghe rõ trả lời… 1, 2, 3… kiểm tra tín hiệu… 1, 2, 3
 
 *Thứ Hai, ngày 31 tháng 10, 20:15*
-
+
 Em không có ở nhà, đã bảo với anh là em đi công việc ngoài thị trấn rồi cơ mà
 
 *Thứ Hai, ngày 31 tháng 10, 20:16*
-
+
 Kỳ lạ thật đấy, anh thề là vừa thấy bóng em đi lướt qua phòng sinh hoạt chung xong, chẳng lẽ anh vừa nhìn thấy ma giữa ban đêm?
 
 *Thứ Hai, ngày 31 tháng 10, 20:16*
-
+
 Anh đang đứng rình rập ngoài nhà em đấy à????
 
 *Thứ Hai, ngày 31 tháng 10, 20:17*
-
+
 Anh chỉ muốn vào nhà nói chuyện đàng hoàng thôi, chỉ thế thôi mà
 
 *Thứ Hai, ngày 31 tháng 10, 20:18*
-
+
 Giữa chúng ta chẳng còn gì để nói nữa hết, xin anh hãy về nhà đi, làm ơn!
 
 *Thứ Hai, ngày 31 tháng 10, 20:18*
-
+
 Mở cửa cho anh vào đi, hãy đối xử với anh như hai người trưởng thành xem nào. Anh biết tỏng em vẫn còn tha thiết yêu anh. Việc quái gì em cứ phải dối lòng giả vờ như không chứ?
 
 *Thứ Hai, ngày 31 tháng 10, 20:19*
-
+
 Về nhà đi và CƯ XỬ cho ra dáng một người trưởng thành đi! Em xin lỗi, anh thừa biết là em rất tiếc nhưng mọi chuyện giữa hai ta đã chấm dứt hoàn toàn rồi!
 
 *Thứ Hai, ngày 31 tháng 10, 20:21*
-
+
 Anh đang làm cái trò điên rồ gì ngoài cửa đấy, anh phát rồ rồi à??
 
 *Thứ Hai, ngày 31 tháng 10, 20:22*
-
+
 Đừng có đạp cửa nhà em nữa, em sẽ bấm máy gọi cảnh sát ngay bây giờ đấy!
 
 *Thứ Hai, ngày 31 tháng 10, 20:23*
-
+
 Cứ việc gọi đi, anh thách em đấy
 
 *Thứ Hai, ngày 31 tháng 10, 20:25*
-
+
 Em sẽ mở cửa cho anh vào nếu anh hứa danh dự là phải tuyệt đối giữ bình tĩnh
 
 *Thứ Hai, ngày 31 tháng 10, 20:26*
-
+
 Anh hứa, anh thề có Chúa
 
 Trưởng đồn Carlyle buông một tiếng huýt sáo dài đầy thảng thốt. “Mẹ kiếp, diễn biến vụ án thế là đã rõ như ban ngày ban mặt rồi còn gì nữa! Cô ả chán ngấy gã và thẳng thừng đá đít gã. Gã nhân tình không tài nào nuốt trôi nổi sự thật cay đắng ấy. Gã mò tới tận nhà rình rập ngoài hàng cây. Gã nhắn tin khủng bố, cô ả nói dối là đi vắng, gã lật tẩy mồm cô ả vì đã tận mắt nhìn thấy bóng dáng nàng qua khung cửa kính. Gã làm loạn ngoài hiên, đạp cửa ầm ầm như phát dại. Cực chẳng đã, cô ả buộc phải mở chốt đón gã vào nhà để dàn xếp. Và rồi gã đã tàn độc ra tay sát hại cô ta.”
 
 “Trong khi toàn thân đang khoác trọn bộ trang phục Thần Chết,” Andy Tate bồi thêm một chi tiết rợn gáy. “Giữa một đêm tối tăm mịt mùng không một bóng người.”
 
-“Chà, gã có khoác lên mình bộ đồ quỷ quái gì thì cũng mặc xác gã,” Trưởng đồn đanh thép kết luận. “Với mớ bằng chứng thép này cùng lời trăng trối kia, gã sát nhân giấu mặt này đừng hòng thoát khỏi chiếc thòng lọng của pháp luật.”
+“Chà, gã có khoác lên mình bộ đồ quỷ quái gì thì cũng mặc xác gã,” Trưởng đồn đanh thép kết luận. “Hắn sẽ chẳng chạy thoát được đâu.”

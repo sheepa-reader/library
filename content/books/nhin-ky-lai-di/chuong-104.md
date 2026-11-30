@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 99
 
 **Jane**
@@ -70,7 +68,7 @@ Jane và Andy quay lưng sải bước rời khỏi phòng làm việc của C�
 
 “Brenda, Jane Burke đây. Tôi đang bật loa ngoài, có mặt cả Andy Tate cùng nghe.”
 
-“Chắc hẳn hai người bên đó đã hoàn tất việc tải dữ liệu mẫu dấu vết từ hiện trường vụ án lên hệ thống rồi đúng không?” Giọng Thám tử Brenda Tarkington vang lên rành rọt, sang sảng qua màng loa ngoài. “Phía chúng tôi vừa nhận được thông báo đối soát chính thức từ hệ thống CODIS.”
+“Chắc hẳn hai người bên đó đã hoàn tất việc tải dữ liệu mẫu dấu vết từ hiện trường vụ án lên hệ thống rồi đúng không?” Giọng Trung sĩ Brenda Tarkington vang lên rành rọt, sang sảng qua màng loa ngoài. “Phía chúng tôi vừa nhận được thông báo đối soát chính thức từ hệ thống AFIS.”
 
 “Các vị đã tìm ra kết quả đối khớp trùng phùng từ mẫu vật hiện trường của chuyên án năm xưa rồi sao?”
 

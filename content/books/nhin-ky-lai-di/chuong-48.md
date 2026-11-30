@@ -52,7 +52,7 @@ Cả hai kẻ trên giường cùng bật cười khúc khích.
 
 • • •
 
-Hơn một tiếng đồng hồ sau, khi kim đồng hồ đã điểm qua nửa đêm, Melanie mới rảo bước bước xuống cầu thang. Cô vẫn vận nguyên chiếc váy dạ tiệc quyến rũ ban nãy, vai khoác hờ một chiếc áo khoác ngắn mỏng manh. Tôi quen Mel từ những chuỗi ngày tăm tối hai đứa còn lăn lộn trong ngành “dịch vụ giải trí”, cái chốn bùn lầy nhơ nhớp mà cô bé vẫn chưa dứt áo ra đi hoàn toàn được, dẫu hiện tại cô đang cắn răng theo học chương trình cử nhân xã hội học. Tôi thành tâm mong cô bé sẽ sớm hoàn thành tấm bằng đại học đó để vĩnh viễn đoạn tuyệt khỏi cái nghề này. Người ta có thể tự ru ngủ, tự dối lòng bằng bất cứ lý lẽ hoa mỹ nào cốt để cắn răng vượt qua từng đêm đen tủi nhục, thế nhưng chẳng một ai có thể lành lặn sinh tồn trong cái nghề này quá lâu.
+Hơn một tiếng đồng hồ sau, khi kim đồng hồ đã điểm qua nửa đêm, Melanie mới rảo bước xuống cầu thang. Cô vẫn vận nguyên chiếc váy dạ tiệc quyến rũ ban nãy, vai khoác hờ một chiếc áo khoác ngắn mỏng manh. Tôi quen Mel từ những chuỗi ngày tăm tối hai đứa còn lăn lộn trong ngành “dịch vụ giải trí”, cái chốn bùn lầy nhơ nhớp mà cô bé vẫn chưa dứt áo ra đi hoàn toàn được, dẫu hiện tại cô đang cắn răng theo học chương trình cử nhân xã hội học. Tôi thành tâm mong cô bé sẽ sớm hoàn thành tấm bằng đại học đó để vĩnh viễn đoạn tuyệt khỏi cái nghề này. Người ta có thể tự ru ngủ, tự dối lòng bằng bất cứ lý lẽ hoa mỹ nào cốt để cắn răng vượt qua từng đêm đen tủi nhục, thế nhưng chẳng một ai có thể lành lặn sinh tồn trong cái nghề này quá lâu.
 
 Tôi kín đáo chìa ra một phong bì dày dặn. Mel đón lấy, kéo nhẹ mép giấy rồi nhanh tay đếm tiền bên trong. “Khoản này nhiều hơn con số chúng ta đã thỏa thuận ban đầu đấy,” cô ngước mắt nhìn tôi. “Thế này là quá nhiều rồi chị.”
 

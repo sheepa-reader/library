@@ -1,5 +1,3 @@
-*NHỮNG NGÀY TRƯỚC HALLOWEEN*
-
 # 62
 
 **Christian**

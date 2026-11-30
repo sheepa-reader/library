@@ -1,5 +1,3 @@
-*HALLOWEEN*
-
 # 82
 
 **Vicky**

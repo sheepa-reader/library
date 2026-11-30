@@ -1,5 +1,3 @@
-*NHỮNG NGÀY TRƯỚC HALLOWEEN*
-
 # 61
 
 **Vicky**
@@ -12,13 +10,13 @@ Theo những gì tôi quan sát, suốt bao tuần lễ vừa qua chẳng có l�
 
 Thế nhưng vào ban ngày, chẳng hạn như thời điểm tám giờ rưỡi sáng thứ Năm lúc này đây, tản bộ lướt qua nhà cô ta là nước cờ tối ưu hơn cả. Và lẽ dĩ nhiên, tôi thừa khôn ngoan để thiết kế lộ trình đi dạo vòng vèo sao cho có thể lượn qua cổng nhà cô ta lần thứ hai nếu cần thiết.
 
-Cũng phải thừa nhận một điểm: con hồ ly Lauren chẳng mấy khi chịu thay đổi thời gian biểu sinh hoạt thường nhật, ngay cả khi thời tiết Chicago đã bắt đầu chuyển mùa buốt giá. Cứ đúng tám giờ rưỡi mỗi ban mai, cô ả lại xỏ giày chạy bộ cự ly ba dặm quanh khu Grace Village. Cô ả vẫn duy trì lịch đánh tennis đều đặn vào lúc mười giờ rưỡi sáng các ngày trong tuần tại Câu lạc bộ Đồng quê Grace. Tiếp đó là bữa trưa sang chảnh cùng bạn chơi bóng, rồi gia nhập hội bốn người chơi golf vào lúc một giờ chiều.
+Cũng phải thừa nhận một điểm: con hồ ly Lauren chẳng mấy khi chịu thay đổi thời gian biểu sinh hoạt thường nhật, ngay cả khi thời tiết Chicago đã bắt đầu chuyển mùa buốt giá. Cứ khoảng tám giờ mỗi sáng, cô ả lại xỏ giày chạy bộ cự ly ba dặm quanh khu Grace Village. Cô ả vẫn duy trì lịch đánh tennis đều đặn vào lúc mười giờ rưỡi sáng các ngày trong tuần tại Câu lạc bộ Đồng quê Grace. Tiếp đó là bữa trưa sang chảnh cùng bạn chơi bóng, rồi gia nhập hội bốn người chơi golf vào lúc một giờ chiều.
 
 Chỉ cần điểm qua mớ lịch trình ấy thôi cũng đủ khiến tôi thấy kiệt sức. Thế nhưng một ả đào mỏ chuyên nghiệp như Lauren buộc phải dốc sức giữ gìn cho bằng được vóc dáng nuột nà, thon thả chết người ấy chứ, đúng không nào?
 
 Tôi tò mò muốn biết kế hoạch giữ dáng của cô ả sẽ xoay xở ra sao khi mùa đông thực sự ập xuống, cái kiểu thời tiết băng giá khắc nghiệt đặc trưng của Chicago. Liệu cô ả có đủ dũng khí trùm kín đồ ấm rồi tiếp tục cắn răng ra sân banh nỉ hay cuốc bộ đánh trọn mười tám hố golf ngoài trời? Đến một ngưỡng giới hạn nào đó, người bình thường ắt hẳn sẽ phải hủy bỏ toàn bộ các môn thể thao lộ thiên này, chí ít là khi những bông tuyết đầu mùa bắt đầu giăng kín lối.
 
-Thế nhưng giờ đây chuyện thời tiết nông nỗi nào đâu còn mang chút ý nghĩa gì nữa. Lauren sẽ vĩnh viễn không bao giờ có cơ hội chứng kiến thêm một mùa đông nào khác ở Chicago hay bất kỳ chân trời góc bể nào trên quả đất này. Cô ả chỉ còn, để xem nào... hôm nay đã là thứ Năm... vỏn vẹn chừng 108 tiếng đồng hồ nữa, trước khi giờ xin kẹo khép lại vào tối thứ Hai.
+Thế nhưng giờ đây chuyện thời tiết nông nỗi nào đâu còn mang chút ý nghĩa gì nữa. Lauren sẽ vĩnh viễn không bao giờ có cơ hội chứng kiến thêm một mùa đông nào khác ở Chicago hay bất kỳ chân trời góc bể nào trên quả đất này. Cô ả chỉ còn, để xem nào... hôm nay đã là thứ Năm... vỏn vẹn chừng 106 tiếng đồng hồ nữa, trước khi giờ xin kẹo khép lại vào tối thứ Hai.
 
 Đêm Halloween sẽ là thời khắc định mệnh hoàn hảo nhất. Cô ả sẽ ngoan ngoãn túc trực ở nhà, trời đất nhá nhem tối, và Christian hoàn toàn có thể đàng hoàng qua lại trong bộ trang phục hóa trang mà chẳng dấy lên nửa tia nghi hoặc. Đúng hai phút trước bảy giờ tối, khi ánh sáng đã hoàn toàn lụi tàn, dòng trẻ con đi xin kẹo bắt đầu thưa thớt, Christian sẽ sải bước tiến vào khoảng hiên gạch kín đáo phía trước cửa chính nhà ả; cô ả kéo then mở cửa, gã nổ súng hạ sát ả bằng một khẩu súng gắn ống giảm thanh, gọn lỏn một phát là xong đời. Rồi gã thong dong rút êm ngay khoảnh khắc toàn bộ dãy phố đồng loạt tắt phụt đèn hiên, khiến màn đêm vốn dĩ tăm tối lại càng thêm mịt mù không dấu vết.
 
@@ -46,7 +44,7 @@ Tôi đang hướng tầm ngắm về mạn phía nam, khoảng không gian phí
 
 Ả ta lộng lẫy và quyến rũ thực sự, điều đó tôi buộc phải công tâm thừa nhận. Tôi không tài nào mở miệng trách cứ Simon vì đã đổ gục mê mệt dưới chân cô ta.
 
-Ồ, mà dĩ nhiên là tôi hoàn toàn có quyền nghiền nát cô ả chứ.
+Ồ, mà dĩ nhiên là tôi hoàn toàn có quyền trách cứ anh ta chứ.
 
 Bởi thế, đã đến lúc tôi phải tiếp tục cất bước, chỉ cần duy trì nhịp đi bộ nhanh đầy tự nhiên trong bộ đồ tập thể thao, tai đeo tai nghe, tuyệt đối không thèm liếc mắt nhìn về hướng ả lấy nửa giây khi thân hình cô ả lướt ngang qua tôi.
 

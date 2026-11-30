@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 105
 
 **Simon**
@@ -126,11 +124,11 @@ Tôi thở hắt ra một làn hơi buốt giá, lởn vởn tan vào không tru
 
 “Đúng vậy.” Cô gật đầu thừa nhận. “Thế nhưng đó không phải là động cơ nguyên bản thôi thúc em hành động. Nó chỉ đơn thuần là một tác dụng phụ mang tính đạo đức mà thôi.”
 
-“Chà, lạy trời, Vick à, vậy thì anh đồ rằng em đúng là chẳng thuộc về mẫu người bình thường rồi đấy.”
+“Chà, lạy trời, Vick à, vậy thì tôi đồ rằng em đúng là chẳng thuộc về mẫu người bình thường rồi đấy.”
 
 Câu bông đùa ấy thốt ra nghe không mấy hóm hỉnh như chủ đích ban đầu của tôi.
 
-“Này.” Tôi khẽ đưa bàn tay lên nâng nhẹ chiếc cằm thanh tú của cô lên. “Em đã kiên cường sống sót vượt qua một tuổi thơ cơ cực bầm dập và dũng cảm chiến thắng một giai đoạn tăm tối nghiệt ngã mà đại đa số con người ngoài kia chắc chắn sẽ gục ngã buông xuôi. Em đã chiến đấu ngoan cường với cơn nghiện ngập để đứng thẳng dậy, hoàn toàn trong sạch và tỉnh táo. Giờ đây, em đang dốc trọn sinh mệnh mình để chở che, cứu vớt những số phận cùng quẫn trong các mối quan hệ bạo hành gia đình. Và dẫu cho đó có phải là động cơ ban đầu của em hay không, em cũng đã vĩnh viễn xóa sổ một con quái vật độc ác khỏi cõi đời này. Vì thế, xét trên bức tranh tổng thể, hỡi cô Vicky Townsend, anh tin chắc rằng em đang làm rất xuất sắc về mặt tích lũy phước lành nghiệp báo đấy. Và dẫu lời giãi bày này có chút trọng lượng nào với em hay không, thì một kẻ hoài nghi cay nghiệt nhất trần đời như anh, đứng trước mặt em lại bị em làm cho mềm nhũn cả hai đầu gối. Chắc chắn bản thân em phải sở hữu một điều gì đó vô cùng kỳ diệu và đặc biệt.”
+“Này.” Tôi khẽ đưa bàn tay lên nâng nhẹ chiếc cằm thanh tú của cô lên. “Em đã kiên cường sống sót vượt qua một tuổi thơ cơ cực bầm dập và dũng cảm chiến thắng một giai đoạn tăm tối nghiệt ngã mà đại đa số con người ngoài kia chắc chắn sẽ gục ngã buông xuôi. Em đã chiến đấu ngoan cường với cơn nghiện ngập để đứng thẳng dậy, hoàn toàn trong sạch và tỉnh táo. Giờ đây, em đang dốc trọn sinh mệnh mình để chở che, cứu vớt những số phận cùng quẫn trong các mối quan hệ bạo hành gia đình. Và dẫu cho đó có phải là động cơ ban đầu của em hay không, em cũng đã vĩnh viễn xóa sổ một con quái vật độc ác khỏi cõi đời này. Vì thế, xét trên bức tranh tổng thể, hỡi cô Vicky Townsend, tôi tin chắc rằng em đang làm rất xuất sắc về mặt tích lũy phước lành nghiệp báo đấy. Và dẫu lời giãi bày này có chút trọng lượng nào với em hay không, thì một kẻ hoài nghi cay nghiệt nhất trần đời như anh, đứng trước mặt em lại bị em làm cho mềm nhũn cả hai đầu gối. Chắc chắn bản thân em phải sở hữu một điều gì đó vô cùng kỳ diệu và đặc biệt.”
 
 Cô lặng đi trong giây lát, đôi mắt ầng ậc nước nhìn sâu vào tâm can tôi. Đoạn cô khẽ áp bàn tay ấm áp lên gò má tôi rồi dịu dàng đặt đôi môi mềm mại của mình lên môi tôi: nụ hôn ngọt ngào, ấm nồng và gợi cảm nhất mà cả cuộc đời tôi từng có diễm phúc đón nhận.
 

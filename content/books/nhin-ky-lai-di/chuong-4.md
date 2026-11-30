@@ -1,12 +1,10 @@
-*TRƯỚC HALLOWEEN - Ngày 13 tháng 5*
-
 # 2
 
 **SIMON**
 
 “Cậu biết vấn đề lớn nhất của cậu là gì không?” Anshu hỏi tôi, dẫu tôi chẳng hề có nhu cầu tìm hiểu. Nếu ngồi liệt kê hết mớ rắc rối của tôi ra, e rằng cả hai đứa phải chôn chân ở đây suốt cả buổi chiều mất. “Trông cậu chẳng có chút khí chất nào của một học giả cả,” cậu ta bồi thêm khi thấy tôi còn chưa kịp mở miệng.
 
-“Tôi không…” Tôi tự cúi xuống nhìn lại mình một lượt, chiếc sơ mi Oxford cài cúc ngay ngắn cùng chiếc quần jean xanh. “Bề ngoài của tôi thì có vấn đề gì chứ?”
+“Tôi không…” Tôi tự cúi xuống nhìn lại mình một lượt, chiếc sơ mi Oxford[1] cài cúc ngay ngắn cùng chiếc quần jean xanh. “Bề ngoài của tôi thì có vấn đề gì chứ?”
 
 “Cậu ăn mặc hệt như một gã sinh viên năm nhất. Trong khi cậu là giáo sư cơ mà.”
 
@@ -160,9 +158,9 @@ Và thế là tôi rảo bước, một gã phó giáo sư ăn mặc xoàng xĩn
 
 Buổi chiều hầm hập hơi nóng khi tôi len lỏi qua đám đông đặc quánh trên Đại lộ Michigan, giữa những dòng khách du lịch, những kẻ giàu sang, nghệ sĩ đường phố và cả những phận đời vô gia cư cơ nhỡ, trên con phố được mệnh danh là Dặm Kỳ Diệu. Dù thực tình dạo gần đây người ta nên nghiêm túc cân nhắc lại cái tên mỹ miều ấy thì hơn. Nhưng đầu óc tôi lúc này còn bận tâm đến những trăn trở lớn lao hơn nhiều.
 
-Tại sao những gã đàn ông da trắng già nua, nắm giữ mọi đặc quyền đặc lợi trong chiếc áo choàng đen lại có quyền định đoạt cảm xúc của một đứa trẻ da màu bị cảnh sát chặn đầu xe trên phố là như thế nào? Tại sao tòa án tối cao bang của chúng ta không thể dũng cảm thừa nhận rằng họ đã áp dụng đảo ngược quy tắc suy đoán vô hại trong các vụ án phỉ báng danh dự? Tại sao từ “queue” (xếp hàng) không chỉ chứa bốn chữ cái câm liên tiếp, điều vốn dĩ đã đủ ngớ ngẩn rồi, mà còn lặp lại y hệt những chữ cái ấy? Bộ lần đầu tiên chúng câm lặng vẫn chưa đủ hay sao?
+Tại sao những gã đàn ông da trắng già nua, nắm giữ mọi đặc quyền đặc lợi trong chiếc áo choàng đen lại có quyền định đoạt cảm xúc của một đứa trẻ da màu bị cảnh sát chặn đầu xe trên phố là như thế nào? Tại sao đám luật sư cứ nghĩ rằng nói “*inter alia*” thay vì “trong số những thứ khác” thì nghe sẽ thông minh hơn nhỉ? Tại sao từ “queue” (xếp hàng) không chỉ chứa bốn chữ cái câm liên tiếp, điều vốn dĩ đã đủ ngớ ngẩn rồi, mà còn lặp lại y hệt những chữ cái ấy? Bộ lần đầu tiên chúng câm lặng vẫn chưa đủ hay sao?
 
-Toàn những suy tư triết lý đao to búa lớn, khi tôi chỉ còn cách tiệm cắt tóc ở số 900 North đúng một dãy nhà.
+Toàn những suy tư triết lý đao to búa lớn, khi tôi băng qua Đại lộ Chicago, ngay phía nam tiệm cắt tóc đúng một dãy nhà.
 
 Bất thình lình, anh khựng lại, hai bàn chân như bị đóng đinh chặt xuống vạch sơn dành cho người đi bộ, ai đó từ phía sau đâm sầm vào khiến anh lảo đảo chúi về phía trước một bước.
 

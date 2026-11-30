@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEEN - Tháng Tám*
-
 # 18
 
 **Simon**
@@ -40,7 +38,7 @@ Tôi khẽ chớp mắt, một cảm giác ớn lạnh thoáng lướt qua sốn
 
 Một cơn thịnh nộ bùng lên âm ỉ dưới đáy lòng tôi, trong khi đôi mắt cáo già của lão vẫn chăm chú soi mói từng chuyển biến nhỏ nhất trên cơ mặt tôi.
 
-“Đấy, thời gian qua chúng ta đều đã tận mắt chứng kiến không ít tấm gương tàng hình mất sạch danh tiếng và vị thế học thuật lẫy lừng chỉ vì những chuyện nhơ nhớp lỡ xảy ra từ… mười hai, thậm chí mười lăm năm về trước.”
+“Đấy, thời gian qua chúng ta đều đã tận mắt chứng kiến không ít tấm gương nhãn tiền về những người mất sạch danh tiếng và vị thế học thuật lẫy lừng chỉ vì những chuyện nhơ nhớp lỡ xảy ra từ… mười hai, thậm chí mười lăm năm về trước.”
 
 Mười hai năm trước. Mười lăm năm trước. Lão già này tuyệt đối không phải vô tình chọn bừa những mốc thời gian ấy.
 

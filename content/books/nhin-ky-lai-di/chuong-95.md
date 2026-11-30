@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 90
 
 **Jane**
@@ -10,7 +8,7 @@ Jane khẽ nhếch môi cười mỉa mai. Giới chức thị trấn cố tình
 
 “Chà, hôm nay đã là ngày 3 tháng Mười một rồi đấy,” bà Bilson đứng thẳng trước bục chất vấn, giọng gay gắt. “Các vị đã có trọn vẹn hai ngày ròng rã để phá án, thế mà người dân chúng tôi cảm giác như chẳng ai hay biết điều gì cả. Hoặc giả như các vị cố tình bưng bít không chịu hé răng nửa lời với công chúng. Chúng tôi thậm chí còn chưa rõ nạn nhân tử vong ra sao. Có đúng là cô ấy bị treo cổ lủng lẳng không?”
 
-“Bị siết cổ,” Jane lẩm bẩm đính chính, lúc nào cũng câu nệ tính chuẩn xác của câu chữ. Andy hích nhẹ cùi chỏ vào mạn sườn cô ra hiệu im lặng.
+“Bị treo cổ,” Jane lẩm bẩm đính chính, lúc nào cũng câu nệ tính chuẩn xác của câu chữ. Andy hích nhẹ cùi chỏ vào mạn sườn cô ra hiệu im lặng.
 
 “... Chúng tôi không thể làm phương hại đến cuộc điều tra bằng việc tiết lộ các chi tiết nghiệp vụ,” Cảnh sát trưởng Carlyle lên tiếng xoa dịu. “Chúng tôi chỉ có thể xác nhận đây là một vụ án mạng giết người. Tôi không có thẩm quyền đi sâu hơn vào chi tiết hiện trường.”
 

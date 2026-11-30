@@ -1,5 +1,3 @@
-*NHỮNG NGÀY TRƯỚC HALLOWEEN*
-
 # 63
 
 **Vicky**
@@ -10,7 +8,7 @@ Chi tiết ấy xác nhận chắc nịch một điều: Conrad đang tá túc t
 
 Conrad khom người bước vào hàng ghế sau của chiếc sedan hạng sang màu đen trong khi người nhân viên nhanh nhẹn chất hành lý vào cốp xe.
 
-Ngay khoảnh khắc chiếc xe từ từ lăn bánh rời vỉa hè, trước khi người phục vụ hành lý kịp xoay người bước trở lại sảnh, tôi vội vã rảo bước tiến tới cất giọng gọi giật: “Xin thứ lỗi bác tài! Có phải tôi vừa trễ mất lượt hẹn với ông Betancourt rồi không?”
+Ngay khoảnh khắc chiếc xe từ từ lăn bánh rời vỉa hè, trước khi người phục vụ hành lý kịp xoay người bước trở lại sảnh, tôi vội vã rảo bước tiến tới cất giọng gọi giật: “Xin thứ lỗi! Có phải tôi vừa trễ mất lượt hẹn với ông Betancourt rồi không?”
 
 Người đàn ông cao lớn với mái tóc hoa râm và khuôn mặt đôn hậu khẽ mỉm cười nhã nhặn. “E là đúng thế rồi thưa cô. Ông ấy vừa xuất phát ra sân bay O’Hare.”
 
@@ -20,8 +18,8 @@ Người đàn ông cao lớn với mái tóc hoa râm và khuôn mặt đôn h�
 
 “Ồ, thế thì không phiền bác nữa, số di động cá nhân của ông ấy tôi có rồi. Tôi chỉ muốn chộp thêm một kiểu ảnh chân dung để đăng kèm bài báo thôi.”
 
-“À, thế thì cô phải đợi rồi, chuyến công tác này ông ấy đi vắng trọn cả tuần lễ đấy thưa cô.”
+“À, thế thì cô phải đợi rồi, ông ấy đi vắng tới tận tối thứ Ba cơ, thưa cô. Chuyến đi đánh golf ấy mà.”
 
-Conrad sẽ đi vắng biền biệt suốt cả tuần lễ sao?
+Conrad đi ra khỏi thị trấn sao?
 
 Nghĩa là lão ta tuyệt đối không thể có mặt ở nhà vào đúng đêm lễ hội Halloween thứ Hai tới. Hoàn hảo đến từng chân tơ kẽ tóc.

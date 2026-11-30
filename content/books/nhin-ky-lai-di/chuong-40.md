@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEENTháng Chín*
-
 # 35
 
 **Vicky**
@@ -20,7 +18,7 @@ Miriam đã cống hiến trọn đời mình cho Mái ấm Bình Yên, là mộ
 
 Thế nhưng miệng ăn núi lở, mọi người vẫn phải có cái ăn chứ. Những người phụ nữ tìm đến mái ấm lánh nạn bạo hành thường là dắt díu theo cả đàn con nhỏ, và chúng tôi sẽ chẳng còn mặt mũi nào tự xưng là “mái ấm” nếu không lo nổi cho họ manh áo bát cơm. Thực tế thì chúng tôi luôn chắt bóp mua những món rẻ nhất có thể, cặm cụi cắt từng mẩu phiếu giảm giá, canh giờ săn hàng khuyến mãi xả kho, gom góp từng món đồ nhu yếu phẩm trôi nổi không nhãn hiệu. May sao tôi đã có cả chục năm kinh nghiệm lăn lộn với trò này.
 
-“Không sao đâu mà chị,” tôi mỉm cười trấn an. “Chị cứ đưa tiền đây, em sẽ liệu cơm gắp mắm gom được nhiều nhất có thể.”
+“Không sao đâu mà chị,” tôi mỉm cười trấn an. “Thôi bỏ qua chuyện đó đi, em sẽ gom được nhiều nhất có thể.”
 
 • • •
 
@@ -72,6 +70,6 @@ Không. Không thể nào. Tuyệt đối không thể là lúc tôi đã đứn
 
 “Chịu chết. Cô làm sao đủ phép thuật xóa sạch bản tin đó trên mặt báo được. Cô muốn biết tôi sẽ làm gì ư?” gã nhếch giọng. “Tôi sẽ quỳ xuống chắp tay cầu nguyện cho đừng có ma nào rảnh rỗi đi tra cứu tên mình. Bằng không, bất cứ trò gì cô đang toan tính dựa trên cái mớ danh tính giả đó: tốt nhất là dẹp bỏ ngay đi.”
 
-Không. Bỏ cuộc tuyệt đối không phải là một sự lựa chọn. Không đời nào tôi chịu dừng lại khi đã dấn thân tới bước đường cùng này. Không thể rút lui khi mỏ vàng đang nằm ngay trước mắt. Chỉ còn vỏn vẹn sáu tuần nữa là chạm mốc ngày 3 tháng 11 rồi.
+Không. Bỏ cuộc tuyệt đối không phải là một sự lựa chọn. Không đời nào tôi chịu dừng lại khi đã dấn thân tới bước đường cùng này. Không thể rút lui khi mỏ vàng đang nằm ngay trước mắt. Chỉ còn vỏn vẹn bảy tuần nữa là chạm mốc ngày 3 tháng 11 rồi.
 
-Giờ đây, tôi chỉ còn biết cắn răng cầu nguyện rằng mình sẽ không bị lột mặt nạ trong suốt sáu tuần sinh tử sắp tới. Nếu chân tướng bị phơi bày, toàn bộ canh bạc mười năm của đời tôi sẽ lập tức tan thành mây khói.
+Giờ đây, tôi chỉ còn biết cắn răng cầu nguyện rằng mình sẽ không bị lột mặt nạ trong suốt bảy tuần sinh tử sắp tới. Nếu chân tướng bị phơi bày, toàn bộ canh bạc mười năm của đời tôi sẽ lập tức tan thành mây khói.

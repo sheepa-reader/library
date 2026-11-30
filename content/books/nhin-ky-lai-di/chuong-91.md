@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 86
 
 **Jane**
@@ -65,13 +63,13 @@ Cheronis rút từ túi áo ra một tấm danh thiếp chìa cho cô. Tấm thi
 Nơi góc dưới in rõ địa chỉ trụ sở:
 
 QUỸ ĐẦU TƯ NEWSOME CAPITAL GROWTH
-
+
 Tòa nhà Grant Thornton
-
+
 Số 161 Phố North Clark
-
+
 Phòng 1320
-
+
 Chicago, IL 60601
 
 Jane chuyền tấm danh thiếp sang tay Andy. “Tháp Grant Thornton,” cô trầm ngâm.

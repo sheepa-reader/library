@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 73
 
 **Jane**
@@ -92,15 +90,15 @@ Galanis khẽ gật đầu. Dù ngoài mặt không muốn tỏ ra mong manh tr�
 
 “Sẽ không đến mức dây dưa hàng tháng đâu, Alex,” Cảnh sát trưởng can thiệp đúng lúc. “Trung sĩ Burke làm việc vô cùng bài bản và khoa học. Chúng tôi kỳ vọng sẽ sớm có kết quả. Nhưng điều tra hình sự thì không thể vội vàng hứa trước điều gì.”
 
-“Mấy người thừa biết dư luận bên ngoài sẽ đàm tiếu những gì rồi đấy,” Galanis gằn giọng. “Họ sẽ bêu rếu rằng chúng ta chỉ là một lũ cớm quọng quạo của cái thị trấn nhỏ bé xó xỉnh này. Rằng chúng ta đang ôm đồm việc quá tầm tay. Có đúng thế không?” Ông ta đảo mắt nhìn quanh phòng. “Có đúng là như thế không?”
+“Mấy người thừa biết dư luận bên ngoài sẽ đàm tiếu những gì rồi đấy,” Galanis gằn giọng. “Họ sẽ bêu rếu rằng chúng ta chỉ là một lũ cớm vụng về của cái thị trấn nhỏ bé xó xỉnh này. Rằng chúng ta đang ôm đồm việc quá tầm tay. Có đúng thế không?” Ông ta đảo mắt nhìn quanh phòng. “Có đúng là như thế không?”
 
 “Tuyệt đối không có chuyện đó. Chúng tôi đang phối hợp tác chiến chặt chẽ với FBI và WESTAF, tức Lực lượng Đặc nhiệm Trọng án Tây Ngoại ô. Chúng tôi đang dồn một trăm phần trăm quân số và nguồn lực cho vụ án này.”
 
 Câu trả lời đanh gọn dường như vẫn chưa thể xoa dịu triệt để vị chủ tịch thị trấn. “Tôi yêu cầu phải có báo cáo tóm tắt cập nhật hàng ngày.” Ông ta cài lại khuy áo vest rồi sải bước rời khỏi phòng.
 
-Cảnh sát trưởng quay sang nhìn Jane rồi nháy mắt hóm hỉnh. “Lại thêm một ‘khách hàng’ vừa lòng thỏa mãn nhé. Ai đang chủ trì việc phân tích dữ liệu định vị trạm phát sóng di động với chúng ta? WESTAF hay FBI?”
+Cảnh sát trưởng quay sang nhìn Jane rồi nháy mắt hóm hỉnh. “Lại thêm một ‘khách hàng’ vừa lòng thỏa mãn nhé. Ai đang chủ trì việc phân tích dữ liệu định vị trạm phát sóng[8] di động với chúng ta? WESTAF hay FBI?”
 
-“Bên FBI ạ,” Jane đáp. “Tôi có quen một đặc vụ bên đó, anh ta đọc biểu đồ dữ liệu trạm thu phát sóng mượt như cháo chảy.”
+“Bên FBI ạ,” Jane đáp. “Tôi có quen một đặc vụ bên đó, cô ấy đọc thấu dữ liệu trạm thu phát sóng như lòng bàn tay.”
 
 “Tốt. Tiến trình đó có kịp xong trong ngày hôm nay không?”
 

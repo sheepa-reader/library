@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEENTháng Chín*
-
 # 23
 
 **Vicky**

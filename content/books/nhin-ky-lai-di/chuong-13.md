@@ -1,5 +1,3 @@
-*SAU NGÀY HALLOWEEN*
-
 # 10
 
 **Jane**
@@ -152,7 +150,7 @@ Cô cúi đầu nhìn xuống thi thể Lauren Betancourt, dừng lại ở mả
 
 “Vâng. Lan can được đúc những họa tiết hoa văn xoắn ốc cực kỳ phức tạp và cầu kỳ. Thoạt nhìn trông giống phong cách kiến trúc Gothic, tựa như gia huy của mấy dòng tộc quý tộc cổ xưa.”
 
-“Hoặc nhìn giống một chuỗi các hình vẽ trong bài trắc nghiệm vết mực Rorschach,” Andy Tate đứng bên cạnh khẽ chêm vào một câu.
+“Hoặc nhìn giống một chuỗi các hình vẽ trong bài trắc nghiệm vết mực Rorschach[4],” Andy Tate đứng bên cạnh khẽ chêm vào một câu.
 
 “Đúng vậy, rất giống bài trắc nghiệm tâm lý Rorschach. Một tổ hợp những đường uốn lượn, vòng tròn đan cài và hình khối chằng chịt.”
 
@@ -170,7 +168,7 @@ Cô khẽ nhún vai, nét mặt đanh lại. “Rồi hắn lạnh lùng nhấc 
 
 “Sao hắn không siết cổ cho cô ta tắt thở ngay tại chỗ luôn?”
 
-“Có thể lúc ấy hắn không đủ sức làm điều đó,” cô phân tích. “Hoặc chí ít là việc siết cổ trực diện không hề dễ dàng. Nạn nhân đã vùng vẫy chống trả vô cùng quyết liệt. Hắn đứng phía sau, tròng thòng lọng vào cổ rồi ra sức siết, nhưng cô không dễ dàng buông xuôi chấp nhận cái chết. Chúng tôi thu lượm được vài mảnh móng tay giả sơn màu bị gãy vụn rơi vãi ngay đây. Cô ấy đã điên cuồng cào cấu vào sợi dây thừng đang thắt nghẽn cuống họng mình. Chưa kể nếu cô ấy vùng vẫy tung ra những cú đạp bằng gót giày nhọn hoắt kia, thứ chẳng khác nào những mũi dao sắc nhọn có thể gây thương tích nặng cho hắn. Thế nên, việc dùng một tay ghì chặt thòng lọng quanh cổ nạn nhân, tay kia nhanh chóng luồn mối dây qua khe hở lan can rồi nhấc bổng cô hất qua mép chắn xuống khoảng thông tầng sẽ nhanh gọn và áp đảo hơn nhiều.”
+“Có thể lúc ấy hắn không đủ sức làm điều đó,” cô phân tích. “Hoặc chí ít là việc siết cổ trực diện không hề dễ dàng. Nạn nhân đã vùng vẫy chống trả vô cùng quyết liệt. Hắn đứng phía sau, tròng thòng lọng vào cổ rồi ra sức siết, nhưng cô không dễ dàng buông xuôi chấp nhận cái chết. Chúng tôi thu lượm được vài mảnh móng tay sơn màu bị gãy vụn rơi vãi ngay đây. Cô ấy đã điên cuồng cào cấu vào sợi dây thừng đang thắt nghẽn cuống họng mình. Chưa kể nếu cô ấy vùng vẫy tung ra những cú đạp bằng gót giày nhọn hoắt kia, thứ chẳng khác nào những mũi dao sắc nhọn có thể gây thương tích nặng cho hắn. Thế nên, việc dùng một tay ghì chặt thòng lọng quanh cổ nạn nhân, tay kia nhanh chóng luồn mối dây qua khe hở lan can rồi nhấc bổng cô hất qua mép chắn xuống khoảng thông tầng sẽ nhanh gọn và áp đảo hơn nhiều.”
 
 “Chúa tôi ơi. Được rồi. Tôi nắm được tình hình rồi. Jane này, nghe cho rõ chỉ thị của tôi đây. Đội Đặc nhiệm Trọng án Khu vực Tây Ngoại ô có thể cử kỹ thuật viên sang phối hợp khám nghiệm hiện trường, nhưng ngoài quyền hạn đó ra, toàn bộ cuộc điều tra vụ án này phải được giữ kín tuyệt đối trong nội bộ đồn chúng ta, nghe rõ chưa?”
 

@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEENTháng Mười*
-
 # 54
 
 **Simon**
@@ -24,7 +22,7 @@ Tôi gõ vội:
 
 *Chốt vậy nhé, nữ hoàng của lòng anh. Sớm thôi, hai đứa mình sẽ có trọn vẹn thời gian bên nhau mà không còn gì ngăn cách.*
 
-Tôi tắt nguồn máy rồi nhắm nghiền mắt lại. Bánh xe định mệnh đã bắt đầu lăn, chúng tôi thực sự đang dấn thân vào canh bạc này rồi.
+Tôi tắt nguồn máy, tháo thẻ SIM ra rồi nhắm nghiền mắt lại. Chúng tôi thực sự đang thực hiện chuyện này rồi.
 
 • • •
 

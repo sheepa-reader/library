@@ -1,8 +1,6 @@
-*TRƯỚC NGÀY HALLOWEEN - Tháng Tám*
-
 # 11
 
-Thứ Năm, ngày 11 tháng 8 năm 2022
+**Thứ Năm, ngày 11 tháng 8 năm 2022**
 
 Anh đã cố chống cự. Anh thề có Chúa là anh đã dốc lòng kháng cự! Hôm nay anh tìm đến trước cửa nhà em, cuộc tao ngộ đầu tiên giữa hai ta kể từ ngày em trở về sau chuyến du ngoạn Paris, và tâm thế anh đã hoàn toàn sẵn sàng để làm một điều đúng đắn. Khoảnh khắc cánh cửa hé mở, em hiện diện với làn da rám nắng mặn mà, cốt cách đài các kiêu sa, và ôi chao, em lộng lẫy đến mức khiến người ta nghẹt thở. Anh liền tự trấn an bản thân: *Nào Simon, hãy làm cho ra nhẽ đi. Hãy nói thẳng với Lauren, dứt khoát một lần đi, chấm dứt tất cả đi*. Và anh đã làm đúng như vậy, anh đã nói hết với em, anh bảo rằng mình không thể nhẫn tâm phản bội Vicky như thế, rằng hai chúng ta buộc phải ghìm cương dừng lại trước khi mọi chuyện đi quá xa.
 

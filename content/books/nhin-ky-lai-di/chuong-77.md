@@ -1,5 +1,3 @@
-*NHỮNG NGÀY TRƯỚC HALLOWEEN*
-
 # 72
 
 **Simon**
@@ -38,7 +36,7 @@ Mấy giờ rồi? Đã hơn ba giờ chiều. Giờ lũ trẻ đi xin kẹo b�
 
 Chờ đợi. Cảm giác chờ đợi đang cào xé ruột gan tôi từng cơn. Chẳng thể làm gì khác ngoài việc cắn răng chịu đựng. Hít thở sâu nào, Simon. Hít một hơi thật sâu vào.
 
-Tại sao lúc nào cũng là “cho kẹo hay bị ghẹo” mà chẳng bao giờ là “bị ghẹo hay cho kẹo”? Bản chất chúng hoàn toàn như nhau. Y hệt như “bơ đậu phộng và mứt”, “bánh quy và kem”, hay “đen và trắng” vậy.
+Tại sao lúc nào cũng là “cho kẹo hay bị ghẹo” mà chẳng bao giờ là “bị ghẹo hay cho kẹo”? Bản chất chúng hoàn toàn như nhau. Y hệt như “mứt và bơ đậu phộng”, “kem và bánh quy”, hay “trắng và đen” vậy.
 
 *Cho kẹo hay bị ghẹo, ngửi chân tớ xem nào, cho tớ miếng gì ngon ngon bỏ vào mồm đi.*
 

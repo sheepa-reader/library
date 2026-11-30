@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 74
 
 **Jane**
@@ -92,7 +90,7 @@ Cảnh sát trưởng ngả người ra sau lưng ghế, môi khẽ nhếch lên
 
 “Hắn bị khởi tố bắt giam chứ?”
 
-“Cả hai luôn thưa Sếp,” Jane rành rọt. “Simon kiên quyết không rút đơn bãi nại, nhưng việc của Simon coi như gác lại, bởi Mitchell đã dám vung nắm đấm vào mặt một viên cảnh sát cơ mà. Thời điểm đó gã đã tròn mười bảy tuổi nên bị truy tố ra tòa với tư cách một người trưởng thành. Tội danh cố ý gây thương tích nghiêm trọng và chống người thi hành công vụ. Gã may mắn thoát án tù giam nhờ thẩm phán cho hưởng án treo, nhưng phải gánh vết nhơ tiền án trọng tội suốt đời và bị đuổi học ngay lập tức. Giờ đây... tôi nghe đâu gã đang phải đi làm thợ hồ công trình để kiếm cơm qua ngày.”
+“Cả hai luôn thưa Sếp,” Jane rành rọt. “Simon từ chối khởi kiện, nhưng việc của Simon coi như gác lại, bởi Mitchell đã dám vung nắm đấm vào mặt một viên cảnh sát cơ mà. Thời điểm đó gã đã tròn mười bảy tuổi nên bị truy tố ra tòa với tư cách một người trưởng thành. Tội danh cố ý gây thương tích nghiêm trọng và chống người thi hành công vụ. Gã may mắn thoát án tù giam nhờ thẩm phán cho hưởng án treo, nhưng phải gánh vết nhơ tiền án trọng tội suốt đời và bị đuổi học ngay lập tức. Giờ đây... tôi nghe đâu gã đang phải đi làm thợ hồ công trình để kiếm cơm qua ngày.”
 
 Cảnh sát trưởng trầm ngâm tiếp thu trọn vẹn câu chuyện, ông lắc đầu ngao ngán rồi rướn người về phía trước. “Được rồi, vậy nghĩa là trên lý thuyết, hoàn toàn có khả năng Simon Dobias là một ác quỷ đội lốt thiên tài. Thâm hiểm đến rợn người,” ông gật đầu nhìn Andy Tate, dùng lại đúng tính từ viên cấp dưới vừa thốt ra. “Cậu ta đã ru ngủ kẻ thù, rồi gài bẫy để chính kẻ bắt nạt tự tay chôn vùi tiền đồ của mình bằng cách cướp lấy chai nước bị hạ độc.”
 

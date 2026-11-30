@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 93
 
 **Simon**
@@ -116,7 +114,7 @@ Màn kịch tống tiền này rõ ràng đang diễn tiến không hề êm th�
 
 “Chẳng có người phụ nữ nào sống cùng tôi cả. Dù là người tên Vicky hay bất kỳ ai khác trên cõi đời này. Tôi là một gã đàn ông độc thân đúng nghĩa. Tôi chưa từng bước lên xe hoa. Mẹ kiếp, thậm chí đến một cô bạn gái chính thức lúc này tôi còn chẳng có.”
 
-Tôi *từng* có chứ. Tôi từng yêu tha thiết Vicky Tremont. Tôi từng run rẩy quỳ gối cầu hôn cô ấy một lần. Cô ấy đã thẳng thừng từ chối. Tôi lại kiên trì ngỏ lời cầu hôn lần thứ hai. Cô ấy vẫn dứt khoát lắc đầu cự tuyệt. Cô ấy chủ động đặt dấu chấm hết cho mối quan hệ lãng mạn bởi cô ấy nhận thức rõ ràng rằng tôi khao khát một sự gắn kết trọn vẹn (hôn nhân bền vững, những đứa con thơ), điều mà tâm hồn tổn thương của cô ấy không tài nào trao gửi được. Hoặc chí ít là không thể cùng tôi xây đắp.
+Tôi *từng* có chứ. Tôi yêu Vicky Townsend. Tôi từng run rẩy quỳ gối cầu hôn cô ấy một lần. Cô ấy đã thẳng thừng từ chối. Tôi lại kiên trì ngỏ lời cầu hôn lần thứ hai. Cô ấy vẫn dứt khoát lắc đầu cự tuyệt. Cô ấy chủ động đặt dấu chấm hết cho mối quan hệ lãng mạn bởi cô ấy nhận thức rõ ràng rằng tôi khao khát một sự gắn kết trọn vẹn (hôn nhân bền vững, những đứa con thơ), điều mà tâm hồn tổn thương của cô ấy không tài nào trao gửi được. Hoặc chí ít là không thể cùng tôi xây đắp.
 
 Mấy tháng ròng rã vừa qua, dẫu căng thẳng đến thắt ruột thắt gan khi phải tỉ mỉ lên kế hoạch cho toàn bộ đại cục này, vẫn mang lại cho tôi những khoảnh khắc hạnh phúc vô bờ theo nghĩa Vicky đã chịu quay về nương náu bên tôi. Cô ấy luôn lặng lẽ đến và đi dưới sự che chở của màn đêm u tối, sử dụng lối đi qua gara hẻm sau và bước vào tổ ấm dưới sự bảo bọc kín đáo của hàng rào che chắn riêng tư cao vút. Nhưng tôi say đắm cảm giác lại có bóng hình cô hiện diện trong căn nhà này. Tôi từng thầm ước giá như cô có thể ở lại đây mãi mãi. Thế nhưng những gì một gã trí thức như tôi có thể dâng hiến (sự chở che, tình yêu si dại, lòng tận tụy thủy chung) lại chưa từng đủ sức níu giữ bước chân cô.
 

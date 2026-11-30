@@ -1,10 +1,6 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 98
 
 **Vicky**
-
-Kẻ đầu tiên buông lời đúc kết “chờ đợi là phần gian nan nhất” hẳn chưa thấu thị nổi một nửa nỗi thống khổ thực sự.
 
 Sau khi hoàn thành ca trực đầu tiên và có một quãng nghỉ ngắn trước khi bước vào ca thứ hai, tôi lái xe trở về căn hộ của mình ở Delavan, một căn hộ studio chật chội, tuềnh toàng chỉ cách Mái ấm Bình Yên tại Elkhorn, bang Wisconsin chừng mười phút chạy xe. Nơi này nhỏ hẹp đến mức chỉ cần dang rộng hai cánh tay ra là đã chạm tới vách tường đối diện, thế nhưng nó là vương quốc của riêng tôi, nơi bếp nấu, tủ lạnh cùng chiếc lò sưởi cũ kỹ đều vận hành trơn tru.
 
@@ -22,7 +18,7 @@ Và tôi đã bặt vô âm tín, không mở lời trò chuyện với Simon su
 
 Cho mãi tới tháng Năm vừa rồi, khi anh bất thần nhìn thấy bóng dáng Lauren lướt qua trên Đại lộ Michigan.
 
-Sau khi ăn xong bữa tối đạm bạc hâm vội bằng lò vi sóng tại căn hộ, tôi lại cầm lái hướng về khu bảo tồn rừng ở Burlington, cách đó chừng hai mươi phút chạy xe. Tôi duy trì thói quen lui tới nơi này đều đặn ba lần mỗi ngày: việc đầu tiên vào buổi sáng sớm, giờ nghỉ trưa ngắn ngủi, và sau khi tan ca làm việc. Tôi men theo con đường mòn phủ đầy lá mục, rẽ qua vài khúc quanh co để tiến tới một mỏm đất ngắm cảnh cách lối vào khoảng nửa dặm, nơi dựng một tấm bảng gỗ lớn thuyết minh lịch sử hình thành của mặt hồ phẳng lặng bên dưới. Tôi thò tay luồn ra phía sau mặt bảng, cẩn thận gỡ chiếc hộp nhựa bảo vệ được cố định bằng dải băng gai dính Velcro. Nằm gọn lỏn bên trong hộp là chiếc điện thoại sim rác mà Simon đã cẩn thận trao cho tôi để duy trì liên lạc tuyệt mật sau đêm Halloween.
+Sau khi ăn xong bữa tối đạm bạc hâm vội bằng lò vi sóng tại căn hộ, tôi lại cầm lái hướng về khu bảo tồn rừng ở Burlington, cách đó chừng ba mươi phút chạy xe. Tôi duy trì thói quen lui tới nơi này đều đặn ba lần mỗi ngày: việc đầu tiên vào buổi sáng sớm, giờ nghỉ trưa ngắn ngủi, và sau khi tan ca làm việc. Tôi men theo con đường mòn phủ đầy lá mục, rẽ qua vài khúc quanh co để tiến tới một mỏm đất ngắm cảnh cách lối vào khoảng nửa dặm, nơi dựng một tấm bảng gỗ lớn thuyết minh lịch sử hình thành của mặt hồ phẳng lặng bên dưới. Tôi thò tay luồn ra phía sau mặt bảng, cẩn thận gỡ chiếc hộp nhựa bảo vệ được cố định bằng dải băng gai dính Velcro. Nằm gọn lỏn bên trong hộp là chiếc điện thoại sim rác mà Simon đã cẩn thận trao cho tôi để duy trì liên lạc tuyệt mật sau đêm Halloween.
 
 Tôi ấn giữ phím nguồn để khởi động thiết bị rồi nín thở đợi vài giây cho hộp thư đồng bộ dữ liệu. Đầu tiên là dòng tin nhắn tôi gửi cho Simon vào đêm Halloween định mệnh, ngay sau khi tôi lái xe chạy trốn về tới địa phận Wisconsin:
 

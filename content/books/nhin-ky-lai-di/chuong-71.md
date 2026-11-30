@@ -1,5 +1,3 @@
-*NHỮNG NGÀY TRƯỚC HALLOWEEN*
-
 # 66
 
 **Christian**
@@ -72,7 +70,7 @@ Gavin lẳng lặng rút ra một chiếc vỏ lon nước ngọt rỗng rồi �
 
 “Tao tin năng lực của mày,” gã trầm giọng. “Nhưng tao đếch bao giờ tin bản chất của Vicky. Nhỡ đâu con đàn bà đó chỉ mượn tay mày làm con tốt thí bóp cò trừ khử con tình địch ngáng đường của chồng ả thì sao? Và một khi mày đã bẩn tay hoàn thành xong sứ mệnh đẫm máu đó cho ả, thì ‘cảm ơn anh nhiều nhé’, ả sẽ thản nhiên phủi tay xóa sạch cái tên ‘Christian Newsome’ ra khỏi ký ức. Nhỡ đâu toàn bộ giá trị lợi dụng của mày trong mắt ả chỉ là một gã thợ dọn dẹp cái ‘rắc rối mang tên Lauren’ mà thôi?”
 
-Tôi lắc đầu lia lịa phản bác ngay khi gã vừa dứt câu: “Vớ vẩn hết sức! Thứ nhất, Vicky làm quái gì đánh hơi thấy cái ‘rắc rối mang tên Lauren’ nào cho tới tận mấy ngày trước đây. Thứ hai, suốt hai tháng trời gắn bó, trong đầu óc của Vicky chỉ mải nghĩ đến đúng hai thứ: nuốt trọn khối tài sản kếch xù đó và bám riết lấy hạ bộ của tao. Tao đưa cô ả lên đỉnh ngây ngất chưa từng thấy trong đời, và trong tâm trí cô ả, tao là một bậc thầy tài chính có thể phù phép nhân ba khối tài sản đó lên. Đó là ngón nghề sở trường thượng thừa của tao rồi. Tao xưa nay luôn thuần thục việc dắt mũi con mồi vào tròng. Tao chưa từng nếm mùi thất bại lấy một lần. Lần này cũng sẽ xuôi chèo mát mái như thế thôi.”
+Tôi lắc đầu lia lịa phản bác ngay khi gã vừa dứt câu: “Vớ vẩn hết sức! Thứ nhất, Vicky làm quái gì đánh hơi thấy cái ‘rắc rối mang tên Lauren’ nào cho tới tận mấy ngày trước đây. Thứ hai, suốt hai tháng trời gắn bó, trong đầu óc của Vicky chỉ mải nghĩ đến đúng hai thứ: nuốt trọn khối tài sản kếch xù đó và bám riết lấy hạ bộ của tao. Tao đưa cô ả lên đỉnh ngây ngất chưa từng thấy trong đời, và trong tâm trí cô ả, tao là một bậc thầy tài chính có thể phù phép nhân bốn khối tài sản đó lên. Đó là ngón nghề sở trường thượng thừa của tao rồi. Tao xưa nay luôn thuần thục việc dắt mũi con mồi vào tròng. Tao chưa từng nếm mùi thất bại lấy một lần. Lần này cũng sẽ xuôi chèo mát mái như thế thôi.”
 
 Tôi nắm chặt báng súng Glock, ngón tay áp nhẹ ngoài vành cò. Gavin lùi lại đứng cạnh vạch đánh dấu cách mười foot.
 

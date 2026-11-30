@@ -1,8 +1,6 @@
-*BẢY TUẦN SAU ĐÓ - Tháng Bảy*
-
 # 3
 
-Thứ Hai, ngày 4 tháng 7 năm 2022
+**Thứ Hai, ngày 4 tháng 7 năm 2022**
 
 “Ôi… lạy… Chúa,” anh thầm thì. Dẫu cho lý do duy nhất đưa anh tìm đến câu lạc bộ hôm nay, lần đầu tiên sau đằng đẵng ngần ấy năm trời, chỉ là niềm hy vọng mong manh rằng em có thể sẽ xuất hiện tại lễ mừng ngày Quốc khánh. Dẫu cho anh chưa từng thôi nghĩ về em kể từ cái ngày tháng Năm định mệnh ấy (anh còn đang tự dối lòng mình với cụm từ “cái ngày tháng Năm ấy” làm gì cơ chứ, chính xác phải là thứ Sáu, ngày 13 tháng 5, đúng 2 giờ 04 phút chiều), khoảnh khắc anh nhìn thấy em sải bước trên Đại lộ Michigan. Dẫu cho anh đã vắt kiệt tâm can nghĩ ra đủ mọi kịch bản để tạo nên một cuộc chạm mặt “tình cờ”. Dẫu cho anh đã đứng trước gương tập dượt từng câu thoại hệt như một cậu học trò vụng về mang nỗi âu lo đầu đời.
 
@@ -10,7 +8,7 @@ Thế nhưng, khi tận mắt nhìn thấy em, Lauren à, đang đứng trên hi
 
 Anh xòe hai bàn tay, lòng bàn tay ngửa lên như thể vừa biến ra một phép màu từ cõi thinh không. Bởi lẽ phép màu chính là từ ngữ chuẩn xác duy nhất có thể lột tả trọn vẹn khoảnh khắc này. “Là… em thật rồi.”
 
-Em diện một chiếc váy mùa hè màu trắng tinh khôi. Làn da em rám nắng mặn mà khỏe khoắn. Em lại đeo cặp kính râm dáng Audrey Hepburn quen thuộc ấy. Mái tóc em được búi cao gọn gàng, thanh thoát phía sau gáy. Em đang mỉm cười trò chuyện rôm rả cùng bè bạn, nhưng có lẽ hình bóng anh đã vô tình lọt vào khóe mắt em, và như thể có một sợi dây liên kết vô hình dẫn lối, em ngoái đầu lại. Anh tha thiết muốn tin rằng các đấng thần linh đang mỉm cười chúc phúc cho chúng ta, một cơ duyên huyền bí đã khiến em quay đầu.
+Em diện một chiếc váy mùa hè màu trắng tinh khôi. Làn da em rám nắng mặn mà khỏe khoắn. Em lại đeo cặp kính râm dáng Audrey Hepburn[2] quen thuộc ấy. Mái tóc em được búi cao gọn gàng, thanh thoát phía sau gáy. Em đang mỉm cười trò chuyện rôm rả cùng bè bạn, nhưng có lẽ hình bóng anh đã vô tình lọt vào khóe mắt em, và như thể có một sợi dây liên kết vô hình dẫn lối, em ngoái đầu lại. Anh tha thiết muốn tin rằng các đấng thần linh đang mỉm cười chúc phúc cho chúng ta, một cơ duyên huyền bí đã khiến em quay đầu.
 
 “Là anh thật sao,” em đáp, khẽ gỡ cặp kính râm xuống, đôi mắt nheo lại dưới ánh nắng ban trưa rực rỡ. Nét mặt em dường như ít ngạc nhiên hơn anh. “Simon,” em khẽ cất lời, ngân nga như thể em rất đỗi yêu thích cách phát âm từng âm tiết trong tên anh.
 

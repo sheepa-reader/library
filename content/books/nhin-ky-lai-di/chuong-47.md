@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEENTháng Mười*
-
 # 42
 
 **Simon**
@@ -74,13 +72,13 @@ Hai đứa đang đứng bên bàn trang điểm của cô ngắm nghía lại n
 
 “Thế thì có lẽ cậu bé sinh nhật nên biết điều chuồn sớm thôi nhỉ,” tôi cười đáp.
 
-“Ừm.” Cô nhẹ nhàng đặt hai bàn tay lên khuôn ngực tôi, ánh mắt long lanh đầy vẻ mời gọi. “Anh đâu còn là cậu bé con nữa, anh là một người đàn ông thực thụ rồi. Vậy nên, hay là anh âu yếm em thêm một hiệp nữa trước khi rời đi nhé?”
+“Ừm.” Cô nhẹ nhàng đặt hai bàn tay lên khuôn ngực tôi, ánh mắt long lanh đầy vẻ mời gọi. “Anh đâu còn là cậu bé con nữa, anh là một người đàn ông thực thụ rồi. Vậy nên, hay là anh làm tình với em thêm một lần nữa trước khi rời đi nhé?”
 
 Cô ấy thực sự quá đỗi điêu luyện trong việc thổi bùng ngọn lửa dục vọng trong tôi.
 
 • • •
 
-Và giờ đây, hai chúng tôi lại đang đứng ở chính khúc quanh này, mười chín năm đằng đẵng sau cái ngày định mệnh ấy. Tôi đang lao vun vút về phía miệng vực thẳm. Vẫn chưa quá muộn để đạp phanh quay đầu. Đó chính là vẻ đẹp trớ trêu của trò chơi số phận: chừng nào chưa nhắm mắt gieo mình xuống đáy vực, tôi vẫn luôn nắm trong tay quyền đảo ngược quyết định của mình.
+Và giờ đây, mọi chuyện lại dẫn tới bước ngoặt này, mười chín năm sau. Tôi đang lao vun vút về phía miệng vực thẳm. Vẫn chưa quá muộn để đạp phanh quay đầu. Đó chính là vẻ đẹp trớ trêu của trò chơi số phận: chừng nào chưa nhắm mắt gieo mình xuống đáy vực, tôi vẫn luôn nắm trong tay quyền đảo ngược quyết định của mình.
 
 Cuộc sống hiện tại của tôi xét cho cùng vẫn rất đỗi ổn thỏa. Tôi đã tự tay vá víu tâm hồn mình sau những mất mát để tiếp tục bước đi. Tôi hoàn toàn có thể chọn giữ lại cuộc sống ấy, một cuộc sống êm đềm, an toàn, dẫu có phần tẻ nhạt và phẳng lặng, nhưng chí ít nó mang lại ý nghĩa tồn tại cho riêng tôi. Miễn là tôi vẫn được đứng trên bục giảng, ngay cả khi tôi bị lão Phó hiệu trưởng Comstock tống cổ khỏi ngôi trường này, tôi vẫn có thể đầu quân cho một giảng đường khác, danh giá hay bình dân chẳng thành vấn đề, chỉ cần tôi được truyền dạy, được mổ xẻ và viết lách về các học thuyết pháp lý.
 

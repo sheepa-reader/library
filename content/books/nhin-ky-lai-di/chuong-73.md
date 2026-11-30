@@ -1,5 +1,3 @@
-*NHỮNG NGÀY TRƯỚC HALLOWEEN*
-
 # 68
 
 **Simon**
@@ -16,7 +14,7 @@ Rốt cuộc tôi lại chạy nhanh hơn dự tính, hẳn do nỗi bồn chồ
 
 Tôi dừng lại bên ngoài con hẻm phía sau quán bar Viva Mediterránea, làn gió mát lạnh mơn man khuôn mặt đẫm mồ hôi, chiếc mũ len kéo sụp xuống tận trán. Cho dù Christian có đứng ngoài ban công vào đêm giá rét này nhìn xuống, gã cũng chẳng tài nào nhận ra tôi. Gã đã thấy ảnh tôi chưa? Rất có thể. Nhưng gã chưa bao giờ gặp tôi ngoài đời.
 
-Đúng tám giờ, tôi bật chiếc điện thoại sim rác màu xanh lá lên. Một tin nhắn đã chờ sẵn từ trước:
+Đúng tám giờ, tôi bật chiếc điện thoại sim rác màu xanh lá lên và lắp thẻ SIM vào. Một tin nhắn đã chờ sẵn từ trước:
 
 *Em biết anh sẽ không đọc được tin nhắn này cho đến sáng mai. Em xin lỗi vì phải nhắn tin thế này thay vì nói trực tiếp. Sẽ rất khó để em có thể đối mặt và nói ra những lời này. Nên em đành viết vậy. Em đã suy nghĩ rất nhiều, và chúng ta không thể tiếp tục ở bên nhau được nữa. Chúng ta đơn giản là không thuộc về nhau. Em nghĩ anh là một người CỰC KỲ đặc biệt, nhưng nếu có điều gì em rút ra được từ cuộc đời này, thì đó là hai con người phải thực sự hòa hợp. Mà chúng ta thì không. Em không thể kết hôn với anh, cũng không thể tiếp tục bên anh nữa. Em sẽ rời thành phố vài ngày để tĩnh tâm. Em sẽ tắt máy. Em biết chuyện này thật phũ phàng nhưng em phải làm điều tốt nhất cho bản thân mình, và đây là lựa chọn đúng đắn của em. Xin hãy tôn trọng quyết định này và đừng cố liên lạc với em nữa. Em rất, rất xin lỗi. Em không hề muốn làm tổn thương anh.*
 

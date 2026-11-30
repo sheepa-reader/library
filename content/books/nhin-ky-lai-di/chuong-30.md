@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEENTháng Chín*
-
 # 25
 
 **Christian**
@@ -48,7 +46,7 @@ Tôi ngả người xuống ghế bành. “Tao nói thật đấy, G, ván này
 
 “Cô số 5 là cái cô ở Milwaukee đúng không? Đậm thật. Vụ đó ẵm được vài triệu đô nhỉ?”
 
-“Ừ. Hồi đó thế đã là mỏ vàng. Nhưng cô này á? Cô số 7 này? Hai mươi triệu đô đấy! Tao mà thâu tóm được vụ này là ấm thân cả đời. Giải nghệ ngon ơ ở cái tuổi ba mươi hai đéo thể tin nổi. Đúng là trúng số độc đắc.”
+“Ừ. Hồi đó thế đã là mỏ vàng. Nhưng cô này á? Cô số 7 này? Hai mươi triệu đô đấy! Tao mà thâu tóm được vụ này là ấm thân cả đời. Giải nghệ ngon ơ ở cái tuổi ba mươi bốn đéo thể tin nổi. Đúng là trúng số độc đắc.”
 
 “Ả có cắn câu bản đề xuất không? Mấy dự án đầu tư nước sạch ấy? Cả cổ phiếu thị trường châu Á nữa?”
 
@@ -90,7 +88,7 @@ Mười phần trăm trích cho Gavin là hoàn toàn xứng đáng, bởi tôi 
 
 “Nhưng cái khó là tao phải biết giữ chừng mực,” tôi nói. “Tao phải giữ cho mọi việc êm thấm, trơn tru cho tới tận tháng Mười Một, thời điểm số tiền đó chính thức chảy vào tài khoản của ả.”
 
-“À, cái điều khoản quái gở trong quỹ tín thác chứ gì.” Gavin cũng đã nghiên cứu kỹ điều khoản quỹ tín thác giùm tôi, dù tôi đã cẩn thận bôi đen tên Simon để dựng tường lửa bảo mật, và thực tế tên của Vicky cũng chẳng hề xuất hiện trên văn bản, chỉ có vỏn vẹn hai chữ: “NGƯỜI PHỐI NGẪU”.
+“À, cái điều khoản quái gở trong quỹ tín thác chứ gì.” Gavin cũng đã nghiên cứu kỹ điều khoản quỹ tín thác giùm tôi, dù tôi đã cẩn thận bôi đen tên Simon để dựng tường lửa bảo mật, và thực tế tên của Vicky cũng chẳng hề xuất hiện trên văn bản, chỉ có vỏn vẹn dòng chữ: “NGƯỜI PHỐI NGẪU”.
 
 “Nếu ả muốn tiếp tục lên giường với mày, mày cứ nhiệt tình phục vụ,” Gavin phân tích. “Còn nếu ả không muốn, nếu mày chỉ là một cuộc vui qua đường giải khuây và ả không có ý định đi xa hơn, mày cũng phải vui vẻ chấp nhận. Nhưng không chỉ dừng ở mức chấp nhận suông, mày phải làm sao cho ả cảm thấy hoàn toàn thanh thản với mọi chuyện. Nếu ả bắt đầu thấy cắn rứt vì cắm sừng chồng, mà mày lại là cái gai khơi lại nỗi tội lỗi đó, biết đâu ả sẽ đổi ý đem tiền ném vào chỗ khác.”
 

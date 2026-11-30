@@ -1,5 +1,3 @@
-*SAU NGÀY HALLOWEEN*
-
 # 40
 
 **Jane**
@@ -52,7 +50,7 @@ Cô bỏ qua thái độ bất hợp tác đó, bởi ông ta nói không sai.
 
 “Có sự xuất hiện của kẻ thứ ba không?”
 
-Quai hàm ông bạnh ra căng cứng, sắc mặt biến chuyển khó lường. “Ý cô là cô ấy có bồ bịch bên ngoài không ư? Tôi chịu. Thực tế là từ dạo đó tôi đã dọn hẳn ra ngoài sống ở khu trung tâm, trong căn penthouse của chúng tôi trên Đại lộ Michigan. Chúng tôi có một căn hộ ở góc đường Superior giao với Michigan dưới trung tâm thành phố. Tôi chuyển tới sống thường trực ở đó từ hồi tháng Tám hay tháng Chín gì đó. Ở vị thế của cô ấy, lén lút qua lại với một thằng đàn ông nào khác chẳng có gì khó khăn. Và chuyện đó cũng chẳng khiến tôi phải kinh ngạc. Nhưng nếu cô truy vấn tôi có nắm chắc bằng chứng trong tay hay không, thì câu trả lời dứt khoát là không, tôi không dám đoan chắc.”
+Quai hàm ông bạnh ra căng cứng, sắc mặt biến chuyển khó lường. “Ý cô là cô ấy có bồ bịch bên ngoài không ư? Tôi chịu. Thực tế là từ dạo đó tôi đã dọn hẳn ra ngoài sống ở khu trung tâm, trong căn hộ của chúng tôi trên Đại lộ Michigan. Chúng tôi có một căn hộ ở góc đường Superior giao với Michigan dưới trung tâm thành phố. Tôi chuyển tới sống thường trực ở đó từ hồi tháng Tám hay tháng Chín gì đó. Ở vị thế của cô ấy, lén lút qua lại với một thằng đàn ông nào khác chẳng có gì khó khăn. Và chuyện đó cũng chẳng khiến tôi phải kinh ngạc. Nhưng nếu cô truy vấn tôi có nắm chắc bằng chứng trong tay hay không, thì câu trả lời dứt khoát là không, tôi không dám đoan chắc.”
 
 “Thế còn về phía ông?” Jane bắt bẻ.
 
@@ -60,7 +58,7 @@ Quai hàm ông bạnh ra căng cứng, sắc mặt biến chuyển khó lường
 
 Jane thoáng bắt gặp một ánh nhìn mang nhiều ẩn ý trên nét mặt của viên cộng sự Andy Tate, nhưng cô chọn cách phớt lờ. Cô kiên quyết lặp lại câu hỏi: “Thế còn bản thân ông, thưa ông Betancourt? Ông có giữ trọn lòng chung thủy không?”
 
-Ông thừa biết thế nào câu thẩm vấn này cũng ập tới. Nét mặt ông thoáng lộ vẻ thất vọng khi nỗ lực hướng mũi dùi điều tra sang Lauren (bằng cách chủ động cung cấp lời khai dài dòng, chi tiết hơn hẳn mọi câu hỏi trước đó) không tài nào đánh lạc hướng nổi Jane. Giờ đây, ông cúi đầu soi mói móng tay mình, hai bàn tay hộ pháp hộ pháp đan chặt vào nhau. “Chuyển sang câu hỏi tiếp theo,” ông lạnh lùng đáp.
+Ông thừa biết thế nào câu thẩm vấn này cũng ập tới. Nét mặt ông thoáng lộ vẻ thất vọng khi nỗ lực hướng mũi dùi điều tra sang Lauren (bằng cách chủ động cung cấp lời khai dài dòng, chi tiết hơn hẳn mọi câu hỏi trước đó) không tài nào đánh lạc hướng nổi Jane. Giờ đây, ông cúi đầu soi mói móng tay mình, hai bàn tay to lớn đan chặt vào nhau. “Chuyển sang câu hỏi tiếp theo,” ông lạnh lùng đáp.
 
 Câu trả lời đó tương đương với một sự thừa nhận: không, ông ta chẳng hề chung thủy. Jane giữ vẻ mặt lạnh như tiền, im lặng nhìn xoáy vào đối phương. Đòn tâm lý này cũng đáng để đem ra thử lửa. Cẩm nang thẩm vấn chỉ ra rằng nếu điều tra viên duy trì được một khoảng lặng thép, nhân chứng đang hoang mang sẽ tự động nói tiếp để lấp đầy hố sâu im lặng. Thế nhưng cô thầm đoán chiêu bài kinh điển này khó lòng lay chuyển được một con cáo già như Conrad Betancourt.
 
@@ -100,7 +98,7 @@ Conrad rướn người tới trước, hai cánh tay bạnh ra đầy bực b�
 
 Andy khẽ ngả người ra sau ghế, mắt khẽ nheo lại.
 
-“Để tôi cho ông xem vật chứng này.” Jane cẩn thận rút chiếc điện thoại nắp gập màu hồng ra khỏi túi bảo quản niêm phong. “Ông đã từng nhìn thấy chiếc điện thoại này bao giờ chưa?”
+“Để tôi cho ông xem vật chứng này.” Jane cẩn thận rút chiếc điện thoại màu hồng ra khỏi túi bảo quản niêm phong. “Ông đã từng nhìn thấy chiếc điện thoại này bao giờ chưa?”
 
 “Chưa... không,” ông đáp, chân mày giật giật. “Cái thứ gì thế kia? Ý tôi là, nhìn thì biết nó là điện thoại, nhưng... của ai?”
 
@@ -140,10 +138,10 @@ Jane rảo bước theo Andy lách vào gian bếp nhà Betancourt, nơi Andy r�
 
 Jane ghé mắt đọc qua vai cộng sự:
 
-**NGƯỜI GỌI ẨN DANH / CHỦ THIẾT BỊ (BETANCOURT #1)**
+**NGƯỜI GỌI ẨN DANH / ĐIỆN THOẠI NẠN NHÂN (VẬT CHỨNG SỐ 1)**
 
 *Thứ Hai, ngày 19 tháng 9, 10:01 sáng*
-Chào buổi sáng tốt lành nhé, cô bé.
+Chào buổi tối tốt lành nhé, cô bé.
 
 *Thứ Hai, ngày 19 tháng 9, 10:04 sáng*
 Chào buổi sáng, nữ hoàng của lòng anh.

@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 94
 
 **Simon**
@@ -46,7 +44,7 @@ Cô khẽ gật đầu, đôi con ngươi sắc lạnh nhìn xoáy thẳng vào 
 
 “Tôi chưa có thẩm quyền tiết lộ chi tiết hiện trường. Lần đầu tiên anh phát giác ra chuyện Lauren quay trở lại thị trấn này sinh sống là vào thời điểm nào?”
 
-“Tôi nhớ mang máng mình từng vô tình nhìn thấy cô ấy một lần vào mùa xuân năm ngoái,” tôi nói. “Đâu đó khoảng tháng Tư hay tháng Năm gì đó.”
+“Tôi nhớ mang máng mình từng vô tình nhìn thấy cô ấy một lần vào mùa xuân vừa qua,” tôi nói. “Đâu đó khoảng tháng Tư hay tháng Năm gì đó.”
 
 “Ở tọa độ nào?”
 
@@ -55,6 +53,8 @@ Cô khẽ gật đầu, đôi con ngươi sắc lạnh nhìn xoáy thẳng vào 
 “Anh có cất tiếng chào hay nói chuyện với cô ấy không?”
 
 “Không. Tôi chỉ nhìn thấy thoáng qua thôi. Dĩ nhiên là tôi đã phải ngoái cổ nhìn lại lần thứ hai. Gần hai thập kỷ bặt vô âm tín, làm sao người ta có thể đoan chắc ngay được. Thế nhưng nhân dạng đó quá đỗi quen thuộc.”
+
+“Vậy anh đã làm gì?”
 
 À, để tôi hồi tưởng lại xem nào: (1) Tôi cuống cuồng chạy đi tìm Vicky để chia sẻ biến cố; (2) Tôi cùng Vicky bắt tay lên sơ đồ tác chiến cho việc thanh trừng Lauren ra sao; (3) Chúng tôi tính toán rằng một khi cô ấy nhập vai “vợ hợp pháp” của tôi trước mặt Nick, gã lừa đảo có thể sẽ bí mật bám đuôi theo dõi cô ấy, thế nên cô ấy bắt buộc phải thường xuyên lui tới căn nhà này để tạo hiện trường giả sống chung; và (4) Tôi đã đích thân dựng nên một bức tường rào che chắn kín mít để cô ấy có thể kín đáo ra vào bằng cửa sau qua ngõ gara mà không sợ bất kỳ cặp mắt hàng xóm nào dòm ngó.
 

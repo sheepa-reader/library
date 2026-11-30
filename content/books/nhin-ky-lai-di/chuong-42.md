@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEENTháng Chín*
-
 # 37
 
 **Simon**
@@ -10,7 +8,7 @@ Anshu ghé đầu qua khung cửa phòng làm việc của tôi. “Này, cho t�
 
 “Cứ tự nhiên.”
 
-Hôm nay Anshu chủ động rủ tôi đi ăn trưa. Cậu ấy chẳng đời nào chịu thừa nhận đâu, nhưng thực chất cậu ấy đang tìm cách vực dậy tinh thần cho tôi. Hôm nay là thứ Sáu, ngày mười sáu tháng Chín, cũng là hạn chót để nộp hồ sơ xét duyệt biên chế giáo sư chính thức. Cậu ấy biết tỏng chuyện lão Phó hiệu trưởng đã ép tôi phải rút lui không được nộp đơn, nhưng lại hoàn toàn mù tịt về thứ vũ khí mà lão già ấy dùng để nắm thóp tôi. Tất cả những gì Anshu biết là chuyện này đang đè nặng lên tâm trí tôi.
+Hôm nay Anshu chủ động rủ tôi đi ăn trưa. Cậu ấy chẳng đời nào chịu thừa nhận đâu, nhưng thực chất cậu ấy đang tìm cách vực dậy tinh thần cho tôi. Hôm nay là thứ Sáu, ngày mười sáu tháng Chín, cũng là hạn chót để nộp hồ sơ xét duyệt biên chế giáo sư chính thức. Cậu ấy biết tỏng chuyện lão Phó hiệu trưởng đã ép tôi phải rút lui không được nộp đơn, và biết tôi không nộp đơn, dù không rõ lý do tại sao. Tất cả những gì Anshu biết là chuyện này đang đè nặng lên tâm trí tôi.
 
 Phải rồi, tôi bận lòng chứ, nhưng điều làm tôi khó chịu hơn cả là cậu ấy lại đọc vị được sự phiền muộn đó. Xưa nay tôi vốn luôn tự hào về khả năng giấu kín cảm xúc như một bức tường thành.
 
@@ -34,7 +32,7 @@ Làm sao tôi có thể nhẫn tâm chối từ một nhã ý như thế?
 
 • • •
 
-Nhà hàng nằm ngay sát trường luật, chỉ cần tản bộ chừng một dãy nhà về hướng nam và chếch gần Đại lộ Michigan. Đó là một quán ăn Pháp sang trọng mà theo lời quảng bá của Anshu là có món cá bơn Dover ngon nhất quả đất. Tôi chưa bao giờ nếm thử cá bơn Dover và hôm nay có lẽ cũng chẳng có tâm trạng đụng đũa. Thứ tôi tha thiết trông chờ lúc này là khu quầy bar đầy ắp các loại rượu mạnh sau bữa ăn hơn.
+Nhà hàng nằm ngay sát trường luật, chỉ cần tản bộ chừng một dãy nhà về hướng nam và chếch gần Đại lộ Michigan. Đó là một quán ăn Pháp sang trọng mà theo lời quảng bá của Anshu là có món cá thầy tu ngon nhất quả đất. Tôi chưa bao giờ nếm thử cá thầy tu và hôm nay có lẽ cũng chẳng có tâm trạng đụng đũa. Thứ tôi tha thiết trông chờ lúc này là khu quầy bar đầy ắp các loại rượu mạnh sau bữa ăn hơn.
 
 “Bàn hai người, đặt dưới tên Bindra,” Anshu cất tiếng khi chúng tôi bước qua sảnh chính. Rồi cậu ấy khựng lại: “Ồ, đùa nhau chắc.”
 
@@ -124,4 +122,4 @@ Hoặc biết đâu lão già đó sẽ chẳng dám làm thế.
 
 Lẽ ra tôi đã có thể nuốt hận nhẫn nhịn cho qua chuyện này rồi đấy, Reid ạ. Lẽ ra tôi đã chấp nhận giơ đầu chịu báng và ôm hy vọng mong manh vào kỳ xét duyệt năm sau. Nhưng chính cái thói ngạo mạn của anh đã bức tôi phải ra tay, đúng không?
 
-Ý tôi là, tôi đã cố gắng hành xử như một kẻ có lý trí đến tận giây phút cuối cùng. Nhưng đôi khi, chính những chuyện xấc xược vặt vãnh lại châm ngòi cho những biến cố long trời lở đất.
+Ý tôi là, tôi luôn cố gắng hành xử có lý trí. Nhưng đôi khi, tôi lại để bản thân bận tâm quá mức cần thiết.

@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 85
 
 **Jane**
@@ -50,7 +48,7 @@ Andy ghé sát lại gần. “Một chiếc máy cạo râu điện màu đen b
 
 “Tôi thì chưa từng đụng tới bao giờ. Tôi toàn dùng nhíp nhổ thôi. Nhưng còn chiếc máy cạo râu điện kia? Trăm phần trăm là đồ chuyên dụng của đàn ông.”
 
-Andy lập tức rút điện thoại ra tra cứu nhanh trên mạng. “Có thông tin rồi đây,” anh reo lên. “Bộ chăm sóc cá nhân quý ông thượng hạng của thương hiệu Bentley-Kravitz. Toàn bộ vỏ máy chế tác bằng hợp kim titan, phủ sơn đen nhám mờ. Gồm bàn chải đánh răng, kềm cắt móng, máy cạo râu điện, máy tỉa lông mũi và hộp đựng chỉ nha khoa. Trọn bộ năm món đồng bộ. Lạy Chúa tôi, bộ này giá bán lẻ ngoài thị trường ngót nghét hơn chín nghìn đô đấy.”
+Andy lập tức rút điện thoại ra tra cứu nhanh trên mạng. “Có thông tin rồi đây,” anh reo lên. “Bộ chăm sóc cá nhân quý ông thượng hạng của thương hiệu Bentley-Kravitz. Toàn bộ vỏ máy chế tác bằng hợp kim titan, phủ sơn đen nhám mờ. Gồm bàn chải đánh răng, kềm cắt móng, máy cạo râu điện, máy tỉa lông mũi và hộp đựng chỉ nha khoa. Trọn bộ năm món đồng bộ. Lạy Chúa tôi, bộ này giá bán lẻ ngoài thị trường gần chín nghìn đô đấy.”
 
 Anh xoay màn hình điện thoại cho cô nhìn tấm ảnh mẫu. Chuẩn xác từng chi tiết, hoàn toàn trùng khớp.
 

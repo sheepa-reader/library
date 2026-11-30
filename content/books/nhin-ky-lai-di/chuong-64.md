@@ -1,5 +1,3 @@
-*SAU NGÀY HALLOWEEN*
-
 # 59
 
 **Jane**
@@ -118,7 +116,7 @@ Jane đăm chiêu suy nghĩ hồi lâu rồi khẽ gật đầu. “Tôi tán th
 
 “Để... để phi tang giấu nó đi. Chẳng phải mục đích là vậy sao?”
 
-Ria lập tức lắc đầu tỏ ý hoài nghi. “Jane à, nghĩ kỹ lại xem. Vào thời điểm ấy, thi thể Lauren đang bị treo lơ lửng ngay trên tay vịn cầu thang. Máu me vương vãi khắp nơi. Hung thủ thừa độ lọc lõi để hiểu rằng cảnh sát chắc chắn sẽ phong tỏa hiện trường và mở một cuộc điều tra trọng án quy mô lớn. Đội pháp y sẽ lật tung từng centimet vuông của căn nhà này lên. Hắn ngây thơ đến mức ảo tưởng rằng lực lượng điều tra chúng ta sẽ bỏ sót, không thèm ngó xuống gầm của một chiếc bàn trang trí nằm cách nơi nạn nhân bị treo cổ chưa đầy hai mét sao?”
+Ria lập tức lắc đầu tỏ ý hoài nghi. “Jane à, nghĩ kỹ lại xem. Vào thời điểm ấy, thi thể Lauren đang bị treo lơ lửng ngay trên tay vịn cầu thang. Máu me vương vãi khắp nơi. Hung thủ thừa độ lọc lõi để hiểu rằng cảnh sát chắc chắn sẽ phong tỏa hiện trường và mở một cuộc điều tra trọng án quy mô lớn. Đội pháp y sẽ lật tung từng centimet vuông của căn nhà này lên. Hắn ngây thơ đến mức ảo tưởng rằng lực lượng điều tra chúng ta sẽ bỏ sót, không thèm ngó xuống gầm của một chiếc bàn trang trí nằm cách nơi nạn nhân bị khống chế chưa đầy hai mét sao?”
 
 “Được rồi, nhưng cậu cũng biết rõ đấy thôi, Ria: tội phạm xưa nay luôn mắc phải những sai lầm ngớ ngẩn. Nhất là những kẻ giết người không chuyên. Đặc biệt là trong cơn bốc đồng mất kiểm soát. Hắn vừa mới đoạt mạng Lauren xong, thần kinh đang hoảng loạn tột độ, hắn vô tình trông thấy chiếc điện thoại tang vật nằm chơ vơ nên thuận chân gạt vội vào gầm bàn. Tôi thừa nhận hành động đó chẳng khôn ngoan gì cho cam, nhưng điều đó đâu có loại trừ khả năng thực tế đã diễn ra đúng như vậy.”
 

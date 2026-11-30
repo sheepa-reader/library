@@ -1,5 +1,3 @@
-*HALLOWEEN*
-
 # 83
 
 **Vicky**
@@ -10,7 +8,7 @@ Gavin áp giải tôi đi được chừng nửa con hẻm rồi thô bạo ấn
 
 Tôi nhắm nghiền mắt lại, khẽ lắc đầu.
 
-“Có, mày biết quá rõ là đằng khác. Khai mau, bằng không tao với mày tiễn nhau tại chỗ luôn đêm nay. Chỉ là thêm một ả điếm mạt hạng phơi xác giữa cái thành phố này thôi mà.” Gã gí sát mặt vào tôi. “Nôn ra mau, mẹ kiếp.”
+“Có, mày biết quá rõ là đằng khác. Khai mau, bằng không tao tiễn mày đi luôn tại đây ngay bây giờ. Chỉ là thêm một ả điếm mạt hạng phơi xác giữa cái thành phố này thôi mà.” Gã gí sát mặt vào tôi. “Nôn ra mau, mẹ kiếp.”
 
 “Anh là... Gavin Finley,” tôi nghiến chặt quai hàm đáp.
 

@@ -1,5 +1,3 @@
-*HALLOWEEN*
-
 # 80
 
 **Simon**
@@ -114,7 +112,7 @@ Và câu đáp trả trấn an hợp lý từ chiếc máy màu xanh lá:
 
 *Anh chỉ muốn nói chuyện thôi, thế thôi mà*
 
-Một loạt tin nhắn qua lại dồn dập sau đó. Đeo găng tay để bấm phím cảm ứng không hề dễ dàng, dù đây là loại găng chuyên dụng cho dân chạy bộ, được thiết kế sợi dẫn nhiệt ở đầu ngón để người dùng vừa chạy vừa thao tác điện thoại hay đổi nhạc. Đôi bàn tay đang run rẩy vì căng thẳng của tôi cũng chẳng giúp ích gì hơn. Thế nhưng tôi đã dấn bước tới tận mắt xích này rồi, và giờ là thời điểm cho những loạt tin nhắn chốt hạ, bay qua bay lại giữa hai chiếc máy:
+Một loạt tin nhắn qua lại dồn dập sau đó. Đeo găng tay để bấm phím cảm ứng không hề dễ dàng, dù đây là loại găng chuyên dụng cho dân chạy bộ, được thiết kế sợi dẫn điện ở đầu ngón để người dùng vừa chạy vừa thao tác điện thoại hay đổi nhạc. Đôi bàn tay đang run rẩy vì căng thẳng của tôi cũng chẳng giúp ích gì hơn. Thế nhưng tôi đã dấn bước tới tận mắt xích này rồi, và giờ là thời điểm cho những loạt tin nhắn chốt hạ, bay qua bay lại giữa hai chiếc máy:
 
 *Không có gì để nói cả, làm ơn về đi, làm ơn đấy!*
 

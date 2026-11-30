@@ -1,5 +1,3 @@
-*SAU NGÀY HALLOWEEN*
-
 # 33
 
 **Jane**
@@ -22,7 +20,7 @@ Cassandra từng chung sống với Conrad Betancourt suốt hai mươi sáu nă
 
 Jane khẽ gật đầu. Nguyên tắc thẩm vấn lúc này là cứ giữ im lặng để đối tượng tự tuôn trào câu chuyện.
 
-“Cô ta chính xác là những gì cô đang hình dung trong đầu đấy,” bà ta nhếch mép. “Chẳng có gì phức tạp ở đây cả. Cô ta nẫng ông ấy khỏi tay tôi. Connie có tiền và cô ta thèm khát đống tài sản đó đến nhỏ dãi. Cô ta trẻ hơn tôi tới hai mươi tuổi, và nhan sắc thì vượt trội tôi thuở trước, kể cả khi đặt lên bàn cân so sánh ở cùng độ tuổi. Tôi trở nên nhàm chán còn cô ta thì tươi mới, tràn đầy hấp dẫn. Cô ta là món đồ chơi mới, còn tôi là đồ cổ hết đát.”
+“Cô ta chính xác là những gì cô đang hình dung trong đầu đấy,” bà ta nhếch mép. “Chẳng có gì phức tạp ở đây cả. Cô ta nẫng ông ấy khỏi tay tôi. Connie có tiền và cô ta thèm khát đống tài sản đó đến nhỏ dãi. Cô ta trẻ hơn tôi tới mười lăm tuổi, và nhan sắc thì vượt trội tôi thuở trước, kể cả khi đặt lên bàn cân so sánh ở cùng độ tuổi. Tôi trở nên nhàm chán còn cô ta thì tươi mới, tràn đầy hấp dẫn. Cô ta là món đồ chơi mới, còn tôi là đồ cổ hết đát.”
 
 Cassandra Barclay trông không hề tẻ nhạt chút nào, và thời gian dường như đã vô cùng ưu ái bà, chí ít là dưới con mắt đánh giá của Jane. Thân hình thon gọn, săn chắc, làn da được chăm sóc tỉ mỉ và gu ăn mặc toát lên vẻ sang trọng, tinh tế. Jane thầm ước khi chạm ngưỡng năm mươi lăm tuổi, mình cũng giữ được phong độ như thế.
 

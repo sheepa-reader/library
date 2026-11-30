@@ -1,5 +1,3 @@
-*HALLOWEEN*
-
 # 81
 
 **Christian**
@@ -48,7 +46,7 @@ Tôi không buông lời phản đối thêm nữa. Lý trí tôi đúng: cô kh
 
 “Thật sao?” Nét mặt cô đan xen giữa sự thở phào nhẹ nhõm và nỗi bàng hoàng sững sờ.
 
-“Ừ, nhưng nghe này: mọi sự không diễn ra đúng như kịch bản ban đầu. Khẩu súng chết tiệt bị kẹt đạn. Dù sao thì tôi vẫn xử lý êm xuôi. Xong tật tật rồi, và tôi dám chắc mình không để sót lại bất kỳ dấu vết nào.”
+“Ừ, nhưng nghe này: mọi sự không diễn ra đúng như kịch bản ban đầu. Khẩu súng chết tiệt bị kẹt đạn. Dù sao thì tôi vẫn xử lý êm xuôi. Xong tất tật rồi, và tôi dám chắc mình không để sót lại bất kỳ dấu vết nào.”
 
 “Nhưng... ả chết thật rồi chứ?” Vicky thì thào, giọng run khẽ.
 
@@ -176,7 +174,7 @@ Cô khẽ chống tay nhổm người dậy, rời khỏi băng ghế.
 
 Cái quái gì thế này?
 
-“Chào anh yêu, tôi quay lại rồi đây.” Vicky lại ngồi đè lên người tôi, hơi thở ấm nóng của cô phả rát rạt vào mặt tôi. “Trông anh mệt lử ra rồi, Christian. Anh đã sẵn sàng để ngủ một giấc ngàn thu chưa, anh yêu?”
+“Chào anh yêu, tôi quay lại rồi đây.” Vicky lại ngồi đè lên người tôi, hơi thở ấm nóng của cô phả rát rạt vào mặt tôi. “Trông anh mệt lử ra rồi, Christian. Anh đã sẵn sàng để đi ngủ chưa, anh yêu?”
 
 Mí mắt tôi cố rướn mở ra thành hai khe chỉ mỏng manh. “Ừ...”
 
@@ -204,7 +202,7 @@ Tôi gắng gượng vung cánh tay trái đập loạn xạ vào bất cứ th�
 
 “Giờ thì ngoan ngoãn nằm yên một giây nào,” tiếng Vicky thì thào sát bên tai, lạnh tanh như băng giá. Khối thép lạnh buốt lại chĩa thẳng vào huyệt đạo dưới cằm tôi. “Thứ này sẽ không làm anh thấy đau đớn đâu. Nào, sờ thử xem.”
 
-Các đầu ngón tay run rẩy của tôi chạm vào nó: bề mặt kim loại tiện rãnh nhẵn thín, hình trụ ống dài, giống hệt chiếc ống giảm thanh mà tôi từng săm soi...
+Các đầu ngón tay run rẩy của tôi chạm vào nó: bề mặt kim loại tiện rãnh nhẵn thín, hình trụ ống dài, giống hệt chiếc ống giảm thanh mà tôi từng dùng...
 
 Khoan đã... tại sao lại...
 

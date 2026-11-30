@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEENTháng Mười*
-
 # 55
 
 **Christian**
@@ -100,7 +98,7 @@ Cho tới ngày mười sáu tháng Tám: *“Anh muốn em làm con điếm c�
 
 Ngày ba mươi tháng Tám, ngay cả Simon cũng mơ hồ nhận thức được mình đã cắn câu, anh ta dằn vặt đấu tranh trong vô vọng: *“Có phải em chính là cơn nghiện của anh không, Lauren?”*
 
-Thế nhưng chút lương tri sót lại của Simon vẫn đang vùng vẫy kháng cự. Trong dòng nhật ký ngày 12 tháng Chín, anh ta chua xót nhắc lại chuyện Teddy từng phản bội mẹ anh ta ra sao, và giờ đây bản thân anh ta đang trượt dài trên đúng vết xe đổ nhơ nhớp ấy thế nào: *“Tôi đã biến thành chính kẻ mà tôi căm thù nhất.”* Có vẻ như anh ta đã trút hết nỗi niềm tội lỗi đó trước mặt Lauren, và con ả hẳn đã bắn cho anh ta một tin nhắn đầy ẩn ý qua chiếc điện thoại nắp gập màu hồng mà anh ta sắm riêng cho ả, kiểu thông điệp “chúng ta cần nói chuyện nghiêm túc” khiến Simon phải sống trong nơm nớp dằn vặt cho tới tận thời khắc hai đứa giáp mặt. Và rồi, phải công nhận Lauren quá đỗi cao tay: ả bảo rằng hai đứa sẽ chẳng còn mang danh kẻ ngoại tình nữa nếu chịu bước vào lễ đường thành hôn!
+Thế nhưng chút lương tri sót lại của Simon vẫn đang vùng vẫy kháng cự. Trong dòng nhật ký ngày 12 tháng Chín, anh ta chua xót nhắc lại chuyện Teddy từng phản bội mẹ anh ta ra sao, và giờ đây bản thân anh ta đang trượt dài trên đúng vết xe đổ nhơ nhớp ấy thế nào: *“Tôi đã biến thành chính kẻ mà tôi căm thù nhất.”* Có vẻ như anh ta đã trút hết nỗi niềm tội lỗi đó trước mặt Lauren, và con ả hẳn đã bắn cho anh ta một tin nhắn đầy ẩn ý qua chiếc điện thoại màu hồng mà anh ta sắm riêng cho ả, kiểu thông điệp “chúng ta cần nói chuyện nghiêm túc” khiến Simon phải sống trong nơm nớp dằn vặt cho tới tận thời khắc hai đứa giáp mặt. Và rồi, phải công nhận Lauren quá đỗi cao tay: ả bảo rằng hai đứa sẽ chẳng còn mang danh kẻ ngoại tình nữa nếu chịu bước vào lễ đường thành hôn!
 
 Nước cờ quá cao tay, hỡi cô nàng Lauren. Ả treo lơ lửng Simon suốt một đêm dài trước viễn cảnh vuột mất người tình trong mộng, ép anh ta phải tự gặm nhấm nỗi sợ hãi tột cùng nếu một mai vắng bóng ả, rồi sau đó mới khéo léo mớm ra ý tưởng kết hôn, khiến gã đàn ông ngộ nhận rằng sáng kiến ấy thực chất là do chính bộ óc của mình nghĩ ra.
 

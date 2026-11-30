@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEENTháng Mười*
-
 # 56
 
 **Christian**

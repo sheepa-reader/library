@@ -1,5 +1,3 @@
-*NHỮNG NGÀY TRƯỚC HALLOWEEN*
-
 # 71
 
 **Vicky**
@@ -76,7 +74,7 @@ Gã thở hắt ra một hơi. “Chắc tầm sáu giờ rưỡi tôi sẽ có 
 
 “Tôi biết rồi. Tôi tự liệu được.”
 
-“Và đúng bảy giờ, lũ trẻ có thể sẽ ùa ra gào toáng lên ‘Halloween vui vẻ’...”
+“Và đúng bảy giờ, mọi người có thể sẽ thò đầu ra ngoài hô lớn ‘Halloween vui vẻ’...”
 
 “Tôi biết rồi, Vicky. Vài phút trước bảy giờ. Nhưng nhỡ đâu lúc đó có những đứa trẻ khác cũng đang lảng vảng ở đó thì sao? Lũ nhóc đi xin kẹo ấy?”
 

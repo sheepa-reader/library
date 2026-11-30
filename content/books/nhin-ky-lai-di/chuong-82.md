@@ -1,5 +1,3 @@
-*HALLOWEEN*
-
 # 77
 
 **Simon**

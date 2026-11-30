@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 102
 
 **Vicky**
@@ -8,7 +6,7 @@ Tôi chỉ có thể cố kéo dài thời gian bữa tối đến mức đó m�
 
 Mà thực tình thì cũng chẳng có mấy điều cần phải chuẩn bị quá cầu kỳ. Cứ việc dứt khoát phủ nhận sạch trơn mọi sự, và nếu cơ quan điều tra dồn ép đến chân tường, tôi sẽ lập tức viện quyền im lặng từ chối trả lời.
 
-*Đêm Halloween tôi ở đâu ư, thưa ngài sĩ quan? Ồ, tôi ở lì trong căn hộ thuê tại Delavan, Wisconsin, bận rộn mở cửa phát kẹo cho lũ trẻ con trong vùng. Tôi cất chiếc điện thoại cá nhân nằm yên vị ở đó, đúng theo thói quen thường nhật. Tôi không bật tính năng phát trực tuyến thâu đêm các tập phim trên ứng dụng Netflix như Simon, thế nhưng thiết bị của tôi vẫn luôn hiện diện tại căn phòng đó. Nó liên tục định kỳ gửi tín hiệu kết nối tới cột sóng viễn thông gần nhất, tối thiểu cũng vài lần mỗi giờ, dẫu chỉ là để tự động đồng bộ và làm mới dữ liệu nền.*
+*Đêm Halloween tôi ở đâu ư, thưa ngài sĩ quan? Ồ, tôi ở lì trong căn hộ thuê tại Delavan, Wisconsin, bận rộn mở cửa phát kẹo cho lũ trẻ con trong vùng. Tôi cất chiếc điện thoại cá nhân nằm yên vị ở đó, theo đúng kế hoạch. Tôi không bật tính năng phát trực tuyến thâu đêm các tập phim trên ứng dụng Netflix như Simon, thế nhưng thiết bị của tôi vẫn luôn hiện diện tại căn phòng đó. Nó liên tục định kỳ gửi tín hiệu kết nối tới cột sóng viễn thông gần nhất, tối thiểu cũng vài lần mỗi giờ, dẫu chỉ là để tự động đồng bộ và làm mới dữ liệu nền.*
 
 *Christian Newsome ư? Tôi chưa từng nghe thấy cái tên ấy bao giờ. Nick Caracci à? Hoàn toàn xa lạ, chẳng gợi chút liên tưởng nào.*
 
@@ -118,7 +116,7 @@ Thế nhưng anh ấy chưa từng một lời ghét bỏ khi tôi gào lên r�
 
 Và tôi đã sẵn sàng thực thi bản án tử hình đó. Tôi từng nín thở chờ đợi suốt mùa hè vừa qua. Theo kế hoạch sơ khai ban đầu của tôi: vào mùa hè, tôi sẽ mò sang Chicago, vờ như tình cờ chạm mặt Nick trong một quán bar sang trọng và dùng nhan sắc dẫn dụ hắn đưa tôi về căn hộ của gã. Bằng như kế hoạch đó thất bại, tôi sẽ tìm kiếm phương thức khác dứt khoát hơn.
 
-Thế rồi Simon bất thần nhìn thấy bóng dáng Lauren lướt qua trên đường phố Chicago vào tháng Năm năm ngoái, và kế hoạch trả thù đơn độc nhỏ bé của tôi nhắm vào việc cắt cổ con quái vật đó đã lập tức được nâng cấp, chuyển hóa thành một bàn cờ liên hoàn phức tạp hơn gấp bội phần cốt để cả hai chúng tôi cùng tìm thấy sự thanh thản vĩnh hằng.
+Thế rồi Simon bất thần nhìn thấy bóng dáng Lauren lướt qua trên đường phố Chicago vào tháng Năm vừa qua, và kế hoạch trả thù đơn độc nhỏ bé của tôi nhắm vào việc cắt cổ con quái vật đó đã lập tức được nâng cấp, chuyển hóa thành một bàn cờ liên hoàn phức tạp hơn gấp bội phần cốt để cả hai chúng tôi cùng tìm thấy sự thanh thản vĩnh hằng.
 
 Liệu đôi tôi rồi có thực sự chạm tay vào sự bình yên thanh thản hay không? Liệu bản thân tôi có tìm thấy sự cứu rỗi?
 

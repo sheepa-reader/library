@@ -7699,9 +7699,22 @@
       },
       {
         "id": "chuong-111",
-        "title": "Chương 108",
+        "title": "Chú Thích",
         "part": "",
-        "path": "content/books/nhin-ky-lai-di/chuong-111.md"
+        "path": "content/books/nhin-ky-lai-di/chuong-111.md",
+        "noDropcap": true
+      },
+      {
+        "id": "chuong-112",
+        "title": "Lời Cảm Ơn",
+        "path": "content/books/nhin-ky-lai-di/chuong-112.md",
+        "noDropcap": true
+      },
+      {
+        "id": "chuong-113",
+        "title": "Về Tác Giả",
+        "path": "content/books/nhin-ky-lai-di/chuong-113.md",
+        "noDropcap": true
       }
     ],
     "publishedAt": "2026-11-06",

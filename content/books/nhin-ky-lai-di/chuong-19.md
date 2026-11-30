@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEEN - Tháng Tám*
-
 # 15
 
 **Vicky**
@@ -54,9 +52,9 @@ Tôi tựa lưng vào nệm ghế êm ái, thong thả vắt chéo chân. Quả 
 
 “Một quyết định rất cá tính.”
 
-“Nhưng tôi mới là người nắm toàn quyền định đoạt các quyết sách tài chính đối với số tiền đó,” tôi nói chắc nịch. “Chí ít là trong vòng mười tuần nữa, tôi sẽ chính thức nắm quyền sinh quyền sát trong tay. Và tôi muốn mọi kế hoạch phải được chuẩn bị sẵn sàng ngay khi thời khắc ấy điểm.”
+“Nhưng tôi mới là người nắm toàn quyền định đoạt các quyết sách tài chính đối với số tiền đó,” tôi nói chắc nịch. “Chí ít là trong vòng mười hai tuần nữa, tôi sẽ chính thức nắm quyền sinh quyền sát trong tay. Và tôi muốn mọi kế hoạch phải được chuẩn bị sẵn sàng ngay khi thời khắc ấy điểm.”
 
-Gã thoáng khựng lại một nhịp rất ngắn. Bộ óc sắc sảo của gã dường như chưa bắt kịp các mắt xích. “Có biến cố gì đặc biệt sẽ diễn ra sau mười tuần nữa sao?”
+Gã thoáng khựng lại một nhịp rất ngắn. Bộ óc sắc sảo của gã dường như chưa bắt kịp các mắt xích. “Có biến cố gì đặc biệt sẽ diễn ra sau mười hai tuần nữa sao?”
 
 “Chúng tôi sẽ chính thức cán mốc kỷ niệm mười năm ngày cưới. Đúng vào ngày mùng ba tháng Mười một tới đây. Khi ấy, tôi sẽ chính thức chạm tay vào khối tài sản đó.”
 
@@ -92,7 +90,7 @@ Gã im lặng không đáp, nhưng sự sắc sảo của một kẻ sành sỏi
 
 “Suốt ngần ấy năm chung sống, em vẫn không tài nào lay chuyển được ác cảm của cha Simon dành cho mình sao?” gã mỉm cười đầy ẩn ý, cất giọng hỏi.
 
-“Ồ, ông già của Simon đã đi chầu Diêm vương từ trước cả ngày chúng tôi dắt nhau vào lễ đường rồi.”
+“Ồ, ông già của Simon đã qua đời từ trước cả ngày chúng tôi dắt nhau vào lễ đường rồi.”
 
 “À, thật đáng tiếc cho ông cụ. Và giờ thì em đã kiên cường đi hết chặng đường mười năm,” gã gật gù. “Hay chính xác hơn là sẽ cán đích trọn vẹn mười năm, vào ngày mùng ba tháng Mười một tới đây.”
 
@@ -120,7 +118,7 @@ Christian Newsome tuyệt nhiên không vội vã mở miệng đáp lời ngay.
 
 “Luôn có những phương thức nghiệp vụ đặc biệt để biến tham vọng đó của em thành hiện thực một cách trơn tru, chuẩn xác là như vậy,” gã hạ thấp giọng, đầy vẻ mê hoặc. “Và từ giờ, em cứ thoải mái gọi tôi là Christian.”
 
-Tôi đảo mắt nhìn quanh căn phòng làm việc sang trọng lần cuối: những bảng điện tử chớp nháy liên hồi phản ánh nhịp đập của các thị trường tài chính toàn cầu, những tấm bằng danh dự đóng khung từ Harvard, những chứng chỉ hành nghề sáng loáng của các cơ quan quản lý liên bang. Tất cả những gã đàn ông thuộc giới tài phiệt này thoạt nhìn đều mang những nét tương đồng đến kỳ lạ.
+Tôi đảo mắt nhìn quanh căn phòng làm việc sang trọng lần cuối: những bảng điện tử chớp nháy liên hồi phản ánh nhịp đập của các thị trường tài chính toàn cầu, những tấm bằng danh dự đóng khung từ Harvard, những chứng chỉ hành nghề sáng loáng của các cơ quan quản lý của bang. Tất cả những gã đàn ông thuộc giới tài phiệt này thoạt nhìn đều mang những nét tương đồng đến kỳ lạ.
 
 Thế nhưng gã đàn ông trước mặt tôi này dứt khoát không hề tầm thường như đám đông ngoài kia.
 

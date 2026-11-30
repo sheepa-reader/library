@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEENTháng Chín*
-
 # 39
 
 **Simon**
@@ -8,7 +6,7 @@ Sáng thứ Hai. Tôi thức giấc trong căn phòng quạnh quẽ một mình.
 
 Mà này, đó cũng chính là một trong những lý do khiến tôi yêu thương cô ấy.
 
-Mẹ tôi sinh thời chắc hẳn sẽ rất quý cô. Bà sẽ chẳng bận lòng trước những nét gai góc, phong trần của Vicky. Bà sẽ ngưỡng mộ sự bộc trực, không kiêng dè của cô ấy. Mẹ luôn nói thẳng những điều mình nghĩ, đôi khi quá mức thẳng thừng đến nỗi tự chuốc lấy bất lợi về phần mình. Cha tôi từng kể lại giai thoại về mẹ tại hãng luật danh tiếng quy tụ tới chín trăm luật sư mà bà đầu quân ngay sau khi tốt nghiệp trường luật năm 1979, nơi mà cả công ty chỉ có vỏn vẹn sáu bóng hồng. Mẹ thường đứng ra tổ chức các sự kiện kết nối phụ nữ: những bữa ăn trưa thân mật, những chầu bia sau giờ làm, một mạng lưới hỗ trợ không chính thức. Có lần vào thuở ban đầu, một luật sư thành viên kỳ cựu cầm tờ rơi do bà in ấn, rồi bĩu môi lẩm bẩm thành tiếng: “‘Đêm của chị em’ ư? Sao chẳng thấy có đêm nào dành cho cánh đàn ông nhỉ?” (Đến đoạn này của câu chuyện, mẹ tôi luôn chen ngang đính chính rằng chẳng phải ngẫu nhiên mà lời xách mé đó lại được buông ra ngay lúc bà đang đứng sát bên ngoài hành lang.) Không ngoài dự đoán của bất kỳ ai từng hiểu tính mẹ, bà đốp lại ngay tắp lự: “Đêm nào ở cái chốn này mà chẳng là đêm của cánh đàn ông các ông chứ.”
+Mẹ tôi sinh thời chắc hẳn sẽ rất quý cô. Bà sẽ chẳng bận lòng trước những nét gai góc, phong trần của Vicky. Bà sẽ ngưỡng mộ sự bộc trực, không kiêng dè của cô ấy. Mẹ luôn nói thẳng những điều mình nghĩ, đôi khi quá mức thẳng thừng đến nỗi tự chuốc lấy bất lợi về phần mình. Cha tôi từng kể lại giai thoại về mẹ tại hãng luật danh tiếng quy tụ tới chín trăm luật sư mà bà đầu quân ngay sau khi tốt nghiệp trường luật năm 1980, nơi mà cả công ty chỉ có vỏn vẹn sáu bóng hồng. Mẹ thường đứng ra tổ chức các sự kiện kết nối phụ nữ: những bữa ăn trưa thân mật, những chầu bia sau giờ làm, một mạng lưới hỗ trợ không chính thức. Có lần vào thuở ban đầu, một luật sư thành viên kỳ cựu cầm tờ rơi do bà in ấn, rồi bĩu môi lẩm bẩm thành tiếng: “‘Đêm của chị em’ ư? Sao chẳng thấy có đêm nào dành cho cánh đàn ông nhỉ?” (Đến đoạn này của câu chuyện, mẹ tôi luôn chen ngang đính chính rằng chẳng phải ngẫu nhiên mà lời xách mé đó lại được buông ra ngay lúc bà đang đứng sát bên ngoài hành lang.) Không ngoài dự đoán của bất kỳ ai từng hiểu tính mẹ, bà đốp lại ngay tắp lự: “Đêm nào ở cái chốn này mà chẳng là đêm của cánh đàn ông các ông chứ.”
 
 “Đừng bao giờ mở miệng trừ phi con thực sự có điều đáng để nói,” mẹ thường căn dặn tôi trong những cuộc trò chuyện lúc đắp chăn ru tôi ngủ. “Nhưng một khi con đã quyết định cất tiếng, hãy nói đúng những gì con nghĩ, nghĩ thật chín chắn những gì con nói, và luôn trong tư thế sẵn sàng bảo vệ lập trường của mình. Nếu con không thể đứng vững để bảo vệ góc nhìn của bản thân, thì ngay từ đầu đó đã chẳng phải là một quan điểm ra hồn rồi.”
 
@@ -20,7 +18,7 @@ Khoảng chín giờ rưỡi, tôi tản bộ dọc theo lối đi dạo hướn
 
 Tôi mua một ly cà phê Starbucks rồi ngồi xuống một góc sảnh tòa nhà. Tôi bật nguồn chiếc điện thoại bí mật và bấm gửi một dòng tin nhắn:
 
-*Chào buổi sáng tốt lành nhé, cô bé.*
+*Chào buổi tối tốt lành nhé, cô bé.*
 
 Em không hồi đáp. Tôi kiên nhẫn gửi thêm một tin nữa:
 
@@ -52,7 +50,7 @@ Giờ ngẫm lại, lẽ dĩ nhiên, chẳng khó khăn gì để bóc trần c�
 
 Nếu khoảng thời gian đọa đày trước giờ vào lớp chưa đủ “thỏa mãn”, gã sẽ tiếp tục lùng sục tôi vào giờ nghỉ trưa. Gã sẽ sừng sững bước tới bàn tôi trong nhà ăn rồi tiện tay xoa đầu tôi như nựng một con cún. Ngày nào trong phần ăn trưa của tôi cũng có một chai nước điện giải Gatorade mát lạnh. Mẹ tôi đang tìm mọi cách giúp đứa con trai còi cọc tăng cân. “Mày đâu có tiếc tao, đúng không Mini-Me?” gã buông một câu xấc xược rồi giật phắt chai Gatorade khỏi mặt bàn. Một ngày nọ, để đối phó với màn cướp bóc thường nhật này, tôi lén mang thêm chai thứ hai để phần mình, nhưng gã cũng thản nhiên nẫng luôn cả chai đó đút túi. “Chắc hôm nay là sinh nhật tao rồi,” gã cười hềnh hệch. Những đứa bạn ngồi chung bàn với tôi, đa phần cũng là những học sinh năm nhất nhút nhát, chỉ biết cắm mặt nhìn đi chỗ khác. Chẳng có lấy một kẻ dám mở miệng can ngăn hay an ủi tôi một lời. Bọn chúng hiểu rõ rằng nếu rơi vào tình cảnh của tôi, chúng cũng sẽ hành xử y hệt: tức là câm nín không làm gì cả.
 
-Mitchell từng là một trong những vị vua không ngai của ngôi trường này. Các tuyển trạch viên đại học từ khắp nơi đổ về theo dõi gã thi đấu vật để chiêu mộ nhân tài. Thế nhưng rốt cuộc, hào quang ấy chẳng dẫn gã tới đâu. Gã tự tay phá hỏng một giải đấu sinh tử rồi sau đó vướng vào vòng lao lý vì tội hành hung, suýt chút nữa thì phải bóc lịch trong nhà tù liên bang.
+Mitchell từng là một trong những vị vua không ngai của ngôi trường này. Các tuyển trạch viên đại học từ khắp nơi đổ về theo dõi gã thi đấu vật để chiêu mộ nhân tài. Thế nhưng rốt cuộc, hào quang ấy chẳng dẫn gã tới đâu. Gã tự tay phá hỏng một giải đấu sinh tử rồi sau đó vướng vào vòng lao lý suýt chút nữa thì phải vào tù.
 
 Thế nên có lẽ trên cõi đời này thực sự có luật hoa quả báo ứng. Có lẽ tôi nên buông bỏ để quá khứ ngủ yên. Thế nhưng mỗi lần đầu ngón tay chạm vào vết sẹo dài trên gò má trái, bóng ma của gã lại trỗi dậy, mồn một trong tâm trí tôi.
 
@@ -60,7 +58,7 @@ Thế nên có lẽ trên cõi đời này thực sự có luật hoa quả báo
 
 Hơn bảy giờ tối một chút, tôi rời trường luật và hoàn thành lộ trình chạy bộ năm dặm hướng tới Wicker Park. Tôi dừng chân nơi con hẻm tĩnh mịch nằm kẹp giữa khoảng sân sau của quán bar Viva Mediterránea và dãy nhà chung cư cao cấp ở con phố kế bên. Tối nay trời giăng mưa lất phất, cái lạnh đầu thu đang chực chờ trêu ngươi, đủ sức làm vơi đi sự cuồng nhiệt thường thấy nơi khoảng sân ngoài trời của quán Viva; dẫu vậy vẫn có vài thực khách khoác áo gió mỏng và áo len dệt đứng bên ngoài nhâm nhi cocktail, cố bám víu lấy những dư vị ấm áp cuối cùng của mùa hè vừa trôi qua.
 
-Đúng tám giờ tối, tôi móc chiếc điện thoại sim rác màu xanh lá từ trong túi ra và bấm gửi đi một tin nhắn:
+Đúng tám giờ tối, tôi móc chiếc điện thoại sim rác màu xanh lá từ trong túi ra, lắp thẻ SIM vào và bấm gửi đi một tin nhắn:
 
 *Chào buổi sáng tốt lành nhé, cô bé.*
 

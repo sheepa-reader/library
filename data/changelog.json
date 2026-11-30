@@ -1,5 +1,16 @@
 [
   {
+    "id": "log-20261130-03",
+    "timestamp": "2026-11-30T12:00:00+07:00",
+    "bookId": "nhin-ky-lai-di",
+    "bookTitle": "Nhìn Kỹ Lại Đi",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Kiểm định đối chiếu bản gốc & sửa lỗi toàn diện tác phẩm Nhìn Kỹ Lại Đi (Look Closer)",
+    "description": "Khắc phục triệt để các lỗi kỹ thuật EPUB (mục lục NCX/NAV, bổ sung Chương 43, Lời Cảm Ơn & Về Tác Giả), khôi phục các câu thoại/tiêu đề POV bị sót (Ch 5, 65, 94), loại bỏ các đoạn bịa đặt ngoài nguyên tác, và chuẩn hóa toàn bộ số liệu, mốc thời gian, họ nhân vật (Vicky Townsend) cùng thuật ngữ điều tra (AFIS) trên cả bản EPUB tải về và hệ thống đọc online."
+  },
+  {
     "id": "log-20261130-02",
     "timestamp": "2026-11-30T09:56:00+07:00",
     "bookId": "canh-tay-nhan-su",

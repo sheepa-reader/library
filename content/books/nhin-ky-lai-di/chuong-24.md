@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEEN - Tháng Tám*
-
 # 19
 
 **Vicky**
@@ -52,7 +50,7 @@ Mười hai năm trước…
 
 Ôi lạy Chúa tôi. Thôi xong thật rồi.
 
-“Năm 2010 định mệnh! Tôi tin chắc manh mối ấy có liên quan mật thiết đến một phiên điều trần của đại bồi thẩm đoàn nhằm điều tra vụ sát hại dã man một nhân vật cộm cán—”
+“Năm 2010 định mệnh! Tôi tin chắc manh mối ấy có liên quan mật thiết đến một phiên điều trần của đại bồi thẩm đoàn[7] nhằm điều tra vụ sát hại dã man một nhân vật cộm cán—”
 
 “Này!” Tôi lao tới chộp chặt lấy hai bả vai anh, áp trán mình ghì chặt vào trán anh để kéo anh về thực tại. “Hạ giọng xuống ngay! Anh muốn cả cái khu phố này nghe thấy hết hay sao hả?”
 
@@ -114,11 +112,11 @@ Hai chúng tôi chầm chậm đung đưa theo nhịp điệu của gió đêm. 
 
 Simon thực sự xứng đáng có được một người phụ nữ nhìn anh bằng ánh mắt tôn sùng, đắm đuối như cái cách mẹ anh từng dành trọn cho cha anh thuở nào. Anh xứng đáng nhận được nhiều hơn, rất nhiều so với những gì một người đàn bà gai góc, toan tính như tôi có thể trao cho anh.
 
-“Cho đến tận bây giờ anh vẫn không tài nào hiểu nổi vì sao năm xưa mẹ lại có thể si mê ông ta đến mức mù quáng như vậy,” anh nghẹn ngào tâm sự. “Thuở còn là một đứa trẻ vô tư, em sẽ chẳng thể nào nhận thức được, ý anh là, trong mắt con trẻ thì họ đơn thuần chỉ là cha mẹ mình mà thôi. Nhưng giờ đây khi đã trưởng thành và nhìn lại, mẹ thông tuệ và tài giỏi gấp hàng chục lần ông ta về mọi mặt, vậy mà lạy Chúa tôi, bà lại tôn sùng ông ta đến mức tôn giáo. Ông ta từng là cả thế giới thiêng liêng đối với bà. Thế rồi cái ngày ông ta… cái khoảnh khắc ông ta bội phản…”
+“Cho đến tận bây giờ anh vẫn không tài nào hiểu nổi vì sao năm xưa mẹ lại có thể si mê ông ta đến mức mù quáng như vậy,” anh nghẹn ngào tâm sự. “Thuở còn là một đứa trẻ vô tư, em sẽ chẳng thể nào nhận thức được, ý anh là, trong mắt con trẻ thì họ đơn thuần chỉ là cha mẹ mình mà thôi. Nhưng giờ đây khi đã trưởng thành và nhìn lại, mẹ thông tuệ và tài giỏi gấp hàng chục lần ông ta về mọi mặt, vậy mà lạy Chúa tôi, bà lại tôn sùng ông ta đến mức tôn giáo. Ông ta từng là cả thế giới thiêng liêng đối với bà. Thế rồi cái ngày ông ta… cái khoảnh khắc ông ta…”
 
 “Em hiểu rồi mà,” tôi thì thầm vỗ về. “Em hiểu hết mà anh.”
 
-“Cú đâm sau lưng ấy đã quật ngã bà hoàn toàn. Em có hiểu được cảm giác ấy không? Nó đã… bóp chết linh hồn bà một cách tàn nhẫn.”
+“Chuyện đó đã quật ngã bà hoàn toàn. Em có hiểu được cảm giác ấy không? Nó đã… bóp chết linh hồn bà một cách tàn nhẫn.”
 
 Và cái chết tâm hồn ấy dường như cũng đã bóp nghẹt luôn cả cuộc đời của Simon, hệt như ngay khoảnh khắc này đây, khi anh đang cắn chặt môi nuốt từng giọt nước mắt đắng cay vào sâu trong lòng.
 
@@ -164,7 +162,7 @@ Quả thực chỉ có một kẻ tồi tệ, đểu giả đến tận xương 
 
 Và dĩ nhiên, văn bản còn cất giấu điều khoản cứu cánh tiếp theo:
 
-*Trong và chỉ trong trường hợp SIMON cùng VỢ/CHỒNG duy trì cuộc hôn nhân hợp pháp liên tục trọn vẹn trong thời hạn mười (10) năm, đồng thời không có bất kỳ đơn yêu cầu chấm dứt hôn nhân hoặc ly thân nào được nộp bởi SIMON hoặc VỢ/CHỒNG trong suốt thời gian nêu trên, toàn bộ các hạn chế về việc chi tiêu và thụ hưởng hoa lợi tại khoản (a) trên đây sẽ mặc nhiên chấm dứt hiệu lực thi hành.*
+*Trong và chỉ trong trường hợp SIMON cùng VỢ/CHỒNG duy trì cuộc hôn nhân hợp pháp liên tục trọn vẹn trong thời hạn mười (10) năm, đồng thời không có bất kỳ đơn yêu cầu chấm dứt hôn nhân nào được nộp bởi SIMON hoặc VỢ/CHỒNG trong suốt thời gian nêu trên, toàn bộ các hạn chế về việc chi tiêu và thụ hưởng hoa lợi tại khoản (a) trên đây sẽ mặc nhiên chấm dứt hiệu lực thi hành.*
 
 Nói toạc móng heo ra là: nếu một ả đàn bà như mày chịu ngoan ngoãn phục tùng làm “vợ hiền dâu thảo” của Simon suốt mười năm ròng rã, và nếu không có bên nào đâm đơn ly dị trong suốt cả một thập kỷ đằng đẵng ấy, thì đến lúc đó mày mới được phép nhúng bàn tay bẩn thỉu, tham lam của mình vào mớ gia sản kếch xù kia. Bởi lẽ chỉ khi ấy mày mới được công nhận là “xứng đáng” với từng đồng bạc, hỡi cô “vợ hợp pháp”!
 
@@ -198,13 +196,13 @@ Con bé gật đầu thút thít, nước mắt lăn dài lã chã trên gò má
 
 “Này con yêu, con đâu thể giấu bố chuyện thiêng liêng này mãi được. Bố con cũng là người lớn, bố thừa hiểu ngày trọng đại này của con gái rồi sẽ tới mà.”
 
-Phải rồi, bố con bé, anh rể Adam của tôi, thừa hiểu rằng một đứa con gái bước vào tuổi dậy thì sẽ phải đối mặt với kỳ kinh nguyệt đầu đời. Thế nhưng trong một căn nhà trống trải vắng bóng bàn tay phụ nữ, anh ta luôn sống trong nỗi khiếp đảm tột cùng trước khoảnh khắc này. Đàn ông các người thì hiểu được cái quái gì về những biến đổi thiêng liêng và phức tạp trong cơ thể của một người phụ nữ cơ chứ.
+Phải rồi, bố con bé, anh rể cũ Adam của tôi, thừa hiểu rằng một đứa con gái bước vào tuổi dậy thì sẽ phải đối mặt với kỳ kinh nguyệt đầu đời. Thế nhưng trong một căn nhà trống trải vắng bóng bàn tay phụ nữ, anh ta luôn sống trong nỗi khiếp đảm tột cùng trước khoảnh khắc này. Đàn ông các người thì hiểu được cái quái gì về những biến đổi thiêng liêng và phức tạp trong cơ thể của một người phụ nữ cơ chứ.
 
 “Khi nào dì… khi nào thì dì mới về với tụi con?” Giọng con bé nghẹn ngào trong tiếng nấc.
 
 “Cuối tuần này dì sẽ về thăm các con ngay, con yêu nhé, chịu không nào? Chiều tối thứ Sáu dì sẽ lái xe về rồi ở lại trọn vẹn cả hai ngày cuối tuần với hai đứa luôn.”
 
-“Dạ vâng,” con bé sụt sịt quệt nước mắt, “nhưng bao giờ… bao giờ thì dì mới dọn về ở hẳn với bố con tụi con cơ?”
+“Dạ vâng,” con bé sụt sịt quệt nước mắt, “nhưng bao giờ… bao giờ thì dì mới dọn về ở hẳn cơ?”
 
 Ồ, câu hỏi định mệnh ấy… “Tháng Mười Một tới con nhé,” tôi hạ giọng, ánh mắt trĩu nặng toan tính. “Con nhớ lời dì dặn rồi mà, dì đã bảo—”
 

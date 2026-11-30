@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEENTháng Chín*
-
 # 34
 
 **Christian**
@@ -48,7 +46,7 @@ Cô lại nổi hứng muốn tiếp tục rồi. Lần này, chúng tôi sẽ l
 
 Tàn cuộc, Vicky thong thả rảo mắt ngắm nghía khắp căn hộ của tôi, nét mặt lộ rõ vẻ trầm ngâm toan tính.
 
-Tôi đâu có sở hữu cơ ngơi này. Tôi chỉ là khách thuê, dẫu tôi chẳng đời nào hé nửa lời cho Vicky biết. Khi chuyển về Chicago hồi mùa hè vừa qua, tôi thấy việc vung tiền mua đứt một căn nhà vào lúc này là nước đi thiếu khôn ngoan. Tôi biết thừa mình sẽ không cắm rễ ở đây quá lâu, vả lại trong tay tôi khi ấy chỉ còn vỏn vẹn khoảng một triệu đô-la phòng thân, và nguyên tắc của tôi là phải duy trì tối đa lượng tài sản có tính thanh khoản cao. Thuê một căn penthouse lộng lẫy tại một khu phố đắt đỏ bậc nhất thành phố, tôi tự định đoạt như thế, bởi dẫu giá thuê có bị bóp chẹt cắt cổ đi chăng nữa thì nó cũng chỉ là chi phí ngắn hạn phục vụ cho phi vụ béo bở.
+Tôi đâu có sở hữu cơ ngơi này. Tôi chỉ là khách thuê, dẫu tôi chẳng đời nào hé nửa lời cho Vicky biết. Khi chuyển về Chicago hồi mùa hè vừa qua, tôi thấy việc vung tiền mua đứt một căn nhà vào lúc này là nước đi thiếu khôn ngoan. Tôi biết thừa mình sẽ không cắm rễ ở đây quá lâu, vả lại trong tay tôi khi ấy chỉ còn vỏn vẹn khoảng một triệu đô-la phòng thân, và nguyên tắc của tôi là phải duy trì tối đa lượng tài sản có tính thanh khoản cao. Thuê một căn hộ thật đẹp tại một khu phố đắt đỏ bậc nhất thành phố, tôi tự định đoạt như thế, bởi dẫu giá thuê có bị bóp chẹt cắt cổ đi chăng nữa thì nó cũng chỉ là chi phí ngắn hạn phục vụ cho phi vụ béo bở.
 
 Tuy nhiên, dù căn hộ này có sang trọng đến đâu, nó vẫn chưa đạt tới tầm vóc của một tài phiệt siêu giàu. Hồ sơ lý lịch của tôi vẽ nên một huyền thoại đầu tư kiếm về hàng trăm triệu đô-la từ các thương vụ mạo hiểm táo bạo, nên một căn hộ chung cư cao cấp thế này xem ra có phần hơi khiêm tốn. Chiêu bài quen thuộc của tôi là giải thích rằng mình dồn hầu hết nguồn vốn vào các danh mục đầu tư đang sinh lời khủng, nghĩa là tôi tự bỏ tiền túi vào chính những dự án mình chào mời cho khách hàng, một đòn tâm lý bán hàng đỉnh cao khiến bất kỳ ai cũng phải ngả mũ tin tưởng.
 
@@ -72,7 +70,7 @@ Chắc chắn trăm phần trăm là cô ả rồi. Vậy ra cô ta đã có m�
 
 Thế nhưng giờ đây, việc cô chủ động ướm hỏi về dự định tương lai của tôi? Đó là cách Vicky ngầm thử thách xem tôi có tính đường dài hay không. Cô đang mường tượng về một cuộc sống chung bên cạnh tôi. Cô quá giảo hoạt để nói toạc móng heo ra, nhưng trong đầu cô đang tính toán đến nước cờ đó. Và chính viễn cảnh ấy lại khiến cô thấy bất an. Việc của tôi lúc này là phải củng cố niềm tin tuyệt đối nơi cô.
 
-“Điều tuyệt vời nhất trong công việc của anh,” tôi bảo, “là anh có thể làm việc ở bất cứ xó xỉnh nào trên thế giới. Ngồi ở đây, bay tới Manhattan hay thảnh thơi vùi chân vào cát ấm ở bờ biển Monterrey vừa ngắm sóng vừa khớp lệnh. Anh từng nghĩ đến chuyện dọn sang Paris, hoặc mua một điền trang ở vùng Tuscany thơ mộng. Nhưng có lẽ anh vẫn sẽ chọn ở lại Mỹ để tiện bề nắm bắt các xung động thị trường, bởi điều hành từ xa bao giờ cũng có độ trễ. Cơ mà ai biết trước được chữ ngờ chứ?”
+“Điều tuyệt vời nhất trong công việc của anh,” tôi bảo, “là anh có thể làm việc ở bất cứ xó xỉnh nào trên thế giới. Ngồi ở đây, bay tới Manhattan hay thảnh thơi vùi chân vào cát ấm ở bờ biển Monterey vừa ngắm sóng vừa khớp lệnh. Anh từng nghĩ đến chuyện dọn sang Paris, hoặc mua một điền trang ở vùng Tuscany thơ mộng. Nhưng có lẽ anh vẫn sẽ chọn ở lại Mỹ để tiện bề nắm bắt các xung động thị trường, bởi điều hành từ xa bao giờ cũng có độ trễ. Cơ mà ai biết trước được chữ ngờ chứ?”
 
 Cô chăm chú dõi theo từng biểu cảm của tôi trong lúc tôi vờ buông những lời đó một cách bâng quơ và thong thả kéo khóa quần. Tôi luôn cố tình trì hoãn việc mặc áo lâu nhất có thể, bởi tôi biết phụ nữ chết mê chết mệt những múi cơ bụng săn chắc của mình.
 

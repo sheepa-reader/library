@@ -1,12 +1,10 @@
-*TRƯỚC NGÀY HALLOWEENTháng Mười*
-
 # 51
 
 **Thứ Bảy, ngày 22 tháng 10 năm 2022**
 
 Em muốn dành trọn hai ngày cuối tuần để suy nghĩ thấu đáo, Lauren à, và anh cũng đã tự vắt kiệt tâm can mình để đắn đo. Anh đã hạ quyết tâm sẽ chứng minh cho em thấy em quý giá đối với đời anh đến nhường nào. Anh sẽ chiều theo mọi điều em đòi hỏi. Anh sẽ đâm đơn ly dị ngay lập tức, dứt khoát trước ngày 3 tháng 11. Nước cờ này sẽ tước đoạt hoàn toàn quyền yêu sách chia chác tài sản hôn nhân của Vicky đối với khối tài sản đó.
 
-Lòng anh đang cồn cào nôn nóng muốn thổ lộ điều này với em biết bao. Giá như anh có thể giãi bày cùng em ngay lúc này. Nhưng anh biết cuối tuần này em đã lên Wisconsin, và anh biết em sẽ chẳng đời nào mang theo chiếc điện thoại nắp gập màu hồng bên mình. Thế nên anh đành cắn răng chờ đợi tới sáng thứ Hai vậy. Anh không thể đợi chờ thêm được nữa để bắt đầu cuộc đời mới bên em.
+Lòng anh đang cồn cào nôn nóng muốn thổ lộ điều này với em biết bao. Giá như anh có thể giãi bày cùng em ngay lúc này. Nhưng anh biết cuối tuần này em đã lên Wisconsin, và anh biết em sẽ chẳng đời nào mang theo chiếc điện thoại màu hồng bên mình. Thế nên anh đành cắn răng chờ đợi tới sáng thứ Hai vậy. Anh không thể đợi chờ thêm được nữa để bắt đầu cuộc đời mới bên em.
 
 **Chủ Nhật, ngày 23 tháng 10 năm 2022**
 

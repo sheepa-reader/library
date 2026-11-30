@@ -1,5 +1,3 @@
-*NHỮNG NGÀY TRƯỚC HALLOWEEN*
-
 # 65
 
 **Vicky**
@@ -44,7 +42,9 @@ Tôi khẽ nhíu mày, làm bộ như thể bản thân đang vô cùng đau đ�
 
 *Tôi đã chuẩn bị sẵn sàng từ tám kiếp rồi, anh bạn à.*
 
-“Tôi chưa sẵn sàng đối mặt đâu. Lạy Chúa tôi, thế thì khác nào thảm họa diệt vong cơ chứ.”
+“Em phải chuẩn bị tinh thần để cảnh sát thẩm vấn đấy.”
+
+*Tôi chưa sẵn sàng đối mặt đâu. Lạy Chúa tôi, thế thì khác nào thảm họa cơ chứ.*
 
 “Em phải rèn luyện bản lĩnh để nhìn thẳng vào mắt Simon, diễn tròn nét mặt kinh hoàng sửng sốt khi gã thông báo với em rằng người phụ nữ tên Lauren Betancourt vừa bị sát hại dã man tại Grace Village.”
 
@@ -122,7 +122,7 @@ Tôi giơ tay vỗ vỗ lên lồng ngực gã hai cái bốp. “Hứa danh d�
 
 “Thế rốt cuộc em vẫn chưa moi ra được chiếc điện thoại sim rác vỏ xanh lá của Simon à?” Christian lên tiếng hỏi.
 
-“Tôi đã lục tung mọi ngóc ngách nhưng không thấy tăm hơi. Và anh thừa nhớ những gì cuốn nhật ký của gã viết về lịch trình cuối tuần rồi đấy: Bọn chúng tháo sim tắt nguồn tuyệt đối suốt hai ngày nghỉ. Tuyệt nhiên không liên lạc qua lại từ sau trưa thứ Sáu cho tới tận sáng thứ Hai tuần tới.”
+“Tôi đã lục tung mọi ngóc ngách nhưng không thấy tăm hơi. Và anh thừa nhớ những gì cuốn nhật ký của gã viết về lịch trình cuối tuần rồi đấy: Bọn chúng tháo sim tắt nguồn tuyệt đối suốt hai ngày nghỉ. Tuyệt nhiên không liên lạc qua lại từ sau sáng thứ Sáu cho tới tận sáng thứ Hai tuần tới.”
 
 “Chuẩn rồi, tôi nhớ chi tiết đó. Cắt đứt liên lạc vào cuối tuần để giữ an toàn. Nước đi khôn ngoan đấy.”
 

@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 92
 
 **Jane**
@@ -80,7 +78,7 @@ Jane ngẩng đầu nhìn thẳng vào Andy. “Nạn nhân bị hạ độc b�
 
 “Chúng tôi sẽ chủ động thông báo cho ông khi kết thúc kiểm tra,” Andy đáp.
 
-Cả hai bước vào bên trong văn phòng của Quỹ Đầu tư Newsome Capital Growth, Tọa lạc tại Phòng 1302 của Tháp Grant Thornton. Không gian bên trong toát lên một vẻ xơ xác, hoàn toàn không có dáng vẻ gì của một doanh nghiệp đang mở cửa tiếp đón khách hàng.
+Cả hai bước vào bên trong văn phòng của Quỹ Đầu tư Newsome Capital Growth, tọa lạc tại Phòng 1320 của Tháp Grant Thornton. Không gian bên trong toát lên một vẻ xơ xác, hoàn toàn không có dáng vẻ gì của một doanh nghiệp đang mở cửa tiếp đón khách hàng.
 
 “Trông cứ như thể gã Nick nhà ta đã lên sẵn kế hoạch cao chạy xa bay từ trước,” Andy nhận định.
 

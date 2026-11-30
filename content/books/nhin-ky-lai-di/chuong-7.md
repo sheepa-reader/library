@@ -1,5 +1,3 @@
-*BẢY TUẦN SAU ĐÓ - Tháng Bảy*
-
 # 4
 
 **Simon**
@@ -14,7 +12,7 @@ Bản thân tôi cũng là dân bản địa vùng này, nhưng không hẳn là
 
 Dẫu những cánh cổng sắt ngăn cách ngày nay đã bị dỡ bỏ, và điều lệ thị trấn cũng được sửa đổi từ những năm 1940 nhằm xóa bỏ các điều khoản phân biệt đối xử trắng trợn, song nhiều người vẫn quả quyết rằng khu Village này thực chất chẳng mảy may thay đổi. Bao trùm lên tất cả vẫn là mùi tiền bạc và sự giàu sang ngút trời. Phần lớn con cái nhà giàu ở đây không theo học trường Trung học Công lập Grace Consolidated như tôi; chúng được gửi vào các trường dự bị tư thục danh giá. Và khi trưởng thành, hầu như đứa nào cũng quay về cắm rễ ở khu Village để gầy dựng gia đình. Nơi này đã có những gia tộc sinh cơ lập nghiệp truyền đến đời thứ sáu rồi.
 
-Lauren cũng không phải xuất thân từ mảnh đất quý tộc này. Em đến từ Old Irving Park ở mạn bắc Chicago và vẫn cư ngụ ở đó vào thời điểm tôi gặp em lần đầu (thuở ấy Lauren là cô trợ lý pháp lý trẻ trung tại văn phòng luật của cha tôi, còn tôi mới chỉ là một gã sinh viên đại học kiêm chân chạy việc vặt). Thế nhưng giờ đây, em đang hiện diện tại chính nơi này, diễm lệ ngự trị trong một dinh thự nguy nga tráng lệ, an phận làm vợ Conrad Betancourt, một gã đàn ông đã qua hai đời vợ, hơn em tới mười lăm tuổi và đang điều hành một trong những quỹ phòng hộ quyền lực, thành công bậc nhất thế giới.
+Lauren cũng không phải xuất thân từ mảnh đất quý tộc này. Em đến từ Old Irving Park ở mạn bắc Chicago và vẫn cư ngụ ở đó vào thời điểm tôi gặp em lần đầu (thuở ấy Lauren là cô trợ lý pháp lý trẻ trung tại văn phòng luật của cha tôi, còn tôi mới chỉ là một gã sinh viên đại học kiêm chân chạy việc vặt). Thế nhưng giờ đây, em đang hiện diện tại chính nơi này, diễm lệ ngự trị trong một dinh thự nguy nga tráng lệ, an phận làm vợ Conrad Betancourt, một gã đàn ông đã qua hai đời vợ, hơn em tới mười lăm tuổi và đang điều hành một trong những quỹ phòng hộ[3] quyền lực, thành công bậc nhất thế giới.
 
 Có lẽ tôi đã xài cạn vốn liếng may mắn cho những phi vụ rình mò suốt tuần qua rồi. Và lượng thông tin tôi thu lượm được đến thời điểm này cũng đã hòm hòm. Tôi cẩn thận xé một trang giấy ghi chép ra khỏi cuốn sổ nhật ký bìa xanh rồi rà soát lại từng dòng.
 
@@ -28,6 +26,6 @@ Chạy bộ, quần vợt, rồi lại đánh golf. Thảo nào mà em lại gi�
 
 Hai cô bé tuổi mới lớn vừa rảo bước ngang qua mép vỉa hè, vừa mải miết dán mắt vào màn hình điện thoại trong khi chú chó cảnh Pomeranian đi cùng đang lăng xăng hít ngửi một cột nước cứu hỏa ven đường. Một trong hai đứa liếc xéo nhìn tôi rồi bất giác ngoái đầu nhìn lại lần thứ hai. May là tôi đã đeo sẵn tai nghe từ trước, nên vội làm bộ mấp máy môi nói chuyện như thể đang dở một cuộc gọi quan trọng. Cái trò đóng kịch ấy chẳng hiểu sao lại giúp tôi nom có vẻ bớt kỳ quặc hơn khi cứ ngồi thẫn thờ một mình trong chiếc xe hơi đang nổ máy.
 
-Chúa lòng lành ơi, rốt cuộc thì mày đang làm cái trò điên rồ gì thế này? Tôi cần phải chấm dứt ngay thôi. Hãy chôn vùi tất cả vào quên lãng. Hãy quên đi việc anh từng tao ngộ em một lần nữa trên cõi đời này, Lauren ạ. Hãy bước tiếp đi thôi, tôi vẫn luôn tự dằn vặt và răn đe bản thân như thế. Nhưng đó lại là một cuộc chiến nội tâm giằng xé mà phần thua luôn nghiễm nhiên thuộc về tôi.
+Chúa lòng lành ơi, rốt cuộc thì tôi đang làm cái trò gì thế này? Tôi cần phải chấm dứt ngay thôi. Hãy chôn vùi tất cả vào quên lãng. Hãy quên đi việc anh từng tao ngộ em một lần nữa trên cõi đời này, Lauren ạ. Hãy bước tiếp đi thôi, tôi vẫn luôn tự dằn vặt và răn đe bản thân như thế. Nhưng đó lại là một cuộc chiến nội tâm giằng xé mà phần thua luôn nghiễm nhiên thuộc về tôi.
 
 Tôi biết, thâm tâm tôi sẽ chẳng bao giờ đủ sức buông tay em thêm một lần nào nữa.

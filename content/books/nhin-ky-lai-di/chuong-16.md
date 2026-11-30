@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEEN - Tháng Tám*
-
 # 12
 
 **Simon**
@@ -16,13 +14,13 @@ Ai nấy đều bảo tôi ắt hẳn phải phát điên thì mới dám đâm 
 
 • • •
 
-Chẳng hạn như cái biệt danh “Mini-Me”. Đó là cái tên mà Mitchell Kitchens, một gã học sinh khóa trên to xác, cựu đô vật cấp bang lực lưỡng, thường ném vào mặt tôi hồi tôi còn là một cậu học sinh năm nhất bé loắt choắt ở trường Trung học Grace, cao chưa đầy mét rưỡi và nặng vỏn vẹn chừng bốn mươi nhăm ký. Mitchell sở hữu một thân hình hộ pháp đồ sộ chẳng khác nào bức tường gạch, với chiếc cổ to bè như gốc cây cổ thụ, dày cộm đến mức người ta khó lòng phân định nổi đâu là điểm kết thúc của gáy và đâu là điểm bắt đầu của hộp sọ. Gã mang hàm răng khấp khểnh ố vàng, hơi thở nồng nặc mùi xú uế cùng chiếc mũi gãy gập sau nhiều bận thượng đài. Đôi mắt gã ti hí, nằm cách xa nhau đến kỳ dị, tạo nên một diện mạo thô kệch chẳng khác nào người tiền sử thời hồng hoang.
+Chẳng hạn như cái biệt danh “Mini-Me”. Đó là cái tên mà Mitchell Kitchens, một gã học sinh khóa trên to xác, cựu đô vật cấp bang lực lưỡng, thường ném vào mặt tôi hồi tôi còn là một cậu học sinh năm nhất bé loắt choắt ở trường Trung học Grace, cao vừa nhỉnh hơn mét rưỡi và nặng vỏn vẹn chừng bốn mươi nhăm ký. Mitchell sở hữu một thân hình hộ pháp đồ sộ chẳng khác nào bức tường gạch, với chiếc cổ to bè như gốc cây cổ thụ, dày cộm đến mức người ta khó lòng phân định nổi đâu là điểm kết thúc của gáy và đâu là điểm bắt đầu của hộp sọ. Gã mang hàm răng khấp khểnh ố vàng, hơi thở nồng nặc mùi xú uế cùng chiếc mũi gãy gập sau nhiều bận thượng đài. Đôi mắt gã ti hí, nằm cách xa nhau đến kỳ dị, tạo nên một diện mạo thô kệch chẳng khác nào người tiền sử thời hồng hoang.
 
-Bộ phim hài *Austin Powers* vừa mới công chiếu rầm rộ vào khoảng dịp Lễ Tạ ơn năm tôi học lớp mười. Tôi vẫn nhớ như in sau kỳ nghỉ lễ bốn ngày ấy, Mitchell bắt gặp tôi ngoài hành lang trường, gã liền chỉ thẳng ngón tay hộ pháp vào mặt tôi rồi gầm lên: “Này chúng mày, thằng quái thai Mini-Me kìa!” Thế là cái hỗn danh quái ác ấy chết danh với tôi suốt những năm tháng trung học. Dĩ nhiên rồi, đời thuở nay chỉ có những biệt danh ta căm ghét cay ghét đắng nhất mới bám dai dẳng như đỉa đói.
+Phần tiếp theo của bộ phim *Austin Powers* vừa mới công chiếu vào mùa hè năm đó. Hình như Mitchell đã xem nó trong kỳ nghỉ Lễ Tạ ơn năm nhất trung học của tôi. Tôi vẫn nhớ sau kỳ nghỉ đó, Mitchell bắt gặp tôi ngoài hành lang trường, liền chỉ tay vào tôi và hét lên: “Này, Mini-Me kìa!” Thế là cái hỗn danh quái ác ấy chết danh với tôi suốt những năm tháng trung học. Dĩ nhiên rồi, đời thuở nay chỉ có những biệt danh ta căm ghét cay ghét đắng nhất mới bám dai dẳng như đỉa đói.
 
 Mỗi bận tôi bước chân xuống xe buýt, gã luôn túc trực sẵn ở đó, đứng nghênh ngang ngoài hàng rào sắt, gọi với theo tôi: “Lại đây trình diện nào, Mini-Me!” Gã gào thét cái tên đó vang dội khắp hành lang. Gã réo rắt nó ngay khoảnh khắc tôi bước vào lớp học toán (phải rồi đấy, một gã học sinh năm cuối lưu ban lại phải ngồi chung lớp toán sơ cấp với một cậu nhóc lớp mười, nói bấy nhiêu thôi là đủ hình dung trình độ học vấn của gã “uyên bác” đến nhường nào rồi). Ban đầu, tôi cắn răng giả đui giả điếc lờ gã đi, nhất quyết không thèm đáp lại, nhưng sự im lặng ấy chỉ càng kích động gã gầm rống liên tục và khiến tình hình thêm phần tồi tệ; vậy nên sau cùng, tôi đành phải cay đắng cất tiếng phục tùng ngay từ lần đầu tiên gã cất giọng réo tên.
 
-Đúng vậy, tôi ghê tởm Mitchell. Nhưng tôi không hề bị ám ảnh bởi gã. Chỉ có điều, mỗi khi tôi toan quên đi sự tồn tại của gã trên cõi đời, tôi chỉ việc ngắm mình trong gương và nhìn thấy vết sẹo lồi ngay dưới bọng mắt, tàn tích cay đắng để lại từ cái ngày gã lên cơn lôi đình cuồng bạo.
+Đúng vậy, tôi ghê tởm Mitchell. Nhưng tôi không hề bị ám ảnh bởi gã. Chỉ có điều, mỗi khi tôi toan quên đi sự tồn tại của gã trên cõi đời, tôi chỉ việc ngắm mình trong gương và nhìn thấy vết sẹo trên má trái, tàn tích cay đắng để lại từ cái ngày gã lên cơn lôi đình cuồng bạo.
 
 • • •
 
@@ -66,7 +64,7 @@ Cô với tay nhấn nút xả nước rồi bước lảo đảo lại mép b�
 
 “Anh không phải giục, em ngủ ngay đây.” Cô lết từng bước chân nặng nề quay lại phòng ngủ chẳng khác nào tù binh trong cuộc hành quân chết chóc Bataan năm nào, rồi đổ vật úp mặt xuống gối, buông một tiếng thở dài thỏa mãn tột cùng.
 
-Tôi mặc âu phục chỉnh tề và pha một ấm cà phê thơm lừng. Tôi rót một cốc giữ nhiệt để mang theo uống dọc đường thiên lý. Chặng đường lái xe phía trước của tôi xem chừng còn rất dài. Tôi quay trở lại phòng ngủ khẽ khàng chào tạm biệt cô. “Này người đẹp, ‘ông già’ đi đây nhé.”
+Tôi thay quần áo và pha một ấm cà phê. Tôi rót một cốc giữ nhiệt để mang theo uống dọc đường thiên lý. Chặng đường lái xe phía trước của tôi xem chừng còn rất dài. Tôi quay trở lại phòng ngủ khẽ khàng chào tạm biệt cô. “Này người đẹp, ‘ông già’ đi đây nhé.”
 
 Cô hé mở một bên mí mắt, lẩm bẩm: “Nghe gớm ghiếc quá đi.”
 
@@ -132,6 +130,6 @@ Bà cụ giật mình ngước mắt lên nhìn tôi sững sờ.
 
 “Thằng bé theo học ở trường nào thế anh?”
 
-Phiền phức thật rồi đây. “Dạ, cháu cho thằng bé học tại nhà ạ,” tôi đáp lẹ rồi vội vã thò tay rút chiếc điện thoại trong túi quần ra, giả bộ như đang có cuộc gọi quan sát khẩn cấp trước khi bà lão lắm điều này kịp nổi hứng tò mò thêm nữa.
+Phiền phức thật rồi đây. “Dạ, cháu cho thằng bé học tại nhà ạ,” tôi đáp lẹ rồi vội vã thò tay rút chiếc điện thoại trong túi quần ra, giả bộ như đang trả lời điện thoại trước khi bà lão lắm điều này kịp nổi hứng tò mò thêm nữa.
 
 Cái trò lén lút mờ ám này xem chừng còn gian nan, cam go hơn tôi tưởng tượng gấp bội lần.

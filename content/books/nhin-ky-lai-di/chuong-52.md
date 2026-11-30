@@ -1,8 +1,6 @@
-*TRƯỚC NGÀY HALLOWEENTháng Mười*
-
 # 47
 
-***Thứ Năm, ngày 20 tháng 10 năm 2022***
+**Thứ Năm, ngày 20 tháng 10 năm 2022**
 
 Chiều nay, khoảnh khắc anh vừa bước qua bậu cửa, em đứng chôn chân đằng kia, cố tình giữ một khoảng cách lạnh lùng, nín thở chờ đợi lời phán quyết sắp sửa thốt ra từ miệng anh.
 

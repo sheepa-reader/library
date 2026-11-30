@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 100
 
 **Vicky**
@@ -22,9 +20,9 @@ Tôi cầm lái chiếc xe của Adam rẽ vào đường Sunflower rồi hướ
 
 Một chiếc sedan lạ hoắc đang đỗ chình ình chắn ngang lối xe vào nhà. Tôi ghìm chân ga cho xe lướt chậm lại, vừa đủ cự ly để nhìn rõ tấm biển số xe công vụ gắn phía sau. Một logo biểu trưng của chính quyền bang, nửa số chữ uốn cong chạy vòng phía trên, nửa còn lại viền khép kín phía dưới:
 
-<p align="center">**BỘ TƯ PHÁP BANG WISCONSIN**
+**BỘ TƯ PHÁP BANG WISCONSIN**
 
-**VĂN PHÒNG TỔNG CHƯỞNG LÝ**</p>
+**VĂN PHÒNG TỔNG CHƯỞNG LÝ**
 
 Tôi giữ chặt tay lái, điềm nhiên nhấn ga cho xe chạy thẳng lướt qua.
 

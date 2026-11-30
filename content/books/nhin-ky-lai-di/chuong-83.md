@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 78
 
 **Jane**
@@ -158,7 +156,7 @@ Jane khẽ lắc đầu. “Cậu thừa biết điều gì đang cào xé tâm 
 
 “Theo dõi một chiếc điện thoại sim rác mà Conrad thậm chí còn chẳng hề hay biết về sự tồn tại của nó sao?”
 
-“Quỷ tha ma bắt, tôi chịu thôi Janey, chuyện đó đâu có kỳ lạ đến mức ấy? Những kẻ đang vụng trộm vụng trộm thường bị chứng hoang tưởng ám ảnh cưỡng chế chi phối mà?”
+“Quỷ tha ma bắt, tôi chịu thôi Janey, chuyện đó đâu có kỳ lạ đến mức ấy? Những kẻ đang vụng trộm thường bị chứng hoang tưởng ám ảnh cưỡng chế chi phối mà?”
 
 Jane giữ im lặng. Lẽ dĩ nhiên, lập luận của Andy cũng là một cách tiếp cận vấn đề theo lẽ thông thường.
 

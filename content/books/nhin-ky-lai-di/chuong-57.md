@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEENTháng Mười*
-
 # 52
 
 **Simon**
@@ -8,8 +6,8 @@ Trời vừa hửng rạng. Tôi không tài nào chợp mắt nổi lấy nửa
 
 Tôi nhấp một ngụm cà phê đắng ngắt rồi rà soát lại từng dòng chữ mình vừa gõ trên màn hình:
 
-<p align="center">**TÒA ÁN QUẬN HẠT COOK, BANG ILLINOIS
-PHÂN BỘ HẠT, TÒA HÔN NHÂN VÀ GIA ĐÌNH**</p>
+**TÒA ÁN QUẬN HẠT COOK, BANG ILLINOIS
+PHÂN BỘ HẠT, TÒA HÔN NHÂN VÀ GIA ĐÌNH**
 
 Về việc giải quyết hôn nhân giữa:
 
@@ -23,13 +21,13 @@ và
 
 Số thụ lý: ________
 
-<p align="center">**ĐƠN KHỞI KIỆN XIN LY HÔN**</p>
+**ĐƠN KHỞI KIỆN XIN LY HÔN**
 
 Nay, Nguyên đơn Simon P. Dobias trân trọng đệ trình đơn xin chấm dứt hôn nhân đối với Bị đơn Victoria Lanier Dobias, căn cứ trên các nội dung cụ thể sau đây:
 
 1. Nguyên đơn, Simon Peter Dobias, 37 tuổi, hiện đăng ký thường trú tại Thị trấn Grace Park, Hạt Cook, Bang Illinois.
 
-2. Bị đơn, Victoria Lanier Dobias, 35 tuổi, hiện đăng ký thường trú tại Thị trấn Grace Park, Hạt Cook, Bang Illinois.
+2. Bị đơn, Victoria Lanier Dobias, 36 tuổi, hiện đăng ký thường trú tại Thị trấn Grace Park, Hạt Cook, Bang Illinois.
 
 3. Hai bên đã xác lập quan hệ hôn nhân hợp pháp vào ngày 3 tháng 11 năm 2012 tại thị trấn Playa del Carmen, Mexico.
 
@@ -53,7 +51,7 @@ Bà khẽ tặc lưỡi tỏ ý không bằng lòng, đôi mắt nhắm nghiền
 
 Vào thời điểm đó, ở cái tuổi mười chín bồng bột, khái niệm về một mối quan hệ gắn kết dài lâu, chứ chưa dám bàn tới chuyện con cái, đối với tôi là một viễn cảnh quá đỗi xa xôi mù mịt. Lần duy nhất tôi cả gan dấn thân vào mê hồn trận ái tình với Lauren đã kết thúc bằng một vố ngã đau đớn, nhục nhã và ê chề. Tôi không đơn thuần chỉ lỡ tay đưa quá gần bếp lửa. Tôi đã dại dột áp trọn cả bàn tay non nớt lên mặt bếp đang đỏ rực và trơ mắt nhìn từng thớ thịt của mình cháy xèo xèo bốc khói. Bởi thế, tôi chỉ buông ra những lời hứa suông đãi bôi hòng vỗ về mẹ mà chẳng mảy may suy tính: *Dĩ nhiên rồi mẹ, con sẽ làm cha. Vâng, chắc chắn rồi, một ngày nào đó...*
 
-Bà không còn là người phụ nữ hoạt bát, ngập tràn nhựa sống của năm xưa, với nụ cười tỏa nắng, chất giọng thánh thót và điệu cười linh cẩu giòn giã có sức lây lan kỳ lạ. Thế nhưng cơn tai biến tàn khốc không thể cướp đi sự mẫn tiệp nơi tâm can bà. Bà thừa tinh tế để đọc vị khi nào đứa con trai đang tìm cách dỗ dành, gạt phăng nỗi lòng bà bằng những lời hứa hẹn sáo rỗng.
+Bà không còn là người phụ nữ hoạt bát, ngập tràn nhựa sống của năm xưa, với nụ cười tỏa nắng, chất giọng thánh thót và điệu cười giòn giã có sức lây lan kỳ lạ. Thế nhưng cơn tai biến tàn khốc không thể cướp đi sự mẫn tiệp nơi tâm can bà. Bà thừa tinh tế để đọc vị khi nào đứa con trai đang tìm cách dỗ dành, gạt phăng nỗi lòng bà bằng những lời hứa hẹn sáo rỗng.
 
 Bàn tay phải yếu ớt bại liệt của bà bất thần siết chặt lấy cổ tay tôi bằng một lực mạnh mẽ đến kinh ngạc. “Hứa... với mẹ đi con.”
 
@@ -83,7 +81,7 @@ Tôi quay trở lại bàn làm việc, mở khóa ngăn kéo rút cuốn nhật
 
 *Em nói chí phải, Lauren à, em đúng trong mọi ngóc ngách suy tính. Anh việc quái gì phải tiếp tục nhẫn nhục cam chịu? Anh đâu có nghĩa vụ phải chôn vùi thanh xuân bên cạnh một kẻ chưa từng dành cho mình lấy nửa mảnh tình cảm chân thành? Anh hà cớ gì phải đày đọa đời mình bên một người đàn bà cự tuyệt thiên chức làm mẹ?*
 
-*Và anh lại càng không có bổn phận phải dâng trọn một nửa gia tài kếch xù cho Vicky. Số tiền hai mươi mốt triệu đô đó tuyệt đối không thuộc về cô ta. Đó là tài sản thuộc về chúng ta. Của em, của anh, và của đứa con sắp chào đời của hai đứa mình.*
+*Và anh lại càng không có bổn phận phải dâng trọn một nửa gia tài kếch xù cho Vicky. Số tiền đó tuyệt đối không thuộc về cô ta. Đó là tài sản thuộc về chúng ta. Của em, của anh, và của đứa con sắp chào đời của hai đứa mình.*
 
 *Và em cũng nhìn nhận hoàn toàn chuẩn xác về thời điểm anh nên ngửa bài lật ngửa canh bạc với Vicky.*
 

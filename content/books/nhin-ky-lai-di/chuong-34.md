@@ -1,5 +1,3 @@
-*TRƯỚC NGÀY HALLOWEENTháng Chín*
-
 # 29
 
 **Simon**
@@ -18,7 +16,7 @@ Trong một khu phố náo nhiệt hệt như thế này, trong một căn hộ 
 
 Thay vào đó, tôi chọn sống biệt lập ở ngoại ô, lủi thủi một mình giữa căn nhà thênh thang lạnh lẽo.
 
-Ấy là chưa tính tới mười sáu tháng nằm viện tại New Horizons. Trại thương điên, nếu bạn muốn gọi huỵch toẹt bằng thứ ngôn từ thô thiển; hoặc một cơ sở điều trị nội trú dành cho các cá nhân gặp tổn thương tâm lý, nếu bạn thuộc giới thượng lưu chuộng sự lịch thiệp.
+Ấy là chưa tính tới mười tám tháng điều trị tại New Horizons. Trại thương điên, nếu bạn muốn gọi huỵch toẹt bằng thứ ngôn từ thô thiển; hoặc một cơ sở điều trị nội trú dành cho các cá nhân gặp tổn thương tâm lý, nếu bạn thuộc giới thượng lưu chuộng sự lịch thiệp.
 
 Nơi đó thực sự đã cứu vớt đời tôi. Bác sĩ McMorrow là một chuyên gia trị liệu xuất sắc, bà lắng nghe nhiều hơn phán xét. Tôi từng hoàn toàn sụp đổ sau cái chết đột ngột của mẹ. Tôi đã gắng gượng học tiếp năm thứ hai đại học nhưng sớm nhận ra sức cùng lực kiệt, đành tự nguyện nộp đơn xin vào viện điều trị. Bác sĩ McMorrow, hay Anne, bà luôn muốn tôi gọi thân mật bằng tên riêng, đã bóc tách từng lớp mặc cảm tội lỗi trong tôi, chia sẻ lại tất cả những điều mà giờ đây tôi thường truyền đạt ở Nhóm SOS: rằng con người không thể kiểm soát tất thảy biến cố hay thao túng tha nhân, và chúng ta buộc phải học cách chấp nhận hiện thực nghiệt ngã đó.
 

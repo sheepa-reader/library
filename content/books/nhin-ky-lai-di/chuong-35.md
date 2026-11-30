@@ -1,8 +1,6 @@
-*TRƯỚC NGÀY HALLOWEENTháng Chín*
-
 # 30
 
-**Thứ Ba, ngày 13 tháng Chín**
+**Thứ Ba, ngày 13 tháng 9 năm 2022**
 
 Thế rốt cuộc tin nhắn tối nay có nghĩa là gì chứ? *Em đang suy nghĩ rất nhiều về chuyện giữa hai đứa mình, và tốt nhất là ta nên nói chuyện trực tiếp với nhau?* Em định nói lời chia tay anh đấy ư, Lauren? Chẳng lẽ chúng ta thật sự kết thúc rồi sao?
 

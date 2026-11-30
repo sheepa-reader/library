@@ -1,5 +1,3 @@
-*SAU NGÀY HALLOWEEN*
-
 # 50
 
 **Jane**

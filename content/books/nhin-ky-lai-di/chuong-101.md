@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 96
 
 **Jane**
@@ -44,8 +42,8 @@ Andy khẽ tặc lưỡi, các ngón tay gõ nhịp liên hồi lên vành vô l
 
 “Đồng nghĩa với việc chúng ta vẫn đang mò kim đáy bể.”
 
-“Chưa phải lúc này,” cô quả quyết. “Cậu đã hoàn tất việc trích xuất toàn bộ mẫu dấu vết sinh học thu được từ hiện trường vụ án Lauren rồi, đúng không?”
+“Chưa phải lúc này,” cô quả quyết. “Cậu đã hoàn tất việc xử lý toàn bộ dấu vân tay thu được từ hiện trường vụ án Lauren rồi, đúng không?”
 
-“Xong xuôi cả rồi. Tôi đã gửi toàn bộ dữ liệu mẫu lên hệ thống CODIS từ ngày hôm qua. Nếu trùng khớp với bất kỳ hồ sơ tội phạm lưu trữ nào, hy vọng chúng ta sẽ nhận được kết quả đối soát ngay trong ngày hôm nay, hoặc muộn nhất là sáng mai.”
+“Xong xuôi cả rồi. Tôi đã gửi toàn bộ dữ liệu mẫu lên hệ thống AFIS[9] từ ngày hôm qua. Nếu trùng khớp với bất kỳ hồ sơ tội phạm lưu trữ nào, hy vọng chúng ta sẽ nhận được kết quả đối soát ngay trong ngày hôm nay, hoặc muộn nhất là sáng mai.”
 
 “Còn phía Cheronis thì đang gửi mẫu dấu vết thu thập từ căn hộ của Nick Caracci,” Jane tiếp lời sắc bén. “Biết đâu thần may mắn lại mỉm cười cho chúng ta một kết quả đối khớp trùng phùng. Kỹ thuật hình sự và pháp y chính là cứu cánh duy nhất của chúng ta vào thời khắc bế tắc này. Simon có thể dùng trí tuệ quỷ quyệt thao túng mọi con người xung quanh theo ý anh ta muốn, thế nhưng anh ta vĩnh viễn không tài nào thao túng nổi quy luật của dấu vân tay.”

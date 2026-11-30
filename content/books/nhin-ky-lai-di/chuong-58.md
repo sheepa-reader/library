@@ -1,12 +1,10 @@
-*TRƯỚC NGÀY HALLOWEENTháng Mười*
-
 # 53
 
 **Vicky**
 
 Tôi choàng tỉnh sau một cơn ác mộng chập chờn, tiếng khóc than ai oán lịm dần theo từng nhịp mở mắt. Tôi bật người ngồi dậy trên nệm rồi với tay chộp lấy chiếc điện thoại. Đã ngót nghét chín giờ sáng.
 
-Tôi vươn vai uể oải, ghé vào nhà vệ sinh rửa mặt rồi thong thả bước ra khỏi phòng ngủ. Phía cuối hành lang, ánh điện trong phòng làm việc của Simon vẫn sáng trưng. Khóe môi tôi khẽ nhếch lên một nụ cười bất giác. Anh biết thừa tôi căm ghét thói lãng phí điện đến nhường nào, ghét cay ghét đắng việc phải chắt bóp từng cắc bạc ra sao (di chứng hằn sâu từ những năm tháng cùng quẫn phải ngóng từng đồng lương còm cõi để sống qua ngày). Đôi khi, tôi ngờ rằng anh cố tình để đèn sáng chỉ cốt trêu ngươi tôi, tựa như một trò đùa tinh quái thường nhật giữa hai vợ chồng.
+Tôi vươn vai uể oải, ghé vào nhà vệ sinh rửa mặt rồi thong thả bước ra khỏi phòng ngủ. Phía cuối hành lang, ánh điện trong phòng làm việc của Simon vẫn sáng trưng. Khóe môi tôi khẽ nhếch lên một nụ cười bất giác. Anh biết thừa tôi căm ghét thói lãng phí điện đến nhường nào, luôn giữ thói quen chắt bóp từng đồng ra sao (di chứng hằn sâu từ những năm tháng cùng quẫn phải ngóng từng đồng lương còm cõi để sống qua ngày). Đôi khi, tôi ngờ rằng anh cố tình để đèn sáng chỉ cốt trêu ngươi tôi, tựa như một trò đùa tinh quái thường nhật giữa hai vợ chồng.
 
 Tôi rảo bước xuống tầng dưới bước vào gian bếp. Vẫn còn cà phê sót lại, phần đáy của một bình pha mà Simon đã cặm cụi chuẩn bị khi thức giấc từ lúc tờ mờ sáng. Theo thói quen thường nhật, anh sẽ chu đáo pha sẵn một bình giữ nhiệt mới tinh thơm phức để chờ tôi thức giấc. Và thường thì chiếc cốc giữ nhiệt mang đi làm của anh cũng chẳng bao giờ còn nằm lại đây.
 
@@ -22,4 +20,4 @@ Tôi kéo ghế ngồi xuống bàn làm việc của anh rồi gõ nhẹ một 
 
 Tôi chẳng cần phải nhọc công lục lọi ngăn kéo đựng tất của anh để săn tìm mẩu giấy ghi danh sách mật khẩu làm gì. Tôi đã nằm lòng mật khẩu máy tính của anh từ thuở nào rồi.
 
-Đó là: *ILoveVicky*.
+Đó là: *I_Love_Vicky*.

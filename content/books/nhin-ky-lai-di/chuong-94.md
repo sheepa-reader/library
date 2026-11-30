@@ -1,5 +1,3 @@
-*NHỮNG NGÀY SAU HALLOWEEN*
-
 # 89
 
 **Vicky**
@@ -18,13 +16,13 @@ Tôi kín đáo ngó qua khung cửa sổ. Suốt hai ngày đằng đẵng vừ
 
 Tôi thậm chí chẳng biết viễn cảnh nào thì tồi tệ hơn. Gavin chỉ có thể lần ra tung tích nơi này bằng cách bí mật bám đuôi tôi. Gã không đời nào biết tôi làm việc ở đâu thông qua Christian (tức Nick). Tôi từng nói với Nick rằng mình tham gia làm tình nguyện viên tại một tổ chức mái ấm phi lợi nhuận (chỉ đúng một nửa sự thật: thù lao của tôi chẳng thấm tháp vào đâu nhưng tôi vẫn được nhận lương hàng tháng). Thế nhưng tôi chưa từng một lần hé lộ tên gọi hay địa chỉ của nơi này. Tôi tuyệt đối không bao giờ muốn gã bén mảng đến chốn nương thân này.
 
-Nếu Gavin đánh hơi được nơi tôi làm việc, gã cũng sẽ dễ dàng lùng ra tên thật của tôi: cái tên cúng cơm thực sự của tôi, Vicky Tremont. Một nửa ngân sách vận hành của mái ấm chúng tôi phụ thuộc vào các khoản tài trợ an sinh của bang, do đó mọi dữ liệu nhân sự ở đây đều phải công khai minh bạch. Họ tên cùng toàn bộ dấu vân tay mười đầu ngón của tôi đều đã được lưu trữ nguyên vẹn trong cơ sở dữ liệu của bang sau đợt rà soát lý lịch tư pháp bắt buộc khi tôi tiếp nhận công việc.
+Nếu Gavin đánh hơi được nơi tôi làm việc, gã cũng sẽ dễ dàng lùng ra tên thật của tôi: cái tên cúng cơm thực sự của tôi, Vicky Townsend. Một nửa ngân sách vận hành của mái ấm chúng tôi phụ thuộc vào các khoản tài trợ an sinh của bang, do đó mọi dữ liệu nhân sự ở đây đều phải công khai minh bạch. Họ tên cùng toàn bộ dấu vân tay mười đầu ngón của tôi đều đã được lưu trữ nguyên vẹn trong cơ sở dữ liệu của bang sau đợt rà soát lý lịch tư pháp bắt buộc khi tôi tiếp nhận công việc.
 
 Tôi bước sát lại gần bậu cửa sổ. Một chiếc xe tuần tra của cảnh sát đã đỗ xịch trong sân. Hai viên sĩ quan cảnh sát mặc sắc phục, dáng bộ oai vệ cùng đầy đủ súng ống trang bị quanh thắt lưng, đang rảo bước tiến thẳng về phía cửa chính của chúng tôi.
 
 *Quay lại với công việc đang dở tay đi nào. Kiểm đếm đồ hộp. Cắt phiếu mua hàng giảm giá. Đây chỉ là một ngày làm việc bình thường như mọi ngày. Mày tuyệt nhiên chẳng biết điều gì cả. Christian Newsome ư? Chưa từng nghe tới cái tên đó bao giờ. Nick Caracci ư? Hoàn toàn xa lạ.*
 
-Họ không thể nào đến đây vì tôi được, đúng chứ? Liệu bên khám nghiệm có thu thập được một dấu vân tay lạc loài vô chủ nào đó tại hiện trường, một thứ sẽ ngay lập tức đối khớp với cái tên Vicky Tremont trong hồ sơ lưu trữ...
+Họ không thể nào đến đây vì tôi được, đúng chứ? Liệu bên khám nghiệm có thu thập được một dấu vân tay lạc loài vô chủ nào đó tại hiện trường, một thứ sẽ ngay lập tức đối khớp với cái tên Vicky Townsend trong hồ sơ lưu trữ...
 
 “Vicky.” Tiếng chị Miriam, người quản lý mái ấm, thò đầu vào ngưỡng cửa bếp.
 
