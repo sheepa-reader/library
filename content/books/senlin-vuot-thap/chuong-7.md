@@ -4,7 +4,7 @@
 
 <div class="epigraph">
   <p>Nước lấy từ giếng của Tháp nổi tiếng là thanh mát và tinh khiết. Chính nguồn nước không chút vẩn đục ấy đã tạo nên hương vị bia địa phương lừng danh thiên hạ.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, III. II</p>
+  <p class="attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, III. II</p>
 </div>
 
 Senlin bừng tỉnh giữa căn phòng mờ tối bởi một tiếng thét xé óc. Hoảng loạn và mất phương hướng, anh bật nhổm dậy khỏi chiếc giường xếp xiêu quẹo. Những nan gỗ thông khua ken kẹt, dập dềnh dưới thân anh như vạt cầu cảng cũ kỹ, còn không khí thì sực mùi mục nát và ẩm mốc. Phía trên đầu, từ góc phòng u tối, một bóng đen màu máu đột ngột vỗ cánh rào rạt. Senlin đưa hai tay lên đỡ lấy cú lao xuống của bóng đỏ quạch ấy, họng thốt ra một tiếng kêu thô ráp.
@@ -21,11 +21,11 @@ Khi anh cùng Adam thoát khỏi hang ổ đầy khói độc để chui vào ha
 
 Adam Boreas đã dìu anh vào chỗ trọ đầu tiên họ bắt gặp, thực chất chỉ là một dãy nhà trọ tồi tàn lợp giấy dầu. Nơi đây chẳng có sảnh chờ hay hành lang chung. Cửa các phòng mở thẳng ra mặt đường, nơi một gã chủ quán trọ cổ bự chảng đang ngồi trên chiếc thùng gỗ lật ngược, dùng dao gọt từng mẩu xúc xích ahle wurst bỏ vào miệng. Mùi thơm của món xúc xích heo đó đối với Senlin quyến rũ chẳng kém gì hương trầm thơm phức, khiến nước dãi anh ứa ra như một con chó thèm ăn.
 
-Nếu tỉnh táo hơn chút nữa, hẳn Senlin đã phản đối việc thuê căn phòng này. Anh nghĩ nên thiêu rụi cả dãy nhà ổ chuột này rồi rắc vôi bột diệt rận. Nhưng vì quá mệt mỏi chẳng còn hơi sức đâu mà tranh luận, Senlin đành để Adam thuê lấy một phòng cho anh chợp mắt vài giờ, trong khi chàng hoa tiêu trẻ canh chừng hành lý. Senlin đổ ập xuống giường như một vũng nước chảy tràn, tay chân buông lơi qua hai bên thành giường. Anh kiệt sức đến mức chẳng buồn bận tâm đến con vẹt đang đậu ngay trên đầu mình, rồi mau chóng chìm vào một giấc ngủ sâu.
+Nếu tỉnh táo hơn chút nữa, hẳn Senlin đã phản đối việc thuê căn phòng này. Anh nghĩ nên thiêu rụi cả dãy nhà ổ chuột này rồi rắc vôi bột diệt rận. Nhưng vì quá mệt mỏi chẳng còn hơi sức đâu mà tranh luận, Senlin đành để Adam thuê lấy một phòng cho anh chợp mắt vài giờ, trong khi người dẫn đường trẻ canh chừng hành lý. Senlin đổ ập xuống giường như một vũng nước chảy tràn, tay chân buông lơi qua hai bên thành giường. Anh kiệt sức đến mức chẳng buồn bận tâm đến con vẹt đang đậu ngay trên đầu mình, rồi mau chóng chìm vào một giấc ngủ sâu.
 
 Anh tự hỏi Adam đang ở đâu.
 
-Anh vặn vòi nước. Đường ống dẫn rung lên bần bật, nước phun ra xối xả từ mối nối quấn giẻ rách rồi dềnh đầy bồn rửa. Dòng nước đục ngầu phảng phất mùi lưu huỳnh, và nếu Senlin tỉnh táo hơn, hẳn anh đã không vục mặt vào đó ngấu nghiến đến thế. Cảm giác mát lạnh xoa dịu những vết thương trên má và tay anh, nhưng dù khát cháy cổ, anh vẫn không đành lòng nuốt xuống. Cuốn <i>Cẩm nang Everyman</i> đã đưa ra lời khuyên phải hết sức cẩn trọng trước những hệ thống ống nước đáng nghi, bởi chỉ một ngụm nước bẩn cũng đủ phá hỏng cả kỳ nghỉ.
+Anh vặn vòi nước. Đường ống dẫn rung lên bần bật, nước phun ra xối xả từ mối nối quấn giẻ rách rồi dềnh đầy bồn rửa. Dòng nước đục ngầu phảng phất mùi lưu huỳnh, và nếu Senlin tỉnh táo hơn, hẳn anh đã không vục mặt vào đó ngấu nghiến đến thế. Cảm giác mát lạnh xoa dịu những vết thương trên má và tay anh, nhưng dù khát cháy cổ, anh vẫn không đành lòng nuốt xuống. Cuốn <i>Cẩm nang</i> đã đưa ra lời khuyên phải hết sức cẩn trọng trước những hệ thống ống nước đáng nghi, bởi chỉ một ngụm nước bẩn cũng đủ phá hỏng cả kỳ nghỉ.
 
 Khi ngẩng đầu lên, anh mới nhận ra mình đã làm ướt sũng hai bên vạt áo khoác. Phòng chẳng có khăn lau, chỉ có chiếc giẻ rách treo trên móc gỗ chẳng đủ bọc nổi một con chuột. Bộ Âu phục bằng vải nhung kẻ của anh, vốn vương màu hồng từ đất sét sa mạc, giờ bắt đầu sẫm đỏ khi bụi bẩn bám chặt biến thành bùn. Nhớ ra bộ quần áo dự phòng trong túi xách, anh quay lại tìm hành lý của mình.
 
@@ -42,7 +42,7 @@ Trong cơn hoảng loạn, anh vội sờ vào cạp quần. Xấp tiền giấy
 
 “Đến giờ đi rồi!” Con vẹt lặp lại bằng chất giọng khàn khàn. Dọn dẹp xong xuôi, nó nhảy tót trở lại chỗ đậu trong góc phòng rồi bắt đầu rỉa lông.
 
-Tay Senlin vừa chạm vào tay nắm cửa thì chợt nhìn thấy một cuốn sách lẩn trong bóng tối dưới gầm giường gấp. Anh quỳ gối xuống, bò tới nhặt nó ra, phủi nhẹ lớp bụi bám trên bìa. Đó là cuốn <i>Cẩm nang Everyman</i> của anh. Anh thở phào nhẹ nhõm khi thấy cặp vé tàu vẫn nằm nguyên kẹt bên trong, khít khao như một tấm thẻ đánh dấu trang.
+Tay Senlin vừa chạm vào tay nắm cửa thì chợt nhìn thấy một cuốn sách lẩn trong bóng tối dưới gầm giường gấp. Anh quỳ gối xuống, bò tới nhặt nó ra, phủi nhẹ lớp bụi bám trên bìa. Đó là cuốn <i>Cẩm nang</i> của anh. Anh thở phào nhẹ nhõm khi thấy cặp vé tàu vẫn nằm nguyên kẹt bên trong, khít khao như một tấm thẻ đánh dấu trang.
 
 Anh vẫn còn phần lớn số tiền của mình, cùng tấm vé để trở về nhà. Đối với một kẻ vừa bị chôm chĩa đồ đạc, anh thấy mình vẫn còn quá đỗi may mắn.
 
@@ -80,7 +80,7 @@ Vợ anh đang mất tích. Anh phải xốc lại tinh thần. Dù gì anh cũn
 
 Phía dưới lũ ốc sên và hệ thống đường ống chằng chịt là một thành phố trải rộng, mọc lên muôn vàn quán rượu, cửa hiệu, nhà trọ cùng những nếp nhà nhỏ bé. Hầu hết chúng được dựng bằng gạch xỉ, đất sét hoặc loại xi măng đen dễ mùn mục, khiến những bức tường trở nên xiêu vẹo, lồi lõm. Ánh đèn khí đốt bao phủ thành phố trong một không gian hoàng hôn nhập nhằng. Đám đông không ngột ngạt như ở khu chợ bên ngoài, song cũng quy tụ đủ mọi tầng lớp tạp nham. Mới khoảnh khắc trước, một phụ nữ mặc váy bèo nhún lướt qua khi đang khoác tay một quý ông lịch lãm, cả hai tỏa ra hương hoa khô và sáp vuốt tóc thơm phức. Ngay khoảnh khắc sau, một kẻ hành hương khoác trên mình bộ giẻ rách xám xịt lại khập khiễng bước qua, tỏa ra mùi nồng nặc như gã bán cá giữa tháng Tám. Senlin sẵn sàng đánh đổi mọi thứ chỉ để có được một làn gió biển trong lành thổi qua nơi đây! Thỉnh thoảng, một công trình kiên cố mới chịu vươn lên như cây cổ thụ giữa sậy nước. Mặt tiền gạch đỏ của các cửa hiệu và công hội đem lại cho con phố chút dáng dấp văn minh, bằng không, kiến trúc nơi đây quả thực thảm hại vô cùng.
 
-Anh không khỏi cảm thấy thất vọng. Đây chẳng phải trung tâm văn hóa lộng lẫy mà anh từng kỳ vọng. Tầng Hầm, dẫu kém cỏi đến đâu, có lẽ cũng chỉ là một thị trấn cảng nơi thủy thủ ghé vào để tìm lại thăng bằng sau những ngày chao đảo trên sóng nước. Đâu đâu cũng thấy những đài phun bia, ơn trời! Anh đã đi qua sáu cái nữa kể từ chiếc đầu tiên. Cuốn <i>Cẩm nang Everyman</i> miêu tả khá mơ hồ về bầu không khí nơi Tầng Hầm, khắc họa nơi đây như một cổng vào nhã nhặn dẫn tới những danh thắng tuyệt vời hơn phía trên, song ngay cả chi tiết ấy dường như cũng chỉ là lời phóng đại. Sẽ dễ chấp nhận hơn nếu xem Tầng Hầm như một gian phòng đệm vương bùn đất của Tháp Babel, nơi người ta phủi sạch bụi đường khỏi ủng trước khi bước vào những đại sảnh thiêng liêng phía trên.
+Anh không khỏi cảm thấy thất vọng. Đây chẳng phải trung tâm văn hóa lộng lẫy mà anh từng kỳ vọng. Tầng Hầm, dẫu kém cỏi đến đâu, có lẽ cũng chỉ là một thị trấn cảng nơi thủy thủ ghé vào để tìm lại thăng bằng sau những ngày chao đảo trên sóng nước. Đâu đâu cũng thấy những đài phun bia, ơn trời! Anh đã đi qua sáu cái nữa kể từ chiếc đầu tiên. Cuốn <i>Cẩm nang</i> miêu tả khá mơ hồ về bầu không khí nơi Tầng Hầm, khắc họa nơi đây như một cổng vào nhã nhặn dẫn tới những danh thắng tuyệt vời hơn phía trên, song ngay cả chi tiết ấy dường như cũng chỉ là lời phóng đại. Sẽ dễ chấp nhận hơn nếu xem Tầng Hầm như một gian phòng đệm của Tháp Babel, nơi người ta phủi sạch bụi đường khỏi ủng trước khi bước vào những đại sảnh thiêng liêng phía trên.
 
 Phía xa, vươn lên từ chính giữa Tầng Hầm là một cột trụ màu trắng đâm thẳng từ mặt phố lên tận trần nhà mái vòm. Tòa tháp nhọn bằng đá cẩm thạch gợi cho anh nhớ đến một ngọn hải đăng, không chỉ bởi vóc dáng sừng sững mà còn vì cảm giác an toàn nó mang lại. Đó là công trình kiến trúc đầu tiên mang dáng vẻ nguy nga đúng nghĩa, đến nỗi ngay cả lũ ốc sên cũng chẳng dám chạm tới. Anh nhận ra cột trụ này dựa vào lời miêu tả trong cuốn cẩm nang: đó chính là chiếc cầu thang dẫn lên tầng thứ hai của Tháp Babel.
 
@@ -101,7 +101,7 @@ Anh hơi ngạc nhiên khi thấy có ai đó vừa bước vào tiệm may, nơ
 
 “Cứ coi đây là cơ hội mở rộng thị trường đi! Tôi đâu có mang giẻ rách đến cho ông, toàn là lụa thượng hạng cả đấy!” Người đàn ông nhỏ thó với mái tóc bù xù phải giật mạnh mới rút được một mảnh trang phục ra khỏi bọc. Hắn vẫy vẫy nó tựa như một lá cờ. “Thấy chưa, đến một nếp nhăn còn chẳng có!”
 
-“Xin lỗi nhé,” ông thợ may đáp cộc lốc rồi quay sang Senlin, người vừa chọn xong ba chiếc khăn tay màu trắng trang nhã. Họ tiến về phía quầy thu ngân bọc viền đồng. Senlin thanh toán cho bộ âu phục, đôi ủng cùng mấy chiếc khăn tay mới. Trong suốt thời gian ấy, gã thương nhân gườm gườm dõi theo cuộc giao dịch như mèo rình chim. “Nghe này,” hắn lại liến thoắng, “lụa này bền đến mức ông có thể lấy chiếc áo lót này, khâu kín các mép lại, bơm đầy khí vào là nâng bổng cả một chiếc xà lan lên được đấy!”
+“Xin lỗi nhé,” ông thợ may đáp cộc lốc rồi quay sang Senlin, người vừa chọn xong ba chiếc khăn tay màu trắng đơn giản. Họ tiến về phía quầy thu ngân bọc viền đồng. Senlin thanh toán cho bộ âu phục, đôi ủng cùng mấy chiếc khăn tay mới. Trong suốt thời gian ấy, gã thương nhân gườm gườm dõi theo cuộc giao dịch như mèo rình chim. “Nghe này,” hắn lại liến thoắng, “lụa này bền đến mức ông có thể lấy chiếc áo lót này, khâu kín các mép lại, bơm đầy khí vào là nâng bổng cả một chiếc xà lan lên được đấy!”
 
 Đẩy mạnh ngăn kéo máy thu ngân khiến tiếng chuông vang lên một tiếng ‘keng’ đanh gọn, ông thợ may tháo kính ra, hăng hái lau tròng kính. “Tôi cũng chẳng bán đồ cho thuyền trưởng xà lan đâu.”
 

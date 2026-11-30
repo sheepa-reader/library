@@ -3,8 +3,8 @@
 # Chương Mười
 
 <div class="epigraph">
-  <p>Bất cứ điều gì làm xao nhãng khỏi vở diễn, chính là vở diễn.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, III. V</p>
+  <p>Bất cứ điều gì làm xao nhãng khỏi vở kịch, chính là vở kịch.</p>
+  <p class="attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, III. V</p>
 </div>
 
 Senlin không rõ sự thay đổi ấy bắt đầu từ bao giờ. Chỉ biết rằng trong mười hai năm làm thầy hiệu trưởng ở ngôi trường làng Isaugh, có một lúc nào đó, anh đã bắt đầu coi cả ngôi làng này như lớp học của chính mình.
@@ -23,7 +23,7 @@ Mayfair lao vút tới. Dù chỉ trong một khoảnh khắc thoáng qua, Senli
 
 Cánh cửa nảy lên trên bản lề. “Chưa khóa!” Cô rít lên với Senlin. “Chìa khóa! Chìa của anh đâu?” Thấy anh phản ứng quá chậm, bánh răng trí óc đông cứng vì bàng hoàng, Edith liền chộp lấy tà váy lót kéo thốc lên. Lớp váy trong dày bồng bềnh dồn lại quanh eo cô. Đôi chân lộ ra trông như của một vũ công ballet bằng sứ giấu trong hộp nhạc. Cảnh tượng ấy chẳng giúp giảm bớt sự sững sờ của Senlin tẹo nào. Cô rút ra một chiếc chìa khóa từ dải đai trên cùng của chiếc tất trắng, lưng tựa chặt vào cửa, cố tra chìa vào ổ theo cảm giác.
 
-Chưa kịp đút chìa vào ổ, tay nắm cửa đã xoay chuyển và cánh tay Mayfair thọc mạnh vào phòng qua khe hở đang rộng dần. Bàn tay gã quơ quào điên cuồng về phía cô, chộp lấy mái tóc. “Nghe lời tao, con mụ này!” Gã gầm lên.
+Chưa kịp đút chìa vào ổ, tay nắm cửa đã xoay chuyển và cánh tay Mayfair thọc mạnh vào phòng qua khe hở đang rộng dần. Bàn tay gã quơ quào điên cuồng về phía cô, chộp lấy mái tóc. “Nghe lời ta, con mụ này!” Gã gầm lên.
 
 Gót chân cô bắt đầu trượt đi. Cô đang thất thế trong cuộc giằng co bảo vệ cánh cửa. Cô gào lên cầu cứu Senlin, tiếng la hét hoảng loạn của cô đủ sức đập tan sự bất động vì hóa đá của anh. Anh chộp lấy thứ gần nhất trong tầm tay, chiếc xe đẩy của thủ thư chất đống sách vở, rồi lao bạt mạng về phía cánh cửa đang hé mở, chiếc xe ủi đi trước như một cỗ máy cày.
 
@@ -57,7 +57,7 @@ Lời khích bác của cô đạt ngay mục đích: Mayfair càng điên cuồ
 
 Chẳng còn hơi sức đâu mà giữ kẽ hay chào hỏi xã giao. Muốn thoát khỏi gã Mayfair đang hóa dại, họ chỉ có thể dựa vào sự nhạy bén và cảnh giác của chính mình. Chuyện lễ nghi cứ để sau, nếu họ còn giữ được mạng. Lúc này, ưu tiên hàng đầu là tẩu thoát. Cả hai vừa lướt nhanh qua các gian phòng vừa tính toán nước đi tiếp theo.
 
-Dù tình thế bắt buộc, họ sớm nhận ra mình đã phạm một sai lầm chiến thuật khi bỏ lại chìa khóa của Edith. Nếu có nó, họ đã có thể chạy thẳng đến phòng ngủ của nhân vật cô đóng, nơi cô bắt đầu vở Hoan Ca, để thoát ra ngoài. Căn phòng đó nằm ở đầu kia của dinh thự dàn dựng này, cách xa phòng trưng bày chiến tích. Giờ chỉ còn chìa khóa của Senlin, vốn chỉ mở được lối ra ở nhà bếp, họ buộc phải quay ngược lại phòng trưng bày hoặc phòng ăn liền kề. Chỉ có hai con đường, đồng nghĩa với việc xác suất chạm trán Mayfair là năm mươi - năm mươi. Để tăng cơ hội sống sót, Edith đề nghị dẫn dụ Mayfair vào sâu trong nhà, nơi có vô số phòng ngủ và hành lang chằng chịt. Một khi đã cắt đuôi được gã khỏi phòng trưng bày, họ sẽ quay lại phòng ăn và lao thẳng về phía nhà bếp. Nếu tới được sảnh Isaac, chắc chắn họ sẽ tìm thấy sự trợ giúp.
+Dù tình thế bắt buộc, họ sớm nhận ra mình đã phạm một sai lầm chiến thuật khi bỏ lại chìa khóa của Edith. Nếu có nó, họ đã có thể chạy thẳng đến phòng ngủ của nhân vật cô đóng, nơi cô bắt đầu vở kịch, để thoát ra ngoài. Căn phòng đó nằm ở đầu kia của dinh thự dàn dựng này, cách xa phòng trưng bày chiến tích. Giờ chỉ còn chìa khóa của Senlin, vốn chỉ mở được lối ra ở nhà bếp, họ buộc phải quay ngược lại phòng trưng bày hoặc phòng ăn liền kề. Chỉ có hai con đường, đồng nghĩa với việc xác suất chạm trán Mayfair là năm mươi - năm mươi. Để tăng cơ hội sống sót, Edith đề nghị dẫn dụ Mayfair vào sâu trong nhà, nơi có vô số phòng ngủ và hành lang chằng chịt. Một khi đã cắt đuôi được gã khỏi phòng trưng bày, họ sẽ quay lại phòng ăn và lao thẳng về phía nhà bếp. Nếu tới được sảnh Isaacs, chắc chắn họ sẽ tìm thấy sự trợ giúp.
 
 Senlin đề nghị khóa chặt mọi cánh cửa họ đi qua. Việc này sẽ khiến Mayfair bối rối và chậm bước: khi mọi cánh cửa đều khóa, gã sẽ mất dấu mục tiêu. Edith đồng ý và hy vọng Mayfair tiếp tục gây náo loạn. Chừng nào tiếng đập phá còn vang lên, họ còn biết gã đang ở đâu.
 

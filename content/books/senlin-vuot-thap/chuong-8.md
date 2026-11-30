@@ -4,7 +4,7 @@
 
 <div class="epigraph">
   <p>Chiếc khăn tay là vật dụng đa năng của một kẻ lữ hành lão luyện. Nó có thể là dụng cụ vệ sinh, tấm bọc ghế, khẩu trang chống bụi, dây siết cổ, băng gạc, giẻ bịt miệng, hay một lá cờ hàng. Người ta hoàn toàn có thể tự tin lên đường chỉ với một chiếc khăn vuông cài túi áo.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, Phụ lục, i.iv</p>
+  <p class="attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, Phụ lục, i.iv</p>
 </div>
 
 Lễ đính hôn của anh với Marya diễn ra chớp nhoáng. Chỉ hai tuần sau ngày Senlin quỳ gối trên đồng cỏ ba lá và nắm lấy bàn tay trắng muốt như bột mì của Marya, họ đã cử hành hôn lễ.
@@ -13,7 +13,7 @@ Dân làng Isaugh chỉ nghĩ ra đúng một lý do khiến người ta phải 
 
 Đó là một vụ bê bối động trời. Động trời không phải vì nó hiếm gặp (đã có không ít phụ nữ vội vã bước lên thánh đường để kịp làm cô dâu trước khi vòng eo ngả sang dáng vẻ của một người mẹ); đúng hơn, nó gây rúng động bởi chính kẻ đứng trong tâm bão. Chẳng ai tin nổi con cá tầm lạnh lùng của họ lại có thể làm ra chuyện đó. Mấy gã thủy thủ, thuyền trưởng và đám thương lái cá xem đây là một chiến tích lẫy lừng, ít nhất là về phía Senlin. Nhưng với các bà các cô trong làng, chuyện này lại bớt hoành tráng đi nhiều. Họ cảm thấy như mình vừa bị cướp mất một màn kịch hay, bởi họ vốn thích ngắm nhìn những cuộc tìm hiểu công khai, bài bản, điều hoàn toàn không xảy ra ở đây. Còn lũ trẻ thì coi đám cưới của thầy giáo mình như một hiện tượng kỳ dị của tự nhiên, giống như sấm sét giữa mùa đông hay một con rắn hai đầu, nghe có vẻ khả thi nhưng thật khó lòng tin nổi.
 
-Nói vậy không có nghĩa thầy hiệu trưởng của họ gặp rắc rối gì nghiêm trọng. Anh chỉ là một người hà khắc và xa cách, những nét tính cách xem ra lại vô cùng hợp với cái nghề anh đang theo đuổi. Dân làng quý anh bởi học trò của anh, cũng chính là con em họ, khi trưởng thành đều trở thành những con người hữu ích, vững vàng và kiên định.
+Nói vậy không có nghĩa thầy hiệu trưởng của họ gặp rắc rối gì nghiêm trọng. Anh chỉ là một người khắt khe về đạo đức và xa cách, những nét tính cách xem ra lại vô cùng hợp với cái nghề anh đang theo đuổi. Dân làng quý anh bởi học trò của anh, cũng chính là con em họ, khi trưởng thành đều trở thành những con người hữu ích, vững vàng và kiên định.
 
 Dù vậy, anh vẫn là một kẻ kỳ quặc.
 
@@ -103,7 +103,7 @@ Tiếp tục guồng chân, Goll quan sát Senlin với vẻ thản nhiên, mỉ
 
 “Tôi không thể. Tôi đang vội. Tôi phải đi tìm một người.”
 
-“Ôi, mù mắt thật đấy!” Goll nhổ toẹt từ đó ra như một lời nguyền rủa, dù Senlin chẳng hề quen thuộc với cách dùng ấy. “Lại là bài ca sầu thảm cũ rích này! Để tôi đoán xem: Anh bạn vừa lạc mất một ai đó vô cùng chân thành và thân thương. Anh bạn bị thôi thúc bởi thứ tình cảm thuần khiết nhất. Anh bạn sẽ bất chấp tất cả để tìm lại người mẹ, người anh, người cô, đứa con hay cô nhân tình nào đó, và tôi thì chẳng buồn biết đó là ai.”
+“Ôi, mù mắt thật đấy!” Goll nhổ toẹt từ đó ra như một lời nguyền rủa, dù Senlin chẳng hề quen thuộc với cách dùng ấy. “Lại là bài ca sầu thảm cũ rích này! Để tôi đoán xem: Anh bạn vừa lạc mất một ai đó vô cùng chân thành và thân thương. Anh bạn bị thôi thúc bởi thứ tình cảm thuần khiết nhất. Anh bạn sẽ bất chấp tất cả để tìm lại người mẹ, người anh, người cô, đứa con hay cô gái trẻ nào đó, và tôi thì chẳng buồn biết đó là ai.”
 
 “Đó là vợ tôi. Marya Senlin. Em ấy đội một chiếc mũ cối màu đỏ.”
 
@@ -111,15 +111,15 @@ Goll nắm chặt tay, đấm mạnh vào thành máng bia cho đến khi nó va
 
 “Vậy thì làm sao tôi tìm được em ấy chứ?” Giọng Senlin đầy vẻ hoài nghi, thậm chí có phần trịch thượng. Anh cắm cúi hút ống hút của mình, chân vẫn miệt mài nhấn bàn đạp.
 
-“Bằng mắt, bằng cái đầu thông minh và bằng chính sức mình thôi, ông bạn ạ. Rất có thể anh sẽ chẳng tìm thấy cô ta đâu. Đàn bà con gái bị hút ngược lên Tháp Babel như tàn lửa bốc qua ống khói ấy.” Lão vẩy tay rồi huýt một tiếng sáo dài. “Thứ gì mặc váy cũng bay sạch! Anh có kể cho cái thằng nhãi đã trấn lột mình nghe về người vợ thân yêu không đấy?”
+“Bằng mắt, bằng cái đầu thông minh và bằng chính sức mình thôi, ông bạn ạ. Rất có thể anh sẽ chẳng tìm thấy cô ta đâu. Đàn bà con gái bị hút ngược lên Tháp Babel như tàn lửa bốc qua ống khói ấy.” Lão vẩy tay rồi huýt một tiếng sáo dài. “Thứ gì mặc váy cũng nổi! Anh có kể cho cái thằng nhãi đã trấn lột mình nghe về người vợ thân yêu không đấy?”
 
 “Tôi có kể.”
 
-“Và kết quả sao? Nó nói mấy lời tử tế, đầy hy vọng, tôi cá chắc thế. Nó biến anh thành một đứa trẻ trên tay, ru anh ngủ, rồi tiện tay móc túi anh luôn.” Goll lắc đầu mạnh đến mức mồ hôi văng ra từ những lọn tóc xoăn tối màu. “Chẳng có một linh hồn nào ở đây giúp anh đâu. Kẻ tốt thì chẳng có thực lực lẫn tâm trí, còn kẻ xấu thì chỉ chực hút cạn máu anh. Chúng sẽ bán cho anh tin đồn, bản đồ, sách hướng dẫn, mấy thứ thích hợp để gói cá hơn là tìm vợ! Anh sẽ nhận được nhiều sự giúp đỡ đến mức chẳng còn lấy một đồng shekel dắt lưng. Dĩ nhiên là với giả định anh chưa nghèo kiết xác như một phu kiệu khổ sai…” Lão ợ lên một tiếng.
+“Và kết quả sao? Nó nói mấy lời tử tế, đầy hy vọng, tôi cá chắc thế. Nó biến anh thành một đứa trẻ trên tay, ru anh ngủ, rồi tiện tay móc túi anh luôn.” Goll lắc đầu mạnh đến mức mồ hôi văng ra từ những lọn tóc xoăn tối màu. “Chẳng có một linh hồn nào ở đây giúp anh đâu. Kẻ tốt thì chẳng có thực lực lẫn tâm trí, còn kẻ xấu thì chỉ chực hút cạn máu anh. Chúng sẽ bán cho anh tin đồn, bản đồ, sách hướng dẫn, mấy thứ thích hợp để gói cá hơn là tìm vợ! Anh sẽ nhận được nhiều sự giúp đỡ đến mức chẳng còn lấy một đồng shekel dắt lưng. Dĩ nhiên là với giả định anh chưa nghèo kiết xác như một phu hồ khổ sai…” Lão ợ lên một tiếng.
 
-“Cứ giả định là thế đi,” Senlin nói lảng. Dù Goll trông có vẻ bất hảo, nhưng những lời cảnh báo của gã lại rất có lý. Có lẽ phải cần nhiều hơn một người dẫn đường và một chiếc khăn tay để chèo chống qua Tháp Babel. “Phu kiệu là gì?”
+“Cứ giả định là thế đi,” Senlin nói lảng. Dù Goll trông có vẻ bất hảo, nhưng những lời cảnh báo của gã lại rất có lý. Có lẽ phải cần nhiều hơn một người dẫn đường và một chiếc khăn tay để chèo chống qua Tháp Babel. “Phu hồ là gì?”
 
-“Ông bạn chắc chắn đã thấy họ rồi. Mấy kẻ khốn khổ đầu trọc, gầy giơ xương, lưng trần mang vòng sắt ấy. Đó là những kiếp nô dịch. Phu kiệu chính là phận nô lệ bị đày ải. Chúng vác từng bao cát, than và đá đi lên, đi lên mãi! Công trình vẫn tiếp tục dựng xây. Tháp Babel vẫn chưa buông tha chúng ta đâu. Ôi, mù mắt thật chứ, nghe tôi cứ như một vị ẩn sĩ huyền thuật vậy!”
+“Ông bạn chắc chắn đã thấy họ rồi. Mấy kẻ khốn khổ đầu trọc, gầy giơ xương, lưng trần mang vòng sắt ấy. Đó là những kiếp nô dịch. Phu hồ chính là phận nô lệ bị đày ải. Chúng vác từng bao cát, than và đá đi lên, đi lên mãi! Công trình vẫn tiếp tục dựng xây. Tháp Babel vẫn chưa buông tha chúng ta đâu. Ôi, mù mắt thật đấy, nghe tôi cứ như một vị ẩn sĩ huyền thuật vậy!”
 
 Mới vài phút trước, Senlin còn cảm thấy mình thượng đẳng hơn người đàn ông thô kệch, không chút tự trọng này. Nhưng giờ đây, anh nghĩ giữ gã bên cạnh biết đâu lại có lợi. “Nghe này, ông Goll, tôi xin lỗi vì cách tôi đối xử với ông lúc nãy. Và tôi rất trân trọng những gì ông đã nói. Có lẽ ông sẽ cân nhắc việc làm người dẫn đường được thuê chứ…”
 

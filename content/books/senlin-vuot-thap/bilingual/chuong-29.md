@@ -8,7 +8,7 @@
   <p class="para-en">One shouldn’t feel compelled to attend every ball, or accept every proposal, or finish every glass that is raised. The sun is sometimes brighter when watched from the shadows. Sometimes to enjoy a scene fully, we must first retreat a little way.</p>
   <p class="para-vi-sub">Con người ta không nên cảm thấy bị ép buộc phải tham dự mọi buổi vũ hội, hay chấp nhận mọi lời cầu hôn, hoặc cạn sạch mọi ly rượu được nâng lên. Mặt trời đôi khi rực rỡ hơn khi ta ngắm nhìn từ trong bóng râm. Đôi khi để tận hưởng trọn vẹn một khung cảnh, trước tiên chúng ta phải lùi lại một khoảng nhỏ.</p>
   <p class="para-en attribution">—<em>Everyman’s Guide to the Tower of Babel</em>, V. XIV</p>
-  <p class="para-vi-sub attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, Tập XIV</p>
+  <p class="para-vi-sub attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, V. XIV</p>
 </div>
 
 <p class="para-en">Senlin’s heart felt like the air bubble of a level: It slid up and down his throat, searching for a center that had apparently vanished.</p>
@@ -17,15 +17,15 @@
 
 <p class="para-en">It was Ogier’s description of the pastel blue of her dress that did it, that made him recall the queer, half-blacked-out book he had saved from destruction weeks ago. <em>The Wifemonger’s Confession</em>, or whatever it had been called, had recounted a theory of color that had, at the time, seemed impossibly esoteric. Now, he was not so sure.</p>
 
-<p class="para-vi-sub">Chính đoạn mô tả của Philip Ogier về sắc xanh lơ nhạt trên chiếc váy của cô đã khơi mào điều đó, khiến anh sực nhớ tới cuốn sách kỳ quái, nham nhở vết mực đen mà anh từng mua từ bưu điện nhiều tuần trước. <i>Bí mật của một kẻ săn vợ</i>, hay bất cứ cái tên nào đại loại thế, từng đưa ra một lý thuyết về màu sắc mà vào thời điểm đó trông có vẻ hoang đường đến mức khó tin. Giờ đây, anh lại chẳng còn dám chắc chắn như vậy nữa.</p>
+<p class="para-vi-sub">Chính đoạn mô tả của Ogier về sắc xanh lơ nhạt trên chiếc váy của cô đã khơi mào điều đó, khiến anh sực nhớ tới cuốn sách kỳ quái, nham nhở vết mực đen mà anh đã cứu khỏi bị hủy hoại nhiều tuần trước. <i>Lời thú tội của một kẻ săn vợ</i>, hay bất cứ cái tên nào đại loại thế, từng đưa ra một lý thuyết về màu sắc mà vào thời điểm đó trông có vẻ hoang đường đến mức khó tin. Giờ đây, anh lại chẳng còn dám chắc chắn như vậy nữa.</p>
 
 <p class="para-en">The marble faces of hotels seethed with the embers of afternoon light. Senlin clung to Ogier’s arm, and they barreled on under the shadows of marquees of dance halls and dinner clubs, the shadows appearing moth-chewed under the mirror lamps turning above like disembodied eyes.</p>
 
-<p class="para-vi-sub">Những mặt tiền bằng đá cẩm thạch của các khách sạn sục sôi trong ánh tàn dương buổi chiều. Senlin bấu chặt lấy tay Philip Ogier, và họ lao vút đi dưới bóng râm của những mái hiên vũ trường cùng các nhà hàng sang trọng, phần bóng tối trông loang lổ như bị trùng ăn bên dưới những chiếc đèn gương đang quay vòng tít mù như những con mắt vô định.</p>
+<p class="para-vi-sub">Những mặt tiền bằng đá cẩm thạch của các khách sạn sục sôi trong ánh tàn dương buổi chiều. Senlin bấu chặt lấy tay Ogier, và họ lao vút đi dưới bóng râm của những mái hiên vũ trường cùng các nhà hàng sang trọng, phần bóng tối trông loang lổ như bị trùng ăn bên dưới những chiếc đèn gương đang quay vòng tít mù như những con mắt vô định.</p>
 
 <p class="para-en">The next few days continued in much the same way. Marya arrived in the morning and departed midafternoon. During their occasional breaks, Ogier made tea and set out pastries that she would eat while he smoked cigarettes. They looked out from their rooftop fort, guarded by orchids, timeworn tapestries, and exquisite fumes, and felt serene.</p>
 
-<p class="para-vi-sub">Mấy ngày tiếp theo cứ thế trôi qua trong bầu không khí quen thuộc ấy. Marya đến vào buổi sáng và rời đi vào giữa buổi chiều. Trong những phút nghỉ giải lao hiếm hoi, Ogier pha trà và bày biện bánh ngọt để cô thưởng thức trong lúc cô hút thuốc lá. Họ phóng tầm mắt nhìn ra từ pháo đài trên tầng thượng, được bảo vệ bởi những giò phong lan, thảm treo tường cũ kỹ cùng làn hương thơm ngát, và cảm thấy thật tĩnh lặng.</p>
+<p class="para-vi-sub">Mấy ngày tiếp theo cứ thế trôi qua trong bầu không khí quen thuộc ấy. Marya đến vào buổi sáng và rời đi vào giữa buổi chiều. Trong những phút nghỉ giải lao hiếm hoi, Ogier pha trà và bày biện bánh ngọt để cô thưởng thức trong lúc anh hút thuốc lá. Họ phóng tầm mắt nhìn ra từ pháo đài trên tầng thượng, được bảo vệ bởi những giò phong lan, thảm treo tường cũ kỹ cùng làn hương thơm ngát, và cảm thấy thật tĩnh lặng.</p>
 
 <p class="para-en">Marya was a natural model: She was aware of her figure but not enamored of it; she was at ease without being limp. The resulting pose was more beautiful than anything the younger maids had ever achieved.</p>
 
@@ -33,7 +33,7 @@
 
 <p class="para-en">And always, while he sat mixing his paint and laboring over her obscure expression, dropping in and wiping off a dozen failed strokes, she regaled him with reports of her evenings.</p>
 
-<p class="para-vi-sub">Và suốt quãng thời gian ấy, trong khi Philip Ogier ngồi pha màu và cặm cụi phác họa biểu cảm khó đoán của cô, chấm phá rồi lại gạt đi hàng tá nét cọ hỏng, Marya vẫn râm ran kể cho gã nghe về những buổi tối của mình.</p>
+<p class="para-vi-sub">Và suốt quãng thời gian ấy, trong khi Ogier ngồi pha màu và cặm cụi phác họa biểu cảm khó đoán của cô, chấm phá rồi lại gạt đi hàng tá nét cọ hỏng, Marya vẫn râm ran kể cho gã nghe về những buổi tối của mình.</p>
 
 <p class="para-en">Every evening she would accompany Mr. Fossor to a different private party. Fossor selected their ports of call and, when she inquired, refused to explain how he chose them. These soirees, as he called them, were mostly held in lavish rented drawing rooms and parlors, which were invariably wallpapered with silk and gold leaf or silver foil.</p>
 
@@ -60,7 +60,7 @@
 
 <p class="para-en">The first few evenings, she’d felt a little confused by the gatherings. She smiled and nodded herself dizzy and was generally ignored by everyone. She spent most of the evening eating finger sandwiches and sipping sherry or champagne. She entertained herself by privately inventing stories for the coiffed men dressed in all manner of suits, some courtly, some military, and some comically roguish. She’d never seen so many frilled collars. Every now and then, Mr. Fossor would appear with a captain or courtesan in tow, and Marya, understanding that these were members of the Coterie of Talents, would grace them with what she believed was sparkling banter. Yet, each time, her new acquaintances quickly found a reason to excuse themselves, leaving her alone with Fossor, whose jowls stood on either side of his frown like grim bookends.</p>
 
-<p class="para-vi-sub">Mấy tối đầu, cô cảm thấy hơi hoang mang trước những buổi tụ họp đó. Cô mỉm cười và gật đầu đến mức mỏi cả cơ mặt và hầu như bị tất cả mọi người phớt lờ. Cô dành phần lớn thời gian trong buổi tiệc để ăn bánh kẹp nhỏ và nhấm nháp rượu sherry hoặc sâm panh. Marya tự giải trí bằng cách thầm tưởng tượng ra câu chuyện cho những người đàn ông chải chuốt mặc đủ loại âu phục, kẻ thì mang phong thái cung đình, kẻ thì mang dáng dấp quân nhân, người lại mang vẻ lãng tử buồn cười. Cô chưa từng thấy nhiều cổ áo nhún bèo đến thế. Thỉnh thoảng, Horace Fossor lại xuất hiện cùng một vị thuyền trưởng hoặc một quý bà đi kèm, và Marya, hiểu rằng đây là những thành viên thuộc Hội Kín Coterie, liền ban tặng cho họ những lời trêu chọc sắc sảo mà cô tin là vô cùng dí dỏm. Thế nhưng, lần nào cũng vậy, những người quen mới của cô lại nhanh chóng tìm cớ cáo lui, để lại cô trơ trọi một mình với Horace Fossor, kẻ có phần cằm xệ nặng nề đứng hai bên khóe miệng chẳng khác gì chặn sách u ám.</p>
+<p class="para-vi-sub">Mấy tối đầu, cô cảm thấy hơi hoang mang trước những buổi tụ họp đó. Cô mỉm cười và gật đầu đến mức mỏi cả cơ mặt và hầu như bị tất cả mọi người phớt lờ. Cô dành phần lớn thời gian trong buổi tiệc để ăn bánh kẹp nhỏ và nhấm nháp rượu sherry hoặc sâm panh. Marya tự giải trí bằng cách thầm tưởng tượng ra câu chuyện cho những người đàn ông chải chuốt mặc đủ loại âu phục, kẻ thì mang phong thái cung đình, kẻ thì mang dáng dấp quân nhân, người lại mang vẻ lãng tử buồn cười. Cô chưa từng thấy nhiều cổ áo nhún bèo đến thế. Thỉnh thoảng, Horace Fossor lại xuất hiện cùng một vị thuyền trưởng hoặc một kỹ nữ cao cấp đi kèm, và Marya, hiểu rằng đây là những thành viên thuộc Hội Kín Coterie, liền ban tặng cho họ những lời trêu chọc sắc sảo mà cô tin là vô cùng dí dỏm. Thế nhưng, lần nào cũng vậy, những người quen mới của cô lại nhanh chóng tìm cớ cáo lui, để lại cô trơ trọi một mình với Horace Fossor, kẻ có phần cằm xệ nặng nề đứng hai bên khóe miệng chẳng khác gì chặn sách u ám.</p>
 
 <p class="para-en">It was hard not to be offended; she could only conclude she was doing something wrong, though she couldn’t imagine what.</p>
 
@@ -84,7 +84,7 @@
 
 <p class="para-en">“Out of the question. If I’m caught with a begging woman on my elbow, I’ll be ruined for a hundred years. You don’t know who these men are. Believe me, they aren’t interested in pitiable creatures, in panhandlers and lepers. They are interested in souls that may yet be redeemed. No, obviously I’ve made a mistake …” A round of tepid applause interrupted them as the amateur’s playing faltered to a full stop. “I will make an excuse for us, and we will leave,” he said stoically. He didn’t give her time to argue before turning away.</p>
 
-<p class="para-vi-sub">“Không đời nào. Nếu ta bị bắt gặp đang dắt tay một kẻ bần hàn đi ăn xin, sự nghiệp của ta coi như tiêu đời. Cô không biết những kẻ này là ai đâu. Tin ta đi, chúng chẳng màng gì đến những sinh vật đáng thương hay đám mạt rệp. Chúng chỉ quan tâm đến những tâm hồn hãy còn có giá trị bảo trợ thôi. Không, rõ ràng ta đã phạm phải một sai lầm…” Những tiếng vỗ tay lác đác vang lên cắt ngang lời họ khi tiếng đàn của kẻ nghiệp dư chững lại rồi tắt ngấm. “Ta sẽ tìm cớ cho chúng ta, rồi chúng ta sẽ chuồn,” lão nói với vẻ kiên quyết. Lão chẳng thèm cho cô cơ hội tranh cãi trước khi quay lưng bước đi.</p>
+<p class="para-vi-sub">“Không đời nào. Nếu ta bị bắt gặp đang dắt tay một kẻ bần hàn đi ăn xin, sự nghiệp của ta coi như tiêu đời. Cô không biết những kẻ này là ai đâu. Tin ta đi, chúng chẳng màng gì đến những sinh vật đáng thương hay đám mạt rệp. Chúng chỉ quan tâm đến những tâm hồn hãy còn có thể được cứu rỗi thôi. Không, rõ ràng ta đã phạm phải một sai lầm…” Những tiếng vỗ tay lác đác vang lên cắt ngang lời họ khi tiếng đàn của kẻ nghiệp dư chững lại rồi tắt ngấm. “Ta sẽ tìm cớ cho chúng ta, rồi chúng ta sẽ chuồn,” lão nói với vẻ kiên quyết. Lão chẳng thèm cho cô cơ hội tranh cãi trước khi quay lưng bước đi.</p>
 
 <p class="para-en">Marya described to Ogier in some detail the sudden gall she felt. She knew she had just been summarily dismissed by her champion, ignoble as he surely was, and would be soon left begging. Her decorum had its limits, and in truth, her pride had been pricked at the suggestion that she was too drab a personality to catch anyone’s attention. She decided that if she were to be cast from the aristocratic bosom, she would at least make a scene of her exit.</p>
 
@@ -104,11 +104,11 @@
 
 <p class="para-en">When she opened her eyes, a man with a close-cropped blond beard sat on the bench beside her, studying her profile closely. “You play like a deer runs: with terrified grace.”</p>
 
-<p class="para-vi-sub">Khi cô mở mắt ra, một người đàn ông để râu quai nón màu vàng cắt tỉa gọn gàng đang ngồi trên băng ghế bên cạnh, chăm chú ngắm nhìn góc nghiêng của cô. “Cô đàn hệt như một con linh dương hoang dã chạy trốn: mang một vẻ đẹp hoảng sợ đầy kiêu kỳ.”</p>
+<p class="para-vi-sub">Khi cô mở mắt ra, một người đàn ông để râu quai nón màu vàng cắt tỉa gọn gàng đang ngồi trên băng ghế bên cạnh, chăm chú ngắm nhìn góc nghiêng của cô. “Cô đàn hệt như một con hươu đang chạy: với vẻ duyên dáng đầy hoảng sợ.”</p>
 
 <p class="para-en">Before she could reply, Fossor was at her elbow, though he seemed more aware of the man at her side than her. “An unusual performance, madam,” he said.</p>
 
-<p class="para-vi-sub">Trước khi cô kịp đáp lời, Fossor đã kè kè bên cạnh, dù trông lão có vẻ kính cẩn trước người đàn ông bên cạnh cô hơn là bực mình với cô. “Một màn trình diễn bất thường đấy, thưa cô,” lão nói.</p>
+<p class="para-vi-sub">Trước khi cô kịp đáp lời, Fossor đã kè kè bên cạnh, dù trông lão có vẻ để ý đến người đàn ông bên cạnh cô hơn là để ý đến cô. “Một màn trình diễn bất thường đấy, thưa cô,” lão nói.</p>
 
 <p class="para-en">“Oh? I was trying so hard to blend in,” she replied, enjoying Fossor’s uncomfortable squirming. Fossor was about to offer a rejoinder when she turned her back to him and began a closer inspection of the man at her hip. He was richly dressed in a gray wool suit, and his face was handsome though his cheeks still carried a little of their youthful fullness. The beard seemed a means of compensation. “And you, sir, did you find my playing unusual?”</p>
 
@@ -124,7 +124,7 @@
 
 <p class="para-en">“Marvelous! Mr. Fossor, you must introduce me to this charming hedonist.”</p>
 
-<p class="para-vi-sub">“Tuyệt diệu! Ông Fossor, ông nhất định phải giới thiệu ta với tiểu thư cá tính đáng yêu này mới được.”</p>
+<p class="para-vi-sub">“Tuyệt diệu! Ông Fossor, ông nhất định phải giới thiệu ta với gã hưởng lạc duyên dáng này mới được.”</p>
 
 <p class="para-en">She spent the remainder of the evening conversing with the bearded young aristocrat, under the watchful eye of Mr. Fossor. She was careful to not directly mention her bad fortune or her lost husband, but still dropped discreet hints that she was not without care or need. For his part, he seemed sympathetic to her cause, vague though it was, saying that he was always willing to help a friend.</p>
 
@@ -136,11 +136,11 @@
 
 <p class="para-en">Marya took this as some comfort, though she was still bothered by what seemed a byzantine process. Why were they all behaving like coquets? The man had been evasive about his own background, keeping even his name a secret. Surely local customs couldn’t require the omission of one’s own name! “What is his name?”</p>
 
-<p class="para-vi-sub">Marya coi đó là một niềm an ủi, dẫu cô vẫn cảm thấy phiền muộn trước quy trình rắc rối vòng vèo này. Tại sao tất cả bọn họ cứ hành xử như những kẻ kiêu kỳ khó chiều thế nhỉ? Người đàn ông đó đã né tránh khi nói về thân thế của chính mình, giấu nhẹm cả tên tuổi. Chẳng lẽ phong tục địa phương lại bắt buộc phải che giấu cả tên thật của bản thân hay sao! “Hắn tên là gì thế?”</p>
+<p class="para-vi-sub">Marya coi đó là một niềm an ủi, dẫu cô vẫn cảm thấy phiền muộn trước quy trình rắc rối vòng vèo này. Tại sao tất cả bọn họ cứ hành xử như những kẻ hay tán tỉnh thế nhỉ? Người đàn ông đó đã né tránh khi nói về thân thế của chính mình, giấu nhẹm cả tên tuổi. Chẳng lẽ phong tục địa phương lại bắt buộc phải che giấu cả tên thật của bản thân hay sao! “Hắn tên là gì thế?”</p>
 
 <p class="para-en">“Be patient, my dear. He is famous and famously private, though I’m sure he will be more open with you in the very near future.”</p>
 
-<p class="para-vi-sub">“Hãy kiên nhẫn nào, cưng của ta. Hắn vừa nổi tiếng vừa cực kỳ kín tiếng, dẫu ta chắc chắn hắn sẽ cởi mở hơn với cô trong tương lai gần thôi.”</p>
+<p class="para-vi-sub">“Hãy kiên nhẫn nào, cô bé. Hắn vừa nổi tiếng vừa cực kỳ kín tiếng, dẫu ta chắc chắn hắn sẽ cởi mở hơn với cô trong tương lai gần thôi.”</p>
 
 <p class="para-en">All this Marya confided in Ogier the next morning while she sat for him.</p>
 
@@ -148,7 +148,7 @@
 
 <p class="para-en">And the morning after that, which would prove to be the last time Ogier ever saw her, she returned again with more stories about the mysterious aristocrat who she called the Count. “I call him that because it bothers him. And I don’t see why I should be easy on such a smug young man.” She had attended another party, a more exclusive one, and the Count had renewed his fascination with her, devoting most of his time to trading quips with her, with teasing her, with elaborating on the virtues of one sherry vintage over another. The remainder of the attendees seemed annoyed by her monopoly. The Count, oblivious to the scowls of the other young ladies, insisted that she play another song for them, insisted that she take a turn on the veranda with him, and finally insisted that she confide in him her greatest wish.</p>
 
-<p class="para-vi-sub">Và vào buổi sáng của ngày hôm sau ấy, khoảnh khắc cuối cùng mà Philip Ogier còn được nhìn thấy cô, Marya lại quay trở lại với những câu chuyện mới về gã quý tộc bí ẩn mà cô thường gọi là Bá tước. “Em gọi hắn như vậy vì điều đó khiến hắn khó chịu. Và em chẳng thấy lý do gì phải nương nhẹ với một gã thanh niên tự mãn đến thế.” Cô vừa tham dự một bữa tiệc khác, một buổi tiệc sang trọng hơn, và gã Bá tước nọ lại tiếp tục say mê cô, dành phần lớn thời gian để đấu khẩu với cô, trêu chọc cô, rồi bàn luận say sưa về ưu điểm của dòng rượu sherry này so với dòng rượu sherry khác. Những vị khách còn lại có vẻ khó chịu trước sự độc chiếm của cô. Gã Bá tước, hoàn toàn phớt lờ những cái lườm nguýt từ các tiểu thư khác, khăng khăng đòi cô chơi thêm một bản nhạc cho họ nghe, khăng khăng đòi cô cùng gã ra hành lang tản bộ, và cuối cùng là khăng khăng đòi cô thổ lộ điều ước lớn nhất đời mình.</p>
+<p class="para-vi-sub">Và vào buổi sáng của ngày hôm sau ấy, khoảnh khắc cuối cùng mà Ogier còn được nhìn thấy cô, Marya lại quay trở lại với những câu chuyện mới về gã quý tộc bí ẩn mà cô thường gọi là Bá tước. “Em gọi hắn như vậy vì điều đó khiến hắn khó chịu. Và em chẳng thấy lý do gì phải nương nhẹ với một gã thanh niên tự mãn đến thế.” Cô vừa tham dự một bữa tiệc khác, một buổi tiệc sang trọng hơn, và gã Bá tước nọ lại tiếp tục say mê cô, dành phần lớn thời gian để đấu khẩu với cô, trêu chọc cô, rồi bàn luận say sưa về ưu điểm của dòng rượu sherry này so với dòng rượu sherry khác. Những vị khách còn lại có vẻ khó chịu trước sự độc chiếm của cô. Gã Bá tước, hoàn toàn phớt lờ những cái lườm nguýt từ các tiểu thư khác, khăng khăng đòi cô chơi thêm một bản nhạc cho họ nghe, khăng khăng đòi cô cùng gã ra hành lang tản bộ, và cuối cùng là khăng khăng đòi cô thổ lộ điều ước lớn nhất đời mình.</p>
 
 <p class="para-en">Overcome with relief to have at last arrived at the point of all their flirtations, Marya said, “I have lost my husband, and I need your help if I’m ever going to find him.”</p>
 

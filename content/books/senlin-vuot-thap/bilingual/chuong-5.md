@@ -8,12 +8,12 @@
   <p class="para-en">The happy traveler will look for the broadest, most beaten path, will look to his fellow traveler for behavioral cues, will be an echo but will not raise his voice. It is dangerous to blaze a trail when one is already so clearly cut.</p>
   <p class="para-vi-sub">Kẻ lữ hành khôn ngoan sẽ tìm đến con đường rộng nhất, mòn nhẵn dấu chân người nhất, sẽ nhìn vào bạn đồng hành để nương theo cách ứng xử, sẽ chỉ làm một tiếng vọng chứ quyết không cất cao giọng mình. Liều lĩnh mở đường khi lối đi đã vạch sẵn mười mươi là một lựa chọn cực kỳ nguy hiểm.</p>
   <p class="para-en attribution">—<em>Everyman’s Guide to the Tower of Babel</em>, I. VI</p>
-  <p class="para-vi-sub attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, I. VI</p>
+  <p class="para-vi-sub attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, I. VI</p>
 </div>
 
 <p class="para-en">The berth in their sleeper car had hardly been wide enough for the two of them to occupy at once. They had to lie, shoulder to shoulder, with the ceiling not an arm’s length away. The mountain pines made the moon flicker through their window like a stroboscope, and the car swayed as tenderly as a cradle.</p>
 
-<p class="para-vi-sub">Chiếc giường trong toa nằm không đủ rộng cho cả hai cùng chen chúc. Họ phải nằm vai kề vai, trần toa xe sà xuống cách mặt chưa đầy một cánh tay. Những rặng thông núi khiến ánh trăng ngoài cửa sổ chập chờn liên hồi, còn toa xe thì đung đưa êm ái tựa nôi ru.</p>
+<p class="para-vi-sub">Chiếc giường trong toa nằm không đủ rộng cho cả hai cùng chen chúc. Họ phải nằm vai kề vai, trần toa xe sà xuống cách mặt chưa đầy một cánh tay. Những rặng thông núi khiến ánh trăng ngoài cửa sổ chập chờn liên hồi như đèn nhấp nháy, còn toa xe thì đung đưa êm ái tựa nôi ru.</p>
 
 <p class="para-en">Senlin was unprepared for marriage in every way. He possessed neither the imagination nor emotional warmth that intimacy required. So he lay there on his back like a fish stranded by the tide, a sturgeon gasping out of water. Here was the moon and the rocking crib and the far from prying eyes and every romantic thing a man could request, and what did he do with it? He was drowning in opportunity.</p>
 
@@ -21,7 +21,7 @@
 
 <p class="para-en">Marya lay propped on her elbow watching him appear to sleep with his eyes open. She pressed the flat of her finger against his cheek, lifting up a smile like a fishhook, trying to tease some life from him. She tugged at his earlobe, bit lightly at his shoulder, and blew on his neck. Still he lay, sometimes flinching but not responding.</p>
 
-<p class="para-vi-sub">Marya chống cùi chỏ, chăm chú nhìn anh, người dường như đang ngủ nhưng đôi mắt vẫn mở trao tráo. Cô ấn ngón tay lên má anh, kéo ngược lên để uốn cho anh một nụ cười, cố khơi dậy chút sức sống từ người chồng. Cô giật nhẹ dái tai anh, cắn nhẹ lên vai, rồi phả hơi thở ấm áp vào cổ anh. Nhưng anh vẫn nằm bất động, thi thoảng giật mình nhẹ nhưng tuyệt nhiên không hề đáp lại.</p>
+<p class="para-vi-sub">Marya chống cùi chỏ, chăm chú nhìn anh, người dường như đang ngủ nhưng đôi mắt vẫn mở trao tráo. Cô ấn ngón tay lên má anh, kéo ngược lên để uốn cho anh một nụ cười như lưỡi câu, cố khơi dậy chút sức sống từ người chồng. Cô giật nhẹ dái tai anh, cắn nhẹ lên vai, rồi phả hơi thở ấm áp vào cổ anh. Nhưng anh vẫn nằm bất động, thi thoảng giật mình nhẹ nhưng tuyệt nhiên không hề đáp lại.</p>
 
 <p class="para-en">“Tell me, Tom, how deep is the well beneath the Tower?”</p>
 
@@ -29,7 +29,7 @@
 
 <p class="para-en">Senlin swallowed, his throat ribbiting like a frog. “Six thousand feet, as I recall.”</p>
 
-<p class="para-vi-sub">Senlin nuốt ực một cái, cổ họng ậm ừ như tiếng ếch kêu. “Sáu nghìn feet, theo như anh nhớ.”</p>
+<p class="para-vi-sub">Senlin nuốt ực một cái, cổ họng kêu ộp ộp như tiếng ếch kêu. “Sáu nghìn feet, theo như anh nhớ.”</p>
 
 <p class="para-en">“Six thousand feet! If the well was wide enough to drop the Tower into—”</p>
 
@@ -96,7 +96,7 @@
 
 <p class="para-en">Senlin brightened. Of course! Surely hundreds of people had wandered away from their companions before. He wasn’t the first to lose someone in the Market. It made perfect sense that there existed a forum for reuniting people. “Would you take me to it?”</p>
 
-<p class="para-vi-sub">Gương mặt Senlin bừng sáng. Phải rồi! Chắc chắn từng có hàng trăm người lạc mất bạn đồng hành. Anh đâu phải kẻ đầu tiên làm thất lạc người thân ở khu chợ này. Việc có một nơi để kết nối, giúp họ đoàn tụ là hoàn toàn hợp lý. “Cậu dẫn tôi đến đó được không?”</p>
+<p class="para-vi-sub">Gương mặt Senlin bừng sáng. Phải rồi! Chắc chắn từng có hàng trăm người lạc mất bạn đồng hành. Anh đâu phải kẻ đầu tiên làm thất lạc người thân ở Chợ Vành Đai này. Việc có một nơi để kết nối, giúp họ đoàn tụ là hoàn toàn hợp lý. “Cậu dẫn tôi đến đó được không?”</p>
 
 <p class="para-en">“I will,” Adam said. “But it won’t help.”</p>
 
@@ -180,7 +180,7 @@
 
 <p class="para-en">“There are a few roaming constables. You’ll occasionally see a man in a khaki uniform. But half of the time they aren’t really officials of any kind. They’re thugs who stole the uniform or bought it. Even the real constables can be treacherous. I’ve known more than a few men who’ve been beaten and robbed by them.” Adam rubbed his neck, exposing a circular scar on his forearm. The wound was so perfectly round it could’ve been drawn with a compass.</p>
 
-<p class="para-vi-sub">“Cũng có vài cảnh binh đi tuần. Thỉnh thoảng ngài sẽ thấy vài gã mặc đồng phục màu kaki. Nhưng một nửa trong số đó chẳng phải quan chức gì cho cam. Chúng chỉ là lũ côn đồ trộm chĩa hoặc mua lại bộ đồng phục ấy. Ngay cả cảnh binh thật cũng hiểm tàn không kém. Tôi biết không ít người đã bị chính chúng đánh đập, cướp bóc.” Adam xoa cổ, để lộ một vết sẹo hình tròn nơi cẳng tay. Vết sẹo tròn xoe hoàn hảo như thể được vẽ bằng compa.</p>
+<p class="para-vi-sub">“Cũng có vài cảnh binh đi tuần. Thỉnh thoảng ngài sẽ thấy vài gã mặc đồng phục màu kaki. Nhưng một nửa trong số đó chẳng phải quan chức gì cho cam. Chúng chỉ là lũ côn đồ trộm cắp hoặc mua lại bộ đồng phục ấy. Ngay cả cảnh binh thật cũng hiểm độc không kém. Tôi biết không ít người đã bị chính chúng đánh đập, cướp bóc.” Adam xoa cổ, để lộ một vết sẹo hình tròn nơi cẳng tay. Vết sẹo tròn xoe hoàn hảo như thể được vẽ bằng compa.</p>
 
 <p class="para-en">“Is the Tower entirely ungoverned?”</p>
 
@@ -232,4 +232,4 @@
 
 <p class="para-en">Senlin tried to keep his smile from seeming condescending, but he couldn’t help thinking of it as an indulgence, a compulsion that Boreas had mistaken for hope. Senlin was preparing to make some remarks on the virtues of pragmatism when they were interrupted by a smattering of distant screams. The cries, as if contagious, quickly spread to a chorus. Senlin turned just in time to see the blur of something plunging down, something that was as big as a barn. It crashed against the packed earth with a thunderous boom.</p>
 
-<p class="para-vi-sub">Senlin cố giữ cho nụ cười của mình khỏi mang vẻ trịch thượng, nhưng anh không sao ngăn nổi suy nghĩ rằng đó chỉ là một sự dung dưỡng bản thân quá đà, một nỗi ám ảnh khiên cưỡng mà Boreas đã nhầm tưởng thành hy vọng. Anh vừa tính đưa ra vài lời nhận xét về giá trị của sự thực tế thì những tiếng gào thét thưa thớt từ đằng xa đã xé tan bầu không khí. Tiếng kêu cứu bùng lên như một căn bệnh truyền nhiễm, nhanh chóng biến thành bản hợp xướng kinh hoàng. Senlin ngoái đầu vừa kịp lúc để thấy một bóng đen khổng lồ lao vút xuống, khối vật thể to ngang một nhà kho. Nó giáng mạnh xuống mặt đất nén chặt, tạo ra một tiếng nổ rùng chuyển trời đất.</p>
+<p class="para-vi-sub">Senlin cố giữ cho nụ cười của mình khỏi mang vẻ trịch thượng, nhưng anh không sao ngăn nổi suy nghĩ rằng đó chỉ là một sự dung dưỡng bản thân quá đà, một nỗi ám ảnh khiên cưỡng mà Boreas đã nhầm tưởng thành hy vọng. Anh vừa tính đưa ra vài lời nhận xét về giá trị của sự thực tế thì những tiếng gào thét thưa thớt từ đằng xa đã xé tan bầu không khí. Tiếng kêu cứu bùng lên như một căn bệnh truyền nhiễm, nhanh chóng biến thành bản hợp xướng kinh hoàng. Senlin ngoái đầu vừa kịp lúc để thấy một bóng đen khổng lồ lao vút xuống, khối vật thể to ngang một nhà kho. Nó giáng mạnh xuống mặt đất nén chặt, tạo ra một tiếng nổ rung chuyển trời đất.</p>

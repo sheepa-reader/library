@@ -2,7 +2,7 @@
 
 <p class="para-en"><h1 class="chapter-title sigil_not_in_toc" id="sigil_toc_id_55"><em>Taken From:</em> Every Man’s Tower, One Man’s Travails</h1></p>
 
-<p class="para-vi-sub">**Trích từ: Tháp Của Mọi Người, Gian Truân Của Một Người**</p>
+<p class="para-vi-sub">—<i>Tháp Của Mọi Người, Gian Truân Của Một Người</i> bởi T. Senlin</p>
 
 <p class="para-en">My old moniker has spoiled, much like a cracked egg, from exposure to air. <em>Thomas Senlin</em> has been too often on the lips of the imperious and the dangerous. Uttering it, even in alien lands, may ring bells that I’d rather leave unrung. So, I require a new name, and I have chosen one that is a ubiquitous curse: I am Tom Mudd, captain of the <em>Stone Cloud</em>.</p>
 
@@ -30,7 +30,7 @@
 
 <p class="para-en">The dose of White Chrom has yet to drain from my system, though I’m hopeful it will subside soon. I must admit that I am writing this in the presence of Marya’s ghost, which appears now with some regularity. She is dressed as she was on the train in her white blouse and red pith helmet. She is sitting with her hand upon mine; her skin is as pristine as a lily. It is terribly distracting and dangerously nostalgic. I must remind myself that Marya will not have gone unchanged by the Tower. I only need to look in the mirror to convince myself of that. She may be posing as another man’s wife, or she may have been ruined, as Voleta was so nearly ruined, or she might be mangled, like poor Edith.</p>
 
-<p class="para-vi-sub">Dược chất của bột White Chrom vẫn chưa tan hết hoàn toàn trong huyết quản tôi, dù tôi vẫn hy vọng dư vị ma quái của nó sẽ sớm tiêu biến. Tôi phải thành thực thú nhận rằng mình đang viết những dòng này trước sự hiện diện của bóng ma Marya, người giờ đây hiển hiện thường trực trong tâm trí tôi hơn bao giờ hết. Cô vận bộ trang phục giống hệt như buổi sáng định mệnh trên chuyến tàu hỏa năm ấy, với chiếc áo sơ mi trắng tinh khôi và chiếc mũ mềm màu đỏ thắm. Cô ngồi ngay bên cạnh, bàn tay khẽ đặt lên tay tôi; làn da cô thanh khiết tựa một đóa hoa huệ. Ảo ảnh ấy khiến tôi xao nhãng và khơi gợi nỗi hoài niệm đầy nguy hiểm: Tôi buộc phải tự nhắc nhở bản thân rằng Marya không thể nào đứng ngoài những biến đổi nghiệt ngã của Tòa Tháp. Chỉ cần nhìn vào gương soi cũng đủ để tôi tự thuyết phục chính mình về điều đó: Cô có thể đang phải đóng giả làm vợ của một kẻ quyền quý khác, có thể đã bị chà đạp hủy hoại như cách Voleta từng suýt trải qua, hoặc giả cô đã tàn phế một phần thân thể, như Edith đáng thương.</p>
+<p class="para-vi-sub">Dược chất của bột White Chrom vẫn chưa tan hết hoàn toàn trong huyết quản tôi, dù tôi vẫn hy vọng dư vị ma quái của nó sẽ sớm tiêu biến. Tôi phải thành thực thú nhận rằng mình đang viết những dòng này trước sự hiện diện của bóng ma Marya, người giờ đây hiển hiện thường trực trong tâm trí tôi hơn bao giờ hết. Cô vận bộ trang phục giống hệt như buổi sáng định mệnh trên chuyến tàu hỏa năm ấy, với chiếc áo sơ mi trắng tinh khôi và chiếc mũ cối màu đỏ. Cô ngồi ngay bên cạnh, bàn tay khẽ đặt lên tay tôi; làn da cô thanh khiết tựa một đóa hoa huệ. Ảo ảnh ấy khiến tôi xao nhãng và khơi gợi nỗi hoài niệm đầy nguy hiểm: Tôi buộc phải tự nhắc nhở bản thân rằng Marya không thể nào đứng ngoài những biến đổi nghiệt ngã của Tòa Tháp. Chỉ cần nhìn vào gương soi cũng đủ để tôi tự thuyết phục chính mình về điều đó: Cô có thể đang phải đóng giả làm vợ của một kẻ quyền quý khác, có thể đã bị chà đạp hủy hoại như cách Voleta từng suýt trải qua, hoặc giả cô đã tàn phế một phần thân thể, như Edith đáng thương.</p>
 
 <p class="para-en">Whatever Marya’s state, whatever mine, I will find her, and I will carry her home.</p>
 
@@ -39,3 +39,6 @@
 <p class="para-en">—Tom Mudd, captain of the <em>Stone Cloud</em></p>
 
 <p class="para-vi-sub">Tom Mudd, Thuyền trưởng con tàu <i>Stone Cloud</i></p>
+
+
+---

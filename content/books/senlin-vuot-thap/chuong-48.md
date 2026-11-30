@@ -1,6 +1,6 @@
 # Đoạn kết
 
-**Trích từ: Tháp Của Mọi Người, Gian Truân Của Một Người**
+—<i>Tháp Của Mọi Người, Gian Truân Của Một Người</i> bởi T. Senlin
 
 Cái danh xưng cũ kỹ của tôi đã hoàn toàn hỏng bét, chẳng khác nào một quả trứng nứt vỏ khi tiếp xúc với không khí. Cái tên <i>Thomas Senlin</i> xuất hiện quá nhiều trên môi những kẻ hống hách và nguy hiểm. Chỉ cần thốt lên tên ấy, ngay cả ở những vùng đất xa lạ, cũng đủ gióng lên những hồi chuông báo động mà tôi thà để chúng ngủ yên. Vì thế, tôi cần một danh xưng mới, và tôi chọn một cái tên vốn là lời nguyền rủa quen thuộc với mọi người: Tôi là Tom Mudd, Thuyền trưởng con tàu <i>Stone Cloud</i>.
 
@@ -14,8 +14,13 @@ Vấn đề sống còn cấp bách nhất hiện tại là nhu yếu phẩm: Co
 
 Ngay khi những vết thương được chữa lành, chiếc bụng được lấp đầy và việc sinh tồn không còn là nỗi âu lo thường trực từng giờ, tôi dự định sẽ chỉ huy con tàu thẳng tiến đến Lãnh địa Pelphia, nơi ngự trị của Vương tộc Pell. Marya đang đợi tôi ở đó: Tôi tin chắc chắn là như vậy.
 
-Dược chất của bột White Chrom vẫn chưa tan hết hoàn toàn trong huyết quản tôi, dù tôi vẫn hy vọng dư vị ma quái của nó sẽ sớm tiêu biến. Tôi phải thành thực thú nhận rằng mình đang viết những dòng này trước sự hiện diện của bóng ma Marya, người giờ đây hiển hiện thường trực trong tâm trí tôi hơn bao giờ hết. Cô vận bộ trang phục giống hệt như buổi sáng định mệnh trên chuyến tàu hỏa năm ấy, với chiếc áo sơ mi trắng tinh khôi và chiếc mũ mềm màu đỏ thắm. Cô ngồi ngay bên cạnh, bàn tay khẽ đặt lên tay tôi; làn da cô thanh khiết tựa một đóa hoa huệ. Ảo ảnh ấy khiến tôi xao nhãng và khơi gợi nỗi hoài niệm đầy nguy hiểm: Tôi buộc phải tự nhắc nhở bản thân rằng Marya không thể nào đứng ngoài những biến đổi nghiệt ngã của Tòa Tháp. Chỉ cần nhìn vào gương soi cũng đủ để tôi tự thuyết phục chính mình về điều đó: Cô có thể đang phải đóng giả làm vợ của một kẻ quyền quý khác, có thể đã bị chà đạp hủy hoại như cách Voleta từng suýt trải qua, hoặc giả cô đã tàn phế một phần thân thể, như Edith đáng thương.
+Dược chất của bột White Chrom vẫn chưa tan hết hoàn toàn trong huyết quản tôi, dù tôi vẫn hy vọng dư vị ma quái của nó sẽ sớm tiêu biến. Tôi phải thành thực thú nhận rằng mình đang viết những dòng này trước sự hiện diện của bóng ma Marya, người giờ đây hiển hiện thường trực trong tâm trí tôi hơn bao giờ hết. Cô vận bộ trang phục giống hệt như buổi sáng định mệnh trên chuyến tàu hỏa năm ấy, với chiếc áo sơ mi trắng tinh khôi và chiếc mũ cối màu đỏ. Cô ngồi ngay bên cạnh, bàn tay khẽ đặt lên tay tôi; làn da cô thanh khiết tựa một đóa hoa huệ. Ảo ảnh ấy khiến tôi xao nhãng và khơi gợi nỗi hoài niệm đầy nguy hiểm: Tôi buộc phải tự nhắc nhở bản thân rằng Marya không thể nào đứng ngoài những biến đổi nghiệt ngã của Tòa Tháp. Chỉ cần nhìn vào gương soi cũng đủ để tôi tự thuyết phục chính mình về điều đó: Cô có thể đang phải đóng giả làm vợ của một kẻ quyền quý khác, có thể đã bị chà đạp hủy hoại như cách Voleta từng suýt trải qua, hoặc giả cô đã tàn phế một phần thân thể, như Edith đáng thương.
 
 Dù Marya có ra sao, dù bản thân tôi có biến đổi thành thứ gì chăng nữa, tôi nhất định sẽ tìm thấy cô, và tôi sẽ đưa cô trở về nhà.
 
 Tom Mudd, Thuyền trưởng con tàu <i>Stone Cloud</i>
+
+
+---
+
+<b>HẾT TẬP I</b>

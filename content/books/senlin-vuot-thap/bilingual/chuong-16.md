@@ -8,7 +8,7 @@
   <p class="para-en">If you ever discover that you are bored in the Parlor, wake up. You are asleep and having a tedious dream.</p>
   <p class="para-vi-sub">Nếu có bao giờ nhận ra mình đang chán nản ở Phòng Khách, hãy tỉnh dậy đi. Bạn đang ngủ gật và chìm trong một giấc mơ tẻ nhạt đấy.</p>
   <p class="para-en attribution">—<em>Everyman’s Guide to the Tower of Babel</em>, III. LI</p>
-  <p class="para-vi-sub attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, III. LI</p>
+  <p class="para-vi-sub attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, III. LI</p>
 </div>
 
 <p class="para-en">Ever since childhood, he had been fond of kites. He liked their serenity. A kite might tug, and dive, and lunge about, but it never panicked, not even if an unexpected gust snapped the line. The person flying the kite might panic, but the kite never did.</p>
@@ -92,7 +92,7 @@
 
 <p class="para-en">The cage, which had seemed so exposed before, now seemed strangely private. The stars appeared like frost on a window. The moon rose, thin as a strap. They ate the hard rolls and shared the flask of water, their quiet seeming to amplify the clamor of the Market below. The sounds of flutes and fiddles and drums swelled from around numerous campfires. The songs overlapped like the field music of crickets.</p>
 
-<p class="para-vi-sub">Chiếc lồng sắt vốn dĩ phơi bày trước bàn dân thiên hạ, giờ đây lại mang đến một cảm giác riêng tư lạ kỳ. Những vì sao hiện ra như lớp sương giá kết tinh trên cửa sổ. Trăng lên, mỏng dính như một sợi dây da. Họ nhấm nháp những ổ bánh mì khô khốc và chuyền tay nhau bình nước, sự tĩnh lặng giữa hai người dường như càng làm khuếch đại tiếng huyên náo từ Chợ Vành Đai & Vạt Tháp bên dưới. Tiếng sáo, tiếng vĩ cầm và tiếng trống dội lên từ vô số đống lửa trại. Những bài ca chồng lấp lên nhau như bản hòa tấu của bầy dế ngoài đồng.</p>
+<p class="para-vi-sub">Chiếc lồng sắt vốn dĩ phơi bày trước bàn dân thiên hạ, giờ đây lại mang đến một cảm giác riêng tư lạ kỳ. Những vì sao hiện ra như lớp sương giá kết tinh trên cửa sổ. Trăng lên, mỏng dính như một sợi dây da. Họ nhấm nháp những ổ bánh mì khô khốc và chuyền tay nhau bình nước, sự tĩnh lặng giữa hai người dường như càng làm khuếch đại tiếng huyên náo từ Chợ Vành Đai bên dưới. Tiếng sáo, tiếng vĩ cầm và tiếng trống dội lên từ vô số đống lửa trại. Những bài ca chồng lấp lên nhau như bản hòa tấu của bầy dế ngoài đồng.</p>
 
 <p class="para-en">The evening chill made them huddle together for warmth. Edith folded the excess of her skirts over their laps. The realization that she might be branded had stifled her previous talkativeness. As the hour grew later, Senlin felt his wellspring of optimism, of denial, begin to fail. His mind churned over the details of what Ceph had said. He couldn’t make sense of it, and it grated at him. He wondered what was behind all of the Parlor’s arbitrary rules.</p>
 
@@ -104,7 +104,7 @@
 
 <p class="para-en">“It’s always been part of the script,” Edith said, shifting her shoulder against his. “No matter what the play is about, the fires have to be kept up. I always remembered before.”</p>
 
-<p class="para-vi-sub">“Nó luôn là một phần của kịch bản rồi,” Edith nói, tì vai vào vai anh. “Bất kể vở Hoan Ca nói về điều gì, những ngọn lửa vẫn phải được duy trì. Trước đây tôi luôn ghi nhớ điều đó.”</p>
+<p class="para-vi-sub">“Nó luôn là một phần của kịch bản rồi,” Edith nói, tì vai vào vai anh. “Bất kể vở kịch nói về điều gì, những ngọn lửa vẫn phải được duy trì. Trước đây tôi luôn ghi nhớ điều đó.”</p>
 
 <p class="para-en">“You had other things on your mind,” Senlin said.</p>
 
@@ -132,7 +132,7 @@
 
 <p class="para-en">“I liked it better in books. Have you ever been farther up, in the Baths or—what comes after that? New Babel?”</p>
 
-<p class="para-vi-sub">“Tôi thích tòa Tháp trong sách vở hơn. Cô đã bao giờ lên cao hơn chưa, tới Nhà Tắm hay nơi nào sau đó nữa? Tân Babel chẳng hạn?”</p>
+<p class="para-vi-sub">“Tôi thích tòa Tháp trong sách vở hơn. Cô đã bao giờ lên cao hơn chưa, tới Nhà Tắm hay nơi nào sau đó nữa? New Babel chẳng hạn?”</p>
 
 <p class="para-en">“This is as far as I’ve gone.” She picked at the tattered tulle of her skirts. “As far as I’ll go.”</p>
 

@@ -4,18 +4,18 @@
 
 <div class="epigraph">
   <p>Kẻ lữ hành khôn ngoan sẽ tìm đến con đường rộng nhất, mòn nhẵn dấu chân người nhất, sẽ nhìn vào bạn đồng hành để nương theo cách ứng xử, sẽ chỉ làm một tiếng vọng chứ quyết không cất cao giọng mình. Liều lĩnh mở đường khi lối đi đã vạch sẵn mười mươi là một lựa chọn cực kỳ nguy hiểm.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, I. VI</p>
+  <p class="attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, I. VI</p>
 </div>
 
-Chiếc giường trong toa nằm không đủ rộng cho cả hai cùng chen chúc. Họ phải nằm vai kề vai, trần toa xe sà xuống cách mặt chưa đầy một cánh tay. Những rặng thông núi khiến ánh trăng ngoài cửa sổ chập chờn liên hồi, còn toa xe thì đung đưa êm ái tựa nôi ru.
+Chiếc giường trong toa nằm không đủ rộng cho cả hai cùng chen chúc. Họ phải nằm vai kề vai, trần toa xe sà xuống cách mặt chưa đầy một cánh tay. Những rặng thông núi khiến ánh trăng ngoài cửa sổ chập chờn liên hồi như đèn nhấp nháy, còn toa xe thì đung đưa êm ái tựa nôi ru.
 
 Senlin hoàn toàn chưa sẵn sàng cho cuộc sống hôn nhân trên mọi phương diện. Anh thiếu cả trí tưởng tượng lẫn sự ấm áp cảm xúc mà sự thân mật đòi hỏi. Thành thử, anh nằm ngửa ra đó tựa như một con cá tầm mắc cạn khi thủy triều rút, thoi thóp trên bờ. Trăng rằm chập chờn, nhịp nôi đung đưa, khoảng không cách biệt khỏi những ánh mắt soi mói cùng mọi chất liệu lãng mạn mà một người đàn ông có thể khao khát đều ở ngay đây, nhưng anh đã làm gì với chúng? Anh đang ngụp lặn đến ngạt thở giữa một biển cơ hội.
 
-Marya chống cùi chỏ, chăm chú nhìn anh, người dường như đang ngủ nhưng đôi mắt vẫn mở trao tráo. Cô ấn ngón tay lên má anh, kéo ngược lên để uốn cho anh một nụ cười, cố khơi dậy chút sức sống từ người chồng. Cô giật nhẹ dái tai anh, cắn nhẹ lên vai, rồi phả hơi thở ấm áp vào cổ anh. Nhưng anh vẫn nằm bất động, thi thoảng giật mình nhẹ nhưng tuyệt nhiên không hề đáp lại.
+Marya chống cùi chỏ, chăm chú nhìn anh, người dường như đang ngủ nhưng đôi mắt vẫn mở trao tráo. Cô ấn ngón tay lên má anh, kéo ngược lên để uốn cho anh một nụ cười như lưỡi câu, cố khơi dậy chút sức sống từ người chồng. Cô giật nhẹ dái tai anh, cắn nhẹ lên vai, rồi phả hơi thở ấm áp vào cổ anh. Nhưng anh vẫn nằm bất động, thi thoảng giật mình nhẹ nhưng tuyệt nhiên không hề đáp lại.
 
 “Nói em nghe xem, anh Tom, cái giếng dưới chân Tháp sâu đến mức nào?”
 
-Senlin nuốt ực một cái, cổ họng ậm ừ như tiếng ếch kêu. “Sáu nghìn feet, theo như anh nhớ.”
+Senlin nuốt ực một cái, cổ họng kêu ộp ộp như tiếng ếch kêu. “Sáu nghìn feet, theo như anh nhớ.”
 
 “Sáu nghìn feet! Nếu cái giếng đủ rộng để thả cả Tháp xuống…”
 
@@ -50,7 +50,7 @@ Senlin lắc đầu. “Chỉ là một nhà tự nhiên học trên lý thuyế
 
 “Tôi đoán ngài đã tạt qua Bức tường Thất lạc khiêm tốn của chúng tôi rồi nhỉ,” Adam Boreas lên tiếng. Nhận ra vẻ ngơ ngác trên gương mặt Senlin, cậu giải thích thêm: “Ý tôi là nơi những kẻ đi lạc để lại lời nhắn ấy.”
 
-Gương mặt Senlin bừng sáng. Phải rồi! Chắc chắn từng có hàng trăm người lạc mất bạn đồng hành. Anh đâu phải kẻ đầu tiên làm thất lạc người thân ở khu chợ này. Việc có một nơi để kết nối, giúp họ đoàn tụ là hoàn toàn hợp lý. “Cậu dẫn tôi đến đó được không?”
+Gương mặt Senlin bừng sáng. Phải rồi! Chắc chắn từng có hàng trăm người lạc mất bạn đồng hành. Anh đâu phải kẻ đầu tiên làm thất lạc người thân ở Chợ Vành Đai này. Việc có một nơi để kết nối, giúp họ đoàn tụ là hoàn toàn hợp lý. “Cậu dẫn tôi đến đó được không?”
 
 “Tôi sẽ đưa ngài đi,” Adam đáp. “Nhưng chuyện đó chẳng giải quyết được gì đâu.”
 
@@ -92,7 +92,7 @@ Tưởng rằng anh đang than thở về quy mô đồ sộ đến ngợp thở
 
 “Trời đất ơi.” Senlin cảm thấy đất trời chao đảo. Đầu gối anh khuỵu xuống bất ngờ, cả người sụp xuống trong tư thế ngồi xổm vụng về, lưng tựa chặt vào vách Tháp. “Thế còn chính quyền địa phương, các thẩm phán thì sao? Ai chịu trách nhiệm giữ gìn trật tự ở khu chợ này?”
 
-“Cũng có vài cảnh binh đi tuần. Thỉnh thoảng ngài sẽ thấy vài gã mặc đồng phục màu kaki. Nhưng một nửa trong số đó chẳng phải quan chức gì cho cam. Chúng chỉ là lũ côn đồ trộm chĩa hoặc mua lại bộ đồng phục ấy. Ngay cả cảnh binh thật cũng hiểm tàn không kém. Tôi biết không ít người đã bị chính chúng đánh đập, cướp bóc.” Adam xoa cổ, để lộ một vết sẹo hình tròn nơi cẳng tay. Vết sẹo tròn xoe hoàn hảo như thể được vẽ bằng compa.
+“Cũng có vài cảnh binh đi tuần. Thỉnh thoảng ngài sẽ thấy vài gã mặc đồng phục màu kaki. Nhưng một nửa trong số đó chẳng phải quan chức gì cho cam. Chúng chỉ là lũ côn đồ trộm cắp hoặc mua lại bộ đồng phục ấy. Ngay cả cảnh binh thật cũng hiểm độc không kém. Tôi biết không ít người đã bị chính chúng đánh đập, cướp bóc.” Adam xoa cổ, để lộ một vết sẹo hình tròn nơi cẳng tay. Vết sẹo tròn xoe hoàn hảo như thể được vẽ bằng compa.
 
 “Tháp Babel hoàn toàn vô chính phủ sao?”
 
@@ -118,4 +118,4 @@ Rốt cuộc, chỉ còn một việc duy nhất phải làm: đuổi theo ngư�
 
 Khi cậu ấy ghim tờ giấy lên tường, Senlin không thể không đọc những dòng chữ in hoa rành rọt ngay trước mắt: “Voleta: Anh sắp đến cứu em đây. Adam.” Boreas bắt gặp ánh mắt của anh liền nhếch môi cười mỉa mai. “Chỉ là một thói quen mê tín thôi.”
 
-Senlin cố giữ cho nụ cười của mình khỏi mang vẻ trịch thượng, nhưng anh không sao ngăn nổi suy nghĩ rằng đó chỉ là một sự dung dưỡng bản thân quá đà, một nỗi ám ảnh khiên cưỡng mà Boreas đã nhầm tưởng thành hy vọng. Anh vừa tính đưa ra vài lời nhận xét về giá trị của sự thực tế thì những tiếng gào thét thưa thớt từ đằng xa đã xé tan bầu không khí. Tiếng kêu cứu bùng lên như một căn bệnh truyền nhiễm, nhanh chóng biến thành bản hợp xướng kinh hoàng. Senlin ngoái đầu vừa kịp lúc để thấy một bóng đen khổng lồ lao vút xuống, khối vật thể to ngang một nhà kho. Nó giáng mạnh xuống mặt đất nén chặt, tạo ra một tiếng nổ rùng chuyển trời đất.
+Senlin cố giữ cho nụ cười của mình khỏi mang vẻ trịch thượng, nhưng anh không sao ngăn nổi suy nghĩ rằng đó chỉ là một sự dung dưỡng bản thân quá đà, một nỗi ám ảnh khiên cưỡng mà Boreas đã nhầm tưởng thành hy vọng. Anh vừa tính đưa ra vài lời nhận xét về giá trị của sự thực tế thì những tiếng gào thét thưa thớt từ đằng xa đã xé tan bầu không khí. Tiếng kêu cứu bùng lên như một căn bệnh truyền nhiễm, nhanh chóng biến thành bản hợp xướng kinh hoàng. Senlin ngoái đầu vừa kịp lúc để thấy một bóng đen khổng lồ lao vút xuống, khối vật thể to ngang một nhà kho. Nó giáng mạnh xuống mặt đất nén chặt, tạo ra một tiếng nổ rung chuyển trời đất.

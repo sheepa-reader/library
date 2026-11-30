@@ -8,7 +8,7 @@
   <p class="para-en">There is a narcotic, unique to the Tower and in particular New Babel, called White Chrom or Crumb, among other things. The porters call it Crumb because it makes the real world seem like the sort of thing a mouse could eat in one bite and still be hungry.</p>
   <p class="para-vi-sub">Có một thứ ma túy, độc nhất vô nhị ở Tháp và đặc biệt là New Babel, được gọi là Bột White Chrom hoặc Bột Crumb, cùng nhiều tên gọi khác. Những kẻ phu phen gọi nó là Bột Vụn vì nó khiến thế giới thực trông giống như thứ mà một con chuột có thể cắn gọn trong một miếng mà vẫn chưa thấy no.</p>
   <p class="para-en attribution">—<em>Every Man’s Tower, One Man’s Travails</em> by T. Senlin</p>
-  <p class="para-vi-sub attribution">Theo <i>Tháp Của Mọi Người, Gian Truân Của Một Người</i> bởi T. Senlin</p>
+  <p class="para-vi-sub attribution">—<i>Tháp Của Mọi Người, Gian Truân Của Một Người</i> bởi T. Senlin</p>
 </div>
 
 <p class="para-en">At first, he didn’t notice what it was because it looked so familiar. It looked like a friendly pub stuffed inside a meetinghouse. There was no bar, but the ceiling was high and the edges of the tables were round with age and lustrous with hand oil. He wasn’t alone; other men sat at the tables, calmly, serenely, with their heads bowed under little white blankets. Which was odd. The light was odd, too. It poured from the streetlamp outside and through the rose window, which cut it into all sorts of magnificent colors and shapes. It was like peering into a kaleidoscope. Everything was shattered and beautiful.</p>
@@ -37,7 +37,7 @@
 
 <p class="para-en">Above him, long sections of a balloon glistened like a freshly peeled orange. His fingers ached with cold from the thin frost on the wicker rail. The floor of the gondola dimpled gently beneath him when he turned away from the sanguine sunrise, toward the mountainous column of the Tower. He could just make out the shadow of the balloon sliding across the edifice like a tick across the face of a boulder.</p>
 
-<p class="para-vi-sub">Phía trên anh, những phần thân phồng rộng của lớp vỏ khí cầu lấp lánh như một quả cam vừa được bóc vỏ. Những ngón tay anh tê cóng vì lớp sương giá mỏng bám trên thanh vịn bằng mây đan. Sàn của giỏ mây khẽ lún xuống dưới chân anh khi anh quay lưng lại với ánh bình minh đỏ rực, hướng về phía cột núi khổng lồ của Tháp. Anh vừa vặn nhận ra cái bóng của khí cầu đang lướt qua vách Tháp như một con ve sầu bò trên mặt một tảng đá lớn.</p>
+<p class="para-vi-sub">Phía trên anh, những phần thân phồng rộng của lớp vỏ khí cầu lấp lánh như một quả cam vừa được bóc vỏ. Những ngón tay anh tê cóng vì lớp sương giá mỏng bám trên thanh vịn bằng mây đan. Sàn của giỏ mây khẽ lún xuống dưới chân anh khi anh quay lưng lại với ánh bình minh đỏ rực, hướng về phía cột núi khổng lồ của Tháp. Anh vừa vặn nhận ra cái bóng của khí cầu đang lướt qua vách Tháp như một con ve bò trên mặt một tảng đá lớn.</p>
 
 <p class="para-en">Stooping a little, he glimpsed thick clouds swaddling the higher rings of the Tower. He was overcome by a sudden urge to break through those clouds, to see what was being hidden from the ground dwellers and the poorer tourists. It must be splendid and sacred, the throne of philosophers and engineers.</p>
 
@@ -45,7 +45,7 @@
 
 <p class="para-en">He feverishly hoisted the sandbags at his feet, heaving them overboard, then wrestled with the knots of the ballast sacks that bumped against the outside, until every last ready ounce of weight had been shed. The skirts of the envelope luffed as the balloon rose into a new current. He had no idea how fast he was rising until the clouds collapsed about him, milky and dense as cataracts, and the Tower vanished from view.</p>
 
-<p class="para-vi-sub">Anh điên cuồng vác những bao cát dưới chân, ném thẳng xuống không trung, rồi hì hục cởi những nút thắt của các túi dằn đang va đập ở bên ngoài, cho đến khi trút sạch từng lạng trọng lượng cuối cùng có thể. Vạt vỏ khí cầu phập phồng khi khí cầu bay vút lên một luồng gió mới. Anh hoàn toàn không biết mình đang bay lên nhanh đến mức nào cho đến khi những đám mây sụp đổ xung quanh anh, trắng đục và đặc quánh như màn sương đục thủy tinh thể, và Tháp biến mất khỏi tầm mắt.</p>
+<p class="para-vi-sub">Anh điên cuồng vác những bao cát dưới chân, ném thẳng xuống không trung, rồi hì hục cởi những nút thắt của các túi dằn đang va đập ở bên ngoài, cho đến khi trút sạch từng lạng trọng lượng cuối cùng có thể. Vạt vỏ khí cầu phập phồng khi khí cầu bay vút lên một luồng gió mới. Anh hoàn toàn không biết mình đang bay lên nhanh đến mức nào cho đến khi những đám mây sụp đổ xung quanh anh, trắng đục và đặc quánh như những thác nước, và Tháp biến mất khỏi tầm mắt.</p>
 
 <p class="para-en">The clouds swelled and flowed about him like a mob of ghosts. He floated endlessly, lost in the quilted mist, lost among bulbous, spectral bodies. Faces formed in the corners of his vision and then deformed and fled when he tried to focus on them. He began to feel as if the basket he rode in was nothing but a shell, a skin from which he was coming loose. He was not flying; he was ascending from the earth. He was turning into a ghost.</p>
 
@@ -96,11 +96,11 @@
 
 <p class="para-en">The coach was opulently arrayed in panels of black lacquer and gold molding. Like the other wagons of New Babel, this vehicle was horseless and trembled even as it sat motionless. His sleeves tightened sharply under his arms, alerting him to the fact that he had been gripped by the scruff of his coat from behind. The door of the carriage opened, and his own reflection was replaced by a not entirely unfamiliar face.</p>
 
-<p class="para-vi-sub">Cỗ xe được trang hoàng lộng lẫy với các tấm ốp sơn mài đen và đường gờ mạ vàng. Giống như những cỗ xe khác ở New Babel, phương tiện này không có ngựa kéo và vẫn rung bần bật dù đang đứng im lìm. Cổ áo bị siết chặt lại dưới nách, báo hiệu cho anh biết rằng mình vừa bị túm lấy từ phía sau. Cửa xe mở ra, và hình bóng phản chiếu của chính anh đã được thay thế bằng một khuôn mặt không lấy gì làm xa lạ.</p>
+<p class="para-vi-sub">Cỗ xe được trang hoàng lộng lẫy với các tấm ốp sơn mài đen và đường gờ mạ vàng. Giống như những cỗ xe khác ở New Babel, phương tiện này không có ngựa kéo và vẫn rung bần bật dù đang đứng im lìm. Tay áo bị siết chặt lại dưới nách, báo hiệu cho anh biết rằng mình vừa bị túm lấy từ phía sau. Cửa xe mở ra, và hình bóng phản chiếu của chính anh đã được thay thế bằng một khuôn mặt không lấy gì làm xa lạ.</p>
 
 <p class="para-en">It was a moment more before Senlin identified the swarthy cherub grinning down at him from the red velvet carriage bench.</p>
 
-<p class="para-vi-sub">Phải mất thêm một khoảnh khắc nữa Senlin mới nhận ra gã người lùn ngăm đen đang cười nhăn nhở với anh từ trên chiếc ghế bọc nhung đỏ của cỗ xe.</p>
+<p class="para-vi-sub">Phải mất thêm một khoảnh khắc nữa Senlin mới nhận ra gã tiểu thiên thần ngăm đen đang cười nhăn nhở với anh từ trên chiếc ghế bọc nhung đỏ của cỗ xe.</p>
 
 <p class="para-en">“There you are, Tom,” Finn Goll said. “You didn’t die after all. What a treat.”</p>
 

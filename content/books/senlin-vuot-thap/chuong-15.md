@@ -3,11 +3,11 @@
 # Chương Mười Ba
 
 <div class="epigraph">
-  <p>Hãy hỏi bất cứ ai ngươi gặp, <i>Ngươi không nhớ ánh dương sao? Ngươi không nhớ vầng trăng sao?</i> Họ sẽ đáp lại, <i>Ngươi nhớ cơn say nắng chắc? Ngươi nhớ bầy sói tru tréo sao?</i></p>
-  <p class="attribution">Theo <i>Cẩm nang Tháp Babel cho Mọi người</i>, III. XII</p>
+  <p>Hãy hỏi bất cứ ai bạn gặp, <i>Bạn không nhớ ánh dương sao? Bạn không nhớ vầng trăng sao?</i> Họ sẽ đáp lại, <i>Bạn nhớ cơn say nắng chắc? Bạn nhớ bầy sói tru tréo sao?</i></p>
+  <p class="attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, III. XII</p>
 </div>
 
-Cách đó một trăm thước bên dưới, khu chợ trải dài muôn màu muôn vẻ và chằng chịt như một tấm chăn chắp vá.
+Cách đó 30 mét bên dưới, Chợ Vành Đai trải dài muôn màu muôn vẻ và chằng chịt như một tấm chăn chắp vá.
 
 Senlin nện đấm thình thịch vào cánh cửa sắt đen. Cơn thịnh nộ cuồng loạn của anh làm chiếc lồng rung lên bần bật dữ dội. Mọi mối nối kêu cót két, và rỉ sắt tuôn rơi lả tả xuống đầu họ như tuyết. Một mắt xích phía dưới đứt phựt. Edith giục anh dừng lại, cuối cùng vòng tay ôm lấy cổ anh. Anh hầu như chẳng nghe thấy lời cô giữa những tiếng đập phá thình thịch của chính mình. Anh chọn cách phớt lờ cô.
 
@@ -27,7 +27,7 @@ Cái chuồng chim của họ làm bằng lưới thép ở mọi mặt và ch�
 
 “Nếu điều đó khiến cô khá hơn, tôi nghĩ hiện tại chẳng có ai đang rình rập chúng ta đâu,” Senlin nói, đưa tay lau dòng mồ hôi đang tuôn xối xả trên mặt.
 
-Ánh nắng hung hăng bạo ngược hành hạ họ không thương tiếc. Anh liền chế ra một tấm bạt che nhỏ từ chiếc áo khoác quản gia bằng cách luồn tay áo qua phần lưới trần rồi ghim chặt vào những đầu dây thép lộ ra ngoài. Edith trải rộng những lớp váy dày của cô ra để anh ngồi lên, điều đó phần nào giảm bớt sự đau buốt từ sàn lưới thép. Anh cất lời cảm ơn cô hệt như cách tri ân một người chịu nhường chỗ trên ghế đá công viên. Họ lắng nghe thứ âm thanh hỗn độn từ khu chợ, tiếng lạc đà kêu vang cùng tiếng rao của những kẻ bán hàng rong. Tiếng còi tàu văng vẳng ở tận đẩu tận đâu được gió khô cằn cuốn bổng lên rồi lại thổi bay đi.
+Ánh nắng hung hăng bạo ngược hành hạ họ không thương tiếc. Anh liền chế ra một tấm bạt che nhỏ từ chiếc áo khoác quản gia bằng cách luồn tay áo qua phần lưới trần rồi ghim chặt vào những đầu dây thép lộ ra ngoài. Edith trải rộng những lớp váy dày của cô ra để anh ngồi lên, điều đó phần nào giảm bớt sự đau buốt từ sàn lưới thép. Anh cất lời cảm ơn cô hệt như cách tri ân một người chịu nhường chỗ trên ghế đá công viên. Họ lắng nghe thứ âm thanh hỗn độn từ Chợ Vành Đai, tiếng lạc đà kêu vang cùng tiếng rao của những kẻ bán hàng rong. Tiếng còi tàu văng vẳng ở tận đẩu tận đâu được gió khô cằn cuốn bổng lên rồi lại thổi bay đi.
 
 
 ---
@@ -86,7 +86,7 @@ Trước khi anh kịp đáp lời, cánh cửa sắt bỗng bật mở.
 
 Cả hai cùng xúm lại gần và chạm mặt một gã thanh niên trẻ tuổi, đang mỉm cười rạng rỡ bên dưới bộ ria mép được chải chuốt cẩn thận.
 
-“Chúa ơi, trong này nóng quá,” gương mặt trẻ tuổi ấy thốt lên, rồi dùng chiếc khăn tay chấm nhanh lên trán để lau mồ hôi trên mảnh vải diềm xếp nếp.
+“Chúa ơi, trong này nóng quá,” gương mặt trẻ tuổi ấy thốt lên, rồi chiếc khăn tay thoáng che khuất gương mặt ấy khi anh ta chấm chiếc khăn diềm lên trán.
 
 “Cậu phải cho chúng tôi vào trong! Chuyện này thật nực cười, chúng tôi đang gặp nguy hiểm khi ở ngoài này đấy!” Senlin không sao kìm nén được vẻ tuyệt vọng trong giọng nói của mình. “Chúng tôi chẳng làm gì sai cả.”
 
@@ -132,6 +132,6 @@ Edith kìm nén cơn giận trong chốc lát rồi cất lời: “Xin anh hãy
 
 Họ đành ngả người quay trở lại tư thế tựa lưng ban đầu, câm lặng trong sự bất lực đến tột cùng.
 
-Cách đó chưa đầy nửa dặm, một chiếc khí cầu đang lượn vòng phía trên khu chợ, trông như vừa mới cất cánh không lâu. Từ góc độ này, Senlin có thể nhận ra phần khoang thuyền có hình dáng giống như một chiếc sà lan mũi vuông, cùng với hệ thống dây chằng nặng nề neo giữ con thuyền vào thân khí cầu. Lớp vỏ bọc chứa đầy khí phồng to tròn trịa và đỏ rực như quả bóng của một đứa trẻ. Senlin chợt dâng lên một nỗi niềm ghen tị nhói buốt. Ôi, được bay lượn biết bao! Được làm một quả khí cầu, được làm một cánh diều!
+Cách đó chưa đầy nửa dặm, một chiếc khí cầu đang lượn vòng phía trên Chợ Vành Đai, trông như vừa mới cất cánh không lâu. Từ góc độ này, Senlin có thể nhận ra phần khoang thuyền có hình dáng giống như một chiếc sà lan mũi vuông, cùng với hệ thống dây chằng nặng nề neo giữ con thuyền vào thân khí cầu. Lớp vỏ bọc chứa đầy khí phồng to tròn trịa và đỏ rực như quả bóng của một đứa trẻ. Senlin chợt dâng lên một nỗi niềm ghen tị nhói buốt. Ôi, được bay lượn biết bao! Được làm một quả khí cầu, được làm một cánh diều!
 
-Edith thẫn thờ nhìn xuống khung cảnh rộng lớn và rối rắm như mê cung của khu chợ, rồi cất lời: “Anh có nghe người ta làm gì khi họ tống cổ anh đi để chắc rằng anh không bao giờ có thể quay lại chưa? Tom,” cô gọi tên anh bằng một giọng điệu thân mật đến mức khiến anh cảm thấy hoàn toàn tan chảy lớp phòng thủ, “họ sẽ đóng dấu lên người tôi đấy.”
+Edith thẫn thờ nhìn xuống khung cảnh rộng lớn và rối rắm như mê cung của Chợ Vành Đai, rồi cất lời: “Anh có nghe người ta làm gì khi họ tống cổ anh đi để chắc rằng anh không bao giờ có thể quay lại chưa? Tom,” cô gọi tên anh bằng một giọng điệu thân mật đến mức khiến anh cảm thấy hoàn toàn tan chảy lớp phòng thủ, “họ sẽ đóng dấu lên người tôi đấy.”

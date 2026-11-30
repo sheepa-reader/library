@@ -4,10 +4,10 @@
 
 <div class="epigraph">
   <p>Ngay cả vẻ đẹp cũng phai mờ dần qua sự săm soi. Ngắm nhìn thoáng qua vẫn hơn là trố mắt nhìn chằm chằm.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, IV. V</p>
+  <p class="attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, IV. V</p>
 </div>
 
-Chiếc chuông gắn trên cửa reo vang. Bưu điện nhỏ thó như một cái nhà kho nhưng lại cao vút như một tháp chứa ngũ cốc. Nhân viên bưu điện ngồi sau ô cửa có chấn song khoét trên bức tường đá cẩm thạch liền khối, trông giống như một đống bụi bặm được quét gom lại. Cổ áo của hắn, dẫu được cài kín mít đến tận khuy cuối cùng, vẫn lỏng lẻo kêu lắt chắt quanh chiếc cổ gầy guộc tựa bộ xương. Hắn ngồi cặm cụi viết, tiếng ngòi bút sột soạt, lạch cạch vang lên liên tục và chói tai. Trừ một chiếc bục viết bằng gỗ trống hoác, bưu điện chẳng còn gì khác.
+Chiếc chuông gắn trên cửa reo vang. Bưu điện nhỏ thó như một cái nhà kho nhưng lại cao vút như một tháp chứa ngũ cốc. Nhân viên bưu điện ngồi sau ô cửa có chấn song khoét trên bức tường đá cẩm thạch liền khối, trông giống như một đống bụi bặm được quét gom lại. Cổ áo của hắn, dẫu được cài kín mít đến tận khuy cuối cùng, vẫn lỏng lẻo kêu lắt chắt quanh chiếc cổ gầy guộc tựa bộ xương. Hắn ngồi cặm cụi viết, tiếng ngòi bút <i>sột soạt, lạch cạch</i> vang lên liên tục và chói tai. Trừ một chiếc bục viết bằng gỗ trống hoác, bưu điện chẳng còn gì khác.
 
 Senlin hỏi xin nhân viên này một tờ giấy viết thư cùng một chiếc ngòi bút. Yêu cầu của anh làm gián đoạn nhịp viết lách của gã nhân viên, và Senlin có thể nhìn xuyên qua các thanh chấn song để thấy gã đang dùng mực bôi đen có hệ thống từng từ trong một cuốn sách nhỏ, bắt đầu từ trang cuối ngược dần lên trang đầu. Ngay khi gã nhân viên cầm lấy đồng tiền của Senlin và đưa cho anh tờ giấy viết thư, gã lại quay về với nhịp cào bút miệt mài, khó ưa của mình.
 
@@ -33,7 +33,10 @@ Nhìn khe thư nuốt lấy bức thư của mình, Senlin chợt nhận ra rằ
 
 Gã nhân viên nhún vai và đẩy cuốn sách nhỏ đã bị bôi đen một nửa qua khe chấn song mà không hề thốt lên một lời nào.
 
-Trở lại đường phố, Senlin tiếp tục lộ trình quen thuộc, vừa đi vừa đọc cuốn sách nhỏ. Anh cứ thế tiếp tục, vừa đi vừa đọc trong trạng thái mơ màng, cho đến khi nội dung cuốn sách lôi cuốn đến mức anh buộc phải tách khỏi dòng người qua lại thiếu kiên nhẫn và ngồi thụp xuống một chiếc ghế dài ven đường. Tại đó, anh đọc xong thứ mà anh hy vọng chỉ là một tác phẩm hư cấu sướt mướt. Chắc chắn nó không thể là sự thật.
+Trở lại đường phố, Senlin tiếp tục lộ trình quen thuộc, vừa đi vừa đọc cuốn sách nhỏ. Anh cứ thế tiếp tục, vừa đi vừa đọc trong trạng thái mơ màng, cho đến khi nội dung cuốn sách lôi cuốn đến mức anh buộc phải tách khỏi dòng người qua lại thiếu kiên nhẫn và ngồi thụp xuống một chiếc ghế dài ven bờ hồ. Tại đó, anh đọc xong thứ mà anh hy vọng chỉ là một tác phẩm hư cấu sướt mướt. Chắc chắn nó không thể là sự thật.
+
+
+---
 
 **Những bí mật của một kẻ săn vợ qua lời kể của một tác giả vô danh.**
 
@@ -46,19 +49,25 @@ Nói một cách đơn giản, kẻ săn vợ là người phát hiện, tách b
 
 Tháp Babel đầy rẫy những kẻ bơ vơ lang thang, nhưng các tiểu thư đài các lại vô cùng khan hiếm. Một kẻ săn vợ sẽ dành phần lớn thời gian để tìm kiếm tố chất làm vợ giữa đám đông phụ nữ. Những kẻ môi giới luôn trông đợi ba đức tính thiết yếu ở một đối tượng tiềm năng.
 
-Đức tính thứ nhất: <i>Khỏe mạnh</i>. Vợ phải có khả năng sinh nở, không mắc bệnh tật, không chấy rận hay dị tật. Sự xấu xí dĩ nhiên được coi là một dạng dị tật. Kinh nghiệm cá nhân cho thấy 70% dân số nữ không thể đáp ứng tiêu chuẩn đầu tiên này. Độc giả uyên bác hẳn sẽ không mấy ngạc nhiên khi biết rằng 95% các ông chồng tương lai có lẽ chỉ có thể miêu tả một cách lịch sự là <i>không khỏe mạnh</i>.
+Đức tính thứ nhất: <i>Khỏe mạnh</i>. Vợ phải có khả năng sinh nở, không mắc bệnh tật, không chấy rận hay dị tật. Sự xấu xí dĩ nhiên được coi là một dạng dị tật. Kinh nghiệm cá nhân cho thấy 70% dân số nữ không thể đáp ứng tiêu chuẩn đầu tiên này. Độc giả thân mến hẳn sẽ không mấy ngạc nhiên khi biết rằng 95% các ông chồng tương lai có lẽ chỉ có thể miêu tả một cách lịch sự là <i>không khỏe mạnh</i>.
 
 Đức tính thứ hai: <i>Lành mạnh</i>. Sự lành mạnh ít mang tính tích cực, mà thiên về khả năng chống chịu trước những phẩm chất tiêu cực hơn. Hay nói theo khẩu quyết nghề nghiệp của tôi: “Gái hư không thể làm vợ tốt.” Mặc dù các ông chồng dĩ nhiên thích kết đôi với một người phụ nữ <i>vẹn nguyên</i>, nhưng người vợ không nhất thiết phải là trinh nữ, miễn sao đối tượng còn giữ được chút ít ngây thơ, nết na, hoặc ít nhất là sự thẹn thùng. Rõ ràng, những người đã làm mẹ bị loại ngay từ vòng đầu. Trong số nữ giới còn lại ở Babel, cứ hai người thì có một người đủ <i>lành lặn</i> để phù hợp. Còn các đức lang quân tương lai, tất nhiên, vẫn luôn được coi là lành lặn bất kể họ đã bẻ gãy bao nhiêu người phụ nữ thành một nửa, một phần tư hay một phần tám.
 
 Đức tính thứ ba: <i>Sự quyến rũ</i>. Đây có lẽ là phẩm chất khó nắm bắt nhất, và không ít kẻ săn vợ đã phải phá sản vì bất lực trong việc đánh giá sức quyến rũ của một người phụ nữ. Những tay tập sự thường nhầm lẫn kích thước vòng ngực với sự quyến rũ. Theo kinh nghiệm của tôi, sự quyến rũ nhất thiết phải đi kèm yếu tố bí ẩn. Một người phụ nữ quyến rũ sẽ để lại trong lòng đàn ông vô vàn câu hỏi. Nếu không khơi gợi được sự tò mò hay bối rối nào ở gã đàn ông, người phụ nữ đó hoàn toàn thiếu đi sức hút. Đáng nói là, những gã đàn ông kém cỏi nhất về sức hấp dẫn cá nhân lại chính là những kẻ sùng bái phẩm chất này ở bạn đời nhất.
 
+
+---
+
 **Cô lập người vợ tương lai**
 
-Một khi kẻ săn vợ đã xác định được nguồn ứng viên chính hiệu, hắn phải tách cô ta ra khỏi ảnh hưởng từ họ hàng, bạn bè, đồng hương, đồng nghiệp, chiến hữu và mọi môi trường quen thuộc. Quá trình này, gọi là “Thuật dối lòng săn dâu”, thường diễn ra suôn sẻ khi đối tượng đang lâm vào cảnh khốn cùng. Những tay săn vợ giàu kinh nghiệm không dại gì tách một người vợ tiềm năng khỏi phu quân hay người cha của cô ta. Thay vào đó, chúng chỉ săn lùng những linh hồn lang bạt, những kẻ lạc lối, bần cùng và tuyệt vọng.
+Một khi kẻ săn vợ đã xác định được nguồn ứng viên chính hiệu, hắn phải tách cô ta ra khỏi ảnh hưởng từ họ hàng, bạn bè, đồng hương, đồng nghiệp, chiến hữu và mọi môi trường quen thuộc. Quá trình này, gọi là “nhốt chuồng”, thường diễn ra suôn sẻ khi đối tượng đang lâm vào cảnh khốn cùng. Những tay săn vợ giàu kinh nghiệm không dại gì tách một người vợ tiềm năng khỏi phu quân hay người cha của cô ta. Thay vào đó, chúng chỉ săn lùng những linh hồn lang bạt, những kẻ lạc lối, bần cùng và tuyệt vọng.
 
 Khi người phụ nữ phải đối mặt với viễn cảnh sụp đổ không thể tránh khỏi của cuộc đời, việc tước đi nốt chút hy vọng vương vấn còn sót lại trong cô ta trở nên dễ dàng hơn nhiều. Nếu cô ta bị khủng bố tinh thần đến độ suy sụp, việc buông lời dối trá thậm chí cũng trở thành thừa thãi.
 
 <i>Nhưng có lẽ vẫn cần phải dối lừa cô ta đôi chút.</i> Những kịch bản dối trá phổ biến bao gồm: “Quý ông này là một thuyền trưởng có tuyến hải trình đi qua gần nhà em,” hay “Vị quý tộc lịch thiệp này là một nam tước, lục sự, hoặc quan chức cảng vụ, ngài ấy sẽ bảo bọc em như em gái cho đến khi tìm lại được gia đình,” hoặc “Đấng trượng phu này đã được người thân của em thuê để đưa em bay về căn phòng ngủ thuở thiếu thời, nơi mọi thứ vẫn giữ nguyên vẹn, từ những bông hoa dã quỳ ép trong bộ bách khoa toàn thư cho đến đôi dép lê đặt cạnh giường…” v.v. Núp dưới vỏ bọc từ thiện, một người phụ nữ tuyệt vọng hoàn toàn có thể bị dụ dỗ đi theo ngay cả những gã bạn đời ngốc nghếch, quái dị và phiền phức nhất để về lại túp lều vương giả của hắn.
+
+
+---
 
 **Trang điểm cho người vợ tương lai**
 
@@ -72,7 +81,7 @@ Phần còn lại của cuốn sách đã bị bôi đen.
 
 Senlin đút cuốn sách mỏng của kẻ săn vợ vào túi kèm theo một tiếng khịt mũi đầy khinh miệt.
 
-Đó là một buổi sáng hiệu quả. Anh không hề lấy làm thích thú gì khi phải nói dối bà Olivet Berks và chắc chắn càng không thích việc lời nói dối ấy bị ghi lại trên giấy trắng mực đen cho muôn đời sau, nhưng anh thừa nhận rằng việc gây ra sự hoảng loạn chung ở Isaugh chẳng đem lại ích lợi gì. Nếu dân làng biết Marya mất tích, họ có thể cử một đội tìm kiếm. Bà Berks chắc chắn sẽ tới. Và rồi họ sẽ bị đẩy vào cái vũng lầy hỗn loạn tương tự mà anh và Marya đã vô tình vướng phải. Chúa mới biết có bao nhiêu người trong số họ sẽ bị cướp bóc, lạc đường, chia cắt hoặc gặp tai ương trong chốn hỗn độn tại Chợ Vành Đai & Vạt Tháp. Không, chẳng có lý gì để thêm tên mình vào danh sách Những kẻ Lạc lối. Cứu cánh duy nhất của anh là tự mình tìm kiếm Marya và quay trở lại trước khi vé tàu của họ hết hạn.
+Đó là một buổi sáng hiệu quả. Anh không hề lấy làm thích thú gì khi phải nói dối bà Olivet Berks và chắc chắn càng không thích việc lời nói dối ấy bị ghi lại trên giấy trắng mực đen cho muôn đời sau, nhưng anh thừa nhận rằng việc gây ra sự hoảng loạn chung ở Isaugh chẳng đem lại ích lợi gì. Nếu dân làng biết Marya mất tích, họ có thể cử một đội tìm kiếm. Bà Berks chắc chắn sẽ tới. Và rồi họ sẽ bị đẩy vào cái vũng lầy hỗn loạn tương tự mà anh và Marya đã vô tình vướng phải. Chúa mới biết có bao nhiêu người trong số họ sẽ bị cướp bóc, lạc đường, chia cắt hoặc gặp tai ương trong chốn hỗn độn tại Chợ Vành Đai. Không, chẳng có lý gì để thêm tên mình vào danh sách Những kẻ Lạc lối. Cứu cánh duy nhất của anh là tự mình tìm kiếm Marya và quay trở lại trước khi vé tàu của họ hết hạn.
 
 Anh đang quay trở lại Khách sạn Le Gris để tiếp tục hỏi thăm thì sự chú ý bị thu hút bởi một đám đông trông có vẻ thân thiện đang tụ tập quanh một chiếc chòi ngắm cảnh ven nước. Một lá cờ đen tuyền không trang trí treo buông thõng từ một thanh chắn màu trắng trông giống như chiếc lưỡi dài, chẻ đôi. Đinh ninh rằng một đoàn diễn viên đang chuẩn bị một vở diễn, Senlin đi theo sự tò mò đến sát rìa đám đông đang tụ lại.
 
@@ -88,11 +97,11 @@ Bà chỉ liếc về phía anh đủ lâu để hất cằm tỏ vẻ ghê tở
 
 Senlin mỉm cười trước màn giới thiệu đầy kịch tính của người phụ nữ dành cho gã diễn viên. “Gã trông cũng đủ sát khí rồi đấy. Thế còn cậu thanh niên kia là ai?”
 
-Bà lão tiếp tục hạ giọng bằng một thứ âm thanh khô khốc, đôi mắt láo liên liếc về các góc để tìm kiếm những kẻ đang hóng chuyện. “Một gã khờ ngây thơ vô số tội. Làm việc tại Khách sạn Mont Cappella. Ít ra là từng làm ở đó. Tội nghiệp Freddy.”
+Bà lão tiếp tục hạ giọng bằng một thứ âm thanh khô khốc, đôi mắt láo liên liếc về các góc để tìm kiếm những kẻ đang hóng chuyện. “Một gã khờ ngây thơ vô tội. Làm việc tại Khách sạn Mont Cappella. Ít ra là từng làm ở đó. Tội nghiệp Freddy.”
 
-Một nhân viên hải quan bước ra từ đám đông và leo lên hai bậc thềm đầu tiên của chòi vọng cảnh. Gã bắt đầu đọc to từ một tờ giấy cứng. “Cậu Frederick Haggard, cậu đã bị kết tội trộm cắp, biển thủ, phỉ báng, làm giả giấy tờ, phá hoại tài sản…” Bản án cứ thế kéo dài suốt một hồi lâu. Những tội danh chống lại nam phục vụ trẻ tuổi có vẻ nhiều một cách phi lý và lố bịch. Senlin tự hỏi ẩn ý đằng sau màn kịch hề này là gì. “…Âm mưu chống lại Cục Hải quan, hành hung, có hành vi dâm ô, xâm phạm gia cư bất hợp pháp, và cưỡng bức.”
+Một nhân viên hải quan bước ra từ đám đông và leo lên hai bậc thềm đầu tiên của chòi vọng cảnh. Gã bắt đầu đọc to từ một tờ giấy cứng. “Cậu Frederick Haggard, cậu đã bị kết tội trộm cắp, biển thủ, phỉ báng, làm giả giấy tờ, phá hoại tài sản…” Bản án cứ thế kéo dài suốt một hồi lâu. Những tội danh chống lại nam phục vụ trẻ tuổi có vẻ nhiều một cách phi lý và lố bịch. Senlin tự hỏi ẩn ý đằng sau màn kịch hề này là gì. “…Âm mưu chống lại Hải quan, hành hung, có hành vi dâm ô, xâm phạm gia cư bất hợp pháp, và cưỡng bức.”
 
-“Toàn lời bịa đặt!” Người phụ nữ giặt là đứng cạnh anh rít lên. “Freddy lọt vào mắt xanh của một bà già giàu có, và mụ ta đã cố gạ gẫm cậu ấy. Freddy liền cự tuyệt, thế là mụ ta gọi quan chức thuế vụ đến để trừng trị cậu ấy. Đấy, sự trừng trị kìa.”
+“Toàn lời bịa đặt!” Người phụ nữ giặt là đứng cạnh anh rít lên. “Freddy lọt vào mắt xanh của một bà già giàu có, và mụ ta đã cố gạ gẫm cậu ấy. Freddy liền cự tuyệt, thế là mụ ta gọi Cao ủy đến để trừng trị cậu ấy. Đấy, sự trừng trị kìa.”
 
 “Kẻ bị kết án có muốn hối cải không?” Viên nhân viên hải quan, vốn là một kẻ hèn nhát, kiên quyết quay mặt đi chỗ khác để tránh đối diện với chàng trai trẻ. Senlin chợt nhận ra đây không phải là một vở kịch. Anh đã tình cờ chứng kiến một vụ hành quyết.
 

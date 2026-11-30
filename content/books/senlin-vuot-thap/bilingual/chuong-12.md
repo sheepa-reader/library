@@ -6,9 +6,9 @@
 
 <div class="epigraph">
   <p class="para-en">Anything that distracts from the play becomes the play itself.</p>
-  <p class="para-vi-sub">Bất cứ điều gì làm xao nhãng khỏi vở diễn, chính là vở diễn.</p>
+  <p class="para-vi-sub">Bất cứ điều gì làm xao nhãng khỏi vở kịch, chính là vở kịch.</p>
   <p class="para-en attribution">—<em>Everyman’s Guide to the Tower of Babel</em>, III. V</p>
-  <p class="para-vi-sub attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, III. V</p>
+  <p class="para-vi-sub attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, III. V</p>
 </div>
 
 <p class="para-en">Senlin wasn’t exactly sure when the change had transpired, but at some point in the last dozen years spent as headmaster of Isaugh’s school, he’d begun to think of the entire village as his classroom.</p>
@@ -45,7 +45,7 @@
 
 <p class="para-en">Before she could seat the key, the knob turned and Mayfair’s arm shot into the room through a widening gap. His hand groped after her furiously, snatching at her hair. “Do as I say, woman!” he bellowed.</p>
 
-<p class="para-vi-sub">Chưa kịp đút chìa vào ổ, tay nắm cửa đã xoay chuyển và cánh tay Mayfair thọc mạnh vào phòng qua khe hở đang rộng dần. Bàn tay gã quơ quào điên cuồng về phía cô, chộp lấy mái tóc. “Nghe lời tao, con mụ này!” Gã gầm lên.</p>
+<p class="para-vi-sub">Chưa kịp đút chìa vào ổ, tay nắm cửa đã xoay chuyển và cánh tay Mayfair thọc mạnh vào phòng qua khe hở đang rộng dần. Bàn tay gã quơ quào điên cuồng về phía cô, chộp lấy mái tóc. “Nghe lời ta, con mụ này!” Gã gầm lên.</p>
 
 <p class="para-en">Her heels began to slide. She was losing the battle over the door. She screamed at Senlin for help, and the alarm in her voice was enough to break his petrification. He grabbed the nearest thing at hand, the librarian’s cart, racked full of books, and barreled toward the opening door, the cart leading him like a plow.</p>
 
@@ -107,7 +107,7 @@
 
 <p class="para-en">It couldn’t have been helped, but they soon realized they’d made a tactical error by leaving Edith’s key behind. If they’d had her key, they might’ve fled directly to her character’s bedroom, where she’d originally entered the play, and made their exit. Her chamber was on the opposite end of the staged mansion and far removed from the trophy room. With only Senlin’s key, which unlocked the exit in the kitchen, they’d have to double back through the trophy room or the dining hall that adjoined it. With only two paths, they had a fifty-fifty chance of running into Mayfair again. To better those odds, Edith suggested that they lead Mayfair as far into the house as possible, back to where the bedrooms were numerous and the halls were tangled. Once they’d drawn him away from the trophy room, they would return to the dining hall and make a break for the kitchen. If they could reach the hall of Isaacs, surely they would find help.</p>
 
-<p class="para-vi-sub">Dù tình thế bắt buộc, họ sớm nhận ra mình đã phạm một sai lầm chiến thuật khi bỏ lại chìa khóa của Edith. Nếu có nó, họ đã có thể chạy thẳng đến phòng ngủ của nhân vật cô đóng, nơi cô bắt đầu vở Hoan Ca, để thoát ra ngoài. Căn phòng đó nằm ở đầu kia của dinh thự dàn dựng này, cách xa phòng trưng bày chiến tích. Giờ chỉ còn chìa khóa của Senlin, vốn chỉ mở được lối ra ở nhà bếp, họ buộc phải quay ngược lại phòng trưng bày hoặc phòng ăn liền kề. Chỉ có hai con đường, đồng nghĩa với việc xác suất chạm trán Mayfair là năm mươi - năm mươi. Để tăng cơ hội sống sót, Edith đề nghị dẫn dụ Mayfair vào sâu trong nhà, nơi có vô số phòng ngủ và hành lang chằng chịt. Một khi đã cắt đuôi được gã khỏi phòng trưng bày, họ sẽ quay lại phòng ăn và lao thẳng về phía nhà bếp. Nếu tới được sảnh Isaac, chắc chắn họ sẽ tìm thấy sự trợ giúp.</p>
+<p class="para-vi-sub">Dù tình thế bắt buộc, họ sớm nhận ra mình đã phạm một sai lầm chiến thuật khi bỏ lại chìa khóa của Edith. Nếu có nó, họ đã có thể chạy thẳng đến phòng ngủ của nhân vật cô đóng, nơi cô bắt đầu vở kịch, để thoát ra ngoài. Căn phòng đó nằm ở đầu kia của dinh thự dàn dựng này, cách xa phòng trưng bày chiến tích. Giờ chỉ còn chìa khóa của Senlin, vốn chỉ mở được lối ra ở nhà bếp, họ buộc phải quay ngược lại phòng trưng bày hoặc phòng ăn liền kề. Chỉ có hai con đường, đồng nghĩa với việc xác suất chạm trán Mayfair là năm mươi - năm mươi. Để tăng cơ hội sống sót, Edith đề nghị dẫn dụ Mayfair vào sâu trong nhà, nơi có vô số phòng ngủ và hành lang chằng chịt. Một khi đã cắt đuôi được gã khỏi phòng trưng bày, họ sẽ quay lại phòng ăn và lao thẳng về phía nhà bếp. Nếu tới được sảnh Isaacs, chắc chắn họ sẽ tìm thấy sự trợ giúp.</p>
 
 <p class="para-en">Senlin suggested that they lock every door they encountered. Doing so would confuse and slow Mayfair: If every door was locked, there’d be no obvious trail to follow. Edith agreed and voiced her hope that Mayfair would keep making a racket. As long as he was drumming, they would know where he was.</p>
 

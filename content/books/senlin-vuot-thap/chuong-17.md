@@ -4,7 +4,7 @@
 
 <div class="epigraph">
   <p>Hầu hết sinh vật đại dương đều sống ở những vùng nước nông. Và những kẻ sống trên cạn cũng chẳng khác là bao.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, I. III</p>
+  <p class="attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, I. III</p>
 </div>
 
 Anh tỉnh giấc bởi một luồng gió lạnh buốt thốc qua. Chiếc lồng rung lên khe khẽ, những mắt xích sắt va vào nhau leng keng như tiếng trống lục lạc. Bầu trời mang sắc xanh thẫm, và ánh sao nhuộm lên tòa Tháp màu của một khối băng trôi. Đêm lạnh lẽo tàn khốc bấy nhiêu thì ngày lại nóng nực bấy nhiêu. Còn phải vài tiếng nữa bình minh mới ló rạng.
@@ -17,7 +17,7 @@ Anh dừng lại, và cô lập tức lấp đầy khoảng trống anh vừa t�
 
 Với anh, giấc ngủ không quay trở lại. Senlin nằm đó trong bóng tối tím sẫm, mải miết suy tư. Anh không thể dung hòa được hình dung của mình về tòa Tháp với những trải nghiệm thực tế, và điều đó gặm nhấm tâm trí anh. Anh đã lừa dối học trò của mình khi tán dương tòa Tháp một cách nồng nhiệt đến thế, điều đó là chắc chắn. Anh sẽ phải điều chỉnh lại bài giảng của mình khi mùa thu tới và năm học mới bắt đầu. Anh vẫn sẽ dạy về những tiến bộ công nghệ và những ghi chép lịch sử mơ hồ của tòa Tháp, nhưng anh sẽ không bao giờ thổi phồng bản chất của nó nữa.
 
-Có điều gì đó thay đổi bên trong con người khi họ đứng dưới bóng tối của tòa Tháp. Nó bòn rút nhân tính của họ. Nó kích động tham vọng của họ. Anh không thể tưởng tượng nổi tại sao có kẻ lại quay lại Phòng Khách sau khi đã bị trục xuất. Tại sao lại quay lại để chịu đựng thêm sự dày vò? Anh không hiểu nổi. Liệu cuộc sống ở Chợ Vành Đai & Vạt Tháp thực sự nghiệt ngã đến thế sao? Có phải ai nấy đều quá đỗi bất mãn với bản thân đến mức họ chẳng thể nghĩ ra việc gì tốt đẹp hơn cho đời mình ngoài việc ném nó vào một vở Hoan Ca giả tạo? Anh nghĩ về Pining, gã khờ tội nghiệp và niềm nở đó. Gã đã từng say sưa biết bao về những điều kỳ diệu của Phòng Khách. Trong những giây phút trước khi bị giết, gã trông thật tự tin, thỏa nguyện và hạnh phúc. Nhưng tại sao lại phải giả vờ yêu một người phụ nữ? Tại sao lại đi tán tỉnh một diễn viên? Thật chẳng ra làm sao cả.
+Có điều gì đó thay đổi bên trong con người khi họ đứng dưới bóng tối của tòa Tháp. Nó bòn rút nhân tính của họ. Nó kích động tham vọng của họ. Anh không thể tưởng tượng nổi tại sao có kẻ lại quay lại Phòng Khách sau khi đã bị trục xuất. Tại sao lại quay lại để chịu đựng thêm sự dày vò? Anh không hiểu nổi. Liệu cuộc sống ở Chợ Vành Đai thực sự nghiệt ngã đến thế sao? Có phải ai nấy đều quá đỗi bất mãn với bản thân đến mức họ chẳng thể nghĩ ra việc gì tốt đẹp hơn cho đời mình ngoài việc ném nó vào một vở kịch giả tạo? Anh nghĩ về Pining, gã khờ tội nghiệp và niềm nở đó. Gã đã từng say sưa biết bao về những điều kỳ diệu của Phòng Khách. Trong những giây phút trước khi bị giết, gã trông thật tự tin, thỏa nguyện và hạnh phúc. Nhưng tại sao lại phải giả vờ yêu một người phụ nữ? Tại sao lại đi tán tỉnh một diễn viên? Thật chẳng ra làm sao cả.
 
 “Tôi đồ rằng người ta sẵn sàng trả hàng trăm shekel cho một căn phòng có ban công như thế này đấy,” Edith nói, cắt ngang dòng suy nghĩ u ám của anh. “Anh nghĩ chúng ta có kê vừa một chiếc ghế sô pha ở đây không?” Anh mỉm cười trước ý tưởng đó.
 
@@ -29,7 +29,7 @@ Anh hít một hơi sâu. “Tại sao cô lại quay lại Phòng Khách nhiề
 
 Cô cười khẽ và quay mặt khỏi lồng ngực anh. “Tôi cũng tự hỏi mình điều tương tự. Tôi chẳng có lý do nào chính đáng cả. Chỉ là có điều gì đó thật dễ chịu, thật an ủi khi được ở giữa câu chuyện của một người khác. Theo một cách kỳ lạ, nó khiến mọi thứ trở nên rõ ràng và mang lại cảm giác quan trọng.” Cô nghe thấy Senlin khịt mũi, một tiếng cười gượng gạo, và cô thúc vào sườn anh. “Đừng cười. Tôi biết nghe nó thật ngớ ngẩn, nhưng khi nhìn vào cuộc đời mình, tôi chỉ thấy sự lưỡng lự và rối bời. Chẳng có gì kịch tính xảy ra cả, ít nhất là không xảy ra đột ngột. Trong đời thực, chẳng có gì diễn biến nhanh chóng. Mọi thứ cứ thế xói mòn. Nó gây bối rối, nản lòng và tẻ nhạt. Chúa ơi, nó tẻ nhạt đến phát điên. Nhưng rồi anh bước vào Phòng Khách, và mọi thứ đều có mục đích. Đúng, nó đơn giản. Đúng, nó ngớ ngẩn. Nhưng ít ra nó có cốt truyện. Một tuần trước, tôi sẵn sàng đánh đổi bất cứ thứ gì để có một cuộc đời có cốt truyện. Còn bây giờ, tôi lại nói rằng, cứ để sự tẻ nhạt ập đến đi! Cho tôi những công việc vặt vãnh, những cuốn niên giám, và chín tiếng ngủ say không mộng mị sau khi đã kiệt sức. Cứ để sự tẻ nhạt ập đến đi!”
 
-Senlin cân nhắc những lời đó. “Tôi cho rằng điều đó cũng có lý. Nhưng tôi thích câu chuyện cô kể về quá khứ của mình hơn là vở Hoan Ca tầm thường mà chúng ta vừa thoát khỏi. Tôi thấy cuộc đời cô nghe có vẻ thú vị đấy chứ.”
+Senlin cân nhắc những lời đó. “Tôi cho rằng điều đó cũng có lý. Nhưng tôi thích câu chuyện cô kể về quá khứ của mình hơn là vở kịch tầm thường mà chúng ta vừa thoát khỏi. Tôi thấy cuộc đời cô nghe có vẻ thú vị đấy chứ.”
 
 “Vậy thì chắc là tôi đã nói quá lên rồi.” Họ im lặng một lúc để gồng mình chống chọi với một cơn gió lạnh khác vừa rít qua. Anh nghiến chặt răng và nhắm nghiền mắt cho đến khi cơn gió dịu đi. Khi không gian tĩnh lặng trở lại, Edith lên tiếng, giọng cô đột ngột trầm xuống. “Tôi biết anh đang kẹt giữa mớ hỗn độn của riêng mình.” Cô rúc đầu vào ngực anh. “Tôi hy vọng anh sẽ tìm thấy vợ mình. Tôi thực lòng hy vọng thế. Và tôi tin anh sẽ làm được. Nếu anh có thể sống sót qua chuyện này, thì mọi thứ khác chắc chắn sẽ dễ dàng thôi,” cô nói, rồi phải dừng lại để hắng giọng, và anh nhận ra cô đang cố kìm nén tiếng khóc. “Nhưng tôi có một thỉnh cầu. Tôi biết mình không có quyền đòi hỏi, và anh cũng không có trách nhiệm phải đồng ý…”
 
@@ -68,7 +68,7 @@ Qua khe hở giữa những tấm rèm của một buồng bệnh, Senlin thoán
 
 Senlin đồ rằng thiết bị man rợ đó là thứ họ dùng để phá hủy mắt của một người. Ý nghĩ đó khiến anh tràn ngập sự ghê tởm.
 
-Một chiếc áo choàng bằng cotton nằm trên chiếc giường trống được dọn dẹp ngăn nắp nơi Ceph dừng lại. Một tấm rèm dài treo trên thanh xà bao quanh giường. Ceph bảo Edith chuẩn bị sẵn sàng cho nữ y tá sẽ đến sớm thôi. Gã gọi Senlin đi tiếp, lại lảm nhảm về những con công xinh đẹp đậu khắp Cục Hải quan Nhà Tắm. Nhưng Senlin vẫn đứng chôn chân bên cạnh tấm rèm sau khi Edith đóng nó lại. Anh có thể thấy bóng cô chuyển động phía sau lớp vải.
+Một chiếc áo choàng bằng cotton nằm trên chiếc giường trống được dọn dẹp ngăn nắp nơi Ceph dừng lại. Một tấm rèm dài treo trên thanh xà bao quanh giường. Ceph bảo Edith chuẩn bị sẵn sàng cho nữ y tá sẽ đến sớm thôi. Gã gọi Senlin đi tiếp, lại lảm nhảm về những con công xinh đẹp đậu khắp Nhà Tắm. Nhưng Senlin vẫn đứng chôn chân bên cạnh tấm rèm sau khi Edith đóng nó lại. Anh có thể thấy bóng cô chuyển động phía sau lớp vải.
 
 “Tôi sẽ đợi cùng cô ấy,” Senlin nói.
 
@@ -105,7 +105,7 @@ Bàng hoàng và kiệt sức sau thử thách, Senlin im lặng khi được d�
 
 Và cả ba lần, anh đều tự thuyết phục mình phải đi tiếp. Marya đang chờ đợi ngay phía trước. Anh hy vọng em vẫn vẹn nguyên và không tì vết. Anh ước gì em có mặt ở đó, ngay lúc này, để an ủi anh. Anh biết, đó là một ước muốn ích kỷ.
 
-Trợ lý Anen Ceph có vẻ trầm lặng một cách khác thường khi dẫn Senlin đến một cầu thang tường bằng cẩm thạch. Chạm khắc bằng những chữ cái lớn phía trên cửa là dòng chữ: <span class="small-caps">CỤC HẢI QUAN NHÀ TẮM</span>.
+Trợ lý Anen Ceph có vẻ trầm lặng một cách khác thường khi dẫn Senlin đến một cầu thang tường bằng cẩm thạch. Chạm khắc bằng những chữ cái lớn phía trên cửa là dòng chữ: <span class="small-caps">NHÀ TẮM</span>.
 
 Senlin không có ý định nán lại lúc chia tay, nhưng ngay khoảnh khắc Senlin đặt ủng lên bậc thang đầu tiên, Anen Ceph đã vươn tay nắm lấy khuỷu tay anh. Gã thanh niên trẻ đưa ra một lời thú nhận đột ngột và chân thành: “Tôi biết chuyện đó hơi quá sức chịu đựng đối với ông. Thành thật mà nói, tôi e rằng mình đã làm ông thất vọng với màn trình diễn của chính mình. Ông diễn quá tự nhiên. Tôi ngưỡng mộ ông. Tôi từng có khát vọng tự mình đóng vai viên đăng bạ. Sau chuyện này, tôi không khỏi tự hỏi liệu mình có đủ trình độ cho vai diễn đó hay không.”
 

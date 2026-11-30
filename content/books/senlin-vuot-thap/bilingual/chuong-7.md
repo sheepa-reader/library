@@ -8,7 +8,7 @@
   <p class="para-en">The Tower’s well produces a water that is famously crisp and pure. It is this untainted source that gives the local beer its ballyhooed flavor.</p>
   <p class="para-vi-sub">Nước lấy từ giếng của Tháp nổi tiếng là thanh mát và tinh khiết. Chính nguồn nước không chút vẩn đục ấy đã tạo nên hương vị bia địa phương lừng danh thiên hạ.</p>
   <p class="para-en attribution">—<em>Everyman’s Guide to the Tower of Babel</em>, III. II</p>
-  <p class="para-vi-sub attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, III. II</p>
+  <p class="para-vi-sub attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, III. II</p>
 </div>
 
 <p class="para-en">Senlin woke in a dusky chamber to a terrible scream. Frightened and disoriented, he leapt from the rickety cot he lay sprawled upon. The pine boards creaked and bounced beneath him like the slats of an old pier, and the air was rank with rot and mold. Above him, in a gloomy corner of the room, a blood-colored shadow suddenly flapped. Senlin threw up his arms to defend himself against the red wraith descending upon him and let out a hoarse yelp.</p>
@@ -41,7 +41,7 @@
 
 <p class="para-en">If Senlin had been in any better shape, he would’ve argued against taking the room. He thought the whole row of shanties should be burned down and the ashes deloused. But weary beyond argument, Senlin let Adam check them into a room where he could sleep for a few hours while his young guide looked after his belongings. Senlin sprawled himself upon the cot like a spill, his limbs pouring over the sides limply. He’d been too spent to even notice the parrot perched above him. He’d slept deeply.</p>
 
-<p class="para-vi-sub">Nếu tỉnh táo hơn chút nữa, hẳn Senlin đã phản đối việc thuê căn phòng này. Anh nghĩ nên thiêu rụi cả dãy nhà ổ chuột này rồi rắc vôi bột diệt rận. Nhưng vì quá mệt mỏi chẳng còn hơi sức đâu mà tranh luận, Senlin đành để Adam thuê lấy một phòng cho anh chợp mắt vài giờ, trong khi chàng hoa tiêu trẻ canh chừng hành lý. Senlin đổ ập xuống giường như một vũng nước chảy tràn, tay chân buông lơi qua hai bên thành giường. Anh kiệt sức đến mức chẳng buồn bận tâm đến con vẹt đang đậu ngay trên đầu mình, rồi mau chóng chìm vào một giấc ngủ sâu.</p>
+<p class="para-vi-sub">Nếu tỉnh táo hơn chút nữa, hẳn Senlin đã phản đối việc thuê căn phòng này. Anh nghĩ nên thiêu rụi cả dãy nhà ổ chuột này rồi rắc vôi bột diệt rận. Nhưng vì quá mệt mỏi chẳng còn hơi sức đâu mà tranh luận, Senlin đành để Adam thuê lấy một phòng cho anh chợp mắt vài giờ, trong khi người dẫn đường trẻ canh chừng hành lý. Senlin đổ ập xuống giường như một vũng nước chảy tràn, tay chân buông lơi qua hai bên thành giường. Anh kiệt sức đến mức chẳng buồn bận tâm đến con vẹt đang đậu ngay trên đầu mình, rồi mau chóng chìm vào một giấc ngủ sâu.</p>
 
 <p class="para-en">He wondered where Adam was.</p>
 
@@ -49,7 +49,7 @@
 
 <p class="para-en">He turned on the faucet. The connecting pipes shuddered, and water sprayed briefly from a rag-repaired joint in the plumbing, and then the basin began to fill. The murky water smelled vaguely of sulfur, and had Senlin been more awake, he might not have plunged his face into it so eagerly. The water felt wonderful on the wounds on his cheek and hand, but as thirsty as he was, he still couldn’t bring himself to drink it. The <em>Guide</em> had recommended caution when confronted with suspicious plumbing; a single sip of bad water had ruined many a holiday.</p>
 
-<p class="para-vi-sub">Anh vặn vòi nước. Đường ống dẫn rung lên bần bật, nước phun ra xối xả từ mối nối quấn giẻ rách rồi dềnh đầy bồn rửa. Dòng nước đục ngầu phảng phất mùi lưu huỳnh, và nếu Senlin tỉnh táo hơn, hẳn anh đã không vục mặt vào đó ngấu nghiến đến thế. Cảm giác mát lạnh xoa dịu những vết thương trên má và tay anh, nhưng dù khát cháy cổ, anh vẫn không đành lòng nuốt xuống. Cuốn <i>Cẩm nang Everyman</i> đã đưa ra lời khuyên phải hết sức cẩn trọng trước những hệ thống ống nước đáng nghi, bởi chỉ một ngụm nước bẩn cũng đủ phá hỏng cả kỳ nghỉ.</p>
+<p class="para-vi-sub">Anh vặn vòi nước. Đường ống dẫn rung lên bần bật, nước phun ra xối xả từ mối nối quấn giẻ rách rồi dềnh đầy bồn rửa. Dòng nước đục ngầu phảng phất mùi lưu huỳnh, và nếu Senlin tỉnh táo hơn, hẳn anh đã không vục mặt vào đó ngấu nghiến đến thế. Cảm giác mát lạnh xoa dịu những vết thương trên má và tay anh, nhưng dù khát cháy cổ, anh vẫn không đành lòng nuốt xuống. Cuốn <i>Cẩm nang</i> đã đưa ra lời khuyên phải hết sức cẩn trọng trước những hệ thống ống nước đáng nghi, bởi chỉ một ngụm nước bẩn cũng đủ phá hỏng cả kỳ nghỉ.</p>
 
 <p class="para-en">When he straightened again, he realized he was soaking his coat’s lapels and there was no towel, only a rag on a peg hardly large enough to dry a mouse. His corduroy suit, pink from the desert clay, now began to redden as the embedded dirt turned to mud. Recalling the change of clothes in his satchel, he turned to locate his luggage.</p>
 
@@ -80,7 +80,7 @@
 
 <p class="para-en">Senlin’s hand was on the doorknob when he spotted the book in the shadows under the cot. Dropping to his hands and knees, he fished it out, tapping loose a tagalong ball of dust. It was his <em>Everyman’s Guide</em>. To his great relief, the train tickets were still wedged inside, snug as a bookmark.</p>
 
-<p class="para-vi-sub">Tay Senlin vừa chạm vào tay nắm cửa thì chợt nhìn thấy một cuốn sách lẩn trong bóng tối dưới gầm giường gấp. Anh quỳ gối xuống, bò tới nhặt nó ra, phủi nhẹ lớp bụi bám trên bìa. Đó là cuốn <i>Cẩm nang Everyman</i> của anh. Anh thở phào nhẹ nhõm khi thấy cặp vé tàu vẫn nằm nguyên kẹt bên trong, khít khao như một tấm thẻ đánh dấu trang.</p>
+<p class="para-vi-sub">Tay Senlin vừa chạm vào tay nắm cửa thì chợt nhìn thấy một cuốn sách lẩn trong bóng tối dưới gầm giường gấp. Anh quỳ gối xuống, bò tới nhặt nó ra, phủi nhẹ lớp bụi bám trên bìa. Đó là cuốn <i>Cẩm nang</i> của anh. Anh thở phào nhẹ nhõm khi thấy cặp vé tàu vẫn nằm nguyên kẹt bên trong, khít khao như một tấm thẻ đánh dấu trang.</p>
 
 <p class="para-en">He still had most of his money, and he had his passage home. For a man who’d just been robbed, he felt very fortunate.</p>
 
@@ -150,7 +150,7 @@
 
 <p class="para-en">He couldn’t help but feel disappointed: This was not the glittering center of culture he expected. The Basement might’ve been, for all its lackluster, a port town where sailors came to lose their sea legs. There were fountains of beer everywhere, for heaven’s sake! He’d passed six more since the first. The <em>Everyman’s Guide</em> was a little vague in its description of the Basement’s atmosphere, casting it as something of an amiable gateway to the greater attractions above, but even this seemed an exaggeration. It was more comforting to think of the Basement as the Tower’s mudroom. It was the place where one knocked the road from their boots before entering the hallowed halls above.</p>
 
-<p class="para-vi-sub">Anh không khỏi cảm thấy thất vọng. Đây chẳng phải trung tâm văn hóa lộng lẫy mà anh từng kỳ vọng. Tầng Hầm, dẫu kém cỏi đến đâu, có lẽ cũng chỉ là một thị trấn cảng nơi thủy thủ ghé vào để tìm lại thăng bằng sau những ngày chao đảo trên sóng nước. Đâu đâu cũng thấy những đài phun bia, ơn trời! Anh đã đi qua sáu cái nữa kể từ chiếc đầu tiên. Cuốn <i>Cẩm nang Everyman</i> miêu tả khá mơ hồ về bầu không khí nơi Tầng Hầm, khắc họa nơi đây như một cổng vào nhã nhặn dẫn tới những danh thắng tuyệt vời hơn phía trên, song ngay cả chi tiết ấy dường như cũng chỉ là lời phóng đại. Sẽ dễ chấp nhận hơn nếu xem Tầng Hầm như một gian phòng đệm vương bùn đất của Tháp Babel, nơi người ta phủi sạch bụi đường khỏi ủng trước khi bước vào những đại sảnh thiêng liêng phía trên.</p>
+<p class="para-vi-sub">Anh không khỏi cảm thấy thất vọng. Đây chẳng phải trung tâm văn hóa lộng lẫy mà anh từng kỳ vọng. Tầng Hầm, dẫu kém cỏi đến đâu, có lẽ cũng chỉ là một thị trấn cảng nơi thủy thủ ghé vào để tìm lại thăng bằng sau những ngày chao đảo trên sóng nước. Đâu đâu cũng thấy những đài phun bia, ơn trời! Anh đã đi qua sáu cái nữa kể từ chiếc đầu tiên. Cuốn <i>Cẩm nang</i> miêu tả khá mơ hồ về bầu không khí nơi Tầng Hầm, khắc họa nơi đây như một cổng vào nhã nhặn dẫn tới những danh thắng tuyệt vời hơn phía trên, song ngay cả chi tiết ấy dường như cũng chỉ là lời phóng đại. Sẽ dễ chấp nhận hơn nếu xem Tầng Hầm như một gian phòng đệm của Tháp Babel, nơi người ta phủi sạch bụi đường khỏi ủng trước khi bước vào những đại sảnh thiêng liêng phía trên.</p>
 
 <p class="para-en">In the distance, rising from the exact center of the Basement, a white column stretched from the streets to the domed ceiling. The marble spire reminded him of a lighthouse—not only in its imposing size, but also in the secure feeling it gave him. It was the first bit of architecture that seemed appropriately grand. Even the snails left it alone. He recognized the column from the description in his guide; it was the stairway to the second level of the Tower of Babel.</p>
 
@@ -189,7 +189,7 @@
 
 <p class="para-en">“Excuse me,” the tailor said curtly and turned to Senlin, who’d selected three white, utilitarian handkerchiefs. They shifted to the counter where a brass-edged register stood. Senlin paid for his suit, boots, and new handkerchiefs. All the while, the merchant watched the exchange of money like a cat tracks a bird. “Look,” he pattered on, “these silks are so sturdy, you could take this camisole, sew up the ends, fill it with gas, and lift a barge with it!”</p>
 
-<p class="para-vi-sub">“Xin lỗi nhé,” ông thợ may đáp cộc lốc rồi quay sang Senlin, người vừa chọn xong ba chiếc khăn tay màu trắng trang nhã. Họ tiến về phía quầy thu ngân bọc viền đồng. Senlin thanh toán cho bộ âu phục, đôi ủng cùng mấy chiếc khăn tay mới. Trong suốt thời gian ấy, gã thương nhân gườm gườm dõi theo cuộc giao dịch như mèo rình chim. “Nghe này,” hắn lại liến thoắng, “lụa này bền đến mức ông có thể lấy chiếc áo lót này, khâu kín các mép lại, bơm đầy khí vào là nâng bổng cả một chiếc xà lan lên được đấy!”</p>
+<p class="para-vi-sub">“Xin lỗi nhé,” ông thợ may đáp cộc lốc rồi quay sang Senlin, người vừa chọn xong ba chiếc khăn tay màu trắng đơn giản. Họ tiến về phía quầy thu ngân bọc viền đồng. Senlin thanh toán cho bộ âu phục, đôi ủng cùng mấy chiếc khăn tay mới. Trong suốt thời gian ấy, gã thương nhân gườm gườm dõi theo cuộc giao dịch như mèo rình chim. “Nghe này,” hắn lại liến thoắng, “lụa này bền đến mức ông có thể lấy chiếc áo lót này, khâu kín các mép lại, bơm đầy khí vào là nâng bổng cả một chiếc xà lan lên được đấy!”</p>
 
 <p class="para-en">Shoving the register drawer closed so sharply that the bell rang, the tailor removed his spectacles and began rubbing the lenses vigorously. “I don’t sell to barge captains, either.”</p>
 

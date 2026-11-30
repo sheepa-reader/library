@@ -4,7 +4,7 @@
 
 <div class="epigraph">
   <p>Nếu diễn viên đủ tài, kịch bản đủ hay hoặc đạo diễn đủ giỏi, khán giả sẽ lặng thinh như một tiếng thở dài. Trừ phi, dĩ nhiên, đó là một vở hài kịch. Bởi khi ấy, sự im lặng lại là một nỗi thống khổ kinh hoàng.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, III. XI</p>
+  <p class="attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, III. XI</p>
 </div>
 
 Khi họ bước đến phòng ngủ của Edith, căn phòng bao trùm trong bóng tối. Senlin lùi lại căn phòng trước, châm lửa vào một thanh củi khô rồi mang nó quay lại hệt như một ngọn đuốc. Anh vội vã đưa thanh củi đang xèo xèo lửa ấy tới lò sưởi chất đầy tro tàn và nhóm lên ngọn lửa từ chiếc xô đựng củi. Trong lúc anh làm vậy, Edith thử vặn nắm cửa chắc chắn có khắc chữ cái <i>A</i> nổi bật. Cô dường như không ngạc nhiên khi thấy cửa bị khóa. “Sao tôi lại để quên chìa khóa cơ chứ?”
@@ -59,7 +59,7 @@ Anh quay người về phía bảng đen và bắt đầu nguệch ngoạc viế
 
 ---
 
-Anh lao nấp sau tấm khiên. Giờ đây nó có vẻ nhẹ hơn trước. Adrenaline sủi bọt trong huyết quản khi anh lao về phía Mayfair. Tên bạo chúa đứng sững như một con bò mộng bị ánh đèn từ đoàn tàu lao tới làm cho tê liệt. Trông hắn già nua và dễ bị tổn thương hơn trước rất nhiều. Senlin nhìn thấy và tiếp nhận thông tin ấy, dù nó chẳng để lại ấn tượng gì trong tâm trí anh. Nó không hề gợi lên dù chỉ một chút lòng trắc ẩn. Anh không hề suy nghĩ; anh đã vượt lên trên mọi ý nghĩ.
+Anh lao nấp sau tấm khiên. Giờ đây nó có vẻ nhẹ hơn trước. Adrenaline sủi bọt trong huyết quản khi anh lao về phía Mayfair. Gã thô bạo đứng sững như một con bò mộng bị ánh đèn từ đoàn tàu lao tới làm cho tê liệt. Trông hắn già nua và dễ bị tổn thương hơn trước rất nhiều. Senlin nhìn thấy và tiếp nhận thông tin ấy, dù nó chẳng để lại ấn tượng gì trong tâm trí anh. Nó không hề gợi lên dù chỉ một chút lòng trắc ẩn. Anh không hề suy nghĩ; anh đã vượt lên trên mọi ý nghĩ.
 
 Và cảm giác ấy thật sảng khoái. Chưa bao giờ trong đời anh lại cảm thấy sự buông thả hoang dại đến thế. Anh cảm nhận được Edith đang lao theo sát phía sau, bản năng của cô hòa nhịp cùng anh khi hai người ào ạt xông dọc theo phòng ăn. Họ sắp tóm được Mayfair khi hắn đang lơ đễnh. Họ sắp sửa sinh tồn.
 
@@ -80,9 +80,9 @@ Anh lật người nằm nghiêng sang phía mạn sườn và cảm nhận từ
 
 Bấu lấy mép bàn, anh gượng đứng thẳng người lên. Anh ôm lấy đầu để ngăn nó không nổ tung vì đau nhức. Phát súng của Mayfair đã đánh trúng tấm khiên và đẩy ngược nó đập vào mạn hộp sọ anh. Anh sợ rằng mình có thể ngất lịm đi lần nữa. Ngay lúc đó, anh nhìn thấy cô đang trượt dài trên mặt bàn bóng loáng. Mayfair kéo lê cô dọc theo chiếc bàn bằng tà váy. Lưng Mayfair quay về phía Senlin khi hắn khựng lại để thô bạo vồ lấy những thanh xương cá trên áo corset của cô và lớp thịt mềm mại dễ bị tổn thương. Edith trông chừng như nửa tỉnh nửa mê. Cô rên rỉ và nguây nguẩy đầu, mái tóc buông xõa tung tóe khi Mayfair bắt đầu kéo lê cô đi tiếp.
 
-Senlin tìm thấy chiếc gạt tàn bằng sắt nằm giữa đống ghế đổ. Anh giơ cao nó qua đầu và lao sầm tới sau lưng Mayfair, chạy bằng mũi giày. Edith thoát khỏi trạng thái nửa mê nửa tỉnh chỉ một tích tắc trước khi anh lao tới và bắt đầu giãy giụa, tung cước qua những lớp váy áo. Mayfair vừa kịp giơ nắm đấm định giáng xuống người cô thì Senlin vung chiếc gạt tàn giáng mạnh xuống, nện thẳng vào phần cơ bắp nối giữa cổ và vai hắn.
+Senlin tìm thấy thanh cời than bằng sắt nằm giữa đống ghế đổ. Anh giơ cao nó qua đầu và lao sầm tới sau lưng Mayfair, chạy bằng mũi giày. Edith thoát khỏi trạng thái nửa mê nửa tỉnh chỉ một tích tắc trước khi anh lao tới và bắt đầu giãy giụa, tung cước qua những lớp váy áo. Mayfair vừa kịp giơ nắm đấm định giáng xuống người cô thì Senlin vung thanh cời than giáng mạnh xuống, nện thẳng vào phần cơ bắp nối giữa cổ và vai hắn.
 
-Mayfair đổ gục xuống, càn quét qua những chiếc ghế cuối cùng khi ngã quỵ. Senlin tuột tay khỏi chiếc gạt tàn, khiến nó văng đi, kêu loảng xoảng quay vòng vòng trên mặt sàn. Anh không thèm nhặt lại nó nữa. Anh kéo giật lấy chiếc váy của Edith ngay lúc cô đang lồm cồm bò tới mép bàn và đứng dậy. Cô ngã nhào vào ngực anh, đôi chân vẫn còn yếu ớt sau đòn chí mạng. Một dòng máu rịn xuống trán chảy tràn qua một bên mắt. Senlin nhìn thấy vết rách ở chân tóc cô. Dù máu chảy đầm đìa, nhưng có vẻ nó không sâu đến mức nguy hiểm.
+Mayfair đổ gục xuống, càn quét qua những chiếc ghế cuối cùng khi ngã quỵ. Senlin tuột tay khỏi thanh cời than, khiến nó văng đi, kêu loảng xoảng quay vòng vòng trên mặt sàn. Anh không thèm nhặt lại nó nữa. Anh kéo giật lấy chiếc váy của Edith ngay lúc cô đang lồm cồm bò tới mép bàn và đứng dậy. Cô ngã nhào vào ngực anh, đôi chân vẫn còn yếu ớt sau đòn chí mạng. Một dòng máu rịn xuống trán chảy tràn qua một bên mắt. Senlin nhìn thấy vết rách ở chân tóc cô. Dù máu chảy đầm đìa, nhưng có vẻ nó không sâu đến mức nguy hiểm.
 
 Hai người khập khiễng bước về phía cánh cửa nhà bếp, bốn chân vấp vào nhau, vụng về như một chú bê con. Họ lết qua hai bậc thềm bước xuống căn bếp, nơi vẫn sực nức hương thơm và đầy vẻ cổ kính, dẫu cho màn kịch nơi đây đã chẳng còn chút sức hút nào. Chữ cái <i>I</i> bừng sáng trên tấm gỗ cửa ngay trước mắt họ. Senlin cảm thấy lý trí của mình đã quay trở lại, và ý nghĩ đầu tiên trồi lên từ bóng tối của bản năng mới rõ ràng làm sao, đau đớn làm sao: <i>Marya sẽ chẳng bao giờ hay biết nếu anh bỏ mạng tại đây. Nếu anh chết, cô ấy sẽ tưởng rằng anh đã nhẫn tâm bỏ rơi mình.</i>
 

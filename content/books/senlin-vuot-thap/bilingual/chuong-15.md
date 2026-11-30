@@ -6,14 +6,14 @@
 
 <div class="epigraph">
   <p class="para-en">Ask anyone you meet, <em>Don’t you miss the sun? Don’t you miss the moon?</em> They’ll reply, <em>Do you miss the heatstroke? Do you miss the howling wolves?</em></p>
-  <p class="para-vi-sub">Hãy hỏi bất cứ ai ngươi gặp, <i>Ngươi không nhớ ánh dương sao? Ngươi không nhớ vầng trăng sao?</i> Họ sẽ đáp lại, <i>Ngươi nhớ cơn say nắng chắc? Ngươi nhớ bầy sói tru tréo sao?</i></p>
+  <p class="para-vi-sub">Hãy hỏi bất cứ ai bạn gặp, <i>Bạn không nhớ ánh dương sao? Bạn không nhớ vầng trăng sao?</i> Họ sẽ đáp lại, <i>Bạn nhớ cơn say nắng chắc? Bạn nhớ bầy sói tru tréo sao?</i></p>
   <p class="para-en attribution">—<em>Everyman’s Guide to the Tower of Babel</em>, III. XII</p>
-  <p class="para-vi-sub attribution">Theo <i>Cẩm nang Tháp Babel cho Mọi người</i>, III. XII</p>
+  <p class="para-vi-sub attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, III. XII</p>
 </div>
 
 <p class="para-en">A hundred feet below, the Market sprawled, colorful and intricate as a patchwork quilt.</p>
 
-<p class="para-vi-sub">Cách đó một trăm thước bên dưới, khu chợ trải dài muôn màu muôn vẻ và chằng chịt như một tấm chăn chắp vá.</p>
+<p class="para-vi-sub">Cách đó 30 mét bên dưới, Chợ Vành Đai trải dài muôn màu muôn vẻ và chằng chịt như một tấm chăn chắp vá.</p>
 
 <p class="para-en">Senlin beat fiercely on the black iron door. His commotion rattled the cage violently. Every joint creaked, and rust snowed down upon them. A wire link beneath them snapped. Edith urged him to stop, finally wrapping her arms around his neck. He could hardly hear her over his drumming. He chose not to hear her.</p>
 
@@ -53,7 +53,7 @@
 
 <p class="para-en">The sun bullied them mercilessly. He fashioned a little awning from his butler’s coat by looping the sleeves through the ceiling mesh and pinning them on the exposed ends of wires. Edith spread out her thick skirts for him to sit on, which took some of the bite from the wire floor. He thanked her as he might thank someone for making room on a park bench. They listened to the cacophony of the Market, the camel brays and barker cries. The songs of distant train whistles were lifted up and then taken away by the arid wind.</p>
 
-<p class="para-vi-sub">Ánh nắng hung hăng bạo ngược hành hạ họ không thương tiếc. Anh liền chế ra một tấm bạt che nhỏ từ chiếc áo khoác quản gia bằng cách luồn tay áo qua phần lưới trần rồi ghim chặt vào những đầu dây thép lộ ra ngoài. Edith trải rộng những lớp váy dày của cô ra để anh ngồi lên, điều đó phần nào giảm bớt sự đau buốt từ sàn lưới thép. Anh cất lời cảm ơn cô hệt như cách tri ân một người chịu nhường chỗ trên ghế đá công viên. Họ lắng nghe thứ âm thanh hỗn độn từ khu chợ, tiếng lạc đà kêu vang cùng tiếng rao của những kẻ bán hàng rong. Tiếng còi tàu văng vẳng ở tận đẩu tận đâu được gió khô cằn cuốn bổng lên rồi lại thổi bay đi.</p>
+<p class="para-vi-sub">Ánh nắng hung hăng bạo ngược hành hạ họ không thương tiếc. Anh liền chế ra một tấm bạt che nhỏ từ chiếc áo khoác quản gia bằng cách luồn tay áo qua phần lưới trần rồi ghim chặt vào những đầu dây thép lộ ra ngoài. Edith trải rộng những lớp váy dày của cô ra để anh ngồi lên, điều đó phần nào giảm bớt sự đau buốt từ sàn lưới thép. Anh cất lời cảm ơn cô hệt như cách tri ân một người chịu nhường chỗ trên ghế đá công viên. Họ lắng nghe thứ âm thanh hỗn độn từ Chợ Vành Đai, tiếng lạc đà kêu vang cùng tiếng rao của những kẻ bán hàng rong. Tiếng còi tàu văng vẳng ở tận đẩu tận đâu được gió khô cằn cuốn bổng lên rồi lại thổi bay đi.</p>
 
 
 ---
@@ -168,7 +168,7 @@
 
 <p class="para-en">“My God, it’s warm,” the face said, and a handkerchief briefly obscured it as he patted the frilly square across his forehead.</p>
 
-<p class="para-vi-sub">“Chúa ơi, trong này nóng quá,” gương mặt trẻ tuổi ấy thốt lên, rồi dùng chiếc khăn tay chấm nhanh lên trán để lau mồ hôi trên mảnh vải diềm xếp nếp.</p>
+<p class="para-vi-sub">“Chúa ơi, trong này nóng quá,” gương mặt trẻ tuổi ấy thốt lên, rồi chiếc khăn tay thoáng che khuất gương mặt ấy khi anh ta chấm chiếc khăn diềm lên trán.</p>
 
 <p class="para-en">“You must let us in! This is ludicrous; we’re in danger out here!” Senlin couldn’t keep the desperation entirely from his voice. “We’ve done nothing wrong.”</p>
 
@@ -260,8 +260,8 @@
 
 <p class="para-en">Not a half mile in the distance, an airship banked over the Market, seeming to have recently lifted off. From this angle, Senlin could make out the gondola, which was shaped like a square-nosed barge, and the heavy rigging that tethered the ship to the balloon. The voluminous envelope of gas was as round and red as a child’s ball. Senlin felt a pang of envy. Oh, to fly! To be a balloon, to be a kite!</p>
 
-<p class="para-vi-sub">Cách đó chưa đầy nửa dặm, một chiếc khí cầu đang lượn vòng phía trên khu chợ, trông như vừa mới cất cánh không lâu. Từ góc độ này, Senlin có thể nhận ra phần khoang thuyền có hình dáng giống như một chiếc sà lan mũi vuông, cùng với hệ thống dây chằng nặng nề neo giữ con thuyền vào thân khí cầu. Lớp vỏ bọc chứa đầy khí phồng to tròn trịa và đỏ rực như quả bóng của một đứa trẻ. Senlin chợt dâng lên một nỗi niềm ghen tị nhói buốt. Ôi, được bay lượn biết bao! Được làm một quả khí cầu, được làm một cánh diều!</p>
+<p class="para-vi-sub">Cách đó chưa đầy nửa dặm, một chiếc khí cầu đang lượn vòng phía trên Chợ Vành Đai, trông như vừa mới cất cánh không lâu. Từ góc độ này, Senlin có thể nhận ra phần khoang thuyền có hình dáng giống như một chiếc sà lan mũi vuông, cùng với hệ thống dây chằng nặng nề neo giữ con thuyền vào thân khí cầu. Lớp vỏ bọc chứa đầy khí phồng to tròn trịa và đỏ rực như quả bóng của một đứa trẻ. Senlin chợt dâng lên một nỗi niềm ghen tị nhói buốt. Ôi, được bay lượn biết bao! Được làm một quả khí cầu, được làm một cánh diều!</p>
 
 <p class="para-en">Edith stared dumbly at the byzantine sprawl of the Market and said, “You’ve heard what they do when they kick you out to make sure you can never come back? Tom,” she said in such a familiar way, he felt disarmed, “they’re going to brand me.”</p>
 
-<p class="para-vi-sub">Edith thẫn thờ nhìn xuống khung cảnh rộng lớn và rối rắm như mê cung của khu chợ, rồi cất lời: “Anh có nghe người ta làm gì khi họ tống cổ anh đi để chắc rằng anh không bao giờ có thể quay lại chưa? Tom,” cô gọi tên anh bằng một giọng điệu thân mật đến mức khiến anh cảm thấy hoàn toàn tan chảy lớp phòng thủ, “họ sẽ đóng dấu lên người tôi đấy.”</p>
+<p class="para-vi-sub">Edith thẫn thờ nhìn xuống khung cảnh rộng lớn và rối rắm như mê cung của Chợ Vành Đai, rồi cất lời: “Anh có nghe người ta làm gì khi họ tống cổ anh đi để chắc rằng anh không bao giờ có thể quay lại chưa? Tom,” cô gọi tên anh bằng một giọng điệu thân mật đến mức khiến anh cảm thấy hoàn toàn tan chảy lớp phòng thủ, “họ sẽ đóng dấu lên người tôi đấy.”</p>

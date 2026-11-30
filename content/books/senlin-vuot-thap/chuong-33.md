@@ -4,7 +4,7 @@
 
 <div class="epigraph">
   <p>Có một thứ ma túy, độc nhất vô nhị ở Tháp và đặc biệt là New Babel, được gọi là Bột White Chrom hoặc Bột Crumb, cùng nhiều tên gọi khác. Những kẻ phu phen gọi nó là Bột Vụn vì nó khiến thế giới thực trông giống như thứ mà một con chuột có thể cắn gọn trong một miếng mà vẫn chưa thấy no.</p>
-  <p class="attribution">Theo <i>Tháp Của Mọi Người, Gian Truân Của Một Người</i> bởi T. Senlin</p>
+  <p class="attribution">—<i>Tháp Của Mọi Người, Gian Truân Của Một Người</i> bởi T. Senlin</p>
 </div>
 
 Ban đầu, anh không nhận ra đó là gì bởi nó trông quá đỗi quen thuộc. Nó giống như một quán rượu thân thiện nằm ẩn trong một ngôi nhà cộng đồng. Không có quầy bar, nhưng trần nhà rất cao và các mép bàn đều đã nhẵn bóng theo năm tháng cùng một lớp dầu mỡ từ bàn tay người chạm vào, óng ánh lên. Anh không cô độc; những người đàn ông khác đang ngồi quanh các bàn, bình thản, tĩnh lặng, với đầu cúi gằm dưới những chiếc khăn trắng nhỏ. Thật kỳ lạ. Ánh sáng cũng kỳ lạ không kém. Nó chiếu rọi từ cột đèn đường bên ngoài và xuyên qua ô cửa sổ hoa hồng, bẻ cong ánh sáng thành đủ mọi sắc màu và hình thù rực rỡ. Cứ như thể anh đang nhìn vào một ống kính vạn hoa. Mọi thứ vừa vụn vỡ vừa đẹp đẽ.
@@ -19,11 +19,11 @@ Senlin quay đầu lại và thấy một chiếc bát màu trắng đặt trư�
 
 Đó là một buổi bình minh ngoạn mục, và anh đang đứng trong một giỏ mây lơ lửng trên cao, nhìn xuống vùng đất khô cằn của Thung lũng Babel.
 
-Phía trên anh, những phần thân phồng rộng của lớp vỏ khí cầu lấp lánh như một quả cam vừa được bóc vỏ. Những ngón tay anh tê cóng vì lớp sương giá mỏng bám trên thanh vịn bằng mây đan. Sàn của giỏ mây khẽ lún xuống dưới chân anh khi anh quay lưng lại với ánh bình minh đỏ rực, hướng về phía cột núi khổng lồ của Tháp. Anh vừa vặn nhận ra cái bóng của khí cầu đang lướt qua vách Tháp như một con ve sầu bò trên mặt một tảng đá lớn.
+Phía trên anh, những phần thân phồng rộng của lớp vỏ khí cầu lấp lánh như một quả cam vừa được bóc vỏ. Những ngón tay anh tê cóng vì lớp sương giá mỏng bám trên thanh vịn bằng mây đan. Sàn của giỏ mây khẽ lún xuống dưới chân anh khi anh quay lưng lại với ánh bình minh đỏ rực, hướng về phía cột núi khổng lồ của Tháp. Anh vừa vặn nhận ra cái bóng của khí cầu đang lướt qua vách Tháp như một con ve bò trên mặt một tảng đá lớn.
 
 Hơi khom người xuống, anh thoáng thấy những đám mây dày đặc đang ôm trọn các tầng cao của Tháp. Anh bị xâm chiếm bởi một thôi thúc mãnh liệt muốn đâm thủng những đám mây kia, muốn tận mắt chứng kiến thứ đang bị giấu kín khỏi những kẻ dưới mặt đất và đám du khách nghèo túng. Chắc hẳn nó phải vô cùng lộng lẫy và thiêng liêng, ngai vàng của các triết gia và kỹ sư.
 
-Anh điên cuồng vác những bao cát dưới chân, ném thẳng xuống không trung, rồi hì hục cởi những nút thắt của các túi dằn đang va đập ở bên ngoài, cho đến khi trút sạch từng lạng trọng lượng cuối cùng có thể. Vạt vỏ khí cầu phập phồng khi khí cầu bay vút lên một luồng gió mới. Anh hoàn toàn không biết mình đang bay lên nhanh đến mức nào cho đến khi những đám mây sụp đổ xung quanh anh, trắng đục và đặc quánh như màn sương đục thủy tinh thể, và Tháp biến mất khỏi tầm mắt.
+Anh điên cuồng vác những bao cát dưới chân, ném thẳng xuống không trung, rồi hì hục cởi những nút thắt của các túi dằn đang va đập ở bên ngoài, cho đến khi trút sạch từng lạng trọng lượng cuối cùng có thể. Vạt vỏ khí cầu phập phồng khi khí cầu bay vút lên một luồng gió mới. Anh hoàn toàn không biết mình đang bay lên nhanh đến mức nào cho đến khi những đám mây sụp đổ xung quanh anh, trắng đục và đặc quánh như những thác nước, và Tháp biến mất khỏi tầm mắt.
 
 Những đám mây phồng rộp và cuồn cuộn xung quanh anh như một đám đông bóng ma. Anh lơ lửng vô định, lạc lối trong lớp sương mù chần bông, lạc giữa những khối hình cầu ma quái. Những khuôn mặt hiện lên ở khóe mắt anh rồi lại biến dạng và tan biến khi anh cố tập trung nhìn chúng. Anh bắt đầu có cảm giác rằng chiếc giỏ mây mình đang ngồi chẳng qua chỉ là một lớp vỏ, một tấm da mà anh đang dần tuột ra. Anh không bay; anh đang thăng thiên khỏi cõi trần. Anh đang biến thành một bóng ma.
 
@@ -50,8 +50,8 @@ Bầu trời, khí cầu, và ngọn Tháp cháy trụi như que diêm đều bi
 
 Anh nhìn thấy hình phản chiếu ngơ ngác của mình trên cửa kính một cỗ xe đang đậu chình ình ngay gần đó. Ngay cả giữa cơn choáng váng vì ảo giác vừa tan biến và những cú đánh của người phụ nữ, anh vẫn cảm thấy nhói lên một nỗi bàng hoàng âm ỉ khi nhìn thấy chính mình. Trông anh chẳng khác nào một con cá, giống như một con cá chép trắng đang ngước lên từ mặt ao, với đôi mắt lồi ra và vẻ mặt nhăn nhó vô hồn. Trông anh thật điên rồ.
 
-Cỗ xe được trang hoàng lộng lẫy với các tấm ốp sơn mài đen và đường gờ mạ vàng. Giống như những cỗ xe khác ở New Babel, phương tiện này không có ngựa kéo và vẫn rung bần bật dù đang đứng im lìm. Cổ áo bị siết chặt lại dưới nách, báo hiệu cho anh biết rằng mình vừa bị túm lấy từ phía sau. Cửa xe mở ra, và hình bóng phản chiếu của chính anh đã được thay thế bằng một khuôn mặt không lấy gì làm xa lạ.
+Cỗ xe được trang hoàng lộng lẫy với các tấm ốp sơn mài đen và đường gờ mạ vàng. Giống như những cỗ xe khác ở New Babel, phương tiện này không có ngựa kéo và vẫn rung bần bật dù đang đứng im lìm. Tay áo bị siết chặt lại dưới nách, báo hiệu cho anh biết rằng mình vừa bị túm lấy từ phía sau. Cửa xe mở ra, và hình bóng phản chiếu của chính anh đã được thay thế bằng một khuôn mặt không lấy gì làm xa lạ.
 
-Phải mất thêm một khoảnh khắc nữa Senlin mới nhận ra gã người lùn ngăm đen đang cười nhăn nhở với anh từ trên chiếc ghế bọc nhung đỏ của cỗ xe.
+Phải mất thêm một khoảnh khắc nữa Senlin mới nhận ra gã tiểu thiên thần ngăm đen đang cười nhăn nhở với anh từ trên chiếc ghế bọc nhung đỏ của cỗ xe.
 
 “Anh đây rồi, Tom,” Finn Goll nói. “Hóa ra anh vẫn chưa chết. Thật là một điều thú vị.”

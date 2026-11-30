@@ -8,7 +8,7 @@
   <p class="para-en">Most life in the ocean lives in the shallows. And so it is with those living on the land.</p>
   <p class="para-vi-sub">Hầu hết sinh vật đại dương đều sống ở những vùng nước nông. Và những kẻ sống trên cạn cũng chẳng khác là bao.</p>
   <p class="para-en attribution">—<em>Everyman’s Guide to the Tower of Babel</em>, I. III</p>
-  <p class="para-vi-sub attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, I. III</p>
+  <p class="para-vi-sub attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, I. III</p>
 </div>
 
 <p class="para-en">He woke to a frigid gust of wind. The coop rattled softly; the wire links rang like a tambourine. The sky was a deep indigo, and the starlight painted the Tower the color of a glacier. The night was as brutally cold as the day had been hot. Morning was still hours away.</p>
@@ -33,7 +33,7 @@
 
 <p class="para-en">Something changed in people when they stood in the Tower’s shadow. It sapped their humanity. It heightened their ambition. He couldn’t imagine why anyone would return to the Parlor after being expelled. Why return for further torment? He didn’t understand it. Was life really so grim in the Market? Was everyone so terribly dissatisfied with themselves that they could think of nothing better to do with their lives than to spend it in pretend? He thought of Pining, the poor affable sap. He’d been so effusive about the wonders of the Parlor. In the moments before he was killed, he seemed so confident and satisfied and happy. But why pretend to love a woman? Why woo an actor? It didn’t make any sense.</p>
 
-<p class="para-vi-sub">Có điều gì đó thay đổi bên trong con người khi họ đứng dưới bóng tối của tòa Tháp. Nó bòn rút nhân tính của họ. Nó kích động tham vọng của họ. Anh không thể tưởng tượng nổi tại sao có kẻ lại quay lại Phòng Khách sau khi đã bị trục xuất. Tại sao lại quay lại để chịu đựng thêm sự dày vò? Anh không hiểu nổi. Liệu cuộc sống ở Chợ Vành Đai & Vạt Tháp thực sự nghiệt ngã đến thế sao? Có phải ai nấy đều quá đỗi bất mãn với bản thân đến mức họ chẳng thể nghĩ ra việc gì tốt đẹp hơn cho đời mình ngoài việc ném nó vào một vở Hoan Ca giả tạo? Anh nghĩ về Pining, gã khờ tội nghiệp và niềm nở đó. Gã đã từng say sưa biết bao về những điều kỳ diệu của Phòng Khách. Trong những giây phút trước khi bị giết, gã trông thật tự tin, thỏa nguyện và hạnh phúc. Nhưng tại sao lại phải giả vờ yêu một người phụ nữ? Tại sao lại đi tán tỉnh một diễn viên? Thật chẳng ra làm sao cả.</p>
+<p class="para-vi-sub">Có điều gì đó thay đổi bên trong con người khi họ đứng dưới bóng tối của tòa Tháp. Nó bòn rút nhân tính của họ. Nó kích động tham vọng của họ. Anh không thể tưởng tượng nổi tại sao có kẻ lại quay lại Phòng Khách sau khi đã bị trục xuất. Tại sao lại quay lại để chịu đựng thêm sự dày vò? Anh không hiểu nổi. Liệu cuộc sống ở Chợ Vành Đai thực sự nghiệt ngã đến thế sao? Có phải ai nấy đều quá đỗi bất mãn với bản thân đến mức họ chẳng thể nghĩ ra việc gì tốt đẹp hơn cho đời mình ngoài việc ném nó vào một vở kịch giả tạo? Anh nghĩ về Pining, gã khờ tội nghiệp và niềm nở đó. Gã đã từng say sưa biết bao về những điều kỳ diệu của Phòng Khách. Trong những giây phút trước khi bị giết, gã trông thật tự tin, thỏa nguyện và hạnh phúc. Nhưng tại sao lại phải giả vờ yêu một người phụ nữ? Tại sao lại đi tán tỉnh một diễn viên? Thật chẳng ra làm sao cả.</p>
 
 <p class="para-en">“I imagine people would pay hundreds of shekels for a room with a balcony like this,” Edith said, interrupting his brooding. “Do you think we could fit a sofa in here?” He smiled at the idea.</p>
 
@@ -57,7 +57,7 @@
 
 <p class="para-en">Senlin considered all of this. “I suppose it makes sense. But I prefer the story you told me about your past to the trite play we escaped. I think your life sounds interesting.”</p>
 
-<p class="para-vi-sub">Senlin cân nhắc những lời đó. “Tôi cho rằng điều đó cũng có lý. Nhưng tôi thích câu chuyện cô kể về quá khứ của mình hơn là vở Hoan Ca tầm thường mà chúng ta vừa thoát khỏi. Tôi thấy cuộc đời cô nghe có vẻ thú vị đấy chứ.”</p>
+<p class="para-vi-sub">Senlin cân nhắc những lời đó. “Tôi cho rằng điều đó cũng có lý. Nhưng tôi thích câu chuyện cô kể về quá khứ của mình hơn là vở kịch tầm thường mà chúng ta vừa thoát khỏi. Tôi thấy cuộc đời cô nghe có vẻ thú vị đấy chứ.”</p>
 
 <p class="para-en">“Then I must have exaggerated.” They paused to harden themselves against another snapping wind. He gritted his teeth and clinched his eyes shut until it passed. After it calmed again, Edith spoke, her voice abruptly lower. “I know you’re in the middle of your own mess.” She turned into his chest. “I hope you find your wife. I really do. I think you will. If you can survive this, everything else has to be easy,” she said, and had to stop to clear her throat, and he realized that she was trying to keep from crying. “But I have a favor to ask. I know I don’t have any right to ask, and you don’t have any responsibility to say yes …”</p>
 
@@ -132,7 +132,7 @@
 
 <p class="para-en">A cotton gown lay on the empty, tightly made bed where Ceph halted. A long curtain hung on a rod encircling the bed. Ceph directed Edith to ready herself for the nurse who would be around shortly. He called Senlin onward, babbling again about the beautiful peacocks that roosted all about the Baths. But Senlin remained planted beside the curtain after Edith closed it. He could see her shadow shift behind the drape.</p>
 
-<p class="para-vi-sub">Một chiếc áo choàng bằng cotton nằm trên chiếc giường trống được dọn dẹp ngăn nắp nơi Ceph dừng lại. Một tấm rèm dài treo trên thanh xà bao quanh giường. Ceph bảo Edith chuẩn bị sẵn sàng cho nữ y tá sẽ đến sớm thôi. Gã gọi Senlin đi tiếp, lại lảm nhảm về những con công xinh đẹp đậu khắp Cục Hải quan Nhà Tắm. Nhưng Senlin vẫn đứng chôn chân bên cạnh tấm rèm sau khi Edith đóng nó lại. Anh có thể thấy bóng cô chuyển động phía sau lớp vải.</p>
+<p class="para-vi-sub">Một chiếc áo choàng bằng cotton nằm trên chiếc giường trống được dọn dẹp ngăn nắp nơi Ceph dừng lại. Một tấm rèm dài treo trên thanh xà bao quanh giường. Ceph bảo Edith chuẩn bị sẵn sàng cho nữ y tá sẽ đến sớm thôi. Gã gọi Senlin đi tiếp, lại lảm nhảm về những con công xinh đẹp đậu khắp Nhà Tắm. Nhưng Senlin vẫn đứng chôn chân bên cạnh tấm rèm sau khi Edith đóng nó lại. Anh có thể thấy bóng cô chuyển động phía sau lớp vải.</p>
 
 <p class="para-en">“I’m going to wait with her,” Senlin said.</p>
 
@@ -203,7 +203,7 @@
 
 <p class="para-en">Assistant Ceph seemed uncharacteristically subdued as he showed Senlin to a marble-walled stairwell. Chiseled in broad letters over the door were the words, <span class="small-caps">THE BATHS</span>.</p>
 
-<p class="para-vi-sub">Trợ lý Anen Ceph có vẻ trầm lặng một cách khác thường khi dẫn Senlin đến một cầu thang tường bằng cẩm thạch. Chạm khắc bằng những chữ cái lớn phía trên cửa là dòng chữ: <span class="small-caps">CỤC HẢI QUAN NHÀ TẮM</span>.</p>
+<p class="para-vi-sub">Trợ lý Anen Ceph có vẻ trầm lặng một cách khác thường khi dẫn Senlin đến một cầu thang tường bằng cẩm thạch. Chạm khắc bằng những chữ cái lớn phía trên cửa là dòng chữ: <span class="small-caps">NHÀ TẮM</span>.</p>
 
 <p class="para-en">Senlin had no intention of lingering on their parting, but the moment Senlin set his boot on the first step, Ceph reached forward and grasped his elbow. The young man offered an abrupt and earnest confession. “I know that was more than a little overwhelming for you. To be honest, I fear that I failed you with my own performance. You were so natural. I admire you. I had aspirations of playing the registrar myself. After this, I can’t help but wonder whether I’m up to the part.”</p>
 

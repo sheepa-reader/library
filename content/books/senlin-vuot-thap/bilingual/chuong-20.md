@@ -8,12 +8,12 @@
   <p class="para-en">Even beauty diminishes with study. It is better to glance than gawk.</p>
   <p class="para-vi-sub">Ngay cả vẻ đẹp cũng phai mờ dần qua sự săm soi. Ngắm nhìn thoáng qua vẫn hơn là trố mắt nhìn chằm chằm.</p>
   <p class="para-en attribution">—<em>Everyman’s Guide to the Tower of Babel</em>, IV. V</p>
-  <p class="para-vi-sub attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, IV. V</p>
+  <p class="para-vi-sub attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, IV. V</p>
 </div>
 
 <p class="para-en">The bell above the door jingled. The post office was as small as a closet but as high as a silo. The postal clerk, who sat behind a caged window in a seamless marble wall, looked like a swept-up pile of dust. His collar, though buttoned to the last, rattled emptily about his skeletal neck. He sat scribbling, the <em>scratch-scritch-scratch</em> of his pen nib constant and grating. Other than a wooden writing podium, the post office was bare.</p>
 
-<p class="para-vi-sub">Chiếc chuông gắn trên cửa reo vang. Bưu điện nhỏ thó như một cái nhà kho nhưng lại cao vút như một tháp chứa ngũ cốc. Nhân viên bưu điện ngồi sau ô cửa có chấn song khoét trên bức tường đá cẩm thạch liền khối, trông giống như một đống bụi bặm được quét gom lại. Cổ áo của hắn, dẫu được cài kín mít đến tận khuy cuối cùng, vẫn lỏng lẻo kêu lắt chắt quanh chiếc cổ gầy guộc tựa bộ xương. Hắn ngồi cặm cụi viết, tiếng ngòi bút sột soạt, lạch cạch vang lên liên tục và chói tai. Trừ một chiếc bục viết bằng gỗ trống hoác, bưu điện chẳng còn gì khác.</p>
+<p class="para-vi-sub">Chiếc chuông gắn trên cửa reo vang. Bưu điện nhỏ thó như một cái nhà kho nhưng lại cao vút như một tháp chứa ngũ cốc. Nhân viên bưu điện ngồi sau ô cửa có chấn song khoét trên bức tường đá cẩm thạch liền khối, trông giống như một đống bụi bặm được quét gom lại. Cổ áo của hắn, dẫu được cài kín mít đến tận khuy cuối cùng, vẫn lỏng lẻo kêu lắt chắt quanh chiếc cổ gầy guộc tựa bộ xương. Hắn ngồi cặm cụi viết, tiếng ngòi bút <i>sột soạt, lạch cạch</i> vang lên liên tục và chói tai. Trừ một chiếc bục viết bằng gỗ trống hoác, bưu điện chẳng còn gì khác.</p>
 
 <p class="para-en">Senlin asked the clerk for a sheet of stationery and a nib to write with. The request interrupted the clerk’s scribbling, and Senlin could see through the bars that the clerk was systematically blacking out the words in a chapbook, starting from the back and working to the front. As soon as the clerk had taken Senlin’s coin and given him his sheet of stationery, he returned to his methodical, obnoxious scratching.</p>
 
@@ -65,7 +65,10 @@
 
 <p class="para-en">Returning to the street, Senlin resumed his usual route, reading the chapbook as he walked. He continued in this way, dazedly walking and reading, until the work so absorbed him that he had to remove himself from the impatient pedestrian traffic and perch upon a shoreline bench. There, he finished what he hoped was a work of maudlin fiction. It certainly couldn’t be true.</p>
 
-<p class="para-vi-sub">Trở lại đường phố, Senlin tiếp tục lộ trình quen thuộc, vừa đi vừa đọc cuốn sách nhỏ. Anh cứ thế tiếp tục, vừa đi vừa đọc trong trạng thái mơ màng, cho đến khi nội dung cuốn sách lôi cuốn đến mức anh buộc phải tách khỏi dòng người qua lại thiếu kiên nhẫn và ngồi thụp xuống một chiếc ghế dài ven đường. Tại đó, anh đọc xong thứ mà anh hy vọng chỉ là một tác phẩm hư cấu sướt mướt. Chắc chắn nó không thể là sự thật.</p>
+<p class="para-vi-sub">Trở lại đường phố, Senlin tiếp tục lộ trình quen thuộc, vừa đi vừa đọc cuốn sách nhỏ. Anh cứ thế tiếp tục, vừa đi vừa đọc trong trạng thái mơ màng, cho đến khi nội dung cuốn sách lôi cuốn đến mức anh buộc phải tách khỏi dòng người qua lại thiếu kiên nhẫn và ngồi thụp xuống một chiếc ghế dài ven bờ hồ. Tại đó, anh đọc xong thứ mà anh hy vọng chỉ là một tác phẩm hư cấu sướt mướt. Chắc chắn nó không thể là sự thật.</p>
+
+
+---
 
 <p class="para-en"><h1 class="sect sigil_not_in_toc" id="a001">The Confidences of a Wifemonger by Anon.</h1></p>
 
@@ -88,7 +91,7 @@
 
 <p class="para-en">Virtue One: <em>Healthy</em>. Wives must be fertile and free of disease, lice, and deformity. Ugliness is naturally considered a deformity. Personal experience suggests that 70 percent of the female population fails to embody the first virtue. The gentle reader will be unsurprised to learn that 95 percent of would-be husbands might graciously be described as <em>unhealthy</em>.</p>
 
-<p class="para-vi-sub">Đức tính thứ nhất: <i>Khỏe mạnh</i>. Vợ phải có khả năng sinh nở, không mắc bệnh tật, không chấy rận hay dị tật. Sự xấu xí dĩ nhiên được coi là một dạng dị tật. Kinh nghiệm cá nhân cho thấy 70% dân số nữ không thể đáp ứng tiêu chuẩn đầu tiên này. Độc giả uyên bác hẳn sẽ không mấy ngạc nhiên khi biết rằng 95% các ông chồng tương lai có lẽ chỉ có thể miêu tả một cách lịch sự là <i>không khỏe mạnh</i>.</p>
+<p class="para-vi-sub">Đức tính thứ nhất: <i>Khỏe mạnh</i>. Vợ phải có khả năng sinh nở, không mắc bệnh tật, không chấy rận hay dị tật. Sự xấu xí dĩ nhiên được coi là một dạng dị tật. Kinh nghiệm cá nhân cho thấy 70% dân số nữ không thể đáp ứng tiêu chuẩn đầu tiên này. Độc giả thân mến hẳn sẽ không mấy ngạc nhiên khi biết rằng 95% các ông chồng tương lai có lẽ chỉ có thể miêu tả một cách lịch sự là <i>không khỏe mạnh</i>.</p>
 
 <p class="para-en">Virtue Two: <em>Wholesome</em>. Wholesomeness is less a positive force than the resistance of a negative quality. Or, in the parlance of my profession, “floozies make bad wivezies.” While husbands would, of course, prefer to be joined with an <em>unblemished</em> woman, a wife need not be a virgin so long as she maintains some vestige of innocence, modesty, or, at the very least, coyness. Mothers, of course, are excluded out of hand. Of the remaining Babella stock, one out of two women will be suitably <em>whole</em>. Husbands-to-be, of course, remain whole regardless of how many partners they’ve broken in half, quarters, or eighths.</p>
 
@@ -98,13 +101,16 @@
 
 <p class="para-vi-sub">Đức tính thứ ba: <i>Sự quyến rũ</i>. Đây có lẽ là phẩm chất khó nắm bắt nhất, và không ít kẻ săn vợ đã phải phá sản vì bất lực trong việc đánh giá sức quyến rũ của một người phụ nữ. Những tay tập sự thường nhầm lẫn kích thước vòng ngực với sự quyến rũ. Theo kinh nghiệm của tôi, sự quyến rũ nhất thiết phải đi kèm yếu tố bí ẩn. Một người phụ nữ quyến rũ sẽ để lại trong lòng đàn ông vô vàn câu hỏi. Nếu không khơi gợi được sự tò mò hay bối rối nào ở gã đàn ông, người phụ nữ đó hoàn toàn thiếu đi sức hút. Đáng nói là, những gã đàn ông kém cỏi nhất về sức hấp dẫn cá nhân lại chính là những kẻ sùng bái phẩm chất này ở bạn đời nhất.</p>
 
+
+---
+
 <p class="para-en"><h2 class="sect sigil_not_in_toc" id="sigil_toc_id_23">Isolating the Would-Be Wife</h2></p>
 
 <p class="para-vi-sub">**Cô lập người vợ tương lai**</p>
 
 <p class="para-en">Once a wifemonger has identified bona fide bridal material, he must separate her from the influences of kin, friends, compatriots, colleagues, peers, and all familiar influence. This process, referred to as “stabling,” is generally successful when the subject is in some distress. Experienced mongers don’t try to separate a wife-in-potentia from a spouse or a father. Instead, they prey upon the wandering souls, the lost, the destitute, and the desperate.</p>
 
-<p class="para-vi-sub">Một khi kẻ săn vợ đã xác định được nguồn ứng viên chính hiệu, hắn phải tách cô ta ra khỏi ảnh hưởng từ họ hàng, bạn bè, đồng hương, đồng nghiệp, chiến hữu và mọi môi trường quen thuộc. Quá trình này, gọi là “Thuật dối lòng săn dâu”, thường diễn ra suôn sẻ khi đối tượng đang lâm vào cảnh khốn cùng. Những tay săn vợ giàu kinh nghiệm không dại gì tách một người vợ tiềm năng khỏi phu quân hay người cha của cô ta. Thay vào đó, chúng chỉ săn lùng những linh hồn lang bạt, những kẻ lạc lối, bần cùng và tuyệt vọng.</p>
+<p class="para-vi-sub">Một khi kẻ săn vợ đã xác định được nguồn ứng viên chính hiệu, hắn phải tách cô ta ra khỏi ảnh hưởng từ họ hàng, bạn bè, đồng hương, đồng nghiệp, chiến hữu và mọi môi trường quen thuộc. Quá trình này, gọi là “nhốt chuồng”, thường diễn ra suôn sẻ khi đối tượng đang lâm vào cảnh khốn cùng. Những tay săn vợ giàu kinh nghiệm không dại gì tách một người vợ tiềm năng khỏi phu quân hay người cha của cô ta. Thay vào đó, chúng chỉ săn lùng những linh hồn lang bạt, những kẻ lạc lối, bần cùng và tuyệt vọng.</p>
 
 <p class="para-en">When a woman has already confronted the inevitability of her ruin, she is much easier to separate from any lingering feelings of hope. If the woman is sufficiently terrorized, it may not even be necessary to lie to her.</p>
 
@@ -113,6 +119,9 @@
 <p class="para-en"><em>It will probably be necessary to lie to her.</em> Common lies include, “This man is a ship captain whose trade route will carry him near your home,” and “This fine gentleman is a baron/registrar/port authority and will hold you as his sister until your family can be found,” and “This man has been hired by your loved ones to whisk you back to your old bedroom, still exactly preserved, with your wildflowers pressed in your encyclopedias and your slippers under the bedside …” etc., etc. Under the guise of charity, a desperate woman can be convinced to accompany even the most buffoonish, malformed, and tiresome mate back to his princely hovel.</p>
 
 <p class="para-vi-sub"><i>Nhưng có lẽ vẫn cần phải dối lừa cô ta đôi chút.</i> Những kịch bản dối trá phổ biến bao gồm: “Quý ông này là một thuyền trưởng có tuyến hải trình đi qua gần nhà em,” hay “Vị quý tộc lịch thiệp này là một nam tước, lục sự, hoặc quan chức cảng vụ, ngài ấy sẽ bảo bọc em như em gái cho đến khi tìm lại được gia đình,” hoặc “Đấng trượng phu này đã được người thân của em thuê để đưa em bay về căn phòng ngủ thuở thiếu thời, nơi mọi thứ vẫn giữ nguyên vẹn, từ những bông hoa dã quỳ ép trong bộ bách khoa toàn thư cho đến đôi dép lê đặt cạnh giường…” v.v. Núp dưới vỏ bọc từ thiện, một người phụ nữ tuyệt vọng hoàn toàn có thể bị dụ dỗ đi theo ngay cả những gã bạn đời ngốc nghếch, quái dị và phiền phức nhất để về lại túp lều vương giả của hắn.</p>
+
+
+---
 
 <p class="para-en"><h2 class="sect sigil_not_in_toc" id="sigil_toc_id_25">Primping the Would-Be Wife</h2></p>
 
@@ -140,7 +149,7 @@
 
 <p class="para-en">It had been a productive morning. He had not relished lying to Ms. Olivet Berks—and certainly didn’t like having the lie recorded on paper for all posterity—but he knew that raising the general alarm in Isaugh would do no good. If the townsfolk learned that Marya was missing, they might send a search party. Berks would certainly come. And then they would be plunged into the same chaotic mess that he and Marya had blundered into. God knows how many of them would be robbed or detoured or separated or otherwise ruined in the turmoil of the Market. No, it made no sense to add to the rolls of the Lost. His only recourse was to find Marya on his own and to return before their train tickets expired.</p>
 
-<p class="para-vi-sub">Đó là một buổi sáng hiệu quả. Anh không hề lấy làm thích thú gì khi phải nói dối bà Olivet Berks và chắc chắn càng không thích việc lời nói dối ấy bị ghi lại trên giấy trắng mực đen cho muôn đời sau, nhưng anh thừa nhận rằng việc gây ra sự hoảng loạn chung ở Isaugh chẳng đem lại ích lợi gì. Nếu dân làng biết Marya mất tích, họ có thể cử một đội tìm kiếm. Bà Berks chắc chắn sẽ tới. Và rồi họ sẽ bị đẩy vào cái vũng lầy hỗn loạn tương tự mà anh và Marya đã vô tình vướng phải. Chúa mới biết có bao nhiêu người trong số họ sẽ bị cướp bóc, lạc đường, chia cắt hoặc gặp tai ương trong chốn hỗn độn tại Chợ Vành Đai & Vạt Tháp. Không, chẳng có lý gì để thêm tên mình vào danh sách Những kẻ Lạc lối. Cứu cánh duy nhất của anh là tự mình tìm kiếm Marya và quay trở lại trước khi vé tàu của họ hết hạn.</p>
+<p class="para-vi-sub">Đó là một buổi sáng hiệu quả. Anh không hề lấy làm thích thú gì khi phải nói dối bà Olivet Berks và chắc chắn càng không thích việc lời nói dối ấy bị ghi lại trên giấy trắng mực đen cho muôn đời sau, nhưng anh thừa nhận rằng việc gây ra sự hoảng loạn chung ở Isaugh chẳng đem lại ích lợi gì. Nếu dân làng biết Marya mất tích, họ có thể cử một đội tìm kiếm. Bà Berks chắc chắn sẽ tới. Và rồi họ sẽ bị đẩy vào cái vũng lầy hỗn loạn tương tự mà anh và Marya đã vô tình vướng phải. Chúa mới biết có bao nhiêu người trong số họ sẽ bị cướp bóc, lạc đường, chia cắt hoặc gặp tai ương trong chốn hỗn độn tại Chợ Vành Đai. Không, chẳng có lý gì để thêm tên mình vào danh sách Những kẻ Lạc lối. Cứu cánh duy nhất của anh là tự mình tìm kiếm Marya và quay trở lại trước khi vé tàu của họ hết hạn.</p>
 
 <p class="para-en">He was returning to the Le Gris Hotel to renew his inquiry when his attention was drawn to an amiable-looking crowd gathering about a waterside gazebo. An undecorated black banner hung from one white rail like a long, forked tongue. Believing that a troupe of actors was preparing a play, Senlin followed his curiosity to the edge of the gathering crowd.</p>
 
@@ -172,15 +181,15 @@
 
 <p class="para-en">She continued in a crusty whisper, eyes darting to their corners, hunting for eavesdroppers. “A sinless nit. Works at the Mont Cappella Hotel. Least, he did. Poor Freddy.”</p>
 
-<p class="para-vi-sub">Bà lão tiếp tục hạ giọng bằng một thứ âm thanh khô khốc, đôi mắt láo liên liếc về các góc để tìm kiếm những kẻ đang hóng chuyện. “Một gã khờ ngây thơ vô số tội. Làm việc tại Khách sạn Mont Cappella. Ít ra là từng làm ở đó. Tội nghiệp Freddy.”</p>
+<p class="para-vi-sub">Bà lão tiếp tục hạ giọng bằng một thứ âm thanh khô khốc, đôi mắt láo liên liếc về các góc để tìm kiếm những kẻ đang hóng chuyện. “Một gã khờ ngây thơ vô tội. Làm việc tại Khách sạn Mont Cappella. Ít ra là từng làm ở đó. Tội nghiệp Freddy.”</p>
 
 <p class="para-en">A customs agent emerged from the crowd and climbed the first two steps of the gazebo. He began reading from a stiff sheet of stationery. “Mr. Frederick Haggard, you have been found guilty of theft, embezzlement, defamation, forgery, destruction of property …” The sentence went on and on for some moments. The counts against the young porter seemed impossibly, absurdly numerous. Senlin wondered what the meaning behind the farce might be. “. . . Conspiracy against the Customs Bureau, assault, lewd conduct, trespassing, and rape.”</p>
 
-<p class="para-vi-sub">Một nhân viên hải quan bước ra từ đám đông và leo lên hai bậc thềm đầu tiên của chòi vọng cảnh. Gã bắt đầu đọc to từ một tờ giấy cứng. “Cậu Frederick Haggard, cậu đã bị kết tội trộm cắp, biển thủ, phỉ báng, làm giả giấy tờ, phá hoại tài sản…” Bản án cứ thế kéo dài suốt một hồi lâu. Những tội danh chống lại nam phục vụ trẻ tuổi có vẻ nhiều một cách phi lý và lố bịch. Senlin tự hỏi ẩn ý đằng sau màn kịch hề này là gì. “…Âm mưu chống lại Cục Hải quan, hành hung, có hành vi dâm ô, xâm phạm gia cư bất hợp pháp, và cưỡng bức.”</p>
+<p class="para-vi-sub">Một nhân viên hải quan bước ra từ đám đông và leo lên hai bậc thềm đầu tiên của chòi vọng cảnh. Gã bắt đầu đọc to từ một tờ giấy cứng. “Cậu Frederick Haggard, cậu đã bị kết tội trộm cắp, biển thủ, phỉ báng, làm giả giấy tờ, phá hoại tài sản…” Bản án cứ thế kéo dài suốt một hồi lâu. Những tội danh chống lại nam phục vụ trẻ tuổi có vẻ nhiều một cách phi lý và lố bịch. Senlin tự hỏi ẩn ý đằng sau màn kịch hề này là gì. “…Âm mưu chống lại Hải quan, hành hung, có hành vi dâm ô, xâm phạm gia cư bất hợp pháp, và cưỡng bức.”</p>
 
 <p class="para-en">“Lies!” hissed the laundry woman at his side. “Freddy caught the eye of a rich old dame, and she tried to start a dally with him. Freddy fended her off, and she called the commissioner in to sort him out. There’s the sorting.”</p>
 
-<p class="para-vi-sub">“Toàn lời bịa đặt!” Người phụ nữ giặt là đứng cạnh anh rít lên. “Freddy lọt vào mắt xanh của một bà già giàu có, và mụ ta đã cố gạ gẫm cậu ấy. Freddy liền cự tuyệt, thế là mụ ta gọi quan chức thuế vụ đến để trừng trị cậu ấy. Đấy, sự trừng trị kìa.”</p>
+<p class="para-vi-sub">“Toàn lời bịa đặt!” Người phụ nữ giặt là đứng cạnh anh rít lên. “Freddy lọt vào mắt xanh của một bà già giàu có, và mụ ta đã cố gạ gẫm cậu ấy. Freddy liền cự tuyệt, thế là mụ ta gọi Cao ủy đến để trừng trị cậu ấy. Đấy, sự trừng trị kìa.”</p>
 
 <p class="para-en">“Does the condemned wish to repent?” The agent, coward that he was, faced resolutely away from the handsome youth. It dawned on Senlin that this was not a play. He had stumbled upon an execution.</p>
 

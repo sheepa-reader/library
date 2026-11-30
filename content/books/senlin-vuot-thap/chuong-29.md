@@ -4,20 +4,20 @@
 
 <div class="epigraph">
   <p>Con người ta không nên cảm thấy bị ép buộc phải tham dự mọi buổi vũ hội, hay chấp nhận mọi lời cầu hôn, hoặc cạn sạch mọi ly rượu được nâng lên. Mặt trời đôi khi rực rỡ hơn khi ta ngắm nhìn từ trong bóng râm. Đôi khi để tận hưởng trọn vẹn một khung cảnh, trước tiên chúng ta phải lùi lại một khoảng nhỏ.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, Tập XIV</p>
+  <p class="attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, V. XIV</p>
 </div>
 
 Trái tim Senlin chùng xuống hệt như bọt khí trong chiếc thước thủy: Nó trôi ngược lên cuống họng, quẩn quanh tìm kiếm một tâm điểm từ lâu đã biến mất.
 
-Chính đoạn mô tả của Philip Ogier về sắc xanh lơ nhạt trên chiếc váy của cô đã khơi mào điều đó, khiến anh sực nhớ tới cuốn sách kỳ quái, nham nhở vết mực đen mà anh từng mua từ bưu điện nhiều tuần trước. <i>Bí mật của một kẻ săn vợ</i>, hay bất cứ cái tên nào đại loại thế, từng đưa ra một lý thuyết về màu sắc mà vào thời điểm đó trông có vẻ hoang đường đến mức khó tin. Giờ đây, anh lại chẳng còn dám chắc chắn như vậy nữa.
+Chính đoạn mô tả của Ogier về sắc xanh lơ nhạt trên chiếc váy của cô đã khơi mào điều đó, khiến anh sực nhớ tới cuốn sách kỳ quái, nham nhở vết mực đen mà anh đã cứu khỏi bị hủy hoại nhiều tuần trước. <i>Lời thú tội của một kẻ săn vợ</i>, hay bất cứ cái tên nào đại loại thế, từng đưa ra một lý thuyết về màu sắc mà vào thời điểm đó trông có vẻ hoang đường đến mức khó tin. Giờ đây, anh lại chẳng còn dám chắc chắn như vậy nữa.
 
-Những mặt tiền bằng đá cẩm thạch của các khách sạn sục sôi trong ánh tàn dương buổi chiều. Senlin bấu chặt lấy tay Philip Ogier, và họ lao vút đi dưới bóng râm của những mái hiên vũ trường cùng các nhà hàng sang trọng, phần bóng tối trông loang lổ như bị trùng ăn bên dưới những chiếc đèn gương đang quay vòng tít mù như những con mắt vô định.
+Những mặt tiền bằng đá cẩm thạch của các khách sạn sục sôi trong ánh tàn dương buổi chiều. Senlin bấu chặt lấy tay Ogier, và họ lao vút đi dưới bóng râm của những mái hiên vũ trường cùng các nhà hàng sang trọng, phần bóng tối trông loang lổ như bị trùng ăn bên dưới những chiếc đèn gương đang quay vòng tít mù như những con mắt vô định.
 
-Mấy ngày tiếp theo cứ thế trôi qua trong bầu không khí quen thuộc ấy. Marya đến vào buổi sáng và rời đi vào giữa buổi chiều. Trong những phút nghỉ giải lao hiếm hoi, Ogier pha trà và bày biện bánh ngọt để cô thưởng thức trong lúc cô hút thuốc lá. Họ phóng tầm mắt nhìn ra từ pháo đài trên tầng thượng, được bảo vệ bởi những giò phong lan, thảm treo tường cũ kỹ cùng làn hương thơm ngát, và cảm thấy thật tĩnh lặng.
+Mấy ngày tiếp theo cứ thế trôi qua trong bầu không khí quen thuộc ấy. Marya đến vào buổi sáng và rời đi vào giữa buổi chiều. Trong những phút nghỉ giải lao hiếm hoi, Ogier pha trà và bày biện bánh ngọt để cô thưởng thức trong lúc anh hút thuốc lá. Họ phóng tầm mắt nhìn ra từ pháo đài trên tầng thượng, được bảo vệ bởi những giò phong lan, thảm treo tường cũ kỹ cùng làn hương thơm ngát, và cảm thấy thật tĩnh lặng.
 
 Marya sinh ra đã có phong thái của một người mẫu: Cô ý thức được đường nét của cơ thể nhưng không hề kiêu kỳ hay say đắm nó; cô thả lỏng tự nhiên mà không hề rũ rượi. Tư thế tạo dáng của Marya nhờ thế mà trở nên tuyệt mỹ hơn bất cứ điều gì mà những cô hầu phòng trẻ tuổi từng làm mẫu cho gã đạt được.
 
-Và suốt quãng thời gian ấy, trong khi Philip Ogier ngồi pha màu và cặm cụi phác họa biểu cảm khó đoán của cô, chấm phá rồi lại gạt đi hàng tá nét cọ hỏng, Marya vẫn râm ran kể cho gã nghe về những buổi tối của mình.
+Và suốt quãng thời gian ấy, trong khi Ogier ngồi pha màu và cặm cụi phác họa biểu cảm khó đoán của cô, chấm phá rồi lại gạt đi hàng tá nét cọ hỏng, Marya vẫn râm ran kể cho gã nghe về những buổi tối của mình.
 
 Mỗi tối, cô đều tháp tùng Horace Fossor đến dự những bữa tiệc riêng tư khác nhau. Horace Fossor tự tay chọn điểm đến và khi cô gặng hỏi, lão nhất quyết từ chối giải thích cách lão lựa chọn chúng. Những buổi tụ họp, theo cách gọi của lão, chủ yếu diễn ra trong những phòng khách và phòng khánh tiết xa hoa cho thuê, nơi nào cũng được dán giấy bằng lụa dát vàng hoặc lá bạc.
 
@@ -32,7 +32,7 @@ Marya cảm thấy hơi chạnh lòng trước sự thiếu tin tưởng của H
 
 Vẻ đẹp kỳ lạ. Lão khiến cô nghe chẳng khác nào một con chồn trắng, một cục hổ phách hay một gốc chanh sa mạc. Marya không thể tưởng tượng nổi một cách sống nào tẻ nhạt và gượng gạo hơn thế khi tham gia một bữa tiệc. Nhưng cô vẫn ngoan ngoãn tuân thủ lời khuyên của lão. Ít nhất là cô đã làm vậy trong suốt mấy đêm liền.
 
-Mấy tối đầu, cô cảm thấy hơi hoang mang trước những buổi tụ họp đó. Cô mỉm cười và gật đầu đến mức mỏi cả cơ mặt và hầu như bị tất cả mọi người phớt lờ. Cô dành phần lớn thời gian trong buổi tiệc để ăn bánh kẹp nhỏ và nhấm nháp rượu sherry hoặc sâm panh. Marya tự giải trí bằng cách thầm tưởng tượng ra câu chuyện cho những người đàn ông chải chuốt mặc đủ loại âu phục, kẻ thì mang phong thái cung đình, kẻ thì mang dáng dấp quân nhân, người lại mang vẻ lãng tử buồn cười. Cô chưa từng thấy nhiều cổ áo nhún bèo đến thế. Thỉnh thoảng, Horace Fossor lại xuất hiện cùng một vị thuyền trưởng hoặc một quý bà đi kèm, và Marya, hiểu rằng đây là những thành viên thuộc Hội Kín Coterie, liền ban tặng cho họ những lời trêu chọc sắc sảo mà cô tin là vô cùng dí dỏm. Thế nhưng, lần nào cũng vậy, những người quen mới của cô lại nhanh chóng tìm cớ cáo lui, để lại cô trơ trọi một mình với Horace Fossor, kẻ có phần cằm xệ nặng nề đứng hai bên khóe miệng chẳng khác gì chặn sách u ám.
+Mấy tối đầu, cô cảm thấy hơi hoang mang trước những buổi tụ họp đó. Cô mỉm cười và gật đầu đến mức mỏi cả cơ mặt và hầu như bị tất cả mọi người phớt lờ. Cô dành phần lớn thời gian trong buổi tiệc để ăn bánh kẹp nhỏ và nhấm nháp rượu sherry hoặc sâm panh. Marya tự giải trí bằng cách thầm tưởng tượng ra câu chuyện cho những người đàn ông chải chuốt mặc đủ loại âu phục, kẻ thì mang phong thái cung đình, kẻ thì mang dáng dấp quân nhân, người lại mang vẻ lãng tử buồn cười. Cô chưa từng thấy nhiều cổ áo nhún bèo đến thế. Thỉnh thoảng, Horace Fossor lại xuất hiện cùng một vị thuyền trưởng hoặc một kỹ nữ cao cấp đi kèm, và Marya, hiểu rằng đây là những thành viên thuộc Hội Kín Coterie, liền ban tặng cho họ những lời trêu chọc sắc sảo mà cô tin là vô cùng dí dỏm. Thế nhưng, lần nào cũng vậy, những người quen mới của cô lại nhanh chóng tìm cớ cáo lui, để lại cô trơ trọi một mình với Horace Fossor, kẻ có phần cằm xệ nặng nề đứng hai bên khóe miệng chẳng khác gì chặn sách u ám.
 
 Thật khó để không cảm thấy bị xúc phạm; cô chỉ có thể kết luận rằng mình đang làm sai điều gì đó, dù chẳng tài nào đoán ra nổi là sai ở đâu.
 
@@ -44,7 +44,7 @@ Sau mấy tối liền có cảm giác mình chẳng khác nào một kẻ thừ
 
 “Để em trực tiếp thỉnh cầu một tiếng vậy, thưa ông Fossor. Biết đâu một lời đề nghị thẳng thắn sẽ gặp được nhiều…”
 
-“Không đời nào. Nếu ta bị bắt gặp đang dắt tay một kẻ bần hàn đi ăn xin, sự nghiệp của ta coi như tiêu đời. Cô không biết những kẻ này là ai đâu. Tin ta đi, chúng chẳng màng gì đến những sinh vật đáng thương hay đám mạt rệp. Chúng chỉ quan tâm đến những tâm hồn hãy còn có giá trị bảo trợ thôi. Không, rõ ràng ta đã phạm phải một sai lầm…” Những tiếng vỗ tay lác đác vang lên cắt ngang lời họ khi tiếng đàn của kẻ nghiệp dư chững lại rồi tắt ngấm. “Ta sẽ tìm cớ cho chúng ta, rồi chúng ta sẽ chuồn,” lão nói với vẻ kiên quyết. Lão chẳng thèm cho cô cơ hội tranh cãi trước khi quay lưng bước đi.
+“Không đời nào. Nếu ta bị bắt gặp đang dắt tay một kẻ bần hàn đi ăn xin, sự nghiệp của ta coi như tiêu đời. Cô không biết những kẻ này là ai đâu. Tin ta đi, chúng chẳng màng gì đến những sinh vật đáng thương hay đám mạt rệp. Chúng chỉ quan tâm đến những tâm hồn hãy còn có thể được cứu rỗi thôi. Không, rõ ràng ta đã phạm phải một sai lầm…” Những tiếng vỗ tay lác đác vang lên cắt ngang lời họ khi tiếng đàn của kẻ nghiệp dư chững lại rồi tắt ngấm. “Ta sẽ tìm cớ cho chúng ta, rồi chúng ta sẽ chuồn,” lão nói với vẻ kiên quyết. Lão chẳng thèm cho cô cơ hội tranh cãi trước khi quay lưng bước đi.
 
 Marya kể lại chi tiết cho Ogier nghe về cơn phẫn nộ bất chợt trào dâng trong lòng. Cô thừa nhận bản thân vừa bị người bảo trợ toan đá văng một cách phũ phàng, và chẳng mấy chốc sẽ lại rơi vào cảnh đầu đường xó chợ. Sự nhẫn nhịn nào cũng có giới hạn của nó, và thực lòng, lòng tự trọng của cô đã bị tổn thương trước lời chê bai rằng bản chất cô quá mờ nhạt để thu hút sự chú ý của bất kỳ ai. Cô quyết định rằng nếu đã bị hắt hủi khỏi vòng tay giới thượng lưu, cô ít nhất phải tạo ra một màn thoái lui thật ấn tượng.
 
@@ -54,9 +54,9 @@ Giọng hát của cô vang vút trên nền tiếng đàn dữ dội tựa hồ
 
 Kiệt sức, cô kết thúc bản nhạc bằng một cú nện phím trầm nặng nề rơi tõm vào không gian tĩnh lặng ngắt của đám đông.
 
-Khi cô mở mắt ra, một người đàn ông để râu quai nón màu vàng cắt tỉa gọn gàng đang ngồi trên băng ghế bên cạnh, chăm chú ngắm nhìn góc nghiêng của cô. “Cô đàn hệt như một con linh dương hoang dã chạy trốn: mang một vẻ đẹp hoảng sợ đầy kiêu kỳ.”
+Khi cô mở mắt ra, một người đàn ông để râu quai nón màu vàng cắt tỉa gọn gàng đang ngồi trên băng ghế bên cạnh, chăm chú ngắm nhìn góc nghiêng của cô. “Cô đàn hệt như một con hươu đang chạy: với vẻ duyên dáng đầy hoảng sợ.”
 
-Trước khi cô kịp đáp lời, Fossor đã kè kè bên cạnh, dù trông lão có vẻ kính cẩn trước người đàn ông bên cạnh cô hơn là bực mình với cô. “Một màn trình diễn bất thường đấy, thưa cô,” lão nói.
+Trước khi cô kịp đáp lời, Fossor đã kè kè bên cạnh, dù trông lão có vẻ để ý đến người đàn ông bên cạnh cô hơn là để ý đến cô. “Một màn trình diễn bất thường đấy, thưa cô,” lão nói.
 
 “Ồ thế ư? Em đã cố gắng hết sức để hòa mình vào đám đông cơ mà,” cô đáp, tận hưởng cảm giác bối rối khó chịu của Fossor. Lão đang toan phản pháo thì cô quay lưng về phía lão và bắt đầu dò xét kỹ hơn người đàn ông đang đứng sát bên mình. Gã diện một bộ âu phục bằng len xám sang trọng, gương mặt khôi ngô dù hai má vẫn còn phảng phất nét bầu bĩnh thời niên thiếu. Bộ râu quai nón dường như là cách để gã bù đắp cho điểm đó. “Còn ngài, ngài thấy màn trình diễn của tôi bất thường lắm sao?”
 
@@ -64,19 +64,19 @@ Gã nở một nụ cười ranh mãnh, dường như có phần quá tự đắ
 
 “Tự làm thỏa mãn sự khác người của chính mình vẫn hơn là đi chiều lòng gu thẩm mỹ của kẻ khác,” cô nói, khơi gợi một tràng cười sảng khoái không chút kiêng dè từ người quen mới.
 
-“Tuyệt diệu! Ông Fossor, ông nhất định phải giới thiệu ta với tiểu thư cá tính đáng yêu này mới được.”
+“Tuyệt diệu! Ông Fossor, ông nhất định phải giới thiệu ta với gã hưởng lạc duyên dáng này mới được.”
 
 Cô dành phần thời gian còn lại của buổi tối để trò chuyện với người quý tộc trẻ tuổi có bộ râu, dưới cái nhìn giám sát chặt chẽ của Horace Fossor. Cô cẩn trọng không nhắc trực tiếp đến vận hạn đen đủi hay người chồng đã thất lạc của mình, nhưng vẫn khéo léo thả ra những ẩn ý tinh tế rằng bản thân không phải không có những lo toan hay nhu cầu cần giúp đỡ. Về phần gã, có vẻ như gã rất đồng cảm với hoàn cảnh của cô, dẫu nó hãy còn mơ hồ, và tuyên bố rằng gã luôn sẵn lòng giúp đỡ một người bạn.
 
 Sau khi họ rời khỏi bữa tiệc, Fossor bày tỏ sự hào hứng tột độ đối với kẻ vừa quấn quýt lấy cô suốt buổi. “Hắn ta có thế lực vô cùng lớn, thực chất là một vị vương tôn ngầm đấy. Và hắn có vẻ rất mê cô. Ta nghĩ hắn sẵn lòng giúp đỡ đấy.”
 
-Marya coi đó là một niềm an ủi, dẫu cô vẫn cảm thấy phiền muộn trước quy trình rắc rối vòng vèo này. Tại sao tất cả bọn họ cứ hành xử như những kẻ kiêu kỳ khó chiều thế nhỉ? Người đàn ông đó đã né tránh khi nói về thân thế của chính mình, giấu nhẹm cả tên tuổi. Chẳng lẽ phong tục địa phương lại bắt buộc phải che giấu cả tên thật của bản thân hay sao! “Hắn tên là gì thế?”
+Marya coi đó là một niềm an ủi, dẫu cô vẫn cảm thấy phiền muộn trước quy trình rắc rối vòng vèo này. Tại sao tất cả bọn họ cứ hành xử như những kẻ hay tán tỉnh thế nhỉ? Người đàn ông đó đã né tránh khi nói về thân thế của chính mình, giấu nhẹm cả tên tuổi. Chẳng lẽ phong tục địa phương lại bắt buộc phải che giấu cả tên thật của bản thân hay sao! “Hắn tên là gì thế?”
 
-“Hãy kiên nhẫn nào, cưng của ta. Hắn vừa nổi tiếng vừa cực kỳ kín tiếng, dẫu ta chắc chắn hắn sẽ cởi mở hơn với cô trong tương lai gần thôi.”
+“Hãy kiên nhẫn nào, cô bé. Hắn vừa nổi tiếng vừa cực kỳ kín tiếng, dẫu ta chắc chắn hắn sẽ cởi mở hơn với cô trong tương lai gần thôi.”
 
 Toàn bộ những chuyện này đã được Marya trút hết với Ogier vào sáng hôm sau khi cô đến làm mẫu cho gã.
 
-Và vào buổi sáng của ngày hôm sau ấy, khoảnh khắc cuối cùng mà Philip Ogier còn được nhìn thấy cô, Marya lại quay trở lại với những câu chuyện mới về gã quý tộc bí ẩn mà cô thường gọi là Bá tước. “Em gọi hắn như vậy vì điều đó khiến hắn khó chịu. Và em chẳng thấy lý do gì phải nương nhẹ với một gã thanh niên tự mãn đến thế.” Cô vừa tham dự một bữa tiệc khác, một buổi tiệc sang trọng hơn, và gã Bá tước nọ lại tiếp tục say mê cô, dành phần lớn thời gian để đấu khẩu với cô, trêu chọc cô, rồi bàn luận say sưa về ưu điểm của dòng rượu sherry này so với dòng rượu sherry khác. Những vị khách còn lại có vẻ khó chịu trước sự độc chiếm của cô. Gã Bá tước, hoàn toàn phớt lờ những cái lườm nguýt từ các tiểu thư khác, khăng khăng đòi cô chơi thêm một bản nhạc cho họ nghe, khăng khăng đòi cô cùng gã ra hành lang tản bộ, và cuối cùng là khăng khăng đòi cô thổ lộ điều ước lớn nhất đời mình.
+Và vào buổi sáng của ngày hôm sau ấy, khoảnh khắc cuối cùng mà Ogier còn được nhìn thấy cô, Marya lại quay trở lại với những câu chuyện mới về gã quý tộc bí ẩn mà cô thường gọi là Bá tước. “Em gọi hắn như vậy vì điều đó khiến hắn khó chịu. Và em chẳng thấy lý do gì phải nương nhẹ với một gã thanh niên tự mãn đến thế.” Cô vừa tham dự một bữa tiệc khác, một buổi tiệc sang trọng hơn, và gã Bá tước nọ lại tiếp tục say mê cô, dành phần lớn thời gian để đấu khẩu với cô, trêu chọc cô, rồi bàn luận say sưa về ưu điểm của dòng rượu sherry này so với dòng rượu sherry khác. Những vị khách còn lại có vẻ khó chịu trước sự độc chiếm của cô. Gã Bá tước, hoàn toàn phớt lờ những cái lườm nguýt từ các tiểu thư khác, khăng khăng đòi cô chơi thêm một bản nhạc cho họ nghe, khăng khăng đòi cô cùng gã ra hành lang tản bộ, và cuối cùng là khăng khăng đòi cô thổ lộ điều ước lớn nhất đời mình.
 
 Chìm đắm trong niềm nhẹ nhõm vì cuối cùng cũng chạm đến mục đích của mọi màn tán tỉnh, Marya nói: “Em đã lạc mất chồng mình, và em cần sự giúp đỡ của anh nếu còn muốn tìm thấy anh ấy.”
 

@@ -8,7 +8,7 @@
   <p class="para-en">The handkerchief is the universal utensil of the seasoned traveler. It can be a sanitizing device, a seat cover, a dust mask, a garrote, a bandage, a gag, or a white flag. One may feel well prepared with nothing but a pocket square.</p>
   <p class="para-vi-sub">Chiếc khăn tay là vật dụng đa năng của một kẻ lữ hành lão luyện. Nó có thể là dụng cụ vệ sinh, tấm bọc ghế, khẩu trang chống bụi, dây siết cổ, băng gạc, giẻ bịt miệng, hay một lá cờ hàng. Người ta hoàn toàn có thể tự tin lên đường chỉ với một chiếc khăn vuông cài túi áo.</p>
   <p class="para-en attribution">—<em>Everyman’s Guide to the Tower of Babel</em>, Appendix, i.iv</p>
-  <p class="para-vi-sub attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, Phụ lục, i.iv</p>
+  <p class="para-vi-sub attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, Phụ lục, i.iv</p>
 </div>
 
 <p class="para-en">His engagement to Marya had been brief. Two weeks after Senlin put his knee in the clover and took up Marya’s flour-white hand, they were married.</p>
@@ -25,7 +25,7 @@
 
 <p class="para-en">Not that there was anything really the matter with their headmaster. He was merely prudish and distant—traits that seemed to suit his profession. The townsfolk loved him because his students (their children) typically became productive, functioning, and stoic adults.</p>
 
-<p class="para-vi-sub">Nói vậy không có nghĩa thầy hiệu trưởng của họ gặp rắc rối gì nghiêm trọng. Anh chỉ là một người hà khắc và xa cách, những nét tính cách xem ra lại vô cùng hợp với cái nghề anh đang theo đuổi. Dân làng quý anh bởi học trò của anh, cũng chính là con em họ, khi trưởng thành đều trở thành những con người hữu ích, vững vàng và kiên định.</p>
+<p class="para-vi-sub">Nói vậy không có nghĩa thầy hiệu trưởng của họ gặp rắc rối gì nghiêm trọng. Anh chỉ là một người khắt khe về đạo đức và xa cách, những nét tính cách xem ra lại vô cùng hợp với cái nghề anh đang theo đuổi. Dân làng quý anh bởi học trò của anh, cũng chính là con em họ, khi trưởng thành đều trở thành những con người hữu ích, vững vàng và kiên định.</p>
 
 <p class="para-en">But he was peculiar.</p>
 
@@ -199,7 +199,7 @@
 
 <p class="para-en">“Oh, muddit.” Goll spat the word like a curse, though Senlin wasn’t familiar with its usage. “This old, sad song again! Let me guess: You have lost someone sincere and dear to your heart. You are driven by the purest devotion to them. You will stop at nothing to find this mother-brother-aunt-child-or-miss you’re looking for, and I don’t want to know who it—”</p>
 
-<p class="para-vi-sub">“Ôi, mù mắt thật đấy!” Goll nhổ toẹt từ đó ra như một lời nguyền rủa, dù Senlin chẳng hề quen thuộc với cách dùng ấy. “Lại là bài ca sầu thảm cũ rích này! Để tôi đoán xem: Anh bạn vừa lạc mất một ai đó vô cùng chân thành và thân thương. Anh bạn bị thôi thúc bởi thứ tình cảm thuần khiết nhất. Anh bạn sẽ bất chấp tất cả để tìm lại người mẹ, người anh, người cô, đứa con hay cô nhân tình nào đó, và tôi thì chẳng buồn biết đó là ai.”</p>
+<p class="para-vi-sub">“Ôi, mù mắt thật đấy!” Goll nhổ toẹt từ đó ra như một lời nguyền rủa, dù Senlin chẳng hề quen thuộc với cách dùng ấy. “Lại là bài ca sầu thảm cũ rích này! Để tôi đoán xem: Anh bạn vừa lạc mất một ai đó vô cùng chân thành và thân thương. Anh bạn bị thôi thúc bởi thứ tình cảm thuần khiết nhất. Anh bạn sẽ bất chấp tất cả để tìm lại người mẹ, người anh, người cô, đứa con hay cô gái trẻ nào đó, và tôi thì chẳng buồn biết đó là ai.”</p>
 
 <p class="para-en">“She’s my wife. Marya Senlin. She wore a red helmet.”</p>
 
@@ -215,7 +215,7 @@
 
 <p class="para-en">“With your eyes and your wits and all on your own. Most likely, you won’t find her at all. Women get sucked up the Tower like embers up a flue.” He flapped one hand and gave a buzzing whistle. “Anything in a skirt floats! Did you tell the boy who robbed you about your dear old dame?”</p>
 
-<p class="para-vi-sub">“Bằng mắt, bằng cái đầu thông minh và bằng chính sức mình thôi, ông bạn ạ. Rất có thể anh sẽ chẳng tìm thấy cô ta đâu. Đàn bà con gái bị hút ngược lên Tháp Babel như tàn lửa bốc qua ống khói ấy.” Lão vẩy tay rồi huýt một tiếng sáo dài. “Thứ gì mặc váy cũng bay sạch! Anh có kể cho cái thằng nhãi đã trấn lột mình nghe về người vợ thân yêu không đấy?”</p>
+<p class="para-vi-sub">“Bằng mắt, bằng cái đầu thông minh và bằng chính sức mình thôi, ông bạn ạ. Rất có thể anh sẽ chẳng tìm thấy cô ta đâu. Đàn bà con gái bị hút ngược lên Tháp Babel như tàn lửa bốc qua ống khói ấy.” Lão vẩy tay rồi huýt một tiếng sáo dài. “Thứ gì mặc váy cũng nổi! Anh có kể cho cái thằng nhãi đã trấn lột mình nghe về người vợ thân yêu không đấy?”</p>
 
 <p class="para-en">“I did.”</p>
 
@@ -223,15 +223,15 @@
 
 <p class="para-en">“And how did that go? He said kind things, hopeful things, I bet. He made you a babe in arms. He rocked you to sleep, and then he robbed you.” Goll shook his head until sweat whipped off his dark curls. “Not a solitary soul will help you here. The good souls don’t have the means or mind for it, and the bad souls will only bleed you dry. They’ll sell you rumors, maps, guidebooks, things more suited for wrapping fish than finding wives! You’ll get so much help you won’t have a shekel left. Assuming that you aren’t poor as a hod already …” He belched.</p>
 
-<p class="para-vi-sub">“Và kết quả sao? Nó nói mấy lời tử tế, đầy hy vọng, tôi cá chắc thế. Nó biến anh thành một đứa trẻ trên tay, ru anh ngủ, rồi tiện tay móc túi anh luôn.” Goll lắc đầu mạnh đến mức mồ hôi văng ra từ những lọn tóc xoăn tối màu. “Chẳng có một linh hồn nào ở đây giúp anh đâu. Kẻ tốt thì chẳng có thực lực lẫn tâm trí, còn kẻ xấu thì chỉ chực hút cạn máu anh. Chúng sẽ bán cho anh tin đồn, bản đồ, sách hướng dẫn, mấy thứ thích hợp để gói cá hơn là tìm vợ! Anh sẽ nhận được nhiều sự giúp đỡ đến mức chẳng còn lấy một đồng shekel dắt lưng. Dĩ nhiên là với giả định anh chưa nghèo kiết xác như một phu kiệu khổ sai…” Lão ợ lên một tiếng.</p>
+<p class="para-vi-sub">“Và kết quả sao? Nó nói mấy lời tử tế, đầy hy vọng, tôi cá chắc thế. Nó biến anh thành một đứa trẻ trên tay, ru anh ngủ, rồi tiện tay móc túi anh luôn.” Goll lắc đầu mạnh đến mức mồ hôi văng ra từ những lọn tóc xoăn tối màu. “Chẳng có một linh hồn nào ở đây giúp anh đâu. Kẻ tốt thì chẳng có thực lực lẫn tâm trí, còn kẻ xấu thì chỉ chực hút cạn máu anh. Chúng sẽ bán cho anh tin đồn, bản đồ, sách hướng dẫn, mấy thứ thích hợp để gói cá hơn là tìm vợ! Anh sẽ nhận được nhiều sự giúp đỡ đến mức chẳng còn lấy một đồng shekel dắt lưng. Dĩ nhiên là với giả định anh chưa nghèo kiết xác như một phu hồ khổ sai…” Lão ợ lên một tiếng.</p>
 
 <p class="para-en">“Assuming,” Senlin said evasively. As disreputable as Goll seemed, his warnings made sense. It might take more than a guide and a handkerchief to navigate the Tower. “What’s a hod?”</p>
 
-<p class="para-vi-sub">“Cứ giả định là thế đi,” Senlin nói lảng. Dù Goll trông có vẻ bất hảo, nhưng những lời cảnh báo của gã lại rất có lý. Có lẽ phải cần nhiều hơn một người dẫn đường và một chiếc khăn tay để chèo chống qua Tháp Babel. “Phu kiệu là gì?”</p>
+<p class="para-vi-sub">“Cứ giả định là thế đi,” Senlin nói lảng. Dù Goll trông có vẻ bất hảo, nhưng những lời cảnh báo của gã lại rất có lý. Có lẽ phải cần nhiều hơn một người dẫn đường và một chiếc khăn tay để chèo chống qua Tháp Babel. “Phu hồ là gì?”</p>
 
 <p class="para-en">“You’ve seen them, I’m sure. Bald, bone-thin, barebacked wretches with the iron jewelry. Slaves. Hods are slaves. They hump bags of sand, coal, and stone up and up and up! The construction continues. The Tower isn’t done with us yet. Ah, muddit, I sound like a mystic!”</p>
 
-<p class="para-vi-sub">“Ông bạn chắc chắn đã thấy họ rồi. Mấy kẻ khốn khổ đầu trọc, gầy giơ xương, lưng trần mang vòng sắt ấy. Đó là những kiếp nô dịch. Phu kiệu chính là phận nô lệ bị đày ải. Chúng vác từng bao cát, than và đá đi lên, đi lên mãi! Công trình vẫn tiếp tục dựng xây. Tháp Babel vẫn chưa buông tha chúng ta đâu. Ôi, mù mắt thật chứ, nghe tôi cứ như một vị ẩn sĩ huyền thuật vậy!”</p>
+<p class="para-vi-sub">“Ông bạn chắc chắn đã thấy họ rồi. Mấy kẻ khốn khổ đầu trọc, gầy giơ xương, lưng trần mang vòng sắt ấy. Đó là những kiếp nô dịch. Phu hồ chính là phận nô lệ bị đày ải. Chúng vác từng bao cát, than và đá đi lên, đi lên mãi! Công trình vẫn tiếp tục dựng xây. Tháp Babel vẫn chưa buông tha chúng ta đâu. Ôi, mù mắt thật đấy, nghe tôi cứ như một vị ẩn sĩ huyền thuật vậy!”</p>
 
 <p class="para-en">Just moments ago, Senlin had felt superior to this unpolished, unscrupulous man. Now, he thought there might be some benefit to keeping his company. “Look, Mr. Goll, I apologize for how I handled you earlier. And I appreciate what you’ve said. Perhaps you would consider being hired on as a guide …”</p>
 

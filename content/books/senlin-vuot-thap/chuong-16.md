@@ -4,7 +4,7 @@
 
 <div class="epigraph">
   <p>Nếu có bao giờ nhận ra mình đang chán nản ở Phòng Khách, hãy tỉnh dậy đi. Bạn đang ngủ gật và chìm trong một giấc mơ tẻ nhạt đấy.</p>
-  <p class="attribution"><i>Cẩm nang Tháp Babel cho Mọi người</i>, III. LI</p>
+  <p class="attribution">—<i>Cẩm nang Tháp Babel cho Mọi người</i>, III. LI</p>
 </div>
 
 Từ thời thơ ấu, anh đã mê mẩn những cánh diều. Anh yêu thích sự bình thản của chúng. Một cánh diều có thể giật nảy, chao đảo hay nhào lộn, nhưng nó chẳng bao giờ hoảng loạn, ngay cả khi một cơn gió bất ngờ xé đứt dây lèo. Người thả diều có thể hoảng hốt, chứ cánh diều thì tuyệt nhiên không.
@@ -48,13 +48,13 @@ Dù anh tràn đầy tin tưởng rằng viên đăng bạ sẽ nhanh chóng ph�
 
 ---
 
-Chiếc lồng sắt vốn dĩ phơi bày trước bàn dân thiên hạ, giờ đây lại mang đến một cảm giác riêng tư lạ kỳ. Những vì sao hiện ra như lớp sương giá kết tinh trên cửa sổ. Trăng lên, mỏng dính như một sợi dây da. Họ nhấm nháp những ổ bánh mì khô khốc và chuyền tay nhau bình nước, sự tĩnh lặng giữa hai người dường như càng làm khuếch đại tiếng huyên náo từ Chợ Vành Đai & Vạt Tháp bên dưới. Tiếng sáo, tiếng vĩ cầm và tiếng trống dội lên từ vô số đống lửa trại. Những bài ca chồng lấp lên nhau như bản hòa tấu của bầy dế ngoài đồng.
+Chiếc lồng sắt vốn dĩ phơi bày trước bàn dân thiên hạ, giờ đây lại mang đến một cảm giác riêng tư lạ kỳ. Những vì sao hiện ra như lớp sương giá kết tinh trên cửa sổ. Trăng lên, mỏng dính như một sợi dây da. Họ nhấm nháp những ổ bánh mì khô khốc và chuyền tay nhau bình nước, sự tĩnh lặng giữa hai người dường như càng làm khuếch đại tiếng huyên náo từ Chợ Vành Đai bên dưới. Tiếng sáo, tiếng vĩ cầm và tiếng trống dội lên từ vô số đống lửa trại. Những bài ca chồng lấp lên nhau như bản hòa tấu của bầy dế ngoài đồng.
 
 Cái lạnh ban đêm khiến họ phải xích lại gần nhau để tìm hơi ấm. Edith phủ những lớp váy thừa lên đùi cả hai. Ý nghĩ về việc mình có thể bị đóng dấu nung đỏ đã dập tắt sự hoạt bát trước đó của cô. Khi đêm càng về khuya, Senlin cảm thấy nguồn lạc quan và sự chối bỏ thực tại trong mình bắt đầu cạn kiệt. Tâm trí anh không ngừng xoay vần quanh những lời Ceph vừa nói. Anh chẳng thể hiểu nổi chúng, và điều đó khiến anh bứt rứt khôn nguôi. Anh tự hỏi điều gì ẩn sau tất cả những quy tắc độc đoán của Phòng Khách.
 
 “Sự ám ảnh với những đống lửa này, cô có thấy lạ không?” anh nói, cuối cùng cũng phá vỡ sự im lặng. “Họ không bắt chúng ta rửa bát hay quét dọn sàn nhà. Chúng ta chỉ việc giữ cho lửa cháy. Chắc chắn phải có lý do thực tiễn nào đó. Có lẽ nó giúp lưu thông không khí hoặc làm ấm hệ thống ống dẫn…”
 
-“Nó luôn là một phần của kịch bản rồi,” Edith nói, tì vai vào vai anh. “Bất kể vở Hoan Ca nói về điều gì, những ngọn lửa vẫn phải được duy trì. Trước đây tôi luôn ghi nhớ điều đó.”
+“Nó luôn là một phần của kịch bản rồi,” Edith nói, tì vai vào vai anh. “Bất kể vở kịch nói về điều gì, những ngọn lửa vẫn phải được duy trì. Trước đây tôi luôn ghi nhớ điều đó.”
 
 “Lúc đó cô còn nhiều chuyện khác phải bận tâm mà,” Senlin an ủi.
 
@@ -68,7 +68,7 @@ Cái lạnh ban đêm khiến họ phải xích lại gần nhau để tìm hơi
 
 “Có câu ngạn ngữ cổ thế này: Như nước chảy về cống rãnh, chúng ta bị hút về phía tòa Tháp,” cô nói bằng một tông giọng trang trọng đến nực cười. “Không giống như những gì anh mong đợi, phải không?”
 
-“Tôi thích tòa Tháp trong sách vở hơn. Cô đã bao giờ lên cao hơn chưa, tới Nhà Tắm hay nơi nào sau đó nữa? Tân Babel chẳng hạn?”
+“Tôi thích tòa Tháp trong sách vở hơn. Cô đã bao giờ lên cao hơn chưa, tới Nhà Tắm hay nơi nào sau đó nữa? New Babel chẳng hạn?”
 
 “Đây là nơi xa nhất tôi từng đặt chân tới.” Cô mân mê lớp vải tuyn rách nát trên váy mình. “Và cũng là nơi cuối cùng.”
 
