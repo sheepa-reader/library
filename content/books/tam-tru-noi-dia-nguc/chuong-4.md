@@ -18,7 +18,7 @@ Biscuit ra vẻ trầm ngâm. “Tôi không chắc lắm. Để xem nào, cái 
 
 Có một khoảng lặng trôi qua khi chúng tôi trầm ngâm ngẫm nghĩ về câu chuyện đó.
 
-“Cậu từng tham gia chiến tranh ở Nam Tư à?” Elliott hỏi. Biscuit chỉ lắc đầu.
+“Cậu từng tham gia chiến tranh ở Việt Nam à?” Elliott hỏi. Biscuit chỉ gật đầu.
 
 “Tôi từng ở Nam Thái Bình Dương trong Thế chiến thứ hai. Nếu các cậu hỏi tôi, thì chiến trường đó còn giống Địa Ngục hơn cả cái dãy giá sách khổng lồ này.”
 
@@ -34,11 +34,11 @@ Thành thật mà nói, tôi nghĩ đó chỉ là một từ ngẫu nhiên, như
 
 Biscuit vô cùng phấn khích. Những ngày đầu tiên của cậu ở Địa Ngục đang vang lên những tầng nghĩa ngập tràn.
 
-“Điều đó có nghĩa là gì chứ?” tôi hỏi, vốn chẳng chắc chắn việc tìm ra mười con số đếm đầu tiên theo thức quanh co phức tạp như vậy có ý nghĩa gì.
+“Điều đó có nghĩa là gì chứ?” tôi hỏi, vốn chẳng chắc chắn việc tìm ra mười con số đếm đầu tiên theo cách thức quanh co phức tạp như vậy có ý nghĩa gì.
 
 Biscuit nhìn tôi y như cách một ông thầy giáo nhìn một tên học trò nghịch ngợm ngang bướng.
 
-“Cậu không hiểu sao? Điều này cho chúng ta biết số năm chúng ta sẽ phải tìm kiếm trước khi tìm thấy thứ mình tìm kiếm. Sack có nghĩa là thứ có ý nghĩa nhất đối với chúng ta ở đây, cuốn sách viết về cuộc đời chúng ta, sẽ được tìm thấy trong mười năm. Nó cho biết thời gian và mùa màng của chúng ta ở lại đây. Nó có thể có nghĩa là mười ngày hoặc mười tuần, nhưng tôi nghi ngờ rằng với quy mô công việc của chúng ta, mười năm không phải là một con số vô lý.”
+“Cậu không hiểu sao? Điều này cho chúng ta biết số năm chúng ta sẽ phải tìm kiếm trước khi tìm thấy thứ mình tìm kiếm. Sack có nghĩa là thứ có ý nghĩa nhất đối với chúng ta ở đây, cuốn sách viết về cuộc đời chúng ta, sẽ được tìm thấy trong mười năm. Nó cho biết thời kỳ và kỳ hạn của chúng ta ở lại đây. Nó có thể có nghĩa là mười ngày hoặc mười tuần, nhưng tôi nghi ngờ rằng với quy mô công việc của chúng ta, mười năm không phải là một con số vô lý.”
 
 “Ồ,” tôi nói.
 
@@ -88,7 +88,7 @@ Tuy nhiên, tôi biết rằng vào khoảng thời gian nào đó trong ngày, 
 
 Tôi bước trở ra và tham gia vào thứ mà sau này tôi sẽ quen gọi là cuộc trò chuyện thường lệ. Tôi là ai. Tôi đã sống cuộc đời mình ở đâu. Tôi từng đạt được những thành tựu tuyệt vời gì. Những điều còn dang dở chưa thực hiện được. Tôi nhớ ai và đáng lẽ tôi nên làm khác đi những gì, và cuối cùng, tôi đã chết ra sao.
 
-Khoảng chín giờ năm mươi tối, tôi bước vào phòng ngủ và hỏi xem mình nên ngủ ở đâu. Hóa ra trong căn phòng này, mới chỉ có hai chiếc giường tầng có người nhận. Tôi đã quá mệt mỏi sau cuộc chạy trốn nên cuộn mình lại và chìm vào giấc ngủ. Ngay khi đèn sáng vào buổi sáng hôm sau, tôi lại bắt đầu guồng chân chạy.
+Khoảng chín giờ năm mươi tối, tôi bước vào phòng ngủ và hỏi xem mình nên ngủ ở đâu. Hóa ra trong căn phòng này, mới chỉ có hai chiếc giường tầng có người nhận. Tôi đã quá mệt mỏi sau chặng chạy bộ nên cuộn mình lại và chìm vào giấc ngủ. Ngay khi đèn sáng vào buổi sáng hôm sau, tôi lại bắt đầu guồng chân chạy.
 
 Cứ thế, hết ngày này qua ngày khác, tôi chạy. Tôi bắt đầu đếm bước chân và tính giờ cho bản thân, và đúng như tôi đoán, tốc độ của tôi chưa đầy bảy phút một dặm, không phải là tốc độ kỷ lục, nhưng cũng đủ nhanh. Một tuần trôi qua và hành lang này dường như không có điểm tận cùng. Thỉnh thoảng tôi rướn người ra xa ngoài lan can và nhìn về phía điểm tụ để xem liệu mình có thể thoáng thấy điểm cuối của hành lang hay không. Đôi khi tôi nghĩ mình có thể nhìn thấy nó, nhưng nó chẳng bao giờ hiện ra, và thực ra tôi chẳng thấy gì ngoài một điểm tụ ở tận đằng xa. Các dãy giá sách cứ thế chạy thẳng cho đến khi biến mất vào một điểm nhỏ xíu không bao giờ thay đổi, không bao giờ hé lộ chút dấu hiệu nào cho thấy tôi đang đến gần một điểm kết thúc. Trong ba tuần tôi chạy, ước tính đã vượt qua khoảng một nghìn bốn trăm dặm, và chẳng có gì thay đổi cả.
 
@@ -120,7 +120,7 @@ Một thanh niên khựng lại và bắt đầu hỏi tôi về mật độ con
 
 “Thật kỳ lạ,” anh ta nói, những nếp nhăn trên trán chụm lại. “Anh cho rằng tại sao họ lại không cố nhồi nhét chúng ta vào đông hơn, hoặc tản chúng ta ra thưa hơn? Tại sao mật độ lại cứ là ba hoặc bốn người?”
 
-Một người phụ nữ tên Betty tỏ ra thực sự chán nản. “Cả hàng dặm sách ư? Có bao nhiêu cuốn ở đây thế? Chắc phải mất cả đời mất. Tôi đã lục lọi qua hàng nghìn cuốn sách rồi mà thậm chí còn chẳng tìm thấy nổi một cụm từ như kiểu 'sack it' của Biscuit. Làm sao mà chúng ta có thể tìm ra được toàn bộ câu chuyện cuộc đời mình cơ chứ?”
+Một người phụ nữ tên Betty tỏ ra thực sự chán nản. “Cả nghìn dặm sách ư? Có bao nhiêu cuốn ở đây thế? Chắc phải mất cả đời mất. Tôi đã lục lọi qua hàng nghìn cuốn sách rồi mà thậm chí còn chẳng tìm thấy nổi một cụm từ như kiểu 'sack it' của Biscuit. Làm sao mà chúng ta có thể tìm ra được toàn bộ câu chuyện cuộc đời mình cơ chứ?”
 
 Betty đập vào mắt tôi là một người xinh xắn, với mái tóc đỏ thẳng, dài xõa ngang vai. Sự trẻ trung của cô cuốn hút tôi khiến tôi vừa ngạc nhiên vừa thích thú. Lòng dạ tôi bắt đầu xao xuyến. Dù mới xa vợ chỉ vỏn vẹn một tháng, tôi lại cảm thấy một sức hút mãnh liệt hướng về Betty. Dù một phần mang tính thể xác, nhưng nó có vẻ còn thuần khiết hơn thế. Tôi không hề nhớ là đã từng gặp cô ấy trước khi tôi lên đường thám hiểm.
 
@@ -142,7 +142,7 @@ Tôi lắp bắp và lẩm bẩm điều gì đó về việc mình là một ng
 
 “Tôi sẽ lấy một phần salad cá ngừ,” cuối cùng cô cũng nói, rồi bổ sung thêm, “với xà lách Romaine.”
 
-I gọi món hộ cô và đưa đĩa salad cho cô khi nó trượt ra từ cỗ máy. Tôi gọi một phần cá và khoai tây chiên, rồi chúng tôi mang đĩa của mình ra giữa dãy sách gần nhất, ngồi xuống với đôi chân lủng lẳng bên mép vực. Chúng tôi im lặng ăn vài miếng, thỉnh thoảng bình luận vài câu về việc đồ ăn ở Địa Ngục này ngon thế nào. Cô tò mò về tôi và tôi cứ thế huyên thuyên không dứt cho đến khi chúng tôi ăn xong những ly kem sundae gọi thêm sau khi đã quăng phần thức ăn thừa xuống vực sâu. Tôi kể cho cô nghe về chuyến truyền giáo của Giáo hội Mặc Môn ở Maine. Tôi kể về việc lấy bằng thạc sĩ địa chất. Tôi kể về việc nuôi dạy những đứa con của mình, và dĩ nhiên, tôi cũng kể về cái chết của bản thân.
+Tôi gọi món hộ cô và đưa đĩa salad cho cô khi nó trượt ra từ cỗ máy. Tôi gọi một phần cá và khoai tây chiên, rồi chúng tôi mang đĩa của mình ra giữa dãy sách gần nhất, ngồi xuống với đôi chân lủng lẳng bên mép vực. Chúng tôi im lặng ăn vài miếng, thỉnh thoảng bình luận vài câu về việc đồ ăn ở Địa Ngục này ngon thế nào. Cô tò mò về tôi và tôi cứ thế huyên thuyên không dứt cho đến khi chúng tôi ăn xong những ly kem sundae gọi thêm sau khi đã quăng phần thức ăn thừa xuống vực sâu. Tôi kể cho cô nghe về chuyến truyền giáo của Giáo hội Mặc Môn ở Maine. Tôi kể về việc lấy bằng thạc sĩ địa chất. Tôi kể về việc nuôi dạy những đứa con của mình, và dĩ nhiên, tôi cũng kể về cái chết của bản thân.
 
 Cô lắng nghe lịch sự và thỉnh thoảng dừng lại để hỏi tôi về khía cạnh này hay khía cạnh khác trong câu chuyện của tôi.
 
@@ -164,5 +164,5 @@ Chúng tôi ngồi một lúc khuấy đều những ly kem sundae rồi ném b�
 
 Tôi đã trải qua hai năm đầu tiên ở Địa Ngục cùng Betty. Chúng tôi đã có những khoảng thời gian vui vẻ, nhưng hóa ra ngoài những sinh hoạt ban đêm ấy ra, chúng tôi chẳng có mấy điểm chung.
 
-Phải mất vài tháng chúng tôi mới cùng nhau tin chắc rằng không có quy tắc nào cấm đoán các hoạt động tình dục ở Địa Ngục và vợ chồng chúng tôi sẽ không bất ngờ xuất hiện. Thật khó để bắt đầu một mối quan hệ tình dục trong hoàn cảnh đầy rẫy sự bất định kỳ quái ấy, nhất là đối với một tín đồ Giáo hội Mặc Môn tích cực và một cơ đốc nhân ngoan đạo, cả hai đều đang lạc trôi trong một cõi Địa Ngục của Hỏa giáo. Chúng tôi giống như những đôi uyên ương mới cưới hãy còn trinh trắng. Cả đời tôi đã được nuôi dưỡng để tin rằng những chuyện thế này là sai trái. Cả đời tôi đã sống với một ý thức đạo đức vững vàng. Làm thế nào để buông bỏ nó đây? Làm thế nào để làm những điều mà ta từng đinh ninh sẽ chẳng bao giờ chạm tới? Những điều bạn từng tin tưởng sẽ trôi về đâu, khi toàn bộ nền tảng nâng đỡ chúng hóa ra chỉ là một huyền thoại? Làm thế nào để biết cách hay dựa vào đâu để giữ vững lập trường đạo đức, làm thế nào để cư xử khi hóa ra chẳng có quy tắc vũ trụ nào cả, chẳng có mệnh lệnh nhất quyết nào hết? Thật khó khăn. Quá ư phức tạp để gỡ rối. Tôi vẫn nhớ cảm giác mất mát sâu sắc ấy. Nỗi đau suýt chút nữa đã giết chết tôi. Nếu không có Betty, có lẽ tôi đã gieo mình xuống vực, nhưng rồi khi ấy tôi sẽ đi đâu? Tất nhiên là giờ thì tôi biết rồi.
+Phải mất vài tháng chúng tôi mới cùng nhau tin chắc rằng không có quy tắc nào cấm đoán các hoạt động tình dục ở Địa Ngục và vợ chồng chúng tôi sẽ không bất ngờ xuất hiện. Thật khó để bắt đầu một mối quan hệ tình dục trong hoàn cảnh đầy rẫy sự bất định kỳ quái ấy, nhất là đối với một tín đồ Giáo hội Mặc Môn tích cực và một Cơ Đốc nhân ngoan đạo, cả hai đều đang lạc trôi trong một cõi Địa Ngục của Hỏa giáo. Chúng tôi giống như những đôi uyên ương mới cưới hãy còn trinh trắng. Cả đời tôi đã được nuôi dưỡng để tin rằng những chuyện thế này là sai trái. Cả đời tôi đã sống với một ý thức đạo đức vững vàng. Làm thế nào để buông bỏ nó đây? Làm thế nào để làm những điều mà ta từng đinh ninh sẽ chẳng bao giờ chạm tới? Những điều bạn từng tin tưởng sẽ trôi về đâu, khi toàn bộ nền tảng nâng đỡ chúng hóa ra chỉ là một huyền thoại? Làm thế nào để biết cách hay dựa vào đâu để giữ vững lập trường đạo đức, làm thế nào để cư xử khi hóa ra chẳng có quy tắc vũ trụ nào cả, chẳng có mệnh lệnh nhất quyết nào hết? Thật khó khăn. Quá ư phức tạp để gỡ rối. Tôi vẫn nhớ cảm giác mất mát sâu sắc ấy. Nỗi đau suýt chút nữa đã giết chết tôi. Nếu không có Betty, có lẽ tôi đã gieo mình xuống vực, nhưng rồi khi ấy tôi sẽ đi đâu? Tất nhiên là giờ thì tôi biết rồi.
 

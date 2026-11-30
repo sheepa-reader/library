@@ -66,7 +66,7 @@ considered this.</p>
 <p class="para-en">“You were in Nam?” Elliott asked. Biscuit
 just nodded.</p>
 
-<p class="para-vi-sub">“Cậu từng tham gia chiến tranh ở Nam Tư à?” Elliott hỏi. Biscuit chỉ lắc đầu.</p>
+<p class="para-vi-sub">“Cậu từng tham gia chiến tranh ở Việt Nam à?” Elliott hỏi. Biscuit chỉ gật đầu.</p>
 
 <p class="para-en">“I was in the South Pacific in WWII. If you
 ask me that was more of a Hell than this giant bookshelf.”</p>
@@ -132,7 +132,7 @@ days in Hell were ringing with meaning.</p>
 enough, unsure of what finding the first ten cardinal numbers in
 such a convoluted fashion meant.</p>
 
-<p class="para-vi-sub">“Điều đó có nghĩa là gì chứ?” tôi hỏi, vốn chẳng chắc chắn việc tìm ra mười con số đếm đầu tiên theo thức quanh co phức tạp như vậy có ý nghĩa gì.</p>
+<p class="para-vi-sub">“Điều đó có nghĩa là gì chứ?” tôi hỏi, vốn chẳng chắc chắn việc tìm ra mười con số đếm đầu tiên theo cách thức quanh co phức tạp như vậy có ý nghĩa gì.</p>
 
 <p class="para-en">Biscuit looked at me like a schoolmaster
 looks at an errant rapscallion.</p>
@@ -147,7 +147,7 @@ seasons of our stay here. It might mean ten days or ten weeks, but
 I suspect given the magnitude of our task ten years is not
 unreasonable.”</p>
 
-<p class="para-vi-sub">“Cậu không hiểu sao? Điều này cho chúng ta biết số năm chúng ta sẽ phải tìm kiếm trước khi tìm thấy thứ mình tìm kiếm. Sack có nghĩa là thứ có ý nghĩa nhất đối với chúng ta ở đây, cuốn sách viết về cuộc đời chúng ta, sẽ được tìm thấy trong mười năm. Nó cho biết thời gian và mùa màng của chúng ta ở lại đây. Nó có thể có nghĩa là mười ngày hoặc mười tuần, nhưng tôi nghi ngờ rằng với quy mô công việc của chúng ta, mười năm không phải là một con số vô lý.”</p>
+<p class="para-vi-sub">“Cậu không hiểu sao? Điều này cho chúng ta biết số năm chúng ta sẽ phải tìm kiếm trước khi tìm thấy thứ mình tìm kiếm. Sack có nghĩa là thứ có ý nghĩa nhất đối với chúng ta ở đây, cuốn sách viết về cuộc đời chúng ta, sẽ được tìm thấy trong mười năm. Nó cho biết thời kỳ và kỳ hạn của chúng ta ở lại đây. Nó có thể có nghĩa là mười ngày hoặc mười tuần, nhưng tôi nghi ngờ rằng với quy mô công việc của chúng ta, mười năm không phải là một con số vô lý.”</p>
 
 <p class="para-en">“Oh,” I said.</p>
 
@@ -384,7 +384,7 @@ two of the bunks were claimed. I was so tired from the run that I
 curled up and went to sleep. As soon as the lights were on in the
 morning, I was running again.</p>
 
-<p class="para-vi-sub">Khoảng chín giờ năm mươi tối, tôi bước vào phòng ngủ và hỏi xem mình nên ngủ ở đâu. Hóa ra trong căn phòng này, mới chỉ có hai chiếc giường tầng có người nhận. Tôi đã quá mệt mỏi sau cuộc chạy trốn nên cuộn mình lại và chìm vào giấc ngủ. Ngay khi đèn sáng vào buổi sáng hôm sau, tôi lại bắt đầu guồng chân chạy.</p>
+<p class="para-vi-sub">Khoảng chín giờ năm mươi tối, tôi bước vào phòng ngủ và hỏi xem mình nên ngủ ở đâu. Hóa ra trong căn phòng này, mới chỉ có hai chiếc giường tầng có người nhận. Tôi đã quá mệt mỏi sau chặng chạy bộ nên cuộn mình lại và chìm vào giấc ngủ. Ngay khi đèn sáng vào buổi sáng hôm sau, tôi lại bắt đầu guồng chân chạy.</p>
 
 <p class="para-en">On and on, from one day to another, I ran. I
 started counting my paces and timing myself, and just as I’d
@@ -524,7 +524,7 @@ going to take forever. I’ve looked through thousands of books
 already and I haven’t even found a single phrase like Biscuit’s
 ‘sack it.’ How are we supposed to find a whole life story?”</p>
 
-<p class="para-vi-sub">Một người phụ nữ tên Betty tỏ ra thực sự chán nản. “Cả hàng dặm sách ư? Có bao nhiêu cuốn ở đây thế? Chắc phải mất cả đời mất. Tôi đã lục lọi qua hàng nghìn cuốn sách rồi mà thậm chí còn chẳng tìm thấy nổi một cụm từ như kiểu 'sack it' của Biscuit. Làm sao mà chúng ta có thể tìm ra được toàn bộ câu chuyện cuộc đời mình cơ chứ?”</p>
+<p class="para-vi-sub">Một người phụ nữ tên Betty tỏ ra thực sự chán nản. “Cả nghìn dặm sách ư? Có bao nhiêu cuốn ở đây thế? Chắc phải mất cả đời mất. Tôi đã lục lọi qua hàng nghìn cuốn sách rồi mà thậm chí còn chẳng tìm thấy nổi một cụm từ như kiểu 'sack it' của Biscuit. Làm sao mà chúng ta có thể tìm ra được toàn bộ câu chuyện cuộc đời mình cơ chứ?”</p>
 
 <p class="para-en">Betty struck me as pretty, with long,
 straight red hair that fell around her shoulders. Her youth drew me
@@ -605,7 +605,7 @@ my Mormon mission in Maine. I told her about getting my master’s
 degree in geology. I told her about raising my children, and of
 course I told her about my dying.</p>
 
-<p class="para-vi-sub">I gọi món hộ cô và đưa đĩa salad cho cô khi nó trượt ra từ cỗ máy. Tôi gọi một phần cá và khoai tây chiên, rồi chúng tôi mang đĩa của mình ra giữa dãy sách gần nhất, ngồi xuống với đôi chân lủng lẳng bên mép vực. Chúng tôi im lặng ăn vài miếng, thỉnh thoảng bình luận vài câu về việc đồ ăn ở Địa Ngục này ngon thế nào. Cô tò mò về tôi và tôi cứ thế huyên thuyên không dứt cho đến khi chúng tôi ăn xong những ly kem sundae gọi thêm sau khi đã quăng phần thức ăn thừa xuống vực sâu. Tôi kể cho cô nghe về chuyến truyền giáo của Giáo hội Mặc Môn ở Maine. Tôi kể về việc lấy bằng thạc sĩ địa chất. Tôi kể về việc nuôi dạy những đứa con của mình, và dĩ nhiên, tôi cũng kể về cái chết của bản thân.</p>
+<p class="para-vi-sub">Tôi gọi món hộ cô và đưa đĩa salad cho cô khi nó trượt ra từ cỗ máy. Tôi gọi một phần cá và khoai tây chiên, rồi chúng tôi mang đĩa của mình ra giữa dãy sách gần nhất, ngồi xuống với đôi chân lủng lẳng bên mép vực. Chúng tôi im lặng ăn vài miếng, thỉnh thoảng bình luận vài câu về việc đồ ăn ở Địa Ngục này ngon thế nào. Cô tò mò về tôi và tôi cứ thế huyên thuyên không dứt cho đến khi chúng tôi ăn xong những ly kem sundae gọi thêm sau khi đã quăng phần thức ăn thừa xuống vực sâu. Tôi kể cho cô nghe về chuyến truyền giáo của Giáo hội Mặc Môn ở Maine. Tôi kể về việc lấy bằng thạc sĩ địa chất. Tôi kể về việc nuôi dạy những đứa con của mình, và dĩ nhiên, tôi cũng kể về cái chết của bản thân.</p>
 
 <p class="para-en">She was a polite listener and paused
 occasionally to ask me questions about this or that aspect of my
@@ -711,5 +711,5 @@ of loss. The pain almost killed me. If it hadn’t been for Betty I
 might have jumped – but then where would I go? I now know, of
 course.</p>
 
-<p class="para-vi-sub">Phải mất vài tháng chúng tôi mới cùng nhau tin chắc rằng không có quy tắc nào cấm đoán các hoạt động tình dục ở Địa Ngục và vợ chồng chúng tôi sẽ không bất ngờ xuất hiện. Thật khó để bắt đầu một mối quan hệ tình dục trong hoàn cảnh đầy rẫy sự bất định kỳ quái ấy, nhất là đối với một tín đồ Giáo hội Mặc Môn tích cực và một cơ đốc nhân ngoan đạo, cả hai đều đang lạc trôi trong một cõi Địa Ngục của Hỏa giáo. Chúng tôi giống như những đôi uyên ương mới cưới hãy còn trinh trắng. Cả đời tôi đã được nuôi dưỡng để tin rằng những chuyện thế này là sai trái. Cả đời tôi đã sống với một ý thức đạo đức vững vàng. Làm thế nào để buông bỏ nó đây? Làm thế nào để làm những điều mà ta từng đinh ninh sẽ chẳng bao giờ chạm tới? Những điều bạn từng tin tưởng sẽ trôi về đâu, khi toàn bộ nền tảng nâng đỡ chúng hóa ra chỉ là một huyền thoại? Làm thế nào để biết cách hay dựa vào đâu để giữ vững lập trường đạo đức, làm thế nào để cư xử khi hóa ra chẳng có quy tắc vũ trụ nào cả, chẳng có mệnh lệnh nhất quyết nào hết? Thật khó khăn. Quá ư phức tạp để gỡ rối. Tôi vẫn nhớ cảm giác mất mát sâu sắc ấy. Nỗi đau suýt chút nữa đã giết chết tôi. Nếu không có Betty, có lẽ tôi đã gieo mình xuống vực, nhưng rồi khi ấy tôi sẽ đi đâu? Tất nhiên là giờ thì tôi biết rồi.</p>
+<p class="para-vi-sub">Phải mất vài tháng chúng tôi mới cùng nhau tin chắc rằng không có quy tắc nào cấm đoán các hoạt động tình dục ở Địa Ngục và vợ chồng chúng tôi sẽ không bất ngờ xuất hiện. Thật khó để bắt đầu một mối quan hệ tình dục trong hoàn cảnh đầy rẫy sự bất định kỳ quái ấy, nhất là đối với một tín đồ Giáo hội Mặc Môn tích cực và một Cơ Đốc nhân ngoan đạo, cả hai đều đang lạc trôi trong một cõi Địa Ngục của Hỏa giáo. Chúng tôi giống như những đôi uyên ương mới cưới hãy còn trinh trắng. Cả đời tôi đã được nuôi dưỡng để tin rằng những chuyện thế này là sai trái. Cả đời tôi đã sống với một ý thức đạo đức vững vàng. Làm thế nào để buông bỏ nó đây? Làm thế nào để làm những điều mà ta từng đinh ninh sẽ chẳng bao giờ chạm tới? Những điều bạn từng tin tưởng sẽ trôi về đâu, khi toàn bộ nền tảng nâng đỡ chúng hóa ra chỉ là một huyền thoại? Làm thế nào để biết cách hay dựa vào đâu để giữ vững lập trường đạo đức, làm thế nào để cư xử khi hóa ra chẳng có quy tắc vũ trụ nào cả, chẳng có mệnh lệnh nhất quyết nào hết? Thật khó khăn. Quá ư phức tạp để gỡ rối. Tôi vẫn nhớ cảm giác mất mát sâu sắc ấy. Nỗi đau suýt chút nữa đã giết chết tôi. Nếu không có Betty, có lẽ tôi đã gieo mình xuống vực, nhưng rồi khi ấy tôi sẽ đi đâu? Tất nhiên là giờ thì tôi biết rồi.</p>
 

@@ -486,7 +486,7 @@ occasional people, but they were getting sparser. Sometimes many
 floors would pass before I would see another group. How far down
 was the bottom? Shouldn’t I have reached it by now?</p>
 
-<p class="para-vi-sub">Vẫn đang rơi. Vẫn bay qua các tầng lầu thỉnh thoảng có người xuất hiện, nhưng họ ngày càng thưa thớt hơn. Đôi khi phải qua rất nhiều tầng lầu tôi mới thấy một nhóm người khác. Dưới đáy rốtക്കാല cách đây bao xa? Lẽ ra tôi phải chạm tới nó từ lâu rồi chứ?</p>
+<p class="para-vi-sub">Vẫn đang rơi. Vẫn bay qua các tầng lầu thỉnh thoảng có người xuất hiện, nhưng họ ngày càng thưa thớt hơn. Đôi khi phải qua rất nhiều tầng lầu tôi mới thấy một nhóm người khác. Dưới đáy rốt cuộc cách đây bao xa? Lẽ ra tôi phải chạm tới nó từ lâu rồi chứ?</p>
 
 <p class="para-en">I did not want to go through another cycle of
 dying of thirst. I decided to try to get back into the stacks.
@@ -776,7 +776,7 @@ to? This God of the Zoroastrians? A God who would send me to a
 place like this? What help would he be (if ahehe was)? I
 didn’t know. I had no way to find out.</p>
 
-<p class="para-vi-sub">Tôi có rất nhiều thời gian để suy nghĩ khi leo qua hết cầu thang này đến cầu thang khác, hết tầng này đến tầng khác. Phần lớn thời gian tôi nghĩ về Rachel. Tôi lo lắng rằng sau từng ấy thời gian, có lẽ cô vẫn đang rơi. Hoặc có lẽ cô đã trốn thoát được như tôi, nhưng làm sao tôi có thể tìm thấy cô nếu cô thực sự làm vậy? Nếu tôi bắt đầu rơi trở lại, tôi có thể bay vụt qua cô vào ban đêm mà chẳng tài nào tìm lại được. Phải chăng tôi đã đi qua cô từ trước rồi? Lần đầu tiên kể từ khi đặt chân đến đây, tôi lại nghĩ đến việc cầu nguyện. Tôi cần sự trợ giúp vượt xa tầm kiểm soát của bản thân, và cầu nguyện dường như là biện pháp duy nhất tôi có thể làm. Nhưng tôi sẽ cầu nguyện với ai? Vị thần của Hỏa giáo này ư? Một vị thần đã đẩy tôi đến một nơi thế này sao? Ngài sẽ giúp được gì cơ chứ (nếu ngài thực sự tồn tại)? Tôi không biết. Tôi chẳng có cách nào để tìm ra đáp án.</p>
+<p class="para-vi-sub">Tôi có rất nhiều thời gian để suy nghĩ khi leo qua hết cầu thang này đến cầu thang khác, hết tầng này đến tầng khác. Phần lớn thời gian tôi nghĩ về Rachel. Tôi lo lắng rằng sau từng ấy thời gian, có lẽ cô vẫn đang rơi. Hoặc có lẽ cô đã trốn thoát được như tôi, nhưng làm sao tôi có thể tìm thấy cô nếu cô thực sự làm vậy? Nếu tôi bắt đầu rơi trở lại, tôi có thể bay vụt qua cô vào ban đêm mà chẳng tài nào tìm lại được. Phải chăng tôi đã đi qua cô từ trước rồi? Lần đầu tiên kể từ khi đặt chân đến đây, tôi lại nghĩ đến việc cầu nguyện. Tôi cần sự trợ giúp vượt xa tầm kiểm soát của bản thân, và cầu nguyện dường như là biện pháp duy nhất tôi có thể làm. Nhưng tôi sẽ cầu nguyện với ai? Vị thần của Hỏa giáo này ư? Một vị thần đã đẩy tôi đến một nơi thế này sao? Ngài sẽ giúp được gì cơ chứ (nếu ngài thực sự là đàn ông)? Tôi không biết. Tôi chẳng có cách nào để tìm ra đáp án.</p>
 
 <p class="para-en">I had a vague hope that the people thousands
 of miles below the groups I knew would be different from those I
@@ -806,7 +806,7 @@ at the end of this, it must be filled with great variety, perhaps a
 multiplicity of intelligent species spread across universes. Yes,
 heaven would be as full of difference as Hell was of sameness.</p>
 
-<p class="para-vi-sub">Tôi dám tự hỏi liệu mình có vừa đặt chân đến một vùng đất mới của thư viện hay không. Biết đâu đây chính là nơi giữ những cuốn sách bằng tiếng Trung! Có lẽ tôi có thể gặp một người Ả Rập từ thế kỷ thứ mười lăm! Nhưng thâm tâm tôi thừa nhận điều đó khó lòng xảy ra. Tôi tự nhắc mình rằng những cuốn sách toàn chứa các ký tự La-tinh. Nhưng biết đâu tôi sẽ tìm thấy ai đó đến từ nước Đức. Song lại chẳng có dấu sắc nào cả. Từ nước Anh ư? Có thể lắm. Chỉ là tôi vẫn e rằng nét đặc trưng của Địa Ngục này nằm ở sự đồng nhất đến nghẹt thở, ở sự thiếu vắng hoàn toàn những biến thể khác biệt. Nếu có một thiên đường ở cuối chặng đường này, nơi đó ắt phải ngập tràn sự đa dạng lớn lao, có lẽ là vô số các giống loài thông minh trải dài khắp các vũ trụ. Đúng vậy, thiên đường cũng sẽ dồi dào sự khác biệt hệt như Địa Ngục ngập tràn sự tương đồng.</p>
+<p class="para-vi-sub">Tôi dám tự hỏi liệu mình có vừa đặt chân đến một vùng đất mới của thư viện hay không. Biết đâu đây chính là nơi giữ những cuốn sách bằng tiếng Trung! Có lẽ tôi có thể gặp một người Ả Rập từ thế kỷ thứ mười lăm! Nhưng thâm tâm tôi thừa nhận điều đó khó lòng xảy ra. Tôi tự nhắc mình rằng những cuốn sách toàn chứa các ký tự La-tinh. Nhưng biết đâu tôi sẽ tìm thấy ai đó đến từ nước Đức. Song lại chẳng có dấu umlaut nào cả. Từ nước Anh ư? Có thể lắm. Chỉ là tôi vẫn e rằng nét đặc trưng của Địa Ngục này nằm ở sự đồng nhất đến nghẹt thở, ở sự thiếu vắng hoàn toàn những biến thể khác biệt. Nếu có một thiên đường ở cuối chặng đường này, nơi đó ắt phải ngập tràn sự đa dạng lớn lao, có lẽ là vô số các giống loài thông minh trải dài khắp các vũ trụ. Đúng vậy, thiên đường cũng sẽ dồi dào sự khác biệt hệt như Địa Ngục ngập tràn sự tương đồng.</p>
 
 <p class="para-en">I thought of the mountains and forests I
 remembered from my life as I climbed. I thought of the intricate
@@ -824,7 +824,7 @@ Songs would be written about its delicate multi-segmented antennae.
 Its wings would have inspired such poetry as to make people weep
 for decades at its telling.</p>
 
-<p class="para-vi-sub">Khi trèo lên, tôi nghĩ về những ngọn núi và khu rừng từ ký ức của cuộc đời trần thế. Tôi nghĩ về cấu trúc tinh vi trên lớp vỏ của một con kiến. Tiếng hót của một chú chim nhỏ mới mong manh làm sao, nép mình giữa những cành cây xoắn xuýt của một cây thông cao chót vót, những âm thanh tuôn trào vào buổi sáng mát lạnh. I nghĩ về bộ lông có các sợi móc khóa vào nhau của một chú sẻ cùng những sắc màu có hoa văn của nó, những vệt đốm ngang ngực, đôi chân bé xíu bám chặt lấy lớp vỏ nâu xù xì, nứt nẻ vàằn rãnh, tạo điểm bấu cho những ngón chân có móng sắc ấy. Đánh đổi bất cứ thứ gì, tôi cũng sẵn lòng để được nhìn thấy một con gián ở nơi này. Nó sẽ được tung hô như một báu vật mà tiền tài chuộc bằng cả vương gia cũng không mua nổi. Được nhìn thấy sáu chiếc cẳng tua tủa từ phần ngực của nó sẽ là một cảnh tượng đáng công chờ đợi trong một hàng dài suốt một ngàn năm. Người ta sẽ viết những bài ca về cặp râu đa phân đoạn mỏng manh của nó. Đôi cánh của nó sẽ truyền cảm hứng cho những áng thơ khiến con người ta phải rơi nước mắt ròng rã suốt nhiều thập kỷ khi nghe kể lại.</p>
+<p class="para-vi-sub">Khi trèo lên, tôi nghĩ về những ngọn núi và khu rừng từ ký ức của cuộc đời trần thế. Tôi nghĩ về cấu trúc tinh vi trên lớp vỏ của một con kiến. Tiếng hót của một chú chim nhỏ mới mong manh làm sao, nép mình giữa những cành cây xoắn xuýt của một cây thông cao chót vót, những âm thanh tuôn trào vào buổi sáng mát lạnh. Tôi nghĩ về bộ lông có các sợi móc khóa vào nhau của một chú sẻ cùng những sắc màu có hoa văn của nó, những vệt đốm ngang ngực, đôi chân bé xíu bám chặt lấy lớp vỏ nâu xù xì, nứt nẻ và hằn rãnh, tạo điểm bấu cho những ngón chân có móng sắc ấy. Đánh đổi bất cứ thứ gì, tôi cũng sẵn lòng để được nhìn thấy một con gián ở nơi này. Nó sẽ được tung hô như một báu vật mà tiền tài chuộc bằng cả vương gia cũng không mua nổi. Được nhìn thấy sáu chiếc cẳng tua tủa từ phần ngực của nó sẽ là một cảnh tượng đáng công chờ đợi trong một hàng dài suốt một ngàn năm. Người ta sẽ viết những bài ca về cặp râu đa phân đoạn mỏng manh của nó. Đôi cánh của nó sẽ truyền cảm hứng cho những áng thơ khiến con người ta phải rơi nước mắt ròng rã suốt nhiều thập kỷ khi nghe kể lại.</p>
 
 <p class="para-en">But here, deep in Hell, there was nothing to
 match such a wonder. Such splashes of variegation were denied us.
@@ -854,7 +854,7 @@ asked for glass of Gatorade[22]. The drink was ice cold, and I downed
 it with relish. I noticed a man sitting in the middle of the stacks
 just looking down into the endless emptiness of the gulf.</p>
 
-<p class="para-vi-sub">Mất đến bốn tuần, cuối cùng tôi cũng chạm trán một ai đó. Tôi bước vào tầng trong trạng thái kiệt sức, lảo đảo tiến đến ki-ốt thực phẩm và gọi một ly sữa lắc Gatorade[18]. Thức uống lạnh ngắt như đá, và tôi nuốt ực một hơi với tất cả sự khoái trá. Tôi nhận thấy một người đàn ông đang ngồi giữa những dãy kệ sách, cúi đầu nhìn chằm chằm vào khoảng không vô tận của vực thẳm.</p>
+<p class="para-vi-sub">Mất đến bốn tuần, cuối cùng tôi cũng chạm trán một ai đó. Tôi bước vào tầng trong trạng thái kiệt sức, lảo đảo tiến đến ki-ốt thực phẩm và gọi một ly nước Gatorade[18]. Thức uống lạnh ngắt như đá, và tôi nuốt ực một hơi với tất cả sự khoái trá. Tôi nhận thấy một người đàn ông đang ngồi giữa những dãy kệ sách, cúi đầu nhìn chằm chằm vào khoảng không vô tận của vực thẳm.</p>
 
 <p class="para-en">“Hello,” I said.</p>
 
@@ -963,7 +963,7 @@ saw a man and asked where I could find Mr. Took. He waved me down
 the hall. “Third flat down,” he said stiffly. I made my way through
 the group of sorrowing souls.</p>
 
-<p class="para-vi-sub">Tôi bước vào sảnh và chết sững trước nỗi đau buồn. Mọi người đang khóc lóc. Vài người trông gần như bất động, thẫn thờ nhìn vào khoảng không, gương mặt đóng băng với một nụ cười vô cảm cứng nhắc. Tôi nhìn thấy một người đàn ông và hỏi xem mình có thể tìm Master Took ở đâu. Ông ta hất cằm chỉ về cuối hành lang. “Căn hộ thứ ba bên tay trái” ông ta đáp cứng nhắc. Tôi lách qua nhóm những tâm hồn đang chìm trong tang tóc.</p>
+<p class="para-vi-sub">Tôi bước vào sảnh và chết sững trước nỗi đau buồn. Mọi người đang khóc lóc. Vài người trông gần như bất động, thẫn thờ nhìn vào khoảng không, gương mặt đóng băng với một nụ cười vô cảm cứng nhắc. Tôi nhìn thấy một người đàn ông và hỏi xem mình có thể tìm Master Took ở đâu. Ông ta hất cằm chỉ về cuối hành lang. “Căn hộ thứ ba dọc hành lang” ông ta đáp cứng nhắc. Tôi lách qua nhóm những tâm hồn đang chìm trong tang tóc.</p>
 
 <p class="para-en">Mr. Took was sitting on his bed, his head
 clutched in his hands.</p>
@@ -1101,7 +1101,7 @@ laugh. “You have over a million more orders of magnitude
 light-years to fall than there were electrons in our old
 universe.”</p>
 
-<p class="para-vi-sub">Ông ta cười nhạt. “Chà, nếu cậu đang ở đâu đó gần trung tâm Địa Ngục, thì cậu vẫn còn phải rơi một quãng đường dài mười lũy thừa một triệu hai trăm chín mươi bảy nghìn ba trăm bảy mươi bảy năm ánh sáng nữa mới tới.” Tôi sẽ chẳng bao giờ quên được nụ cười lạnh lẽo ấy của ông ta. “Cậu còn phải rơi qua số năm ánh sáng với bậc đại lượng lớn hơn cả tổng số hạt electron trong vũ trụ cũ của chúng ta đến hơn một triệu lần.”</p>
+<p class="para-vi-sub">Ông ta cười nhạt. “Chà, nếu cậu đang ở đâu đó gần trung tâm Địa Ngục, thì cậu vẫn còn phải rơi một quãng đường dài mười lũy thừa một triệu hai trăm chín mươi bảy nghìn ba trăm bảy mươi bảy năm ánh sáng nữa mới tới.” Tôi sẽ chẳng bao giờ quên được nụ cười lạnh lẽo ấy của ông ta. “Cậu còn phải rơi qua số năm ánh sáng với bậc đại lượng lớn hơn cả tổng số hạt electron trong vũ trụ cũ của chúng ta đến hơn một triệu bậc đại lượng.”</p>
 
 <p class="para-en">I fell back. “Rachel!” I cried out. “I’ll
 never get to the bottom.”</p>

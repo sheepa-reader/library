@@ -26,7 +26,7 @@ have failed to find another soul. We have all scattered far and
 wide into the vastness of this space and cannot find one another. I
 suspect by now we are all alone.</p>
 
-<p class="para-vi-sub">Những năm đầu tiên là quãng thời gian dễ miêu tả nhất. Đó là những năm tháng của phiêu lưu, tình bạn và ái tình. Đã vô số năm trôi qua tôi chẳng nhìn thấy bóng dáng ai. Thế nhưng, dù đã trải qua quãng thời gian dài đằng đằng nhường ấy, tôi vẫn thường lắng tai nghe tiếng nói của kẻ khác, tiếng bước chân vang vọng trên cầu thang, hay bóng người thấp thoáng ẩn hiện ở đằng xa. Có bận tôi dành cả một năm chỉ để lắng nghe. Lại có bận cố gắng chế tạo một chiếc kính viễn vọng ruột cừu từ ki-ốt thực phẩm, để có thể phóng tầm mắt nhìn sâu vào thư viện. Bất chấp những nỗ lực đáng kể của mình, tôi vẫn chẳng thể tìm thấy một linh hồn nào khác. Tất cả chúng tôi đã tản mác khắp nơi trong chốn không gian bao la này và chẳng thể tìm lại được nhau. Tôi hồ nghi rằng giờ đây tất cả chúng tôi đều đang đơn độc một mình.</p>
+<p class="para-vi-sub">Những năm đầu tiên là quãng thời gian dễ miêu tả nhất. Đó là những năm tháng của phiêu lưu, tình bạn và ái tình. Đã vô số năm trôi qua tôi chẳng nhìn thấy bóng dáng ai. Thế nhưng, dù đã trải qua quãng thời gian dài đằng đằng nhường ấy, tôi vẫn thường lắng tai nghe tiếng nói của kẻ khác, tiếng bước chân vang vọng trên cầu thang, hay bóng người thấp thoáng ẩn hiện ở đằng xa. Có bận tôi dành cả một năm chỉ để lắng nghe. Lại có bận cố gắng chế tạo một chiếc kính viễn vọng làm từ ruột cừu đã làm trong suốt từ ki-ốt thực phẩm, để có thể phóng tầm mắt nhìn sâu vào thư viện. Bất chấp những nỗ lực đáng kể của mình, tôi vẫn chẳng thể tìm thấy một linh hồn nào khác. Tất cả chúng tôi đã tản mác khắp nơi trong chốn không gian bao la này và chẳng thể tìm lại được nhau. Tôi hồ nghi rằng giờ đây tất cả chúng tôi đều đang đơn độc một mình.</p>
 
 <p class="para-en">Yet I labor on. By my count (which I know is
 accurate, for my memory in this place, it seems, is incapable of
@@ -105,7 +105,7 @@ plants, placed tastefully here and there, lent the room a sense of
 proportion and order. The demon was the only thing that did not
 seem to belong.</p>
 
-<p class="para-vi-sub">Con quỷ tài năng ngả người thoải mái trên chiếc ghế bành da đỏ cao lưng rộng lớn của hắn, rồi quay phắt đi khỏi năm vị khách đang run lẩu tả ngồi trước mặt và hướng về phía khung cửa sổ phía sau. Căn phòng được thắp sáng rực rỡ, với những bóng đèn sợi đốt dài được bố trí thành nhiều cặp có công năng chiếu sáng suốt dọc trần nhà, mang lại cho căn phòng một cảm giác dịu nhẹ, đậm chất công sở. Những chậu cây xanh được bài trí có gu rải rác đây đó, tô điểm cho không gian sự cân đối và ngăn nắp. Con quỷ là sinh vật duy nhất ở đây trông có vẻ lạc lõng.</p>
+<p class="para-vi-sub">Con quỷ tài năng ngả người thoải mái trên chiếc ghế bành da đỏ lưng cao rộng lớn của hắn, rồi quay phắt đi khỏi năm vị khách đang run lẩy bẩy ngồi trước mặt và hướng về phía khung cửa sổ phía sau. Căn phòng được thắp sáng rực rỡ, với những bóng đèn sợi đốt dài được bố trí thành nhiều cặp có công năng chiếu sáng suốt dọc trần nhà, mang lại cho căn phòng một cảm giác dịu nhẹ, đậm chất công sở. Những chậu cây xanh được bài trí có gu rải rác đây đó, tô điểm cho không gian sự cân đối và ngăn nắp. Con quỷ là sinh vật duy nhất ở đây trông có vẻ lạc lõng.</p>
 
 <p class="para-en">The monster’s yellow gaze was directed
 thoughtfully out of the large framed window that dominated the wall
@@ -135,7 +135,7 @@ They were dressed simply in thick white robes of rough cotton.
 Their feet were bare and they were seated on unstable gray metal
 folding chairs that squeaked loudly whenever they moved.</p>
 
-<p class="para-vi-sub">Bên bờ hồ, những con quỷ nhỏ hình bóng lờ mờ đang vung vọn những chiếc roi da tua tủa và cây chĩa rỉ sét dài để lùa những linh hồn đang cố gắng tuyệt vọng trèo lên khỏi mặt hồ trở về vùng tâm điểm sục sôi. Con quỷ mắt vàng quay phắt lại hướng về ba người đàn ông và hai người phụ nữ đang trân trân nhìn hắn với đôi mắt mở lớn vì khiếp hãi. Họ ăn mặc giản dị trong những chiếc áo choàng vải thô trắng dày dặn. Chân họ đi đất và ngồi trên những chiếc ghế xếp bằng kim loại màu xám ọp ẹp, phát ra tiếng kêu cót két lớn mỗi khi họ cựa quậy.</p>
+<p class="para-vi-sub">Bên bờ hồ, những con quỷ nhỏ hình bóng lờ mờ đang vung vẩy những chiếc roi da tua tủa và cây chĩa rỉ sét dài để lùa những linh hồn đang cố gắng tuyệt vọng trèo lên khỏi mặt hồ trở về vùng tâm điểm sục sôi. Con quỷ mắt vàng quay phắt lại hướng về ba người đàn ông và hai người phụ nữ đang trân trân nhìn hắn với đôi mắt mở lớn vì khiếp hãi. Họ ăn mặc giản dị trong những chiếc áo choàng vải thô trắng dày dặn. Chân họ đi đất và ngồi trên những chiếc ghế xếp bằng kim loại màu xám ọp ẹp, phát ra tiếng kêu cót két lớn mỗi khi họ cựa quậy.</p>
 
 <p class="para-en">The imposing demon was tall – about eight
 feet. His large, goat legs sported coarse, thick hair, giving him a
@@ -155,7 +155,7 @@ like a Doberman pinscher[12]’s. His teeth were pointed, and two
 oversized, vicious canines added to the overall ghastliness of his
 countenance.</p>
 
-<p class="para-vi-sub">Con quỷ uy nghi cao lớn, khoảng tám thước. Đôi chân dê to lớn của gã phủ đầy lông thô dày, mang lại vẻ ngoài giống loài thần rừng satyr nhưng thiếu đi nét quyến rũ của vị thần Pan[2]cổ điển. Phần thân trên của gã cực kỳ vạm vỡ, đỏ rực như màu xe cứu hỏa tương tự khuôn mặt, nhưng phủ một lớp mồ hôi mỏng dường như tỏa ra thứ mùi hôi thối, nồng nặc lưu huỳnh. Đôi tay cân đối của gã dài bất thường, và các ngón tay mang những chiếc móng vuốt nguy hiểm tựa dao găm. Đầu gã khổng lồ, bị xẻ dọc bởi chiếc mũi bẹt lỗ chỗ và đôi mắt vàng hẹp dài như mắt mèo dường như tự phát ra ánh sáng. Trên đầu gã, hai chiếc sừng lớn uốn lượn từ từ như sừng linh dương eland[3]vươn lên độ cao khoảng một mét trên hộp sọ. Bộ bờm xù xì tạo nên sự tương phản nổi bật với phần hàm và má cạo sạch râu, trong khi đôi tai dơi nhọn màu đỏ rực chĩa ra từ hai bên đầu, dựng đứng và đầy cảnh giác như tai chó Doberman pinscher[4]. Răng gã nhọn hoắt, và hai chiếc răng nanh quá khổ, hiểm độc càng làm tăng thêm vẻ gớm ghiếc tổng thể của khuôn mặt gã.</p>
+<p class="para-vi-sub">Con quỷ uy nghi cao lớn, khoảng tám foot. Đôi chân dê to lớn của gã phủ đầy lông thô dày, mang lại vẻ ngoài giống loài thần rừng satyr nhưng thiếu đi nét quyến rũ của vị thần Pan[2]cổ điển. Phần thân trên của gã cực kỳ vạm vỡ, đỏ rực như màu xe cứu hỏa tương tự khuôn mặt, nhưng phủ một lớp mồ hôi mỏng dường như tỏa ra thứ mùi hôi thối, nồng nặc lưu huỳnh. Đôi tay cân đối của gã dài bất thường, và các ngón tay mang những chiếc móng vuốt nguy hiểm tựa dao găm. Đầu gã khổng lồ, bị xẻ dọc bởi hai lỗ mũi phập phồng và đôi mắt vàng hẹp dài như mắt mèo dường như tự phát ra ánh sáng. Trên đầu gã, hai chiếc sừng lớn uốn lượn từ từ như sừng linh dương eland[3]vươn lên độ cao khoảng một mét trên hộp sọ. Bộ bờm xù xì tạo nên sự tương phản nổi bật với phần hàm và má cạo sạch râu, trong khi đôi tai dơi nhọn màu đỏ rực chĩa ra từ hai bên đầu, dựng đứng và đầy cảnh giác như tai chó Doberman pinscher[4]. Răng gã nhọn hoắt, và hai chiếc răng nanh quá khổ, hiểm độc càng làm tăng thêm vẻ gớm ghiếc tổng thể của khuôn mặt gã.</p>
 
 <p class="para-en">He smiled – not a fierce, diabolical smile,
 but a genuinely pleased and happy grin, “Well, well, well, what can
@@ -306,7 +306,7 @@ damned beast’s mercy. It’s crazy. Create a few beings; those that
 don’t obey you roast forever? Give me a break.” The demon shook his
 great head in wonder.</p>
 
-<p class="para-vi-sub">Con quỷ bật cười khúc khích. “Chà, thế có công bằng không khi anh đẩy tất cả người Trung Quốc chưa từng nghe đến Chúa Jesus xuống Địa Ngục? Đúng chứ? Và đó lại là một Địa Ngục tàn khốc và độc ác biết bao. Địa Ngục của anh đâu phải kiểu Địa Ngục chỉnh đốn ta một chút ngắn ngủi như chỗ chúng tôi. Đó là sự đọa đày vĩnh viễn. Ít ra trong hệ thống Hỏa giáo chân chính, cuối cùng anh cũng được ra khỏi Địa Ngục. Anh có hình dung được sự vĩnh hằng dài đến mức nào không? Trời ạ, trí tưởng tượng của loài người các anh thật phong phú. Loại Thượng đế nào lại để các anh cháy mãi không thôi? Hầu hết các anh thậm chí không đối xử với con chó của nhà hàng xóm như vậy, dù nó có sủa inh ỏi vào lúc hai giờ sáng mỗi ngày. Sau khoảng mười phút nhìn một con chó chịu đựng thứ Địa Ngục mà các anh tưởng tượng Thượng đế sẽ giáng xuống những đứa con hư hỏng của Ngài, anh đã phải van xin sự thương xót cho con thú khốn khổ đó rồi. Thật điên rồ. Tạo ra vài sinh linh; những kẻ không tuân lời liền bị thiêu đốt đời đời kiếp kiếp? Thôi đi cho tôi nhờ.” Con quỷ lắc cái đầu lớn đầy vẻ khó hiểu.</p>
+<p class="para-vi-sub">Con quỷ bật cười khúc khích. “Chà, thế có công bằng không khi anh đẩy tất cả người Trung Quốc chưa từng nghe đến Chúa Jesus xuống Địa Ngục? Đúng chứ? Và đó lại là một Địa Ngục tàn khốc và độc ác biết bao. Địa Ngục của anh đâu phải kiểu Địa Ngục chỉnh đốn các ngươi một chút ngắn ngủi như chỗ chúng tôi. Đó là sự đọa đày vĩnh viễn. Ít ra trong hệ thống Hỏa giáo chân chính, cuối cùng anh cũng được ra khỏi Địa Ngục. Anh có hình dung được sự vĩnh hằng dài đến mức nào không? Trời ạ, trí tưởng tượng của loài người các anh thật phong phú. Loại Thượng đế nào lại để các anh cháy mãi không thôi? Hầu hết các anh thậm chí không đối xử với con chó của nhà hàng xóm như vậy, dù nó có sủa inh ỏi vào lúc hai giờ sáng mỗi ngày. Sau khoảng mười phút nhìn một con chó chịu đựng thứ Địa Ngục mà các anh tưởng tượng Thượng đế sẽ giáng xuống những đứa con hư hỏng của Ngài, anh đã phải van xin sự thương xót cho con thú khốn khổ đó rồi. Thật điên rồ. Tạo ra vài sinh linh; những kẻ không tuân lời liền bị thiêu đốt đời đời kiếp kiếp? Thôi đi cho tôi nhờ.” Con quỷ lắc cái đầu lớn đầy vẻ khó hiểu.</p>
 
 <p class="para-en">One of the women, a pretty girl with short
 red hair, raised her hand. “You mean we won’t be in Hell
@@ -379,7 +379,7 @@ bit to himself. “That felt good. I hate those unthinking,
 unreflexive types. That Hell ought to humble him a bit … eternal
 Hell! What an imagination.”</p>
 
-<p class="para-vi-sub">Con quỷ quay lại với thiết bị của mình, khẽ ngân nga một mình. “Thế mới sướng chứ. Ta ghét những kẻ thiếu suy nghĩ, thiếu phản xạ ấy. Cú Địa Ngục ấy hẳn sẽ khiến hắn phải biết khiêm nhường đôi chút… Địa Ngục vĩnh viễn! Thật là trí tưởng tượng phong phú.”</p>
+<p class="para-vi-sub">Con quỷ quay lại với thiết bị của mình, khẽ ngân nga một mình. “Thế mới sướng chứ. Ta ghét những kẻ thiếu suy nghĩ, thiếu tự vấn ấy. Cú Địa Ngục ấy hẳn sẽ khiến hắn phải biết khiêm nhường đôi chút… Địa Ngục vĩnh viễn! Thật là trí tưởng tượng phong phú.”</p>
 
 <p class="para-en">Everyone just stared at him as he busily
 tapped away.</p>
