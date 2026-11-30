@@ -1,5 +1,16 @@
 [
   {
+    "id": "log-20261130-04",
+    "timestamp": "2026-11-30T12:35:00+07:00",
+    "bookId": "vua-phu-kieu",
+    "bookTitle": "Vua Phu Kiệu",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Hiệu chỉnh toàn diện bản dịch & đồng bộ song ngữ tác phẩm Vua Phu Kiệu",
+    "description": "Cập nhật trọn bộ 54 chương đọc trực tuyến tiếng Việt, đọc song ngữ Anh-Việt cùng file tải về EPUB (bản thường và bản song ngữ) của tác phẩm Vua Phu Kiệu (The Hod King - Josiah Bancroft) khớp hoàn toàn với phiên bản vừa được hiệu chỉnh và sửa lỗi toàn diện."
+  },
+  {
     "id": "log-20261130-03",
     "timestamp": "2026-11-30T12:00:00+07:00",
     "bookId": "nhin-ky-lai-di",
