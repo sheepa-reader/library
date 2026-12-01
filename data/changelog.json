@@ -1,5 +1,16 @@
 [
   {
+    "id": "log-20261201-05",
+    "timestamp": "2026-12-01T16:13:00+07:00",
+    "bookId": "mam-mong-tha-hoa",
+    "bookTitle": "Mầm Mống Tha Hóa",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Hoàn thiện bản dịch qua 5 vòng rà soát tác phẩm Mầm Mống Tha Hóa (Robert Jackson Bennett)",
+    "description": "Cập nhật phiên bản hoàn thiện sau 5 vòng rà soát cho toàn bộ 57 chương đọc trực tuyến tiếng Việt và file tải EPUB chính thức của Mầm Mống Tha Hóa (A Drop of Corruption - Robert Jackson Bennett)."
+  },
+  {
     "id": "log-20261201-06",
     "timestamp": "2026-12-01T12:18:00+07:00",
     "bookId": "loi-ra-so-8",
@@ -9,17 +20,6 @@
     "badgeClass": "badge-chapter",
     "title": "Cập nhật bản hiệu chỉnh mới nhất tác phẩm Lối Ra Số 8 (Genki Kawamura)",
     "description": "Đồng bộ trọn bộ 11 chương đọc trực tuyến, hệ thống hình ảnh minh họa và file tải EPUB chính thức của Lối Ra Số 8 (8番出口 / The Exit 8 - Genki Kawamura) khớp hoàn toàn với phiên bản vừa được rà soát và hiệu đính."
-  },
-  {
-    "id": "log-20261201-05",
-    "timestamp": "2026-12-01T12:10:00+07:00",
-    "bookId": "mam-mong-tha-hoa",
-    "bookTitle": "Mầm Mống Tha Hóa",
-    "type": "chapter_update",
-    "typeName": "Hiệu đính & Tái xuất bản",
-    "badgeClass": "badge-chapter",
-    "title": "Kiểm định đối chiếu & sửa lỗi toàn diện tác phẩm Mầm Mống Tha Hóa (Robert Jackson Bennett)",
-    "description": "Chuẩn hóa bản dịch, dấu câu, cấu trúc điều hướng và file EPUB của tác phẩm Mầm Mống Tha Hóa (A Drop of Corruption - Robert Jackson Bennett) cùng hệ thống đọc trực tuyến."
   },
   {
     "id": "log-20261201-04",
