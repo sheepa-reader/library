@@ -38,9 +38,9 @@ Tôi nhìn chằm chằm vào cuốn sách, trong lòng trỗi dậy sự hoang 
 
 “Vậy thì là ai, thưa bà?”
 
-Bà bỗng chìm vào im lặng, đầu hơi cúi xuống. “Ta cảm thấy câu trả lời này cũng chẳng thể dùng làm manh mối thực tiễn. Ít nhất là trong tương lai gần, và lại càng không giúp ích gì cho việc truy tìm kẻ sát nhân mà chúng ta đang đuổi theo.
+Bà bỗng chìm vào im lặng, đầu hơi cúi xuống. “Ta cảm thấy câu trả lời này cũng chẳng thể dùng làm manh mối thực tiễn. Ít nhất là trong tương lai gần, và lại càng không giúp ích gì cho việc truy tìm kẻ sát nhân mà chúng ta đang đuổi theo.”
 
-Thế nhưng…” Bà hướng ánh mắt về phía tôi, đôi đồng tử màu vàng rực sáng trên gương mặt xám xịt. “Nếu có thể, rốt cuộc ta sẽ cho cậu thấy, Din. Cậu xứng đáng nhận được câu trả lời đó. Bởi nhiệm vụ của cậu là gì, nếu không phải là nhìn thẳng vào những sự thật mà phần lớn thế gian thà ngó lơ? Có điều lúc này, ta thực sự chưa biết phải tính sao. Hãy nghỉ ngơi đi, nhóc, và cho ta một khoảng không gian để suy ngẫm về điều này.”
+“Thế nhưng…” Bà hướng ánh mắt về phía tôi, đôi đồng tử màu vàng rực sáng trên gương mặt xám xịt. “Nếu có thể, rốt cuộc ta sẽ cho cậu thấy, Din. Cậu xứng đáng nhận được câu trả lời đó. Bởi nhiệm vụ của cậu là gì, nếu không phải là nhìn thẳng vào những sự thật mà phần lớn thế gian thà ngó lơ? Có điều lúc này, ta thực sự chưa biết phải tính sao. Hãy nghỉ ngơi đi, nhóc, và cho ta một khoảng không gian để suy ngẫm về điều này.”
 
 <hr class="scene-break"/>
 
@@ -114,7 +114,7 @@ Tôi lang thang qua những con phố của thị trấn Lacanthim trên đườ
 
 Đó chính là rắc rối của sự cám dỗ. Nó không bao giờ để bạn được yên thân: nó cứ ở lì đó, ngự trị trên vai bạn và thì thầm vào tai bạn.
 
-Nhà tắm công cộng nghi ngút hơi nước đến mức nhìn từ xa, nơi ấy trông chẳng khác nào một gian bếp chứa đầy những nồi cơm đang sôi sùng sục, tỏa hơi hôi hổi. Những cột hơi, luồng hơi và làn hơi nước cuồn cuộn thoát ra ngoài, lướt qua ánh sáng xanh lam rực rỡ của những chiếc đèn sâu mai. Dù không khí vô cùng nặng nề và ẩm ướt, tôi vẫn có thể nghe thấy những khúc ca vang lên từ bên trong, cùng tiếng nói cười rôm rả, vui vẻ.
+Nhà tắm công cộng nghi ngút hơi nước đến mức nhìn từ xa, nơi ấy trông chẳng khác nào một gian bếp chứa đầy những nồi cơm đang sôi sùng sục, tỏa hơi nóng hổi. Những cột hơi, luồng hơi và làn hơi nước cuồn cuộn thoát ra ngoài, lướt qua ánh sáng xanh lam rực rỡ của những chiếc đèn sâu mai. Dù không khí vô cùng nặng nề và ẩm ướt, tôi vẫn có thể nghe thấy những khúc ca vang lên từ bên trong, cùng tiếng nói cười rôm rả, vui vẻ.
 
 Tôi cảm thấy đầu óc mình mụ mị, chậm chạp và uể oải khi tiến lại gần. Tôi biết làm việc này là một sự điên rồ. Thật là một trò khờ dại trẻ con khi lại đi lãng mạn, dây dưa với kẻ khác ngay trong lúc cuộc điều tra đang diễn ra. Thế nhưng, mỗi khi nghĩ về căn phòng của chính mình, tâm trí tôi lại ngập tràn hương thơm của quả mơ cùng các loại gia vị, và đôi chân tôi cứ thế tiếp tục bước về phía trước.
 

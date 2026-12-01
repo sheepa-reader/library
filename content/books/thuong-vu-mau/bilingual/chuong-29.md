@@ -192,7 +192,7 @@
 
 <p class="para-en">“Allow the stolen thoughts…no, no,” I said, shaking my head. “No, it is…Let the wayward mind bloom.”</p>
 
-<p class="para-vi-sub">“*Hãy để những suy nghĩ bị đánh cắp…* không, không phải,” tôi lắc đầu nói. “Không, phải là… *Hãy để tâm trí ngỗ nghịch nở hoa.*”</p>
+<p class="para-vi-sub">“*Hãy để những suy nghĩ bị đánh cắp…* không, không phải,” tôi lắc đầu nói. “Không, phải là… *Hãy để tâm trí lầm lạc nở hoa.*”</p>
 
 <p class="para-en">Tauri turned around on the path and gazed at me, his masked head wreathed by the silvery smokes of the thurible. “It says the mind blooms?”</p>
 

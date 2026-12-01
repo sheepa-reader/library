@@ -504,7 +504,7 @@ Khi đã thuật lại xong, tôi nhấp một ngụm nước từ túi da của
 
 “Thưa bà, không có.”
 
-“Và cậu cũng không thấy dấu vết bạo lực nào trong phòng, cũng như không có dấu hiệu nào cho thấy bản thân Zansay đã chống trả khi việc này xảy ra với cô ta? Bất chấp những vết thương này, chà, tôi chắc chắn rằng chúng vô cùng đau đớn khi phải gánh chịu.”
+“Và cậu cũng không thấy dấu vết bạo lực nào trong phòng, cũng như không có dấu hiệu nào cho thấy bản thân Zansay đã chống trả khi việc này xảy ra với cô ta? Bất chấp những vết thương này, chà, ta chắc chắn rằng chúng vô cùng đau đớn khi phải gánh chịu.”
 
 “Thưa bà, không có.”
 

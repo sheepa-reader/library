@@ -224,7 +224,7 @@ Castus lại nuốt nước bọt và suy nghĩ trong chốc lát. “Nếu anh 
 
 “Chúng tôi đã phải đe dọa bà ta. Đến phút cuối cùng bà ta vẫn cố bảo vệ cậu. Mọi chuyện bắt đầu thế nào?”
 
-“Bắt đầu… bằng sự tình cờ,” cậu ấy nói. “Một cuộc gặp gỡ ngẫu nhiên trong thị trấn. Tại một hiệu vải chết giẫm... Cô ấy đang chọn mua vải, tôi nhìn thấy cô ấy và bảo rằng trông cô ấy sẽ rất tuyệt trong họa tiết đó.” Nụ cười nhợt nhạt thoáng qua như bóng ma. “Rồi cô ấy bật cười, vì cô ấy mua tấm vải đó để bọc ghế sofa. Đó chỉ là một khoảnh khắc nhỏ bé, nhưng… cả hai chúng tôi đều ghi nhớ.” Nụ cười vụt tắt. “Cả hai chúng tôi đều là những kẻ bị săn đón chỉ vì cái danh xưng của gia tộc, ngài thấy đấy. Được yêu thương vì vị thế, vì gia cảnh. Nhưng đối với cô ấy…”
+“Bắt đầu… bằng sự tình cờ,” cậu ấy nói. “Một cuộc gặp gỡ ngẫu nhiên trong thị trấn. Tại một hiệu vải chết giẫm. Cô ấy đang chọn mua vải, tôi nhìn thấy cô ấy và bảo rằng trông cô ấy sẽ rất tuyệt trong họa tiết đó.” Nụ cười nhợt nhạt thoáng qua như bóng ma. “Rồi cô ấy bật cười, vì cô ấy mua tấm vải đó để bọc ghế sofa. Đó chỉ là một khoảnh khắc nhỏ bé, nhưng… cả hai chúng tôi đều ghi nhớ.” Nụ cười vụt tắt. “Cả hai chúng tôi đều là những kẻ bị săn đón chỉ vì cái danh xưng của gia tộc, ngài thấy đấy. Được yêu thương vì vị thế, vì gia cảnh. Nhưng đối với cô ấy…”
 
 “Cậu biết tình cảm đó là chân thật,” tôi nói, “bởi cô ấy chẳng có lý do gì để yêu cậu vì cái danh xưng đó.”
 

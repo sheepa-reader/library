@@ -218,7 +218,7 @@
 
 <p class="para-en">The bathing halls roiled with steam so greatly that from a distance they had the look of a kitchen full of ricepots, all bubbling and boiling away. The columns and coils and scrolls of steam came tumbling out, flashing past the bright blue mai-lamps, and though the air was heavy and moist I could hear songs within, and voices, and much merry speaking.</p>
 
-<p class="para-vi-sub">Nhà tắm công cộng nghi ngút hơi nước đến mức nhìn từ xa, nơi ấy trông chẳng khác nào một gian bếp chứa đầy những nồi cơm đang sôi sùng sục, tỏa hơi hôi hổi. Những cột hơi, luồng hơi và làn hơi nước cuồn cuộn thoát ra ngoài, lướt qua ánh sáng xanh lam rực rỡ của những chiếc đèn sâu mai. Dù không khí vô cùng nặng nề và ẩm ướt, tôi vẫn có thể nghe thấy những khúc ca vang lên từ bên trong, cùng tiếng nói cười rôm rả, vui vẻ.</p>
+<p class="para-vi-sub">Nhà tắm công cộng nghi ngút hơi nước đến mức nhìn từ xa, nơi ấy trông chẳng khác nào một gian bếp chứa đầy những nồi cơm đang sôi sùng sục, tỏa hơi nóng hổi. Những cột hơi, luồng hơi và làn hơi nước cuồn cuộn thoát ra ngoài, lướt qua ánh sáng xanh lam rực rỡ của những chiếc đèn sâu mai. Dù không khí vô cùng nặng nề và ẩm ướt, tôi vẫn có thể nghe thấy những khúc ca vang lên từ bên trong, cùng tiếng nói cười rôm rả, vui vẻ.</p>
 
 <p class="para-en">I felt thick and slow and torpid as I approached. It was madness to do this, I knew. Childish foolery to dally so with another during an investigation. And yet, whenever I thought of my own chambers, my mind was doused in the aroma of apricots and spice, and my feet kept moving forward.</p>
 

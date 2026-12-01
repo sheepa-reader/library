@@ -2,7 +2,7 @@
 
 # CHƯƠNG 13
 
-Dù Velona Armenta từng ca ngợi những đồng cỏ và đồi nương của Lãnh hạt Sapirdad bằng giọng điệu đầy lãng mạn, nhưng khi thúc con ngựa già cỗi thuê tạm để bám theo người của Viện Orbiis, tôi nhận ra đây là vùng đất đơn điệu và tẻ nhạt nhất mình từng đi qua. Mặt đất phẳng lì, bụi bặm, phủ kín những ruộng đậu trải dài. Cảnh tượng ấy giống như một bức tranh phong cảnh được vẽ bởi họa sĩ đã cạn kiệt màu sắc, chỉ đang cố hoàn thành cho xong nghĩa vụ.
+Dù Velona Armenta từng ca ngợi những đồng cỏ và đồi nương của Lãnh hạt Sapirdad bằng giọng điệu đầy lãng mạn, nhưng khi thúc con ngựa già cỗi thuê tạm để bám theo người của Viện Orbiis, tôi nhận ra đây là vùng đất đơn điệu và tẻ nhạt nhất mình từng đi qua. Mặt đất phẳng lì, bụi bặm, phủ kín những ruộng đậu trải dài. Cảnh tượng ấy giống như một bức tranh phong cảnh được vẽ bởi không gian sư đã cạn kiệt màu sắc, chỉ đang cố hoàn thành cho xong nghĩa vụ.
 
 Thuộc hạ của Seriv cho biết người của Viện Orbiis đang khảo sát các cánh đồng của gia tộc Burav ở phía tây nam. Mỗi cánh đồng được phân định bằng một hàng cây trục cao vút, trồng để chắn gió và ngăn xói mòn đất, nhưng chúng cũng chặn đứng tầm nhìn, khiến tôi không thể dùng kính viễn vọng để quan sát phía xa. Tôi buộc phải thúc ngựa đi nước kiệu qua hết cánh đồng hoang vắng này đến cánh đồng hoang vắng khác, chẳng có gì để ngắm nhìn ngoài những rặng đậu trải dài vô tận.
 

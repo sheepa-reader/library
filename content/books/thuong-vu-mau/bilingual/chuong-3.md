@@ -40,7 +40,7 @@
 
 <p class="para-vi-sub">Những gã đàn ông nhìn nhau đầy hoài nghi.</p>
 
-<p class="para-en">“You can either stand aside,” I said, “or do so after a cohort of Iudexii justiciars comes to clear you out! Which is what will happen if you don’t move—for I will be forced to make you, and spill blood.”</p>
+<p class="para-en">“You can either stand aside,” I said, “or do so after a cohort of Iudexii Phán quans comes to clear you out! Which is what will happen if you don’t move—for I will be forced to make you, and spill blood.”</p>
 
 <p class="para-vi-sub">“Các người có thể tự dạt sang một bên,” tôi nói, “hoặc đợi đến khi một phân đội cảnh vệ của Bộ Tư pháp đến dọn dẹp các người! Đó chính là những gì sẽ xảy ra nếu các người không chịu xê dịch, bởi tôi sẽ buộc phải ra tay, và máu sẽ đổ.”</p>
 
@@ -68,7 +68,7 @@
 
 <p class="para-vi-sub">“Cảm ơn Trưởng quan,” tôi đáp.</p>
 
-<p class="para-en">“Though I am sure you are aware you are not permitted to challenge citizens with swords, nor would your blood draw a cohort of justiciars here.”</p>
+<p class="para-en">“Though I am sure you are aware you are not permitted to challenge citizens with swords, nor would your blood draw a cohort of Phán quans here.”</p>
 
 <p class="para-vi-sub">“Dù ta chắc rằng cậu thừa biết mình không được phép dùng kiếm thách thức công dân, và máu của cậu cũng chẳng đủ sức kéo một phân đội cảnh vệ đến đây đâu.”</p>
 
@@ -980,7 +980,7 @@
 
 <p class="para-en">“And you see no sign of violence in the room, nor any sign that Zansay herself fought back while this was done to her? Despite these wounds being, well—agonizing to suffer, I am sure.”</p>
 
-<p class="para-vi-sub">“Và cậu cũng không thấy dấu vết bạo lực nào trong phòng, cũng như không có dấu hiệu nào cho thấy bản thân Zansay đã chống trả khi việc này xảy ra với cô ta? Bất chấp những vết thương này, chà, tôi chắc chắn rằng chúng vô cùng đau đớn khi phải gánh chịu.”</p>
+<p class="para-vi-sub">“Và cậu cũng không thấy dấu vết bạo lực nào trong phòng, cũng như không có dấu hiệu nào cho thấy bản thân Zansay đã chống trả khi việc này xảy ra với cô ta? Bất chấp những vết thương này, chà, ta chắc chắn rằng chúng vô cùng đau đớn khi phải gánh chịu.”</p>
 
 <p class="para-en">“No, ma’am.”</p>
 

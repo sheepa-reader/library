@@ -54,7 +54,7 @@ Tôi không đáp.
 
 Tiếng nói từ căn phòng phía xa lại cất lên lần nữa, nhưng tông giọng đã thay đổi. Rồi tiếng của Fotia gầm lên giận dữ: “Ý anh là sao, anh lại tự ý mò sang tận nhà họ à?”
 
-“À,” Castus nói. “Tôi nghi là họ đã đọc đến đoạn kể về chuyến phiêu lưu giữa đêm của Ippeas rồi. Có lẽ anh nên vào can thiệp thì hơn?”
+“À,” Castus nói. “Tôi nghi là họ đã nói đến đoạn chuyến phiêu lưu giữa đêm của Ippeas rồi. Có lẽ anh nên vào can thiệp thì hơn?”
 
 Tôi chỉnh lại chiếc áo khoác trên vai rồi dụi đi sự mệt mỏi vương trên mắt. “Tôi nghĩ cậu nói đúng đấy.”
 

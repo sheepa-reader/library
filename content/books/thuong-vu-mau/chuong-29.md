@@ -96,7 +96,7 @@ Tôi vốn chật vật với việc đọc chữ, đặc biệt là những ng�
 
 Tôi nhăn mặt, lục tìm trong ký ức về vốn ngôn ngữ của mình. Dịch một câu nói chỉ bằng trí nhớ thuần túy là việc vô cùng khó khăn và dễ mắc sai lầm. Dẫu vậy, trước đây tôi từng cẩn thận học một chút tiếng cổ của tộc mình, nên bắt đầu chậm rãi đối chiếu những ký ức về âm thanh với các từ ngữ vừa phát âm.
 
-“*Hãy để những suy nghĩ bị đánh cắp…* không, không phải,” tôi lắc đầu nói. “Không, phải là… *Hãy để tâm trí ngỗ nghịch nở hoa.*”
+“*Hãy để những suy nghĩ bị đánh cắp…* không, không phải,” tôi lắc đầu nói. “Không, phải là… *Hãy để tâm trí lầm lạc nở hoa.*”
 
 Tauri quay phắt lại trên con đường mòn và nhìn chằm chằm vào tôi, chiếc đầu mang mặt nạ của ông ấy bị bao phủ bởi làn khói bạc tỏa ra từ chiếc lư hương. “Nó nói rằng tâm trí *nở hoa* ư?”
 

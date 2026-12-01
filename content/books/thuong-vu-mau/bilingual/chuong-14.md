@@ -6,7 +6,7 @@
 
 <p class="para-en">Though Velona Armenta had spoken romantically of the pastures and hills of the canton of Sapirdad, as I rode the tired nag I’d rented to trail the Orbiis, I decided it was the most monotonous, featureless country I’d ever passed through. The land was flat, dusty, and filled up with bean crops. It was like a landscape painted by an artist running out of paints and simply trying to make do.</p>
 
-<p class="para-vi-sub">Dù Velona Armenta từng ca ngợi những đồng cỏ và đồi nương của Lãnh hạt Sapirdad bằng giọng điệu đầy lãng mạn, nhưng khi thúc con ngựa già cỗi thuê tạm để bám theo người của Viện Orbiis, tôi nhận ra đây là vùng đất đơn điệu và tẻ nhạt nhất mình từng đi qua. Mặt đất phẳng lì, bụi bặm, phủ kín những ruộng đậu trải dài. Cảnh tượng ấy giống như một bức tranh phong cảnh được vẽ bởi họa sĩ đã cạn kiệt màu sắc, chỉ đang cố hoàn thành cho xong nghĩa vụ.</p>
+<p class="para-vi-sub">Dù Velona Armenta từng ca ngợi những đồng cỏ và đồi nương của Lãnh hạt Sapirdad bằng giọng điệu đầy lãng mạn, nhưng khi thúc con ngựa già cỗi thuê tạm để bám theo người của Viện Orbiis, tôi nhận ra đây là vùng đất đơn điệu và tẻ nhạt nhất mình từng đi qua. Mặt đất phẳng lì, bụi bặm, phủ kín những ruộng đậu trải dài. Cảnh tượng ấy giống như một bức tranh phong cảnh được vẽ bởi không gian sư đã cạn kiệt màu sắc, chỉ đang cố hoàn thành cho xong nghĩa vụ.</p>
 
 <p class="para-en">Seriv’s men had indicated that the Orbiis were surveying the Burav fields to the southwest. Each field was demarcated by a row of tall spindle-trees planted to prevent soil erosion from the wind, but they made it impossible to use my spyglass to see far ahead. I was forced instead to trot through empty field after empty field, with naught but the beans to look at.</p>
 

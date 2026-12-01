@@ -62,7 +62,7 @@
 
 <p class="para-en">“No!” said Ana sharply. “Not at all! I am saying, sir, that our killer has done something they have thus far rather frustratingly failed to do—they have made a mistake. Now—your testing team, sir! I need you to wake them, but I’ve no wish for you to go about testing every fucking well in Lacanthim! Instead, I want for you to test two places specifically—the wells for the Prancing Calf tavern, and the Crooked Horn, as well as every well adjoining them.”</p>
 
-<p class="para-vi-sub">“Không!” Ana đanh giọng ngắt lời. “Hoàn toàn không! Điều tôi muốn nói ở đây, thưa ngài, là kẻ sát nhân của chúng ta vừa làm một việc mà từ trước đến nay hắn chưa từng phạm phải, điều khiến chúng ta bấy lâu nay vô cùng ức chế: hắn đã mắc sai lầm. Bây giờ, đội kiểm tra của ông đâu rồi, thưa Chỉ huy! Tôi cần ông gọi họ dậy ngay, nhưng tôi không muốn ông đi kiểm tra từng cái giếng chết tiệt ở cái chốn Lacanthim này! Thay vào đó, tôi muốn ông kiểm tra cụ thể hai nơi: giếng nước của quán Bê Chồm và quán trọ Sừng Cong, cùng tất cả các giếng nước giáp ranh với chúng.”</p>
+<p class="para-vi-sub">“Không!” Ana đanh giọng ngắt lời. “Hoàn toàn không! Điều tôi muốn nói ở đây, thưa ngài, là kẻ sát nhân của chúng ta vừa làm một việc mà từ trước đến nay hắn chưa từng phạm phải, điều khiến chúng ta bấy lâu nay vô cùng ức chế: hắn đã mắc sai lầm. Bây giờ, đội kiểm tra của ông đâu rồi, thưa Chỉ huy! Ta cần ông gọi họ dậy ngay, nhưng ta không muốn ông đi kiểm tra từng cái giếng chết tiệt ở cái chốn Lacanthim này! Thay vào đó, ta muốn ông kiểm tra cụ thể hai nơi: giếng nước của quán Bê Chồm và quán trọ Sừng Cong, cùng tất cả các giếng nước giáp ranh với chúng.”</p>
 
 <p class="para-en">I frowned as I heard those names. The Crooked Horn, of course, was where Ippeas and his father had stayed in the days before the Burav fire. And though I’d never been to the Prancing Calf, I had heard Velona Armenta speak of it: I dream…of the chambers kept for us at the Prancing Calf in the city. How wondrous were our festivities at that fine place. So many toasts, and much boasting and tales and song…</p>
 
@@ -140,7 +140,7 @@
 
 <p class="para-en">I puzzled at that for a moment, but then recalled her words after she’d read his journals: Nocturnal hallucinations transpire within forty-eight hours after conditioning.</p>
 
-<p class="para-vi-sub">“Này, nhóc!” Bà cúi sát đầu lại. “Và rồi còn chuyện giấc mơ của cậu nữa. Quan trọng không phải việc cậu nằm mơ thấy nó, mà là *thời điểm* cậu mơ thấy. Bởi vì có vẻ như những dòng ghi chép chán ngắt của Burav giờ đây lại tỏ ra hữu dụng rồi đấy!” Tôi bối rối trong thoáng chốc, nhưng rồi sực nhớ lại những lời bà từng nói sau khi đọc qua mấy cuốn nhật ký của ông ta: *Ảo giác ban đêm sẽ bộc phát trong vòng bốn mươi tám giờ sau khi bị cài cắm thần kinh.*</p>
+<p class="para-vi-sub">“*Hắn*, cậu bé ạ!” Bà cúi sát đầu lại. “Và rồi còn chuyện giấc mơ của cậu nữa. Quan trọng không phải việc cậu nằm mơ thấy nó, mà là *thời điểm* cậu mơ thấy. Bởi vì có vẻ như những dòng ghi chép chán ngắt của Burav giờ đây lại tỏ ra hữu dụng rồi đấy!” Tôi bối rối trong thoáng chốc, nhưng rồi sực nhớ lại những lời bà từng nói sau khi đọc qua mấy cuốn nhật ký của ông ta: *Ảo giác ban đêm sẽ bộc phát trong vòng bốn mươi tám giờ sau khi bị cài cắm thần kinh.*</p>
 
 <p class="para-en">“Precisely two days…” I said softly.</p>
 

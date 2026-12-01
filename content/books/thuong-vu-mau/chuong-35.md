@@ -34,7 +34,7 @@ Tauri nhíu mày, nhưng có vẻ chấp nhận câu trả lời đó.
 
 “Chà, ta chắc chắn không có ý định tham gia chuyến thám hiểm cùng các cậu đâu, các chàng trai. Thay vào đó, ta hy vọng các cậu có thể thả ta xuống đền thờ Đại sư Gaddar. Nơi đó hơi chệch khỏi lộ trình một chút, nhưng ta có thể đợi các cậu ở đó để suy ngẫm về tất cả những gì đã xảy ra tại nơi này.”
 
-Tauri dường như phải chật vật kìm nén sự bực bội trước những thói kỳ quặc của Ana, nhưng rồi ông thở dài và mỉm cười với tôi: *“Tôi không hẳn là người có quyền phán xét khi nói đến những sự lập dị. Vậy nên tôi sẽ chịu đựng bà ấy. Và cả cậu nữa, tôi đoán thế.”*
+Tauri dường như phải chật vật kìm nén sự bực bội trước những thói kỳ quặc của Ana, nhưng rồi ông thở dài và mỉm cười với tôi: *Tôi không hẳn là người có quyền phán xét khi nói đến những sự lập dị,* ông ấy đã nói với tôi vào tối hôm trước. *Vậy nên tôi sẽ chịu đựng bà ấy. Và cả cậu nữa, tôi đoán thế.*
 
 Tôi mỉm cười đáp lại. Dù tôi, cũng giống như những người lùa gia súc ở vùng này, không biết tương lai rồi sẽ ra sao, tôi vẫn tìm thấy niềm an ủi khi biết những niềm vui nào đang chờ đón mình trong vài ngày tới.
 
@@ -92,7 +92,7 @@ Tauri không đáp. Ông ấy tháo chiếc bán mặt nạ ra, tròng chiếc m
 
 “Chúng ta đang đi vào cái nút thắt đen ngòm dưới lòng đất đó sao? Đến nơi đó chắc chắn là điên rồ rồi sao?”
 
-Phải, nhưng… tôi nghĩ Burilis Burav từng đến đó một lần. Và ông ta vẫn sống sót trở về. Nơi đó chắc hẳn phải an toàn. Tôi không thể đoan chắc, và lúc này cũng không muốn cố tìm hiểu làm gì. Bóng tối này dường như đang đòi hỏi tôi phải giữ im lặng.
+“Phải, nhưng… tôi nghĩ Burilis Burav từng đến đó một lần. Và ông ta vẫn sống sót trở về. Nơi đó chắc hẳn phải an toàn. Tôi không thể đoan chắc, và lúc này cũng không muốn cố tìm hiểu làm gì. Bóng tối này dường như đang đòi hỏi tôi phải giữ im lặng.”
 
 Tôi không rõ chúng tôi đã bò, leo và trườn qua đường hầm đó bao lâu. Có lẽ là hàng dặm đường, thậm chí là hàng chục dặm. Thế rồi Tauri đột ngột giảm tốc độ và thở dài đầy kinh ngạc. Tôi nghe tiếng ông ấy thì thầm: “Nó kết thúc rồi! Nhưng… nhưng liệu có thể…”
 

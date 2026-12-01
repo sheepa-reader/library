@@ -68,7 +68,7 @@
 
 <p class="para-en">Tauri appeared to struggle with exasperation at Ana’s oddities but then sighed and smiled at me. I cannot exactly cast stones when it comes to eccentricities, he had commented to me the night before. So I shall bear her. And you, I suppose.</p>
 
-<p class="para-vi-sub">Tauri dường như phải chật vật kìm nén sự bực bội trước những thói kỳ quặc của Ana, nhưng rồi ông thở dài và mỉm cười với tôi: *“Tôi không hẳn là người có quyền phán xét khi nói đến những sự lập dị. Vậy nên tôi sẽ chịu đựng bà ấy. Và cả cậu nữa, tôi đoán thế.”*</p>
+<p class="para-vi-sub">Tauri dường như phải chật vật kìm nén sự bực bội trước những thói kỳ quặc của Ana, nhưng rồi ông thở dài và mỉm cười với tôi: *Tôi không hẳn là người có quyền phán xét khi nói đến những sự lập dị,* ông ấy đã nói với tôi vào tối hôm trước. *Vậy nên tôi sẽ chịu đựng bà ấy. Và cả cậu nữa, tôi đoán thế.*</p>
 
 <p class="para-en">I smiled in return. Though I, much like the drovers of this region, did not know what the future held, I took comfort in knowing what pleasures the next few days held.</p>
 
@@ -182,7 +182,7 @@
 
 <p class="para-en">“Yes, but…Burilis Burav went there once, I think. And he lived. It must be safe. I can’t say—and won’t try to now. This darkness seems to demand quiet of me.”</p>
 
-<p class="para-vi-sub">Phải, nhưng… tôi nghĩ Burilis Burav từng đến đó một lần. Và ông ta vẫn sống sót trở về. Nơi đó chắc hẳn phải an toàn. Tôi không thể đoan chắc, và lúc này cũng không muốn cố tìm hiểu làm gì. Bóng tối này dường như đang đòi hỏi tôi phải giữ im lặng.</p>
+<p class="para-vi-sub">“Phải, nhưng… tôi nghĩ Burilis Burav từng đến đó một lần. Và ông ta vẫn sống sót trở về. Nơi đó chắc hẳn phải an toàn. Tôi không thể đoan chắc, và lúc này cũng không muốn cố tìm hiểu làm gì. Bóng tối này dường như đang đòi hỏi tôi phải giữ im lặng.”</p>
 
 <p class="para-en">I did not know how long we crawled and climbed and crept through the tunnel. For many leagues, perhaps dozens. Yet then Tauri slowed and sighed with awe. I heard him whisper, “It ends! But…but could it…”</p>
 

@@ -110,7 +110,7 @@
 
 <p class="para-en">“Ah,” said Castus. “I suspect they’ve gotten to the part about Ippeas’s midnight adventures. Perhaps you’d better intervene?”</p>
 
-<p class="para-vi-sub">“À,” Castus nói. “Tôi nghi là họ đã đọc đến đoạn kể về chuyến phiêu lưu giữa đêm của Ippeas rồi. Có lẽ anh nên vào can thiệp thì hơn?”</p>
+<p class="para-vi-sub">“À,” Castus nói. “Tôi nghi là họ đã nói đến đoạn chuyến phiêu lưu giữa đêm của Ippeas rồi. Có lẽ anh nên vào can thiệp thì hơn?”</p>
 
 <p class="para-en">I affixed my cloak about my shoulders and wiped the sleep from my eyes. “I think you’re right.”</p>
 
@@ -384,7 +384,7 @@
 
 <p class="para-vi-sub">Fotia nhổm người ngồi thẳng dậy. “Chính xác thì Castus đã bị bắt ở đâu?”</p>
 
-<p class="para-en">I described how Seriv had led me to the location, just off the Great Spoke Road leading west.</p>
+<p class="para-en">I described how Seriv had led me to the location, just off the Đại lộ Nan Hoa leading west.</p>
 
 <p class="para-vi-sub">Tôi miêu tả lại đoạn đường mà viên sĩ quan Seriv đã dẫn tôi tới hiện trường, nơi nằm ngay sát ranh giới Đại lộ Nan Hoa hướng về phía tây.</p>
 
