@@ -90,7 +90,7 @@
 
 <p class="para-vi-sub">Trước khi cất tiếng hồi đáp, Paprick chầm chậm tiến lại gần cửa lều dã chiến và ghé sát tai thì thầm vài mệnh lệnh cơ mật với người lính gác đang đứng nghiêm bên ngoài.</p>
 
-<p class="para-en">“We both know where this part of the story leads,” the Butcher says, turning back to address her. “My wedding night, the Return, and more war. But what you don’t know is that the Ovate is directly responsible for the release of the Empheron. At the time, I didn’t either. I couldn’t have.”</p>
+<p class="para-en">“We both know where this part of the story leads,” the Butcher says, turning back to address her. “My wedding night, the Return, and more war. But what you don’t know is that the Ovate is directly responsible for the release of Cự Thú Empheron. At the time, I didn’t either. I couldn’t have.”</p>
 
 <p class="para-vi-sub">“Cả hai chúng ta đều thấu rõ phần tiếp theo của câu chuyện lịch sử này sẽ dẫn lối tới những tấn bi kịch nào,” Paprick quay người lại nhìn thẳng vào mắt Yenne, ngữ điệu trầm thấp đến lạnh người. “Đêm tân hôn đẫm máu của tôi và Cori, chiến dịch cuộc Hồi hương tái chiếm kinh thành, và muôn vàn cuộc chiến tranh tàn khốc tiếp diễn sau đó. Thế nhưng điều mà cô hoàn toàn mù tịt chính là sự thật: Scalen Ladwait cùng thực thể Ovate chính là kẻ chủ mưu trực tiếp gây ra thảm họa xổng chuồng thức tỉnh của quái thú Empheron! Vào cái thời khắc định mệnh ấy, chính bản thân tôi cũng hoàn toàn không hề hay biết. Tôi không thể nào lường trước được điều quái quỷ đó.”</p>
 
@@ -106,7 +106,7 @@
 
 <p class="para-vi-sub">“Vậy thì xin anh hãy thôi đối xử với tôi như một kẻ tử thù và nói thẳng thừng toàn bộ sự thật cay đắng ra đi! Tại sao tôi lại bắt buộc phải ngồi lại nơi này?”</p>
 
-<p class="para-en">“Because I can’t kill the Empheron.”</p>
+<p class="para-en">“Because I can’t kill Cự Thú Empheron.”</p>
 
 <p class="para-vi-sub">“Bởi vì một mình tôi vĩnh viễn không thể nào đủ sức kết liễu được quái thú Empheron!”</p>
 
@@ -118,7 +118,7 @@
 
 <p class="para-vi-sub">“Tôi hoàn toàn đủ bản lĩnh dọn sạch một hành lang sinh tử xuyên qua đạo quân quái thú hộ vệ của nó. Tôi thừa sức dùng đao cưa nghiền nát và tiêu thụ sạch sẽ toàn bộ đám nguyên thuật sư cùng lũ quái thú Emphon biến dị đang làm tướng lĩnh dưới trướng nó. Thế nhưng riêng với bản thân quái thú Empheron… tôi tuyệt đối bất lực không thể nào giết nổi nó!”</p>
 
-<p class="para-en">The revelation hits her like a charging bull emphon. “Me?” She can’t believe the implication. Surely, if anyone is going to kill the Empheron, it’s a sourcerer. If not them, at the very least a warchef or a soldier trained to use large amounts of Endurance. She can’t even recall the last time she had consumed a greater.</p>
+<p class="para-en">The revelation hits her like a charging bull emphon. “Me?” She can’t believe the implication. Surely, if anyone is going to kill Cự Thú Empheron, it’s a sourcerer. If not them, at the very least a warchef or a soldier trained to use large amounts of Endurance. She can’t even recall the last time she had consumed a greater.</p>
 
 <p class="para-vi-sub">Lần đầu tiên kể từ những giây phút đầu chạm mặt giam lỏng nhau trong căn lều này, ánh mắt của Paprick nhìn thẳng vào mắt nữ lưu trữ viên mà tuyệt nhiên không hề vương lại chút ác ý, thù hằn hay nét giễu cợt tinh quái nào. Ánh nhìn đau đớn và bất lực ấy bất giác khiến Yenne nhớ lại hình ảnh cậu thiếu niên nhỏ bé năm xưa mà cô từng trông thấy lần cuối cùng khi đứng trên mái lầu cung điện hoàng gia, đơn độc cúi đầu chết lặng nhìn thi thể đẫm máu của hai người mẹ thân yêu. “Tôi khẩn thiết cần một người khác đứng ra thay thế tôi làm trọn vẹn cái việc tiêu thụ định mệnh đó.” Sự thật phơi bày ấy giáng mạnh vào tâm trí cô dữ dội tựa như một cú húc trời giáng của quái thú bò mộng Emphon. “Một kẻ như tôi ư?” Yenne sững sờ không dám tin vào thính giác của chính mình. Chắc chắn rằng, nếu trên cõi đời này thực sự có một ai đó đủ tư cách đứng ra nuốt trọn quái thú Empheron, thì kẻ đó bắt buộc phải là một nguyên thuật sư bất tử! Nếu không phải là những thực thể cổ đại ấy, thì chí ít cũng phải là một Đầu Bếp Chiến Trận dạn dày khói súng hay một dũng sĩ tinh nhuệ được huấn luyện bài bản để dung nạp một khối lượng Sức bền ma thuật khổng lồ! Bản thân cô thậm chí còn chẳng thể nhớ nổi lần cuối cùng mình nuốt một Đại công thức vào bụng là từ bao nhiêu năm về trước rồi.</p>
 
@@ -130,7 +130,7 @@
 
 <p class="para-vi-sub">Nỗi hoang mang bàng hoàng hiện rõ mồn một trên gương mặt nữ lưu trữ viên càng lúc càng dâng cao: “Atlas ư?” Cô quay ngoắt sang nhìn Paprick truy vấn: “Anh vừa nhắc tới điều gì về Cutler cơ chứ? Ông ta đã dấn thân đi đánh thức Atlas dậy. Rốt cuộc kẻ đó là ai?”</p>
 
-<p class="para-en">“She,” the Butcher corrects, “and we’re getting to that. She can see possible futures—similar to Foresight but much clearer, if less certain, and also not broken. She saw two outcomes to the battle with the Empheron. One where I fail and humanity withers away within a couple hundred years, and one where the Empheron is killed by a woman and we thrive. Both fights take place outside Ranch, but only one leads to Cutler’s future with Cori happy.”</p>
+<p class="para-en">“She,” the Butcher corrects, “and we’re getting to that. She can see possible futures, similar to Foresight but much clearer, if less certain, and also not broken. She saw two outcomes to the battle with Cự Thú Empheron. One where I fail and humanity withers away within a couple hundred years, and one where Cự Thú Empheron is killed by a woman and we thrive. Both fights take place outside Ranch, but only one leads to Cutler’s future with Cori happy.”</p>
 
 <p class="para-vi-sub">“Là bà ấy,” người Đồ Tể trầm giọng đính chính lại, “và câu chuyện của chúng ta đang chuẩn bị dẫn lối tới thời khắc thức tỉnh thiêng liêng đó đây. Cự quái Atlas nắm giữ quyền năng nhìn thấy tường tận những nhánh rẽ tương lai có khả năng nổ ra, một năng lực tương đồng với ma thuật Thấu thị nhưng rành mạch và sâu sắc hơn gấp bội, dẫu rằng xác suất xảy ra ít chắc chắn hơn, và tuyệt đối không bao giờ bị bẻ cong sai lệch bởi những ảo cảnh ngụy tạo. Bà ấy đã nhìn thấy rõ ràng hai kết cục chung cuộc cho cuộc đại chiến sinh tử với quái thú Empheron. Một kết cục nghiệt ngã nơi tôi chuốc lấy thất bại ê chề và toàn thể giống loài nhân loại sẽ hoàn toàn bị diệt vong lụi tàn trong vòng vài trăm năm ngắn ngủi sau đó; và một nhánh rẽ kỳ tích nơi quái thú Empheron bị nuốt trọn tiêu thụ bởi một người phụ nữ, và nền văn minh của chúng ta sẽ quật khởi hưng thịnh trở lại! Cả hai trận huyết chiến kinh thiên động địa ấy đều sẽ diễn ra ngay bên ngoài tường thành của kinh thành Ranch, thế nhưng chỉ có độc một kết cục duy nhất mở ra tương lai bình yên cho lời thề hạnh phúc của tôi bên cạnh Cori.”</p>
 
@@ -138,11 +138,11 @@
 
 <p class="para-vi-sub">“Thế nhưng Cori…” Nữ lưu trữ viên ngập ngừng thốt lên, rồi đôi chân mày cô nhíu chặt lại: “Tại sao anh lại đinh ninh rằng tôi mới chính là người phụ nữ định mệnh trong lời sấm truyền ấy? Căn cứ vào điều gì cơ chứ?”</p>
 
-<p class="para-en">“Because the Empheron’s nearly here for that fight, and no one but Musta here cares why I killed the Source.” “Who said I care?” Musta asks, failing to hide a smirk.</p>
+<p class="para-en">“Because Cự Thú Empheron’s nearly here for that fight, and no one but Musta here cares why I killed the Source.” “Who said I care?” Musta asks, failing to hide a smirk.</p>
 
 <p class="para-vi-sub">“Bởi vì ngày tàn của quái thú Empheron đang sải bước ập đến rất gần rồi, và trên cõi đời này, ngoài bé Musta ra, tuyệt đối chẳng còn một ai ngoài cô chịu thực tâm bận lòng tìm hiểu xem vì sao tôi bắt buộc phải tiêu thụ Cội Nguồn cả!”</p>
 
-<p class="para-en">“Cousinly intuition,” he teases back. “Why should that matter? Surely your aunt wants to kill the Empheron. The two aren’t related.”</p>
+<p class="para-en">“Cousinly intuition,” he teases back. “Why should that matter? Surely your aunt wants to kill Cự Thú Empheron. The two aren’t related.”</p>
 
 <p class="para-vi-sub">“Ai thèm bảo là cháu bận tâm chuyện đó chứ hả anh họ?” Musta cất giọng hỏi vặn, đôi khóe môi nhỏ nhắn không tài nào giấu nổi một nụ cười tinh nghịch.</p>
 
@@ -154,7 +154,7 @@
 
 <p class="para-vi-sub">Yenne lắc đầu, giọng run lên: “Tại sao tôi lại bắt buộc phải bận tâm đến nguồn cơn ấy? Chắc chắn Dì Gynger của anh cùng toàn bộ quân đội ngoài kia đều cháy bỏng khát khao tiêu diệt con quái thú diệt thế kia cơ mà! Hai sự việc đó thì có liên can gì mật thiết đến nhau chứ!”</p>
 
-<p class="para-en">The archivist considers the pages of the Rite book. “The future can be misleading.” Is there a hint of desperation in her voice? Is she hoping that’s the case here? Surely, she can’t be the one that kills the Empheron. It’s not like she’s going to find a space between its ribs for one of her pens. Nor is she likely to debate it to death.</p>
+<p class="para-en">The archivist considers the pages of the Rite book. “The future can be misleading.” Is there a hint of desperation in her voice? Is she hoping that’s the case here? Surely, she can’t be the one that kills Cự Thú Empheron. It’s not like she’s going to find a space between its ribs for one of her pens. Nor is she likely to debate it to death.</p>
 
 <p class="para-vi-sub">“Hãy tin lời tôi đi, hai biến cố ấy gắn kết chặt chẽ với nhau từng chân tơ kẽ tóc đấy, Yenne à.” “Và nếu như tôi kiên quyết không muốn, hoặc bất lực không thể nào gánh vác nổi trọng trách ấy thì sao?” “Thế thì tốt nhất là số phận bắt buộc phải sắp đặt một kẻ nào đó khác ngoài kia đủ hùng mạnh để thay thế cô!” Anh đưa ngón tay chỉ thẳng về phía thủ cấp đẫm máu của cố nữ hoàng vẫn đang phân hủy nơi góc lều: “Bởi vì người phụ nữ trong lời tiên tri ấy tuyệt đối không phải là Zesta Panchon, và tôi kiên quyết từ chối tin rằng chúng ta đang tồn tại trong một thế giới tàn khốc nơi bản thân tôi sẽ phải bỏ mạng một cách vô ích vì đã dốc cạn sức bình sinh!” Nữ lưu trữ viên trừng trừng nhìn vào từng trang giấy da của cuốn Sách Nghi Lễ đang mở rộng trên bàn: “Những ảo cảnh tương lai hoàn toàn thừa sức đánh lừa tâm trí chúng ta…” Giọng cô nghẹn lại, có một chút hoảng loạn và tuyệt vọng thoáng run rẩy trong từng âm tiết. Phải chăng tận sâu thẳm tâm hồn, cô đang tha thiết hy vọng lời sấm truyền ấy chỉ là một trò lừa bịp của số phận? Chắc chắn một kẻ yếu đuối như cô không thể nào là người gánh vác sứ mệnh kết liễu quái thú Empheron được! Đâu phải cô sẽ tìm thấy một kẽ hở giữa những chiếc xương sườn quái dị của nó để đâm một ngòi bút lông vào! Cô cũng chẳng đời nào có thể đem mớ lý luận pháp lý ra mà tranh biện với một con quái vật diệt thế cho đến khi nó lăn ra chết được!</p>
 

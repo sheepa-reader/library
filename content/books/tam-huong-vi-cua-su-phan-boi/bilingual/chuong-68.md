@@ -198,7 +198,7 @@
 
 <p class="para-en">“Her departure hurt more than my divorce or the reality of my failing career. Without Beakka in my corner—and let me be clear, she never forgave what I did—and Feng engaged to the empresselect, my star was not rising. You are too young to understand this, Chef, but there comes a point where the age of one’s body prevents the surmounting of one’s failures. The mountain is too high for the knees. You become tempted to find a flat place, call it a hike, and take your seat. I was at that precipice, with nothing to live for but the occasional message from the rabble I paid to keep me informed of Feng’s whereabouts and safety.”</p>
 
-<p class="para-vi-sub">“Căm thù vẫn còn là một từ quá nhẹ nhàng đấy,” Feng lạnh lùng đệm vào. “Sự dứt áo ra đi của con bé giáng xuống đời tôi một đòn đau đớn hơn cả cuộc ly hôn đổ vỡ lẫn thực tế phũ phàng về sự nghiệp chính trị đang trên đà lụi tàn. Mất đi chỗ dựa từ gia tộc Beakka—và xin nói rõ là bà ấy chưa bao giờ tha thứ cho tội lỗi của tôi—cộng thêm việc hôn ước giữa Feng và hoàng đế đắc cử bị hủy bỏ, tiền đồ của tôi hoàn toàn tan biến. Cậu còn quá trẻ để hiểu được quy luật này, thưa Chef, nhưng rồi sẽ đến một ngưỡng tuổi mà sự suy tàn của thể xác sẽ tước đoạt dũng khí vượt qua những thất bại của chính mình. Đỉnh núi ấy trở nên quá cao so với những khớp gối đã rệu rã. Cậu sẽ dễ dàng đầu hàng trước cám dỗ muốn tìm một khoảng đất bằng phẳng, tự huyễn hoặc đó là điểm dừng chân của cuộc hành trình, rồi buông xuôi ngồi xuống. Tôi đã từng đứng bên bờ vực thẳm tuyệt vọng đó, chẳng còn điểm tựa nào ngoài những mẩu tin tức chắp vá do đám thám tử tư tôi thuê gửi về để theo dõi hành tung và sự an toàn của Feng.”</p>
+<p class="para-vi-sub">“Căm thù vẫn còn là một từ quá nhẹ nhàng đấy,” Feng lạnh lùng đệm vào. “Sự dứt áo ra đi của con bé giáng xuống đời tôi một đòn đau đớn hơn cả cuộc ly hôn đổ vỡ lẫn thực tế phũ phàng về sự nghiệp chính trị đang trên đà lụi tàn. Mất đi chỗ dựa từ gia tộc Beakka, và xin nói rõ là bà ấy chưa bao giờ tha thứ cho tội lỗi của tôi, cộng thêm việc hôn ước giữa Feng và hoàng đế đắc cử bị hủy bỏ, tiền đồ của tôi hoàn toàn tan biến. Cậu còn quá trẻ để hiểu được quy luật này, thưa Chef, nhưng rồi sẽ đến một ngưỡng tuổi mà sự suy tàn của thể xác sẽ tước đoạt dũng khí vượt qua những thất bại của chính mình. Đỉnh núi ấy trở nên quá cao so với những khớp gối đã rệu rã. Cậu sẽ dễ dàng đầu hàng trước cám dỗ muốn tìm một khoảng đất bằng phẳng, tự huyễn hoặc đó là điểm dừng chân của cuộc hành trình, rồi buông xuôi ngồi xuống. Tôi đã từng đứng bên bờ vực thẳm tuyệt vọng đó, chẳng còn điểm tựa nào ngoài những mẩu tin tức chắp vá do đám thám tử tư tôi thuê gửi về để theo dõi hành tung và sự an toàn của Feng.”</p>
 
 <p class="para-en">“You spied on me?” Feng asked.</p>
 
@@ -242,7 +242,7 @@
 
 <p class="para-en">“That we did,” he said. “Are you ready to meet her? Her name is Atlas, though most of us refer to her as the Ovate.”</p>
 
-<p class="para-vi-sub">“Chính xác là chúng tôi đã làm thế,” Laven cất lời đáp lại. “Các cậu đã sẵn sàng diện kiến cô ấy chưa? Tên cô ấy là Atlas, dù hầu hết mọi người ở đây vẫn quen gọi là Ovate.”</p>
+<p class="para-vi-sub">“Chính xác là chúng tôi đã làm thế,” Scalen cất lời đáp lại. “Các cậu đã sẵn sàng diện kiến cô ấy chưa? Tên cô ấy là Atlas, dù hầu hết mọi người ở đây vẫn quen gọi là Ovate.”</p>
 
 <p class="para-en">Feng, Laven, and I shared a look. “I thought you were the Ovate,” Feng said.</p>
 

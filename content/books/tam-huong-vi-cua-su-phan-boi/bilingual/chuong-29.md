@@ -112,7 +112,7 @@
 
 <p class="para-vi-sub">Khi tôi lăn chiếc thùng về phía Garuda, một mình Feng đã bê chiếc bát bạc to bằng cái máng ăn của bò bison nhỏ. Một lần nữa, tôi lại kinh ngạc trước sức khỏe phi thường của cô. Trước đó, cả trò học việc lẫn người bếp chiên của tôi mới khiêng nổi nó từ chợ về.</p>
 
-<p class="para-en">Garuda’s eyes sang her intelligence—her curiosity—and I knew she’d let me near to learn what waited inside. I imagine I smelled foreign to her, and unlike Bessa or Minx, that intrigued her. Gryphon, I think, are the smartest emphon, behind the Empheron. It’s no surprise it chose them as its harbingers. But anyway, that’s a today problem. Then, Garuda was the problem.</p>
+<p class="para-en">Garuda’s eyes sang her intelligence, her curiosity, and I knew she’d let me near to learn what waited inside. I imagine I smelled foreign to her, and unlike Bessa or Minx, that intrigued her. Gryphon, I think, are the smartest emphon, behind Cự Thú Empheron. It’s no surprise it chose them as its harbingers. But anyway, that’s a today problem. Then, Garuda was the problem.</p>
 
 <p class="para-vi-sub">Đôi mắt của Garuda ánh lên sự thông minh cùng nỗi tò mò, và tôi biết nó sẽ để tôi lại gần chỉ nhằm tìm hiểu xem thứ gì đang chờ đợi bên trong. Tôi đồ rằng mùi trên người tôi khá xa lạ với nó, và không giống như Bessa hay Minx, điều ấy khơi gợi sự hứng thú của nó. Quái thú Gryphon, theo tôi nghĩ, là giống loài quái thú Emphon thông minh nhất, chỉ xếp sau Empheron. Chẳng có gì bất ngờ khi giống loài này được chọn làm kẻ báo hiệu cho nó. Nhưng dẫu sao, đó cũng là chuyện của ngày hôm nay. Còn khi ấy, Garuda mới chính là vấn đề.</p>
 
@@ -192,11 +192,11 @@
 
 <p class="para-en">Because once again, when push came to shove and my friends’ lives were in the frying pan, I resorted to the one thing I despised more than anything: Chili Control. The worst-smelling shit on this planet, so bad I needed durian and a body splatted into bloody paste to cover its stench. So grotesque that I needed Feng to cut people so no one grew concerned with the smell of blood. So evil I needed Laven to drink Grey Milk so that I could drain a full life’s worth of blood and make it in the first place. I needed every ounce of him, and that man gave it to me. Because I asked. So, yeah. I used Chili Control again.</p>
 
-<p class="para-vi-sub">Bởi vì một lần nữa, khi tình thế ngàn cân treo sợi tóc và mạng sống của bạn bè tôi bị đặt lên chảo dầu, tôi lại phải viện đến thứ mà mình căm ghét hơn bất cứ điều gì: ớt ma thuật kiểm soát tâm trí - Đại công thức 5. Thứ rác rưởi bốc mùi kinh tởm nhất hành tinh này, tệ đến mức tôi phải dùng sầu riêng và một thi thể nát bấy thành bãi máu nhầy nhụa để át đi mùi hôi thối của nó. Quái đản đến nỗi tôi phải nhờ Feng chém người để không ai nghi ngờ mùi máu tanh bốc lên. Tà ác đến nỗi tôi phải để Laven uống Sữa Xám, đặng có thể rút cạn lượng máu tương đương một sinh mạng để chế ra nó ngay từ đầu. Tôi cần từng giọt sinh lực của cậu ấy, và người đàn ông đó đã trao trọn cho tôi. Chỉ vì tôi đã cất lời yêu cầu.</p>
+<p class="para-vi-sub">Bởi vì một lần nữa, khi tình thế ngàn cân treo sợi tóc và mạng sống của bạn bè tôi bị đặt lên chảo dầu, tôi lại phải viện đến thứ mà mình căm ghét hơn bất cứ điều gì: ớt ma thuật kiểm soát tâm trí. Thứ rác rưởi bốc mùi kinh tởm nhất hành tinh này, tệ đến mức tôi phải dùng sầu riêng và một thi thể nát bấy thành bãi máu nhầy nhụa để át đi mùi hôi thối của nó. Quái đản đến nỗi tôi phải nhờ Feng chém người để không ai nghi ngờ mùi máu tanh bốc lên. Tà ác đến nỗi tôi phải để Laven uống Sữa Xám, đặng có thể rút cạn lượng máu tương đương một sinh mạng để chế ra nó ngay từ đầu. Tôi cần từng giọt sinh lực của cậu ấy, và người đàn ông đó đã trao trọn cho tôi. Chỉ vì tôi đã cất lời yêu cầu.</p>
 
 <p class="para-en">My kitchen needed me, and you can be damn well sure I made Garuda drink every last starving drop of milk to pay for what it cost Laven. I made her shake. I made her keen. I made her swoon as she reached the bottom of the bowl. And then I made her throw herself into a rage, dashing the bowl against the wall with her paw, undulating and screaming for more.</p>
 
-<p class="para-vi-sub">Phải, đúng vậy đấy. Tôi lại dùng ớt ma thuật kiểm soát tâm trí - Đại công thức 5 thêm một lần nữa. Căn bếp cần tôi, và các người cứ việc tin chắc rằng tôi đã bắt Garuda phải uống đến giọt sữa đói khát cuối cùng để trả giá cho những gì Laven đã phải chịu đựng. Tôi khiến nó run rẩy. Tôi khiến nó rên xiết. Tôi khiến nó ngây ngất mê man khi vét đến đáy chiếc bát. Rồi tôi ép nó phát tiết cơn thịnh nộ, vung móng vuốt hất tung cái bát vào tường, uốn éo thân mình và gào thét đòi thêm nữa.</p>
+<p class="para-vi-sub">Phải, đúng vậy đấy. Tôi lại dùng ớt ma thuật kiểm soát tâm trí thêm một lần nữa. Căn bếp cần tôi, và các người cứ việc tin chắc rằng tôi đã bắt Garuda phải uống đến giọt sữa đói khát cuối cùng để trả giá cho những gì Laven đã phải chịu đựng. Tôi khiến nó run rẩy. Tôi khiến nó rên xiết. Tôi khiến nó ngây ngất mê man khi vét đến đáy chiếc bát. Rồi tôi ép nó phát tiết cơn thịnh nộ, vung móng vuốt hất tung cái bát vào tường, uốn éo thân mình và gào thét đòi thêm nữa.</p>
 
 <p class="para-en">Feng knew what I was doing, and even she backed up, terrified in the face of a beak larger than I was tall roaring directly at us.</p>
 
@@ -208,15 +208,15 @@
 
 <p class="para-en">The emperor and the empress-elect both descended toward the cornucopia, still clapping, and quietly, Cori joined them.</p>
 
-<p class="para-vi-sub">Vị hoàng đế và Hoàng đế đắc cử cùng bước xuống phía chiếc sừng phong nhiêu, tay vẫn không ngừng vỗ, và Cori cũng lặng lẽ tiến lại hòa cùng họ.</p>
+<p class="para-vi-sub">Vị hoàng đế và Nữ hoàng đắc cử cùng bước xuống phía chiếc sừng phong nhiêu, tay vẫn không ngừng vỗ, và Cori cũng lặng lẽ tiến lại hòa cùng họ.</p>
 
 <p class="para-en">One last gamble left.</p>
 
 <p class="para-vi-sub">Chỉ còn lại một canh bạc cuối cùng.</p>
 
-<p class="para-en">I forced Garuda—gods how she hated it—to charge the empresselect in fury. To her credit, Feng’s former fiancée didn’t even flinch. One look, and I knew she’d happily die by Garuda’s hands.</p>
+<p class="para-en">I forced Garuda, gods how she hated it, to charge the empresselect in fury. To her credit, Feng’s former fiancée didn’t even flinch. One look, and I knew she’d happily die by Garuda’s hands.</p>
 
-<p class="para-vi-sub">Tôi ép Garuda (thần linh chứng giám nó căm ghét điều đó xiết bao) lao thẳng về phía Hoàng đế đắc cử trong cơn cuồng nộ. Thật đáng nể, vị hôn thê cũ của Feng thậm chí còn chẳng hề nao núng. Chỉ cần nhìn qua, tôi đã biết cô ta sẵn lòng chết dưới tay Garuda.</p>
+<p class="para-vi-sub">Tôi ép Garuda (thần linh chứng giám nó căm ghét điều đó xiết bao) lao thẳng về phía Nữ hoàng đắc cử trong cơn cuồng nộ. Thật đáng nể, vị hôn thê cũ của Feng thậm chí còn chẳng hề nao núng. Chỉ cần nhìn qua, tôi đã biết cô ta sẵn lòng chết dưới tay Garuda.</p>
 
 <p class="para-en">Garuda though, I had to strain, with every gram of Endurance roiling in my gut, to make her thrash her tongue at one of only two human beings she actually cared for—which seemed odd. I tried to get more information from her brain, but with what I was doing and how alien she felt, I had to whisper in her mind, it’ll be okay, instead.</p>
 

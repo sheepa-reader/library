@@ -18,7 +18,7 @@ Phu nhân Garuda sở hữu kích thước khổng lồ ngang ngửa Squirt, th�
 
   
 
-Trước khi tôi kịp mở miệng đáp lời, bóng đen của Phu nhân Garuda bất ngờ sà xuống rợp bóng trời, và tôi lập tức đổ rạp cả người xuống sát mặt vảy để né cú quẹt móng vuốt kinh hoàng của nó. Một người lính khẩu lệnh tên là Epper lại không có được may mắn phi thường ấy.
+Trước khi tôi kịp mở miệng đáp lời, bóng đen của Phu nhân Garuda bất ngờ sà xuống rợp bóng trời, và tôi lập tức đổ rạp cả người xuống sát mặt vảy để né cú quẹt móng vuốt kinh hoàng của nó. Một người lính hô lệnh tên là Epper lại không có được may mắn phi thường ấy.
 
   
 
@@ -38,7 +38,7 @@ Sincera lập tức xuất hiện sát bên cạnh tôi, hai tay ghì chặt đo
 
   
 
-Cô không hề do dự mà lao mình nhảy xuống trước. Tutmeg và Rika, người nữ lính khẩu lệnh còn lại, sực nhận ra kế hoạch đào tẩu của chúng tôi liền bắt đầu gào thét thất thanh, không rõ là để ngăn cản chúng tôi hay để tự tiếp thêm chút dũng khí sinh tử cho chính mình. Tự gầm vang trong lồng ngực để xua tan nỗi sợ, tôi lao mình theo gót Sincera nhảy rời khỏi đỉnh đầu khổng lồ của Squirt.
+Cô không hề do dự mà lao mình nhảy xuống trước. Tutmeg và Rika, người nữ lính hô lệnh còn lại, sực nhận ra kế hoạch đào tẩu của chúng tôi liền bắt đầu gào thét thất thanh, không rõ là để ngăn cản chúng tôi hay để tự tiếp thêm chút dũng khí sinh tử cho chính mình. Tự gầm vang trong lồng ngực để xua tan nỗi sợ, tôi lao mình theo gót Sincera nhảy rời khỏi đỉnh đầu khổng lồ của Squirt.
 
   
 

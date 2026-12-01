@@ -2,7 +2,7 @@
 
 <p class="para-vi-sub">*Món Thứ Năm • Vọng Âm Vindaloo*</p>
 
-# MÓN CHUYỂN VỊ V QUÂN VƯƠNG VÀ NHỮNG NGƯỜI MẸ
+# MÓN CHUYỂN VỊ V: QUÂN VƯƠNG VÀ NHỮNG NGƯỜI MẸ
 
 <p class="para-en">AS THE BUTCHER prepares to continue, Gynger rushes into the room. “We’ve got a problem.”</p>
 
@@ -14,7 +14,7 @@
 
 <p class="para-en">“Three yellers approached the palace with Badgeboar Tacos, but the queen came out swinging. Nearly wiped them out with something we ain’t seen before. Not unless you know of something that does something like Stormsquall and Iron Cal.”</p>
 
-<p class="para-vi-sub">“Ba người lính khẩu lệnh vừa liều mạng tiếp cận hoàng cung mang theo món bánh taco quái thú lợn rừng Badgeboar để phóng to kích thước, thế nhưng đích thân ả nữ hoàng đã xông ra nghênh chiến. Ả ta gần như quét sạch toàn bộ toán lính bằng một thứ quyền năng quái đản mà chúng ta chưa từng chứng kiến bao giờ. Trừ phi cháu biết rõ có món ăn ma thuật nào tạo ra hiệu ứng tựa như giông bão sấm sét hòa lẫn với thép nung đỏ.”</p>
+<p class="para-vi-sub">“Ba người lính hô lệnh vừa liều mạng tiếp cận hoàng cung mang theo món bánh taco quái thú lợn rừng Badgeboar để phóng to kích thước, thế nhưng đích thân ả nữ hoàng đã xông ra nghênh chiến. Ả ta gần như quét sạch toàn bộ toán lính bằng một thứ quyền năng quái đản mà chúng ta chưa từng chứng kiến bao giờ. Trừ phi cháu biết rõ có món ăn ma thuật nào tạo ra hiệu ứng tựa như giông bão sấm sét hòa lẫn với thép nung đỏ.”</p>
 
 <p class="para-en">“No point wasting time speculating. How are they doing against her?”</p>
 
@@ -22,7 +22,7 @@
 
 <p class="para-en">“They look like chickens chasing round a worm. She’s too quick for them. And it leaves ’em wide open. If she’s got any reinforcements in there with Vindaloo or Chili…” “Alright. Stay here. Make sure she doesn’t get any ideas about leaving. I’ll head to the palace.”</p>
 
-<p class="para-vi-sub">“Trông chẳng khác nào một lũ gà con nháo nhác đuổi theo một con rắn độc. Ả quá nhanh nhẹn và thoăn thoắt so với những gã khổng lồ vụng về của chúng ta, và chính tốc độ ma quái ấy đã khiến quân ta phơi bày toàn bộ sơ hở chí mạng. Nếu ả còn ém sẵn bất kỳ viện binh nào bên trong tẩm điện với món Súp bắp bò phóng hỏa - Đại công thức 7 hay Ớt ma thuật kiểm soát tâm trí - Đại công thức 5…”</p>
+<p class="para-vi-sub">“Trông chẳng khác nào một lũ gà con nháo nhác đuổi theo một con rắn độc. Ả quá nhanh nhẹn và thoăn thoắt so với những gã khổng lồ vụng về của chúng ta, và chính tốc độ ma quái ấy đã khiến quân ta phơi bày toàn bộ sơ hở chí mạng. Nếu ả còn ém sẵn bất kỳ viện binh nào bên trong tẩm điện với món Súp bắp bò phóng hỏa - Đại công thức 7 hay Ớt ma thuật kiểm soát tâm trí…”</p>
 
 <p class="para-en">The Butcher exits the tent, leaving Gyn with a frown that slowly turns into a scowl as she examines the archivist.</p>
 
@@ -96,7 +96,7 @@
 
 <p class="para-vi-sub">Thế nhưng, tận đáy lòng mình, cô thực sự đang hy vọng vào điều gì?</p>
 
-<p class="para-en">The queen can’t stop the Empheron. She’s starting to realize that. Not if so many of the Rare have already undermined the monarchy by spying for the other side.</p>
+<p class="para-en">The queen can’t stop Cự Thú Empheron. She’s starting to realize that. Not if so many of the Rare have already undermined the monarchy by spying for the other side.</p>
 
 <p class="para-vi-sub">Nữ hoàng Zesta tuyệt đối không thể nào đủ sức ngăn chặn nổi đại họa diệt thế của quái thú Empheron. Yenne đang dần cay đắng nhìn thấu sự thật trần trụi ấy. Làm sao vương triều ấy có thể chống đỡ nổi khi mà phần lớn những gia tộc thuộc tầng lớp Thượng Phẩm đã ngấm ngầm phản bội, làm gián điệp hai mang tiếp tay cho phe đối địch từ lâu.</p>
 
@@ -144,7 +144,7 @@
 
 <p class="para-vi-sub">“Anh… anh vừa làm cái trò man rợ gì thế hả?” Nữ lưu trữ viên run rẩy cất tiếng hỏi, ánh mắt kinh hoàng vẫn dán chặt vào khuôn mặt không còn sự sống của cố nữ hoàng. Hàm dưới của thi thể trễ xuống ngoác rộng, để lộ khoang miệng trống hoác đẫm máu, hoàn toàn không còn chiếc lưỡi bên trong. Lẽ nào con người tàn nhẫn này lại tự tay cắt đứt nuốt chửng thứ đó một lần nữa rồi sao?</p>
 
-<p class="para-en">“What I meant to do when I came back to this starving city,” the Butcher replies. “Free the country so that we can prepare for the Empheron.”</p>
+<p class="para-en">“What I meant to do when I came back to this starving city,” the Butcher replies. “Free the country so that we can prepare for Cự Thú Empheron.”</p>
 
 <p class="para-vi-sub">“Làm những việc mà tôi bắt buộc phải làm khi đặt chân quay lại cái thành phố đang oằn mình trong đói khát này,” Đồ Tể điềm nhiên đáp. “Dọn sạch bãi chiến trường để sẵn sàng dốc toàn lực đối đầu với quái thú Empheron.”</p>
 

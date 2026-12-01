@@ -74,11 +74,11 @@ Parslee ngập ngừng một thoáng trước khi sự kiên cố cuối cùng b
 
   
 
-“Quái thú Empheron đã giao tiếp với các người bằng cách nào? Các người lấy đâu ra quái thú Bò sát Carnephon cần thiết để dùng ớt ma thuật kiểm soát tâm trí - Đại công thức 5 lên lũ quái thú Wolphon đủ lâu nhằm đưa chúng về phương nam cho quái thú Empheron? Các người đã chuyển giao bao nhiêu con cả thảy?”
+“Quái thú Empheron đã giao tiếp với các người bằng cách nào? Các người lấy đâu ra quái thú Bò sát Carnephon cần thiết để dùng ớt ma thuật kiểm soát tâm trí lên lũ quái thú Wolphon đủ lâu nhằm đưa chúng về phương nam cho quái thú Empheron? Các người đã chuyển giao bao nhiêu con cả thảy?”
 
   
 
-Parslee chỉ mất một phút để khai ra cho anh những câu trả lời anh tìm kiếm, nhưng khoảng thời gian đó cũng đủ khiến nữ lưu trữ viên chết lặng vì bàng hoàng. Cô từng không thực sự tin Đồ Tể chỉ dọa suông khi anh nói Chỉ huy Wensoan đã ngả sang phe Empheron, nhưng khi tận tai nghe viên trung úy thuật lại… Wensoan đã ngấm ngầm phá hoại các kho quái thú Bò sát Carnephon của Tân Panchon rồi điều viên trung úy này từ vùng cực bắc của Đế quốc xuống tận sa mạc phương nam, nhồi nhét vào người cô ta món ớt ma thuật kiểm soát tâm trí - Đại công thức 5. Nữ lưu trữ viên không hề hay biết mọi chuyện đã diễn ra từ lâu đến thế.
+Parslee chỉ mất một phút để khai ra cho anh những câu trả lời anh tìm kiếm, nhưng khoảng thời gian đó cũng đủ khiến nữ lưu trữ viên chết lặng vì bàng hoàng. Cô từng không thực sự tin Đồ Tể chỉ dọa suông khi anh nói Chỉ huy Wensoan đã ngả sang phe Empheron, nhưng khi tận tai nghe viên trung úy thuật lại… Wensoan đã ngấm ngầm phá hoại các kho quái thú Bò sát Carnephon của Tân Panchon rồi điều viên trung úy này từ vùng cực bắc của Đế quốc xuống tận sa mạc phương nam, nhồi nhét vào người cô ta món ớt ma thuật kiểm soát tâm trí. Nữ lưu trữ viên không hề hay biết mọi chuyện đã diễn ra từ lâu đến thế.
 
   
 
@@ -90,11 +90,11 @@ Parslee chỉ mất một phút để khai ra cho anh những câu trả lời a
 
   
 
-Trong lúc Musta cười khoái chí, Đồ Tể cất tiếng gọi lính khẩu lệnh bên ngoài: “Hãy phơi ả Thượng Phẩm này dưới nắng trong lúc độc phát tác. Ta muốn ả nếm trải cái nóng thiêu đốt khi bỏ mạng.”
+Trong lúc Musta cười khoái chí, Đồ Tể cất tiếng gọi lính hô lệnh bên ngoài: “Hãy phơi ả Thượng Phẩm này dưới nắng trong lúc độc phát tác. Ta muốn ả nếm trải cái nóng thiêu đốt khi bỏ mạng.”
 
   
 
-“Không! Xin tha cho tôi!” Ả gào khóc khi người lính khẩu lệnh giật phắt ả ra khỏi ghế. “Tôi đâu còn lựa chọn nào khác. Hắn ép tôi phải làm thế!”
+“Không! Xin tha cho tôi!” Ả gào khóc khi người lính hô lệnh giật phắt ả ra khỏi ghế. “Tôi đâu còn lựa chọn nào khác. Hắn ép tôi phải làm thế!”
 
   
 

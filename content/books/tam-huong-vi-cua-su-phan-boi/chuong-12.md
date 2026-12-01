@@ -51,7 +51,7 @@ Khi chúng tôi lao qua làn khói, Cori từ trong bếp phóng vụt ra, cơ t
 
   
 
-Đây không còn là Ranch của ngày xưa. Cái thời quái thú Emphon có thể tàn phá những mảng lớn của thành phố đã vãng bóng từ lâu. Món taco của tôi, đặc biệt là biến thể lợn rừng Badgeboar ba mươi mét, đã cân bằng thế trận quá đỗi dễ dàng. Lực lượng lính khẩu lệnh tuần tra chẳng thể ngay lập tức có mặt ở khắp mọi nơi, song họ di chuyển nhanh hơn tôi hồi còn cưỡi Bessa rất nhiều.
+Đây không còn là Ranch của ngày xưa. Cái thời quái thú Emphon có thể tàn phá những mảng lớn của thành phố đã vãng bóng từ lâu. Món taco của tôi, đặc biệt là biến thể lợn rừng Badgeboar ba mươi mét, đã cân bằng thế trận quá đỗi dễ dàng. Lực lượng lính hô lệnh tuần tra chẳng thể ngay lập tức có mặt ở khắp mọi nơi, song họ di chuyển nhanh hơn tôi hồi còn cưỡi Bessa rất nhiều.
 
   
 

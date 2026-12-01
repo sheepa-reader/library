@@ -2,7 +2,7 @@
 
 # 66 SQUIRT
 
-BA ĐÊM SAU ĐÓ, tôi đứng bên ngoài bức tường thành kiên cố thuộc Cổng Tây của đại đô thị Ranch kề vai sát cánh cùng Cori, Sincera và bốn người lính khẩu lệnh cảm tử sẽ theo chân tôi đột kích vào trong, nếu canh bạc sinh tử này thành công trọn vẹn. Mỗi người lính đều oằn mình cõng một chiếc ba lô nặng trĩu, chất đầy những cỗ máy cơ học phục vụ cho kế hoạch điên rồ của tôi. Một kế hoạch tác chiến mà tôi kỳ vọng sẽ kỳ quái và lố bịch đến mức ả Glayd Eto không tài nào đoán định ngăn cản nổi, ngay cả khi ả có thể nhìn thấy trước những điềm báo tương lai.
+BA ĐÊM SAU ĐÓ, tôi đứng bên ngoài bức tường thành kiên cố thuộc Cổng Tây của đại đô thị Ranch kề vai sát cánh cùng Cori, Sincera và bốn người lính hô lệnh cảm tử sẽ theo chân tôi đột kích vào trong, nếu canh bạc sinh tử này thành công trọn vẹn. Mỗi người lính đều oằn mình cõng một chiếc ba lô nặng trĩu, chất đầy những cỗ máy cơ học phục vụ cho kế hoạch điên rồ của tôi. Một kế hoạch tác chiến mà tôi kỳ vọng sẽ kỳ quái và lố bịch đến mức ả Glayd Eto không tài nào đoán định ngăn cản nổi, ngay cả khi ả có thể nhìn thấy trước những điềm báo tương lai.
 
   
 
@@ -46,7 +46,7 @@ Tôi khẽ gật đầu, và những người lính lập tức dẫn Squirt ti�
 
   
 
-Cori cùng bốn người lính khẩu lệnh lùi lại phía sau vài bước, nhường lại khoảng trống cho Sincera và tôi hành động. “Cảm ơn cô vì đã một lần nữa xung phong nhận nhiệm vụ cảm tử này nhé,” tôi quay sang nói khẽ với Sincera.
+Cori cùng bốn người lính hô lệnh lùi lại phía sau vài bước, nhường lại khoảng trống cho Sincera và tôi hành động. “Cảm ơn cô vì đã một lần nữa xung phong nhận nhiệm vụ cảm tử này nhé,” tôi quay sang nói khẽ với Sincera.
 
   
 
@@ -226,7 +226,7 @@ Và rồi, cả khối thân xác khổng lồ của chúng tôi đã phá tan b
 
   
 
-Chỉ một giây sau thời khắc lịch sử ấy, hàng trăm chiến binh cưỡi bò rừng cùng lực lượng lính khẩu lệnh dũng mãnh ào ạt tràn qua lỗ hổng đổ nát trên bức tường thành phía sau chúng tôi, dẫn đầu bởi khí phách hiên ngang của Thân vương Cori. Lực lượng dân quân khởi nghĩa rầm rập bám sát gót theo sau, cất tiếng hò reo vang dội đất trời khi xông pha đánh chiếm lại thành phố quê hương.
+Chỉ một giây sau thời khắc lịch sử ấy, hàng trăm chiến binh cưỡi bò rừng cùng lực lượng lính hô lệnh dũng mãnh ào ạt tràn qua lỗ hổng đổ nát trên bức tường thành phía sau chúng tôi, dẫn đầu bởi khí phách hiên ngang của Thân vương Cori. Lực lượng dân quân khởi nghĩa rầm rập bám sát gót theo sau, cất tiếng hò reo vang dội đất trời khi xông pha đánh chiếm lại thành phố quê hương.
 
   
 

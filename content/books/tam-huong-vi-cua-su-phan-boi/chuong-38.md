@@ -102,7 +102,7 @@ Anh ta nhún vai, đưa ngón tay trỏ chỉ về phía đĩa dưa chuột thá
 
   
 
-Anh ta với tay gom thêm vài quả chanh vàng, một quả chanh xanh mọng nước, đường trắng và mấy nhánh thảo mộc tươi từ các góc kệ khác nhau. “Ở ngoài kia, anh dám dùng món Ớt ma thuật kiểm soát tâm trí - Đại công thức 5 để cưỡng ép điều khiển cả những cá thể quái thú Emphon đã chết. Tôi nghĩ chừng đó hành động đã thay cho mọi lời giải thích rồi.”
+Anh ta với tay gom thêm vài quả chanh vàng, một quả chanh xanh mọng nước, đường trắng và mấy nhánh thảo mộc tươi từ các góc kệ khác nhau. “Ở ngoài kia, anh dám dùng món Ớt ma thuật kiểm soát tâm trí để cưỡng ép điều khiển cả những cá thể quái thú Emphon đã chết. Tôi nghĩ chừng đó hành động đã thay cho mọi lời giải thích rồi.”
 
   
 

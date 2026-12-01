@@ -6,7 +6,7 @@ Hai chúng tôi phải mất gần hai ngày ròng rã đu mình leo xuống kh�
 
 Năm con quái thú Wolphon nằm cuộn tròn dưới một hang vòm được che chắn bởi những bức tường rễ gai khổng lồ, thế nhưng ai cũng có thể nhận ra đâu là con Fenrir trong nháy mắt. Nó hoàn toàn tách biệt khỏi bốn con còn lại đang rúc sát vào nhau ngủ say sưa giữa những chùm rễ đỏ đan xen bên tay phải chúng tôi. Riêng con quái thú Wolphon đơn độc kia đang sục mõm húp sùm sụp từng đoạn ruột phèo đẫm máu từ xác một con Điểu sư, nhai nuốt ngon lành hệt như đang húp một bát mì ống.
 
-Tôi chưa từng mường tượng nổi trên cõi đời này lại có một giống sói nào ít có cơ may làm bạn với con người đến dường ấy. Những con đang ngủ say kia, con nào con nấy đều sở hữu chiều cao đồ sộ cùng thân hình dài ngoằn ngoèo vượt trội hơn hẳn cự thú Bessa năm xưa, trông có vẻ giống những quái thú Emphon mà tôi sẵn lòng trêu đùa nếu bản thân vừa nuốt trọn một phần **Bít tết khoai tây chiên - Đại công thức 4** để chiếm lợi thế tuyệt đối về cơ bắp và thể hình. Thế nhưng riêng con Fenrir này thì trông như thể đã sẵn sàng vồ lấy đùa giỡn với tôi—bằng cách xé nát cái xác của tôi ra thành từng mảnh.
+Tôi chưa từng mường tượng nổi trên cõi đời này lại có một giống sói nào ít có cơ may làm bạn với con người đến dường ấy. Những con đang ngủ say kia, con nào con nấy đều sở hữu chiều cao đồ sộ cùng thân hình dài ngoằn ngoèo vượt trội hơn hẳn cự thú Bessa năm xưa, trông có vẻ giống những quái thú Emphon mà tôi sẵn lòng trêu đùa nếu bản thân vừa nuốt trọn một phần **Bít tết khoai tây chiên** để chiếm lợi thế tuyệt đối về cơ bắp và thể hình. Thế nhưng riêng con Fenrir này thì trông như thể đã sẵn sàng vồ lấy đùa giỡn với tôi, bằng cách xé nát cái xác của tôi ra thành từng mảnh.
 
 Sự an nguy của Cori là lý do duy nhất níu giữ đôi chân tôi không quay đầu tháo chạy.
 
@@ -62,7 +62,7 @@ Feng đã có mặt ở đó ngay tức khắc, nhanh thoăn thoắt cài chặt
 
 Khi đã gượng đứng vững trở lại, Feng kéo tôi đến bảng điều khiển cơ học của cần trục. Thật là một kỳ tích phi thường khi cô ấy có thể tự mình xoay chuyển chiếc tay quay nặng hàng tạ ấy. Ngay cả khi có thêm sức lực của tôi hiệp lực phía bên kia, việc vừa nhòm qua thấu kính ngắm vừa vận hành cơ cấu con quay hồi chuyển để nâng và điều chỉnh xác con nai đung đưa trước mõm Fenrir vẫn vô cùng gian nan. Ngay khoảnh khắc chúng tôi căn chỉnh miếng mồi vào đúng hướng thoát hiểm, Fenrir liền điên cuồng lao theo, sải những bước chân thần tốc phóng vụt khỏi mê cung rễ cây và lao thẳng ra cánh rừng đại thụ bạt ngàn quanh Cây Rễ Trời Ygminsul.
 
-Lần thứ hai—và cũng là lần cuối cùng trong đời—tôi hoàn toàn chết lặng trước vẻ uy nghi tráng lệ của cội đại thụ ấy. Ánh hoàng hôn buông xuống nhuộm đỏ rực từng phiến lá trong sắc lửa bập bùng, khiến tán cây khổng lồ trông tựa như bầu trời cao xanh sắp sửa tuôn trào một trận mưa lửa thiêu đốt nhân gian.
+Lần thứ hai, và cũng là lần cuối cùng trong đời, tôi hoàn toàn chết lặng trước vẻ uy nghi tráng lệ của cội đại thụ ấy. Ánh hoàng hôn buông xuống nhuộm đỏ rực từng phiến lá trong sắc lửa bập bùng, khiến tán cây khổng lồ trông tựa như bầu trời cao xanh sắp sửa tuôn trào một trận mưa lửa thiêu đốt nhân gian.
 
 <hr class="scene-break"/>
 

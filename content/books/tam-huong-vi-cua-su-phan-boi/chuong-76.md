@@ -126,7 +126,7 @@ Tôi thừa hiểu việc tiếp tục đôi co với một kẻ sùng đạo nh
 
   
 
-Tôi phải mất thêm tròn hai giờ đồng hồ kiên trì nữa—lúc này bóng đêm đã tàn tạ đến mức ánh bình minh phương đông gần như sắp sửa xé toang màn sương—mới có thể hoàn thiện chuẩn xác một phần duy nhất của món **Thư gửi trong chai**.
+Tôi phải mất thêm tròn hai giờ đồng hồ kiên trì nữa, lúc này bóng đêm đã tàn tạ đến mức ánh bình minh phương đông gần như sắp sửa xé toang màn sương, mới có thể hoàn thiện chuẩn xác một phần duy nhất của món **Thư gửi trong chai**.
 
   
 

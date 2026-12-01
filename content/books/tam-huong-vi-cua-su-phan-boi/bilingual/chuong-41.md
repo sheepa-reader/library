@@ -142,7 +142,7 @@
 
 <p class="para-en">“Only the dead,” he said, as if that somehow made it better. “Shepherd tricked the people of Ryespur to leave their dead in closed-off mines. Antony’s people pretend to feed theirs to pigs but send them here instead. Even I have my ways at the crematorium in Ranch. But it’s the only way to keep the cycle going.”</p>
 
-<p class="para-vi-sub">“Chính là chúng ta.” “Các người đem đồng loại đến đây làm vật tế cho nó ăn thịt sao?” Cổ họng tôi nghẹn đắng vì kinh tởm. “Chỉ những người đã tạ thế mà thôi,” ông già trầm giọng đáp, như thể lời phân bua ấy có thể gột rửa bớt phần nào tội lỗi tày trời. “Shepherd lừa gạt dân chúng Ryespur đem thi thể người thân an táng trong những mỏm mỏ quặng bỏ hoang bị niêm phong. Người của Don Antony ở Semoli thì vờ vịt gom xác chết làm thức ăn cho gia súc nhưng thực chất lại bí mật vận chuyển toàn bộ ra sa mạc này. Ngay cả ta cũng có phương thức riêng tại lò hỏa táng hoàng gia ở Ranch. Nhưng đó là con đường duy nhất để duy trì vòng tuần hoàn ma thuật cho toàn cõi thế gian.” “Hài cốt của hai người mẹ tôi… liệu có đang nằm vất vưởng đâu đó ngoài bãi tha ma này không?”</p>
+<p class="para-vi-sub">“Chính là chúng ta.” “Các người đem đồng loại đến đây làm vật tế cho nó ăn thịt sao?”  “Chỉ những người đã tạ thế mà thôi,” ông già trầm giọng đáp, như thể lời phân bua ấy có thể gột rửa bớt phần nào tội lỗi tày trời. “Shepherd lừa gạt dân chúng Ryespur đem thi thể người thân an táng trong những mỏm mỏ quặng bỏ hoang bị niêm phong. Người của Don Antony ở Semoli thì vờ vịt gom xác chết làm thức ăn cho gia súc nhưng thực chất lại bí mật vận chuyển toàn bộ ra sa mạc này. Ngay cả ta cũng có phương thức riêng tại lò hỏa táng hoàng gia ở Ranch. Nhưng đó là con đường duy nhất để duy trì vòng tuần hoàn ma thuật cho toàn cõi thế gian.” “Hài cốt của hai người mẹ tôi… liệu có đang nằm vất vưởng đâu đó ngoài bãi tha ma này không?”</p>
 
 <p class="para-en">“Are my moms out here somewhere?” Cutler turned to face me. “I wouldn’t do that.”</p>
 
@@ -172,7 +172,7 @@
 
 <p class="para-vi-sub">“Bằng phương cách nào cơ chứ? Chỉ vì tôi xuất thân là một Đồ Tể nên tôi có tài nghệ cắt bỏ những khối u ác tính sao? Chỉ vì ông nhìn thấy ảo cảnh quái quỷ ấy qua món Điểu sư chiên Thấu thị ư?” Những danh xưng Đại công thức lúc này nghe chẳng khác nào những lời nguyền rủa cay độc vang vọng bên tai tôi.</p>
 
-<p class="para-en">“No. Shep might think the black hole in time is a sign of calamity, but I think you discover something that changes everything. I think you find the way. It’s no coincidence the Empheron appears from a hole in the ground here.”</p>
+<p class="para-en">“No. Shep might think the black hole in time is a sign of calamity, but I think you discover something that changes everything. I think you find the way. It’s no coincidence Cự Thú Empheron appears from a hole in the ground here.”</p>
 
 <p class="para-vi-sub">“Không! Shep có thể thiển cận ngỡ rằng khoảng mù thời gian là dấu hiệu của ngày tàn cục, nhưng ta tin rằng mi sẽ khai phá ra một thứ kỳ tích làm đảo lộn toàn bộ trật tự thế giới! Ta tin mi sẽ tìm ra con đường cứu rỗi. Tuyệt đối không phải ngẫu nhiên mà quái thú Empheron lại chọn đúng cái hố sâu tử địa nơi đây để trồi lên mặt đất!”</p>
 

@@ -38,7 +38,7 @@
 - Lực lượng khởi nghĩa **Bầy Đàn** kịch chiến cùng Quân đội Hoàng gia Panchon tại **Trận Chiến Cánh Đồng Cỏ Cao lần thứ hai**.
 
     
-- Paprick Bessa tự tay hạ sát tên bạo chúa Vua Fennel III Panchon.
+- Paprick Bessa tự tay hạ sát tên bạo chúa Vua Fennell Panchon.
 
     
 - Tân Panchon đơn phương tuyên bố thành lập quốc gia độc lập ly khai dưới sự trị vì của Nữ hoàng Zesta Panchon.
@@ -47,7 +47,7 @@
 
 ## **Năm 344 N.K.**
 
-  - Mahogani thuộc gia tộc Vicson được bổ nhiệm làm Quyền Chủ tịch lâm thời của quốc gia Herdland.
+  - Mahogani thuộc gia tộc Victsoan được bổ nhiệm làm Quân chủ lâm thời của quốc gia Herdland.
 
     
 - Herdland chính thức tuyên chiến với Tân Panchon.
@@ -71,7 +71,7 @@
   - Lệnh ngừng bắn chính thức được ký kết, đình chỉ chiến sự giữa Herdland và Tân Panchon. Thời kỳ lịch sử Cuộc Cách Mạng chính thức khép lại.
 
     
-- Chiến binh lính khẩu lệnh trẻ tuổi Hili Duelon bị mưu sát bí ẩn tại **khu Trại Nhốt Pen**.
+- Chiến binh lính hô lệnh trẻ tuổi Hili Duelon bị mưu sát bí ẩn tại **khu Trại Nhốt Pen**.
 
   
 

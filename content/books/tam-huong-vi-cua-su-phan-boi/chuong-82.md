@@ -18,7 +18,7 @@ Nếu là vài tuần trước, có lẽ tôi đã ngần ngại không nỡ ra 
 
   
 
-Dẫu vậy, tôi thừa hiểu mình chẳng thể nào duy trì trạng thái thần thánh này mãi mãi. Tôi lao vút theo một tên kiểm lâm đang hoảng loạn và tóm gọn hắn ngay giữa không trung—hệt như cái cách Phu nhân Garuda từng quắp lấy tôi—cẩn thận ghìm lực tay để không bóp nát bấy cơ thể hắn ngay lập tức. Dùng ngón tay cái và ngón trỏ khổng lồ, tôi lạnh lùng vặn đứt cổ hắn rồi vứt phắt cái xác sang một bên, cảm nhận thân thể hắn mềm oặt rơi rụng xuống. Trong khi máu tươi nhỏ giọt ròng ròng trên mu bàn tay, tôi nhanh tay giật lấy chiếc ba lô đựng súng bắn cáp trusser và toàn bộ trang thiết bị leo trèo khỏi lưng cái xác trước khi nó đổ rạp xuống bụi rậm.
+Dẫu vậy, tôi thừa hiểu mình chẳng thể nào duy trì trạng thái thần thánh này mãi mãi. Tôi lao vút theo một tên kiểm lâm đang hoảng loạn và tóm gọn hắn ngay giữa không trung, hệt như cái cách Phu nhân Garuda từng quắp lấy tôi, cẩn thận ghìm lực tay để không bóp nát bấy cơ thể hắn ngay lập tức. Dùng ngón tay cái và ngón trỏ khổng lồ, tôi lạnh lùng vặn đứt cổ hắn rồi vứt phắt cái xác sang một bên, cảm nhận thân thể hắn mềm oặt rơi rụng xuống. Trong khi máu tươi nhỏ giọt ròng ròng trên mu bàn tay, tôi nhanh tay giật lấy chiếc ba lô đựng súng bắn cáp trusser và toàn bộ trang thiết bị leo trèo khỏi lưng cái xác trước khi nó đổ rạp xuống bụi rậm.
 
   
 
@@ -50,7 +50,7 @@ Tâm can tôi cồn cào như lửa đốt, khao khát muốn biết thế giớ
 
   
 
-Sự căng thẳng xoắn chặt lấy dạ dày tôi khi một luồng suy nghĩ đen tối bất chợt giáng xuống: *Feng hoàn toàn có thể là kẻ đã nhúng tay vào việc thao túng **ớt ma thuật kiểm soát tâm trí - Đại công thức 5**.* Toàn bộ màn kịch tao ngộ này rất có thể chỉ là một cái bẫy tinh vi được dàn dựng để điều khiển tôi chạy lòng vòng khắp Đế quốc phục vụ cho dã tâm của Glayd Eto. Liệu lúc này cô ấy có đang bắt tay hợp lực cùng Glayd và Phu nhân Garuda, xua quân đoàn quái thú Emphon của riêng mình kéo về Ranch để tiêu diệt Cori hay không?
+Sự căng thẳng xoắn chặt lấy dạ dày tôi khi một luồng suy nghĩ đen tối bất chợt giáng xuống: *Feng hoàn toàn có thể là kẻ đã nhúng tay vào việc thao túng **ớt ma thuật kiểm soát tâm trí**.* Toàn bộ màn kịch tao ngộ này rất có thể chỉ là một cái bẫy tinh vi được dàn dựng để điều khiển tôi chạy lòng vòng khắp Đế quốc phục vụ cho dã tâm của Glayd Eto. Liệu lúc này cô ấy có đang bắt tay hợp lực cùng Glayd và Phu nhân Garuda, xua quân đoàn quái thú Emphon của riêng mình kéo về Ranch để tiêu diệt Cori hay không?
 
   
 

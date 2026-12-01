@@ -42,7 +42,7 @@
 
 <p class="para-en">“Not a lick,” she responded, her expression sour. There wasn’t much Cori didn’t know about in Ranch these days—that was another change, of a sort. Laven and I had gone off to war, becoming more like icons of the Revolution than leaders. Cori, who’d stayed behind against her will, had evolved into something else entirely.</p>
 
-<p class="para-vi-sub">“Chẳng biết một mống,” cô đáp, nét mặt chua chát. Dạo gần đây ở Ranch chẳng có mấy chuyện lọt qua được mắt Cori: đó cũng là một sự đổi thay, theo một cách nào đó. Laven và tôi đã dấn thân vào chiến trận, dần trở thành biểu tượng của cuộc Cách mạng hơn là những nhà lãnh đạo thực thụ. Cori, người từng phải ở lại hậu phương ngoài ý muốn, nay đã chuyển mình thành một con người hoàn toàn khác biệt.</p>
+<p class="para-vi-sub">“Chẳng biết một chút gì,” cô đáp, nét mặt chua chát. Dạo gần đây ở Ranch chẳng có mấy chuyện lọt qua được mắt Cori: đó cũng là một sự đổi thay, theo một cách nào đó. Laven và tôi đã dấn thân vào chiến trận, dần trở thành biểu tượng của cuộc Cách mạng hơn là những nhà lãnh đạo thực thụ. Cori, người từng phải ở lại hậu phương ngoài ý muốn, nay đã chuyển mình thành một con người hoàn toàn khác biệt.</p>
 
 <p class="para-en">“Crooked Rish only said it was urgent,” Laven added.</p>
 
@@ -198,7 +198,7 @@
 
 <p class="para-en">Rish and Semary led us around the body to the crown of his head, where his short hair had been shaved. I was too angry to manage a sigh, but I felt the slightest relief. Hili’s hair wasn’t this short. This was someone else in my brigade. I considered the black yellers with short hair, until I saw why they’d led me here. Carved into the skull itself was something hauntingly familiar: two butcher’s cleavers crossed above a campfire, encircled by a thin line.</p>
 
-<p class="para-vi-sub">Rish và Semary dẫn chúng tôi vòng qua thi thể đến đỉnh đầu nạn nhân, nơi mái tóc ngắn của anh đã bị cạo nhẵn. Tôi quá giận dữ đến mức không buồn thở dài, nhưng trong lòng lại dấy lên một tia nhẹ nhõm mong manh nhất. Tóc của Hili không ngắn thế này. Đây là một người khác trong lữ đoàn của tôi. Tôi điểm lại những lính hô lệnh có mái tóc ngắn, cho đến khi nhận ra lý do họ dẫn tôi tới đây. Khắc ngay vào xương sọ là một hình ảnh quen thuộc đến ám ảnh: hai con dao phay đồ tể bắt chéo phía trên một đống lửa trại, bao quanh bởi một đường viền mỏng.</p>
+<p class="para-vi-sub">Rish và Semary dẫn chúng tôi vòng qua thi thể đến đỉnh đầu nạn nhân, nơi mái tóc ngắn của anh đã bị cạo nhẵn. Tôi quá giận dữ đến mức không buồn thở dài, nhưng trong lòng lại dấy lên một tia nhẹ nhõm mong manh nhất. Tóc của Hili không ngắn thế này. Đây là một người khác trong lữ đoàn của tôi. Tôi điểm lại những lính hô lệnh da đen có mái tóc ngắn, cho đến khi nhận ra lý do họ dẫn tôi tới đây. Khắc ngay vào xương sọ là một hình ảnh quen thuộc đến ám ảnh: hai con dao phay đồ tể bắt chéo phía trên một đống lửa trại, bao quanh bởi một đường viền mỏng.</p>
 
 <p class="para-en">Laven, Cori, and I all made quick eye contact. That night the Academy House, my restaurant, was set to reopen its doors for the first time since the Revolution, and what was stamped on every menu, napkin, and to-go box? The same symbol.</p>
 
@@ -242,7 +242,7 @@
 
 <p class="para-en">“Now,” I said, turning back to the Servers. “The badge delegation and half the starving Cabinet are supposed to eat at my restaurant tonight. I have a staff to prepare. May I go?”</p>
 
-<p class="para-vi-sub">“Bây giờ,” tôi nói, quay lại phía các Nghị viên. “Phái đoàn Đế quốc Badgeboar và phân nửa Nội các đang đói lả dự kiến sẽ dùng bữa tại nhà hàng của tôi tối nay. Tôi còn cả một đội ngũ nhân viên cần chuẩn bị. Tôi đi được chưa?”</p>
+<p class="para-vi-sub">“Bây giờ,” tôi nói, quay lại phía các Nghị viên. “Phái đoàn Đế quốc Badgeboar và phân nửa Nội các chết tiệt dự kiến sẽ dùng bữa tại nhà hàng của tôi tối nay. Tôi còn cả một đội ngũ nhân viên cần chuẩn bị. Tôi đi được chưa?”</p>
 
 <p class="para-en">With all the disdain befitting of his position, Rish waved a hand. “Yes, Chef.” *   *   *</p>
 
@@ -272,7 +272,7 @@
 
 <p class="para-vi-sub">Đồ Tể mân mê chiếc nĩa, vẻ ngập ngừng: “Với trường hợp của Sữa Xám thì đúng, theo như tôi biết. Nhưng không phải mọi quái thú Emphon đều chịu ăn các Đại công thức, và lượng nguyên liệu cần thiết để đạt được bất kỳ kết quả rõ rệt nào đều đắt đỏ đến mức không tưởng. Chúng tôi vẫn chưa thử nghiệm hết mọi thứ.”</p>
 
-<p class="para-en">A sudden thought strikes the archivist. “Are you—is this responsible for the Empheron?”</p>
+<p class="para-en">A sudden thought strikes the archivist. “Are you, is this responsible for Cự Thú Empheron?”</p>
 
 <p class="para-vi-sub">Một ý nghĩ chợt lóe lên trong đầu nữ lưu trữ viên: “Có phải anh… chuyện này có phải là nguồn cơn tạo ra Empheron không?”</p>
 

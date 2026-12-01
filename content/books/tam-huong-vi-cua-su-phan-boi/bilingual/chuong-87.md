@@ -94,7 +94,7 @@
 
 <p class="para-en">“You mean she knew about the Chili Control all the way back then?”</p>
 
-<p class="para-vi-sub">“Ý cô là bà ấy đã sớm tường tận về món **ớt ma thuật kiểm soát tâm trí - Đại công thức 5** từ tận thời điểm đó sao?” tôi giật mình hỏi lại.</p>
+<p class="para-vi-sub">“Ý cô là bà ấy đã sớm tường tận về món **ớt ma thuật kiểm soát tâm trí** từ tận thời điểm đó sao?” tôi giật mình hỏi lại.</p>
 
 <p class="para-en">“Yes, Chef.”</p>
 

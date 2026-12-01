@@ -2,7 +2,7 @@
 
 # 73 LÊN LỊCH NGÀY CƯỚI
 
-ĐỒ TỂ HẲN PHẢI nhận ra niềm hy vọng đang tuôn trào trong đôi mắt của nữ lưu trữ viên. Chỉ bằng một cử động phất tay nhẹ nhàng, anh giải tỏa uy lực của **ớt ma thuật kiểm soát tâm trí - Đại công thức 5** trên người cô rồi cất lời: “Lau nước mắt đi. Tôi đã sớm nói với cô rằng anh ta vẫn còn sống rồi cơ mà.”
+ĐỒ TỂ HẲN PHẢI nhận ra niềm hy vọng đang tuôn trào trong đôi mắt của nữ lưu trữ viên. Chỉ bằng một cử động phất tay nhẹ nhàng, anh giải tỏa uy lực của **ớt ma thuật kiểm soát tâm trí** trên người cô rồi cất lời: “Lau nước mắt đi. Tôi đã sớm nói với cô rằng anh ta vẫn còn sống rồi cơ mà.”
 
 “Hiện tại anh ấy đang ở phương trời nào?” nữ lưu trữ viên nén xúc động hỏi dồn.
 
@@ -54,7 +54,11 @@ Tôi âu yếm nắm lấy bàn tay Cori, nhẹ nhàng xoay tròn chiếc nhẫn
 
 ✦  ✦  ✦
 
-“Tôi chỉ đơn thuần vừa tìm lại được niềm hân hoan thuần khiết trong tình yêu mà thôi,” nữ lưu trữ viên đáp lại bằng một vẻ thành kính sâu sắc đến mức khiến Đồ Tể phải khẽ thở dài ngán ngẩm. Cho đến thời điểm vị Nữ hoàng mới của Đế quốc chính thức ban bố lệnh đình chiến và hòa ước được chuyển tới phòng tuyến biên giới, Laven cùng cự quái Atlas đã hội quân cùng tộc người thảo mộc Drue để trợ lực cho phong trào ly khai của các lãnh bang phương bắc. Thủ lĩnh Nidari cùng Hội đồng bộ tộc Drue đã bỏ phiếu đồng thuận tha mạng cho Laven khi những chứng cứ xác thực về tội ác bạo hành của Scalen đối với Atlas được phơi bày ra ánh sáng, thế nhưng Feng, bất chấp sự thật chính tay cô đã hạ sát cả hai người phụ huynh tội lỗi của mình, vẫn tuyệt đối không chịu mở lòng tha thứ cho Laven vì đã nhúng tay vào cái chết của Scalen. Mối hận thù dai dẳng ấy có vẻ sẽ kéo dài tương đương với cơn giận dữ nghiệt ngã mà Vanil trút lên đầu tôi. Chẳng có gì đáng kinh ngạc khi cô dứt khoát lựa chọn ở lại đại đô thị Ranch thay vì trở về Ryespur, nơi những người dân phương bắc vẫn đang mòn mỏi ngóng chờ sự dẫn dắt của cô.
+“Tôi chỉ đơn thuần vừa tìm lại được niềm hân hoan thuần khiết trong tình yêu mà thôi,” nữ lưu trữ viên đáp lại bằng một vẻ thành kính sâu sắc đến mức khiến Đồ Tể phải khẽ thở dài ngán ngẩm.
+
+✦  ✦  ✦
+
+Cho đến thời điểm vị Nữ hoàng mới của Đế quốc chính thức ban bố lệnh đình chiến và hòa ước được chuyển tới phòng tuyến biên giới, Laven cùng cự quái Atlas đã hội quân cùng tộc người thảo mộc Drue để trợ lực cho phong trào ly khai của các lãnh bang phương bắc. Thủ lĩnh Nidari cùng Hội đồng bộ tộc Drue đã bỏ phiếu đồng thuận tha mạng cho Laven khi những chứng cứ xác thực về tội ác bạo hành của Scalen đối với Atlas được phơi bày ra ánh sáng, thế nhưng Feng, bất chấp sự thật chính tay cô đã hạ sát cả hai người phụ huynh tội lỗi của mình, vẫn tuyệt đối không chịu mở lòng tha thứ cho Laven vì đã nhúng tay vào cái chết của Scalen. Mối hận thù dai dẳng ấy có vẻ sẽ kéo dài tương đương với cơn giận dữ nghiệt ngã mà Vanil trút lên đầu tôi. Chẳng có gì đáng kinh ngạc khi cô dứt khoát lựa chọn ở lại đại đô thị Ranch thay vì trở về Ryespur, nơi những người dân phương bắc vẫn đang mòn mỏi ngóng chờ sự dẫn dắt của cô.
 
 Đó quả thực là một bối cảnh hỗn mang kỳ lạ để chuẩn bị cho một ngày vui trọng đại.
 

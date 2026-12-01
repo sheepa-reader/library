@@ -158,7 +158,7 @@
 
 <p class="para-en">“Lish,” he said. “I’m pretty sure the drue are using this in the werephon greater, and—”</p>
 
-<p class="para-vi-sub">“Tôi dám cá chắc chắn rằng tộc người thảo mộc Drue đang sử dụng thứ đạm thực vật này để làm chất dẫn trong Đại công thức bánh cuộn Werephon biến hình của bọn họ,” Laven tiếp tục phân tích, “và…”</p>
+<p class="para-vi-sub">“Tôi dám cá chắc chắn rằng tộc người thảo mộc Drue đang sử dụng thứ đạm thực vật này để làm chất dẫn trong Đại công thức ấy biến hình của bọn họ,” Laven tiếp tục phân tích, “và…”</p>
 
 <p class="para-en">“Where is what greater?” I interrupted, confused.</p>
 
@@ -222,7 +222,7 @@
 
 <p class="para-en">“Grilled Steak Fries?” Laven clarified. “There’s a throwback.”</p>
 
-<p class="para-vi-sub">“Ý em là món Bít tết khoai tây chiên - Đại công thức 4 ư?” Laven sáng mắt reo lên xác nhận. “Quả là một ý tưởng thiên tài gợi nhớ lại quá khứ hào hùng!”</p>
+<p class="para-vi-sub">“Ý em là món Bít tết khoai tây chiên ư?” Laven sáng mắt reo lên xác nhận. “Quả là một ý tưởng thiên tài gợi nhớ lại quá khứ hào hùng!”</p>
 
 <p class="para-en">I was about to respond when Cori’s head snapped up from the tree the roots they were examining. “What was that?”</p>
 

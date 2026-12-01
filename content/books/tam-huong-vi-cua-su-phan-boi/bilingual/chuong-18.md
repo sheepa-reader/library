@@ -176,7 +176,7 @@
 
 <p class="para-vi-sub">“Nói với tôi chuyện gì?”</p>
 
-<p class="para-en">“When you asked me what using Foresight Fried Gryphon is like, I knew the answer. Did you ever stop to wonder what I might’ve seen? Something that ensured I never used it again: my own death. At the hands of a monster called the Empheron while you fought to protect me. As. A. Sourcerer.”</p>
+<p class="para-en">“When you asked me what using Foresight Fried Gryphon is like, I knew the answer. Did you ever stop to wonder what I might’ve seen? Something that ensured I never used it again: my own death. At the hands of a monster called Cự Thú Empheron while you fought to protect me. As. A. Sourcerer.”</p>
 
 <p class="para-vi-sub">“Khi mày hỏi ta cảm giác lúc dùng món Điểu sư chiên Thấu thị ra sao, ta đã biết rõ câu trả lời. Có bao giờ mày khựng lại để tự hỏi ta đã nhìn thấy điều gì chưa? Thứ đã khiến ta thề không bao giờ đụng vào nó lần nữa: cái chết của chính bản thân ta. Dưới tay một quái thú mang tên Empheron trong lúc mày chiến đấu để bảo vệ ta. Với tư cách là một Nguyên thuật sư.”</p>
 

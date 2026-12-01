@@ -26,7 +26,7 @@
 
 <p class="para-en">“Prove you can have the effects of two greaters at once. You clearly don’t need to eat to use greaters anymore, even if you aren’t using sourcery. So prove it. Use Voice Vindaloo to tell me to stand up while you use Emphon Tartare to burst your knuckles.”</p>
 
-<p class="para-vi-sub">Cô và Viện trưởng Dyl từng dày công nghiên cứu về cơ chế của phép Tăng cường ma thuật, thế nhưng khái niệm dung hợp này—nếu thực sự tồn tại—lại quá đỗi dị biệt và xa lạ so với mọi quy chuẩn huyền học trong thế giới ẩm thực. Với tư cách một Lưu trữ viên Pháp luật, cô có nghĩa vụ thiêng liêng phải báo cáo sự thật chấn động này lại cho phụ thân nuôi của mình.</p>
+<p class="para-vi-sub">Cô và Viện trưởng Dyl từng dày công nghiên cứu về cơ chế của phép Tăng cường ma thuật, thế nhưng khái niệm dung hợp này, nếu thực sự tồn tại, lại quá đỗi dị biệt và xa lạ so với mọi quy chuẩn huyền học trong thế giới ẩm thực. Với tư cách một Lưu trữ viên Pháp luật, cô có nghĩa vụ thiêng liêng phải báo cáo sự thật chấn động này lại cho phụ thân nuôi của mình.</p>
 
 <p class="para-en">He sighs. “There are like five different reasons why I can’t do that.”</p>
 
@@ -34,7 +34,7 @@
 
 <p class="para-en">“Why not?”</p>
 
-<p class="para-vi-sub">“Chứng minh hàm lượng năng lượng ma thuật Endurium bên trong cơ thể tôi sao?” Đồ Tể kín đáo đảo mắt nhìn quanh căn lều tác chiến. “Cô có nhìn thấy bất kỳ dụng cụ đo lường ẩm thực giả kim nào trong căn phòng dã chiến này không? Hay là cô định đích thân ra ngoài săn tìm về đây cho tôi một quả trứng Điểu sư khác để đập ra làm mồi?” “Hãy chứng minh rằng cơ thể anh đủ sức chịu đựng được hiệu ứng ma thuật của hai Đại công thức cùng lúc! Rõ ràng giờ đây anh chẳng cần ăn uống gì mà vẫn có thể tùy nghi kích hoạt Đại công thức theo ý muốn, dẫu cho bản thân anh không hề sử dụng đến Nguyên thuật đi chăng nữa. Vậy thì phô diễn uy lực cho tôi xem đi! Hãy dùng **ớt ma thuật kiểm soát tâm trí - Đại công thức 5** cưỡng ép tôi phải đứng bật dậy, trong khi tay kia dùng **Thịt băm Emphon - Đại công thức 3** để bộc phát tốc độ phản xạ làm nổ tung các đốt ngón tay của anh xem nào!”</p>
+<p class="para-vi-sub">“Chứng minh hàm lượng năng lượng ma thuật Endurium bên trong cơ thể tôi sao?” Đồ Tể kín đáo đảo mắt nhìn quanh căn lều tác chiến. “Cô có nhìn thấy bất kỳ dụng cụ đo lường ẩm thực giả kim nào trong căn phòng dã chiến này không? Hay là cô định đích thân ra ngoài săn tìm về đây cho tôi một quả trứng Điểu sư khác để đập ra làm mồi?” “Hãy chứng minh rằng cơ thể anh đủ sức chịu đựng được hiệu ứng ma thuật của hai Đại công thức cùng lúc! Rõ ràng giờ đây anh chẳng cần ăn uống gì mà vẫn có thể tùy nghi kích hoạt Đại công thức theo ý muốn, dẫu cho bản thân anh không hề sử dụng đến Nguyên thuật đi chăng nữa. Vậy thì phô diễn uy lực cho tôi xem đi! Hãy dùng **ớt ma thuật kiểm soát tâm trí** cưỡng ép tôi phải đứng bật dậy, trong khi tay kia dùng **Thịt băm Emphon - Đại công thức 3** để bộc phát tốc độ phản xạ làm nổ tung các đốt ngón tay của anh xem nào!”</p>
 
 <p class="para-en">“For one, I can only recreate the effect of recipes that exist, and that isn’t one of them. But mostly because greater fusion doesn’t work that way. You can’t just combine any two greaters and get a fusion.”</p>
 
@@ -66,7 +66,7 @@
 
 <p class="para-en">Smoke billows from the camp’s war kitchens, clouding the late-afternoon sun. To the south, gryphon squawk and people shout. The occasional sounds of battle drift on the wind, but the camp itself is unnervingly still. When she’d been ushered through the previous evening, people moved in all directions. Now, only the yeller and the Butcher offer company. And what inspiring company that is.</p>
 
-<p class="para-vi-sub">Từng cột khói đen đặc cuồn cuộn bốc lên từ những gian bếp dã chiến của doanh trại, che khuất vầng thái dương buổi chiều muộn đang dần lụi tàn. Về phía nam, tiếng rít xé gió của bầy Điểu sư cùng tiếng gào thét hỗn loạn của binh lính vọng lại vang dội. Âm thanh đẫm máu của chiến trận lơ lửng trong gió rít, thế nhưng nội khu doanh trại lúc này lại tĩnh lặng đến rợn người. Khi cô bị áp giải qua đây vào tối hôm trước, dòng người vũ trang vẫn còn di chuyển náo nhiệt khắp mọi hướng. Giờ đây, chỉ còn lại người lính khẩu lệnh đứng gác cùng Đồ Tể làm bạn đồng hành với cô. *Quả là một sự hiện diện đầy mỉa mai và đáng sợ.*</p>
+<p class="para-vi-sub">Từng cột khói đen đặc cuồn cuộn bốc lên từ những gian bếp dã chiến của doanh trại, che khuất vầng thái dương buổi chiều muộn đang dần lụi tàn. Về phía nam, tiếng rít xé gió của bầy Điểu sư cùng tiếng gào thét hỗn loạn của binh lính vọng lại vang dội. Âm thanh đẫm máu của chiến trận lơ lửng trong gió rít, thế nhưng nội khu doanh trại lúc này lại tĩnh lặng đến rợn người. Khi cô bị áp giải qua đây vào tối hôm trước, dòng người vũ trang vẫn còn di chuyển náo nhiệt khắp mọi hướng. Giờ đây, chỉ còn lại người lính hô lệnh đứng gác cùng Đồ Tể làm bạn đồng hành với cô. *Quả là một sự hiện diện đầy mỉa mai và đáng sợ.*</p>
 
 <p class="para-en">A few steps ahead of her, the Butcher begins to disrobe and fold his clothes nicely.</p>
 
@@ -100,7 +100,7 @@
 
 <p class="para-vi-sub">Cuối cùng, cô cũng tiếp cận được đống đổ nát hoang tàn của Học viện Ẩm thực Hoàng gia và lập tức hướng thẳng về phía cầu thang chính dẫn lên tháp. Trong tình trạng thể lực kiệt quệ hiện tại, mỗi tầng lầu bằng đá đều tựa như một ngọn núi hiểm trở bất khả thi. Giá như chiếc thang máy vận chuyển thực phẩm bên trong vách tường vẫn còn vận hành, cô đã mạo hiểm dùng đến nó; thế nhưng sự tàn phá nặng nề của chiến hỏa đã biến trục thang máy thành một cái bẫy chết người rỗng tuếch. Dù đang tuyệt vọng cùng cực, cô cũng không phải là một kẻ ngốc nghếch tìm đường chết.</p>
 
-<p class="para-en">She reaches the Academy’s ruin and makes for the central staircase. In her state, each flight seems impossible. Were it still operable, she’d have taken the dumbwaiter, but the damage to the building rendered it a liability. Desperate as she is, she’s no fool. Break, flight, break, flight. The seemingly endless rhythm of her climb sees evening then darkness creep into the exterior windows. By the time she reaches the seventeenth floor, the sounds of fighting have halted. Has the Butcher’s army pushed back the Empheron’s vanguard or is the gate lost before the host even arrives?</p>
+<p class="para-en">She reaches the Academy’s ruin and makes for the central staircase. In her state, each flight seems impossible. Were it still operable, she’d have taken the dumbwaiter, but the damage to the building rendered it a liability. Desperate as she is, she’s no fool. Break, flight, break, flight. The seemingly endless rhythm of her climb sees evening then darkness creep into the exterior windows. By the time she reaches the seventeenth floor, the sounds of fighting have halted. Has the Butcher’s army pushed back Cự Thú Empheron’s vanguard or is the gate lost before the host even arrives?</p>
 
 <p class="para-vi-sub">*Nghỉ chân, leo tiếp, thở dốc, rồi lại leo.* Nhịp điệu tra tấn tưởng chừng như vô tận của đôi chân trèo thang chứng kiến ánh hoàng hôn đỏ rực dần tắt lịm, nhường chỗ cho màn đêm đen kịt len lỏi qua từng ô cửa sổ vỡ nát. Vào thời điểm cô lê lết bước lên đến tầng mười bảy, những âm thanh giao tranh ác liệt ngoài thành phố đã hoàn toàn dừng bặt. Liệu đội quân phiến loạn của Đồ Tể đã đẩy lùi thành công cánh quân tiên phong của quái thú Empheron, hay những cánh cổng thành kiên cố đã chính thức thất thủ trước cả khi đại quân diệt thế kịp kéo tới?</p>
 
@@ -190,7 +190,7 @@
 
 <p class="para-en">Before the archivist or the former dean can run, he says, “DON’T MOVE,” and both stop in place. “It’s been a long time, Dyl,” he continues. “Last time I saw you was, what, my wedding day?”</p>
 
-<p class="para-vi-sub">Trước khi nữ lưu trữ viên hay cựu Viện trưởng kịp có phản xạ tháo chạy, anh ta lạnh lùng cất lời: “ĐỨNG YÊN TẠI CHỖ.” Mệnh lệnh ma thuật từ **ớt ma thuật kiểm soát tâm trí - Đại công thức 5** lập tức giáng xuống, phong tỏa toàn bộ hệ thần kinh khiến cả hai người họ đông cứng như tượng đá. “Đã lâu không hội ngộ, Viện trưởng Dyl,” Đồ Tể tiếp tục sải bước lại gần. “Lần cuối cùng tôi có vinh hạnh diện kiến ông là vào ngày nào nhỉ? Ngày thành hôn của tôi, đúng không?”</p>
+<p class="para-vi-sub">Trước khi nữ lưu trữ viên hay cựu Viện trưởng kịp có phản xạ tháo chạy, anh ta lạnh lùng cất lời: “ĐỨNG YÊN TẠI CHỖ.” Mệnh lệnh ma thuật từ **ớt ma thuật kiểm soát tâm trí** lập tức giáng xuống, phong tỏa toàn bộ hệ thần kinh khiến cả hai người họ đông cứng như tượng đá. “Đã lâu không hội ngộ, Viện trưởng Dyl,” Đồ Tể tiếp tục sải bước lại gần. “Lần cuối cùng tôi có vinh hạnh diện kiến ông là vào ngày nào nhỉ? Ngày thành hôn của tôi, đúng không?”</p>
 
 <p class="para-en">“That sounds accurate,” they answer, unable to move otherwise.</p>
 

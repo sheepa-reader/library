@@ -2,7 +2,7 @@
 
 # 3 MỤC ĐÍCH VÀ LỜI CẦU HÔN
 
-Laven và Cori vừa bước ra ngoài đã muốn bàn luận ngay về những gì chúng tôi vừa chứng kiến, nhưng tôi đã ra hiệu cho cả hai im lặng. Thừa hiểu tính Rish, lão ắt hẳn đã bố trí tai mắt dọc từng mét đường lát đá giữa khu Trại Nhốt Pen và Nhà hàng Học viện để nghe lén. Dù rằng có rình rập thì bọn họ cũng chẳng moi móc được gì nhiều từ chúng tôi. Bản thân tôi cũng chẳng hiểu bằng cách nào hay vì sao biểu tượng nhà hàng của mình lại bị khắc lên da đầu của người lính khẩu lệnh đó. Tôi cũng hoàn toàn mù tịt việc tại sao người lính gác kia lại bị phanh thây, hay làm thế nào mà thể xác anh ta vẫn giữ nguyên kích thước khổng lồ như vậy.
+Laven và Cori vừa bước ra ngoài đã muốn bàn luận ngay về những gì chúng tôi vừa chứng kiến, nhưng tôi đã ra hiệu cho cả hai im lặng. Thừa hiểu tính Rish, lão ắt hẳn đã bố trí tai mắt dọc từng mét đường lát đá giữa khu Trại Nhốt Pen và Nhà hàng Học viện để nghe lén. Dù rằng có rình rập thì bọn họ cũng chẳng moi móc được gì nhiều từ chúng tôi. Bản thân tôi cũng chẳng hiểu bằng cách nào hay vì sao biểu tượng nhà hàng của mình lại bị khắc lên da đầu của người lính hô lệnh đó. Tôi cũng hoàn toàn mù tịt việc tại sao người lính gác kia lại bị phanh thây, hay làm thế nào mà thể xác anh ta vẫn giữ nguyên kích thước khổng lồ như vậy.
 
   
 
@@ -22,7 +22,7 @@ Cori phá vỡ bầu không khí tĩnh lặng khi chúng tôi cách Trại Nhố
 
   
 
-“Lẽ ra anh phải đến thẳng doanh trại để tìm hiểu xem người chết là ai và an ủi những lính khẩu lệnh khác, chứ không phải đi gửi một giao liên. Nhưng đoàn người Đế quốc Badgeboar sắp đến nơi rồi, anh chẳng còn chút thời gian rảnh rỗi nào cả.”
+“Lẽ ra anh phải đến thẳng doanh trại để tìm hiểu xem người chết là ai và an ủi những lính hô lệnh khác, chứ không phải đi gửi một giao liên. Nhưng đoàn người Đế quốc Badgeboar sắp đến nơi rồi, anh chẳng còn chút thời gian rảnh rỗi nào cả.”
 
   
 
@@ -38,7 +38,7 @@ Cori phá vỡ bầu không khí tĩnh lặng khi chúng tôi cách Trại Nhố
 
   
 
-“Em biết tìm sân khấu ở đâu mà,” Cori bật cười, đưa mắt nhìn tôi đầy vẻ gợi tình. “Bọn em đã tận dụng nó chán chê rồi.”
+“Em biết tìm sân khấu ở đâu mà,” Cori bật cười, đưa mắt nhìn tôi đầy vẻ gợi tình. “Hai đứa mình đã tận dụng nó chán chê rồi.”
 
   
 
@@ -114,7 +114,7 @@ Học viện Ẩm thực Hoàng gia hiện ra trước mắt khi tôi tiến l�
 
   
 
-“Chào Bếp trưởng,” một học viên cất tiếng gọi khi tôi bước qua cánh cửa chính, giọng nói đậm đặc chất phát âm kéo dài của người Thứ Phẩm. Một trong những lính khẩu lệnh của tôi vừa bị tàn sát dã man, nhưng giờ đây tôi mang trên vai trách nhiệm đối với biết bao con người đang ngước nhìn mình. Tôi cần phải giữ một nét mặt niềm nở. “Ngẩng cao đầu lên,” tôi đáp lại.
+“Chào Bếp trưởng,” một học viên cất tiếng gọi khi tôi bước qua cánh cửa chính, giọng nói đậm đặc chất phát âm kéo dài của người Thứ Phẩm. Một trong những lính hô lệnh của tôi vừa bị tàn sát dã man, nhưng giờ đây tôi mang trên vai trách nhiệm đối với biết bao con người đang ngước nhìn mình. Tôi cần phải giữ một nét mặt niềm nở. “Ngẩng cao đầu lên,” tôi đáp lại.
 
   
 
@@ -142,7 +142,7 @@ Không hề bối rối trước vẻ hung hăng của Feng, Sincera né sang m�
 
   
 
-“Đừng có bắt đầu,” tôi nói, giọng đanh thép. “Nội các triệu tập tôi, và một trong những lính khẩu lệnh của tôi vừa bị sát hại. Giờ không phải lúc…”
+“Đừng có bắt đầu,” tôi nói, giọng đanh thép. “Nội các triệu tập tôi, và một trong những lính hô lệnh của tôi vừa bị sát hại. Giờ không phải lúc…”
 
   
 
@@ -202,7 +202,7 @@ Như mọi khi, cô thốt ra cái danh xưng ấy như thể một lời chửi
 
   
 
-Kìm nén sự thôi thúc muốn tiếp tục cuộc tranh cãi không hồi kết về hệ thống phân cấp nhà hàng ưu việt hơn của Semoli, tôi chỉ khẽ gật đầu. “Cảm ơn cô, chuyên gia nếm rượu. Cần giúp gì cứ bảo tôi.”
+Kìm nén sự thôi thúc muốn tiếp tục cuộc tranh cãi không hồi kết về hệ thống phân cấp nhà hàng “ưu việt hơn” của Semoli, tôi chỉ khẽ gật đầu. “Cảm ơn cô, chuyên gia nếm rượu. Cần giúp gì cứ bảo tôi.”
 
   
 
@@ -230,7 +230,7 @@ Tôi thở dài. “Tối nay Soryl định cầu hôn. Tôi đang thấy đắn
 
   
 
-“Tôi vẫn chưa muốn mở nhà hàng đâu,” tôi thì thầm. Cái chết của người lính khẩu lệnh kia đang đè nặng lên tâm trí tôi vào thời điểm tồi tệ nhất. Tôi chỉ muốn biến mất cho xong.
+“Tôi vẫn chưa muốn mở nhà hàng đâu,” tôi thì thầm. Cái chết của người lính hô lệnh kia đang đè nặng lên tâm trí tôi vào thời điểm tồi tệ nhất. Tôi chỉ muốn biến mất cho xong.
 
   
 

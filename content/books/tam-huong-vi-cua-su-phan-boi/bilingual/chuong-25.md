@@ -18,7 +18,7 @@
 
 <p class="para-en">“Butchering a gryphon ain’t like a badgeboar, and it sure ain’t like a carnephon,” she’d said as I entered our “stables” at the Front. Most of the yellers called it the morgue, on account that nothing within arrived alive. The swamp beneath the ice-cooled tent had long become a red slush that killed the grass, and the stink still lingers in my nostrils when I think of the war.</p>
 
-<p class="para-vi-sub">“Mổ thịt một con quái thú Gryphon không giống như lợn rừng Badgeboar, và chắc chắn lại càng không giống quái thú Bò sát Carnephon,” Dì từng nói khi tôi bước vào “chuồng nuôi” của chúng tôi ở Tiền tuyến. Hầu hết những người lính khẩu lệnh đều gọi nơi đó là nhà thể xác, bởi vì chẳng có sinh vật nào đưa vào đó mà còn sống sót. Mảnh đầm lầy bên dưới tấm lều làm mát bằng băng từ lâu đã biến thành một đống bùn tuyết đỏ ngầu làm cỏ chết rụi, và mùi hôi thối ấy vẫn còn vẩn vương trong mũi tôi mỗi khi nghĩ về cuộc chiến.</p>
+<p class="para-vi-sub">“Mổ thịt một con quái thú Gryphon không giống như lợn rừng Badgeboar, và chắc chắn lại càng không giống quái thú Bò sát Carnephon,” Dì từng nói khi tôi bước vào “chuồng nuôi” của chúng tôi ở Tiền tuyến. Hầu hết những người lính hô lệnh đều gọi nơi đó là nhà thể xác, bởi vì chẳng có sinh vật nào đưa vào đó mà còn sống sót. Mảnh đầm lầy bên dưới tấm lều làm mát bằng băng từ lâu đã biến thành một đống bùn tuyết đỏ ngầu làm cỏ chết rụi, và mùi hôi thối ấy vẫn còn vẩn vương trong mũi tôi mỗi khi nghĩ về cuộc chiến.</p>
 
 <p class="para-en">Over the course of three days, she shepherded me slowly around the cadaver, which we’d bought off the Empire, taking me through each cut. When Meg had taught me the cuts of carnephon, it had been trial by fire, with our saws slicing as she explained lest we be docked on our indentures. With Auntie, my education was as methodical and academic as Chef Chikor’s Alchemic Gastronomy classes. She didn’t let me make a single cut until I could draw its shape on a blackboard and explain why the muscles overlapped and how the fat marbled.</p>
 
@@ -44,7 +44,7 @@
 
 <p class="para-vi-sub">Tôi không nói cho Feng biết, nhưng tôi chẳng mảy may bận tâm về điều đó. Thực ra, tôi hoàn toàn không mấy lo lắng về chuyện chấm điểm trận đấu ẩm thực. Tôi cần Rish kiềm chế một con bò mộng đang giận dữ theo nghĩa bóng, và đó mới là điều khiến tôi lo ngại.</p>
 
-<p class="para-en">There are things I haven’t really gotten into yet. The first is Feng’s ex-fiancée, Glayd Eto. Like Rivern Engi—Feng’s stepdad—Glayd was from the north of the Empire, the second daughter of the well-respected Apicius of the Tusktooth from the incredibly remote city of Herrinpol.</p>
+<p class="para-en">There are things I haven’t really gotten into yet. The first is Feng’s ex-fiancée, Glayd Eto. Like Rivern Engi, Feng’s stepdad, Glayd was from the north of the Empire, the second daughter of the well-respected Apicius of the Tusktooth from the incredibly remote city of Herrinpol.</p>
 
 <p class="para-vi-sub">Có những chuyện tôi vẫn chưa thực sự đi sâu vào. Đầu tiên là vị hôn thê cũ của Feng, Glayd Eto. Cũng như Rivern Engi, cha dượng của Feng, Glayd đến từ phương bắc của Đế quốc, là người con gái thứ hai của một Bậc thầy ẩm thực Apicius đáng kính của loài quái thú Tusktooth từ thành phố Herrinpol vô cùng xa xôi hẻo lánh.</p>
 
@@ -66,7 +66,7 @@
 
 <p class="para-vi-sub">Paprick thở dài: “Bé con à, nếu em cứ ngắt lời mãi thì anh sẽ chẳng bao giờ kể xong được chuyện này đâu.”</p>
 
-<p class="para-en">“You promised you’d show me all twelve one day. Kangaphon have basically gone extinct since then and the Empheron’s trying to kill us all. This might be as close as I get.”</p>
+<p class="para-en">“You promised you’d show me all twelve one day. Kangaphon have basically gone extinct since then and Cự Thú Empheron’s trying to kill us all. This might be as close as I get.”</p>
 
 <p class="para-vi-sub">“Anh đã hứa một ngày nào đó sẽ chỉ cho em thấy cả mười hai loài mà. Từ dạo đó đến giờ loài quái thú Kangaphon xem như đã tuyệt chủng, còn con Empheron thì đang lăm le giết sạch tất cả chúng ta. Đây có thể là cơ hội gần nhất để em được biết rồi.”</p>
 
@@ -98,7 +98,7 @@
 
 <p class="para-en">“There is an unspoken gamesmanship,” Feng said, nursing a hangover with a bubbling smoothie that smelled nearly as awful as Chili Control. “From the first meeting in the hallway outside the kitchen and its ritual greeting, to the presentation of the greaters, she will try to unnerve us.”</p>
 
-<p class="para-vi-sub">“Có một cuộc đấu tâm lý ngầm không ai nói ra,” Feng cất lời, vừa chữa cơn say nguội bằng một ly sinh tố sủi bọt có mùi kinh khủng gần bằng ớt ma thuật kiểm soát tâm trí - Đại công thức 5. “Từ cuộc chạm mặt đầu tiên nơi hành lang bên ngoài gian bếp cùng nghi thức chào hỏi, cho tới lúc trình bày các Đại công thức, bà ta sẽ tìm mọi cách làm chúng ta rối loạn tâm lý.”</p>
+<p class="para-vi-sub">“Có một cuộc đấu tâm lý ngầm không ai nói ra,” Feng cất lời, vừa chữa cơn say nguội bằng một ly sinh tố sủi bọt có mùi kinh khủng gần bằng ớt ma thuật kiểm soát tâm trí. “Từ cuộc chạm mặt đầu tiên nơi hành lang bên ngoài gian bếp cùng nghi thức chào hỏi, cho tới lúc trình bày các Đại công thức, bà ta sẽ tìm mọi cách làm chúng ta rối loạn tâm lý.”</p>
 
 <p class="para-en">“Ritual greeting?” I asked.</p>
 

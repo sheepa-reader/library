@@ -246,7 +246,7 @@ Riv vội vàng chen ngang trước khi cô lính kiểm lâm kịp mở miệng
 
   
 
-“Chôn cất trong các mỏm quặng mỏ ư?” Laven ngạc nhiên hỏi lại.
+“Chôn cất trong các mỏ quặng ư?” Laven ngạc nhiên hỏi lại.
 
   
 

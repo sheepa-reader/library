@@ -32,7 +32,7 @@
 
 <p class="para-vi-sub">“Tôi…” Cổ họng Yenne nghẹn đắng. *Liệu bản thân cô có thể chấp nhận điều phi lý ấy không?* Người đàn ông trước mặt chính là kẻ đã ra tay sát hại vị Thần linh tối cao trong đức tin của cô. Anh ta chính là cội nguồn của chuỗi biến cố đẫm máu đã cướp đi sinh mạng, hoặc đày đọa người đàn ông Terry yêu dấu của cô. Thế nhưng Dyl năm xưa đã cứu vớt cô thoát khỏi kiếp sống bần hàn nơi đầu đường xó chợ, trao cho cô mọi tri thức và danh phận mà cô từng mơ ước. “Sẽ ra sao nếu tôi dứt khoát tuyên bố rằng bản thân đứng về phe bọn họ?”</p>
 
-<p class="para-en">“You spend the rest of this, however long it takes to defeat the Empheron, under Vindaloo.”</p>
+<p class="para-en">“You spend the rest of this, however long it takes to defeat Cự Thú Empheron, under Vindaloo.”</p>
 
 <p class="para-vi-sub">“Vậy thì cô sẽ phải trải qua phần đời còn lại, bất kể phải tiêu tốn bao nhiêu năm tháng để hạ gục quái thú Empheron diệt thế, dưới sự thao túng kiểm soát tâm trí của món cà ri Vindaloo.”</p>
 
@@ -68,7 +68,7 @@
 
 <p class="para-vi-sub">“Tôi lựa chọn,” cô run rẩy cất tiếng, và đôi mắt Đồ Tể lập tức bừng sáng lên sắc vàng hoàng kim rực rỡ của thuật Thấu thị. “Tôi chọn…” Giờ đây trước đôi mắt nhìn thấu chân tướng ấy, mọi lời dối trá đều trở nên vô nghĩa.</p>
 
-<p class="para-en">“I choose to help you kill the Empheron,” she says.</p>
+<p class="para-en">“I choose to help you kill Cự Thú Empheron,” she says.</p>
 
 <p class="para-vi-sub">Cô nhìn thấu được trọn vẹn những nỗi đau xé lòng mà người đàn ông này từng phải oằn mình nếm trải. Cô hiểu rõ nguồn cơn vì đâu và vào thời khắc định mệnh nào anh đã buộc phải lột xác biến thành một Đồ Tể khát máu. Vì cớ gì mà muôn dân lại đồng lòng suy tôn anh là Vua Đầu Bếp thực thụ của thời đại. Dù lúc này cô vẫn chưa thể hiểu thấu trọn vẹn vì sao thiên hạ lại run rẩy thì thầm hai tiếng Kẻ Sát Thần mỗi khi bóng hình anh bước qua, thế nhưng sau tất cả những biến cố kinh thiên động địa này, chắc chắn sâu xa phải ẩn chứa một lý do vô cùng chính đáng. “Tôi lựa chọn sẽ kề vai sát cánh giúp anh tiêu diệt quái thú Empheron,” cô ngẩng cao đầu dứt khoát đáp lời. Đồ Tể khẽ gật đầu một cái đầy lạnh lùng. Anh dùng một tay bóp mạnh giật tung khoang miệng của Dyl ra, tay kia phóng thẳng lưỡi dao cưa sắc bén xuyên qua chiếc lưỡi của cựu Viện trưởng ngọt xớt tựa như đang rạch qua một khối bơ mềm. Nữ lưu trữ viên há hốc mồm thở dốc trong nỗi kinh hoàng tột độ, hai tay run rẩy nhoài người về phía phụ thân nuôi.</p>
 
@@ -152,7 +152,7 @@
 
 <p class="para-vi-sub">Và rồi Đồ Tể gạt phăng mọi sự chần chừ, cất tiếng gầm gọi một cái tên khiến một luồng buốt giá thấu xương lập tức phóng thẳng dọc sống lưng cô: “Terrago!”</p>
 
-<p class="para-en">Wildly, the archivist turns about, looking for him. But she sees only the shadow of the Empheron. Maybe he’s behind it?</p>
+<p class="para-en">Wildly, the archivist turns about, looking for him. But she sees only the shadow of Cự Thú Empheron. Maybe he’s behind it?</p>
 
 <p class="para-vi-sub">Trong cơn hoảng loạn cùng cực, Yenne quay ngoắt người lại bốn phía để tìm kiếm bóng dáng của người thương. Thế nhưng đập vào mắt cô chỉ là thân hình sừng sững của quái thú Empheron. *Liệu anh ấy có đang ẩn nấp phía sau khối thân xác hộ pháp kia chăng?*</p>
 
@@ -160,7 +160,7 @@
 
 <p class="para-vi-sub">Đúng vào thời khắc nghẹt thở ấy, một cặp mắt khổng lồ trên đỉnh đầu quái thú từ từ quay lại. Con quái thú Empheron cúi gập chiếc đầu gớm ghiếc xuống nhìn từ trên chín tầng mây, ánh nhìn sắc lẹm, u buồn và sâu thẳm tựa lưỡi dao cau. Nữ lưu trữ viên bàng hoàng nhận ra bản thân quá đỗi thân thuộc với đôi mắt chan chứa tình yêu ấy.</p>
 
-<p class="para-en">“Yenne,” the Butcher says, motioning to the monster ahead of her. “May I reintroduce you to Sovereign Terrago Panchon, otherwise known as the Empheron.”</p>
+<p class="para-en">“Yenne,” the Butcher says, motioning to the monster ahead of her. “May I reintroduce you to Sovereign Terrago Panchon, otherwise known as Cự Thú Empheron.”</p>
 
 <p class="para-vi-sub">“Yenne,” Đồ Tể trầm giọng cất lời, đưa tay chỉ thẳng về phía con cự thú diệt thế đang lừng lững ngự trị trước mắt cô. “Để tôi trân trọng giới thiệu lại với cô: Hoàng đế đương triều Terrago Panchon, hay còn được nhân gian biết đến dưới danh xưng quái thú Empheron.” ---</p>
 

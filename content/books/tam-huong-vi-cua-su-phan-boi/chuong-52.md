@@ -16,7 +16,7 @@ Nữ lưu trữ viên cố nén lòng để những lời lẽ hoài nghi ấy k
 
 “Anh đang toan tính dẫn dắt câu chuyện này đi tới đâu thế?” cô cất tiếng hỏi để xua tan dòng suy nghĩ miên man.
 
-“Ý tưởng đêm tiệc pop-up của Laven là một nước cờ tuyệt hảo, và cả nhóm chúng tôi đã đồng thuận triển khai theo hướng đó. Thế nhưng để hiện thực hóa kế hoạch đột nhập, chúng tôi bắt buộc phải sáng tạo nên một phiên bản biến thể cho món Bít tết khoai tây chiên - Đại công thức 4. Dù Laven có luôn tìm cách làm cho mọi việc trông có vẻ đơn giản, đó tuyệt đối không phải là một sự hoán đổi nguyên liệu một đổi một dễ dàng như người ta lầm tưởng đâu. Thành thật mà nói, hai đứa tôi đã may mắn đến đỏ mắt khi cậu ấy tình cờ khai phá ra Quy luật biến thể trong thời kỳ chiến tranh. Thịt nạc của quái thú Bò sát Carnephon và quái thú lợn rừng Badgeboar sở hữu phong vị khá tương đồng, chí ít là khi chế biến món bánh taco.” Anh khẽ thở dài một hơi. “Thế nhưng trong ẩm thực ma thuật còn tồn tại một yếu tố cốt tử khác nữa. Một mắt xích vô hình mà chúng tôi thực sự chưa thể thấu suốt cho đến khi nếm mùi thất bại cay đắng trong vài lần thử nghiệm thay thế bằng thịt quái thú Gryphon và quái thú Dolphon. Thế nên trước khi chúng ta có thể đi xa hơn trên những trang Sách Nghi Lễ này, tôi bắt buộc phải nói cho cô hay toàn bộ sự thật.”
+“Ý tưởng đêm tiệc pop-up của Laven là một nước cờ tuyệt hảo, và cả nhóm chúng tôi đã đồng thuận triển khai theo hướng đó. Thế nhưng để hiện thực hóa kế hoạch đột nhập, chúng tôi bắt buộc phải sáng tạo nên một phiên bản biến thể cho món Bít tết khoai tây chiên. Dù Laven có luôn tìm cách làm cho mọi việc trông có vẻ đơn giản, đó tuyệt đối không phải là một sự hoán đổi nguyên liệu một đổi một dễ dàng như người ta lầm tưởng đâu. Thành thật mà nói, hai đứa tôi đã may mắn đến đỏ mắt khi cậu ấy tình cờ khai phá ra Quy luật biến thể trong thời kỳ chiến tranh. Thịt nạc của quái thú Bò sát Carnephon và quái thú lợn rừng Badgeboar sở hữu phong vị khá tương đồng, chí ít là khi chế biến món bánh taco.” Anh khẽ thở dài một hơi. “Thế nhưng trong ẩm thực ma thuật còn tồn tại một yếu tố cốt tử khác nữa. Một mắt xích vô hình mà chúng tôi thực sự chưa thể thấu suốt cho đến khi nếm mùi thất bại cay đắng trong vài lần thử nghiệm thay thế bằng thịt quái thú Gryphon và quái thú Dolphon. Thế nên trước khi chúng ta có thể đi xa hơn trên những trang Sách Nghi Lễ này, tôi bắt buộc phải nói cho cô hay toàn bộ sự thật.”
 
 “Sự thật về điều gì cơ chứ?”
 
@@ -96,7 +96,7 @@ Laven đã làm được điều phi thường ấy với món thịt hầm carn
 
 Tôi đã cố dằn lòng hầu như không dám nghĩ ngợi gì thêm về Quy luật biến thể nữa.
 
-Thế nhưng đêm hôm đó, sau khi ba đứa chúng tôi rời khỏi rừng cây vỏ xám quay trở về dinh thự Nhà Engi, Laven đã hào hứng vung tiền mua hẳn một khối đậu phụ zensufu cỡ lớn, và tôi đã gom góp toàn bộ số nguyên liệu phụ trợ còn lại để nổi lửa nấu món Bít tết khoai tây chiên - Đại công thức 4 nhằm thử nghiệm biến thể thực vật một lần nữa.
+Thế nhưng đêm hôm đó, sau khi ba đứa chúng tôi rời khỏi rừng cây vỏ xám quay trở về dinh thự Nhà Engi, Laven đã hào hứng vung tiền mua hẳn một khối đậu phụ zensufu cỡ lớn, và tôi đã gom góp toàn bộ số nguyên liệu phụ trợ còn lại để nổi lửa nấu món Bít tết khoai tây chiên nhằm thử nghiệm biến thể thực vật một lần nữa.
 
 Nhưng món ăn hoàn toàn vô tác dụng.
 

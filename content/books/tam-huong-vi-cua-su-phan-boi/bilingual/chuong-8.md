@@ -6,7 +6,7 @@
 
 <p class="para-en">LAVEN AND CORI wanted to talk about what we’d seen the moment we were outside, but I hushed them. Knowing Rish, he’d posted ears along every meter of cobblestone between Pen Stables and the Academy House to eavesdrop. Not that he would’ve gotten a whole lot out of us. I had no idea how or why my restaurant’s logo had been carved into that yeller’s scalp. No idea why that guard had been butchered or how he’d stayed large either.</p>
 
-<p class="para-vi-sub">Laven và Cori vừa bước ra ngoài đã muốn bàn luận ngay về những gì chúng tôi vừa chứng kiến, nhưng tôi đã ra hiệu cho cả hai im lặng. Thừa hiểu tính Rish, lão ắt hẳn đã bố trí tai mắt dọc từng mét đường lát đá giữa khu Trại Nhốt Pen và Nhà hàng Học viện để nghe lén. Dù rằng có rình rập thì bọn họ cũng chẳng moi móc được gì nhiều từ chúng tôi. Bản thân tôi cũng chẳng hiểu bằng cách nào hay vì sao biểu tượng nhà hàng của mình lại bị khắc lên da đầu của người lính khẩu lệnh đó. Tôi cũng hoàn toàn mù tịt việc tại sao người lính gác kia lại bị phanh thây, hay làm thế nào mà thể xác anh ta vẫn giữ nguyên kích thước khổng lồ như vậy.</p>
+<p class="para-vi-sub">Laven và Cori vừa bước ra ngoài đã muốn bàn luận ngay về những gì chúng tôi vừa chứng kiến, nhưng tôi đã ra hiệu cho cả hai im lặng. Thừa hiểu tính Rish, lão ắt hẳn đã bố trí tai mắt dọc từng mét đường lát đá giữa khu Trại Nhốt Pen và Nhà hàng Học viện để nghe lén. Dù rằng có rình rập thì bọn họ cũng chẳng moi móc được gì nhiều từ chúng tôi. Bản thân tôi cũng chẳng hiểu bằng cách nào hay vì sao biểu tượng nhà hàng của mình lại bị khắc lên da đầu của người lính hô lệnh đó. Tôi cũng hoàn toàn mù tịt việc tại sao người lính gác kia lại bị phanh thây, hay làm thế nào mà thể xác anh ta vẫn giữ nguyên kích thước khổng lồ như vậy.</p>
 
 <p class="para-en">I suspected it was a message for me. But it wasn’t like the threats I’d regularly received from New Panchon over the years. Typically, those involved obnoxious assassins in the middle of the night, and I had greaters and weapons stored in every crevice of Cori’s and my apartment in the Clouds to deal with those. I even had some at the restaurant.</p>
 
@@ -26,7 +26,7 @@
 
 <p class="para-en">“I should be headed to the barracks to figure out who that was and to console the other yellers, not sending a roadrunner. But with the badge coming, I don’t have the starving time.”</p>
 
-<p class="para-vi-sub">“Lẽ ra anh phải đến thẳng doanh trại để tìm hiểu xem người chết là ai và an ủi những lính khẩu lệnh khác, chứ không phải đi gửi một giao liên. Nhưng đoàn người Đế quốc Badgeboar sắp đến nơi rồi, anh chẳng còn chút thời gian rảnh rỗi nào cả.”</p>
+<p class="para-vi-sub">“Lẽ ra anh phải đến thẳng doanh trại để tìm hiểu xem người chết là ai và an ủi những lính hô lệnh khác, chứ không phải đi gửi một giao liên. Nhưng đoàn người Đế quốc Badgeboar sắp đến nơi rồi, anh chẳng còn chút thời gian rảnh rỗi nào cả.”</p>
 
 <p class="para-en">“They know you’re busy, killer. They won’t mind you prioritizing the dinner. Don’t fry yourself for it. I need to chat with Mama anyway before tonight.” Three years in and that word still stung. Mama. I couldn’t blame Cori for using it, but famines, it always brought up that day. “Maybe she can do something for them. A special mourning feast or something.”</p>
 
@@ -38,7 +38,7 @@
 
 <p class="para-en">“I know where to find the stage,” Cori laughed, eyeing me greedily. “We’ve used it plenty.”</p>
 
-<p class="para-vi-sub">“Em biết tìm sân khấu ở đâu mà,” Cori bật cười, đưa mắt nhìn tôi đầy vẻ gợi tình. “Bọn em đã tận dụng nó chán chê rồi.”</p>
+<p class="para-vi-sub">“Em biết tìm sân khấu ở đâu mà,” Cori bật cười, đưa mắt nhìn tôi đầy vẻ gợi tình. “Hai đứa mình đã tận dụng nó chán chê rồi.”</p>
 
 <p class="para-en">“I meant,” Laven insisted, still embarrassed despite how open Cori was about our sex life, “that you’ll be liaising with the badge. You know, in your official capacity as—what is your current title exactly? People still call Pap ‘princeps’.”</p>
 
@@ -106,7 +106,7 @@
 
 <p class="para-en">“Howdy, Chef,” a student called as I entered the front doors, accent thick with common drawl. One of my yellers had been mutilated, but I had a responsibility to so many people now who looked up to me. I needed to put on a pleasant face. “Stand tall,” I said back.</p>
 
-<p class="para-vi-sub">“Chào Bếp trưởng,” một học viên cất tiếng gọi khi tôi bước qua cánh cửa chính, giọng nói đậm đặc chất phát âm kéo dài của người Thứ Phẩm. Một trong những lính khẩu lệnh của tôi vừa bị tàn sát dã man, nhưng giờ đây tôi mang trên vai trách nhiệm đối với biết bao con người đang ngước nhìn mình. Tôi cần phải giữ một nét mặt niềm nở. “Ngẩng cao đầu lên,” tôi đáp lại.</p>
+<p class="para-vi-sub">“Chào Bếp trưởng,” một học viên cất tiếng gọi khi tôi bước qua cánh cửa chính, giọng nói đậm đặc chất phát âm kéo dài của người Thứ Phẩm. Một trong những lính hô lệnh của tôi vừa bị tàn sát dã man, nhưng giờ đây tôi mang trên vai trách nhiệm đối với biết bao con người đang ngước nhìn mình. Tôi cần phải giữ một nét mặt niềm nở. “Ngẩng cao đầu lên,” tôi đáp lại.</p>
 
 <p class="para-en">My kitchen was busy when I entered, but everyone stopped with military precision to check I was someone who should be there. Two of the seven staff immediately broke away from their stations and marched toward me as the others got back to prepping for the evening service, trying to act like they weren’t listening. I groaned internally, used to letting Laven deal with the staff directly as my sous. Starving man had left me to the wolphon.</p>
 
@@ -134,7 +134,7 @@
 
 <p class="para-en">“Don’t start,” I said, sharp. “The Cabinet called me out and one of my yellers was murdered. Now is not the time—”</p>
 
-<p class="para-vi-sub">“Đừng có bắt đầu,” tôi nói, giọng đanh thép. “Nội các triệu tập tôi, và một trong những lính khẩu lệnh của tôi vừa bị sát hại. Giờ không phải lúc…”</p>
+<p class="para-vi-sub">“Đừng có bắt đầu,” tôi nói, giọng đanh thép. “Nội các triệu tập tôi, và một trong những lính hô lệnh của tôi vừa bị sát hại. Giờ không phải lúc…”</p>
 
 <p class="para-en">“Not the time? When were you going to tell me we were hosting the badge delegation? I am a political refugee!”</p>
 
@@ -190,7 +190,7 @@
 
 <p class="para-en">Resisting the urge to rejoin this never-ending argument about Semoli’s “better” system of restaurant hierarchy, I simply nodded. “Thank you, somm. Let me know if I can help.”</p>
 
-<p class="para-vi-sub">Kìm nén sự thôi thúc muốn tiếp tục cuộc tranh cãi không hồi kết về hệ thống phân cấp nhà hàng ưu việt hơn của Semoli, tôi chỉ khẽ gật đầu. “Cảm ơn cô, chuyên gia nếm rượu. Cần giúp gì cứ bảo tôi.”</p>
+<p class="para-vi-sub">Kìm nén sự thôi thúc muốn tiếp tục cuộc tranh cãi không hồi kết về hệ thống phân cấp nhà hàng “ưu việt hơn” của Semoli, tôi chỉ khẽ gật đầu. “Cảm ơn cô, chuyên gia nếm rượu. Cần giúp gì cứ bảo tôi.”</p>
 
 <p class="para-en">As she walked away, my thoughts drifted to Cori. A year into the war, she’d come to visit the Front. I was in a bad place at the time, and it didn’t end well. We’d been back together since I returned. Six months that hadn’t been easy exactly, but I loved her. She loved me. Her mom was always going on about the need for an heir, though, even if that heir would never rule. Every time I got close to considering marriage and kids, I saw myself seated at the table of matrimony, her parents beside her, and the seats beside me empty. With imaginary cake like ash in my mouth.</p>
 
@@ -218,7 +218,7 @@
 
 <p class="para-en">“I didn’t want a restaurant yet,” I whispered. The death of that yeller was getting to me at the worst possible time. I just wanted to disappear.</p>
 
-<p class="para-vi-sub">“Tôi vẫn chưa muốn mở nhà hàng đâu,” tôi thì thầm. Cái chết của người lính khẩu lệnh kia đang đè nặng lên tâm trí tôi vào thời điểm tồi tệ nhất. Tôi chỉ muốn biến mất cho xong.</p>
+<p class="para-vi-sub">“Tôi vẫn chưa muốn mở nhà hàng đâu,” tôi thì thầm. Cái chết của người lính hô lệnh kia đang đè nặng lên tâm trí tôi vào thời điểm tồi tệ nhất. Tôi chỉ muốn biến mất cho xong.</p>
 
 <p class="para-en">Laven handed me a mint from his greeting pouch in sympathy. “I know, mate, and they gave you this one with all its baggage.”</p>
 

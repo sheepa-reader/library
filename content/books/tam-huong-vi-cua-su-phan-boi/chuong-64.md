@@ -238,7 +238,7 @@ Woden liền chồm người tới thì thào giải thích: “Vị thế Bậc
 
   
 
-“Đó là một câu chuyện lịch sử dài đầy uẩn khúc,” Nidari điềm tĩnh tiếp lời. “Tôi sẽ chia sẻ tường tận mọi góc khuất với anh một khi hai người chúng ta đã an tọa bên trong. Với tư cách là một Apicius chân chính của Đền Wolphon, tôi là người chịu trách nhiệm tối cao trong việc chế biến Đại công thức bánh cuộn Werephon mà bộ tộc chúng tôi sử dụng để dung hợp biến đổi hình hài thành quái thú Emphon, và tôi hoàn toàn sẵn lòng truyền dạy trọn vẹn bí thuật ấy cho anh, cùng vô vàn tri thức ẩm thực tối mật khác nữa.”
+“Đó là một câu chuyện lịch sử dài đầy uẩn khúc,” Nidari điềm tĩnh tiếp lời. “Tôi sẽ chia sẻ tường tận mọi góc khuất với anh một khi hai người chúng ta đã an tọa bên trong. Với tư cách là một Apicius chân chính của Đền Wolphon, tôi là người chịu trách nhiệm tối cao trong việc chế biến Đại công thức ấy mà bộ tộc chúng tôi sử dụng để dung hợp biến đổi hình hài thành quái thú Emphon, và tôi hoàn toàn sẵn lòng truyền dạy trọn vẹn bí thuật ấy cho anh, cùng vô vàn tri thức ẩm thực tối mật khác nữa.”
 
   
 

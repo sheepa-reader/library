@@ -58,7 +58,7 @@
 
 <p class="para-en">Unsatisfied, she stormed over to the empress-elect—not the emperor, interestingly—and started complaining. My staff kept to their tasks. But I noticed Lady Garuda watching with interest as my staff released a myriad of smells into the air.</p>
 
-<p class="para-vi-sub">Chưa thỏa mãn, bà ta hầm hầm tiến về phía Hoàng đế đắc cử (thật thú vị khi không phải là Hoàng đế đương nhiệm) và bắt đầu phàn nàn. Đội ngũ của tôi vẫn tiếp tục công việc của họ. Nhưng tôi nhận ra Phu nhân Garuda đang thích thú quan sát khi gian bếp của tôi tỏa ra muôn vàn hương thơm vào không trung.</p>
+<p class="para-vi-sub">Chưa thỏa mãn, bà ta hầm hầm tiến về phía Nữ hoàng đắc cử (thật thú vị khi không phải là Hoàng đế đương nhiệm) và bắt đầu phàn nàn. Đội ngũ của tôi vẫn tiếp tục công việc của họ. Nhưng tôi nhận ra Phu nhân Garuda đang thích thú quan sát khi gian bếp của tôi tỏa ra muôn vàn hương thơm vào không trung.</p>
 
 <p class="para-en">Eventually, the emperor found me, and I bowed appropriately. “Yes, Your Imperial Highness?”</p>
 

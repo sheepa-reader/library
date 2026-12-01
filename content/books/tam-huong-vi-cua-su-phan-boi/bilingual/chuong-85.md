@@ -22,7 +22,7 @@
 
 <p class="para-en">Before I could answer, Garuda swooped over, and I dropped to my belly, dodging her swipe. A yeller named Epper wasn’t so lucky. The point of Garuda’s claw missed him, but the knuckle struck him in the hip and sent him tumbling over Squirt’s short snout.</p>
 
-<p class="para-vi-sub">Trước khi tôi kịp mở miệng đáp lời, bóng đen của Phu nhân Garuda bất ngờ sà xuống rợp bóng trời, và tôi lập tức đổ rạp cả người xuống sát mặt vảy để né cú quẹt móng vuốt kinh hoàng của nó. Một người lính khẩu lệnh tên là Epper lại không có được may mắn phi thường ấy. Mũi vuốt sắc nhọn của cự thú sượt qua ngực anh ta, thế nhưng khớp ngón hộ pháp nặng hàng tấn lại giáng trúng hông và hất tung thân xác người lính nhào lộn văng qua cái mõm ngắn của Squirt, rơi tọt xuống vực sâu.</p>
+<p class="para-vi-sub">Trước khi tôi kịp mở miệng đáp lời, bóng đen của Phu nhân Garuda bất ngờ sà xuống rợp bóng trời, và tôi lập tức đổ rạp cả người xuống sát mặt vảy để né cú quẹt móng vuốt kinh hoàng của nó. Một người lính hô lệnh tên là Epper lại không có được may mắn phi thường ấy. Mũi vuốt sắc nhọn của cự thú sượt qua ngực anh ta, thế nhưng khớp ngón hộ pháp nặng hàng tấn lại giáng trúng hông và hất tung thân xác người lính nhào lộn văng qua cái mõm ngắn của Squirt, rơi tọt xuống vực sâu.</p>
 
 <p class="para-en">“Famines and locusts!” I cursed, rising quickly to my feet. “This way! Hurry!”</p>
 
@@ -38,7 +38,7 @@
 
 <p class="para-en">She jumped first. Tutmeg and Rika, the last yeller, realized what we were doing and started screaming—to stop us or give themselves courage, who knows. Hollering myself, I followed Sincera off Squirt’s head.</p>
 
-<p class="para-vi-sub">Cô không hề do dự mà lao mình nhảy xuống trước. Tutmeg và Rika, người nữ lính khẩu lệnh còn lại, sực nhận ra kế hoạch đào tẩu của chúng tôi liền bắt đầu gào thét thất thanh, không rõ là để ngăn cản chúng tôi hay để tự tiếp thêm chút dũng khí sinh tử cho chính mình. Tự gầm vang trong lồng ngực để xua tan nỗi sợ, tôi lao mình theo gót Sincera nhảy rời khỏi đỉnh đầu khổng lồ của Squirt.</p>
+<p class="para-vi-sub">Cô không hề do dự mà lao mình nhảy xuống trước. Tutmeg và Rika, người nữ lính hô lệnh còn lại, sực nhận ra kế hoạch đào tẩu của chúng tôi liền bắt đầu gào thét thất thanh, không rõ là để ngăn cản chúng tôi hay để tự tiếp thêm chút dũng khí sinh tử cho chính mình. Tự gầm vang trong lồng ngực để xua tan nỗi sợ, tôi lao mình theo gót Sincera nhảy rời khỏi đỉnh đầu khổng lồ của Squirt.</p>
 
 <p class="para-en">Wind slapped at me as I fell. My forearms strained as I held onto the rope for dear life. We’d only brought twenty meters, and we’d lost some length tying them around the horns. A near-lethal distance from the ground, my rope finally went taut. My entire body shook with the effort as all my weight snapped through it. Sincera and I slammed into each other, and we almost fell. It took a few seconds, but our cords unwound from each other, and we drifted apart.</p>
 

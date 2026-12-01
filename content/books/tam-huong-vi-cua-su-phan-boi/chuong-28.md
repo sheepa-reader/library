@@ -54,7 +54,7 @@ Tôi lật sang trang báo tiếp theo. “Rất tiếc khi nghe điều đó, t
 
   
 
-Chưa thỏa mãn, bà ta hầm hầm tiến về phía Hoàng đế đắc cử (thật thú vị khi không phải là Hoàng đế đương nhiệm) và bắt đầu phàn nàn. Đội ngũ của tôi vẫn tiếp tục công việc của họ. Nhưng tôi nhận ra Phu nhân Garuda đang thích thú quan sát khi gian bếp của tôi tỏa ra muôn vàn hương thơm vào không trung.
+Chưa thỏa mãn, bà ta hầm hầm tiến về phía Nữ hoàng đắc cử (thật thú vị khi không phải là Hoàng đế đương nhiệm) và bắt đầu phàn nàn. Đội ngũ của tôi vẫn tiếp tục công việc của họ. Nhưng tôi nhận ra Phu nhân Garuda đang thích thú quan sát khi gian bếp của tôi tỏa ra muôn vàn hương thơm vào không trung.
 
   
 

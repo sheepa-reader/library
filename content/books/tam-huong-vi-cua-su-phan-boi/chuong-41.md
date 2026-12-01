@@ -162,7 +162,7 @@ Tôi bàng hoàng quay sang nhìn lại đống xương trắng trải dài ngú
 
   
 
-“Các người đem đồng loại đến đây làm vật tế cho nó ăn thịt sao?” Cổ họng tôi nghẹn đắng vì kinh tởm.
+“Các người đem đồng loại đến đây làm vật tế cho nó ăn thịt sao?” 
 
   
 

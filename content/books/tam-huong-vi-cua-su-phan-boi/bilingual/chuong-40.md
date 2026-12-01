@@ -136,7 +136,7 @@
 
 <p class="para-vi-sub">“Bằng một cơ duyên kỳ diệu nào đó, sau khi đại nạn quái thú Empheron khép lại, chính Cori sẽ là người dẫn dắt cõi đời này bước tới một bến bờ tốt đẹp hơn. Nơi chốn bình yên ấy có thể không phải là nơi ta hay mi có diễm phúc sống sót để chiêm ngưỡng, nhưng đó là một thế giới mà ta nguyện đem cả sinh mạng tàn này ra bảo đảm cho những người thân yêu còn lại của mình. Cả trời đất đều thấu rõ ta đã tước đoạt tương lai của biết bao người ruột thịt trong dòng tộc. Ta tuyệt đối không cho phép bất kỳ ai phải gánh chịu thêm bi kịch chỉ vì mi quá thiển cận và ấu trĩ trong việc đón nhận thiên mệnh của chính mình!”</p>
 
-<p class="para-en">“What is the Empheron?” He frowned. “An emphon like no one has ever seen, we think. Ten times bigger than a drakephon and a hundred times smarter. It can speak with humans and emphon alike, and we know it raises an army to conquer humanity. We don’t know where it comes from or how. Only that it appears from a hole, and some say it comes when you kill the Source.”</p>
+<p class="para-en">“What is Cự Thú Empheron?” He frowned. “An emphon like no one has ever seen, we think. Ten times bigger than a drakephon and a hundred times smarter. It can speak with humans and emphon alike, and we know it raises an army to conquer humanity. We don’t know where it comes from or how. Only that it appears from a hole, and some say it comes when you kill the Source.”</p>
 
 <p class="para-vi-sub">Những lời gan ruột ấy giáng mạnh vào tâm trí tôi, khiến mọi sự phản kháng trong tôi khựng lại. Nếu thực sự tồn tại một tương lai nơi Cori được sống trọn vẹn trong thanh thản và hạnh phúc, đó chắc chắn là con đường duy nhất mà tôi nguyện dốc cạn tâm can để bảo vệ, dẫu cho điều đó đồng nghĩa với việc bản thân tôi chẳng thể có phần trong ngày vui ấy.</p>
 
@@ -152,7 +152,7 @@
 
 <p class="para-vi-sub">Thú thật, tôi chẳng biết phải đáp lại những lời sấm truyền rợn người ấy ra sao, và nhìn sâu vào ánh mắt Cutler, dường như ông già cũng chẳng cần tôi phải mở miệng giãi bày. Hướng ánh nhìn xa xăm về phía đường chân trời mù mịt, tâm trí ông già đã chìm sâu vào một cõi u tối vô định.</p>
 
-<p class="para-en">“It’ll take more than one sourcerer to stop the Empheron, boy. Probably all of us. But no one cares because Foresight is broken and it’s been centuries since any of us have had to do anything without knowing how beforehand. We needed you to learn from Shep so she would come back to our side.”</p>
+<p class="para-en">“It’ll take more than one sourcerer to stop Cự Thú Empheron, boy. Probably all of us. But no one cares because Foresight is broken and it’s been centuries since any of us have had to do anything without knowing how beforehand. We needed you to learn from Shep so she would come back to our side.”</p>
 
 <p class="para-vi-sub">“Sẽ cần nhiều hơn một nguyên thuật sư để ngăn chặn thảm họa diệt thế của quái thú Empheron, đồ nhãi ạ. Có lẽ phải cần đến sức mạnh của toàn bộ chúng ta. Thế nhưng ngoài kia chẳng một ai thèm bận tâm, bởi vì ma thuật Thấu thị đã đứt đoạn hoàn toàn, và đã hàng thế kỷ trôi qua kể từ cái ngày mà đám nguyên thuật sư phải hành sự mà không biết trước kết cục sẽ ra sao. Bọn ta cần mi hạ mình học hỏi bí thuật từ Shepherd để lôi kéo mụ già ấy quay trở lại liên minh của chúng ta.”</p>
 
@@ -196,7 +196,7 @@
 
 <p class="para-vi-sub">“Đó chính là bi kịch ngu muội của cái thế hệ non nớt các mi. Mi tưởng lứa nguyên thuật sư bọn ta thấu suốt toàn bộ những gì mình đang làm chắc? Cái ngày Sarah trở thành Nguyên thuật sư Đầu tiên, ta mới tròn hăm hai tuổi đầu. Đến độ ba mươi tuổi thì tới lượt ta bước lên tế đàn. Bọn ta thuở ấy nào có lý do gì để mường tượng rằng ma thuật Cội Nguồn sẽ trói buộc mình sống mãi mãi đâu. Muốn tìm câu trả lời cho tấn bi kịch đó thì mi đi mà tra khảo Lão Râu.”</p>
 
-<p class="para-en">“Then why did you do it? Famines, I barely even know what it is. Why can’t we just make a whole army of sourcerers to fight the Empheron?”</p>
+<p class="para-en">“Then why did you do it? Famines, I barely even know what it is. Why can’t we just make a whole army of sourcerers to fight Cự Thú Empheron?”</p>
 
 <p class="para-vi-sub">“Thế thì tại sao các người lại chọn con đường đó? Dịch họa chết tiệt, tôi thậm chí còn chưa hiểu thấu bản chất của nó là gì. Tại sao chúng ta không tạo ra cả một đạo quân nguyên thuật sư hùng hậu để tiêu diệt gọn quái thú Empheron?” Cutler buông một tiếng thở dài não nề, ánh mắt lại quay về phía biển cả vô tận. “Đã đến lúc mi phải mở to mắt ra để nhìn thấu chân tướng nghiệt ngã rồi.” Chẳng buồn ngoái đầu lại, ông già chộp chặt lấy cổ tay tôi một lần nữa.</p>
 

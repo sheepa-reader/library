@@ -8,7 +8,7 @@ Việc đầu tiên Rish làm là câu cho chúng tôi thêm một ngày. Tôi k
 
 Chúng tôi đã ở Đầm lầy Crel được hai tuần thì Dì tìm đến tôi. Cho đến lúc đó, chúng tôi hoàn toàn tập trung vào việc xây dựng căn cứ chỉ huy và tổ chức lực lượng quân đội. Nhưng cuộc chiến có thể nổ ra bất cứ ngày nào, và đã đến lúc phải chuẩn bị.
 
-“Mổ thịt một con quái thú Gryphon không giống như lợn rừng Badgeboar, và chắc chắn lại càng không giống quái thú Bò sát Carnephon,” Dì từng nói khi tôi bước vào “chuồng nuôi” của chúng tôi ở Tiền tuyến. Hầu hết những người lính khẩu lệnh đều gọi nơi đó là nhà thể xác, bởi vì chẳng có sinh vật nào đưa vào đó mà còn sống sót. Mảnh đầm lầy bên dưới tấm lều làm mát bằng băng từ lâu đã biến thành một đống bùn tuyết đỏ ngầu làm cỏ chết rụi, và mùi hôi thối ấy vẫn còn vẩn vương trong mũi tôi mỗi khi nghĩ về cuộc chiến.
+“Mổ thịt một con quái thú Gryphon không giống như lợn rừng Badgeboar, và chắc chắn lại càng không giống quái thú Bò sát Carnephon,” Dì từng nói khi tôi bước vào “chuồng nuôi” của chúng tôi ở Tiền tuyến. Hầu hết những người lính hô lệnh đều gọi nơi đó là nhà thể xác, bởi vì chẳng có sinh vật nào đưa vào đó mà còn sống sót. Mảnh đầm lầy bên dưới tấm lều làm mát bằng băng từ lâu đã biến thành một đống bùn tuyết đỏ ngầu làm cỏ chết rụi, và mùi hôi thối ấy vẫn còn vẩn vương trong mũi tôi mỗi khi nghĩ về cuộc chiến.
 
 Trong suốt ba ngày, Dì chậm rãi dẫn tôi đi xung quanh cái xác mua lại từ Đế quốc, hướng dẫn tôi từng đường dao xẻ thịt. Khi Meg dạy tôi các đường xẻ thịt quái thú Bò sát Carnephon, đó là một thử thách nghiệt ngã: lưỡi cưa của chúng tôi phải vừa cắt vừa nghe chị giải thích, bởi chỉ cần sai sót là sẽ bị trừ tiền vào khế ước lao dịch. Nhưng với Dì, sự giáo dục dành cho tôi lại bài bản và mang tính học thuật chẳng kém gì các lớp Ẩm thực Giả kim của Bếp trưởng Chikor. Dì không cho phép tôi thực hiện dù chỉ một đường cắt cho đến khi tôi có thể vẽ lại hình dáng của nó trên bảng đen, giải thích lý do vì sao các bó cơ lại đan xen và mỡ tích tụ thành vệt ra sao.
 
@@ -50,7 +50,7 @@ Theo mạng lưới tin đồn của Rish, bất kỳ ai ở phương Nam cũng 
 
 Và điều đó đồng nghĩa với việc gian lận.
 
-“Có một cuộc đấu tâm lý ngầm không ai nói ra,” Feng cất lời, vừa chữa cơn say nguội bằng một ly sinh tố sủi bọt có mùi kinh khủng gần bằng ớt ma thuật kiểm soát tâm trí - Đại công thức 5. “Từ cuộc chạm mặt đầu tiên nơi hành lang bên ngoài gian bếp cùng nghi thức chào hỏi, cho tới lúc trình bày các Đại công thức, bà ta sẽ tìm mọi cách làm chúng ta rối loạn tâm lý.”
+“Có một cuộc đấu tâm lý ngầm không ai nói ra,” Feng cất lời, vừa chữa cơn say nguội bằng một ly sinh tố sủi bọt có mùi kinh khủng gần bằng ớt ma thuật kiểm soát tâm trí. “Từ cuộc chạm mặt đầu tiên nơi hành lang bên ngoài gian bếp cùng nghi thức chào hỏi, cho tới lúc trình bày các Đại công thức, bà ta sẽ tìm mọi cách làm chúng ta rối loạn tâm lý.”
 
 “Nghi thức chào hỏi?” Tôi hỏi.
 

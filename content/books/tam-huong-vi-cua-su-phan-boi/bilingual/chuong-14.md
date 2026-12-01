@@ -54,7 +54,7 @@
 
 <p class="para-en">“There’s no denying that was my logo. Three different members of the Cabinet, including your own mom, confirmed that their magical slate can’t be faked. That means the picture was real. I don’t know why my logo was in the Empire a month ago, but I’m damn sure it had something to do with the death of my yeller.”</p>
 
-<p class="para-vi-sub">“Không thể phủ nhận đó chính là biểu trưng của anh. Ba thành viên khác nhau của Nội các, bao gồm cả mẹ của em, đã xác nhận rằng phiến đá ma thuật của họ không thể bị làm giả. Điều đó có nghĩa là bức hình đó có thật. Anh không rõ tại sao biểu trưng của anh lại xuất hiện ở Đế quốc một tháng trước, nhưng anh dám chắc như đinh đóng cột rằng chuyện này có liên quan đến cái chết của người lính khẩu lệnh của anh.”</p>
+<p class="para-vi-sub">“Không thể phủ nhận đó chính là biểu trưng của anh. Ba thành viên khác nhau của Nội các, bao gồm cả mẹ của em, đã xác nhận rằng phiến đá ma thuật của họ không thể bị làm giả. Điều đó có nghĩa là bức hình đó có thật. Anh không rõ tại sao biểu trưng của anh lại xuất hiện ở Đế quốc một tháng trước, nhưng anh dám chắc như đinh đóng cột rằng chuyện này có liên quan đến cái chết của người lính hô lệnh của anh.”</p>
 
 <p class="para-en">Laven tapped his shot glass, knowingly. “The timing is notable too, ain’t it? The first attack was right after their delegation left Mangtier. Then another happens in Pen Stables, right after it arrives. A host that long moves slowly, so it wouldn’t be too hard for the culprits to catch up and then get ahead. Could be someone in the delegation.”</p>
 
@@ -294,7 +294,7 @@
 
 <p class="para-en">“Our restaurant,” I corrected for the thousandth time. “Speaking of your mom, did you find out which yeller it was, Cor?”</p>
 
-<p class="para-vi-sub">“Là nhà hàng của *chúng ta*,” tôi sửa lại cho cậu ấy lần thứ một nghìn. “Nhân tiện nhắc đến mẹ em, em đã tìm ra người lính khẩu lệnh đó là ai chưa, Cori?”</p>
+<p class="para-vi-sub">“Là nhà hàng của *chúng ta*,” tôi sửa lại cho cậu ấy lần thứ một nghìn. “Nhân tiện nhắc đến mẹ em, em đã tìm ra người lính hô lệnh đó là ai chưa, Cori?”</p>
 
 <p class="para-en">It was Cori’s turn to knock back a drink. “Yeah. That’s why I was late to the opening.”</p>
 
@@ -338,7 +338,7 @@
 
 <p class="para-en">“He asked me to kick him out,” I said, tearing up. “When Hili made yeller, I went to Vanil immediately. He begged me to discharge him. ‘He’s my only son,’ he said. Fuck!” I slammed the pan of nachos, sending them flying into the street behind me. “I should’ve listened.”</p>
 
-<p class="para-vi-sub">“Ông ấy từng cầu xin anh đuổi cậu ấy đi,” tôi nghẹn ngào, nước mắt lưng tròng. “Khi Hili được chọn làm lính khẩu lệnh, anh đã đến gặp Vanil ngay lập tức. Ông ấy đã van nài anh hãy cho cậu ấy giải ngũ. ‘Nó là đứa con trai duy nhất của tôi,’ ông ấy đã nói như thế. Khốn kiếp!” Tôi đập mạnh tay xuống đĩa bánh nachos, hất tung những mẩu bánh bay văng ra khắp mặt đường phía sau lưng. “Đáng lẽ anh phải nghe lời ông ấy.”</p>
+<p class="para-vi-sub">“Ông ấy từng cầu xin anh đuổi cậu ấy đi,” tôi nghẹn ngào, nước mắt lưng tròng. “Khi Hili được chọn làm lính hô lệnh, anh đã đến gặp Vanil ngay lập tức. Ông ấy đã van nài anh hãy cho cậu ấy giải ngũ. ‘Nó là đứa con trai duy nhất của tôi,’ ông ấy đã nói như thế. Khốn kiếp!” Tôi đập mạnh tay xuống đĩa bánh nachos, hất tung những mẩu bánh bay văng ra khắp mặt đường phía sau lưng. “Đáng lẽ anh phải nghe lời ông ấy.”</p>
 
 <p class="para-en">“Is everything alright?” the bartender asked, turning away from the glasses he was polishing, but Laven ushered him away.</p>
 

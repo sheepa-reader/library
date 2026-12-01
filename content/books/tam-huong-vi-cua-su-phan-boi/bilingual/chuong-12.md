@@ -54,7 +54,7 @@
 
 <p class="para-en">This wasn’t the old Ranch. Gone were the days that emphon could destroy significant portions of the city. My tacos, especially the thirty-meter Badgeboar Carnitas Variant, leveled the playing field too easily. Yellers couldn’t be everywhere immediately, but they were a lot faster than I had been with Bessa.</p>
 
-<p class="para-vi-sub">Đây không còn là Ranch của ngày xưa. Cái thời quái thú Emphon có thể tàn phá những mảng lớn của thành phố đã vãng bóng từ lâu. Món taco của tôi, đặc biệt là biến thể lợn rừng Badgeboar ba mươi mét, đã cân bằng thế trận quá đỗi dễ dàng. Lực lượng lính khẩu lệnh tuần tra chẳng thể ngay lập tức có mặt ở khắp mọi nơi, song họ di chuyển nhanh hơn tôi hồi còn cưỡi Bessa rất nhiều.</p>
+<p class="para-vi-sub">Đây không còn là Ranch của ngày xưa. Cái thời quái thú Emphon có thể tàn phá những mảng lớn của thành phố đã vãng bóng từ lâu. Món taco của tôi, đặc biệt là biến thể lợn rừng Badgeboar ba mươi mét, đã cân bằng thế trận quá đỗi dễ dàng. Lực lượng lính hô lệnh tuần tra chẳng thể ngay lập tức có mặt ở khắp mọi nơi, song họ di chuyển nhanh hơn tôi hồi còn cưỡi Bessa rất nhiều.</p>
 
 <p class="para-en">As Feng and I carried Sincera out, I studied the movements of the carnephon, looking for signs of Chili Control. At the time, I already suspected New Panchon of the attack. Who else would want to attack Ranch while the badge delegation was here? Chili Control was their standard MO.</p>
 

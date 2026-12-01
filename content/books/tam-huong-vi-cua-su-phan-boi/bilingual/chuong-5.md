@@ -164,7 +164,7 @@
 
 <p class="para-en">Lay a tortilla in the glass dish and spoon a heaping portion of the mushroom, bacon, and onion mixture into the center of the tortilla. Roll the tortilla and press into the sauce, seam side down. Repeat until all tortillas have been used.</p>
 
-<p class="para-vi-sub">- Đặt một vỏ bánh tortilla vào đĩa thủy tinh, múc một muỗng đầy hỗn hợp nấm, thịt xông khói và hành tây đặt vào chính giữa vỏ bánh. Cuộn tròn vỏ bánh lại rồi ấn nhẹ xuống khay nước xốt, úp mép gấp của bánh xuống dưới. Lặp lại thao tác cho đến khi cuốn hết toàn bộ số vỏ bánh.</p>
+<p class="para-vi-sub">- Đặt một vỏ bánh tortilla vào khay nướng thủy tinh, múc một muỗng đầy hỗn hợp nấm, thịt xông khói và hành tây đặt vào chính giữa vỏ bánh. Cuộn tròn vỏ bánh lại rồi ấn nhẹ xuống khay nước xốt, úp mép gấp của bánh xuống dưới. Lặp lại thao tác cho đến khi cuốn hết toàn bộ số vỏ bánh.</p>
 
 <p class="para-en">Spread leftover sauce over the top and sprinkle with shredded cheese.</p>
 
@@ -184,7 +184,7 @@
 
 <p class="para-en">Endurance, 2–4 hours</p>
 
-<p class="para-vi-sub">- Sức bền ma thuật (Endurance), kéo dài từ 2 đến 4 giờ.</p>
+<p class="para-vi-sub">- Sức bền ma thuật, kéo dài từ 2 đến 4 giờ.</p>
 
 <p class="para-en">Ability to determine when someone is lying, nervous, insincere, etc with certainty, 2–4 hours</p>
 

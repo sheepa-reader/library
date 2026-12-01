@@ -14,7 +14,7 @@ Thế rồi, chiến thắng vẫn để lại trong mắt Vanil vẻ hốc hác
 
   
 
-Khi ông đến phỏng vấn cho vị trí này, tôi từng nghĩ ông nói đùa. Một cách ngớ ngẩn nào đó để nối lại liên lạc sau hai năm không gặp nhau. Nhưng rồi ông bảo: “Cậu nói đúng. Cậu từng bảo rằng một khi đã dùng ớt ma thuật kiểm soát tâm trí thì sẽ không có đường quay đầu, và cậu đã đúng. Tôi chưa từng chế biến ra nó, nhưng suýt nữa thì tôi đã làm. Và rồi cậu phải dùng nó để ép tôi phá hủy Khu Thứ Phẩm Số 5. Tôi có thể cảm nhận được điều đó trong tâm trí cậu. Tôi hiểu cảm giác khi phải làm chuyện ấy là thế nào. Tôi… tôi chỉ muốn phục vụ mọi người vào lúc này thôi. Muốn làm cho buổi tối của họ trở nên đặc biệt. Chef, tôi đã làm một tấm gương xấu cho con trai mình, để rồi nó bỏ đi và gia nhập lũ lính khẩu lệnh. Hãy cho tôi cơ hội này. Nếu cần, tôi có cả thư giới thiệu. Tôi đã làm việc…”
+Khi ông đến phỏng vấn cho vị trí này, tôi từng nghĩ ông nói đùa. Một cách ngớ ngẩn nào đó để nối lại liên lạc sau hai năm không gặp nhau. Nhưng rồi ông bảo: “Cậu nói đúng. Cậu từng bảo rằng một khi đã dùng ớt ma thuật kiểm soát tâm trí thì sẽ không có đường quay đầu, và cậu đã đúng. Tôi chưa từng chế biến ra nó, nhưng suýt nữa thì tôi đã làm. Và rồi cậu phải dùng nó để ép tôi phá hủy Khu Thứ Phẩm Số 5. Tôi có thể cảm nhận được điều đó trong tâm trí cậu. Tôi hiểu cảm giác khi phải làm chuyện ấy là thế nào. Tôi… tôi chỉ muốn phục vụ mọi người vào lúc này thôi. Muốn làm cho buổi tối của họ trở nên đặc biệt. Chef, tôi đã làm một tấm gương xấu cho con trai mình, để rồi nó bỏ đi và gia nhập lũ lính hô lệnh. Hãy cho tôi cơ hội này. Nếu cần, tôi có cả thư giới thiệu. Tôi đã làm việc…”
 
   
 

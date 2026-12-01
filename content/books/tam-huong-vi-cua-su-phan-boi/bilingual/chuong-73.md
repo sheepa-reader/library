@@ -66,7 +66,7 @@
 
 <p class="para-en">Then Laven lifted his hand and—I’m speculating here—channeled Stormsquall. A bolt of lightning sprang from his hand and charred Scalen’s body to dust.</p>
 
-<p class="para-vi-sub">Đột nhiên, Laven giơ thẳng một cánh tay lên trời—tôi chỉ có thể phỏng đoán theo bản năng—và kích hoạt nguồn ma thuật sấm sét cuồng nộ. Một luồng thiên lôi chói lòa phóng vụt ra từ lòng bàn tay cậu ấy, giáng thẳng xuống thiêu rụi toàn bộ thân xác Scalen thành một đống tro tàn đen ngòm chỉ trong tích tắc. “Và tôi cũng thấu suốt toàn bộ những nỗi thống khổ trong tâm can cô ấy.”</p>
+<p class="para-vi-sub">Đột nhiên, Laven giơ thẳng một cánh tay lên trời, tôi chỉ có thể phỏng đoán theo bản năng, và kích hoạt nguồn ma thuật sấm sét cuồng nộ. Một luồng thiên lôi chói lòa phóng vụt ra từ lòng bàn tay cậu ấy, giáng thẳng xuống thiêu rụi toàn bộ thân xác Scalen thành một đống tro tàn đen ngòm chỉ trong tích tắc. “Và tôi cũng thấu suốt toàn bộ những nỗi thống khổ trong tâm can cô ấy.”</p>
 
 <p class="para-en">“And I know hers.” As Nidari, Woden, and Feng all reacted in various states of shock, I turned to Laven, desperate to know what the hell was going on, but I didn’t get a chance to ask. The teal ringing Laven’s eyes disappeared, his arm fell back to his side, and my best friend collapsed to the ground. He was out cold.</p>
 
@@ -150,7 +150,7 @@
 
 <p class="para-en">Laven went on. “She says, ‘Scalen also told you that I offered our army to the Chef King’—Chef King?—‘this was a lie. My children will not be yoked to the whims of a brute. We are not his to lead. But we will fight for my egg-father when the time comes. What you do until then is your business. You have been kind to me, and for that I am merciful.’”</p>
 
-<p class="para-vi-sub">Laven tiếp tục cất giọng dõng dạc truyền đạt: “Cô ấy nói tiếp: *Scalen cũng đã lừa phỉnh các người rằng ta đã nguyện dâng hiến toàn bộ đội quân của mình cho Vua Đầu Bếp—* Vua Đầu Bếp ư? *—đó hoàn toàn là lời dối trá báng bổ. Những đứa con của ta sẽ không bao giờ chịu cúi đầu phục tùng trước những tham vọng bốc đồng của một kẻ vũ phu hung bạo. Chúng không sinh ra để làm công cụ cho hắn sai khiến. Nhưng chúng sẵn sàng xả thân chiến đấu vì Người cha của quả trứng khi thời khắc định mệnh điểm tới. Những gì các người hành xử từ giờ cho đến thời điểm đó là quyền tự quyết của các người. Các người đã luôn đối đãi tử tế với ta, và vì lẽ đó, ta dành cho các người sự khoan dung tối thượng.*”</p>
+<p class="para-vi-sub">Laven tiếp tục cất giọng dõng dạc truyền đạt: “Cô ấy nói tiếp: *Scalen cũng đã lừa phỉnh các người rằng ta đã nguyện dâng hiến toàn bộ đội quân của mình cho Vua Đầu Bếp, * Vua Đầu Bếp ư? *, đó hoàn toàn là lời dối trá báng bổ. Những đứa con của ta sẽ không bao giờ chịu cúi đầu phục tùng trước những tham vọng bốc đồng của một kẻ vũ phu hung bạo. Chúng không sinh ra để làm công cụ cho hắn sai khiến. Nhưng chúng sẵn sàng xả thân chiến đấu vì Người cha của quả trứng khi thời khắc định mệnh điểm tới. Những gì các người hành xử từ giờ cho đến thời điểm đó là quyền tự quyết của các người. Các người đã luôn đối đãi tử tế với ta, và vì lẽ đó, ta dành cho các người sự khoan dung tối thượng.*”</p>
 
 <p class="para-en">“What?” I spun around to face her, turning my back on Nidari and her legion. “We came all this way, and you won’t even honor the promise of an army?”</p>
 

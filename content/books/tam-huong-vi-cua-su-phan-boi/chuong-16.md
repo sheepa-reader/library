@@ -94,7 +94,7 @@ Bàn tay Cori đặt lên chuôi thanh kiếm dẹt của mình, món đồ gi�
 
 Sincera và Feng đứng nhìn đầy vẻ đe dọa từ đằng xa. Bất chấp chuyến hành trình dài phía trước, Sincera vẫn vận bộ âu phục ba mảnh màu be. Ngược lại, Feng mặc trang phục của tộc người mình, bao gồm cả một chiếc áo choàng lông vũ mà hẳn cô đã mang theo khi rời bỏ Đế quốc.
 
-Cả hai đều vũ trang đầy đủ để đối phó với hiểm nguy trên đường đi. Sincera vác một ngọn lao dài qua vai, bên hông cài thanh đoản kiếm kiểu Semoli trông hoàn toàn lệch tông với chiếc quần âu cô đang mặc. Feng vẫn thắt những cây cán bột quanh eo như thường lệ, nhưng trên vai cô còn đeo một thứ trông như cây cán bột gắn gai tra vào đầu trường côn. Tôi mới chỉ thấy món vũ khí ấy đúng một lần trước đây, khi cô cùng tôi tập đấu với lũ lính khẩu lệnh vài tháng trước. Sau trận đấu đó, tôi phải uống liền ba cốc sữa Emphon mới chữa lành được mớ xương cốt rạn nứt. Với thể lực của cô, một cú vung cũng đủ đập gãy xương mác của đối thủ, rồi sẵn đà lăn luôn hàng gai nhọn lên khắp người họ để bồi thêm.
+Cả hai đều vũ trang đầy đủ để đối phó với hiểm nguy trên đường đi. Sincera vác một ngọn lao dài qua vai, bên hông cài thanh đoản kiếm kiểu Semoli trông hoàn toàn lệch tông với chiếc quần âu cô đang mặc. Feng vẫn thắt những cây cán bột quanh eo như thường lệ, nhưng trên vai cô còn đeo một thứ trông như cây cán bột gắn gai tra vào đầu trường côn. Tôi mới chỉ thấy món vũ khí ấy đúng một lần trước đây, khi cô cùng tôi tập đấu với lũ lính hô lệnh vài tháng trước. Sau trận đấu đó, tôi phải uống liền ba cốc sữa Emphon mới chữa lành được mớ xương cốt rạn nứt. Với thể lực của cô, một cú vung cũng đủ đập gãy xương mác của đối thủ, rồi sẵn đà lăn luôn hàng gai nhọn lên khắp người họ để bồi thêm.
 
 Tôi vẫn không thể hiểu nổi vì sao phía Đế quốc Badgeboar lại nằng nặc bắt toàn bộ người trong bếp của tôi phải đi cùng.
 
@@ -200,7 +200,7 @@ Cảm giác nhẹ nhõm là điều cuối cùng tôi nghĩ mình sẽ cảm nh�
 
 “Anh tự hào về em,” tôi nói. “Và thật vinh hạnh khi em muốn thử điều này cùng anh.”
 
-Một nụ cười khẽ nhếch lên một bên má: “Anh nên thế. Em là kẻ chết đói khốn khổ mà.”
+Một nụ cười khẽ nhếch lên một bên má: “Anh nên thế. Em đỉnh quá trời luôn mà.”
 
 “Chắc chắn rồi.” Tôi kéo họ vào một cái ôm.
 

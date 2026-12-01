@@ -2,7 +2,7 @@
 
 # 59 Ý TƯỞNG TỒI VÀO ĐÚNG THỜI ĐIỂM
 
-SUỐT TÁM TIẾNG ĐỒNG HỒ ĐẦU TIÊN, tôi hoàn toàn kinh ngạc trước sự đơn giản đến ngây ngô trong tâm trí của Fenrir. Nó chẳng bao giờ ngừng điên cuồng đuổi theo khối thịt nai sừng tấm đung đưa lơ lửng ngay trước mõm, dù hai chúng tôi cũng chẳng mặn mà gì với việc cố công ghìm cương ngăn nó lại. Feng và tôi đã kịp thó được một ít lương khô dã chiến cùng với bộ dây trusser, còn chiếc cần cẩu cơ khí—sở hữu sàn khoang lái rộng rãi bản địa hơn cả căn hộ cũ tồi tàn của tôi ở Khu Thứ Phẩm Số 3—thì có sẵn cả phản ngủ lẫn một hệ thống vệ sinh hoàn chỉnh. Tốt hơn hết là cứ để mặc cho con quái thú Emphon háu ăn ấy tự do tung hoành theo ý nó.
+SUỐT TÁM TIẾNG ĐỒNG HỒ ĐẦU TIÊN, tôi hoàn toàn kinh ngạc trước sự đơn giản đến ngây ngô trong tâm trí của Fenrir. Nó chẳng bao giờ ngừng điên cuồng đuổi theo khối thịt nai sừng tấm đung đưa lơ lửng ngay trước mõm, dù hai chúng tôi cũng chẳng mặn mà gì với việc cố công ghìm cương ngăn nó lại. Feng và tôi đã kịp thó được một ít lương khô dã chiến cùng với bộ dây trusser, còn chiếc cần cẩu cơ khí, sở hữu sàn khoang lái rộng rãi bản địa hơn cả căn hộ cũ tồi tàn của tôi ở Khu Thứ Phẩm Số 3, thì có sẵn cả phản ngủ lẫn một hệ thống vệ sinh hoàn chỉnh. Tốt hơn hết là cứ để mặc cho con quái thú Emphon háu ăn ấy tự do tung hoành theo ý nó.
 
 Cự thú Bessa năm xưa chưa từng hành xử ngờ nghệch như thế này. Khi tôi nhìn sâu vào đôi mắt cô bé thuở ấy, tôi luôn cảm nhận được một trí tuệ sâu thẳm và đầy toan tính. Tuyệt đối không hề nông cạn hay thiển cận như loài sóc chuột. Ngay cả đến khoảnh khắc tôi dùng ma thuật chiêu hồn bộ xương trắng của cô bé trỗi dậy, tôi vẫn cảm nhận được những âm hưởng vang vọng của một trí khôn kiêu hãnh, minh chứng đanh thép cho những linh cảm của mình. Quái thú Emphon khi bị cơn đói khát cùng cực dày vò hoàn toàn đủ sức cất tiếng nói loài người. Cớ sao một cự thú hung dữ như Fenrir lại dễ dàng bị một chiếc cần cẩu tầm thường lừa phỉnh đến thế?
 
@@ -16,7 +16,7 @@ Ngồi ngất ngưởng trên lưng Fenrir, chúng tôi không tài nào vượt
 
 Ngay khi chúng tôi hãm cần trục dừng lại, Fenrir lập tức cuộn tròn thân mình thành một khối lông xám khổng lồ rồi lăn ra ngáy như sấm, điều đó cho tôi thấy giới hạn thể lực sinh học của loài quái thú này. Màn đêm đen kịt dần buông xuống vùng ngoại ô cằn cỗi tựa hoang mạc, và những đám mây tro tàn độc hại từ các ống khói luyện kim lại càng khiến vòm trời thêm phần u uất.
 
-Bằng bộ dây trusser mang theo, tôi phóng mình vút khỏi lưng Fenrir, để lại Feng ở lại canh chừng con cự thú đang say ngủ, rồi cắm đầu lao nhanh về phía trung tâm thị trấn. Bất kỳ trinh sát nào đang tuần tra trên mạng lưới cầu dây võng trên không giữa các tán cây đều có thể dễ dàng phát hiện ra tôi, nhưng tôi vốn dĩ không có ý định hành tung lén lút—ít nhất là không theo cái cách lẩn khuất truyền thống. Cứ coi như đây là một màn ẩn thân ngạo nghễ giữa chốn thanh thiên bạch nhật vậy.
+Bằng bộ dây trusser mang theo, tôi phóng mình vút khỏi lưng Fenrir, để lại Feng ở lại canh chừng con cự thú đang say ngủ, rồi cắm đầu lao nhanh về phía trung tâm thị trấn. Bất kỳ trinh sát nào đang tuần tra trên mạng lưới cầu dây võng trên không giữa các tán cây đều có thể dễ dàng phát hiện ra tôi, nhưng tôi vốn dĩ không có ý định hành tung lén lút, ít nhất là không theo cái cách lẩn khuất truyền thống. Cứ coi như đây là một màn ẩn thân ngạo nghễ giữa chốn thanh thiên bạch nhật vậy.
 
 Bầu trời đêm tối tăm đến mức tôi chẳng thể nhìn rõ nổi những đám mây lơ lửng ngay trên đỉnh đầu. Không gian tĩnh mịch chỉ chốc chốc lại vang lên tiếng vỗ cánh phần phật của những đàn dơi ăn đêm, chim cú mèo và bất kỳ sinh vật săn mồi bóng tối nào đang rình rập quanh các nhánh cây đại thụ.
 
@@ -26,7 +26,7 @@ Lúc này tôi đang vô cùng bức thiết cần thức ăn và tin tức tìn
 
 Căn nhà thuê của chúng tôi dường như không có lính gác mai phục bên ngoài. Dù vậy, tôi vẫn cẩn thận đu mình lướt qua các mái ngói lân cận, rà soát từng khung cửa sổ của các tòa nhà đối diện phòng hờ có tai mắt của đối phương được gài lại để giăng bẫy.
 
-Dấu vết của một cuộc di tản vội vã đập vào mắt tôi ngay khi đẩy cửa bước vào trong. Bàn ghế bị xô lệch xiêu vẹo, các hộc tủ ngăn kéo đều bị kéo toang hoang. Đồ đạc linh tinh vương vãi bừa bãi khắp sàn nhà, nhưng tuyệt nhiên không có một bộ quần áo nào bị bỏ sót lại và thanh kiếm dẹt nghi lễ của Cori đã biến mất khỏi giá đỡ. Rất có thể nơi này đã xảy ra một trận xô xát dữ dội, hoặc mọi thứ được cố tình dàn dựng để đánh lừa thị giác người ngoài, nhưng linh tính mách bảo tôi không phải như vậy. Một số thực phẩm khô dự trữ cùng vài mớ rau củ tươi tương đối vẫn còn sót lại sau cơn hoảng loạn, thế nên tôi nhanh chóng vét sạch nhét đầy vào chiếc túi vải duffel của mình. Phải oằn mình cõng chiếc bao đao cưa đồ tể nặng trịch, ba lô dây trusser, hai khẩu súng nỏ cùng chiếc túi duffel căng phồng, các khớp xương tôi nhức buốt ê ẩm và thèm khát có được Sức bền ma thuật để giải phóng gánh nặng thể xác, nhưng hy vọng điểm dừng chân tiếp theo sẽ giúp tôi giải tỏa được cơn bế tắc này—trừ phi tôi phải cay đắng quay về tay trắng.
+Dấu vết của một cuộc di tản vội vã đập vào mắt tôi ngay khi đẩy cửa bước vào trong. Bàn ghế bị xô lệch xiêu vẹo, các hộc tủ ngăn kéo đều bị kéo toang hoang. Đồ đạc linh tinh vương vãi bừa bãi khắp sàn nhà, nhưng tuyệt nhiên không có một bộ quần áo nào bị bỏ sót lại và thanh kiếm dẹt nghi lễ của Cori đã biến mất khỏi giá đỡ. Rất có thể nơi này đã xảy ra một trận xô xát dữ dội, hoặc mọi thứ được cố tình dàn dựng để đánh lừa thị giác người ngoài, nhưng linh tính mách bảo tôi không phải như vậy. Một số thực phẩm khô dự trữ cùng vài mớ rau củ tươi tương đối vẫn còn sót lại sau cơn hoảng loạn, thế nên tôi nhanh chóng vét sạch nhét đầy vào chiếc túi vải duffel của mình. Phải oằn mình cõng chiếc bao đao cưa đồ tể nặng trịch, ba lô dây trusser, hai khẩu súng nỏ cùng chiếc túi duffel căng phồng, các khớp xương tôi nhức buốt ê ẩm và thèm khát có được Sức bền ma thuật để giải phóng gánh nặng thể xác, nhưng hy vọng điểm dừng chân tiếp theo sẽ giúp tôi giải tỏa được cơn bế tắc này, trừ phi tôi phải cay đắng quay về tay trắng.
 
 Đáng lẽ tôi nên lập tức quay đầu trở lại rừng rậm. Tôi đang dấn thân vào một kế hoạch quá đỗi điên rồ chỉ để săn tìm câu trả lời dựa trên những linh cảm vu vơ. Thế nhưng thay vì rút lui, tôi lại dùng dây trusser phóng thẳng đến dinh thự bí mật của Shepherd. Bàn tay tôi run lên bần bật vì bất định, nhưng tôi vẫn nghiến răng giáng nắm đấm đập cửa thật mạnh.
 
@@ -48,7 +48,7 @@ Tôi lập tức tháo đao cưa đồ tể và bộ ba lô dây trusser xuống
 
 Khi sải bước băng qua gian phòng khách thênh thang, tôi bắt gặp Sarah Shepherd đang ngồi tựa lưng đọc sách trên chiếc ghế bành trong bộ đồ ngủ bằng lụa. Đôi mắt sắc lẹm lạnh như băng tuyết của mụ đảo qua nhìn tôi với vẻ chán ghét và khinh miệt đặc trưng. “Lần đầu tiên nhìn thấy viễn cảnh tương lai này qua điềm báo, ta đã tuyệt đối không muốn ngươi vác mặt xuất hiện ở đây,” mụ cất giọng the thé, “và giờ đây, khi thời khắc nghiệt ngã ấy thực sự điểm tới, ta nhận ra bản thân vẫn căm ghét sự hiện diện của ngươi y như cũ.”
 
-“Tôi đoán chừng lúc này có đến hai—hoặc ba—người cũng đang nghĩ y hệt như bà, nhưng đời tôi đang rơi vào chuỗi vận hạn đen đủi cùng cực.”
+“Tôi đoán chừng lúc này có đến hai, hoặc ba, người cũng đang nghĩ y hệt như bà, nhưng đời tôi đang rơi vào chuỗi vận hạn đen đủi cùng cực.”
 
 “Vận hạn đen đủi ư?” mụ rít lên qua kẽ răng, tựa như hai từ ấy là một lời nguyền rủa bẩn thỉu. “Ta lại tưởng một kẻ ngông cuồng như cậu lúc này phải đang cảm thấy vô cùng đắc thắng với vận may ngút trời của mình rồi chứ, xét theo cái cách cậu vừa làm đảo lộn tung tóe mọi trật tự định mệnh lên như thế.”
 
@@ -64,7 +64,7 @@ Nếu một thực thể thấu thị như mụ ta đã nắm rõ tường tận
 
 “Giống như Người Mẫn Cảm mà tộc người thảo mộc Drue vẫn luôn tôn sùng trong giáo lý của họ ấy hả?” Terry tò mò hỏi với lên từ phía sau lưng tôi.
 
-“Anh cũng biết về sự tồn tại của Người Mẫn Cảm Thực Vật cơ à?”
+“Anh cũng biết về về Ovate cơ à?”
 
 “Tộc Drue và tôi bấy lâu nay vẫn hoạt động giao thương trên cùng một phân khúc thị trường mà,” Terry từ tốn giải thích. “Số lượng thương lái cung ứng đậu Zensu trên khắp đại lục này vốn chỉ đếm trên đầu ngón tay. Tôi đã sớm đoán cậu thế nào cũng lọt vào tầm ngắm chiêu mộ của họ sau cái buổi bán hàng ăn chớp nhoáng gây náo loạn hôm trước.”
 

@@ -198,7 +198,7 @@
 
 <p class="para-en">Cori and I exchanged a look, both of us obviously thinking of Hili. “Six months?” I gawked at the baker. “The longest we’ve ever seen someone last is about an hour. Except for the person you all claim you didn’t kill.”</p>
 
-<p class="para-vi-sub">Cori và tôi bàng hoàng đưa mắt nhìn trừng trừng vào nhau, trong tâm trí cả hai đứa lúc này đều đồng loạt hiện lên hình ảnh thi thể khổng lồ không co rút của người lính khẩu lệnh xấu số Hili Duelon. “Sáu tháng ròng rã ư?” Tôi quắc mắt trừng nhìn người thợ nướng bánh. “Khoảng thời gian dài nhất mà quân đội chúng tôi từng chứng kiến một cá thể duy trì được hiệu lực phóng to thể xác chỉ vỏn vẹn chừng một tiếng đồng hồ mà thôi! Ngoại trừ cái xác của người lính cận vệ mà các người một mực thề thốt là không phải do mình sát hại!”</p>
+<p class="para-vi-sub">Cori và tôi bàng hoàng đưa mắt nhìn trừng trừng vào nhau, trong tâm trí cả hai đứa lúc này đều đồng loạt hiện lên hình ảnh thi thể khổng lồ không co rút của người lính hô lệnh xấu số Hili Duelon. “Sáu tháng ròng rã ư?” Tôi quắc mắt trừng nhìn người thợ nướng bánh. “Khoảng thời gian dài nhất mà quân đội chúng tôi từng chứng kiến một cá thể duy trì được hiệu lực phóng to thể xác chỉ vỏn vẹn chừng một tiếng đồng hồ mà thôi! Ngoại trừ cái xác của người lính cận vệ mà các người một mực thề thốt là không phải do mình sát hại!”</p>
 
 <p class="para-en">“They didn’t,” Cori said, handing me a specific document from the envelope. I scanned it quickly, trying to take in the information. It was a letter written by Beakka Ladwait confirming that everything had gone according to plan with the assault on Pen Stables and the subsequent capture of my carnephon. The letter wasn’t addressed.</p>
 

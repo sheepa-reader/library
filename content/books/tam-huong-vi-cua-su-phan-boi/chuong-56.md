@@ -1,6 +1,6 @@
 *Món Thứ Năm • Vọng Âm Vindaloo*
 
-# MÓN CHUYỂN VỊ V QUÂN VƯƠNG VÀ NHỮNG NGƯỜI MẸ
+# MÓN CHUYỂN VỊ V: QUÂN VƯƠNG VÀ NHỮNG NGƯỜI MẸ
 
 Khi Đồ Tể vừa toan tiếp tục câu chuyện, Gynger đã hộc tốc vén bạt lao vào phòng chỉ huy. “Chúng ta gặp rắc rối lớn rồi.”
 
@@ -10,7 +10,7 @@ Sắc thái nghiêm trọng đặc biệt trong ngữ điệu của bà lập t�
 
   
 
-“Ba người lính khẩu lệnh vừa liều mạng tiếp cận hoàng cung mang theo món bánh taco quái thú lợn rừng Badgeboar để phóng to kích thước, thế nhưng đích thân ả nữ hoàng đã xông ra nghênh chiến. Ả ta gần như quét sạch toàn bộ toán lính bằng một thứ quyền năng quái đản mà chúng ta chưa từng chứng kiến bao giờ. Trừ phi cháu biết rõ có món ăn ma thuật nào tạo ra hiệu ứng tựa như giông bão sấm sét hòa lẫn với thép nung đỏ.”
+“Ba người lính hô lệnh vừa liều mạng tiếp cận hoàng cung mang theo món bánh taco quái thú lợn rừng Badgeboar để phóng to kích thước, thế nhưng đích thân ả nữ hoàng đã xông ra nghênh chiến. Ả ta gần như quét sạch toàn bộ toán lính bằng một thứ quyền năng quái đản mà chúng ta chưa từng chứng kiến bao giờ. Trừ phi cháu biết rõ có món ăn ma thuật nào tạo ra hiệu ứng tựa như giông bão sấm sét hòa lẫn với thép nung đỏ.”
 
   
 
@@ -18,7 +18,7 @@ Sắc thái nghiêm trọng đặc biệt trong ngữ điệu của bà lập t�
 
   
 
-“Trông chẳng khác nào một lũ gà con nháo nhác đuổi theo một con rắn độc. Ả quá nhanh nhẹn và thoăn thoắt so với những gã khổng lồ vụng về của chúng ta, và chính tốc độ ma quái ấy đã khiến quân ta phơi bày toàn bộ sơ hở chí mạng. Nếu ả còn ém sẵn bất kỳ viện binh nào bên trong tẩm điện với món Súp bắp bò phóng hỏa - Đại công thức 7 hay Ớt ma thuật kiểm soát tâm trí - Đại công thức 5…”
+“Trông chẳng khác nào một lũ gà con nháo nhác đuổi theo một con rắn độc. Ả quá nhanh nhẹn và thoăn thoắt so với những gã khổng lồ vụng về của chúng ta, và chính tốc độ ma quái ấy đã khiến quân ta phơi bày toàn bộ sơ hở chí mạng. Nếu ả còn ém sẵn bất kỳ viện binh nào bên trong tẩm điện với món Súp bắp bò phóng hỏa - Đại công thức 7 hay Ớt ma thuật kiểm soát tâm trí…”
 
   
 

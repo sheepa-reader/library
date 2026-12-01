@@ -94,7 +94,7 @@ Cori đưa đầu ngón tay thanh tú gõ nhẹ lên tấm bản đồ chiến s
 
   
 
-Tôi dành một thoáng tĩnh tâm để tiếp nhận và phân tích những mắt xích cơ mật trong lời trần thuật của Cori. “Nữ hoàng ư? Không phải ả ta vẫn chỉ mang danh phận Hoàng đế đắc cử thôi sao?”
+Tôi dành một thoáng tĩnh tâm để tiếp nhận và phân tích những mắt xích cơ mật trong lời trần thuật của Cori. “Nữ hoàng ư? Không phải ả ta vẫn chỉ mang danh phận Nữ hoàng đắc cử thôi sao?”
 
   
 
@@ -194,7 +194,7 @@ Tôi nhanh chóng thuật lại toàn bộ những biến cố long trời lở 
 
   
 
-“Ả bạo chúa đó đã sớm nhìn thấu trước mọi đường đi nước bước đột nhập của chúng ta rồi,” vị Đầu Bếp Chiến Trận ngao ngán phàn nàn. “Chỉ trong vòng hai đêm qua, chúng ta đã mất đứt sáu người lính khẩu lệnh tinh nhuệ vì bị phục kích.”
+“Ả bạo chúa đó đã sớm nhìn thấu trước mọi đường đi nước bước đột nhập của chúng ta rồi,” vị Đầu Bếp Chiến Trận ngao ngán phàn nàn. “Chỉ trong vòng hai đêm qua, chúng ta đã mất đứt sáu người lính hô lệnh tinh nhuệ vì bị phục kích.”
 
   
 

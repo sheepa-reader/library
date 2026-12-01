@@ -66,7 +66,7 @@ Trong lúc tôi vội vã leo xuống theo, Laven vừa sải bước vừa cấ
 
   
 
-Đột nhiên, Laven giơ thẳng một cánh tay lên trời—tôi chỉ có thể phỏng đoán theo bản năng—và kích hoạt nguồn ma thuật sấm sét cuồng nộ. Một luồng thiên lôi chói lòa phóng vụt ra từ lòng bàn tay cậu ấy, giáng thẳng xuống thiêu rụi toàn bộ thân xác Scalen thành một đống tro tàn đen ngòm chỉ trong tích tắc.
+Đột nhiên, Laven giơ thẳng một cánh tay lên trời, tôi chỉ có thể phỏng đoán theo bản năng, và kích hoạt nguồn ma thuật sấm sét cuồng nộ. Một luồng thiên lôi chói lòa phóng vụt ra từ lòng bàn tay cậu ấy, giáng thẳng xuống thiêu rụi toàn bộ thân xác Scalen thành một đống tro tàn đen ngòm chỉ trong tích tắc.
 
   
 
@@ -170,7 +170,7 @@ Một luồng axit đậm đặc cực mạnh bất thần phóng thẳng ra t�
 
   
 
-Laven tiếp tục cất giọng dõng dạc truyền đạt: “Cô ấy nói tiếp: *Scalen cũng đã lừa phỉnh các người rằng ta đã nguyện dâng hiến toàn bộ đội quân của mình cho Vua Đầu Bếp—* Vua Đầu Bếp ư? *—đó hoàn toàn là lời dối trá báng bổ. Những đứa con của ta sẽ không bao giờ chịu cúi đầu phục tùng trước những tham vọng bốc đồng của một kẻ vũ phu hung bạo. Chúng không sinh ra để làm công cụ cho hắn sai khiến. Nhưng chúng sẵn sàng xả thân chiến đấu vì Người cha của quả trứng khi thời khắc định mệnh điểm tới. Những gì các người hành xử từ giờ cho đến thời điểm đó là quyền tự quyết của các người. Các người đã luôn đối đãi tử tế với ta, và vì lẽ đó, ta dành cho các người sự khoan dung tối thượng.*”
+Laven tiếp tục cất giọng dõng dạc truyền đạt: “Cô ấy nói tiếp: *Scalen cũng đã lừa phỉnh các người rằng ta đã nguyện dâng hiến toàn bộ đội quân của mình cho Vua Đầu Bếp, * Vua Đầu Bếp ư? *, đó hoàn toàn là lời dối trá báng bổ. Những đứa con của ta sẽ không bao giờ chịu cúi đầu phục tùng trước những tham vọng bốc đồng của một kẻ vũ phu hung bạo. Chúng không sinh ra để làm công cụ cho hắn sai khiến. Nhưng chúng sẵn sàng xả thân chiến đấu vì Người cha của quả trứng khi thời khắc định mệnh điểm tới. Những gì các người hành xử từ giờ cho đến thời điểm đó là quyền tự quyết của các người. Các người đã luôn đối đãi tử tế với ta, và vì lẽ đó, ta dành cho các người sự khoan dung tối thượng.*”
 
   
 

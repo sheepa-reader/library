@@ -6,7 +6,7 @@
 
 <p class="para-en">GYNGER AND FOUR other common duck through the tent flap, and the archivist gasps. Crooked Rish enters among them. Unlike the other adults, who are dressed in the war jackets of the Butcher’s army, Rish wears his typical unassuming attire, a loose shirt and worn trousers, hair long and wavy, if thin. But there can be nothing unassuming about a man with a scar across his neck so jagged and thick that it practically glows pink in the light.</p>
 
-<p class="para-vi-sub">Dì Gynger cùng bốn người Thứ Phẩm khác rảo bước vén tấm bạt bước vào lều chỉ huy, khiến Yenne khẽ hít một hơi bàng hoàng nghẹt thở. Crooked Rish sải bước tiến vào ngay giữa hàng ngũ của họ. Khác hẳn với những viên chỉ huy dạn dày trận mạc đang khoác lên mình chiếc áo choàng quân vụ đẫm mùi khói súng của lực lượng Đồ Tể, Rish vẫn trung thành với bộ trang phục xuề xòa quen thuộc: chiếc áo vải thụng thùng thình cùng chiếc quần ống rộng đã sờn rách gấu, mái tóc dài lượn sóng buông xõa dẫu đã thưa thớt nhiều phần. Thế nhưng tuyệt nhiên chẳng có nét gì là giản dị ở một người đàn ông mang vết sẹo chém vắt ngang cổ họng ngoằn ngoèo và lồi cộm đến mức gần như ánh lên sắc hồng ma quái dưới ánh đèn măng-sông. “Ô - Ông đã bỏ mạng trong cuộc Hồi hương rồi cơ mà,” cô lắp bắp kinh hãi.</p>
+<p class="para-vi-sub">Dì Gynger cùng bốn người Thứ Phẩm khác rảo bước vén tấm bạt bước vào lều chỉ huy, khiến Yenne khẽ hít một hơi bàng hoàng nghẹt thở. Crooked Rish sải bước tiến vào ngay giữa hàng ngũ của họ. Khác hẳn với những viên chỉ huy dạn dày trận mạc đang khoác lên mình chiếc áo choàng quân vụ đẫm mùi khói súng của lực lượng Đồ Tể, Rish vẫn trung thành với bộ trang phục xuề xòa quen thuộc: chiếc áo vải thụng thùng thình cùng chiếc quần ống rộng đã sờn rách gấu, mái tóc dài lượn sóng buông xõa dẫu đã thưa thớt nhiều phần. Thế nhưng tuyệt nhiên chẳng có nét gì là giản dị ở một người đàn ông mang vết sẹo chém vắt ngang cổ họng ngoằn ngoèo và lồi cộm đến mức gần như ánh lên sắc hồng ma quái dưới ánh đèn măng-sông. “Ô-Ông đã bỏ mạng trong cuộc Hồi hương rồi cơ mà,” cô lắp bắp kinh hãi.</p>
 
 <p class="para-en">“Y-you died during the Return,” she stammers. The man rolls into a space beside her and winks. “Oblivion was too quiet for Crooked Rish’s liking, so he came back. Surprise!”</p>
 
@@ -96,7 +96,7 @@
 
 <p class="para-vi-sub">“Mỗi một khắc thành phố này chìm trong loạn lạc là thêm biết bao đồng bào Thứ Phẩm phải ngã xuống oan uổng!” vị Đầu Bếp Chiến Trận gay gắt phản biện. “Cánh Đồng Cỏ Cao lại một lần nữa biến thành cơn ác mộng tắm máu lần thứ một nghìn trong suốt mười hai năm qua rồi!”</p>
 
-<p class="para-en">The Butcher takes a moment to chew his food and drink from a glass of water. “I’ll deal with Zesta myself later. The Rare are only an inconvenience between us and the true enemy. I hear you, chef, but there’ll be no common left if we don’t find the solution to the Empheron.”</p>
+<p class="para-en">The Butcher takes a moment to chew his food and drink from a glass of water. “I’ll deal with Zesta myself later. The Rare are only an inconvenience between us and the true enemy. I hear you, chef, but there’ll be no common left if we don’t find the solution to Cự Thú Empheron.”</p>
 
 <p class="para-vi-sub">Paprick điềm tĩnh nhai nốt miếng bánh trên tay rồi chậm rãi hớp một ngụm nước lớn. “Tôi sẽ tự tay thanh toán món nợ với Zesta sau. Bè lũ tàn dư Thượng Phẩm lúc này chỉ là chướng ngại vật ngáng đường giữa chúng ta và kẻ thù diệt thế thực sự. Tôi thấu hiểu nỗi sốt ruột của cậu, Chef à, nhưng sẽ chẳng còn lấy một người Thứ Phẩm nào sống sót trên cõi đời này nếu chúng ta không tìm ra giải pháp tối thượng để đối đầu với quái thú Empheron.”</p>
 
@@ -162,7 +162,7 @@
 
 <p class="para-en">“If she has that, it’s a starving shame she isn’t on our side. Still, if it comes to it, call for me. I can put her down.”</p>
 
-<p class="para-vi-sub">“Nếu ả ta thực sự chiếm đoạt được quyền năng Ovatry ấy, thì quả là một sự lãng phí tột cùng khi ả không chịu đứng chung chiến tuyến với chúng ta. Dẫu vậy, nếu tình thế vượt ngoài tầm kiểm soát, hãy lập tức báo động cho tôi. Tôi đích thân sẽ ra tay hạ gục ả.”</p>
+<p class="para-vi-sub">“Nếu ả ta thực sự chiếm đoạt được thứ quyền năng ấy, thì quả là một sự lãng phí tột cùng khi ả không chịu đứng chung chiến tuyến với chúng ta. Dẫu vậy, nếu tình thế vượt ngoài tầm kiểm soát, hãy lập tức báo động cho tôi. Tôi đích thân sẽ ra tay hạ gục ả.”</p>
 
 <p class="para-en">Gynger and Rish exchange a look at that.</p>
 
@@ -192,7 +192,7 @@
 
 <p class="para-vi-sub">Ánh mắt Gynger lập tức đảo qua nữ lưu trữ viên rồi quay lại nhìn người cháu trai của mình bằng vẻ ân hận: “Dì xin lỗi nhé, nhóc con.”</p>
 
-<p class="para-en">“It’s an interesting idea, but that would use precious skyroot powder and our last stores of Ignis. We don’t know what could happen. If we can track down more, I might consider it, but only against the Empheron. I’m not going to destroy the whole starving city.”</p>
+<p class="para-en">“It’s an interesting idea, but that would use precious skyroot powder and our last stores of Ignis. We don’t know what could happen. If we can track down more, I might consider it, but only against Cự Thú Empheron. I’m not going to destroy the whole starving city.”</p>
 
 <p class="para-vi-sub">“Đó quả thực là một sáng kiến táo bạo, nhưng nước cờ liều lĩnh ấy sẽ ngốn sạch toàn bộ số bột rễ trời Skyroot quý giá cùng nguồn dự trữ bột tro lửa của rồng Drakephon Ignis cuối cùng của chúng ta. Chúng ta không tài nào lường trước được biến dị sinh học khủng khiếp nào sẽ xảy ra. Nếu quân ta có thể thu thập thêm nguyên liệu ma thuật, tôi có thể sẽ cân nhắc phương án đó, nhưng là để dành đối phó với hiểm họa quái thú Empheron mà thôi. Tôi tuyệt đối không bao giờ đem thứ ma thuật hủy diệt ấy ra tàn phá chính cái thành phố đang oằn mình trong đói khát này đâu.”</p>
 

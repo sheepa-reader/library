@@ -6,7 +6,7 @@ TIẾNG RÍT GÀO CỦA PHU NHÂN GARUDA quất bay mảng sơn cuối cùng tr�
 
   
 
-Tôi thậm chí chẳng có lấy nửa giây bàng hoàng trước sự thật rằng một con quái thú Gryphon lại có thể cất tiếng người rành rọt đến thế, trước khi nó lại gầm lên một tiếng rách toạc vòm trời: “MÀY DÁM CẢ GAN THAO TÚNG TÂM TRÍ TA, ĐÂM LÉN LƯỠI TA, RỒI CẮM ĐẦU TRỐN CHẠY VỀ PHƯƠNG BẮC CỨ NHƯ THỂ TA BẤT LỰC KHÔNG TÌM RA MÀY DÙ MÀY CÓ CHUI XUỐNG ĐẤY ĐỊA NGỤC HẢ?”
+Tôi thậm chí chẳng có lấy nửa giây bàng hoàng trước sự thật rằng một con quái thú Gryphon lại có thể cất tiếng người rành rọt đến thế, trước khi nó lại gầm lên một tiếng rách toạc vòm trời: “MÀY DÁM CẢ GAN THAO TÚNG TÂM TRÍ TA, ĐÂM LÉN LƯỠI TA, RỒI CẮM ĐẦU TRỐN CHẠY VỀ PHƯƠNG BẮC CỨ NHƯ THỂ TA BẤT LỰC KHÔNG TÌM RA MÀY DÙ MÀY CÓ CHUI XUỐNG ĐÁY ĐỊA NGỤC HẢ?”
 
   
 

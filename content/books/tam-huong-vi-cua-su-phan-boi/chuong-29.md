@@ -100,9 +100,9 @@ Tôi không thể để chuyện đó xảy ra.
 
 Thay vào đó, tôi chiếm đoạt lấy tâm trí nó.
 
-Bởi vì một lần nữa, khi tình thế ngàn cân treo sợi tóc và mạng sống của bạn bè tôi bị đặt lên chảo dầu, tôi lại phải viện đến thứ mà mình căm ghét hơn bất cứ điều gì: ớt ma thuật kiểm soát tâm trí - Đại công thức 5. Thứ rác rưởi bốc mùi kinh tởm nhất hành tinh này, tệ đến mức tôi phải dùng sầu riêng và một thi thể nát bấy thành bãi máu nhầy nhụa để át đi mùi hôi thối của nó. Quái đản đến nỗi tôi phải nhờ Feng chém người để không ai nghi ngờ mùi máu tanh bốc lên. Tà ác đến nỗi tôi phải để Laven uống Sữa Xám, đặng có thể rút cạn lượng máu tương đương một sinh mạng để chế ra nó ngay từ đầu. Tôi cần từng giọt sinh lực của cậu ấy, và người đàn ông đó đã trao trọn cho tôi. Chỉ vì tôi đã cất lời yêu cầu.
+Bởi vì một lần nữa, khi tình thế ngàn cân treo sợi tóc và mạng sống của bạn bè tôi bị đặt lên chảo dầu, tôi lại phải viện đến thứ mà mình căm ghét hơn bất cứ điều gì: ớt ma thuật kiểm soát tâm trí. Thứ rác rưởi bốc mùi kinh tởm nhất hành tinh này, tệ đến mức tôi phải dùng sầu riêng và một thi thể nát bấy thành bãi máu nhầy nhụa để át đi mùi hôi thối của nó. Quái đản đến nỗi tôi phải nhờ Feng chém người để không ai nghi ngờ mùi máu tanh bốc lên. Tà ác đến nỗi tôi phải để Laven uống Sữa Xám, đặng có thể rút cạn lượng máu tương đương một sinh mạng để chế ra nó ngay từ đầu. Tôi cần từng giọt sinh lực của cậu ấy, và người đàn ông đó đã trao trọn cho tôi. Chỉ vì tôi đã cất lời yêu cầu.
 
-Phải, đúng vậy đấy. Tôi lại dùng ớt ma thuật kiểm soát tâm trí - Đại công thức 5 thêm một lần nữa.
+Phải, đúng vậy đấy. Tôi lại dùng ớt ma thuật kiểm soát tâm trí thêm một lần nữa.
 
 Căn bếp cần tôi, và các người cứ việc tin chắc rằng tôi đã bắt Garuda phải uống đến giọt sữa đói khát cuối cùng để trả giá cho những gì Laven đã phải chịu đựng. Tôi khiến nó run rẩy. Tôi khiến nó rên xiết. Tôi khiến nó ngây ngất mê man khi vét đến đáy chiếc bát. Rồi tôi ép nó phát tiết cơn thịnh nộ, vung móng vuốt hất tung cái bát vào tường, uốn éo thân mình và gào thét đòi thêm nữa.
 
@@ -110,11 +110,11 @@ Feng biết tôi đang làm gì, và ngay cả cô cũng phải lùi lại, kinh
 
 Khán đài đồng loạt thốt lên kinh ngạc, rồi tiếng vỗ tay rộ lên, hùa theo vị hoàng đế khi ngài đứng dậy tán thưởng, bởi rõ ràng là Garuda đang rất hài lòng, phải không? Nhưng Bậc thầy ẩm thực Apicius Ladwait đã nghi ngờ. Ánh mắt bà ta đảo vội về phía tôi.
 
-Vị hoàng đế và Hoàng đế đắc cử cùng bước xuống phía chiếc sừng phong nhiêu, tay vẫn không ngừng vỗ, và Cori cũng lặng lẽ tiến lại hòa cùng họ.
+Vị hoàng đế và Nữ hoàng đắc cử cùng bước xuống phía chiếc sừng phong nhiêu, tay vẫn không ngừng vỗ, và Cori cũng lặng lẽ tiến lại hòa cùng họ.
 
 Chỉ còn lại một canh bạc cuối cùng.
 
-Tôi ép Garuda (thần linh chứng giám nó căm ghét điều đó xiết bao) lao thẳng về phía Hoàng đế đắc cử trong cơn cuồng nộ. Thật đáng nể, vị hôn thê cũ của Feng thậm chí còn chẳng hề nao núng. Chỉ cần nhìn qua, tôi đã biết cô ta sẵn lòng chết dưới tay Garuda.
+Tôi ép Garuda (thần linh chứng giám nó căm ghét điều đó xiết bao) lao thẳng về phía Nữ hoàng đắc cử trong cơn cuồng nộ. Thật đáng nể, vị hôn thê cũ của Feng thậm chí còn chẳng hề nao núng. Chỉ cần nhìn qua, tôi đã biết cô ta sẵn lòng chết dưới tay Garuda.
 
 Nhưng với Garuda, *tôi đã phải căng hết sức mình*, dốc cạn từng chút Sức bền ma thuật đang cuộn xoáy trong bụng, để ép nó quất lưỡi về phía một trong hai con người duy nhất mà nó thực sự quan tâm: một điều có vẻ kỳ lạ. Tôi cố gắng moi thêm thông tin từ não bộ của nó, nhưng giữa những gì tôi đang làm cùng cảm giác xa lạ tột cùng mà nó mang lại, tôi đành thì thầm vào tâm trí nó rằng: *sẽ ổn thôi mà*.
 

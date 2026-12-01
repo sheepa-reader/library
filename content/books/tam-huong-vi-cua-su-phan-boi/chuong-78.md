@@ -22,7 +22,7 @@ Ký ức tiếp theo mà tôi còn ghi nhận được là một cú va đập t
 
   
 
-Khi tôi gắng gượng hít thở qua từng cơn ê ẩm nhức nhối, mặt sàn và những bức vách xung quanh tôi dần hiện hình thành một chiếc tổ Điểu sư khổng lồ. Những thân cành đại thụ to bản đan xen và bện chặt vào nhau tạo thành cấu trúc vòm trụ mở hệt như tổ chim thông thường, nhưng đó cũng là điểm tương đồng duy nhất giữa chúng. Chiếc tổ này được gia cố và cấu thành từ xương quái thú cùng những khối tinh thể Endurmite lấp lánh nhiều hơn là cành cây mục, và một lớp bột mịn màng—có thể là cát khoáng hoặc tro bụi xương nghiền—phủ kín toàn bộ phần đáy tổ. Ở đầu bên kia cách vị trí tôi nằm chừng vài chục mét, một vũng nước khoáng đủ sâu rộng để tôi có thể bơi lội đang khẽ dập dềnh những con sóng nhỏ vào bờ cát theo từng nhịp chòng chành của cành cây khổng lồ nâng đỡ chiếc tổ. Chiếc tổ đồ sộ này thừa sức chứa đủ cho hai hoặc ba con Điểu sư trưởng thành cùng sinh sống.
+Khi tôi gắng gượng hít thở qua từng cơn ê ẩm nhức nhối, mặt sàn và những bức vách xung quanh tôi dần hiện hình thành một chiếc tổ Điểu sư khổng lồ. Những thân cành đại thụ to bản đan xen và bện chặt vào nhau tạo thành cấu trúc vòm trụ mở hệt như tổ chim thông thường, nhưng đó cũng là điểm tương đồng duy nhất giữa chúng. Chiếc tổ này được gia cố và cấu thành từ xương quái thú cùng những khối tinh thể Endurmite lấp lánh nhiều hơn là cành cây mục, và một lớp bột mịn màng, có thể là cát khoáng hoặc tro bụi xương nghiền, phủ kín toàn bộ phần đáy tổ. Ở đầu bên kia cách vị trí tôi nằm chừng vài chục mét, một vũng nước khoáng đủ sâu rộng để tôi có thể bơi lội đang khẽ dập dềnh những con sóng nhỏ vào bờ cát theo từng nhịp chòng chành của cành cây khổng lồ nâng đỡ chiếc tổ. Chiếc tổ đồ sộ này thừa sức chứa đủ cho hai hoặc ba con Điểu sư trưởng thành cùng sinh sống.
 
   
 
@@ -102,7 +102,7 @@ Thanh âm lạnh lùng, kiêu kỳ và đầy vẻ trang trọng quyền quý �
 
   
 
-“Glayd Eto, đúng chứ?” tôi ngẩng cao đầu cất tiếng gọi lớn. “Hay lúc này cô muốn thiên hạ phải tôn xưng mình là Hoàng đế đắc cử, Điện hạ tôn kính, hay cái danh xưng cao sang quái quỷ nào khác đây?” Khi người phụ nữ ấy vẫn im lặng không buồn đáp lời, tôi bèn cố tình tung đòn chọc tức: “Tôi vốn biết rõ có một kẻ giấu mặt đang giật dây sai khiến Garuda săn lùng hành tung của mình, nhưng cứ đinh ninh kẻ đó là Beakka. Tôi biết cô vẫn còn nặng lòng vương vấn người yêu cũ, nhưng rốt cuộc tôi đã làm nên tội tình quái gì khiến cô phải nổi cơn tam bành lên như thế?”
+“Glayd Eto, đúng chứ?” tôi ngẩng cao đầu cất tiếng gọi lớn. “Hay lúc này cô muốn thiên hạ phải tôn xưng mình là Nữ hoàng đắc cử, Điện hạ tôn kính, hay cái danh xưng cao sang quái quỷ nào khác đây?” Khi người phụ nữ ấy vẫn im lặng không buồn đáp lời, tôi bèn cố tình tung đòn chọc tức: “Tôi vốn biết rõ có một kẻ giấu mặt đang giật dây sai khiến Garuda săn lùng hành tung của mình, nhưng cứ đinh ninh kẻ đó là Beakka. Tôi biết cô vẫn còn nặng lòng vương vấn người yêu cũ, nhưng rốt cuộc tôi đã làm nên tội tình quái gì khiến cô phải nổi cơn tam bành lên như thế?”
 
   
 

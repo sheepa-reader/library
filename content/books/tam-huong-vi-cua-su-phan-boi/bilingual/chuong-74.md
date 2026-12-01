@@ -14,7 +14,7 @@
 
 <p class="para-en">I couldn’t imagine a canine less likely to be a friend. The sleeping ones, each the height and length of Bessa, only much, much ganglier, might’ve looked like emphon I would want to play with if I were using Badgeboar Tacos to give myself a strength and height advantage. Fenrir looked willing to play, alright. With my corpse.</p>
 
-<p class="para-vi-sub">Tôi chưa từng mường tượng nổi trên cõi đời này lại có một giống sói nào ít có cơ may làm bạn với con người đến dường ấy. Những con đang ngủ say kia, con nào con nấy đều sở hữu chiều cao đồ sộ cùng thân hình dài ngoằn ngoèo vượt trội hơn hẳn cự thú Bessa năm xưa, trông có vẻ giống những quái thú Emphon mà tôi sẵn lòng trêu đùa nếu bản thân vừa nuốt trọn một phần **Bít tết khoai tây chiên - Đại công thức 4** để chiếm lợi thế tuyệt đối về cơ bắp và thể hình. Thế nhưng riêng con Fenrir này thì trông như thể đã sẵn sàng vồ lấy đùa giỡn với tôi—bằng cách xé nát cái xác của tôi ra thành từng mảnh.</p>
+<p class="para-vi-sub">Tôi chưa từng mường tượng nổi trên cõi đời này lại có một giống sói nào ít có cơ may làm bạn với con người đến dường ấy. Những con đang ngủ say kia, con nào con nấy đều sở hữu chiều cao đồ sộ cùng thân hình dài ngoằn ngoèo vượt trội hơn hẳn cự thú Bessa năm xưa, trông có vẻ giống những quái thú Emphon mà tôi sẵn lòng trêu đùa nếu bản thân vừa nuốt trọn một phần **Bít tết khoai tây chiên** để chiếm lợi thế tuyệt đối về cơ bắp và thể hình. Thế nhưng riêng con Fenrir này thì trông như thể đã sẵn sàng vồ lấy đùa giỡn với tôi, bằng cách xé nát cái xác của tôi ra thành từng mảnh.</p>
 
 <p class="para-en">Cori’s safety was the only thing that kept me from running away.</p>
 
@@ -118,7 +118,7 @@
 
 <p class="para-en">For the second and last time, I gawked at its majesty. Sunset bathed the leaves afire in shimmering light, making it appear as if the very sky would rain flame.</p>
 
-<p class="para-vi-sub">Lần thứ hai—và cũng là lần cuối cùng trong đời—tôi hoàn toàn chết lặng trước vẻ uy nghi tráng lệ của cội đại thụ ấy. Ánh hoàng hôn buông xuống nhuộm đỏ rực từng phiến lá trong sắc lửa bập bùng, khiến tán cây khổng lồ trông tựa như bầu trời cao xanh sắp sửa tuôn trào một trận mưa lửa thiêu đốt nhân gian.</p>
+<p class="para-vi-sub">Lần thứ hai, và cũng là lần cuối cùng trong đời, tôi hoàn toàn chết lặng trước vẻ uy nghi tráng lệ của cội đại thụ ấy. Ánh hoàng hôn buông xuống nhuộm đỏ rực từng phiến lá trong sắc lửa bập bùng, khiến tán cây khổng lồ trông tựa như bầu trời cao xanh sắp sửa tuôn trào một trận mưa lửa thiêu đốt nhân gian.</p>
 
 <hr class="scene-break"/>
 
@@ -178,7 +178,7 @@
 
 <p class="para-vi-sub">“Tôi không hề hay biết về công thức bí truyền đó,” nữ lưu trữ viên thẳng thắn thừa nhận.</p>
 
-<p class="para-en">“Why do you need that greater?” the archivist asks. “Now, of all times, with the Empheron coming here? Surely you don’t mean to leave.”</p>
+<p class="para-en">“Why do you need that greater?” the archivist asks. “Now, of all times, with Cự Thú Empheron coming here? Surely you don’t mean to leave.”</p>
 
 <p class="para-vi-sub">“Nếu cô biết,” Đồ Tể điềm nhiên đáp lại, “thì tôi đã nắm trọn nó trong tay từ lâu rồi. Tôi cần đến họ.” “Tại sao anh lại bức thiết cần đến Đại công thức đó?” Yenne dồn dập hỏi. “Ngay vào thời điểm dầu sôi lửa bỏng này hơn bao giờ hết, khi đại quân quái thú Empheron đang tiến sát cổng thành? Chắc chắn anh không nuôi ý định đào tẩu chứ?” Anh chỉ khẽ thở dài một tiếng nặng nề.</p>
 

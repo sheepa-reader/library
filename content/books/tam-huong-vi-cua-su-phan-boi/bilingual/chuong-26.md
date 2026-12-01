@@ -56,7 +56,7 @@
 
 <p class="para-vi-sub">Bất chợt, nữ lưu trữ viên nhận ra ả: Trung úy Parslee Addisoan. Nếu cô nhớ không lầm, Addisoan chính là kẻ từng giám sát chiến dịch đoạt lấy một cây rễ trời tại vùng tây bắc tranh chấp cách đây vài tháng.</p>
 
-<p class="para-en">“Please, just tell me what you want to know about the Empheron. If I know it—Ah!” Parslee doesn’t finish as another wave of pain bites her tongue. Blood dribbles out of her mouth as she breathes through it.</p>
+<p class="para-en">“Please, just tell me what you want to know about Cự Thú Empheron. If I know it, Ah!” Parslee doesn’t finish as another wave of pain bites her tongue. Blood dribbles out of her mouth as she breathes through it.</p>
 
 <p class="para-vi-sub">“Làm ơn, cứ nói cho tôi biết các người muốn biết điều gì về quái thú Empheron đi. Nếu tôi biết chuyện đó… Á!” Parslee không thể nói hết câu khi một cơn quặn thắt dữ dội khác cắn mạnh vào đầu lưỡi ả. Máu rỉ ra nơi khóe miệng khi ả cố gắng thở dốc qua cơn đau.</p>
 
@@ -76,13 +76,13 @@
 
 <p class="para-vi-sub">“Anh còn muốn gì nữa?” Ả hỏi, giọng giờ đây mang vẻ suy sụp nhiều hơn là tuyệt vọng.</p>
 
-<p class="para-en">“How did the Empheron communicate with you? Where did you get the carnephon necessary to use Chili Control on the wolphon long enough to bring them south to the Empheron? How many did you deliver?”</p>
+<p class="para-en">“How did Cự Thú Empheron communicate with you? Where did you get the carnephon necessary to use Chili Control on the wolphon long enough to bring them south to Cự Thú Empheron? How many did you deliver?”</p>
 
-<p class="para-vi-sub">“Quái thú Empheron đã giao tiếp với các người bằng cách nào? Các người lấy đâu ra quái thú Bò sát Carnephon cần thiết để dùng ớt ma thuật kiểm soát tâm trí - Đại công thức 5 lên lũ quái thú Wolphon đủ lâu nhằm đưa chúng về phương nam cho quái thú Empheron? Các người đã chuyển giao bao nhiêu con cả thảy?”</p>
+<p class="para-vi-sub">“Quái thú Empheron đã giao tiếp với các người bằng cách nào? Các người lấy đâu ra quái thú Bò sát Carnephon cần thiết để dùng ớt ma thuật kiểm soát tâm trí lên lũ quái thú Wolphon đủ lâu nhằm đưa chúng về phương nam cho quái thú Empheron? Các người đã chuyển giao bao nhiêu con cả thảy?”</p>
 
-<p class="para-en">It only takes a minute for Parslee to give him the answers he seeks, but it’s long enough for the archivist to go numb with shock. She hadn’t really believed the Butcher was bluffing when he said Commander Wensoan had turned to the Empheron’s side, but to hear the lieutenant describe it… Wensoan had undermined New Panchon’s carnephon stores and sent this lieutenant from the northern reaches of the Empire to the southern desert, stuffing her with Chili Control. The archivist had no idea that it’d been going on so long.</p>
+<p class="para-en">It only takes a minute for Parslee to give him the answers he seeks, but it’s long enough for the archivist to go numb with shock. She hadn’t really believed the Butcher was bluffing when he said Commander Wensoan had turned to Cự Thú Empheron’s side, but to hear the lieutenant describe it… Wensoan had undermined New Panchon’s carnephon stores and sent this lieutenant from the northern reaches of the Empire to the southern desert, stuffing her with Chili Control. The archivist had no idea that it’d been going on so long.</p>
 
-<p class="para-vi-sub">Parslee chỉ mất một phút để khai ra cho anh những câu trả lời anh tìm kiếm, nhưng khoảng thời gian đó cũng đủ khiến nữ lưu trữ viên chết lặng vì bàng hoàng. Cô từng không thực sự tin Đồ Tể chỉ dọa suông khi anh nói Chỉ huy Wensoan đã ngả sang phe Empheron, nhưng khi tận tai nghe viên trung úy thuật lại… Wensoan đã ngấm ngầm phá hoại các kho quái thú Bò sát Carnephon của Tân Panchon rồi điều viên trung úy này từ vùng cực bắc của Đế quốc xuống tận sa mạc phương nam, nhồi nhét vào người cô ta món ớt ma thuật kiểm soát tâm trí - Đại công thức 5. Nữ lưu trữ viên không hề hay biết mọi chuyện đã diễn ra từ lâu đến thế.</p>
+<p class="para-vi-sub">Parslee chỉ mất một phút để khai ra cho anh những câu trả lời anh tìm kiếm, nhưng khoảng thời gian đó cũng đủ khiến nữ lưu trữ viên chết lặng vì bàng hoàng. Cô từng không thực sự tin Đồ Tể chỉ dọa suông khi anh nói Chỉ huy Wensoan đã ngả sang phe Empheron, nhưng khi tận tai nghe viên trung úy thuật lại… Wensoan đã ngấm ngầm phá hoại các kho quái thú Bò sát Carnephon của Tân Panchon rồi điều viên trung úy này từ vùng cực bắc của Đế quốc xuống tận sa mạc phương nam, nhồi nhét vào người cô ta món ớt ma thuật kiểm soát tâm trí. Nữ lưu trữ viên không hề hay biết mọi chuyện đã diễn ra từ lâu đến thế.</p>
 
 <p class="para-en">“That’s everything I know. Please,” Parslee begs. “The cure.”</p>
 
@@ -94,11 +94,11 @@
 
 <p class="para-en">As Musta laughs gleefully, the Butcher calls to the yeller outside. “Leave the Rare in the sun while the poison claims her. I want her to feel the heat as she dies.”</p>
 
-<p class="para-vi-sub">Trong lúc Musta cười khoái chí, Đồ Tể cất tiếng gọi lính khẩu lệnh bên ngoài: “Hãy phơi ả Thượng Phẩm này dưới nắng trong lúc độc phát tác. Ta muốn ả nếm trải cái nóng thiêu đốt khi bỏ mạng.”</p>
+<p class="para-vi-sub">Trong lúc Musta cười khoái chí, Đồ Tể cất tiếng gọi lính hô lệnh bên ngoài: “Hãy phơi ả Thượng Phẩm này dưới nắng trong lúc độc phát tác. Ta muốn ả nếm trải cái nóng thiêu đốt khi bỏ mạng.”</p>
 
 <p class="para-en">“No! Please!” she cries as the yeller rips her out of the seat. “I didn’t have a choice. He made me do it.”</p>
 
-<p class="para-vi-sub">“Không! Xin tha cho tôi!” Ả gào khóc khi người lính khẩu lệnh giật phắt ả ra khỏi ghế. “Tôi đâu còn lựa chọn nào khác. Hắn ép tôi phải làm thế!”</p>
+<p class="para-vi-sub">“Không! Xin tha cho tôi!” Ả gào khóc khi người lính hô lệnh giật phắt ả ra khỏi ghế. “Tôi đâu còn lựa chọn nào khác. Hắn ép tôi phải làm thế!”</p>
 
 <p class="para-en">“We all have choices,” the Butcher says, his eyes still fixed on the archivist as he sits. “We just have to recognize them.”</p>
 

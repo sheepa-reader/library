@@ -80,7 +80,7 @@ Không gian hoàn toàn chìm vào tĩnh lặng.
 
 Bỗng nhiên, tôi thấy mình đang đứng sừng sững ngay bên cạnh vị hôn thê của mình. Nhưng không hẳn là thể xác thực tại. Cơ thể tôi mờ ảo và trong suốt, tựa như một bóng ma linh hồn lướt qua trần thế. Dù vậy, tôi vẫn cảm nhận rõ mồn một từng nhịp thở và sự hiện diện của chính mình tại nơi chốn đó. Chúng tôi đang ở bên trong cung điện, ngay ngoài phòng ngai vàng.
 
-“Gia tộc Vicson cùng các ủy viên Ủy ban Hành pháp đang cố thủ bên trong, thế nhưng phe Bảo hoàng phản trắc đã dùng cọc gỗ chốt chặt toàn bộ các cánh cửa lớn rồi,” Soryl Cutler đang gấp gáp báo cáo với ai đó. “Tôi…” Cả toán chiến binh bỗng khựng lại khi ngoái đầu nhìn thấy ảo ảnh của tôi. “Paprick đấy ư?”
+“Gia tộc Victsoan cùng các ủy viên Ủy ban Hành pháp đang cố thủ bên trong, thế nhưng phe Bảo hoàng phản trắc đã dùng cọc gỗ chốt chặt toàn bộ các cánh cửa lớn rồi,” Soryl Cutler đang gấp gáp báo cáo với ai đó. “Tôi…” Cả toán chiến binh bỗng khựng lại khi ngoái đầu nhìn thấy ảo ảnh của tôi. “Paprick đấy ư?”
 
 “Ch… chàng sát thủ của em?” Cori lắp bắp thốt lên, trân trân nhìn tôi bằng ánh mắt bàng hoàng xen lẫn kinh ngạc tột độ. Mái tóc ngắn của em dính bết máu tươi, thế nhưng tôi khẽ mỉm cười thanh thản vì biết chắc chắn đó không phải là máu của em. Tôi hiểu quá rõ mùi máu của người mình yêu thương hơn sinh mạng.
 

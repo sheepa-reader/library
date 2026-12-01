@@ -114,7 +114,7 @@ Cô đã tiếp cận sân trước của Học viện Ẩm thực Hoàng gia tr
 
   
 
-“Ý cô là bà ấy đã sớm tường tận về món **ớt ma thuật kiểm soát tâm trí - Đại công thức 5** từ tận thời điểm đó sao?” tôi giật mình hỏi lại.
+“Ý cô là bà ấy đã sớm tường tận về món **ớt ma thuật kiểm soát tâm trí** từ tận thời điểm đó sao?” tôi giật mình hỏi lại.
 
   
 

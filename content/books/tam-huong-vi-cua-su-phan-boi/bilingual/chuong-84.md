@@ -6,7 +6,7 @@
 
 <p class="para-en">THREE EVENINGS LATER, I stood outside Ranch’s West Gate with Cori, Sincera, and the four yellers that would accompany me inside—if this worked. Each of the four carried a heavy backpack, laden with the machinations of my raving plan. A plan I hoped would be so ludicrous Glayd couldn’t stop it, even if she could see it coming.</p>
 
-<p class="para-vi-sub">BA ĐÊM SAU ĐÓ, tôi đứng bên ngoài bức tường thành kiên cố thuộc Cổng Tây của đại đô thị Ranch kề vai sát cánh cùng Cori, Sincera và bốn người lính khẩu lệnh cảm tử sẽ theo chân tôi đột kích vào trong, nếu canh bạc sinh tử này thành công trọn vẹn. Mỗi người lính đều oằn mình cõng một chiếc ba lô nặng trĩu, chất đầy những cỗ máy cơ học phục vụ cho kế hoạch điên rồ của tôi. Một kế hoạch tác chiến mà tôi kỳ vọng sẽ kỳ quái và lố bịch đến mức ả Glayd Eto không tài nào đoán định ngăn cản nổi, ngay cả khi ả có thể nhìn thấy trước những điềm báo tương lai.</p>
+<p class="para-vi-sub">BA ĐÊM SAU ĐÓ, tôi đứng bên ngoài bức tường thành kiên cố thuộc Cổng Tây của đại đô thị Ranch kề vai sát cánh cùng Cori, Sincera và bốn người lính hô lệnh cảm tử sẽ theo chân tôi đột kích vào trong, nếu canh bạc sinh tử này thành công trọn vẹn. Mỗi người lính đều oằn mình cõng một chiếc ba lô nặng trĩu, chất đầy những cỗ máy cơ học phục vụ cho kế hoạch điên rồ của tôi. Một kế hoạch tác chiến mà tôi kỳ vọng sẽ kỳ quái và lố bịch đến mức ả Glayd Eto không tài nào đoán định ngăn cản nổi, ngay cả khi ả có thể nhìn thấy trước những điềm báo tương lai.</p>
 
 <p class="para-en">Six soldiers lumbered toward us, dragging the caprishell I’d captured from their mating grounds in the south. Like Atlas in miniature, he had long, skinny, blue goat legs that rose into the darkness of his shell, green on top and brown underneath. His neck hung out, leading into the endurmite horns that spiraled from his goat-like face. Unlike Atlas, this male had a beard of pink feathers dangling from his chin to the ground, and his ears flopped into the beard. I’d named him Squirt because he’d spent more time spitting at me than any other caprishell I’d seen down there, and now was no different. The leather muzzle over his mouth dripped acid, dangerously close to melting. We needed to be quick.</p>
 
@@ -46,7 +46,7 @@
 
 <p class="para-en">“It’ll work.” At least I sounded confident. Cori and the four yellers stepped away, leaving Sincera and me. “Thanks again for volunteering,” I said to her.</p>
 
-<p class="para-vi-sub">Cori cùng bốn người lính khẩu lệnh lùi lại phía sau vài bước, nhường lại khoảng trống cho Sincera và tôi hành động. “Cảm ơn cô vì đã một lần nữa xung phong nhận nhiệm vụ cảm tử này nhé,” tôi quay sang nói khẽ với Sincera.</p>
+<p class="para-vi-sub">Cori cùng bốn người lính hô lệnh lùi lại phía sau vài bước, nhường lại khoảng trống cho Sincera và tôi hành động. “Cảm ơn cô vì đã một lần nữa xung phong nhận nhiệm vụ cảm tử này nhé,” tôi quay sang nói khẽ với Sincera.</p>
 
 <p class="para-en">She shrugged. “I left good wine in the cellar.”</p>
 
@@ -198,7 +198,7 @@
 
 <p class="para-en">Enduring legionaries leapt from the remains of the wall. Rangers soared with trussers. Garuda shot off the top of the Culinary Academy, headed for Squirt.</p>
 
-<p class="para-vi-sub">Chỉ một giây sau thời khắc lịch sử ấy, hàng trăm chiến binh cưỡi bò rừng cùng lực lượng lính khẩu lệnh dũng mãnh ào ạt tràn qua lỗ hổng đổ nát trên bức tường thành phía sau chúng tôi, dẫn đầu bởi khí phách hiên ngang của Thân vương Cori. Lực lượng dân quân khởi nghĩa rầm rập bám sát gót theo sau, cất tiếng hò reo vang dội đất trời khi xông pha đánh chiếm lại thành phố quê hương. Những người lính đánh thuê kiên cường nhảy bổ xuống từ tàn tích đổ nát của bức tường thành. Đội ngũ lính trinh sát vút bay điêu luyện cùng những bộ dây cáp trusser linh hoạt. Từ trên nóc tháp Học viện Ẩm thực Hoàng gia xa xa, bóng đen khổng lồ của Phu nhân Garuda vỗ cánh rít lên xé gió, phóng vút thẳng về phía Squirt với một sát khí ngút trời.</p>
+<p class="para-vi-sub">Chỉ một giây sau thời khắc lịch sử ấy, hàng trăm chiến binh cưỡi bò rừng cùng lực lượng lính hô lệnh dũng mãnh ào ạt tràn qua lỗ hổng đổ nát trên bức tường thành phía sau chúng tôi, dẫn đầu bởi khí phách hiên ngang của Thân vương Cori. Lực lượng dân quân khởi nghĩa rầm rập bám sát gót theo sau, cất tiếng hò reo vang dội đất trời khi xông pha đánh chiếm lại thành phố quê hương. Những người lính đánh thuê kiên cường nhảy bổ xuống từ tàn tích đổ nát của bức tường thành. Đội ngũ lính trinh sát vút bay điêu luyện cùng những bộ dây cáp trusser linh hoạt. Từ trên nóc tháp Học viện Ẩm thực Hoàng gia xa xa, bóng đen khổng lồ của Phu nhân Garuda vỗ cánh rít lên xé gió, phóng vút thẳng về phía Squirt với một sát khí ngút trời.</p>
 
 <p class="para-en">Standing atop his head, bathed in moonlight, I knew our meager force would look to me for hope. I knew ranchers in Common-6 would be watching, desperate. My city would stand tall for me, rally to me. I lifted my cleaversaw and shouted, “For Ranch!”</p>
 

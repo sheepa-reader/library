@@ -182,7 +182,7 @@ Hoàng đế dõi nhìn chiếc lưỡi của nó đang khẽ lướt qua phía 
 
   
 
-Liền đó, Hoàng đế đắc cử dừng bước ngay trước mặt Garuda, quỳ xuống, rồi đặt một bàn tay lên móng trước sáng bóng của con điểu sư. “Thưa Phu nhân.”
+Liền đó, Nữ hoàng đắc cử dừng bước ngay trước mặt Garuda, quỳ xuống, rồi đặt một bàn tay lên móng trước sáng bóng của con điểu sư. “Thưa Phu nhân.”
 
   
 
@@ -202,7 +202,7 @@ Tôi bước theo, rời khỏi quần đảo bàn bếp của chúng tôi để
 
   
 
-Beakka cung kính cúi đầu trước Hoàng đế và Hoàng đế đắc cử. “Cà ri khô Điểu sư Gryphon,” bà tuyên bố, hoàn toàn đúng như Feng đã dự đoán. Đó là món ăn do gia tộc Ladwait sáng tạo nên và được bảo vệ nghiêm ngặt qua nhiều thế hệ. Trên thực tế, món ấy chưa từng thất bại trong bất kỳ cuộc quyết đấu nào.
+Beakka cung kính cúi đầu trước Hoàng đế và Nữ hoàng đắc cử. “Cà ri khô Điểu sư Gryphon,” bà tuyên bố, hoàn toàn đúng như Feng đã dự đoán. Đó là món ăn do gia tộc Ladwait sáng tạo nên và được bảo vệ nghiêm ngặt qua nhiều thế hệ. Trên thực tế, món ấy chưa từng thất bại trong bất kỳ cuộc quyết đấu nào.
 
   
 
@@ -218,7 +218,7 @@ Vài thành viên trên hàng ghế khán giả hít vào một hơi kinh ngạc
 
   
 
-“Trong nền văn hóa của chúng tôi, hành động đó bị coi là khá thô lỗ,” Hoàng đế đắc cử lên tiếng, như thể muốn hướng tôi suy nghĩ lại. Giọng điệu của cô không giống bất kỳ giọng nói nào tôi từng nghe thấy ở Đế quốc, những âm T và âm D của cô đều sắc lạnh và cứng ngắc. “Anh chắc chứ?”
+“Trong nền văn hóa của chúng tôi, hành động đó bị coi là khá thô lỗ,” Nữ hoàng đắc cử lên tiếng, như thể muốn hướng tôi suy nghĩ lại. Giọng điệu của cô không giống bất kỳ giọng nói nào tôi từng nghe thấy ở Đế quốc, những âm T và âm D của cô đều sắc lạnh và cứng ngắc. “Anh chắc chứ?”
 
   
 

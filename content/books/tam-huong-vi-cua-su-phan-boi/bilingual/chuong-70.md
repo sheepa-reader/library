@@ -10,7 +10,7 @@
 
 <p class="para-en">“Gryphon!” shouts the yeller as he bursts into the tent. “Gryphon at the gate, Chef!”</p>
 
-<p class="para-vi-sub">“Điểu sư!” một người lính khẩu lệnh gào lên lạc giọng khi lao bổ qua cửa lều. “Lũ Điểu sư đang tập kích cổng thành, thưa Bếp trưởng!”</p>
+<p class="para-vi-sub">“Điểu sư!” một người lính hô lệnh gào lên lạc giọng khi lao bổ qua cửa lều. “Lũ Điểu sư đang tập kích cổng thành, thưa Bếp trưởng!”</p>
 
 <p class="para-en">“How many?” the Butcher asks, rising to his feet.</p>
 
@@ -30,7 +30,7 @@
 
 <p class="para-en">The Butcher ignores her and begins rattling off a hearty menu of dishes. At first, the archivist cannot follow, but only a moment later, she realizes they are orders in the most literal sense. Both ordering food and laying out the orders for his soldiers. The yeller notes them frantically, scribbling harder and faster on a small notepad than any server she’s ever witnessed. Meanwhile, Musta pines for her drawing of a gryphon, observing it with a smile reserved for lost lovers.</p>
 
-<p class="para-vi-sub">Đồ Tể phớt lờ đứa em họ và bắt đầu tuôn ra một thực đơn ẩm thực quân lệnh thịnh soạn gồm hàng loạt món ăn tác chiến. Ban đầu, nữ lưu trữ viên không tài nào theo kịp, nhưng chỉ một thoáng sau, cô sực nhận ra đó chính là những quân lệnh điều phối tác chiến theo nghĩa đen chuẩn xác nhất. Anh vừa xướng tên món ăn, vừa bố trí đội hình chiến thuật và phân bổ khẩu phần tăng cường cho binh lính dưới quyền. Người lính khẩu lệnh điên cuồng ghi chép, ngòi bút chì lia thoăn thoắt trên cuốn sổ nhỏ nhanh hơn bất kỳ người phục vụ bàn nào cô từng thấy ở các nhà hàng thượng lưu. Trong lúc hỗn loạn ấy, Musta vẫn mê mẩn dán mắt vào bức vẽ phác thảo một con Điểu sư của mình, ngắm nhìn nó với nụ cười chỉ dành riêng cho những mối tình đã vụt mất.</p>
+<p class="para-vi-sub">Đồ Tể phớt lờ đứa em họ và bắt đầu tuôn ra một thực đơn ẩm thực quân lệnh thịnh soạn gồm hàng loạt món ăn tác chiến. Ban đầu, nữ lưu trữ viên không tài nào theo kịp, nhưng chỉ một thoáng sau, cô sực nhận ra đó chính là những quân lệnh điều phối tác chiến theo nghĩa đen chuẩn xác nhất. Anh vừa xướng tên món ăn, vừa bố trí đội hình chiến thuật và phân bổ khẩu phần tăng cường cho binh lính dưới quyền. Người lính hô lệnh điên cuồng ghi chép, ngòi bút chì lia thoăn thoắt trên cuốn sổ nhỏ nhanh hơn bất kỳ người phục vụ bàn nào cô từng thấy ở các nhà hàng thượng lưu. Trong lúc hỗn loạn ấy, Musta vẫn mê mẩn dán mắt vào bức vẽ phác thảo một con Điểu sư của mình, ngắm nhìn nó với nụ cười chỉ dành riêng cho những mối tình đã vụt mất.</p>
 
 <p class="para-en">The archivist knows not what to do with herself. The last several revelations try to digest alongside her most recent meal, but it’s all so foreign to her reality that she feels sick.</p>
 
@@ -54,7 +54,7 @@
 
 <p class="para-en">“Ma’am?” the anxious yeller inquires. “Should I—”</p>
 
-<p class="para-vi-sub">“Thưa Thống lĩnh?” người lính khẩu lệnh thấp thỏm nhìn Gynger hỏi. “Tôi có nên…”</p>
+<p class="para-vi-sub">“Thưa Thống lĩnh?” người lính hô lệnh thấp thỏm nhìn Gynger hỏi. “Tôi có nên…”</p>
 
 <p class="para-en">“Just go,” Gynger orders, and the man takes off through the tent flap.</p>
 
@@ -106,7 +106,7 @@
 
 <p class="para-en">“The Empheron is testing our defenses. Why else send so little of his army? I won’t waste my time when I could be here.” “What do you mean you won’t?” she barks. “You broke out of prison and torched the palace on an empty stomach. Good yellers will die fighting these gryphon without you.”</p>
 
-<p class="para-vi-sub">“Ý cháu là sao lại không chứ?” bà lớn tiếng quát. “Cháu từng một mình phá tan ngục tối và thiêu rụi cả hoàng cung ngay giữa lúc bụng đói meo cơ mà! Những người lính khẩu lệnh thiện chiến nhất của chúng ta sẽ bỏ mạng vô ích khi giáp lá cà với lũ Điểu sư này nếu thiếu đi sự yểm trợ của cháu!”</p>
+<p class="para-vi-sub">“Ý cháu là sao lại không chứ?” bà lớn tiếng quát. “Cháu từng một mình phá tan ngục tối và thiêu rụi cả hoàng cung ngay giữa lúc bụng đói meo cơ mà! Những người lính hô lệnh thiện chiến nhất của chúng ta sẽ bỏ mạng vô ích khi giáp lá cà với lũ Điểu sư này nếu thiếu đi sự yểm trợ của cháu!”</p>
 
 <p class="para-en">“You’re wasting time!” the Butcher barks back. “Get out there and fight. Trust that I will be there when I’m needed. This is the point of armies, Auntie. I can’t carry all of humanity on my back this time. Others will have to die.”</p>
 
@@ -136,7 +136,7 @@
 
 <p class="para-vi-sub">Bằng một bước chân sáo thoăn thoắt, Musta kịp ghim thêm bức vẽ phác thảo cuối cùng lên vách lều. Nữ lưu trữ viên phỏng đoán rằng đó là hình ảnh một con quái thú linh dương Emphalope với cặp sừng dài đính tinh thể Endurmite lấp lánh và đôi chân phủ vảy cứng cáp, nhưng nói một cách công tâm thì bức vẽ trông giống một con nai sừng tấm hơn, với khuôn mặt tròn trĩnh bất thường cùng chiếc đuôi xòe quá nhiều lông vũ. Đó là nét vẽ vụng về duy nhất của cô bé từ đầu buổi đến giờ.</p>
 
-<p class="para-en">Twelve parchments flap as the tent opens and the pair departs. “Fitting,” the archivist says, staring at them. “The only one missing is the one the Empheron made all but extinct.”</p>
+<p class="para-en">Twelve parchments flap as the tent opens and the pair departs. “Fitting,” the archivist says, staring at them. “The only one missing is the one Cự Thú Empheron made all but extinct.”</p>
 
 <p class="para-vi-sub">Mười hai tấm da thuộc khẽ phần phật bay khi rèm lều mở toang rồi khép lại sau khi hai người họ bước ra ngoài. “Thật đúng lúc làm sao,” nữ lưu trữ viên vừa cất lời vừa chăm chú nhìn vào những bức vẽ. “Sinh vật duy nhất còn thiếu trong bộ sưu tập này chính là giống loài đã bị con quái thú Empheron săn lùng đến bờ vực tuyệt chủng.”</p>
 
@@ -160,7 +160,7 @@
 
 <p class="para-vi-sub">“Làm trinh sát cho anh sao?” nữ lưu trữ viên kinh ngạc lặp lại. “Ý anh thực sự là thế nào?”</p>
 
-<p class="para-en">“When the Empheron’s army shows up, you’ll need to locate the generals so that I can kill them.”</p>
+<p class="para-en">“When Cự Thú Empheron’s army shows up, you’ll need to locate the generals so that I can kill them.”</p>
 
 <p class="para-vi-sub">“Khi đại quân của quái thú Empheron chính thức lộ diện, cô sẽ phải định vị chính xác vị trí của từng tên tướng lĩnh chỉ huy bên phía chúng, để tôi có thể lập tức tìm đến và tiêu diệt gọn từng tên một.”</p>
 

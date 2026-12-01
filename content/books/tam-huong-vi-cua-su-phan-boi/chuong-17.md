@@ -36,13 +36,13 @@ Cô nhướn mày. “Anh nghĩ tôi đứng sau chuyện này ư? Rằng tôi s
 
 “Ông ta muốn gì?”
 
-Đại ý câu chuyện cũng chẳng có gì xa lạ. Qua lời kể của Feng, thái độ cay nghiệt đáng yêu ấy của Thượng nghị sĩ Scalen Ladwait chính là hậu quả đắng chát từ cuộc ly hôn của ông ta. Không phải người cha dượng mới của Feng, kẻ mà danh tiếng của một kiểm lâm viên, danh hiệu được trao cho số ít lính lê dương quân đoàn mang huy hiệu được coi là xứng đáng để tiêu thụ quái thú Emphon trong lòng Đế quốc, đã vang xa từ trước. Cũng chẳng phải người mẹ, người giữ cương vị một trong những Bậc thầy ẩm thực Apicius lẫy lừng lãnh đạo Đền Điểu Sư tại Mangtier. Mà chính là Scalen, gã chính khách rốt克的phải gánh phần lớn trách nhiệm chăm sóc, lẫn răn đe, một đứa trẻ ngỗ nghịch chẳng mảy may hứng thú nối gót các chị gái theo đuổi sự nghiệp của cha mẹ. Quyết định rời bỏ Đế quốc của Feng đã đập tan chút lòng tự trọng ít ỏi còn sót lại trong ông ta. Ít nhất thì đó là cách Feng nhìn nhận sự việc.
+Đại ý câu chuyện cũng chẳng có gì xa lạ. Qua lời kể của Feng, thái độ cay nghiệt đáng yêu ấy của Thượng nghị sĩ Scalen Ladwait chính là hậu quả đắng chát từ cuộc ly hôn của ông ta. Không phải người cha dượng mới của Feng, kẻ mà danh tiếng của một kiểm lâm viên, danh hiệu được trao cho số ít lính lê dương quân đoàn mang huy hiệu được coi là xứng đáng để tiêu thụ quái thú Emphon trong lòng Đế quốc, đã vang xa từ trước. Cũng chẳng phải người mẹ, người giữ cương vị một trong những Bậc thầy ẩm thực Apicius lẫy lừng lãnh đạo Đền Điểu Sư tại Mangtier. Mà chính là Scalen, gã chính khách rốt cuộc phải gánh phần lớn trách nhiệm chăm sóc, lẫn răn đe, một đứa trẻ ngỗ nghịch chẳng mảy may hứng thú nối gót các chị gái theo đuổi sự nghiệp của cha mẹ. Quyết định rời bỏ Đế quốc của Feng đã đập tan chút lòng tự trọng ít ỏi còn sót lại trong ông ta. Ít nhất thì đó là cách Feng nhìn nhận sự việc.
 
 “Ông ta cần tôi quay về,” cô nói. “Chị cả của tôi rồi sẽ kế nghiệp Mẹ làm Bậc thầy ẩm thực Apicius của Đền Điểu Sư. Chị hai thì đã là một kiểm lâm viên theo chân cha dượng. Ông ta cần tôi trở thành thượng nghị sĩ hay thứ gì đó tương tự để ông ta cảm thấy mình có chút vị thế ngang hàng. Còn tôi thì chỉ muốn làm bánh mà thôi.”
 
 “Nghe chừng giữa hai người chẳng có mấy tình cảm nhỉ.”
 
-Tôi thực sự không biết cảm giác không yêu thương các mẹ của mình sẽ ra sao. Không biết cảm giác không quặn thắt nỗi đau trước sự vắng bóng của họ mỗi khi có điều gì gợi nhắc về những món họ từng yêu thích. Nếu Mẹ hay Má từng yêu chính trị chỉ bằng một nửa niềm say mê ẩm thực, có lẽ tôi cũng đã háo hức tham gia vào Nội各 chẳng kém gì Cori.
+Tôi thực sự không biết cảm giác không yêu thương các mẹ của mình sẽ ra sao. Không biết cảm giác không quặn thắt nỗi đau trước sự vắng bóng của họ mỗi khi có điều gì gợi nhắc về những món họ từng yêu thích. Nếu Mẹ hay Má từng yêu chính trị chỉ bằng một nửa niềm say mê ẩm thực, có lẽ tôi cũng đã háo hức tham gia vào Nội các chẳng kém gì Cori.
 
 “Đừng hiểu lầm tôi, Chef. Ông ta đã nuôi nấng tôi nên người. Nhưng ông ta dạy tôi phải hoài nghi mọi thứ và mọi người, hoài nghi ý đồ lẫn động cơ của họ.
 
@@ -154,7 +154,7 @@ Em nhún vai. “Em từng nghe một lời đồn.”
 
 “Anh đã kiểm tra lại lịch trực rồi, Hili thậm chí còn không phải làm việc vào hôm đó. Ai đã xếp cậu ấy vào ca trực đó?”
 
-Như thể chuẩn bị tinh thần đón nhận nỗi cay đắng, Cori nhúng một ngón tay vào kem trước khi trả lời. “Rish đã kiến nghị với Dì Gynger đổi lịch của đội lính khẩu lệnh vì phái đoàn Đế quốc Badgeboar đến dự tiệc tối. Hili bị phân ca đêm vì cậu ấy là người ít kinh nghiệm nhất.”
+Như thể chuẩn bị tinh thần đón nhận nỗi cay đắng, Cori nhúng một ngón tay vào kem trước khi trả lời. “Rish đã kiến nghị với Dì Gynger đổi lịch của đội lính hô lệnh vì phái đoàn Đế quốc Badgeboar đến dự tiệc tối. Hili bị phân ca đêm vì cậu ấy là người ít kinh nghiệm nhất.”
 
 Dĩ nhiên lại là Rish. “Anh sẽ nói chuyện với ông ấy. Xem có điều gì bất thường trong quyết định đó không. Dù sao thì có lẽ ông ấy biết nhiều hơn những gì chịu chia sẻ.”
 

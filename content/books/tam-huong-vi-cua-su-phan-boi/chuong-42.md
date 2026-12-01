@@ -1,6 +1,6 @@
 *Món Thứ Nhất • Bánh Enchilada Thấu Suốt*
 
-# MÓN CHUYỂN VỊ III MỘT SỰ NGẮT QUÃNG BẤT NGỜ
+# MÓN CHUYỂN VỊ III MỘT SỰ NGẮT QUÃNG ĐÃ DỰ LIỆU
 
 NỮ LƯU TRỮ VIÊN đập mạnh ngọn bút lông xuống mặt bàn bằng chút ít uy quyền sót lại mà cổ tay đang mỏi nhừ của cô có thể gom góp được. “Tôi bắt buộc phải đòi hỏi những câu trả lời thỏa đáng.”
 
@@ -22,7 +22,7 @@ Paprick nhún vai thản nhiên. “Shepherd từng phát hiện những bộ h�
 
   
 
-“Nhưng nếu sự thật không phải như những gì anh suy đoán thì sao?” lưu trữ viên chất vấn dồn dập. “Nếu trước bà ta từng có những kẻ thức tỉnh khác mà bản thân bà ta hoàn toàn mù tịt thì sao? Biết đâu chúng ta vẫn còn những đồng minh giấu mặt ngoài kia để kề vai sát cánh chống lại quái thú Empheron!”
+“Nhưng nếu sự thật không phải như những gì anh suy đoán thì sao?” nữ nữ lưu trữ viên chất vấn dồn dập. “Nếu trước bà ta từng có những kẻ thức tỉnh khác mà bản thân bà ta hoàn toàn mù tịt thì sao? Biết đâu chúng ta vẫn còn những đồng minh giấu mặt ngoài kia để kề vai sát cánh chống lại quái thú Empheron!”
 
   
 

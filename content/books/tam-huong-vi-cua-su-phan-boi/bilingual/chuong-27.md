@@ -186,7 +186,7 @@
 
 <p class="para-en">Then the empress-elect came to a stop right in front of Garuda, knelt, and put a hand on the gryphon’s shining foreclaw. “My Lady.”</p>
 
-<p class="para-vi-sub">Liền đó, Hoàng đế đắc cử dừng bước ngay trước mặt Garuda, quỳ xuống, rồi đặt một bàn tay lên móng trước sáng bóng của con điểu sư. “Thưa Phu nhân.”</p>
+<p class="para-vi-sub">Liền đó, Nữ hoàng đắc cử dừng bước ngay trước mặt Garuda, quỳ xuống, rồi đặt một bàn tay lên móng trước sáng bóng của con điểu sư. “Thưa Phu nhân.”</p>
 
 <p class="para-en">Garuda’s mouth blasted open as she squawked at Glayd, but Glayd didn’t flinch at all. After a moment, she rose back to her feet and joined the emperor with her back to the hungry gryphon she’d just tempted. He gave Glayd a dissatisfied glance before returning his attention to the room.</p>
 
@@ -206,7 +206,7 @@
 
 <p class="para-en">Reverently, Beakka bowed to the emperor and empress-elect. “Dry Curry Gryphon,” she stated, exactly as Feng predicted. It’d been invented by the Ladwait family and closely guarded for generations. In fact, it’d never lost a duel.</p>
 
-<p class="para-vi-sub">Beakka cung kính cúi đầu trước Hoàng đế và Hoàng đế đắc cử. “Cà ri khô Điểu sư Gryphon,” bà tuyên bố, hoàn toàn đúng như Feng đã dự đoán. Đó là món ăn do gia tộc Ladwait sáng tạo nên và được bảo vệ nghiêm ngặt qua nhiều thế hệ. Trên thực tế, món ấy chưa từng thất bại trong bất kỳ cuộc quyết đấu nào.</p>
+<p class="para-vi-sub">Beakka cung kính cúi đầu trước Hoàng đế và Nữ hoàng đắc cử. “Cà ri khô Điểu sư Gryphon,” bà tuyên bố, hoàn toàn đúng như Feng đã dự đoán. Đó là món ăn do gia tộc Ladwait sáng tạo nên và được bảo vệ nghiêm ngặt qua nhiều thế hệ. Trên thực tế, món ấy chưa từng thất bại trong bất kỳ cuộc quyết đấu nào.</p>
 
 <p class="para-en">The emperor nodded. “Chef Bessa, do you wish to share your greater with the accuser?”</p>
 
@@ -222,7 +222,7 @@
 
 <p class="para-en">“That is considered quite rude in our culture,” the empress-elect said, as if leading me to reconsider. Her accent was unlike any I’d heard in the Empire, her Ts and Ds both very hard and icy. “You are sure?”</p>
 
-<p class="para-vi-sub">“Trong nền văn hóa của chúng tôi, hành động đó bị coi là khá thô lỗ,” Hoàng đế đắc cử lên tiếng, như thể muốn hướng tôi suy nghĩ lại. Giọng điệu của cô không giống bất kỳ giọng nói nào tôi từng nghe thấy ở Đế quốc, những âm T và âm D của cô đều sắc lạnh và cứng ngắc. “Anh chắc chứ?”</p>
+<p class="para-vi-sub">“Trong nền văn hóa của chúng tôi, hành động đó bị coi là khá thô lỗ,” Nữ hoàng đắc cử lên tiếng, như thể muốn hướng tôi suy nghĩ lại. Giọng điệu của cô không giống bất kỳ giọng nói nào tôi từng nghe thấy ở Đế quốc, những âm T và âm D của cô đều sắc lạnh và cứng ngắc. “Anh chắc chứ?”</p>
 
 <p class="para-en">“Quite.”</p>
 

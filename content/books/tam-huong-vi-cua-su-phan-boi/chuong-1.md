@@ -16,7 +16,7 @@
 
   
 
-“*Bảy Đại Công Thức Cách Mạng* là sự pha trộn giật gân, đẫm máu giữa *Red Rising*, *Attack on Titan* và *Iron Chef*, điểm xuyết thêm một hệ thống ma thuật chi tiết đến mê mẩn.” - J. T. Greathouse, tác giả của bộ truyện *Pact và Pattern*
+“*Bảy Đại Công Thức Cách Mạng* là sự pha trộn giật gân, đẫm máu giữa *Red Rising*, *Attack on Titan* và *Iron Chef*, điểm xuyết thêm một hệ thống ma thuật chi tiết đến mê mẩn.” - J. T. Greathouse, tác giả của bộ truyện *Pact and Pattern*
 
   
 

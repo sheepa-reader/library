@@ -20,7 +20,7 @@
 
 <p class="para-vi-sub">“Nữ hoàng Zesta hẳn vẫn còn sống,” Yenne khăng khăng, hét lên át cả tiếng gió rít quanh con quái thú Emphon đang bay lượn trên không. “Chính tuổi tác và sự ngạo mạn của Chỉ huy Wensoan mới khiến anh thực hiện được vụ…” Lần đầu tiên, nữ lưu trữ viên nghẹn lời.</p>
 
-<p class="para-en">“Glossectomy,” the Butcher supplies readily. Looking away from her, he stands atop the undead drakephon’s scale-defying skull, one hand casually leaning against its teal antlers, each branch as thick as a bison. A wall of dust and smoke obscures the Empheron’s army to the south, but this man, with tattoos latticing his bare chest and arms, and sweat glistening over muscles lean as corded rope, barely acknowledges the bleak reality of war.</p>
+<p class="para-en">“Glossectomy,” the Butcher supplies readily. Looking away from her, he stands atop the undead drakephon’s scale-defying skull, one hand casually leaning against its teal antlers, each branch as thick as a bison. A wall of dust and smoke obscures Cự Thú Empheron’s army to the south, but this man, with tattoos latticing his bare chest and arms, and sweat glistening over muscles lean as corded rope, barely acknowledges the bleak reality of war.</p>
 
 <p class="para-vi-sub">“Cắt lưỡi,” Paprick tiếp lời ngay tắp lự. Quay mặt khỏi cô, anh đứng trên đỉnh hộp sọ trơ lì lớp vảy của con rồng Drakephon xác sống, một tay thong dong tựa vào cặp gạc xanh ngọc, mỗi nhánh gạc to dày ngang ngửa một con bò rừng. Một bức tường bụi khói che khuất đội quân của Empheron ở phía nam, nhưng người đàn ông này, với những hình xăm đan lưới khắp khuôn ngực trần và cánh tay, mồ hôi lấp lánh trên từng thớ cơ bắp cuồn cuộn, gần như chẳng buồn đoái hoài đến thực tại ảm đạm của cuộc chiến.</p>
 
@@ -32,7 +32,7 @@
 
 <p class="para-vi-sub">“Là xẻo phăng lưỡi lão,” Paprick nói rõ hơn.</p>
 
-<p class="para-en">“I lean toward ‘atrocity,’” the archivist says before continuing. “Queen Zesta is powerful and won’t have died in that fire. You’ll be fighting her and the Empheron simultaneously, and you’ve placed me between the rock and the hard place alongside you.”</p>
+<p class="para-en">“I lean toward ‘atrocity,’” the archivist says before continuing. “Queen Zesta is powerful and won’t have died in that fire. You’ll be fighting her and Cự Thú Empheron simultaneously, and you’ve placed me between the rock and the hard place alongside you.”</p>
 
 <p class="para-vi-sub">“Tôi thì nghiêng về chữ ‘tội ác tày trời’ hơn,” Yenne nói rồi tiếp tục. “Nữ hoàng Zesta rất hùng mạnh và sẽ không chết trong ngọn lửa đó đâu. Anh sẽ phải đối đầu cùng lúc với cả cô ta lẫn Empheron, và anh đã đẩy tôi vào thế tiến thoái lưỡng nan cùng với anh rồi đấy.”</p>
 
@@ -64,7 +64,7 @@
 
 <p class="para-vi-sub">“Ignis sao? Con quái thú nào anh hạ sát anh cũng đặt tên cho nó à?”</p>
 
-<p class="para-en">The Butcher’s eyes darken as Ignis bellows a roar. Pale blue flame erupts from the emphon’s open maw, its smoke searing across the archivist’s face as it flies through the fireball. Her life is in his hands, but she won’t be cowed by theatrics. “What do you intend to do now? What’s your plan for defeating the Empheron? Or do you merely wish to raze the city and flee as it dines on the ashes of those you pretend to lead? Why take me? Why circle the city?”</p>
+<p class="para-en">The Butcher’s eyes darken as Ignis bellows a roar. Pale blue flame erupts from the emphon’s open maw, its smoke searing across the archivist’s face as it flies through the fireball. Her life is in his hands, but she won’t be cowed by theatrics. “What do you intend to do now? What’s your plan for defeating Cự Thú Empheron? Or do you merely wish to raze the city and flee as it dines on the ashes of those you pretend to lead? Why take me? Why circle the city?”</p>
 
 <p class="para-vi-sub">Ánh mắt Paprick tối sầm lại khi Ignis gầm lên một tiếng vang động. Ngọn lửa màu xanh lam nhạt phun trào từ cái mõm há ngoác của con quái thú Emphon, làn khói sém rát tạt qua mặt Yenne khi nó bay xuyên qua quả cầu lửa. Mạng sống của cô nằm trọn trong tay anh, nhưng cô quyết không để những trò thị uy làm cho khiếp sợ. “Giờ anh định làm gì? Kế hoạch đánh bại quái thú Empheron của anh là gì? Hay anh chỉ muốn san phẳng thành phố này rồi tháo chạy trong khi nó ngấu nghiến tro tàn của những kẻ mà anh vờ vĩnh dẫn dắt? Tại sao lại bắt tôi đi? Tại sao lại lượn vòng quanh thành phố?”</p>
 
@@ -78,7 +78,7 @@
 
 <p class="para-en">Suddenly, the smoke parts to reveal a red-hot work of fire in a flower pattern—not unlike those described to commemorate the mourning feast held for the Butcher’s mothers. A moment later, the drakephon descends, spiraling toward the northeastern limits of the city. Regret tightens the archivist’s jaws as Ignis glides past the remains of the Culinary Academy. While the archivist missed the tower’s maiming in the Return, the consequence of her actions screams at her from the tower’s unrepaired holes and ash-stained white brick. Though it had been her utmost priority to restore the icon, the queen couldn’t spare the common for the work. They’d had to prepare for the inevitable, leaving it derelict.</p>
 
-<p class="para-vi-sub">Đột nhiên, làn khói rẽ ra, để lộ một tác phẩm lửa đỏ rực mang hình hoa sen nở rộ, chẳng khác nào những hình ảnh từng được miêu tả nhằm tưởng niệm bữa tiệc tang lễ tổ chức cho hai người mẹ của Đồ Tể. Một thoáng sau, con rồng Drakephon hạ độ cao, xoắn ốc lao về phía ranh giới đông bắc thành phố. Nỗi tiếc nuối khiến quai hàm nữ lưu trữ viên nghiến chặt khi Ignis lướt qua tàn tích của Học viện Ẩm thực Hoàng gia. Dẫu nữ lưu trữ viên đã không chứng kiến khoảnh khắc tòa tháp bị tàn phá trong cuộc Hồi hương, nhưng hậu quả từ những hành động của cô vẫn gào thét vào mặt cô qua những lỗ thủng chưa được vá lành và những mảng gạch trắng loang lổ vết tro tàn. Dù việc khôi phục biểu tượng này từng là ưu tiên hàng đầu của cô, nữ hoàng vẫn chẳng thể điều động người Thứ Phẩm cho công việc đó. Họ buộc phải chuẩn bị cho điều không thể tránh khỏi, đành bỏ mặc nơi đây hoang phế.</p>
+<p class="para-vi-sub">Đột nhiên, làn khói rẽ ra, để lộ một tác phẩm lửa đỏ rực mang hình một đóa hoa, chẳng khác nào những hình ảnh từng được miêu tả nhằm tưởng niệm bữa tiệc tang lễ tổ chức cho hai người mẹ của Đồ Tể. Một thoáng sau, con rồng Drakephon hạ độ cao, xoắn ốc lao về phía ranh giới đông bắc thành phố. Nỗi tiếc nuối khiến quai hàm nữ lưu trữ viên nghiến chặt khi Ignis lướt qua tàn tích của Học viện Ẩm thực Hoàng gia. Dẫu nữ lưu trữ viên đã không chứng kiến khoảnh khắc tòa tháp bị tàn phá trong cuộc Hồi hương, nhưng hậu quả từ những hành động của cô vẫn gào thét vào mặt cô qua những lỗ thủng chưa được vá lành và những mảng gạch trắng loang lổ vết tro tàn. Dù việc khôi phục biểu tượng này từng là ưu tiên hàng đầu của cô, nữ hoàng vẫn chẳng thể điều động người Thứ Phẩm cho công việc đó. Họ buộc phải chuẩn bị cho điều không thể tránh khỏi, đành bỏ mặc nơi đây hoang phế.</p>
 
 <p class="para-en">Even at the end of the world, the archivist blames herself for leaving it so.</p>
 
@@ -104,7 +104,7 @@
 
 <p class="para-vi-sub">Nhưng làm cách nào mà anh làm được tất cả những điều này? Câu hỏi ấy níu chân cô lại, còn hiệu quả hơn cả nỗi sợ về một cuộc đào tẩu chẳng khác nào tự sát.</p>
 
-<p class="para-en">Then the Butcher’s bare feet strike the dirt beside her, and another shove propels her toward a corner of the structure. More than a year has passed since the Empheron’s forces liberated the last bull emphon held within the Stables, releasing them into the wild outside the city in hopes they would join the Empheron’s army. Zesta envisioned no merit in maintaining the vacant field. Mostly dead, the grass still smells of lemon.</p>
+<p class="para-en">Then the Butcher’s bare feet strike the dirt beside her, and another shove propels her toward a corner of the structure. More than a year has passed since Cự Thú Empheron’s forces liberated the last bull emphon held within the Stables, releasing them into the wild outside the city in hopes they would join Cự Thú Empheron’s army. Zesta envisioned no merit in maintaining the vacant field. Mostly dead, the grass still smells of lemon.</p>
 
 <p class="para-vi-sub">Rồi đôi bàn chân trần của Đồ Tể giẫm mạnh xuống nền đất ngay cạnh cô, và một cú đẩy nữa xô cô về phía góc của cấu trúc công trình. Hơn một năm đã trôi qua kể từ khi quân đội của Empheron giải phóng những con quái thú bò mộng Emphon cuối cùng bị giam giữ trong khu Trại Nhốt Pen, thả chúng về với thiên nhiên hoang dã bên ngoài thành phố với hy vọng chúng sẽ gia nhập đội quân của hắn. Zesta chẳng thấy có chút giá trị nào trong việc duy trì mảnh đất trống trải này. Dù phần lớn đã chết khô, đám cỏ nơi đây vẫn phảng phất mùi chanh.</p>
 
@@ -188,7 +188,7 @@
 
 <p class="para-vi-sub">Cutler lại hiện ra từ đám cỏ cao với ánh mắt xa xăm. Khi hoàn hồn trở lại, ánh nhìn sắc bén của ông găm thẳng vào Đồ Tể.</p>
 
-<p class="para-en">To the archivist’s surprise, the Butcher avoids Cutler’s stare, an air of chagrin present in his hung head and shoulders. “Come on,” he says. “We have a lot to do before the Empheron arrives.”</p>
+<p class="para-en">To the archivist’s surprise, the Butcher avoids Cutler’s stare, an air of chagrin present in his hung head and shoulders. “Come on,” he says. “We have a lot to do before Cự Thú Empheron arrives.”</p>
 
 <p class="para-vi-sub">Trước sự ngạc nhiên của nữ lưu trữ viên, Đồ Tể né tránh ánh mắt của Cutler, vẻ bẽ bàng lộ rõ qua cái cúi đầu và bờ vai chùng xuống. “Đi thôi,” anh nói. “Chúng ta còn khối việc phải làm trước khi Empheron tới.”</p>
 
@@ -282,7 +282,7 @@
 
 <p class="para-en">Unspoken conversation seems to pass between the general and her nephew before the former speaks again. “The sovereign won’t like it, kiddo.”</p>
 
-<p class="para-vi-sub">Một cuộc đối thoại không lời dường như vừa thoáng qua giữa vị nữ tướng và đứa cháu trai trước khi bà cất giọng lần nữa: “Đấng Tiêu Thụ sẽ không thích chuyện này đâu, cháu à.”</p>
+<p class="para-vi-sub">Một cuộc đối thoại không lời dường như vừa thoáng qua giữa vị nữ tướng và đứa cháu trai trước khi bà cất giọng lần nữa: “Quân chủ sẽ không thích chuyện này đâu, cháu à.”</p>
 
 <p class="para-en">“I know,” the Butcher says with sullen defeat.</p>
 

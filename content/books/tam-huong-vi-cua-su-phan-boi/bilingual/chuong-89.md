@@ -170,7 +170,7 @@
 
 <p class="para-en">“Yes!” I slapped the counter. “Alright, chefs, let’s make it happen. Knives sharp!”</p>
 
-<p class="para-vi-sub">“Lửa phải bén!” toàn thể gian bếp đồng thanh gầm vang đáp lời.</p>
+<p class="para-vi-sub">“Lửa phải rực!” toàn thể gian bếp đồng thanh gầm vang đáp lời.</p>
 
 <p class="para-en">“Fires hot!” “Plates clean,” I finished. “Let’s make the empress rue the starving day she came here.”</p>
 

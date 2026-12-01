@@ -22,7 +22,7 @@
 
 <p class="para-en">Feng invited Empress-Elect Glayd as a joke, and to everyone’s horror, the woman actually showed up dressed for a badge wedding. She said she wanted to come congratulate us and to make peace with Feng, but we could all see the hurt in her eyes. Cori and I stepped in and played nice while Feng hid in a back room with a barrel of rum. When it was clear Glayd wouldn’t get to speak with Feng, she made her goodbyes and offered me an open invitation to share a meal with her.</p>
 
-<p class="para-vi-sub">Feng mời Hoàng đế đắc cử Glayd như một trò đùa, và trước sự kinh hãi của mọi người, người phụ nữ ấy thật sự xuất hiện trong bộ lễ phục cưới truyền thống của Đế quốc. Cô ấy nói mình muốn đến chúc mừng chúng tôi và làm hòa với Feng, nhưng tất cả chúng tôi đều nhìn thấy nỗi đau ẩn hiện trong đáy mắt cô. Cori cùng tôi đành đứng ra tiếp đãi lịch thiệp trong khi Feng trốn biệt trong gian phòng phía sau cùng một thùng rượu rum. Khi nhận thấy rõ mình sẽ không có cơ hội trò chuyện với Feng, Glayd nói lời từ biệt và ngỏ lời mời mở để tôi có thể dùng bữa cùng cô vào một dịp khác.</p>
+<p class="para-vi-sub">Feng mời Nữ hoàng đắc cử Glayd như một trò đùa, và trước sự kinh hãi của mọi người, người phụ nữ ấy thật sự xuất hiện trong bộ lễ phục cưới truyền thống của Đế quốc. Cô ấy nói mình muốn đến chúc mừng chúng tôi và làm hòa với Feng, nhưng tất cả chúng tôi đều nhìn thấy nỗi đau ẩn hiện trong đáy mắt cô. Cori cùng tôi đành đứng ra tiếp đãi lịch thiệp trong khi Feng trốn biệt trong gian phòng phía sau cùng một thùng rượu rum. Khi nhận thấy rõ mình sẽ không có cơ hội trò chuyện với Feng, Glayd nói lời từ biệt và ngỏ lời mời mở để tôi có thể dùng bữa cùng cô vào một dịp khác.</p>
 
 <p class="para-en">After that, I spent most of my time picking at food, trying to figure out how it was made, and wondering how to talk to Cori about marriage, like Laven suggested. Never worked up the courage, though.</p>
 
@@ -54,7 +54,7 @@
 
 <p class="para-vi-sub">“Vì Đấng Tiêu Thụ tôn kính,” nữ lưu trữ viên thở dài. “Ai mà thèm quan tâm chuyện nhảm nhí đó chứ? Anh ăn, anh uống, anh tiểu, anh tiện. Kể cho tôi nghe về Cội Nguồn đi, Đồ Tể.”</p>
 
-<p class="para-en">“I was getting to that, traitor. You know, you have some nerve demanding anything of me. Didn’t I prove yesterday that it’s all relevant? Do you think I’m just—what did you call it?—getting my banana puddinged over here while the Empheron’s army attacks?”</p>
+<p class="para-en">“I was getting to that, traitor. You know, you have some nerve demanding anything of me. Didn’t I prove yesterday that it’s all relevant? Do you think I’m just, what did you call it?, getting my banana puddinged over here while Cự Thú Empheron’s army attacks?”</p>
 
 <p class="para-vi-sub">“Tôi đang kể đến đoạn đó đây, kẻ phản bội. Cô biết đấy, cô cũng to gan thật khi dám đòi hỏi bất cứ điều gì ở tôi. Chẳng phải hôm qua tôi đã chứng minh rằng mọi chuyện đều có liên quan sao? Cô nghĩ tôi đang, cô gọi là gì ấy nhỉ, ngồi đây xơi bánh pudding chuối trong khi đội quân của Empheron đang tấn công chắc?”</p>
 

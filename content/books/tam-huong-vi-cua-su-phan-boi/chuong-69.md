@@ -30,7 +30,7 @@ Khi Laven và tôi trao nhau cái nhìn đầy hoang mang, Atlas chấm dứt ti
 
 “Tuyệt đối không,” ông ta đáp bằng vẻ nghiêm nghị hiếm thấy. “Tôi chỉ dành sự kết nối thiêng liêng đó cho cô ấy, và duy nhất một mình cô ấy mà thôi.”
 
-Nếu không sử dụng **ớt ma thuật kiểm soát tâm trí - Đại công thức 5**, tôi không thể nào dám chắc ông ta đang nói thật hay nói dối. Thế nhưng bằng trực giác, tôi vẫn lựa chọn tin ông ta. Có thể việc đặt niềm tin này là một sai lầm chết người, nhưng tôi hít sâu một hơi rồi thận trọng rà soát tâm trí mình. Tôi nhớ lại cái chạm tâm linh buốt nhức của nhà vua đau đớn đến nhường nào, bỏng rát tựa như nước cốt chanh rưới thẳng vào vết thương hở. Đó là bởi vì gã muốn tôi phải chịu đớn đau, nhưng tôi tin Scalen khó lòng che giấu nổi áp lực nặng nề bên trong hộp sọ nếu ông ta thực sự có ý đồ lục lọi tâm trí tôi.
+Nếu không sử dụng **ớt ma thuật kiểm soát tâm trí**, tôi không thể nào dám chắc ông ta đang nói thật hay nói dối. Thế nhưng bằng trực giác, tôi vẫn lựa chọn tin ông ta. Có thể việc đặt niềm tin này là một sai lầm chết người, nhưng tôi hít sâu một hơi rồi thận trọng rà soát tâm trí mình. Tôi nhớ lại cái chạm tâm linh buốt nhức của nhà vua đau đớn đến nhường nào, bỏng rát tựa như nước cốt chanh rưới thẳng vào vết thương hở. Đó là bởi vì gã muốn tôi phải chịu đớn đau, nhưng tôi tin Scalen khó lòng che giấu nổi áp lực nặng nề bên trong hộp sọ nếu ông ta thực sự có ý đồ lục lọi tâm trí tôi.
 
 Dù sao đi nữa, kể từ giờ tôi sẽ phải đề cao cảnh giác tối đa.
 
@@ -90,7 +90,7 @@ Atlas hừ mạnh một tiếng đầy phẫn nộ xuống mặt hồ, hất tun
 
 “Dẫu sao thì chúng ta cũng từng sáng tạo nên các Đại công thức mà không hề có chủ đích định trước đấy thôi,” Laven khẽ nhắc nhở tôi.
 
-“Món **ớt ma thuật kiểm soát tâm trí - Đại công thức 5** lại là một phạm trù hoàn toàn khác,” tôi lập tức phản bác. “Khi hoàn thiện món **Thịt băm Emphon - Đại công thức 3**, tôi hoàn toàn mù tịt về khái niệm chủ đích ma thuật, lúc đó tôi chỉ đơn thuần đang vật lộn sinh tử với một con quái thú Emphon hung hãn. Cớ sao tôi lại phải có chủ đích ban phát bất kỳ bổng lộc ma thuật nào cho một con quái thú, chứ chưa nói đến việc ban cho nó sự biến đổi vĩnh viễn? Nghe chuyện này giống tác dụng của món sữa chua lassi Sinh Mệnh hơn nhiều đấy.”
+“Món **ớt ma thuật kiểm soát tâm trí** lại là một phạm trù hoàn toàn khác,” tôi lập tức phản bác. “Khi hoàn thiện món **Thịt băm Emphon - Đại công thức 3**, tôi hoàn toàn mù tịt về khái niệm chủ đích ma thuật, lúc đó tôi chỉ đơn thuần đang vật lộn sinh tử với một con quái thú Emphon hung hãn. Cớ sao tôi lại phải có chủ đích ban phát bất kỳ bổng lộc ma thuật nào cho một con quái thú, chứ chưa nói đến việc ban cho nó sự biến đổi vĩnh viễn? Nghe chuyện này giống tác dụng của món sữa chua lassi Sinh Mệnh hơn nhiều đấy.”
 
 Laven nhìn tôi với vẻ mặt ngơ ngác đầy khó hiểu, thế là tôi đành tóm tắt thật nhanh cho cậu ấy nghe về món sữa chua lassi Sinh Mệnh của Scalen. Cậu bạn thân của tôi chăm chú ghi chép từng chi tiết vào cuốn sổ tay mang bên mình.
 
@@ -148,7 +148,7 @@ Tôi chậm rãi đứng bật dậy khỏi bàn ăn. Ngay cả khi đứng th�
 
 Laven ngước mắt nhìn tôi với vẻ vô cùng thận trọng. “Anh bạn thân?”
 
-Một phần trong tâm can tôi đã sớm thấu suốt. Một phần trong tôi thừa hiểu đây chính là một phép thử nghiệt ngã của số phận. Tận sâu thẳm đáy lòng, bản năng đồ tể trong tôi vẫn luôn cồn cào thèm khát quyền lực tối thượng. Khung cảnh trước mắt chẳng khác nào trò đùa độc ác khi treo lủng lẳng một đĩa **Bít tết khoai tây chiên - Đại công thức 4** trước mũi một con quái thú bò sát Carnephon đang đói lả và thách thức nó đừng mở miệng ngoạm lấy.
+Một phần trong tâm can tôi đã sớm thấu suốt. Một phần trong tôi thừa hiểu đây chính là một phép thử nghiệt ngã của số phận. Tận sâu thẳm đáy lòng, bản năng đồ tể trong tôi vẫn luôn cồn cào thèm khát quyền lực tối thượng. Khung cảnh trước mắt chẳng khác nào trò đùa độc ác khi treo lủng lẳng một đĩa **Bít tết khoai tây chiên** trước mũi một con quái thú bò sát Carnephon đang đói lả và thách thức nó đừng mở miệng ngoạm lấy.
 
 Việc cưỡng lại tiếng gọi ma mị từ Cội Nguồn từng dễ dàng biết bao khi tôi có Cori kề vai sát cánh, khi phải đối đầu với một con rồng Drakephon hung dữ cùng muôn vàn chướng ngại vật ngáng đường cản lối. Thế nhưng lúc này đây, cự quái Atlas lại đang hiện diện ngay trước mắt, quả trứng Cội Nguồn sẵn sàng mở ra dâng hiến cho tôi.
 

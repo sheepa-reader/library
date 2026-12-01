@@ -6,7 +6,7 @@ Một hồi tù và xé toang màn sương dày đặc từ phía nam vọng l�
 
   
 
-“Điểu sư!” một người lính khẩu lệnh gào lên lạc giọng khi lao bổ qua cửa lều. “Lũ Điểu sư đang tập kích cổng thành, thưa Bếp trưởng!”
+“Điểu sư!” một người lính hô lệnh gào lên lạc giọng khi lao bổ qua cửa lều. “Lũ Điểu sư đang tập kích cổng thành, thưa Bếp trưởng!”
 
   
 
@@ -26,7 +26,7 @@ Một hồi tù và xé toang màn sương dày đặc từ phía nam vọng l�
 
   
 
-Đồ Tể phớt lờ đứa em họ và bắt đầu tuôn ra một thực đơn ẩm thực quân lệnh thịnh soạn gồm hàng loạt món ăn tác chiến. Ban đầu, nữ lưu trữ viên không tài nào theo kịp, nhưng chỉ một thoáng sau, cô sực nhận ra đó chính là những quân lệnh điều phối tác chiến theo nghĩa đen chuẩn xác nhất. Anh vừa xướng tên món ăn, vừa bố trí đội hình chiến thuật và phân bổ khẩu phần tăng cường cho binh lính dưới quyền. Người lính khẩu lệnh điên cuồng ghi chép, ngòi bút chì lia thoăn thoắt trên cuốn sổ nhỏ nhanh hơn bất kỳ người phục vụ bàn nào cô từng thấy ở các nhà hàng thượng lưu. Trong lúc hỗn loạn ấy, Musta vẫn mê mẩn dán mắt vào bức vẽ phác thảo một con Điểu sư của mình, ngắm nhìn nó với nụ cười chỉ dành riêng cho những mối tình đã vụt mất.
+Đồ Tể phớt lờ đứa em họ và bắt đầu tuôn ra một thực đơn ẩm thực quân lệnh thịnh soạn gồm hàng loạt món ăn tác chiến. Ban đầu, nữ lưu trữ viên không tài nào theo kịp, nhưng chỉ một thoáng sau, cô sực nhận ra đó chính là những quân lệnh điều phối tác chiến theo nghĩa đen chuẩn xác nhất. Anh vừa xướng tên món ăn, vừa bố trí đội hình chiến thuật và phân bổ khẩu phần tăng cường cho binh lính dưới quyền. Người lính hô lệnh điên cuồng ghi chép, ngòi bút chì lia thoăn thoắt trên cuốn sổ nhỏ nhanh hơn bất kỳ người phục vụ bàn nào cô từng thấy ở các nhà hàng thượng lưu. Trong lúc hỗn loạn ấy, Musta vẫn mê mẩn dán mắt vào bức vẽ phác thảo một con Điểu sư của mình, ngắm nhìn nó với nụ cười chỉ dành riêng cho những mối tình đã vụt mất.
 
   
 
@@ -50,7 +50,7 @@ Dì Gynger xồng xộc xông vào lều chỉ huy, đôi mắt bừng bừng á
 
   
 
-“Thưa Thống lĩnh?” người lính khẩu lệnh thấp thỏm nhìn Gynger hỏi. “Tôi có nên…”
+“Thưa Thống lĩnh?” người lính hô lệnh thấp thỏm nhìn Gynger hỏi. “Tôi có nên…”
 
   
 
@@ -106,7 +106,7 @@ Gynger giáng mạnh nắm đấm xuống bàn làm rơi một chiếc đĩa xu�
 
   
 
-“Ý cháu là sao lại không chứ?” bà lớn tiếng quát. “Cháu từng một mình phá tan ngục tối và thiêu rụi cả hoàng cung ngay giữa lúc bụng đói meo cơ mà! Những người lính khẩu lệnh thiện chiến nhất của chúng ta sẽ bỏ mạng vô ích khi giáp lá cà với lũ Điểu sư này nếu thiếu đi sự yểm trợ của cháu!”
+“Ý cháu là sao lại không chứ?” bà lớn tiếng quát. “Cháu từng một mình phá tan ngục tối và thiêu rụi cả hoàng cung ngay giữa lúc bụng đói meo cơ mà! Những người lính hô lệnh thiện chiến nhất của chúng ta sẽ bỏ mạng vô ích khi giáp lá cà với lũ Điểu sư này nếu thiếu đi sự yểm trợ của cháu!”
 
   
 

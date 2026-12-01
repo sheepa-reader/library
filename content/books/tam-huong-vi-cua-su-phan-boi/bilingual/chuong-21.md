@@ -124,7 +124,7 @@
 
 <p class="para-vi-sub">“Cậu thật sự nghĩ đó là con đường sai lầm sao?”</p>
 
-<p class="para-en">“For you,” he said, “I can’t imagine a worse one. You were awful without Cori. Sorry, mate, but, scalding sun, you were just utterly miserable to be around. So bloody angry. I love you, but you go down that road for an eternity and you’ll become the Empheron yourself.”</p>
+<p class="para-en">“For you,” he said, “I can’t imagine a worse one. You were awful without Cori. Sorry, mate, but, scalding sun, you were just utterly miserable to be around. So bloody angry. I love you, but you go down that road for an eternity and you’ll become Cự Thú Empheron yourself.”</p>
 
 <p class="para-vi-sub">“Đối với cậu,” cậu nói, “tôi không thể hình dung ra con đường nào tệ hại hơn thế. Khi không có Cori, cậu thật tồi tệ. Xin lỗi nhé anh bạn, nhưng thề có vầng thái dương thiêu đốt, ở cạnh cậu lúc đó chỉ thấy ngột ngạt và khốn khổ vô cùng. Lúc nào cũng hằm hằm giận dữ. Tôi thương cậu thật lòng, nhưng nếu cậu dấn thân vào con đường đó đến muôn đời muôn kiếp, chính cậu rồi cũng sẽ biến thành quái thú Empheron mà thôi.”</p>
 

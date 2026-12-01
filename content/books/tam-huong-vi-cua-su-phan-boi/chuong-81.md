@@ -22,7 +22,7 @@ Thái độ của anh ta đắc thắng và tự phụ đến mức khiến cô 
 
   
 
-Cô và Viện trưởng Dyl từng dày công nghiên cứu về cơ chế của phép Tăng cường ma thuật, thế nhưng khái niệm dung hợp này—nếu thực sự tồn tại—lại quá đỗi dị biệt và xa lạ so với mọi quy chuẩn huyền học trong thế giới ẩm thực. Với tư cách một Lưu trữ viên Pháp luật, cô có nghĩa vụ thiêng liêng phải báo cáo sự thật chấn động này lại cho phụ thân nuôi của mình.
+Cô và Viện trưởng Dyl từng dày công nghiên cứu về cơ chế của phép Tăng cường ma thuật, thế nhưng khái niệm dung hợp này, nếu thực sự tồn tại, lại quá đỗi dị biệt và xa lạ so với mọi quy chuẩn huyền học trong thế giới ẩm thực. Với tư cách một Lưu trữ viên Pháp luật, cô có nghĩa vụ thiêng liêng phải báo cáo sự thật chấn động này lại cho phụ thân nuôi của mình.
 
   
 
@@ -34,7 +34,7 @@ Cô và Viện trưởng Dyl từng dày công nghiên cứu về cơ chế củ
 
   
 
-“Hãy chứng minh rằng cơ thể anh đủ sức chịu đựng được hiệu ứng ma thuật của hai Đại công thức cùng lúc! Rõ ràng giờ đây anh chẳng cần ăn uống gì mà vẫn có thể tùy nghi kích hoạt Đại công thức theo ý muốn, dẫu cho bản thân anh không hề sử dụng đến Nguyên thuật đi chăng nữa. Vậy thì phô diễn uy lực cho tôi xem đi! Hãy dùng **ớt ma thuật kiểm soát tâm trí - Đại công thức 5** cưỡng ép tôi phải đứng bật dậy, trong khi tay kia dùng **Thịt băm Emphon - Đại công thức 3** để bộc phát tốc độ phản xạ làm nổ tung các đốt ngón tay của anh xem nào!”
+“Hãy chứng minh rằng cơ thể anh đủ sức chịu đựng được hiệu ứng ma thuật của hai Đại công thức cùng lúc! Rõ ràng giờ đây anh chẳng cần ăn uống gì mà vẫn có thể tùy nghi kích hoạt Đại công thức theo ý muốn, dẫu cho bản thân anh không hề sử dụng đến Nguyên thuật đi chăng nữa. Vậy thì phô diễn uy lực cho tôi xem đi! Hãy dùng **ớt ma thuật kiểm soát tâm trí** cưỡng ép tôi phải đứng bật dậy, trong khi tay kia dùng **Thịt băm Emphon - Đại công thức 3** để bộc phát tốc độ phản xạ làm nổ tung các đốt ngón tay của anh xem nào!”
 
   
 
@@ -74,7 +74,7 @@ Anh ta khom người bước qua tấm rèm che, để lại nữ lưu trữ vi�
 
   
 
-Từng cột khói đen đặc cuồn cuộn bốc lên từ những gian bếp dã chiến của doanh trại, che khuất vầng thái dương buổi chiều muộn đang dần lụi tàn. Về phía nam, tiếng rít xé gió của bầy Điểu sư cùng tiếng gào thét hỗn loạn của binh lính vọng lại vang dội. Âm thanh đẫm máu của chiến trận lơ lửng trong gió rít, thế nhưng nội khu doanh trại lúc này lại tĩnh lặng đến rợn người. Khi cô bị áp giải qua đây vào tối hôm trước, dòng người vũ trang vẫn còn di chuyển náo nhiệt khắp mọi hướng. Giờ đây, chỉ còn lại người lính khẩu lệnh đứng gác cùng Đồ Tể làm bạn đồng hành với cô. *Quả là một sự hiện diện đầy mỉa mai và đáng sợ.*
+Từng cột khói đen đặc cuồn cuộn bốc lên từ những gian bếp dã chiến của doanh trại, che khuất vầng thái dương buổi chiều muộn đang dần lụi tàn. Về phía nam, tiếng rít xé gió của bầy Điểu sư cùng tiếng gào thét hỗn loạn của binh lính vọng lại vang dội. Âm thanh đẫm máu của chiến trận lơ lửng trong gió rít, thế nhưng nội khu doanh trại lúc này lại tĩnh lặng đến rợn người. Khi cô bị áp giải qua đây vào tối hôm trước, dòng người vũ trang vẫn còn di chuyển náo nhiệt khắp mọi hướng. Giờ đây, chỉ còn lại người lính hô lệnh đứng gác cùng Đồ Tể làm bạn đồng hành với cô. *Quả là một sự hiện diện đầy mỉa mai và đáng sợ.*
 
   
 
@@ -230,7 +230,7 @@ Trước khi nữ lưu trữ viên hay cựu Viện trưởng kịp có phản x
 
   
 
-Mệnh lệnh ma thuật từ **ớt ma thuật kiểm soát tâm trí - Đại công thức 5** lập tức giáng xuống, phong tỏa toàn bộ hệ thần kinh khiến cả hai người họ đông cứng như tượng đá. “Đã lâu không hội ngộ, Viện trưởng Dyl,” Đồ Tể tiếp tục sải bước lại gần. “Lần cuối cùng tôi có vinh hạnh diện kiến ông là vào ngày nào nhỉ? Ngày thành hôn của tôi, đúng không?”
+Mệnh lệnh ma thuật từ **ớt ma thuật kiểm soát tâm trí** lập tức giáng xuống, phong tỏa toàn bộ hệ thần kinh khiến cả hai người họ đông cứng như tượng đá. “Đã lâu không hội ngộ, Viện trưởng Dyl,” Đồ Tể tiếp tục sải bước lại gần. “Lần cuối cùng tôi có vinh hạnh diện kiến ông là vào ngày nào nhỉ? Ngày thành hôn của tôi, đúng không?”
 
   
 

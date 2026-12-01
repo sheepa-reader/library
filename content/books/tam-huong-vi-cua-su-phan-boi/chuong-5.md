@@ -128,7 +128,7 @@
 - Rót một lượng dầu thực vật vừa đủ để tạo thành lớp mỏng dưới đáy chảo rồi làm nóng trên lửa vừa. Khi dầu đủ nóng để sủi bọt ngay khi tiếp xúc, thả từng vỏ bánh tortilla vào rán sơ 5 giây cho mỗi mặt để vỏ bánh vẫn giữ được độ mềm dẻo.
 
       
-- Đặt một vỏ bánh tortilla vào đĩa thủy tinh, múc một muỗng đầy hỗn hợp nấm, thịt xông khói và hành tây đặt vào chính giữa vỏ bánh. Cuộn tròn vỏ bánh lại rồi ấn nhẹ xuống khay nước xốt, úp mép gấp của bánh xuống dưới. Lặp lại thao tác cho đến khi cuốn hết toàn bộ số vỏ bánh.
+- Đặt một vỏ bánh tortilla vào khay nướng thủy tinh, múc một muỗng đầy hỗn hợp nấm, thịt xông khói và hành tây đặt vào chính giữa vỏ bánh. Cuộn tròn vỏ bánh lại rồi ấn nhẹ xuống khay nước xốt, úp mép gấp của bánh xuống dưới. Lặp lại thao tác cho đến khi cuốn hết toàn bộ số vỏ bánh.
 
       
 - Rưới phần nước xốt còn lại lên bề mặt và rắc đều phô mai bào sợi lên trên.
@@ -143,7 +143,7 @@
 
 **Hiệu ứng Sức bền ma thuật dự kiến:**
 
-    - Sức bền ma thuật (Endurance), kéo dài từ 2 đến 4 giờ.
+    - Sức bền ma thuật, kéo dài từ 2 đến 4 giờ.
 
       
 - Khả năng xác định chắc chắn khi ai đó đang nói dối, lo lắng, giả dối, bất thành thật, kéo dài từ 2 đến 4 giờ.

@@ -242,7 +242,7 @@ Cori mất một lúc để ngấm trọn câu nói ấy, và ngay khi em nhận
 
   
 
-“Không, đó là sự nhầm lẫn phổ biến thôi,” Riv đáp, vẫn vui vẻ dẫn dắt cuộc trò chuyện dù có mặt vị hoàng đế tại bàn. “Nữ hoàng tiếp theo, vị hoàng đế đắc cử, không thuộc gia đình của hoàng đế hiện tại. Bọn tôi bầu người kế vị từ thượng viện khi hoàng đế hiện tại tuyên bố thoái vị. Hoàng đế đắc cử không phải là công chúa, nhưng người vợ tương lai cùng bất kỳ cô con gái nào của cô ấy đều sẽ mang tước vị đó, giống hệt như các con gái của hoàng đế hiện tại đã và sẽ luôn là công chúa ngay cả sau khi ngài băng hà.”
+“Không, đó là sự nhầm lẫn phổ biến thôi,” Riv đáp, vẫn vui vẻ dẫn dắt cuộc trò chuyện dù có mặt vị hoàng đế tại bàn. “Nữ hoàng tiếp theo, vị hoàng đế đắc cử, không thuộc gia đình của hoàng đế hiện tại. Bọn tôi bầu người kế vị từ thượng viện khi hoàng đế hiện tại tuyên bố thoái vị. Nữ hoàng đắc cử không phải là công chúa, nhưng người vợ tương lai cùng bất kỳ cô con gái nào của cô ấy đều sẽ mang tước vị đó, giống hệt như các con gái của hoàng đế hiện tại đã và sẽ luôn là công chúa ngay cả sau khi ngài băng hà.”
 
   
 

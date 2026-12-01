@@ -182,7 +182,7 @@ Tôi đưa tay ngắt một mẩu nhỏ từ khối nâu nhạt đưa vào miệ
 
   
 
-“Tôi dám cá chắc chắn rằng tộc người thảo mộc Drue đang sử dụng thứ đạm thực vật này để làm chất dẫn trong Đại công thức bánh cuộn Werephon biến hình của bọn họ,” Laven tiếp tục phân tích, “và…”
+“Tôi dám cá chắc chắn rằng tộc người thảo mộc Drue đang sử dụng thứ đạm thực vật này để làm chất dẫn trong Đại công thức ấy biến hình của bọn họ,” Laven tiếp tục phân tích, “và…”
 
   
 
@@ -266,7 +266,7 @@ Laven thoáng chần chừ ngập ngừng, rõ ràng chính bản thân cậu �
 
   
 
-“Ý em là món Bít tết khoai tây chiên - Đại công thức 4 ư?” Laven sáng mắt reo lên xác nhận. “Quả là một ý tưởng thiên tài gợi nhớ lại quá khứ hào hùng!”
+“Ý em là món Bít tết khoai tây chiên ư?” Laven sáng mắt reo lên xác nhận. “Quả là một ý tưởng thiên tài gợi nhớ lại quá khứ hào hùng!”
 
   
 

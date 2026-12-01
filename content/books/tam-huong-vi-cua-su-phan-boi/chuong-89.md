@@ -222,7 +222,7 @@ Feng khẽ nhếch môi: “Có chứ, thưa các đầu bếp. Tôi đã cẩn 
 
   
 
-“Lửa phải bén!” toàn thể gian bếp đồng thanh gầm vang đáp lời.
+“Lửa phải rực!” toàn thể gian bếp đồng thanh gầm vang đáp lời.
 
   
 

@@ -74,7 +74,7 @@
 
 <p class="para-en">“They’re human,” Riv answered quickly. “They have a greater that allows them to take the shape of emphon they revere. It makes them damn hard to root out, but until now, they’ve been harmless idealists practicing silly ceremonies under full moons, not a threat.”</p>
 
-<p class="para-vi-sub">“Bọn chúng vốn dĩ là con người bằng xương bằng thịt,” Riv vội vã giải thích. “Chúng nắm trong tay một Đại công thức bánh cuộn Werephon biến dị cho phép thể xác dung hợp và biến hình thành hình hài loài quái thú Emphon mà chúng tôn sùng. Thứ ma thuật đội lốt quái thú ấy khiến việc truy vết lùng bắt chúng giữa đại ngàn trở nên vô cùng gian nan, nhưng xưa nay bọn chúng chỉ là một nhóm người mộng tưởng lập dị, lén lút tụ tập cử hành mấy nghi thức ngớ ngẩn dưới trăng tròn chứ chưa từng là mối đe dọa vũ trang quy mô nào cả.”</p>
+<p class="para-vi-sub">“Bọn chúng vốn dĩ là con người bằng xương bằng thịt,” Riv vội vã giải thích. “Chúng nắm trong tay một Đại công thức cho phép thể xác biến hình thành hình hài loài quái thú Emphon mà chúng tôn sùng. Thứ ma thuật đội lốt quái thú ấy khiến việc truy vết lùng bắt chúng giữa đại ngàn trở nên vô cùng gian nan, nhưng xưa nay bọn chúng chỉ là một nhóm người mộng tưởng lập dị, lén lút tụ tập cử hành mấy nghi thức ngớ ngẩn dưới trăng tròn chứ chưa từng là mối đe dọa vũ trang quy mô nào cả.”</p>
 
 <p class="para-en">“You’ve known about them this whole time?” Cori leaned off the wall. “Why haven’t you mentioned them? We’re supposed to be investigating for you.” “I did,” Riv said defensively. “You weren’t there, ambassador.”</p>
 

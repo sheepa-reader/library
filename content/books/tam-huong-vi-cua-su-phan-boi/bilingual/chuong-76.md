@@ -72,7 +72,7 @@
 
 <p class="para-vi-sub">Terry cắn thêm một miếng táo, nhướng mày nói: “Cậu chất vấn chạm đúng chỗ hiểm đấy, thưa Bếp trưởng. Thế nhưng Cội Nguồn là một Đấng Tối Cao. Vị Thần duy nhất của thế giới này. Nó nắm giữ quyền định đoạt tối thượng bởi nó chính là hiện thân của Thần linh. Phàm nhân chúng ta lấy tư cách gì mà dám đứng ra phán xét Thần?”</p>
 
-<p class="para-en">Terry laughed and took another bite of his apple. “It’s an impossible argument,” he said, crunching. “No one can know if you even can kill God, let alone what happens after. You might make the world better, as you say, but it seems far more likely you cause an apocalypse or incur God’s wrath when you fail. We’ve seen the Empheron. If ever there was evidence that God wants retribution, it’s that monster.”</p>
+<p class="para-en">Terry laughed and took another bite of his apple. “It’s an impossible argument,” he said, crunching. “No one can know if you even can kill God, let alone what happens after. You might make the world better, as you say, but it seems far more likely you cause an apocalypse or incur God’s wrath when you fail. We’ve seen Cự Thú Empheron. If ever there was evidence that God wants retribution, it’s that monster.”</p>
 
 <p class="para-vi-sub">“Đó chính là căn bệnh thâm căn cố đế của giới Thượng Phẩm các người! Các người sinh ra trong nhung lụa, thừa mứa quyền lực đến mức chẳng bao giờ buồn hoài nghi hay chất vấn cội nguồn của sự bất công ấy! Sẽ ra sao nếu con đường duy nhất để kiến tạo nên một thế giới tự do và tốt đẹp hơn là phải tước đoạt mạng sống của chính vị Thần ấy?” Terry khẽ bật cười thành tiếng, thong thả nhai nốt miếng táo ngọt. “Đó là một giả định hoàn toàn bất khả thi,” anh ta nói. “Chẳng một ai biết liệu cậu có đủ bản lĩnh để giết chết được một vị Thần hay không, chứ đừng nói đến viễn cảnh những gì sẽ giáng xuống sau đó. Cậu có thể ngây thơ tin rằng mình sẽ khiến thế giới này tốt đẹp hơn, nhưng thực tế tàn khốc cho thấy nhiều khả năng cậu sẽ chỉ rước về một ngày tận thế diệt vong, hoặc chuốc lấy cơn lôi đình thịnh nộ của Thần linh khi thất bại thảm hại. Chúng ta đều đã tận mắt chứng kiến quái thú Empheron rồi. Nếu có bất kỳ minh chứng hùng hồn nào cho thấy Thần linh muốn trừng phạt nhân loại, thì đó chính là con quái vật hủy diệt ấy.”</p>
 
@@ -88,7 +88,7 @@
 
 <p class="para-vi-sub">“Làm sao chuyện vô lý ấy có thể xảy ra được? Món **Bò nướng bách thảo Thợ Săn** đòi hỏi phải dùng thịt quái thú tươi sống cơ mà!” “Tôi e rằng đó là bí mật nghề nghiệp tối mật.” Terry khẽ mỉm cười đầy ẩn ý. Một luồng nghi hoặc mãnh liệt lập tức bùng lên trong tâm trí tôi: *Quy luật Biến thể Khẩu vị!* Liệu anh ta đã bí mật sáng tạo ra món Đậu hũ Zensufu nướng bách thảo Thợ Săn, hay món Phô mai Empaneer nướng bách thảo Thợ Săn thuần chay nào khác chăng? Ánh mắt tôi liếc nhanh về phía cuốn sổ tay bìa da cài bên hông đai lưng của Terry. Trước khi bắt đầu mẻ thử nghiệm đầu tiên với món Thư gửi trong chai, anh ta đã cẩn thận ghi chép từng bước công thức vào cuốn sổ bên mạn sườn trái. Liệu bên trong cuốn sổ bí truyền ấy còn cất giấu những bí mật kinh thiên động địa nào nữa? Terry lập tức bắt bài ánh nhìn soi mói của tôi, anh ta vừa nhai táo vừa nở một nụ cười thấu suốt đầy giễu nhại.</p>
 
-<p class="para-en">He noticed my gaze and chewed his apple knowingly. “So you’d rather let the Source live out of fear of the Empheron, knowing that it’s coming anyway?”</p>
+<p class="para-en">He noticed my gaze and chewed his apple knowingly. “So you’d rather let the Source live out of fear of Cự Thú Empheron, knowing that it’s coming anyway?”</p>
 
 <p class="para-vi-sub">“Thế nên cậu thà nhắm mắt để Cội Nguồn tiếp tục tồn tại chỉ vì nỗi sợ hãi hèn nhát trước quái thú Empheron, dẫu biết thừa đằng nào nó cũng đang tiến thẳng về đây sao?” tôi gằn giọng.</p>
 
@@ -98,7 +98,7 @@
 
 <p class="para-en">It took another two hours, by which time the night was so deep it was nearly dawn, but I produced a single serving of Message in a Bottle.</p>
 
-<p class="para-vi-sub">Tôi thừa hiểu việc tiếp tục đôi co với một kẻ sùng đạo như anh ta chỉ tổ tốn công vô ích. Tôi phải mất thêm tròn hai giờ đồng hồ kiên trì nữa—lúc này bóng đêm đã tàn tạ đến mức ánh bình minh phương đông gần như sắp sửa xé toang màn sương—mới có thể hoàn thiện chuẩn xác một phần duy nhất của món **Thư gửi trong chai**.</p>
+<p class="para-vi-sub">Tôi thừa hiểu việc tiếp tục đôi co với một kẻ sùng đạo như anh ta chỉ tổ tốn công vô ích. Tôi phải mất thêm tròn hai giờ đồng hồ kiên trì nữa, lúc này bóng đêm đã tàn tạ đến mức ánh bình minh phương đông gần như sắp sửa xé toang màn sương, mới có thể hoàn thiện chuẩn xác một phần duy nhất của món **Thư gửi trong chai**.</p>
 
 <p class="para-en">Standing and raising his arms over his head, Terry yawned. “I’m knackered.”</p>
 

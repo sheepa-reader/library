@@ -10,7 +10,7 @@
 
 <p class="para-en">I didn’t have time to marvel at the fact that a gryphon was speaking to me before she bellowed again. “YOU DARE CONTROL ME, STAB ME, AND RUN NORTH AS IF I CANNOT FIND YOU WHEREVER YOU GO?”</p>
 
-<p class="para-vi-sub">Tôi thậm chí chẳng có lấy nửa giây bàng hoàng trước sự thật rằng một con quái thú Gryphon lại có thể cất tiếng người rành rọt đến thế, trước khi nó lại gầm lên một tiếng rách toạc vòm trời: “MÀY DÁM CẢ GAN THAO TÚNG TÂM TRÍ TA, ĐÂM LÉN LƯỠI TA, RỒI CẮM ĐẦU TRỐN CHẠY VỀ PHƯƠNG BẮC CỨ NHƯ THỂ TA BẤT LỰC KHÔNG TÌM RA MÀY DÙ MÀY CÓ CHUI XUỐNG ĐẤY ĐỊA NGỤC HẢ?”</p>
+<p class="para-vi-sub">Tôi thậm chí chẳng có lấy nửa giây bàng hoàng trước sự thật rằng một con quái thú Gryphon lại có thể cất tiếng người rành rọt đến thế, trước khi nó lại gầm lên một tiếng rách toạc vòm trời: “MÀY DÁM CẢ GAN THAO TÚNG TÂM TRÍ TA, ĐÂM LÉN LƯỠI TA, RỒI CẮM ĐẦU TRỐN CHẠY VỀ PHƯƠNG BẮC CỨ NHƯ THỂ TA BẤT LỰC KHÔNG TÌM RA MÀY DÙ MÀY CÓ CHUI XUỐNG ĐÁY ĐỊA NGỤC HẢ?”</p>
 
 <p class="para-en">Her tongue lashed out, springing through the air like a cobra. Cori and I dove in opposite directions. We cleared the strike and rolled to the edges of the boardwalk. With a talon chasing after me, I couldn’t look back to make sure Cori escaped. I could only vault the railing and throw myself into the bay.</p>
 

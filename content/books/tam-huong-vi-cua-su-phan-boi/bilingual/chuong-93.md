@@ -22,7 +22,7 @@
 
 <p class="para-en">The Butcher checks the position of the moon and then looks over at Dyl to ensure they remain controlled by Voice Vindaloo. “We can worry about that tomorrow. We’re expected somewhere else momentarily, and like you said, today’s always been coming to this. Let’s finish it before Dyl shares the teleportation greater and Cutler finishes his work.”</p>
 
-<p class="para-vi-sub">Đồ Tể ngước nhìn vị trí của vầng trăng khuyết trên vòm trời đêm rồi liếc mắt sang phía Dyl để đo lường, đảm bảo rằng cựu Viện trưởng vẫn đang bị phong tỏa hoàn toàn bởi uy lực của **ớt ma thuật kiểm soát tâm trí - Đại công thức 5**. “Chúng ta có thể để dành mối bận tâm ấy sang ngày mai. Lát nữa hai chúng ta còn có những trọng trách sinh tử buộc phải đến giải quyết ở nơi khác, và đúng như những gì cô vừa khẳng định: toàn bộ biến cố ngày hôm nay từ lâu đã được số phận định sẵn để hướng thẳng về hồi kết cục này. Hãy đặt dấu chấm hết cho câu chuyện trước khi Dyl chịu mở miệng chia sẻ Đại công thức dịch chuyển không gian và sư phụ Cutler hoàn tất sứ mệnh của ông.”</p>
+<p class="para-vi-sub">Đồ Tể ngước nhìn vị trí của vầng trăng khuyết trên vòm trời đêm rồi liếc mắt sang phía Dyl để đo lường, đảm bảo rằng cựu Viện trưởng vẫn đang bị phong tỏa hoàn toàn bởi uy lực của **ớt ma thuật kiểm soát tâm trí**. “Chúng ta có thể để dành mối bận tâm ấy sang ngày mai. Lát nữa hai chúng ta còn có những trọng trách sinh tử buộc phải đến giải quyết ở nơi khác, và đúng như những gì cô vừa khẳng định: toàn bộ biến cố ngày hôm nay từ lâu đã được số phận định sẵn để hướng thẳng về hồi kết cục này. Hãy đặt dấu chấm hết cho câu chuyện trước khi Dyl chịu mở miệng chia sẻ Đại công thức dịch chuyển không gian và sư phụ Cutler hoàn tất sứ mệnh của ông.”</p>
 
 <p class="para-en">It’s been so long, the archivist nearly forgot. Cutler was sent to wake Atlas. The name had been meaningless to her before, but now…</p>
 
@@ -152,7 +152,7 @@
 
 <p class="para-en">Our vows were then and are now for us only, and we whispered them to each other as Laven’s team served the appetizer. Mama Herdon—I was forcing myself to start saying Mama—tried to lean in from her place beside Cori and catch a few words, but she had no luck. We knew how to protect what was ours.</p>
 
-<p class="para-vi-sub">“Ồ, may mắn thật đấy, chàng sát thủ của em,” em khẽ mỉm cười rạng rỡ, đưa tay lau nhẹ giọt lệ trên gò má tôi. “Bằng không thì ngày hôm nay của hai chúng ta chắc hẳn sẽ ngượng ngùng lắm đấy. Nào, mau ngồi xuống thôi anh.” Những lời thề nguyền thiêng liêng khi ấy và mãi mãi về sau chỉ thuộc về thế giới riêng tư của hai chúng tôi, và chúng tôi khẽ thì thầm trao nhau từng lời đoan hứa giữa lúc đội ngũ phụ bếp của Laven bắt đầu bưng món khai vị đầu tiên lên bàn. Mẹ Herdon ngồi sát bên cạnh Cori cố rướn người sang để nghe lỏm vài câu thì thầm tình tứ, thế nhưng bà hoàn toàn bất lực không thể nghe được gì. Hai chúng tôi thừa hiểu cách thức bảo vệ những điều thiêng liêng nhất thuộc về nhau.</p>
+<p class="para-vi-sub">“Ồ, may mắn thật đấy. Bằng không thì ngày hôm nay sẽ ngượng ngùng lắm. Nào, ngồi xuống đi.” Những lời thề nguyền thiêng liêng khi ấy và mãi mãi về sau chỉ thuộc về thế giới riêng tư của hai chúng tôi, và chúng tôi khẽ thì thầm trao nhau từng lời đoan hứa giữa lúc đội ngũ phụ bếp của Laven bắt đầu bưng món khai vị đầu tiên lên bàn. Mẹ Herdon ngồi sát bên cạnh Cori cố rướn người sang để nghe lỏm vài câu thì thầm tình tứ, thế nhưng bà hoàn toàn bất lực không thể nghe được gì. Hai chúng tôi thừa hiểu cách thức bảo vệ những điều thiêng liêng nhất thuộc về nhau.</p>
 
 <p class="para-en">Then it was time for the meal.</p>
 
@@ -164,7 +164,7 @@
 
 <p class="para-en">The plate before me was a microcosm of rancher eggs with perfect yolks. All the pieces colored the plate, but in an appetizer portion that was no less inviting. I almost hate to admit it, but the moans of pleasure coming from beside me told me Laven had outdone himself in Cori’s eyes. The crunch, the umami, the kick of lime—they were the perfect opening of the meal.</p>
 
-<p class="para-vi-sub">Chiếc đĩa bạc được đặt ngay ngắn trước mặt tôi là một phiên bản thu nhỏ tuyệt mỹ của món trứng chăn nuôi hoàn hảo với phần lòng đỏ vàng óng ánh như ngọc. Toàn bộ các nguyên liệu trang trí tinh xảo tô điểm cho chiếc đĩa, được bày biện trong một phần khai vị đầy quyến rũ và lôi cuốn. Tôi suýt chút nữa không dám thừa nhận sự thật này, thế nhưng những tiếng rên khẽ đầy thỏa mãn phát ra từ phía bên cạnh cho tôi thấu suốt rằng Laven đã thực sự vượt qua chính bản thân mình trong con mắt sành ăn của Cori. Độ giòn rụm của lớp vỏ bánh, vị ngọt umami sâu lắng, cùng chút cay nồng thoang thoảng của nước cốt chanh tươi, tất cả hòa quyện tạo nên một khúc dạo đầu ẩm thực hoàn mỹ cho đêm tiệc.</p>
+<p class="para-vi-sub">Chiếc đĩa bạc được đặt ngay ngắn trước mặt tôi là một phiên bản thu nhỏ tuyệt mỹ của món trứng kiểu Ranch hoàn hảo với phần lòng đỏ vàng óng ánh như ngọc. Toàn bộ các nguyên liệu trang trí tinh xảo tô điểm cho chiếc đĩa, được bày biện trong một phần khai vị đầy quyến rũ và lôi cuốn. Tôi suýt chút nữa không dám thừa nhận sự thật này, thế nhưng những tiếng rên khẽ đầy thỏa mãn phát ra từ phía bên cạnh cho tôi thấu suốt rằng Laven đã thực sự vượt qua chính bản thân mình trong con mắt sành ăn của Cori. Độ giòn rụm của lớp vỏ bánh, vị ngọt umami sâu lắng, cùng chút cay nồng thoang thoảng của nước cốt chanh tươi, tất cả hòa quyện tạo nên một khúc dạo đầu ẩm thực hoàn mỹ cho đêm tiệc.</p>
 
 <p class="para-en">“I knew I wanted to honor Cori and Paprick in every dish tonight,” Laven said, later, after the tequila was starting to blur the evening, and the salad course had come and gone. “From the many, many times I’d seen Pap apologize to Cori over the years, I knew Cori’s favorite. But when I considered how to recreate Paprick’s favorite meal, I realized he’s never actually told me.” Someone booed.</p>
 
@@ -264,7 +264,7 @@
 
 <p class="para-en">Slowly, the Butcher rises and crosses the stacks of books so that he’s leaning over Dyl. “Do you remember what you all said, Dyl? You, Sincera, and those Rare animals?” He flicks a hand to release Voice Vindaloo’s control over the dean. “Go on. Tell us so we can record it properly.”</p>
 
-<p class="para-vi-sub">Ngươi, Sincera, cùng toàn bộ lũ dã thú đội lốt Thượng Phẩm các ngươi?” Anh giơ tay búng mạnh một cái, dứt khoát giải phóng hoàn toàn sự trói buộc của món **ớt ma thuật kiểm soát tâm trí - Đại công thức 5** trên người cựu Viện trưởng: “Nào! Mau mở cái miệng nhơ nhuốc của ngươi ra kể lại rành rọt cho chúng ta cùng nghe, để ta có thể ghi chép lại bản cáo trạng này cho thật đàng hoàng!”</p>
+<p class="para-vi-sub">Ngươi, Sincera, cùng toàn bộ lũ dã thú đội lốt Thượng Phẩm các ngươi?” Anh giơ tay búng mạnh một cái, dứt khoát giải phóng hoàn toàn sự trói buộc của món **ớt ma thuật kiểm soát tâm trí** trên người cựu Viện trưởng: “Nào! Mau mở cái miệng nhơ nhuốc của ngươi ra kể lại rành rọt cho chúng ta cùng nghe, để ta có thể ghi chép lại bản cáo trạng này cho thật đàng hoàng!”</p>
 
 <p class="para-en">Over a long moment, the parent whom the archivist loved retreats from bravery to fear. When finally they speak, their voice is quiet and they can’t bear to look at the Butcher—or the familiar knife that’s found its way into his hand. “Just desserts,” they answer.</p>
 
@@ -272,7 +272,11 @@
 
 <p class="para-en">*   *   * As Dyl and the others coldly intoned, “Just desserts,” blood sprayed across the table. I managed to catch Dyl by the wrist, but few others stayed their attackers’ hands. Mama Herdon and Papa Herdon both had their throats slit. The cousins, all stabbed in the back, garroted, or stabbed in the skull. Cori turned on Sincera, swinging their flatsaw to meet Sincera’s scimitars, but they were sluggish, unsteady.</p>
 
-<p class="para-vi-sub">“Đáng đời lắm,” Dyl thều thào đáp lại. Đúng như những gì Dyl cùng toàn bộ những kẻ phản trắc đêm hôm đó đã đồng thanh cất lên những âm thanh lạnh lùng man rợ: “Đáng đời lắm!” Máu tươi lập tức bắn tung tóe xối xả khắp mặt bàn tiệc. Tôi chỉ kịp vung tay chộp lấy cổ tay của Dyl, thế nhưng rất ít người thân của chúng tôi có thể kịp thời ngăn chặn bàn tay đẫm máu của những kẻ sát nhân phục kích. Mẹ Herdon và Cha Herdon đều bị lưỡi dao oan nghiệt cứa đứt cổ họng ngay tại chỗ. Những người anh em họ của Cori, kẻ thì bị đâm lén từ sau lưng, người bị siết cổ bằng dây thép gai, kẻ lại bị lưỡi kiếm đâm xuyên qua hộp sọ. Cori bàng hoàng quay phắt người sang phía Sincera, vung thanh kiếm dẹt trong tuyệt vọng để đỡ lấy đôi song kiếm của nữ sát thủ, thế nhưng cơ thể họ lúc này vô cùng trì trệ, lảo đảo vì mất sạch Sức bền ma thuật.</p>
+<p class="para-vi-sub">“Đáng đời lắm,” Dyl thều thào đáp lại.
+
+✦  ✦  ✦
+
+Đúng như những gì Dyl cùng toàn bộ những kẻ phản trắc đêm hôm đó đã đồng thanh cất lên những âm thanh lạnh lùng man rợ: “Đáng đời lắm!” Máu tươi lập tức bắn tung tóe xối xả khắp mặt bàn tiệc. Tôi chỉ kịp vung tay chộp lấy cổ tay của Dyl, thế nhưng rất ít người thân của chúng tôi có thể kịp thời ngăn chặn bàn tay đẫm máu của những kẻ sát nhân phục kích. Mẹ Herdon và Cha Herdon đều bị lưỡi dao oan nghiệt cứa đứt cổ họng ngay tại chỗ. Những người anh em họ của Cori, kẻ thì bị đâm lén từ sau lưng, người bị siết cổ bằng dây thép gai, kẻ lại bị lưỡi kiếm đâm xuyên qua hộp sọ. Cori bàng hoàng quay phắt người sang phía Sincera, vung thanh kiếm dẹt trong tuyệt vọng để đỡ lấy đôi song kiếm của nữ sát thủ, thế nhưng cơ thể họ lúc này vô cùng trì trệ, lảo đảo vì mất sạch Sức bền ma thuật.</p>
 
 <p class="para-en">“You’re feeling it now,” Sincera said, laughing as she ducked under. “Is everything blurry?”</p>
 

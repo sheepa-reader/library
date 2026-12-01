@@ -6,7 +6,7 @@ Dì Gynger cùng bốn người Thứ Phẩm khác rảo bước vén tấm bạ
 
   
 
-“Ô - Ông đã bỏ mạng trong cuộc Hồi hương rồi cơ mà,” cô lắp bắp kinh hãi.
+“Ô-Ông đã bỏ mạng trong cuộc Hồi hương rồi cơ mà,” cô lắp bắp kinh hãi.
 
   
 
@@ -170,7 +170,7 @@ Khóe môi Paprick khẽ giật giật vẻ không cam lòng, nhưng rồi anh d
 
   
 
-“Nếu ả ta thực sự chiếm đoạt được quyền năng Ovatry ấy, thì quả là một sự lãng phí tột cùng khi ả không chịu đứng chung chiến tuyến với chúng ta. Dẫu vậy, nếu tình thế vượt ngoài tầm kiểm soát, hãy lập tức báo động cho tôi. Tôi đích thân sẽ ra tay hạ gục ả.”
+“Nếu ả ta thực sự chiếm đoạt được thứ quyền năng ấy, thì quả là một sự lãng phí tột cùng khi ả không chịu đứng chung chiến tuyến với chúng ta. Dẫu vậy, nếu tình thế vượt ngoài tầm kiểm soát, hãy lập tức báo động cho tôi. Tôi đích thân sẽ ra tay hạ gục ả.”
 
   
 

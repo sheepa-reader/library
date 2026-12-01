@@ -90,7 +90,7 @@
 
 <p class="para-en">He grabbed several more lemons, a single lime, sugar, and some herbs from various locations around the room. “Out there, you raise dead emphon using Chili Control. I think that speaks for itself as well.”</p>
 
-<p class="para-vi-sub">Anh ta với tay gom thêm vài quả chanh vàng, một quả chanh xanh mọng nước, đường trắng và mấy nhánh thảo mộc tươi từ các góc kệ khác nhau. “Ở ngoài kia, anh dám dùng món Ớt ma thuật kiểm soát tâm trí - Đại công thức 5 để cưỡng ép điều khiển cả những cá thể quái thú Emphon đã chết. Tôi nghĩ chừng đó hành động đã thay cho mọi lời giải thích rồi.”</p>
+<p class="para-vi-sub">Anh ta với tay gom thêm vài quả chanh vàng, một quả chanh xanh mọng nước, đường trắng và mấy nhánh thảo mộc tươi từ các góc kệ khác nhau. “Ở ngoài kia, anh dám dùng món Ớt ma thuật kiểm soát tâm trí để cưỡng ép điều khiển cả những cá thể quái thú Emphon đã chết. Tôi nghĩ chừng đó hành động đã thay cho mọi lời giải thích rồi.”</p>
 
 <p class="para-en">I scowled. “Cutler said you and Shepherd are vegetarian.”</p>
 

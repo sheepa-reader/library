@@ -12,7 +12,7 @@
 
 “Lý do gì cơ chứ?”
 
-Đồ Tể ngước nhìn vị trí của vầng trăng khuyết trên vòm trời đêm rồi liếc mắt sang phía Dyl để đo lường, đảm bảo rằng cựu Viện trưởng vẫn đang bị phong tỏa hoàn toàn bởi uy lực của **ớt ma thuật kiểm soát tâm trí - Đại công thức 5**. “Chúng ta có thể để dành mối bận tâm ấy sang ngày mai. Lát nữa hai chúng ta còn có những trọng trách sinh tử buộc phải đến giải quyết ở nơi khác, và đúng như những gì cô vừa khẳng định: toàn bộ biến cố ngày hôm nay từ lâu đã được số phận định sẵn để hướng thẳng về hồi kết cục này. Hãy đặt dấu chấm hết cho câu chuyện trước khi Dyl chịu mở miệng chia sẻ Đại công thức dịch chuyển không gian và sư phụ Cutler hoàn tất sứ mệnh của ông.”
+Đồ Tể ngước nhìn vị trí của vầng trăng khuyết trên vòm trời đêm rồi liếc mắt sang phía Dyl để đo lường, đảm bảo rằng cựu Viện trưởng vẫn đang bị phong tỏa hoàn toàn bởi uy lực của **ớt ma thuật kiểm soát tâm trí**. “Chúng ta có thể để dành mối bận tâm ấy sang ngày mai. Lát nữa hai chúng ta còn có những trọng trách sinh tử buộc phải đến giải quyết ở nơi khác, và đúng như những gì cô vừa khẳng định: toàn bộ biến cố ngày hôm nay từ lâu đã được số phận định sẵn để hướng thẳng về hồi kết cục này. Hãy đặt dấu chấm hết cho câu chuyện trước khi Dyl chịu mở miệng chia sẻ Đại công thức dịch chuyển không gian và sư phụ Cutler hoàn tất sứ mệnh của ông.”
 
 Đã quá lâu trôi qua đến mức nữ lưu trữ viên suýt chút nữa đã quên bẵng mất chi tiết ấy: Cutler đã được phái đi đánh thức cự quái Atlas. Cái danh xưng cự thú xa xôi ấy trước đây hoàn toàn vô nghĩa và xa lạ đối với cô, thế nhưng giờ đây…
 
@@ -92,7 +92,7 @@ Khi họ từng bước uyển chuyển tiến lại gần, những giọt nư�
 
 “Anh yêu em nhiều lắm,” tôi nghẹn ngào thì thầm khi họ bước tới ngồi cạnh tôi bên chiếc bàn danh dự.
 
-“Ồ, may mắn thật đấy, chàng sát thủ của em,” em khẽ mỉm cười rạng rỡ, đưa tay lau nhẹ giọt lệ trên gò má tôi. “Bằng không thì ngày hôm nay của hai chúng ta chắc hẳn sẽ ngượng ngùng lắm đấy. Nào, mau ngồi xuống thôi anh.”
+“Ồ, may mắn thật đấy. Bằng không thì ngày hôm nay sẽ ngượng ngùng lắm. Nào, ngồi xuống đi.”
 
 Những lời thề nguyền thiêng liêng khi ấy và mãi mãi về sau chỉ thuộc về thế giới riêng tư của hai chúng tôi, và chúng tôi khẽ thì thầm trao nhau từng lời đoan hứa giữa lúc đội ngũ phụ bếp của Laven bắt đầu bưng món khai vị đầu tiên lên bàn. Mẹ Herdon ngồi sát bên cạnh Cori cố rướn người sang để nghe lỏm vài câu thì thầm tình tứ, thế nhưng bà hoàn toàn bất lực không thể nghe được gì. Hai chúng tôi thừa hiểu cách thức bảo vệ những điều thiêng liêng nhất thuộc về nhau.
 
@@ -100,7 +100,7 @@ Và rồi thời khắc khai tiệc bữa chính đã điểm.
 
 “Để bắt đầu cho khúc hoan ca đêm nay,” Laven dõng dạc tuyên bố khi bước tới đứng trang trọng bên cạnh tôi, “tôi xin trân trọng giới thiệu một biến thể đỉnh cao bắt nguồn từ món ăn yêu thích nhất của Cori.”
 
-Chiếc đĩa bạc được đặt ngay ngắn trước mặt tôi là một phiên bản thu nhỏ tuyệt mỹ của món trứng chăn nuôi hoàn hảo với phần lòng đỏ vàng óng ánh như ngọc. Toàn bộ các nguyên liệu trang trí tinh xảo tô điểm cho chiếc đĩa, được bày biện trong một phần khai vị đầy quyến rũ và lôi cuốn. Tôi suýt chút nữa không dám thừa nhận sự thật này, thế nhưng những tiếng rên khẽ đầy thỏa mãn phát ra từ phía bên cạnh cho tôi thấu suốt rằng Laven đã thực sự vượt qua chính bản thân mình trong con mắt sành ăn của Cori. Độ giòn rụm của lớp vỏ bánh, vị ngọt umami sâu lắng, cùng chút cay nồng thoang thoảng của nước cốt chanh tươi, tất cả hòa quyện tạo nên một khúc dạo đầu ẩm thực hoàn mỹ cho đêm tiệc.
+Chiếc đĩa bạc được đặt ngay ngắn trước mặt tôi là một phiên bản thu nhỏ tuyệt mỹ của món trứng kiểu Ranch hoàn hảo với phần lòng đỏ vàng óng ánh như ngọc. Toàn bộ các nguyên liệu trang trí tinh xảo tô điểm cho chiếc đĩa, được bày biện trong một phần khai vị đầy quyến rũ và lôi cuốn. Tôi suýt chút nữa không dám thừa nhận sự thật này, thế nhưng những tiếng rên khẽ đầy thỏa mãn phát ra từ phía bên cạnh cho tôi thấu suốt rằng Laven đã thực sự vượt qua chính bản thân mình trong con mắt sành ăn của Cori. Độ giòn rụm của lớp vỏ bánh, vị ngọt umami sâu lắng, cùng chút cay nồng thoang thoảng của nước cốt chanh tươi, tất cả hòa quyện tạo nên một khúc dạo đầu ẩm thực hoàn mỹ cho đêm tiệc.
 
 “Tôi luôn nung nấu tâm ý muốn tôn vinh cả Cori và Paprick trong từng món ăn phục vụ đêm nay,” Laven tiếp tục cất giọng trầm ấm sau đó, khi những ly rượu tequila cay nồng bắt đầu làm mờ ảo bầu không khí đêm tiệc, và món salad thanh mát đã được dọn lên rồi thu đi. “Từ vô số lần chứng kiến Paprick phải vắt óc tìm cách xin lỗi Cori qua bao năm tháng thăng trầm, tôi đã sớm nắm thấu món ăn khoái khẩu của Cori là gì. Thế nhưng khi trăn trở nghĩ đến việc làm cách nào để tái hiện lại món ăn yêu thích nhất của Paprick, tôi bàng hoàng nhận ra rằng gã đồ tể này chưa từng một lần thực sự thổ lộ điều đó cho tôi hay.”
 
@@ -172,11 +172,15 @@ Lớp kem tươi của chiếc bánh cưới do Laven tạo tác khẽ chạm v�
 
 Chậm rãi từng bước một, Đồ Tể lạnh lùng đứng bật dậy, bước qua những chồng sách da cổ ngổn ngang trên sàn đá để áp sát thân mình vào sát mặt Dyl: “Đêm hôm ấy lũ các ngươi đã đồng thanh thốt lên những lời tàn độc gì vậy hả, Dyl?
 
-Ngươi, Sincera, cùng toàn bộ lũ dã thú đội lốt Thượng Phẩm các ngươi?” Anh giơ tay búng mạnh một cái, dứt khoát giải phóng hoàn toàn sự trói buộc của món **ớt ma thuật kiểm soát tâm trí - Đại công thức 5** trên người cựu Viện trưởng: “Nào! Mau mở cái miệng nhơ nhuốc của ngươi ra kể lại rành rọt cho chúng ta cùng nghe, để ta có thể ghi chép lại bản cáo trạng này cho thật đàng hoàng!”
+Ngươi, Sincera, cùng toàn bộ lũ dã thú đội lốt Thượng Phẩm các ngươi?” Anh giơ tay búng mạnh một cái, dứt khoát giải phóng hoàn toàn sự trói buộc của món **ớt ma thuật kiểm soát tâm trí** trên người cựu Viện trưởng: “Nào! Mau mở cái miệng nhơ nhuốc của ngươi ra kể lại rành rọt cho chúng ta cùng nghe, để ta có thể ghi chép lại bản cáo trạng này cho thật đàng hoàng!”
 
 Trong một khoảnh khắc dài nghẹt thở, người phụ thân nuôi mà nữ lưu trữ viên từng một thời tôn kính đã lùi bước trong sự khiếp đảm tột cùng, lòng dũng cảm giả tạo hoàn toàn biến tan trước nỗi sợ hãi cái chết. Khi Dyl cuối cùng cũng run rẩy cất tiếng, giọng điệu họ nhỏ thó, thảm hại và chẳng dám ngước mắt nhìn thẳng vào Đồ Tể hay lưỡi đao cưa đồ tể quen thuộc đang nằm gọn gàng trong tay anh.
 
-“Đáng đời lắm,” Dyl thều thào đáp lại. Đúng như những gì Dyl cùng toàn bộ những kẻ phản trắc đêm hôm đó đã đồng thanh cất lên những âm thanh lạnh lùng man rợ: “Đáng đời lắm!” Máu tươi lập tức bắn tung tóe xối xả khắp mặt bàn tiệc. Tôi chỉ kịp vung tay chộp lấy cổ tay của Dyl, thế nhưng rất ít người thân của chúng tôi có thể kịp thời ngăn chặn bàn tay đẫm máu của những kẻ sát nhân phục kích. Mẹ Herdon và Cha Herdon đều bị lưỡi dao oan nghiệt cứa đứt cổ họng ngay tại chỗ. Những người anh em họ của Cori, kẻ thì bị đâm lén từ sau lưng, người bị siết cổ bằng dây thép gai, kẻ lại bị lưỡi kiếm đâm xuyên qua hộp sọ. Cori bàng hoàng quay phắt người sang phía Sincera, vung thanh kiếm dẹt trong tuyệt vọng để đỡ lấy đôi song kiếm của nữ sát thủ, thế nhưng cơ thể họ lúc này vô cùng trì trệ, lảo đảo vì mất sạch Sức bền ma thuật.
+“Đáng đời lắm,” Dyl thều thào đáp lại.
+
+✦  ✦  ✦
+
+Đúng như những gì Dyl cùng toàn bộ những kẻ phản trắc đêm hôm đó đã đồng thanh cất lên những âm thanh lạnh lùng man rợ: “Đáng đời lắm!” Máu tươi lập tức bắn tung tóe xối xả khắp mặt bàn tiệc. Tôi chỉ kịp vung tay chộp lấy cổ tay của Dyl, thế nhưng rất ít người thân của chúng tôi có thể kịp thời ngăn chặn bàn tay đẫm máu của những kẻ sát nhân phục kích. Mẹ Herdon và Cha Herdon đều bị lưỡi dao oan nghiệt cứa đứt cổ họng ngay tại chỗ. Những người anh em họ của Cori, kẻ thì bị đâm lén từ sau lưng, người bị siết cổ bằng dây thép gai, kẻ lại bị lưỡi kiếm đâm xuyên qua hộp sọ. Cori bàng hoàng quay phắt người sang phía Sincera, vung thanh kiếm dẹt trong tuyệt vọng để đỡ lấy đôi song kiếm của nữ sát thủ, thế nhưng cơ thể họ lúc này vô cùng trì trệ, lảo đảo vì mất sạch Sức bền ma thuật.
 
 ✦  ✦  ✦
 

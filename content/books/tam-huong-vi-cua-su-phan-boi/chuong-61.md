@@ -238,7 +238,7 @@ Bất chợt, ba tiếng gõ nhịp nhàng dứt khoát vang lên từ cánh c�
 
   
 
-Cori và tôi bàng hoàng đưa mắt nhìn trừng trừng vào nhau, trong tâm trí cả hai đứa lúc này đều đồng loạt hiện lên hình ảnh thi thể khổng lồ không co rút của người lính khẩu lệnh xấu số Hili Duelon. “Sáu tháng ròng rã ư?” Tôi quắc mắt trừng nhìn người thợ nướng bánh. “Khoảng thời gian dài nhất mà quân đội chúng tôi từng chứng kiến một cá thể duy trì được hiệu lực phóng to thể xác chỉ vỏn vẹn chừng một tiếng đồng hồ mà thôi! Ngoại trừ cái xác của người lính cận vệ mà các người một mực thề thốt là không phải do mình sát hại!”
+Cori và tôi bàng hoàng đưa mắt nhìn trừng trừng vào nhau, trong tâm trí cả hai đứa lúc này đều đồng loạt hiện lên hình ảnh thi thể khổng lồ không co rút của người lính hô lệnh xấu số Hili Duelon. “Sáu tháng ròng rã ư?” Tôi quắc mắt trừng nhìn người thợ nướng bánh. “Khoảng thời gian dài nhất mà quân đội chúng tôi từng chứng kiến một cá thể duy trì được hiệu lực phóng to thể xác chỉ vỏn vẹn chừng một tiếng đồng hồ mà thôi! Ngoại trừ cái xác của người lính cận vệ mà các người một mực thề thốt là không phải do mình sát hại!”
 
   
 

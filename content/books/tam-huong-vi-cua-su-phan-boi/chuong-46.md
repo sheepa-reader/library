@@ -74,7 +74,7 @@ Tất cả chúng tôi đều nín thở lắng nghe, và tôi thầm thấy may
 
   
 
-“Bọn chúng vốn dĩ là con người bằng xương bằng thịt,” Riv vội vã giải thích. “Chúng nắm trong tay một Đại công thức bánh cuộn Werephon biến dị cho phép thể xác dung hợp và biến hình thành hình hài loài quái thú Emphon mà chúng tôn sùng. Thứ ma thuật đội lốt quái thú ấy khiến việc truy vết lùng bắt chúng giữa đại ngàn trở nên vô cùng gian nan, nhưng xưa nay bọn chúng chỉ là một nhóm người mộng tưởng lập dị, lén lút tụ tập cử hành mấy nghi thức ngớ ngẩn dưới trăng tròn chứ chưa từng là mối đe dọa vũ trang quy mô nào cả.”
+“Bọn chúng vốn dĩ là con người bằng xương bằng thịt,” Riv vội vã giải thích. “Chúng nắm trong tay một Đại công thức cho phép thể xác biến hình thành hình hài loài quái thú Emphon mà chúng tôn sùng. Thứ ma thuật đội lốt quái thú ấy khiến việc truy vết lùng bắt chúng giữa đại ngàn trở nên vô cùng gian nan, nhưng xưa nay bọn chúng chỉ là một nhóm người mộng tưởng lập dị, lén lút tụ tập cử hành mấy nghi thức ngớ ngẩn dưới trăng tròn chứ chưa từng là mối đe dọa vũ trang quy mô nào cả.”
 
   
 

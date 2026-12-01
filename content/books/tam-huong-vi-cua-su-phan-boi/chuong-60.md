@@ -6,7 +6,7 @@ TRƯỚC KHI BỌN HỌ KỊP NHẬN RA tôi lao tới, tôi đã vung đao ché
 
   
 
-Chỉ với một nhát chém sấm sét duy nhất, lưỡi đao cưa đồ tể của tôi đã nhuộm đỏ thẫm chiếc khăn trải bàn trắng muốt tinh khôi ấy. Lẽ ra tôi phải lấy đầu của họ để tế vong linh hai người mẹ thân yêu của mình. Tận đáy lòng tôi từng khao khát làm điều đó biết bao, muốn nhìn chiếc đầu lâu ấy lăn lông lốc trên nền sàn đá hoa cương hệt như cái cách tôi nghiền ngẫm đĩa Bít tết khoai tây chiên - Đại công thức 4 suốt nửa tiếng đồng hồ vừa qua. Thế nhưng tôi không còn là cậu thiếu niên bồng bột của những ngày đầu Cách mạng nữa. Mọi hành vi nơi chiến trường đều phải trả giá bằng xương máu, và dẫu tôi biết chắc bản thân sẽ phải gánh chịu hậu quả pháp lý nặng nề vì tội cố ý phế tật họ, nhưng hình phạt đó dẫu sao vẫn còn nhẹ nhàng hơn nhiều so với việc tôi tước đoạt mạng sống của kẻ tị nạn này.
+Chỉ với một nhát chém sấm sét duy nhất, lưỡi đao cưa đồ tể của tôi đã nhuộm đỏ thẫm chiếc khăn trải bàn trắng muốt tinh khôi ấy. Lẽ ra tôi phải lấy đầu của họ để tế vong linh hai người mẹ thân yêu của mình. Tận đáy lòng tôi từng khao khát làm điều đó biết bao, muốn nhìn chiếc đầu lâu ấy lăn lông lốc trên nền sàn đá hoa cương hệt như cái cách tôi nghiền ngẫm đĩa Bít tết khoai tây chiên suốt nửa tiếng đồng hồ vừa qua. Thế nhưng tôi không còn là cậu thiếu niên bồng bột của những ngày đầu Cách mạng nữa. Mọi hành vi nơi chiến trường đều phải trả giá bằng xương máu, và dẫu tôi biết chắc bản thân sẽ phải gánh chịu hậu quả pháp lý nặng nề vì tội cố ý phế tật họ, nhưng hình phạt đó dẫu sao vẫn còn nhẹ nhàng hơn nhiều so với việc tôi tước đoạt mạng sống của kẻ tị nạn này.
 
   
 
@@ -174,11 +174,11 @@ Những phút tiếp theo là một màn thử thách ghê gớm đối với s�
 
   
 
-“Em không tài nào thấu hiểu nổi cảm giác nghẹt thở của anh lúc đó đâu,” tôi trầm giọng giãi bày, ánh mắt trĩu nặng u uất. “Khoảnh khắc đứng nhìn trừng trừng vào bọn họ giữa lúc món Bít tết khoai tây chiên - Đại công thức 4 đang cuộn trào trong dạ dày…”
+“Em không tài nào thấu hiểu nổi cảm giác nghẹt thở của anh lúc đó đâu,” tôi trầm giọng giãi bày, ánh mắt trĩu nặng u uất. “Khoảnh khắc đứng nhìn trừng trừng vào bọn họ giữa lúc món Bít tết khoai tây chiên đang cuộn trào trong dạ dày…”
 
   
 
-“Bít tết khoai tây chiên - Đại công thức 4 biến thể nào cơ?”
+“Bít tết khoai tây chiên biến thể nào cơ?”
 
   
 

@@ -186,7 +186,7 @@
 
 <p class="para-en">Both were armed for the dangers of travel. Sincera sported a long javelin over her shoulder and a semoli-style shortsword that looked decidedly out of place sheathed against her suit pants. Feng had her rolling pins buckled to her waist as usual, but she also had what looked like a spiked rolling pin attached to a quarterstaff slung over her shoulder. I’d only seen it once before, when she’d joined me to spar with the yellers a couple months prior. I needed three cups of Emphon Milk to heal my bones after our match. With her strength, she could easily break someone’s fibula with a swing, and then roll the spikes over their body for good measure.</p>
 
-<p class="para-vi-sub">Cả hai đều vũ trang đầy đủ để đối phó với hiểm nguy trên đường đi. Sincera vác một ngọn lao dài qua vai, bên hông cài thanh đoản kiếm kiểu Semoli trông hoàn toàn lệch tông với chiếc quần âu cô đang mặc. Feng vẫn thắt những cây cán bột quanh eo như thường lệ, nhưng trên vai cô còn đeo một thứ trông như cây cán bột gắn gai tra vào đầu trường côn. Tôi mới chỉ thấy món vũ khí ấy đúng một lần trước đây, khi cô cùng tôi tập đấu với lũ lính khẩu lệnh vài tháng trước. Sau trận đấu đó, tôi phải uống liền ba cốc sữa Emphon mới chữa lành được mớ xương cốt rạn nứt. Với thể lực của cô, một cú vung cũng đủ đập gãy xương mác của đối thủ, rồi sẵn đà lăn luôn hàng gai nhọn lên khắp người họ để bồi thêm.</p>
+<p class="para-vi-sub">Cả hai đều vũ trang đầy đủ để đối phó với hiểm nguy trên đường đi. Sincera vác một ngọn lao dài qua vai, bên hông cài thanh đoản kiếm kiểu Semoli trông hoàn toàn lệch tông với chiếc quần âu cô đang mặc. Feng vẫn thắt những cây cán bột quanh eo như thường lệ, nhưng trên vai cô còn đeo một thứ trông như cây cán bột gắn gai tra vào đầu trường côn. Tôi mới chỉ thấy món vũ khí ấy đúng một lần trước đây, khi cô cùng tôi tập đấu với lũ lính hô lệnh vài tháng trước. Sau trận đấu đó, tôi phải uống liền ba cốc sữa Emphon mới chữa lành được mớ xương cốt rạn nứt. Với thể lực của cô, một cú vung cũng đủ đập gãy xương mác của đối thủ, rồi sẵn đà lăn luôn hàng gai nhọn lên khắp người họ để bồi thêm.</p>
 
 <p class="para-en">I still couldn’t understand why the badge insisted my whole kitchen join us.</p>
 
@@ -390,7 +390,7 @@
 
 <p class="para-en">A smile tipped up into one cheek. “You should be. I’m the starving shit.”</p>
 
-<p class="para-vi-sub">Một nụ cười khẽ nhếch lên một bên má: “Anh nên thế. Em là kẻ chết đói khốn khổ mà.”</p>
+<p class="para-vi-sub">Một nụ cười khẽ nhếch lên một bên má: “Anh nên thế. Em đỉnh quá trời luôn mà.”</p>
 
 <p class="para-en">“You absolutely are.” I pulled them into a hug.</p>
 

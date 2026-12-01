@@ -210,7 +210,7 @@ Feng khịt mũi đầy khinh bỉ.
 
   
 
-“Sự dứt áo ra đi của con bé giáng xuống đời tôi một đòn đau đớn hơn cả cuộc ly hôn đổ vỡ lẫn thực tế phũ phàng về sự nghiệp chính trị đang trên đà lụi tàn. Mất đi chỗ dựa từ gia tộc Beakka—và xin nói rõ là bà ấy chưa bao giờ tha thứ cho tội lỗi của tôi—cộng thêm việc hôn ước giữa Feng và hoàng đế đắc cử bị hủy bỏ, tiền đồ của tôi hoàn toàn tan biến. Cậu còn quá trẻ để hiểu được quy luật này, thưa Chef, nhưng rồi sẽ đến một ngưỡng tuổi mà sự suy tàn của thể xác sẽ tước đoạt dũng khí vượt qua những thất bại của chính mình. Đỉnh núi ấy trở nên quá cao so với những khớp gối đã rệu rã. Cậu sẽ dễ dàng đầu hàng trước cám dỗ muốn tìm một khoảng đất bằng phẳng, tự huyễn hoặc đó là điểm dừng chân của cuộc hành trình, rồi buông xuôi ngồi xuống. Tôi đã từng đứng bên bờ vực thẳm tuyệt vọng đó, chẳng còn điểm tựa nào ngoài những mẩu tin tức chắp vá do đám thám tử tư tôi thuê gửi về để theo dõi hành tung và sự an toàn của Feng.”
+“Sự dứt áo ra đi của con bé giáng xuống đời tôi một đòn đau đớn hơn cả cuộc ly hôn đổ vỡ lẫn thực tế phũ phàng về sự nghiệp chính trị đang trên đà lụi tàn. Mất đi chỗ dựa từ gia tộc Beakka, và xin nói rõ là bà ấy chưa bao giờ tha thứ cho tội lỗi của tôi, cộng thêm việc hôn ước giữa Feng và hoàng đế đắc cử bị hủy bỏ, tiền đồ của tôi hoàn toàn tan biến. Cậu còn quá trẻ để hiểu được quy luật này, thưa Chef, nhưng rồi sẽ đến một ngưỡng tuổi mà sự suy tàn của thể xác sẽ tước đoạt dũng khí vượt qua những thất bại của chính mình. Đỉnh núi ấy trở nên quá cao so với những khớp gối đã rệu rã. Cậu sẽ dễ dàng đầu hàng trước cám dỗ muốn tìm một khoảng đất bằng phẳng, tự huyễn hoặc đó là điểm dừng chân của cuộc hành trình, rồi buông xuôi ngồi xuống. Tôi đã từng đứng bên bờ vực thẳm tuyệt vọng đó, chẳng còn điểm tựa nào ngoài những mẩu tin tức chắp vá do đám thám tử tư tôi thuê gửi về để theo dõi hành tung và sự an toàn của Feng.”
 
   
 
@@ -254,7 +254,7 @@ Một cửa hang vòm đá khổng lồ mở toang ra trước mắt chúng tôi
 
   
 
-“Chính xác là chúng tôi đã làm thế,” Laven cất lời đáp lại.
+“Chính xác là chúng tôi đã làm thế,” Scalen cất lời đáp lại.
 
   
 

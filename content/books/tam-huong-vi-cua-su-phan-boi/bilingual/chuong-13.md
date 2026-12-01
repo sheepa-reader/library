@@ -62,7 +62,7 @@
 
 <p class="para-en">“SHUT UP AND EAT,” the Butcher commands, though still he hasn’t consumed a morsel of endurium.</p>
 
-<p class="para-vi-sub">“Câm miệng và ăn đi,” Đồ Tể ra lệnh, dẫu cho chính anh vẫn chưa nuốt một mẩu thức ăn chứa năng lượng ma thuật Endurium nào.</p>
+<p class="para-vi-sub">“CÂM MIỆNG VÀ ĂN ĐI,” Đồ Tể ra lệnh, dẫu cho chính anh vẫn chưa nuốt một mẩu thức ăn chứa năng lượng ma thuật Endurium nào.</p>
 
 <p class="para-en">And so, they must. But the archivist need not watch. Instead, she busies herself by flipping through pages, looking for some clue as to why she’s here as she adds to her notes. She pretends not to hear the sounds emanating from the prisoners, not to smell the rising stench of bile, rot, and blood.</p>
 
@@ -78,17 +78,17 @@
 
 <p class="para-en">One by one, the Butcher asks each if they have anything to share with him, but he’s seemingly pushed them too far. Only one even seems to register the question. He sighs, waves a hand, and the yellers drag the sickly prisoners from the room. “Let me know when one breaks.”</p>
 
-<p class="para-vi-sub">Từng người một, Paprick gặng hỏi xem họ có điều gì muốn khai với anh không, nhưng dường như anh đã dồn ép họ quá giới hạn. Chỉ duy nhất một kẻ là có vẻ nhận thức được câu hỏi. Anh thở dài, phẩy tay, và đám lính khẩu lệnh lôi những tù nhân bệnh hoạn dặt dẹo ra khỏi phòng. “Báo cho ta ngay khi có kẻ chịu mở miệng.”</p>
+<p class="para-vi-sub">Từng người một, Paprick gặng hỏi xem họ có điều gì muốn khai với anh không, nhưng dường như anh đã dồn ép họ quá giới hạn. Chỉ duy nhất một kẻ là có vẻ nhận thức được câu hỏi. Anh thở dài, phẩy tay, và đám lính hô lệnh lôi những tù nhân bệnh hoạn dặt dẹo ra khỏi phòng. “Báo cho ta ngay khi có kẻ chịu mở miệng.”</p>
 
 <p class="para-en">“Who were they?” the archivist asks when they’re gone.</p>
 
 <p class="para-vi-sub">“Họ là ai thế?” Yenne hỏi khi bọn họ đã đi khuất.</p>
 
-<p class="para-en">The Butcher crunches through a tortilla chip, his appetite apparently unaffected by the display. “Spies of the Empheron, working in your government.”</p>
+<p class="para-en">The Butcher crunches through a tortilla chip, his appetite apparently unaffected by the display. “Spies of Cự Thú Empheron, working in your government.”</p>
 
 <p class="para-vi-sub">Paprick cắn giòn rụm một miếng bánh tortilla chip, khẩu vị của anh dường như chẳng hề suy suyển trước cảnh tượng vừa rồi. “Gián điệp của Empheron, cài cắm ngay trong chính quyền của cô.”</p>
 
-<p class="para-en">“Since when does the Empheron employ human spies?”</p>
+<p class="para-en">“Since when does Cự Thú Empheron employ human spies?”</p>
 
 <p class="para-vi-sub">“Empheron thuê gián điệp là con người từ bao giờ vậy?”</p>
 
@@ -124,7 +124,7 @@
 
 <p class="para-vi-sub">“Biết chuyện gì?”</p>
 
-<p class="para-en">“Wensoan spied for the Empheron, too. He sold you all out so that he might survive. I thought you were in on it.”</p>
+<p class="para-en">“Wensoan spied for Cự Thú Empheron, too. He sold you all out so that he might survive. I thought you were in on it.”</p>
 
 <p class="para-vi-sub">“Wensoan cũng làm gián điệp cho Empheron. Hắn đã bán đứng tất cả các người để đổi lấy mạng sống. Tôi cứ ngỡ cô cũng nhúng tay vào.”</p>
 

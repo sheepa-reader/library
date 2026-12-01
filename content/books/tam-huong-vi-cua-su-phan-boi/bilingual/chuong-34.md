@@ -242,7 +242,7 @@
 
 <p class="para-en">“The mines?” Laven inquired.</p>
 
-<p class="para-vi-sub">“Chôn cất trong các mỏm quặng mỏ ư?” Laven ngạc nhiên hỏi lại.</p>
+<p class="para-vi-sub">“Chôn cất trong các mỏ quặng ư?” Laven ngạc nhiên hỏi lại.</p>
 
 <p class="para-en">“We take that which is precious from the mines. It is only right that we inter that which is more precious within the vacated space.”</p>
 

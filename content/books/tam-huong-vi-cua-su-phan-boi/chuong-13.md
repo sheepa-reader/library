@@ -58,7 +58,7 @@ Vài kẻ khác bắt đầu ho sặc sụa cùng một lúc, tất cả đều 
 
   
 
-“Câm miệng và ăn đi,” Đồ Tể ra lệnh, dẫu cho chính anh vẫn chưa nuốt một mẩu thức ăn chứa năng lượng ma thuật Endurium nào.
+“CÂM MIỆNG VÀ ĂN ĐI,” Đồ Tể ra lệnh, dẫu cho chính anh vẫn chưa nuốt một mẩu thức ăn chứa năng lượng ma thuật Endurium nào.
 
   
 
@@ -74,7 +74,7 @@ Rốt cuộc, các tù nhân cũng nuốt xong thứ khó lòng coi là bữa ă
 
   
 
-Từng người một, Paprick gặng hỏi xem họ có điều gì muốn khai với anh không, nhưng dường như anh đã dồn ép họ quá giới hạn. Chỉ duy nhất một kẻ là có vẻ nhận thức được câu hỏi. Anh thở dài, phẩy tay, và đám lính khẩu lệnh lôi những tù nhân bệnh hoạn dặt dẹo ra khỏi phòng. “Báo cho ta ngay khi có kẻ chịu mở miệng.”
+Từng người một, Paprick gặng hỏi xem họ có điều gì muốn khai với anh không, nhưng dường như anh đã dồn ép họ quá giới hạn. Chỉ duy nhất một kẻ là có vẻ nhận thức được câu hỏi. Anh thở dài, phẩy tay, và đám lính hô lệnh lôi những tù nhân bệnh hoạn dặt dẹo ra khỏi phòng. “Báo cho ta ngay khi có kẻ chịu mở miệng.”
 
   
 

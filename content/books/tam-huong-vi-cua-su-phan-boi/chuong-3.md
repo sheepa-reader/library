@@ -76,7 +76,7 @@ Yenne một tay ghì chặt cuốn Sách Nghi lễ, tay kia bấu vào đốt s�
 
   
 
-Đột nhiên, làn khói rẽ ra, để lộ một tác phẩm lửa đỏ rực mang hình hoa sen nở rộ, chẳng khác nào những hình ảnh từng được miêu tả nhằm tưởng niệm bữa tiệc tang lễ tổ chức cho hai người mẹ của Đồ Tể. Một thoáng sau, con rồng Drakephon hạ độ cao, xoắn ốc lao về phía ranh giới đông bắc thành phố. Nỗi tiếc nuối khiến quai hàm nữ lưu trữ viên nghiến chặt khi Ignis lướt qua tàn tích của Học viện Ẩm thực Hoàng gia. Dẫu nữ lưu trữ viên đã không chứng kiến khoảnh khắc tòa tháp bị tàn phá trong cuộc Hồi hương, nhưng hậu quả từ những hành động của cô vẫn gào thét vào mặt cô qua những lỗ thủng chưa được vá lành và những mảng gạch trắng loang lổ vết tro tàn. Dù việc khôi phục biểu tượng này từng là ưu tiên hàng đầu của cô, nữ hoàng vẫn chẳng thể điều động người Thứ Phẩm cho công việc đó. Họ buộc phải chuẩn bị cho điều không thể tránh khỏi, đành bỏ mặc nơi đây hoang phế.
+Đột nhiên, làn khói rẽ ra, để lộ một tác phẩm lửa đỏ rực mang hình một đóa hoa, chẳng khác nào những hình ảnh từng được miêu tả nhằm tưởng niệm bữa tiệc tang lễ tổ chức cho hai người mẹ của Đồ Tể. Một thoáng sau, con rồng Drakephon hạ độ cao, xoắn ốc lao về phía ranh giới đông bắc thành phố. Nỗi tiếc nuối khiến quai hàm nữ lưu trữ viên nghiến chặt khi Ignis lướt qua tàn tích của Học viện Ẩm thực Hoàng gia. Dẫu nữ lưu trữ viên đã không chứng kiến khoảnh khắc tòa tháp bị tàn phá trong cuộc Hồi hương, nhưng hậu quả từ những hành động của cô vẫn gào thét vào mặt cô qua những lỗ thủng chưa được vá lành và những mảng gạch trắng loang lổ vết tro tàn. Dù việc khôi phục biểu tượng này từng là ưu tiên hàng đầu của cô, nữ hoàng vẫn chẳng thể điều động người Thứ Phẩm cho công việc đó. Họ buộc phải chuẩn bị cho điều không thể tránh khỏi, đành bỏ mặc nơi đây hoang phế.
 
   
 
@@ -280,7 +280,7 @@ Sau khi chỉ cho con gái khay cơm cùng đậu, Gynger quay lại nhìn Đồ
 
   
 
-Một cuộc đối thoại không lời dường như vừa thoáng qua giữa vị nữ tướng và đứa cháu trai trước khi bà cất giọng lần nữa: “Đấng Tiêu Thụ sẽ không thích chuyện này đâu, cháu à.”
+Một cuộc đối thoại không lời dường như vừa thoáng qua giữa vị nữ tướng và đứa cháu trai trước khi bà cất giọng lần nữa: “Quân chủ sẽ không thích chuyện này đâu, cháu à.”
 
   
 

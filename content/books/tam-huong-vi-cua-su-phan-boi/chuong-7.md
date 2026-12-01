@@ -38,7 +38,7 @@ Tôi chớp mắt liên hồi, chợt nhận ra cả Cori lẫn Laven đều đa
 
   
 
-“Chẳng biết một mống,” cô đáp, nét mặt chua chát. Dạo gần đây ở Ranch chẳng có mấy chuyện lọt qua được mắt Cori: đó cũng là một sự đổi thay, theo một cách nào đó. Laven và tôi đã dấn thân vào chiến trận, dần trở thành biểu tượng của cuộc Cách mạng hơn là những nhà lãnh đạo thực thụ. Cori, người từng phải ở lại hậu phương ngoài ý muốn, nay đã chuyển mình thành một con người hoàn toàn khác biệt.
+“Chẳng biết một chút gì,” cô đáp, nét mặt chua chát. Dạo gần đây ở Ranch chẳng có mấy chuyện lọt qua được mắt Cori: đó cũng là một sự đổi thay, theo một cách nào đó. Laven và tôi đã dấn thân vào chiến trận, dần trở thành biểu tượng của cuộc Cách mạng hơn là những nhà lãnh đạo thực thụ. Cori, người từng phải ở lại hậu phương ngoài ý muốn, nay đã chuyển mình thành một con người hoàn toàn khác biệt.
 
   
 
@@ -202,7 +202,7 @@ Rish hắng giọng. “Các bạn hiền, các bạn hiền ơi, việc gì ph�
 
   
 
-Rish và Semary dẫn chúng tôi vòng qua thi thể đến đỉnh đầu nạn nhân, nơi mái tóc ngắn của anh đã bị cạo nhẵn. Tôi quá giận dữ đến mức không buồn thở dài, nhưng trong lòng lại dấy lên một tia nhẹ nhõm mong manh nhất. Tóc của Hili không ngắn thế này. Đây là một người khác trong lữ đoàn của tôi. Tôi điểm lại những lính hô lệnh có mái tóc ngắn, cho đến khi nhận ra lý do họ dẫn tôi tới đây. Khắc ngay vào xương sọ là một hình ảnh quen thuộc đến ám ảnh: hai con dao phay đồ tể bắt chéo phía trên một đống lửa trại, bao quanh bởi một đường viền mỏng.
+Rish và Semary dẫn chúng tôi vòng qua thi thể đến đỉnh đầu nạn nhân, nơi mái tóc ngắn của anh đã bị cạo nhẵn. Tôi quá giận dữ đến mức không buồn thở dài, nhưng trong lòng lại dấy lên một tia nhẹ nhõm mong manh nhất. Tóc của Hili không ngắn thế này. Đây là một người khác trong lữ đoàn của tôi. Tôi điểm lại những lính hô lệnh da đen có mái tóc ngắn, cho đến khi nhận ra lý do họ dẫn tôi tới đây. Khắc ngay vào xương sọ là một hình ảnh quen thuộc đến ám ảnh: hai con dao phay đồ tể bắt chéo phía trên một đống lửa trại, bao quanh bởi một đường viền mỏng.
 
   
 
@@ -246,7 +246,7 @@ Tôi nhìn chằm chằm vào nó và ngẫm nghĩ một thoáng, trước khi q
 
   
 
-“Bây giờ,” tôi nói, quay lại phía các Nghị viên. “Phái đoàn Đế quốc Badgeboar và phân nửa Nội các đang đói lả dự kiến sẽ dùng bữa tại nhà hàng của tôi tối nay. Tôi còn cả một đội ngũ nhân viên cần chuẩn bị. Tôi đi được chưa?”
+“Bây giờ,” tôi nói, quay lại phía các Nghị viên. “Phái đoàn Đế quốc Badgeboar và phân nửa Nội các chết tiệt dự kiến sẽ dùng bữa tại nhà hàng của tôi tối nay. Tôi còn cả một đội ngũ nhân viên cần chuẩn bị. Tôi đi được chưa?”
 
   
 

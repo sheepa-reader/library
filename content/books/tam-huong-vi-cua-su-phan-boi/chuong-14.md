@@ -50,7 +50,7 @@ Giả vờ như không nghe thấy gì, người pha chế lướt cổ chai qua
 
   
 
-“Không thể phủ nhận đó chính là biểu trưng của anh. Ba thành viên khác nhau của Nội các, bao gồm cả mẹ của em, đã xác nhận rằng phiến đá ma thuật của họ không thể bị làm giả. Điều đó có nghĩa là bức hình đó có thật. Anh không rõ tại sao biểu trưng của anh lại xuất hiện ở Đế quốc một tháng trước, nhưng anh dám chắc như đinh đóng cột rằng chuyện này có liên quan đến cái chết của người lính khẩu lệnh của anh.”
+“Không thể phủ nhận đó chính là biểu trưng của anh. Ba thành viên khác nhau của Nội các, bao gồm cả mẹ của em, đã xác nhận rằng phiến đá ma thuật của họ không thể bị làm giả. Điều đó có nghĩa là bức hình đó có thật. Anh không rõ tại sao biểu trưng của anh lại xuất hiện ở Đế quốc một tháng trước, nhưng anh dám chắc như đinh đóng cột rằng chuyện này có liên quan đến cái chết của người lính hô lệnh của anh.”
 
   
 
@@ -290,7 +290,7 @@ Laven hắng giọng. “Chúng ta cũng nên tự hỏi xem tại sao lại xu�
 
   
 
-“Là nhà hàng của *chúng ta*,” tôi sửa lại cho cậu ấy lần thứ một nghìn. “Nhân tiện nhắc đến mẹ em, em đã tìm ra người lính khẩu lệnh đó là ai chưa, Cori?”
+“Là nhà hàng của *chúng ta*,” tôi sửa lại cho cậu ấy lần thứ một nghìn. “Nhân tiện nhắc đến mẹ em, em đã tìm ra người lính hô lệnh đó là ai chưa, Cori?”
 
   
 
@@ -334,7 +334,7 @@ Một tiếng thở dài não nề trào ra từ lồng ngực, tôi ngước nh
 
   
 
-“Ông ấy từng cầu xin anh đuổi cậu ấy đi,” tôi nghẹn ngào, nước mắt lưng tròng. “Khi Hili được chọn làm lính khẩu lệnh, anh đã đến gặp Vanil ngay lập tức. Ông ấy đã van nài anh hãy cho cậu ấy giải ngũ. ‘Nó là đứa con trai duy nhất của tôi,’ ông ấy đã nói như thế. Khốn kiếp!” Tôi đập mạnh tay xuống đĩa bánh nachos, hất tung những mẩu bánh bay văng ra khắp mặt đường phía sau lưng. “Đáng lẽ anh phải nghe lời ông ấy.”
+“Ông ấy từng cầu xin anh đuổi cậu ấy đi,” tôi nghẹn ngào, nước mắt lưng tròng. “Khi Hili được chọn làm lính hô lệnh, anh đã đến gặp Vanil ngay lập tức. Ông ấy đã van nài anh hãy cho cậu ấy giải ngũ. ‘Nó là đứa con trai duy nhất của tôi,’ ông ấy đã nói như thế. Khốn kiếp!” Tôi đập mạnh tay xuống đĩa bánh nachos, hất tung những mẩu bánh bay văng ra khắp mặt đường phía sau lưng. “Đáng lẽ anh phải nghe lời ông ấy.”
 
   
 

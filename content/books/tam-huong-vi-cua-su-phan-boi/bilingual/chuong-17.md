@@ -74,7 +74,7 @@
 
 <p class="para-en">The gist is familiar. The way Feng told it, Senator Scalen Ladwait’s delightful attitude was the bitter result of his divorce. Not Feng’s new stepdad, whose reputation as a ranger—a title given to the few badge legionaries deemed worthy of consuming emphon within the Empire—preceded him. Not the mother, who served as one of the lauded apicii, leading the Temple of the Gryphon in Mangtier. But Scalen, the politician who ended up doing most of the caregiving—and disciplining—of a rebellious child disinterested in following her older sisters into her parents’ careers. Feng’s decision to leave the Empire destroyed what little self-worth he had. At least, that’s how Feng saw it.</p>
 
-<p class="para-vi-sub">Đại ý câu chuyện cũng chẳng có gì xa lạ. Qua lời kể của Feng, thái độ cay nghiệt đáng yêu ấy của Thượng nghị sĩ Scalen Ladwait chính là hậu quả đắng chát từ cuộc ly hôn của ông ta. Không phải người cha dượng mới của Feng, kẻ mà danh tiếng của một kiểm lâm viên, danh hiệu được trao cho số ít lính lê dương quân đoàn mang huy hiệu được coi là xứng đáng để tiêu thụ quái thú Emphon trong lòng Đế quốc, đã vang xa từ trước. Cũng chẳng phải người mẹ, người giữ cương vị một trong những Bậc thầy ẩm thực Apicius lẫy lừng lãnh đạo Đền Điểu Sư tại Mangtier. Mà chính là Scalen, gã chính khách rốt克的phải gánh phần lớn trách nhiệm chăm sóc, lẫn răn đe, một đứa trẻ ngỗ nghịch chẳng mảy may hứng thú nối gót các chị gái theo đuổi sự nghiệp của cha mẹ. Quyết định rời bỏ Đế quốc của Feng đã đập tan chút lòng tự trọng ít ỏi còn sót lại trong ông ta. Ít nhất thì đó là cách Feng nhìn nhận sự việc.</p>
+<p class="para-vi-sub">Đại ý câu chuyện cũng chẳng có gì xa lạ. Qua lời kể của Feng, thái độ cay nghiệt đáng yêu ấy của Thượng nghị sĩ Scalen Ladwait chính là hậu quả đắng chát từ cuộc ly hôn của ông ta. Không phải người cha dượng mới của Feng, kẻ mà danh tiếng của một kiểm lâm viên, danh hiệu được trao cho số ít lính lê dương quân đoàn mang huy hiệu được coi là xứng đáng để tiêu thụ quái thú Emphon trong lòng Đế quốc, đã vang xa từ trước. Cũng chẳng phải người mẹ, người giữ cương vị một trong những Bậc thầy ẩm thực Apicius lẫy lừng lãnh đạo Đền Điểu Sư tại Mangtier. Mà chính là Scalen, gã chính khách rốt cuộc phải gánh phần lớn trách nhiệm chăm sóc, lẫn răn đe, một đứa trẻ ngỗ nghịch chẳng mảy may hứng thú nối gót các chị gái theo đuổi sự nghiệp của cha mẹ. Quyết định rời bỏ Đế quốc của Feng đã đập tan chút lòng tự trọng ít ỏi còn sót lại trong ông ta. Ít nhất thì đó là cách Feng nhìn nhận sự việc.</p>
 
 <p class="para-en">“He needs me back,” she said. “My eldest sister will follow Mother as Apicius of the Gryphon eventually. My other sister is already a ranger with my stepdad. He needs me to become senator or something so that he can feel equal. I just want to bake.”</p>
 
@@ -86,7 +86,7 @@
 
 <p class="para-en">I didn’t really know what it would be like not to love my moms. Not to ache for their absence with every little reminder of what they loved. Had Mom or Mother loved politics half as much as they loved food, I might’ve been as eager as Cori was to participate in the Cabinet.</p>
 
-<p class="para-vi-sub">Tôi thực sự không biết cảm giác không yêu thương các mẹ của mình sẽ ra sao. Không biết cảm giác không quặn thắt nỗi đau trước sự vắng bóng của họ mỗi khi có điều gì gợi nhắc về những món họ từng yêu thích. Nếu Mẹ hay Má từng yêu chính trị chỉ bằng một nửa niềm say mê ẩm thực, có lẽ tôi cũng đã háo hức tham gia vào Nội各 chẳng kém gì Cori.</p>
+<p class="para-vi-sub">Tôi thực sự không biết cảm giác không yêu thương các mẹ của mình sẽ ra sao. Không biết cảm giác không quặn thắt nỗi đau trước sự vắng bóng của họ mỗi khi có điều gì gợi nhắc về những món họ từng yêu thích. Nếu Mẹ hay Má từng yêu chính trị chỉ bằng một nửa niềm say mê ẩm thực, có lẽ tôi cũng đã háo hức tham gia vào Nội các chẳng kém gì Cori.</p>
 
 <p class="para-en">“Do not get me wrong, Chef. He raised me. But he raised me to question everything and everyone, their intentions and motivations. He should be proud I am so determined to break the leash he would choke me with.”</p>
 
@@ -302,7 +302,7 @@
 
 <p class="para-en">As if to ready themselves for bitterness, Cori dipped a finger in cream before answering. “Rish petitioned Gynger to change the yellers’ schedules because of the badge delegation coming to the dinner. Hili got assigned the overnight because he was the least experienced.”</p>
 
-<p class="para-vi-sub">Như thể chuẩn bị tinh thần đón nhận nỗi cay đắng, Cori nhúng một ngón tay vào kem trước khi trả lời. “Rish đã kiến nghị với Dì Gynger đổi lịch của đội lính khẩu lệnh vì phái đoàn Đế quốc Badgeboar đến dự tiệc tối. Hili bị phân ca đêm vì cậu ấy là người ít kinh nghiệm nhất.”</p>
+<p class="para-vi-sub">Như thể chuẩn bị tinh thần đón nhận nỗi cay đắng, Cori nhúng một ngón tay vào kem trước khi trả lời. “Rish đã kiến nghị với Dì Gynger đổi lịch của đội lính hô lệnh vì phái đoàn Đế quốc Badgeboar đến dự tiệc tối. Hili bị phân ca đêm vì cậu ấy là người ít kinh nghiệm nhất.”</p>
 
 <p class="para-en">Of course it was Rish. “I’ll talk to him. See if there was anything out of the ordinary with the decision. He probably knows more than he’s sharing anyway.”</p>
 

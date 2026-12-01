@@ -246,7 +246,7 @@
 
 <p class="para-en">“No, that’s a common mistake,” Riv said, still happy to drive the conversation despite the emperor’s presence at the table. “The next empress, the empress-elect, isn’t part of the current emperor’s family. We elect successors from our senate when the current emperor announces retirement. The empress-elect isn’t a princess, but her future wife and any daughters will be, just like the current emperor’s daughters are and will be even after he dies.”</p>
 
-<p class="para-vi-sub">“Không, đó là sự nhầm lẫn phổ biến thôi,” Riv đáp, vẫn vui vẻ dẫn dắt cuộc trò chuyện dù có mặt vị hoàng đế tại bàn. “Nữ hoàng tiếp theo, vị hoàng đế đắc cử, không thuộc gia đình của hoàng đế hiện tại. Bọn tôi bầu người kế vị từ thượng viện khi hoàng đế hiện tại tuyên bố thoái vị. Hoàng đế đắc cử không phải là công chúa, nhưng người vợ tương lai cùng bất kỳ cô con gái nào của cô ấy đều sẽ mang tước vị đó, giống hệt như các con gái của hoàng đế hiện tại đã và sẽ luôn là công chúa ngay cả sau khi ngài băng hà.”</p>
+<p class="para-vi-sub">“Không, đó là sự nhầm lẫn phổ biến thôi,” Riv đáp, vẫn vui vẻ dẫn dắt cuộc trò chuyện dù có mặt vị hoàng đế tại bàn. “Nữ hoàng tiếp theo, vị hoàng đế đắc cử, không thuộc gia đình của hoàng đế hiện tại. Bọn tôi bầu người kế vị từ thượng viện khi hoàng đế hiện tại tuyên bố thoái vị. Nữ hoàng đắc cử không phải là công chúa, nhưng người vợ tương lai cùng bất kỳ cô con gái nào của cô ấy đều sẽ mang tước vị đó, giống hệt như các con gái của hoàng đế hiện tại đã và sẽ luôn là công chúa ngay cả sau khi ngài băng hà.”</p>
 
 <p class="para-en">“The princess we were going to offer was just one of my useless daughters,” the empress said. “Very pretty though.”</p>
 

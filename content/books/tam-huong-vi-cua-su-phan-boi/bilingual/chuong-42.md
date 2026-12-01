@@ -2,7 +2,7 @@
 
 <p class="para-vi-sub">*Món Thứ Nhất • Bánh Enchilada Thấu Suốt*</p>
 
-# MÓN CHUYỂN VỊ III MỘT SỰ NGẮT QUÃNG BẤT NGỜ
+# MÓN CHUYỂN VỊ III MỘT SỰ NGẮT QUÃNG ĐÃ DỰ LIỆU
 
 <p class="para-en">THE ARCHIVIST SMACKS her pen down into the table with what little authority her aching wrist can muster. “I must insist on some questions.”</p>
 
@@ -24,9 +24,9 @@
 
 <p class="para-vi-sub">Paprick nhún vai thản nhiên. “Shepherd từng phát hiện những bộ hài cốt con người nằm rải rác bên cạnh Cội Nguồn. Rất có thể bà ta là kẻ đầu tiên sống sót sau khi chạm tay vào khối đá. Cư dân Semoli có lẽ đã tìm ra tử địa ấy từ rất sớm nhưng không tài nào hiểu thấu được cơ chế vận hành của nó. Đó là một quá trình tàn khốc đến mức vắt kiệt sinh mạng con người.”</p>
 
-<p class="para-en">“But what if that wasn’t the case?” the archivist says. “What if there were others before her and she simply didn’t know? We might yet have allies against the Empheron.”</p>
+<p class="para-en">“But what if that wasn’t the case?” the archivist says. “What if there were others before her and she simply didn’t know? We might yet have allies against Cự Thú Empheron.”</p>
 
-<p class="para-vi-sub">“Nhưng nếu sự thật không phải như những gì anh suy đoán thì sao?” lưu trữ viên chất vấn dồn dập. “Nếu trước bà ta từng có những kẻ thức tỉnh khác mà bản thân bà ta hoàn toàn mù tịt thì sao? Biết đâu chúng ta vẫn còn những đồng minh giấu mặt ngoài kia để kề vai sát cánh chống lại quái thú Empheron!”</p>
+<p class="para-vi-sub">“Nhưng nếu sự thật không phải như những gì anh suy đoán thì sao?” nữ nữ lưu trữ viên chất vấn dồn dập. “Nếu trước bà ta từng có những kẻ thức tỉnh khác mà bản thân bà ta hoàn toàn mù tịt thì sao? Biết đâu chúng ta vẫn còn những đồng minh giấu mặt ngoài kia để kề vai sát cánh chống lại quái thú Empheron!”</p>
 
 <p class="para-en">“It doesn’t matter,” the Butcher says. “There aren’t any sourcerers left willing to fight with me.” “Name them. The others.”</p>
 
