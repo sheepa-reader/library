@@ -430,7 +430,7 @@
 
 <p class="para-en">“Hey, kiddo, don’t worry about it, please. It’s my ex-wife’s piano, why would I be mad?” PJ reassured her. “She left me for another man. She’s marrying him in the fall. Hey, would you like to be a flower girl? They’ll need a flower girl.” PJ thought that might get her out. He didn’t know Luna yet. Didn’t know that Luna was not the type of kid who ever wanted to be a flower girl.</p>
 
-<p class="para-vi-sub">“Này nhóc, đừng lo lắng gì cả nhé, làm ơn đấy. Đó là cây đàn của vợ cũ ông, sao ông lại phải giận cơ chứ?” PJ lên tiếng trấn an cô bé. “Cô ấy bỏ ông đi theo người đàn ông khác rồi. Cô ấy sẽ kết hôn vào mùa thu này. Này, cháu có muốn làm phù dâu không? Họ sẽ cần một cô phù dâu đấy.” PJ nghĩ rằng đề nghị đó có thể dụ được cô bé ra ngoài. Ông vẫn chưa hiểu rõ về Luna, chưa biết rằng Luna không phải là kiểu trẻ con thích làm phù dâu bao giờ.</p>
+<p class="para-vi-sub">“Này nhóc, đừng lo lắng gì cả nhé, làm ơn đấy. Đó là cây đàn của vợ cũ ông, sao ông lại phải giận cơ chứ?” PJ lên tiếng trấn an cô bé. “Cô ấy bỏ ông đi theo người đàn ông khác rồi. Cô ấy sẽ kết hôn vào mùa thu này. Này, cháu có muốn làm cô bé rải hoa không? Họ sẽ cần một cô bé rải hoa đấy.” PJ nghĩ rằng đề nghị đó có thể dụ được cô bé ra ngoài. Ông vẫn chưa hiểu rõ về Luna, chưa biết rằng Luna không phải là kiểu trẻ con thích làm phù dâu bao giờ.</p>
 
 <p class="para-en">“Luna, let me in,” Ollie said. “Please let me in, Luna.”</p>
 

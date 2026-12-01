@@ -58,7 +58,7 @@
 
 <p class="para-en">But Sophie had also been afraid to leave. She had felt she needed her mother, and that her mother needed her. At the time, it was hard to imagine how she could cope so far from home. Her dad wasn’t the only one who was fucked-up; Sophie was fucked-up too. Her mom had never wanted Sophie to be defined as the girl with the dead sister, but of course she was.</p>
 
-<p class="para-vi-sub">Nhưng sâu thẳm trong lòng, Sophie cũng từng sợ hãi việc phải rời đi. Cô cảm thấy mình cần mẹ, và mẹ cũng cần cô. Vào thời điểm ấy, thật khó mà hình dung nổi cô có thể xoay sở ra sao khi ở một nơi cách xa nhà đến vậy. Bố cô không phải là người duy nhất bất ổn, bản thân Sophie cũng chẳng khá khẩm gì hơn. Mẹ chưa bao giờ muốn định hình Sophie là đứa con gái có người chị đã khuất, nhưng đương nhiên là cô vẫn mang cái mác đó.</p>
+<p class="para-vi-sub">Nhưng sâu thẳm trong lòng, Sophie cũng từng sợ hãi việc phải rời đi. Cô cảm thấy mình cần mẹ, và mẹ cũng cần cô. Vào thời điểm ấy, thật khó mà hình dung nổi cô có thể xoay xở ra sao khi ở một nơi cách xa nhà đến vậy. Bố cô không phải là người duy nhất bất ổn, bản thân Sophie cũng chẳng khá khẩm gì hơn. Mẹ chưa bao giờ muốn định hình Sophie là đứa con gái có người chị đã khuất, nhưng đương nhiên là cô vẫn mang cái mác đó.</p>
 
 <p class="para-en">“How will I ever make it up to you?” her father asked.</p>
 

@@ -266,7 +266,7 @@
 
 <p class="para-en">So, instead, he sat down in Fred’s favorite chair and turned on the cooking channel. As Ina Garten made buttermilk biscuits for her beloved husband, PJ closed his eyes for his post-breakfast nap, and his mind wandered to a memory of an evening spent in a chair like this one, back when their family was intact.</p>
 
-<p class="para-vi-sub">Thế nên, thay vào đó, ông ngồi phịch xuống chiếc ghế bành ưa thích của Fred và bật kênh nấu ăn lên. Trong lúc Ina Garten làm món bánh quy bơ sữa cho người chồng yêu dấu của bà, PJ nhắm nghiền mắt để chợp mắt một lát sau bữa sáng, và tâm trí ông trôi dạt về ký ức của một buổi tối quây quần trên chiếc ghế y như thế này, vào thời điểm gia đình họ vẫn còn đầy đủ thành viên.</p>
+<p class="para-vi-sub">Thế nên, thay vào đó, ông ngồi phịch xuống chiếc ghế bành ưa thích của Fred và bật kênh nấu ăn lên. Trong lúc Ina Garten làm món bánh nướng bơ sữa cho người chồng yêu dấu của bà, PJ nhắm nghiền mắt để chợp mắt một lát sau bữa sáng, và tâm trí ông trôi dạt về ký ức của một buổi tối quây quần trên chiếc ghế y như thế này, vào thời điểm gia đình họ vẫn còn đầy đủ thành viên.</p>
 
 <p class="para-en">Sophie was about four, pink from a bath, smelling like fresh lavender, and she had climbed into his lap for a cuddle. Kate and Ivy had gone out to the hairdresser that afternoon and would be home any minute. PJ had made them all spaghetti for dinner, one of his only specialties. It was waiting on the stove.</p>
 

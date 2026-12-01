@@ -18,7 +18,7 @@ Phía trước trong trung tâm thương mại, có mấy người phụ nữ m�
 
 “Đúng vậy, một chú mèo có dây xích. Một chú mèo màu cam. Và hai đứa trẻ, chín với mười tuổi. Cả hai đều học lớp bốn. Sinh đôi Ireland.”
 
-“Ồ,” người phụ nữ đầu tiên lên tiếng. “Tội nghiệp người mẹ của chúng quá. Thật vất vả khi có những đứa con sạt tuổi nhau.”
+“Ồ,” người phụ nữ đầu tiên lên tiếng. “Tội nghiệp người mẹ của chúng quá. Thật vất vả khi có những đứa con sát tuổi nhau.”
 
 PJ biết mình nên tiếp tục đi. Những người phụ nữ mặc đồ nhung hồng chẳng liên quan gì đến chuyện này, và họ cũng chẳng giúp ích gì được, nhưng ông vẫn phải nói cho mấy bà già lắm điều này nghe một câu: “Các cô không nên mặc định là mẹ chúng chăm sóc tụi nhỏ đâu. Đó là việc của tôi. Chăm sóc lũ trẻ là việc của tôi.” Mấy người phụ nữ giật mình thon thót. PJ bước tiếp, tiếp tục rảo bước qua trung tâm thương mại.
 
@@ -34,9 +34,9 @@ Nhưng không, đám đông không hề ném tiền xuống đài phun nước. 
 
 Ở phía trên tầng hai, PJ có thể thấy Luna đang đứng gần Ollie, cách cậu bé chừng ba mét.
 
-“Em đang nghe đây,” Luna nói. “Xin anh đừng làm hại chú mèo. Chú mèo là anh hùng đấy, anh nhớ không? Chú ấy đã cứu mạng chúng ta mà.”
+“Chị đang nghe đây,” Luna nói. “Xin em đừng làm hại chú mèo. Chú mèo là anh hùng đấy, em nhớ không? Chú ấy đã cứu mạng chúng ta mà.”
 
-“Anh mặc kệ! Anh không đời nào đến Mexico đâu. Chúng ta đã có một cuộc sống tốt đẹp, vậy mà chính chúng ta đã phá hỏng nó. Chúng ta từng có một gia đình cơ mà!”
+“Em mặc kệ! Em không đời nào đến Mexico đâu. Chúng ta đã có một cuộc sống tốt đẹp, vậy mà chính chúng ta đã phá hỏng nó. Chúng ta từng có một gia đình cơ mà!”
 
 Luna khoanh tay trước ngực, đáp gọn: “Chúng ta có phải gia đình đâu.”
 

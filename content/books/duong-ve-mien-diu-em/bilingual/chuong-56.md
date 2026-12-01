@@ -38,7 +38,7 @@
 
 <p class="para-en">“Oh,” the first woman said. “Their poor mother. So hard to have children close in age.”</p>
 
-<p class="para-vi-sub">“Ồ,” người phụ nữ đầu tiên lên tiếng. “Tội nghiệp người mẹ của chúng quá. Thật vất vả khi có những đứa con sạt tuổi nhau.”</p>
+<p class="para-vi-sub">“Ồ,” người phụ nữ đầu tiên lên tiếng. “Tội nghiệp người mẹ của chúng quá. Thật vất vả khi có những đứa con sát tuổi nhau.”</p>
 
 <p class="para-en">PJ knew he should keep walking. The women in pink velour had nothing to do with this, and they weren’t helping, but he had to say something to these old bags: “You shouldn’t assume it’s their mother who takes care of them. It’s my job. It’s my job to take care of them.” The women were startled. PJ moved on, kept walking through the mall.</p>
 
@@ -70,11 +70,11 @@
 
 <p class="para-en">“I’m listening,” Luna said. “Please don’t hurt the cat. The cat is a hero, remember? He saved our lives.”</p>
 
-<p class="para-vi-sub">“Em đang nghe đây,” Luna nói. “Xin anh đừng làm hại chú mèo. Chú mèo là anh hùng đấy, anh nhớ không? Chú ấy đã cứu mạng chúng ta mà.”</p>
+<p class="para-vi-sub">“Chị đang nghe đây,” Luna nói. “Xin em đừng làm hại chú mèo. Chú mèo là anh hùng đấy, em nhớ không? Chú ấy đã cứu mạng chúng ta mà.”</p>
 
 <p class="para-en">“I don’t care! I am not going to Mexico. We had something good, and we ruined it. We had a family!”</p>
 
-<p class="para-vi-sub">“Anh mặc kệ! Anh không đời nào đến Mexico đâu. Chúng ta đã có một cuộc sống tốt đẹp, vậy mà chính chúng ta đã phá hỏng nó. Chúng ta từng có một gia đình cơ mà!”</p>
+<p class="para-vi-sub">“Em mặc kệ! Em không đời nào đến Mexico đâu. Chúng ta đã có một cuộc sống tốt đẹp, vậy mà chính chúng ta đã phá hỏng nó. Chúng ta từng có một gia đình cơ mà!”</p>
 
 <p class="para-en">“We weren’t a family,” Luna said, her arms crossed.</p>
 

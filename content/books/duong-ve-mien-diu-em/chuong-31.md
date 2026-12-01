@@ -78,7 +78,7 @@ Người đàn ông nhìn Michelle Cobb, toàn bộ cơ thể ông ta thả lỏ
 
 “Chắc hẳn ông cũng đã trải qua một đêm tồi tệ,” Michelle ngọt ngào đáp.
 
-“Ta có thể nói cho con biết miễn phí điều tuyệt vời nhất sẽ đến với cô là gì,” người đàn ông lớn tuổi nói với PJ, lúc này đang đứng không vững và phải dựa vào người Gene Bartlett. “Chính là cô gái đứng ngay kia kìa. Cô ấy là điều tuyệt vời nhất từng đến với con. Và với cả cậu nữa,” ông ta quay sang nhìn Gene. “Đừng có làm hỏng chuyện đấy nhé, mấy cậu trai.”
+“Ta có thể nói cho con biết miễn phí điều tuyệt vời nhất sẽ đến với con là gì,” người đàn ông lớn tuổi nói với PJ, lúc này đang đứng không vững và phải dựa vào người Gene Bartlett. “Chính là cô gái đứng ngay kia kìa. Cô ấy là điều tuyệt vời nhất từng đến với con. Và với cả cậu nữa,” ông ta quay sang nhìn Gene. “Đừng có làm hỏng chuyện đấy nhé, mấy cậu trai.”
 
 “Tôi sẽ không làm hỏng đâu,” PJ trẻ tuổi và Gene Bartlett trẻ tuổi cùng đồng thanh hứa hẹn vào đúng một thời điểm.
 
@@ -110,10 +110,10 @@ Hai đứa trẻ lắc đầu.
 
 Sophie đảo mắt. Nếu Michelle Cobb là điều tuyệt vời nhất từng đến với bố cô, thì mẹ cô chắc chắn đã phải chịu đựng biết bao nhiêu cay đắng.
 
-Nhưng Sophie thực sự thích đoạn chuyện về bà ngoại. Cô vẫn luôn yêu thích những câu chuyện của bà Regina. Bà ngoại Regina từng chăm sóc Sophie và Kate vào mỗi Thứ Ba sau giờ tan trường. Kate và Sophie đặc biệt thích nghe kể về tất cả những người bạn trai mà bà từng có thời trẻ.
+Nhưng Sophie thực sự thích đoạn chuyện về bà ngoại. Cô vẫn luôn yêu thích những câu chuyện của bà Regina. Bà nội Regina từng chăm sóc Sophie và Kate vào mỗi Thứ Ba sau giờ tan trường. Kate và Sophie đặc biệt thích nghe kể về tất cả những người bạn trai mà bà từng có thời trẻ.
 
-“Tạm biệt những cô cháu gái dũng cảm và thông minh của bà,” bà ngoại Regina thường nói mỗi khi mẹ đến đón hai chị em về. “Các cháu hãy giữ gìn những khuôn mặt xinh đẹp này cho đến khi bà gặp lại nhé.”
+“Tạm biệt những cô cháu gái dũng cảm và thông minh của bà,” bà nội Regina thường nói mỗi khi mẹ đến đón hai chị em về. “Các cháu hãy giữ gìn những khuôn mặt xinh đẹp này cho đến khi bà gặp lại nhé.”
 
-“Bà cũng vậy nhé, bà ngoại Regina,” Kate thường đáp lại, và Sophie chẳng bao giờ biết liệu Kate đang nói chân thành hay châm chọc. Bà ngoại của họ từng bị bỏng độ ba gần như toàn thân trong một vụ hỏa hoạn. Bà bị mất một phần mũi.
+“Bà cũng vậy nhé, bà nội Regina,” Kate thường đáp lại, và Sophie chẳng bao giờ biết liệu Kate đang nói chân thành hay châm chọc. Bà ngoại của họ từng bị bỏng độ ba gần như toàn thân trong một vụ hỏa hoạn. Bà bị mất một phần mũi.
 
 Bà qua đời năm năm sau khi Kate ra đi.

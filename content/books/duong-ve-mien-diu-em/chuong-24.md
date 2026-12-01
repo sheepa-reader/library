@@ -66,7 +66,7 @@ Chà, Ricky Fafard chưa từng cắt trúng ai bằng con dao đó bao giờ. V
 
 Đúng lúc đó thì có một cậu nhóc khác bước vào phòng vệ sinh. Gene Bartlett.
 
-PJ nhìn thấy Gene khi người mình đang dính đầy máu và ngồi cạnh một cái xác nằm dưới đất, PJ mỉm cười với người bạn của mình rồi nói: “Chào Geney nhé! Cậu đến hơi muộn đấy!”
+PJ nhìn thấy Gene khi người mình đang dính đầy máu và ngồi cạnh một thân người nằm bất động dưới đất, PJ mỉm cười với người bạn của mình rồi nói: “Chào Geney nhé! Cậu đến hơi muộn đấy!”
 
 “Thế Gene đã làm gì ạ?” Ollie hỏi.
 

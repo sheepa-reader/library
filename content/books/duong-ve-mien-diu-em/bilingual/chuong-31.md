@@ -158,7 +158,7 @@
 
 <p class="para-en">“I can tell the best thing that’ll ever happen to you for free,” the old man said to PJ, who could barely stand and was leaning against Gene Bartlett. “It’s that girl right there. She’s the best thing that will ever happen to you. And to you too,” he said, looking at Gene. “Don’t screw it up, boys.”</p>
 
-<p class="para-vi-sub">“Ta có thể nói cho con biết miễn phí điều tuyệt vời nhất sẽ đến với cô là gì,” người đàn ông lớn tuổi nói với PJ, lúc này đang đứng không vững và phải dựa vào người Gene Bartlett. “Chính là cô gái đứng ngay kia kìa. Cô ấy là điều tuyệt vời nhất từng đến với con. Và với cả cậu nữa,” ông ta quay sang nhìn Gene. “Đừng có làm hỏng chuyện đấy nhé, mấy cậu trai.”</p>
+<p class="para-vi-sub">“Ta có thể nói cho con biết miễn phí điều tuyệt vời nhất sẽ đến với con là gì,” người đàn ông lớn tuổi nói với PJ, lúc này đang đứng không vững và phải dựa vào người Gene Bartlett. “Chính là cô gái đứng ngay kia kìa. Cô ấy là điều tuyệt vời nhất từng đến với con. Và với cả cậu nữa,” ông ta quay sang nhìn Gene. “Đừng có làm hỏng chuyện đấy nhé, mấy cậu trai.”</p>
 
 <p class="para-en">“I won’t,” young PJ and young Gene Bartlett promised, at exactly the same time.</p>
 
@@ -222,15 +222,15 @@
 
 <p class="para-en">But Sophie did like the part of her dad’s story about her grandmother; she’d always liked Grandma Regina’s stories. Grandma Regina used to take care of Sophie and Kate every Tuesday after school. Kate and Sophie particularly loved to hear about all the boyfriends Grandma Regina had once had.</p>
 
-<p class="para-vi-sub">Nhưng Sophie thực sự thích đoạn chuyện về bà ngoại. Cô vẫn luôn yêu thích những câu chuyện của bà Regina. Bà ngoại Regina từng chăm sóc Sophie và Kate vào mỗi Thứ Ba sau giờ tan trường. Kate và Sophie đặc biệt thích nghe kể về tất cả những người bạn trai mà bà từng có thời trẻ.</p>
+<p class="para-vi-sub">Nhưng Sophie thực sự thích đoạn chuyện về bà ngoại. Cô vẫn luôn yêu thích những câu chuyện của bà Regina. Bà nội Regina từng chăm sóc Sophie và Kate vào mỗi Thứ Ba sau giờ tan trường. Kate và Sophie đặc biệt thích nghe kể về tất cả những người bạn trai mà bà từng có thời trẻ.</p>
 
 <p class="para-en">“Goodbye, my brave and smart girls,” Grandma Regina used to say, when their mom picked them up. “You take care of those beautiful faces until I see them again.”</p>
 
-<p class="para-vi-sub">“Tạm biệt những cô cháu gái dũng cảm và thông minh của bà,” bà ngoại Regina thường nói mỗi khi mẹ đến đón hai chị em về. “Các cháu hãy giữ gìn những khuôn mặt xinh đẹp này cho đến khi bà gặp lại nhé.”</p>
+<p class="para-vi-sub">“Tạm biệt những cô cháu gái dũng cảm và thông minh của bà,” bà nội Regina thường nói mỗi khi mẹ đến đón hai chị em về. “Các cháu hãy giữ gìn những khuôn mặt xinh đẹp này cho đến khi bà gặp lại nhé.”</p>
 
 <p class="para-en">“You too, Grandma Regina,” Kate used to say back, and Sophie never knew if Kate was being mean or not. Their grandma had suffered nearly full-body third-degree burns in a house fire. She was missing part of her nose.</p>
 
-<p class="para-vi-sub">“Bà cũng vậy nhé, bà ngoại Regina,” Kate thường đáp lại, và Sophie chẳng bao giờ biết liệu Kate đang nói chân thành hay châm chọc. Bà ngoại của họ từng bị bỏng độ ba gần như toàn thân trong một vụ hỏa hoạn. Bà bị mất một phần mũi.</p>
+<p class="para-vi-sub">“Bà cũng vậy nhé, bà nội Regina,” Kate thường đáp lại, và Sophie chẳng bao giờ biết liệu Kate đang nói chân thành hay châm chọc. Bà ngoại của họ từng bị bỏng độ ba gần như toàn thân trong một vụ hỏa hoạn. Bà bị mất một phần mũi.</p>
 
 <p class="para-en">She died five years after Kate.</p>
 

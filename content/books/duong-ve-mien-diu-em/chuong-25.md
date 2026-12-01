@@ -1,6 +1,6 @@
 <h1 class="chapter-num" style="text-align: center; margin-top: 1.5rem; margin-bottom: 2rem;">18</h1>
 
-Sau khi ông PJ khép cánh cửa ngăn giữa hai căn phòng, Ollie ngáy khò khè gần như ngay lập tức, bỏ mặc Luna một mình trong bóng tối. Cô bé bò ra khỏi chiếc giường hai chị em đang nằm chung, bởi có lần cậu em từng tè dầm khi cả nhà đến New Jersey và ở lại khách sạn. Luna chuyển sang chiếc giường đôi còn lại, chiếc giường trống mà ông PJ vừa ngồi lúc nãy, rồi trằn trọc lăn lộn suốt một khoảng thời gian tưởng như dài dằng dặc.
+Sau khi ông PJ khép cánh cửa ngăn giữa hai căn phòng, Ollie ngáy khò khè gần như ngay lập tức, bỏ mặc Luna một mình trong bóng tối. Cô bé bò ra khỏi chiếc giường hai chị em đang nằm chung, bởi có lần cậu em từng tè ra quần khi cả nhà đến New Jersey và ở lại khách sạn. Luna chuyển sang chiếc giường đôi còn lại, chiếc giường trống mà ông PJ vừa ngồi lúc nãy, rồi trằn trọc lăn lộn suốt một khoảng thời gian tưởng như dài dằng dặc.
 
 Có tiếng gõ cửa.
 

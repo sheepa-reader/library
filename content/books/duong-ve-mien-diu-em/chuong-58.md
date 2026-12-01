@@ -8,7 +8,7 @@
 
 Zander nhún vai. “Chắc thế ạ. Chú ấy suốt ngày lái xe chở khách đi Las Vegas, mà chỗ đó thì xa khủng khiếp.”
 
-“Nếu chúng ta đi xe limousine, chúng ta có thể chạy suốt đêm,” PJ nói. “Chẳng cần khách sạn khách sủng gì hết. Chúng ta có thể ngủ ngay trên xe limo. Đến sáng là tới Khu Dưỡng lão Tender Hearts rồi. Lái xe thâu đêm để sáng hôm sau gặp Michelle Cobb, nghe lãng mạn biết bao.”
+“Nếu chúng ta đi xe limousine, chúng ta có thể chạy suốt đêm,” PJ nói. “Chẳng cần khách sạn khách sủng gì hết. Chúng ta có thể ngủ ngay trên xe limo. Đến sáng là tới Cộng đồng Hưu trí Tender Hearts rồi. Lái xe thâu đêm để sáng hôm sau gặp Michelle Cobb, nghe lãng mạn biết bao.”
 
 “Sao không bao giờ bố có thể bình thường lấy một lần được nhỉ?” Sophie hỏi.
 
@@ -28,7 +28,7 @@ Và điều đó đã đánh gục Sophie, chính tình cảm mà hai đứa tr�
 
 “Xe limo hay xe buýt tiệc tùng hả bố?” Sophie hỏi lại bố mình.
 
-PJ chợt nhớ lại, ban đầu ông vốn định lái một chiếc Jaguar mui trần cổ đỗ trước Khu Dưỡng lão Tender Hearts để cho Michelle thấy họ vẫn còn cả một chặng đường đời dài phía trước để tận hưởng. Nếu không thể xuất hiện trên chiếc Jaguar mui trần, thì một chiếc limo thân dài màu đen cũng là lựa chọn thay thế tuyệt vời thứ hai. Phải, PJ Halliday sẽ xuất hiện trước cửa nhà Michelle Cobb trên một chiếc limousine, dắt theo mấy đứa cháu, những đứa cháu mà có lẽ bà vẫn luôn hằng mong ước. Michelle chưa từng có con riêng, PJ đã mượn điện thoại của Sophie để đọc nốt phần còn lại trong bản cáo phó của Gene trên mạng, mấy dòng cuối mà ông đã bỏ sót. Gene Bartlett ra đi để lại người vợ Michelle Cobb và người bố vợ Ed Cobb, người từng làm chủ tiệm bánh ngọt ở Middleborough, ngay sát ranh giới thị trấn Pondville, cùng một vài cháu chắt họ hàng, nhưng không có con cái hay cháu ruột nào. PJ ngạc nhiên khi thấy bố của Michelle là ông Ed vẫn còn sống, tính ra chắc cụ phải hơn chín mươi tuổi rồi.
+PJ chợt nhớ lại, ban đầu ông vốn định lái một chiếc Jaguar mui trần cổ đỗ trước Cộng đồng Hưu trí Tender Hearts để cho Michelle thấy họ vẫn còn cả một chặng đường đời dài phía trước để tận hưởng. Nếu không thể xuất hiện trên chiếc Jaguar mui trần, thì một chiếc limo thân dài màu đen cũng là lựa chọn thay thế tuyệt vời thứ hai. Phải, PJ Halliday sẽ xuất hiện trước cửa nhà Michelle Cobb trên một chiếc limousine, dắt theo mấy đứa cháu, những đứa cháu mà có lẽ bà vẫn luôn hằng mong ước. Michelle chưa từng có con riêng, PJ đã mượn điện thoại của Sophie để đọc nốt phần còn lại trong bản cáo phó của Gene trên mạng, mấy dòng cuối mà ông đã bỏ sót. Gene Bartlett ra đi để lại người vợ Michelle Cobb và người bố vợ Ed Cobb, người từng làm chủ tiệm bánh ngọt ở Middleborough, ngay sát ranh giới thị trấn Pondville, cùng một vài cháu chắt họ hàng, nhưng không có con cái hay cháu ruột nào. PJ ngạc nhiên khi thấy bố của Michelle là ông Ed vẫn còn sống, tính ra chắc cụ phải hơn chín mươi tuổi rồi.
 
 “Xe limo,” ông bảo Sophie. “Màu đen nếu họ có sẵn.”
 

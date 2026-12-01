@@ -110,7 +110,7 @@ PJ mỉm cười nhớ lại. Một kiếp người khác. “Điều tuyệt v�
 
 “Gì thế, nhóc?”
 
-“Lúc chúng cháu về nhà, ông làm cho chúng cháu một cây kẹo mút nữa nhé?”
+“Lúc chúng cháu về nhà, ông làm cho chúng cháu một cái cây kẹo mút nữa nhé?”
 
 “Chắc chắn rồi. Đương nhiên là có rồi.”
 

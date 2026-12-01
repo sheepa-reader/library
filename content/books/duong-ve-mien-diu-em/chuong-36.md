@@ -38,7 +38,7 @@ PJ thực sự không biết mình tin điều gì về thế giới bên kia ha
 
 “Kiếp trước bố là con gì thế, bố?” Sophie hỏi, cảm thấy nhẹ nhõm hơn sau khi bố tiếp quản câu chuyện.
 
-PJ vuốt ve chú mèo đang nằm trên đùi mình. “À, ông nghĩ trong kiếp trước của chú ấy, Pancakes từng là một kẻ chăn dê ở Mông Cổ. Và ông tin rằng mình từng là một trong những con dê của chú mèo.”
+PJ vuốt ve chú mèo đang nằm trên đùi mình. “À, ông nghĩ trong kiếp trước của chú ấy, Pancakes từng là một người chăn dê ở Mông Cổ. Và ông tin rằng mình từng là một trong những con dê của chú mèo.”
 
 “Một con dê á?” Ollie vừa cười vừa hỏi. “Ông nghĩ mình từng là một con dê á?”
 

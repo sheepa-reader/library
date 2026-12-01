@@ -44,7 +44,7 @@ Sophie chạy vội đi tìm Luna.
 
 “Em đoán là có,” Luna đồng ý.
 
-Nhìn chung, mọi người đều nhận thấy Luna đón nhận sự thật khá bình thản, cái sự thật rằng Mark Stackpole là bố ruột nhưng vẫn không muốn nhận cô bé. Luna chẳng cần anh ta, chẳng cần người vợ tồi tệ cùng mấy đứa con ngốc nghếch của anh ta, khi cô bé đã có Sophie, người mà em có thể thực sự tin cậy, và có Ollie, người vẫn là em trai kiêm bạn thân nhất, dù hai chị em chỉ chung một nửa dòng máu. Cô bé còn có ông PJ, dì Michelle, chú mèo Pancakes cùng tất cả những người ở Tender Hearts, những người luôn khen cô bé thông minh, đáng yêu và sở hữu giọng hát rất hay.
+Nhìn chung, mọi người đều nhận thấy Luna đón nhận sự thật khá bình thản, cái sự thật rằng Mark Stackpole là bố ruột nhưng vẫn không muốn nhận cô bé. Luna chẳng cần anh ta, chẳng cần người vợ tồi tệ cùng mấy đứa con ngốc nghếch của anh ta, khi cô bé đã có Sophie, người mà cô bé có thể thực sự tin cậy, và có Ollie, người vẫn là em trai kiêm bạn thân nhất, dù hai chị em chỉ chung một nửa dòng máu. Cô bé còn có ông PJ, dì Michelle, chú mèo Pancakes cùng tất cả những người ở Tender Hearts, những người luôn khen cô bé thông minh, đáng yêu và sở hữu giọng hát rất hay.
 
 “Chúng mình vẫn là Sinh đôi Ireland chứ?” Ollie hỏi.
 

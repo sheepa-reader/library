@@ -2,7 +2,7 @@
 
 <p class="para-en">After Uncle PJ had closed the door between the rooms, Ollie was snoring nearly immediately, so Luna was left alone in the dark. She got out of the bed they were sharing, because once he’d wet the bed when they went to New Jersey and stayed in a hotel. She moved to the other queen bed, the empty one, where Uncle PJ had been sitting, and she tossed and turned for what felt like a really long time.</p>
 
-<p class="para-vi-sub">Sau khi ông PJ khép cánh cửa ngăn giữa hai căn phòng, Ollie ngáy khò khè gần như ngay lập tức, bỏ mặc Luna một mình trong bóng tối. Cô bé bò ra khỏi chiếc giường hai chị em đang nằm chung, bởi có lần cậu em từng tè dầm khi cả nhà đến New Jersey và ở lại khách sạn. Luna chuyển sang chiếc giường đôi còn lại, chiếc giường trống mà ông PJ vừa ngồi lúc nãy, rồi trằn trọc lăn lộn suốt một khoảng thời gian tưởng như dài dằng dặc.</p>
+<p class="para-vi-sub">Sau khi ông PJ khép cánh cửa ngăn giữa hai căn phòng, Ollie ngáy khò khè gần như ngay lập tức, bỏ mặc Luna một mình trong bóng tối. Cô bé bò ra khỏi chiếc giường hai chị em đang nằm chung, bởi có lần cậu em từng tè ra quần khi cả nhà đến New Jersey và ở lại khách sạn. Luna chuyển sang chiếc giường đôi còn lại, chiếc giường trống mà ông PJ vừa ngồi lúc nãy, rồi trằn trọc lăn lộn suốt một khoảng thời gian tưởng như dài dằng dặc.</p>
 
 <p class="para-en">There was a knock on the door.</p>
 

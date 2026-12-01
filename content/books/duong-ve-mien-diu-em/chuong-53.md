@@ -12,7 +12,7 @@ Chiếc xe dừng lại gần chỗ họ với một tiếng thở hắt nặng 
 
 “Cô xinh thật đấy,” Ollie nói với Christine Stackpole ngay khi cô bước đến gần.
 
-“Cảm ơn cháu,” Christine đáp.
+“Đúng vậy,” Christine đáp.
 
 “Cảm ơn cô vì đã cứu chúng cháu khỏi con cá sấu,” cậu bé nói thêm.
 
@@ -68,7 +68,7 @@ Vị luật sư bước lên trước, chìa bìa hồ sơ giấy vàng cùng c�
 
 “Tôi nghĩ đó không phải việc của chúng tôi,” Christine đáp. “Tụi nhỏ sẽ là con của ông cơ mà.”
 
-PJ đang lẩm nhẩm tính toán. Năm nghìn đô la một tháng. Dù họ không giàu có, nhưng chắc chắn vẫn xoay sở được. Tuy nhiên, biết đâu ông có thể vòi vĩnh thêm chút ít từ họ. “Bảy nghìn đô la một tháng,” ông nói. “Tụi nó có hai đứa cơ mà.”
+PJ đang lẩm nhẩm tính toán. Năm nghìn đô la một tháng. Dù họ không giàu có, nhưng chắc chắn vẫn xoay xở được. Tuy nhiên, biết đâu ông có thể vòi vĩnh thêm chút ít từ họ. “Bảy nghìn đô la một tháng,” ông nói. “Tụi nó có hai đứa cơ mà.”
 
 “Nhưng thằng bé đâu phải con của Mark.”
 

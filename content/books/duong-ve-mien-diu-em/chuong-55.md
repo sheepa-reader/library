@@ -8,7 +8,7 @@ Sophie tưởng tượng cô đang ngồi ở một chiếc bàn dã ngoại, b�
 
 Điện thoại của ai đó reo lên, và Sophie mở bừng mắt nhìn không gian xe buýt xung quanh. Cô chẳng thấy bình tĩnh hơn chút nào, và đó cũng chẳng phải một ký ức hữu ích gì. Mọi thứ vẫn tệ hại như trước.
 
-Nhưng chờ đã, lũ trẻ vẫn chưa ăn trưa vào ngày hôm đó. Không có chiếc bánh mì kẹp nào cả. Đã không có thời gian để ghé lại ăn trưa, họ đang vội vã đến buổi giao lưu gặp gỡ người hâm mộ. Đến giờ này, Ollie chắc đang mè nheo đòi ăn, và Luna sẽ phải xoay sở với điều đó. Sophie nhìn qua cửa sổ để xem liệu họ có thể dừng chân ở đâu để ăn uống. Cô cầu nguyện được nhìn thấy những vòm vàng của McDonald’s xuất hiện. Nếu chiếc xe buýt chạy ngang qua một tiệm McDonald’s, đó chắc chắn là nơi bọn trẻ đã tới. Ollie sẽ nằng nặc đòi vào, và Luna sẽ phải nhượng bộ để bắt cậu bé ngậm miệng lại.
+Nhưng chờ đã, lũ trẻ vẫn chưa ăn trưa vào ngày hôm đó. Không có chiếc bánh mì kẹp nào cả. Đã không có thời gian để ghé lại ăn trưa, họ đang vội vã đến buổi giao lưu gặp gỡ người hâm mộ. Đến giờ này, Ollie chắc đang mè nheo đòi ăn, và Luna sẽ phải xoay xở với điều đó. Sophie nhìn qua cửa sổ để xem liệu họ có thể dừng chân ở đâu để ăn uống. Cô cầu nguyện được nhìn thấy những vòm vàng của McDonald’s xuất hiện. Nếu chiếc xe buýt chạy ngang qua một tiệm McDonald’s, đó chắc chắn là nơi bọn trẻ đã tới. Ollie sẽ nằng nặc đòi vào, và Luna sẽ phải nhượng bộ để bắt cậu bé ngậm miệng lại.
 
 Bên ngoài xe buýt, trời bắt đầu đổ mưa.
 

@@ -28,7 +28,7 @@ PJ dịch người sang bên cạnh và ôm lấy Sophie vào lòng. Ông ôm ch
 
 Sophie trầm ngâm suy nghĩ. Nghe bố tự nhận lỗi về mình thật dễ chịu làm sao.
 
-Nhưng sâu thẳm trong lòng, Sophie cũng từng sợ hãi việc phải rời đi. Cô cảm thấy mình cần mẹ, và mẹ cũng cần cô. Vào thời điểm ấy, thật khó mà hình dung nổi cô có thể xoay sở ra sao khi ở một nơi cách xa nhà đến vậy. Bố cô không phải là người duy nhất bất ổn, bản thân Sophie cũng chẳng khá khẩm gì hơn. Mẹ chưa bao giờ muốn định hình Sophie là đứa con gái có người chị đã khuất, nhưng đương nhiên là cô vẫn mang cái mác đó.
+Nhưng sâu thẳm trong lòng, Sophie cũng từng sợ hãi việc phải rời đi. Cô cảm thấy mình cần mẹ, và mẹ cũng cần cô. Vào thời điểm ấy, thật khó mà hình dung nổi cô có thể xoay xở ra sao khi ở một nơi cách xa nhà đến vậy. Bố cô không phải là người duy nhất bất ổn, bản thân Sophie cũng chẳng khá khẩm gì hơn. Mẹ chưa bao giờ muốn định hình Sophie là đứa con gái có người chị đã khuất, nhưng đương nhiên là cô vẫn mang cái mác đó.
 
 “Làm sao để bố có thể bù đắp cho con đây?” bố cô hỏi.
 

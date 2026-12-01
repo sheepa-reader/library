@@ -134,7 +134,7 @@
 
 <p class="para-en">PJ saw Gene, and he was covered in blood, sitting next to a body on the ground, and PJ smiled at his friend and said: “Hi, Geney! You’re a little late!”</p>
 
-<p class="para-vi-sub">PJ nhìn thấy Gene khi người mình đang dính đầy máu và ngồi cạnh một cái xác nằm dưới đất, PJ mỉm cười với người bạn của mình rồi nói: “Chào Geney nhé! Cậu đến hơi muộn đấy!”</p>
+<p class="para-vi-sub">PJ nhìn thấy Gene khi người mình đang dính đầy máu và ngồi cạnh một thân người nằm bất động dưới đất, PJ mỉm cười với người bạn của mình rồi nói: “Chào Geney nhé! Cậu đến hơi muộn đấy!”</p>
 
 <p class="para-en">“What did Gene do?” Ollie asked.</p>
 

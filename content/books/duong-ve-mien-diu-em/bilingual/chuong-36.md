@@ -78,7 +78,7 @@
 
 <p class="para-en">PJ pet the cat in his lap. “Well, I think in his past life, Pancakes was a goat herder in Mongolia. And I believe I was one of his goats.”</p>
 
-<p class="para-vi-sub">PJ vuốt ve chú mèo đang nằm trên đùi mình. “À, ông nghĩ trong kiếp trước của chú ấy, Pancakes từng là một kẻ chăn dê ở Mông Cổ. Và ông tin rằng mình từng là một trong những con dê của chú mèo.”</p>
+<p class="para-vi-sub">PJ vuốt ve chú mèo đang nằm trên đùi mình. “À, ông nghĩ trong kiếp trước của chú ấy, Pancakes từng là một người chăn dê ở Mông Cổ. Và ông tin rằng mình từng là một trong những con dê của chú mèo.”</p>
 
 <p class="para-en">“A goat?” Ollie asked, laughing. “You think you were a goat?”</p>
 

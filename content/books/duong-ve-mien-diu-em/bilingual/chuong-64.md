@@ -90,7 +90,7 @@
 
 <p class="para-en">Luna took it well, for the most part, everyone thought, that Mark Stackpole was her real father, and still didn’t want her. Luna didn’t need him, or his terrible wife and stupid kids, not when she had Sophie, whom she could really count on, and Ollie, who was still her brother and her best friend, even if they were only half-related. And she had Uncle PJ and Aunt Michelle and Pancakes and all these people at Tender Hearts who said she was smart and delightful and a really good singer.</p>
 
-<p class="para-vi-sub">Nhìn chung, mọi người đều nhận thấy Luna đón nhận sự thật khá bình thản, cái sự thật rằng Mark Stackpole là bố ruột nhưng vẫn không muốn nhận cô bé. Luna chẳng cần anh ta, chẳng cần người vợ tồi tệ cùng mấy đứa con ngốc nghếch của anh ta, khi cô bé đã có Sophie, người mà em có thể thực sự tin cậy, và có Ollie, người vẫn là em trai kiêm bạn thân nhất, dù hai chị em chỉ chung một nửa dòng máu. Cô bé còn có ông PJ, dì Michelle, chú mèo Pancakes cùng tất cả những người ở Tender Hearts, những người luôn khen cô bé thông minh, đáng yêu và sở hữu giọng hát rất hay.</p>
+<p class="para-vi-sub">Nhìn chung, mọi người đều nhận thấy Luna đón nhận sự thật khá bình thản, cái sự thật rằng Mark Stackpole là bố ruột nhưng vẫn không muốn nhận cô bé. Luna chẳng cần anh ta, chẳng cần người vợ tồi tệ cùng mấy đứa con ngốc nghếch của anh ta, khi cô bé đã có Sophie, người mà cô bé có thể thực sự tin cậy, và có Ollie, người vẫn là em trai kiêm bạn thân nhất, dù hai chị em chỉ chung một nửa dòng máu. Cô bé còn có ông PJ, dì Michelle, chú mèo Pancakes cùng tất cả những người ở Tender Hearts, những người luôn khen cô bé thông minh, đáng yêu và sở hữu giọng hát rất hay.</p>
 
 <p class="para-en">“Are we still Irish twins?” Ollie asked.</p>
 

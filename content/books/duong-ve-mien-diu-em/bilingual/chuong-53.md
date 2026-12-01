@@ -26,7 +26,7 @@
 
 <p class="para-en">“Yes,” Christine said.</p>
 
-<p class="para-vi-sub">“Cảm ơn cháu,” Christine đáp.</p>
+<p class="para-vi-sub">“Đúng vậy,” Christine đáp.</p>
 
 <p class="para-en">“Thanks for saving us from the gator,” he added.</p>
 
@@ -138,7 +138,7 @@
 
 <p class="para-en">PJ was doing the math. Five thousand dollars a month. They wouldn’t be rich, but they could make it work. But maybe he could squeeze a little more out of them. “Seven thousand dollars a month,” he said. “There’s two of them.”</p>
 
-<p class="para-vi-sub">PJ đang lẩm nhẩm tính toán. Năm nghìn đô la một tháng. Dù họ không giàu có, nhưng chắc chắn vẫn xoay sở được. Tuy nhiên, biết đâu ông có thể vòi vĩnh thêm chút ít từ họ. “Bảy nghìn đô la một tháng,” ông nói. “Tụi nó có hai đứa cơ mà.”</p>
+<p class="para-vi-sub">PJ đang lẩm nhẩm tính toán. Năm nghìn đô la một tháng. Dù họ không giàu có, nhưng chắc chắn vẫn xoay xở được. Tuy nhiên, biết đâu ông có thể vòi vĩnh thêm chút ít từ họ. “Bảy nghìn đô la một tháng,” ông nói. “Tụi nó có hai đứa cơ mà.”</p>
 
 <p class="para-en">“But the boy isn’t Mark’s.”</p>
 

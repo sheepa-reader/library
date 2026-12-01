@@ -222,7 +222,7 @@
 
 <p class="para-en">“When we get home, will you make us a lollipop tree too?”</p>
 
-<p class="para-vi-sub">“Lúc chúng cháu về nhà, ông làm cho chúng cháu một cây kẹo mút nữa nhé?”</p>
+<p class="para-vi-sub">“Lúc chúng cháu về nhà, ông làm cho chúng cháu một cái cây kẹo mút nữa nhé?”</p>
 
 <p class="para-en">“Sure I will. Of course I will.”</p>
 

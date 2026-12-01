@@ -216,7 +216,7 @@ Vài phút sau, Ollie gõ cửa phòng tắm để kiểm tra chị gái, hoàn 
 
 Nhưng chẳng có tiếng phản hồi nào từ bên trong.
 
-“Này nhóc, đừng lo lắng gì cả nhé, làm ơn đấy. Đó là cây đàn của vợ cũ ông, sao ông lại phải giận cơ chứ?” PJ lên tiếng trấn an cô bé. “Cô ấy bỏ ông đi theo người đàn ông khác rồi. Cô ấy sẽ kết hôn vào mùa thu này. Này, cháu có muốn làm phù dâu không? Họ sẽ cần một cô phù dâu đấy.” PJ nghĩ rằng đề nghị đó có thể dụ được cô bé ra ngoài. Ông vẫn chưa hiểu rõ về Luna, chưa biết rằng Luna không phải là kiểu trẻ con thích làm phù dâu bao giờ.
+“Này nhóc, đừng lo lắng gì cả nhé, làm ơn đấy. Đó là cây đàn của vợ cũ ông, sao ông lại phải giận cơ chứ?” PJ lên tiếng trấn an cô bé. “Cô ấy bỏ ông đi theo người đàn ông khác rồi. Cô ấy sẽ kết hôn vào mùa thu này. Này, cháu có muốn làm cô bé rải hoa không? Họ sẽ cần một cô bé rải hoa đấy.” PJ nghĩ rằng đề nghị đó có thể dụ được cô bé ra ngoài. Ông vẫn chưa hiểu rõ về Luna, chưa biết rằng Luna không phải là kiểu trẻ con thích làm phù dâu bao giờ.
 
 “Luna, mở cửa cho em đi,” Ollie nài nỉ. “Làm ơn mở cửa cho em đi, Luna.”
 
