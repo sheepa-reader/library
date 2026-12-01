@@ -130,7 +130,7 @@ Tôi bật ngẩng đầu lên, hai mắt trợn trừng kinh ngạc.
 
   
 
-Tôi nhìn xuống tấm ảnh phạm nhân của hắn thêm một lần nữa, cố gắng lục lọi trong ký ức xem có sót lại chút manh mối nào không. Bất kỳ ký ức mơ hồ nào về cái tên Tyler Price. Dù sao Breaux Bridge cũng chỉ là một thị trấn nhỏ bé; nhưng nghĩ lại thì, ngày xưa tôi vốn dĩ đâu có nhiều bạn bè bè bạn gì.
+Tôi nhìn xuống tấm ảnh phạm nhân của hắn thêm một lần nữa, cố gắng lục lọi trong ký ức xem có sót lại chút manh mối nào không. Bất kỳ ký ức mơ hồ nào về cái tên Tyler Price. Dù sao Breaux Bridge cũng chỉ là một thị trấn nhỏ bé; nhưng nghĩ lại thì, ngày xưa tôi vốn dĩ đâu có nhiều bạn bè gì.
 
   
 

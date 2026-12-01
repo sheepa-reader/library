@@ -10,11 +10,11 @@ Mười giờ tối.
 
   
 
-Tôi cố mở to mắt nhưng tầm nhìn vẫn nhòe nhoẹt, đầu óc đau như búa bổ. Tôi nhớ lại chuyến đi đến nhà Daniel—người mẹ trong căn chòi đổ nát đó, mẩu tin báo kẹp giữa những trang sách. Bất chợt, cơn buồn nôn ập đến, tôi lết người khỏi giường, lao vào phòng tắm, bật nắp bồn cầu rồi nôn thốc nôn tháo. Chẳng có gì ngoài dịch vị vàng khè, đắng ngắt đang đốt cháy lưỡi tôi. Một sợi nước bọt dính dớp kéo dài từ cuống họng khiến tôi buồn nôn thêm lần nữa. Tôi quệt miệng bằng mu bàn tay rồi lảo đảo quay lại phòng ngủ, ngồi thụp xuống mép giường. Tôi với lấy cốc nước trên bàn, nhưng thấy nó đã đổ nghiêng, nước nhỏ giọt từ vành cốc xuống tấm thảm. Chắc hẳn điện thoại đã làm đổ nó. Thay vào đó, tôi cúi xuống nhặt điện thoại, nhấn nút bên cạnh để màn hình sáng lên.
+Tôi cố mở to mắt nhưng tầm nhìn vẫn nhòe nhoẹt, đầu óc đau như búa bổ. Tôi nhớ lại chuyến đi đến nhà Daniel, người mẹ trong căn chòi đổ nát đó, mẩu tin báo kẹp giữa những trang sách. Bất chợt, cơn buồn nôn ập đến, tôi lết người khỏi giường, lao vào phòng tắm, bật nắp bồn cầu rồi nôn thốc nôn tháo. Chẳng có gì ngoài dịch vị vàng khè, đắng ngắt đang đốt cháy lưỡi tôi. Một sợi nước bọt dính dớp kéo dài từ cuống họng khiến tôi buồn nôn thêm lần nữa. Tôi quệt miệng bằng mu bàn tay rồi lảo đảo quay lại phòng ngủ, ngồi thụp xuống mép giường. Tôi với lấy cốc nước trên bàn, nhưng thấy nó đã đổ nghiêng, nước nhỏ giọt từ vành cốc xuống tấm thảm. Chắc hẳn điện thoại đã làm đổ nó. Thay vào đó, tôi cúi xuống nhặt điện thoại, nhấn nút bên cạnh để màn hình sáng lên.
 
   
 
-Có vài cuộc gọi nhỡ từ Aaron, vài tin nhắn hỏi thăm. Trong tích tắc, tôi nhớ lại cảm giác cơ thể anh ta đè lên người mình. Đôi bàn tay anh ta trên cổ tay tôi, đôi môi anh ta trên cổ tôi. Chuyện chúng tôi làm là một sai lầm, nhưng tôi sẽ phải giải quyết việc đó sau. Tôi phải lướt qua những cuộc gọi nhỡ và tin nhắn còn lại—phần lớn là từ Shannon, vài tin từ Daniel. *Sao mình lại có nhiều cuộc gọi nhỡ thế này?* Tôi tự hỏi. Mới mười giờ thôi—tôi chỉ mới ngủ được tối đa bốn tiếng. Rồi tôi để ý đến ngày tháng trên màn hình.
+Có vài cuộc gọi nhỡ từ Aaron, vài tin nhắn hỏi thăm. Trong tích tắc, tôi nhớ lại cảm giác cơ thể anh ta đè lên người mình. Đôi bàn tay anh ta trên cổ tay tôi, đôi môi anh ta trên cổ tôi. Chuyện chúng tôi làm là một sai lầm, nhưng tôi sẽ phải giải quyết việc đó sau. Tôi phải lướt qua những cuộc gọi nhỡ và tin nhắn còn lại, phần lớn là từ Shannon, vài tin từ Daniel. *Sao mình lại có nhiều cuộc gọi nhỡ thế này?* Tôi tự hỏi. Mới mười giờ thôi, tôi chỉ mới ngủ được tối đa bốn tiếng. Rồi tôi để ý đến ngày tháng trên màn hình.
 
   
 
@@ -42,11 +42,11 @@ Tôi mở khóa điện thoại, đọc các tin nhắn, nỗi hoảng sợ bắ
 
   
 
-Tôi lướt đến tên Shannon và nhấn nút gọi, áp điện thoại vào tai. Rõ ràng họ đã phát hiện ra lời nói dối của tôi. Daniel chắc hẳn đã nhắn tin cho cô ấy như anh ta nói, dù tôi đã yêu cầu anh ta đừng làm vậy. Rồi, khi nhận ra tôi đã lừa cả hai, rằng tôi mất tích mà không có lời giải thích thỏa đáng về việc tôi đã đi đâu và ở với ai, sự hoảng loạn chắc hẳn đã ập đến. Nhưng lúc này, tôi chẳng còn quan tâm nữa. Tôi sẽ không về nhà với Daniel. Tôi cũng chưa tin rằng mình có thể tìm đến cảnh sát—Thám tử Thomas đã nói rõ rằng tôi phải tránh xa vụ điều tra này. Nhưng với bài báo và chiếc nhẫn đính hôn, cùng những hóa đơn từ nhà tù Angola và cuộc trò chuyện với mẹ Daniel, có lẽ lần này tôi có thể thu hút sự chú ý của họ. Có lẽ tôi có thể khiến họ lắng nghe.
+Tôi lướt đến tên Shannon và nhấn nút gọi, áp điện thoại vào tai. Rõ ràng họ đã phát hiện ra lời nói dối của tôi. Daniel chắc hẳn đã nhắn tin cho cô ấy như anh ta nói, dù tôi đã yêu cầu anh ta đừng làm vậy. Rồi, khi nhận ra tôi đã lừa cả hai, rằng tôi mất tích mà không có lời giải thích thỏa đáng về việc tôi đã đi đâu và ở với ai, sự hoảng loạn chắc hẳn đã ập đến. Nhưng lúc này, tôi chẳng còn quan tâm nữa. Tôi sẽ không về nhà với Daniel. Tôi cũng chưa tin rằng mình có thể tìm đến cảnh sát, Thám tử Thomas đã nói rõ rằng tôi phải tránh xa vụ điều tra này. Nhưng với bài báo và chiếc nhẫn đính hôn, cùng những hóa đơn từ nhà tù Angola và cuộc trò chuyện với mẹ Daniel, có lẽ lần này tôi có thể thu hút sự chú ý của họ. Có lẽ tôi có thể khiến họ lắng nghe.
 
   
 
-Rồi tôi sực nhớ ra: chiếc nhẫn đính hôn. Tôi đã tháo nó ra trong xe của Aaron, ném xuống sàn. Tôi không nghĩ mình đã nhặt nó lên. Tôi nhìn xuống bàn tay trống không rồi quay người, luồn ngón tay vào tấm chăn nhăn nhúm trên giường. Lòng bàn tay tôi chạm vào thứ gì đó cứng cứng, tôi lật tấm chăn ra—nhưng không phải chiếc nhẫn. Đó là thẻ tác nghiệp của Aaron, giấu trong lớp chăn ga. Trong chớp mắt, tôi thấy lại cảnh mình đang cởi cúc áo sơ mi của anh ta, kéo nó khỏi vai anh ta. Tôi nhặt nó lên, đưa lại gần. Tôi nhìn chằm chằm vào bức ảnh của anh ta và cho phép mình tự hỏi, dù chỉ một phút, liệu đêm qua có phải là một sai lầm hay không. Liệu có phải, trong một sự sắp đặt kỳ lạ của số phận, đây là cách chúng tôi được định sẵn để tìm thấy nhau.
+Rồi tôi sực nhớ ra: chiếc nhẫn đính hôn. Tôi đã tháo nó ra trong xe của Aaron, ném xuống sàn. Tôi không nghĩ mình đã nhặt nó lên. Tôi nhìn xuống bàn tay trống không rồi quay người, luồn ngón tay vào tấm chăn nhăn nhúm trên giường. Lòng bàn tay tôi chạm vào thứ gì đó cứng cứng, tôi lật tấm chăn ra, nhưng không phải chiếc nhẫn. Đó là thẻ tác nghiệp của Aaron, giấu trong lớp chăn ga. Trong chớp mắt, tôi thấy lại cảnh mình đang cởi cúc áo sơ mi của anh ta, kéo nó khỏi vai anh ta. Tôi nhặt nó lên, đưa lại gần. Tôi nhìn chằm chằm vào bức ảnh của anh ta và cho phép mình tự hỏi, dù chỉ một phút, liệu đêm qua có phải là một sai lầm hay không. Liệu có phải, trong một sự sắp đặt kỳ lạ của số phận, đây là cách chúng tôi được định sẵn để tìm thấy nhau.
 
   
 
@@ -74,7 +74,7 @@ Giọng cô ấy khàn đặc, như thể vừa súc miệng bằng đinh sắt.
 
   
 
-Một tiếng nấc nữa vang lên qua loa—lần này to hơn—và âm thanh đó khiến tôi giật bắn người, như thể cô ấy vừa tát tôi qua điện thoại. Tôi giơ tay ra, lắng nghe tiếng khóc nức nở ở đầu dây bên kia khi cô ấy cố gắng chắp vá những từ ngữ thành một câu hoàn chỉnh.
+Một tiếng nấc nữa vang lên qua loa, lần này to hơn, và âm thanh đó khiến tôi giật bắn người, như thể cô ấy vừa tát tôi qua điện thoại. Tôi giơ tay ra, lắng nghe tiếng khóc nức nở ở đầu dây bên kia khi cô ấy cố gắng chắp vá những từ ngữ thành một câu hoàn chỉnh.
 
   
 
@@ -158,7 +158,7 @@ Ngực tôi thắt lại. Anh ta đang rời đi. Anh ta đang bỏ trốn.
 
   
 
-*Anh yêu em,* anh ta nói. Nó nghe giống một tiếng thở dài hơn. *Nhiều hơn em tưởng.* Bản ghi âm kết thúc đột ngột, và tôi đứng chôn chân giữa phòng trọ, giọng Daniel vẫn còn văng vẳng xung quanh. *Sáng mai anh sẽ đi.* Tôi liếc nhìn đồng hồ báo thức lần nữa—giờ đã là mười giờ rưỡi.
+*Anh yêu em,* anh ta nói. Nó nghe giống một tiếng thở dài hơn. *Nhiều hơn em tưởng.* Bản ghi âm kết thúc đột ngột, và tôi đứng chôn chân giữa phòng trọ, giọng Daniel vẫn còn văng vẳng xung quanh. *Sáng mai anh sẽ đi.* Tôi liếc nhìn đồng hồ báo thức lần nữa, giờ đã là mười giờ rưỡi.
 
   
 

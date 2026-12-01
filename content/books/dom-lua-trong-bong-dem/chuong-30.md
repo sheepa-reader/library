@@ -258,7 +258,7 @@ Một cảm giác cay xè bỗng dâng lên nơi sống mũi, khóe mi tôi ng�
 
   
 
-Tôi cảm nhận một giọt nước mắt nóng hổi trào ra khỏi mi mắt, lăn dài trên gò má để lại một vệt mặn chát trước khi rơi tí tách xuống mũi giày của Cooper, tạo thành một đốm nước sẫm màu trên lớp da. Tôi cắn chặt môi dưới, dùng hết sức bình sinh kiềm chế những giọt lệ còn lại không tiếp tục tuôn rơi.
+Tôi cảm nhận một giọt nước mắt nóng hổi trào ra khỏi mi mắt, lăn dài trên gò má để lại một vệt mặn chát trước khi rơi xuống chân Cooper, để lại một đốm sẫm màu nhỏ. Tôi cắn chặt môi dưới, dùng hết sức bình sinh kiềm chế những giọt lệ còn lại không tiếp tục tuôn rơi.
 
   
 
@@ -314,7 +314,7 @@ Thế nhưng vượt lên trên cả sự kiệt quệ về thể xác, một n�
 
   
 
-Tôi với tay cầm lấy chiếc điện thoại, chạm nhẹ đầu ngón tay lên màn hình cho đến khi tấm hình nền sáng bừng lên. Thoạt đầu tôi định bấm gọi cho Daniel, thế nhưng rồi tâm trí tôi lại vẽ nên viễn cảnh anh đang vui vẻ dùng bữa tối sang trọng, khui thêm một chai vang đỏ đắt tiền tại một nhà hàng năm sao tráng lệ nào đó ở Lafayette, những tràng cười sảng khoái vang vọng khi anh đĩnh đạc đứng ra thanh toán toàn bộ hóa đơn cho các bác sĩ đối tác. Anh chắc chắn đang là tâm điểm tỏa sáng của buổi tiệc, luôn rôm rả trêu đùa và vỗ vai thân mật với mọi người. Ý nghĩ về sự hào nhoáng xa cách ấy chỉ càng khoét sâu thêm nỗi quạnh quẽ trong lòng tôi, thế nên tôi vuốt màn hình chuyển sang mở ứng dụng Danh bạ.
+Tôi với tay cầm lấy chiếc điện thoại, chạm nhẹ đầu ngón tay lên màn hình cho đến khi tấm hình nền sáng bừng lên. Thoạt đầu tôi định bấm gọi cho Daniel, thế nhưng rồi tâm trí tôi lại vẽ nên viễn cảnh anh đang vui vẻ dùng bữa tối sang trọng, khui thêm một chai vang đỏ đắt tiền tại một nhà hàng Ý năm sao nào đó, những tràng cười vang vọng khi anh khăng khăng gọi thêm một chai nữa. Anh chắc chắn đang là tâm điểm tỏa sáng của buổi tiệc, luôn rôm rả trêu đùa và vỗ vai thân mật với mọi người. Ý nghĩ về sự hào nhoáng xa cách ấy chỉ càng khoét sâu thêm nỗi quạnh quẽ trong lòng tôi, thế nên tôi vuốt màn hình chuyển sang mở ứng dụng Danh bạ.
 
   
 

@@ -178,7 +178,7 @@ Thế nhưng đôi tai tôi dường như không còn tiếp nhận nổi lời 
 
  
 
-Tôi đưa tay phủi nhẹ lớp bụi dày bám trên bìa sách, đăm đăm nhìn vào bức tượng đồng nổi tiếng hình cô bé chim ngây thơ, chiếc đầu khẽ nghiêng sang một bên như đang cất tiếng tra vấn tôi: *Tại sao?* Tôi run rẩy lướt những đầu ngón tay lên bề mặt bìa sách bóng loáng y hệt cái cách anh từng vuốt ve nó năm nào. Đoạn, tôi lật nghiêng cuốn sách sang một bên và chết lặng khi phát hiện ra một khe hở nhỏ cộm lên giữa các trang giấy, hệt như cái cách tấm danh thiếp của anh từng tạo nên một khe hở trong cuốn sách của tôi sau khi anh lén nhét sâu nó vào trong ruột sách.
+Tôi đưa tay phủi nhẹ lớp bụi dày bám trên bìa sách, đăm đăm nhìn vào bức tượng nổi tiếng hình cô bé ngây thơ, chiếc đầu khẽ nghiêng sang một bên như đang cất tiếng tra vấn tôi: *Tại sao?* Tôi run rẩy lướt những đầu ngón tay lên bề mặt bìa sách bóng loáng y hệt cái cách anh từng vuốt ve nó năm nào. Đoạn, tôi lật nghiêng cuốn sách sang một bên và chết lặng khi phát hiện ra một khe hở nhỏ cộm lên giữa các trang giấy, hệt như cái cách tấm danh thiếp của anh từng tạo nên một khe hở trong cuốn sách của tôi sau khi anh lén nhét sâu nó vào trong ruột sách.
 
  
 

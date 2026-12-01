@@ -74,7 +74,7 @@ Tôi lại đăm đăm nhìn anh một thoáng, ngỡ ngàng trước cái cách
 
   
 
-Tôi nhận ra chiếc xe quen thuộc của Cooper ngay khi chiếc xe của chúng tôi vừa rẽ bánh vào bãi đỗ của viện dưỡng lão; tôi bật mở cửa xe lao vội xuống đất ngay trước cả khi Daniel kịp gạt cần số về nấc đỗ, cắm đầu chạy thục mạng băng qua cánh cửa kính tự động của sảnh đón tiếp. Đôi tai tôi nghe rõ tiếng bước chân của Daniel đang rượt đuổi phía sau, tiếng đế giày thể thao miết ken két trên mặt sàn gạch hoa trong nỗ lực bắt kịp tôi, thế nhưng tôi không hề dừng lại chờ đợi. Tôi rẽ ngoặt sang bên phải, lao thẳng vào dãy hành lang dẫn về phòng bệnh của mẹ, lướt qua hàng loạt cánh cửa gỗ nứt nẻ, những thanh âm rì rầm hỗn độn phát ra từ màn hình tivi, tiếng radio cũ kỹ và tiếng lẩm bẩm vô hồn của các bệnh nhân già nua đang ngồi một mình. Ngay khi xô cửa bước chân vào phòng 424, bóng dáng đầu tiên đập vào mắt tôi chính là người anh trai, Cooper đang ngồi lặng lẽ bên mép giường bệnh.
+Tôi nhận ra chiếc xe quen thuộc của Cooper ngay khi chiếc xe của chúng tôi vừa rẽ bánh vào bãi đỗ của viện dưỡng lão; tôi bật mở cửa xe lao vội xuống đất ngay trước cả khi Daniel kịp gạt cần số về nấc đỗ, cắm đầu chạy thục mạng băng qua cánh cửa kính tự động của sảnh đón tiếp. Đôi tai tôi nghe rõ tiếng bước chân của Daniel đang rượt đuổi phía sau, tiếng đế giày thể thao miết ken két trên mặt sàn gạch hoa trong nỗ lực bắt kịp tôi, thế nhưng tôi không hề dừng lại chờ đợi. Tôi rẽ ngoặt sang bên phải, lao thẳng vào dãy hành lang dẫn về phòng bệnh của mẹ, lướt qua hàng loạt cánh cửa gỗ nứt nẻ, những thanh âm rì rầm hỗn độn phát ra từ màn hình tivi, tiếng radio cũ kỹ và tiếng lẩm bẩm vô hồn của các bệnh nhân già nua đang ngồi một mình. Ngay khi xô cửa bước chân vào phòng bệnh của mẹ, bóng dáng đầu tiên đập vào mắt tôi chính là người anh trai, Cooper đang ngồi lặng lẽ bên mép giường bệnh.
 
   
 
@@ -82,7 +82,7 @@ Tôi nhận ra chiếc xe quen thuộc của Cooper ngay khi chiếc xe của ch
 
   
 
-Tôi hốt hoảng quay sang nhìn mẹ, hai bờ mi của bà đang khép chặt bất động. Hình hài vốn đã gầy guộc khẳng khiu thuở nào giờ đây trông lại càng tiều tụy xơ xác đến thảm thương, tựa như bà vừa sụt mất vài cân chỉ trong vòng vỏn vẹn một tuần lễ ngắn ngủi. Cổ tay bà teo tóp mỏng manh đến mức ngỡ như chỉ cần một va chạm khẽ cũng đủ gãy đôi, hai bên gò má sụp xuống tạo thành hai hốc sâu hoắm phủ lên một lớp da xám xịt mỏng dính như giấy pơ-luya.
+Tôi hốt hoảng quay sang nhìn mẹ, hai bờ mi của bà đang khép chặt bất động. Hình hài vốn đã gầy guộc khẳng khiu thuở nào giờ đây trông lại càng tiều tụy xơ xác đến thảm thương, tựa như bà vừa sụt mất khoảng năm ký chỉ trong vòng vỏn vẹn một tuần lễ ngắn ngủi. Cổ tay bà teo tóp mỏng manh đến mức ngỡ như chỉ cần một va chạm khẽ cũng đủ gãy đôi, hai bên gò má sụp xuống tạo thành hai hốc sâu hoắm phủ lên một lớp da xám xịt mỏng dính như giấy pơ-luya.
 
   
 
@@ -122,7 +122,7 @@ Một tiếng động bất thình lình phát ra ngoài hành lang cắt ngang 
 
   
 
-“Đội ngũ y tế chúng tôi vốn có đầy đủ phác đồ chuyên môn để xử lý những ca bệnh chuyển biến tâm lý tương tự; như cô làm việc trong ngành y cũng thấu hiểu, hiện tượng suy kiệt từ chối ăn uống này diễn ra khá phổ biến ở những bệnh nhân cao tuổi sống thực vật,” Bác sĩ Glenn tiếp tục giải thích, ánh mắt ông tế nhị liếc qua lại giữa Daniel và hai anh em tôi. “Thế nhưng nếu tình trạng suy kiệt này tiếp tục kéo dài thêm vài ngày nữa, chúng tôi bắt buộc phải làm thủ tục chuyển viện khẩn cấp đưa bà sang Bệnh viện Đa khoa Baton Rouge để can thiệp hồi sức tích cực.”
+“Đội ngũ y tế chúng tôi vốn có đầy đủ phác đồ chuyên môn để xử lý những ca bệnh chuyển biến tâm lý tương tự; như cô làm việc trong ngành y cũng thấu hiểu, hiện tượng suy kiệt từ chối ăn uống này diễn ra khá phổ biến ở những bệnh nhân cao tuổi,” Bác sĩ Glenn tiếp tục giải thích, ánh mắt ông tế nhị liếc qua lại giữa Daniel và hai anh em tôi. “Thế nhưng nếu tình trạng suy kiệt này tiếp tục kéo dài thêm vài ngày nữa, chúng tôi bắt buộc phải làm thủ tục chuyển viện khẩn cấp đưa bà sang Bệnh viện Đa khoa Baton Rouge để can thiệp hồi sức tích cực.”
 
   
 
@@ -130,7 +130,7 @@ Một tiếng động bất thình lình phát ra ngoài hành lang cắt ngang 
 
   
 
-“Xét về các chỉ số sinh hóa và thực thể, cơ thể bà hoàn toàn không phát sinh bệnh lý cấp tính nào. Các kết quả xét nghiệm không ghi nhận bất kỳ khối u hay tổn thương mới nào có thể dẫn đến chứng chán ăn đột ngột này. Tóm lại là phía chuyên môn chúng tôi hoàn toàn bất lực; và trong suốt bao năm tháng bà được gửi gắm chăm sóc tại đây, đội ngũ y tế chưa từng ghi nhận tiền lệ tương tự ở bà.”
+“Xét về các chỉ số sinh hóa và thực thể, cơ thể bà hoàn toàn không phát sinh bệnh lý cấp tính nào. Không có bất kỳ bệnh lý thực thể nào mà chúng tôi có thể xác định để lý giải cho chứng chán ăn này. Tóm lại là phía chuyên môn chúng tôi hoàn toàn bất lực; và trong suốt bao năm tháng bà được gửi gắm chăm sóc tại đây, đội ngũ y tế chưa từng ghi nhận tiền lệ tương tự ở bà.”
 
   
 
@@ -142,7 +142,7 @@ Tôi cúi đầu nhìn trân trân vào gương mặt mẹ thêm một lần n�
 
   
 
-Tôi quay sang liếc nhìn Cooper, tuyệt vọng tìm kiếm một câu trả lời nơi anh. Suốt trọn vẹn những năm tháng ấu thơ đầy giông bão, tôi luôn tìm thấy mọi câu trả lời trấn an mà mình cần nơi nét mặt của người anh trai. Trong cái nhếch mép kín đáo mỗi khi anh cố nén một nụ cười ấm áp, hay cái cách má anh khẽ lúm đồng tiền mỗi khi anh nhai nhai cơ miệng lúc trầm ngâm suy tính. Chỉ có một lần duy nhất trong đời tôi nhớ là mình chỉ nhận lại được một cái nhìn hoàn toàn trống rỗng từ anh; một lần duy nhất khi tôi quay sang nhìn Cooper và bàng hoàng nhận thức được, với một nỗi khiếp đảm tột cùng trào dâng trong huyết quản, rằng ngay cả người anh trai mạnh mẽ này cũng hoàn toàn bất lực không thể cứu giúp, rằng trên cõi đời này chẳng còn một ai đủ sức dang tay cứu vớt chúng tôi nữa. Đó chính là cái buổi sáng định mệnh trong phòng khách ngôi nhà cũ năm nào, khi hai anh em ngồi khoanh chân bên nhau trên sàn gỗ, đôi mắt được soi rọi bởi ánh sáng xanh ma quái phát ra từ màn hình tivi, câm lặng lắng nghe lời trần tình của cha về con quỷ bóng đêm đang gặm nhấm linh hồn ông, tiếng còng số tám lách cách nơi cổ chân, và giọt nước mắt trơ trẽn lăn xuống làm hoen ố trang sổ tay pháp lý của ông.
+Tôi quay sang liếc nhìn Cooper, tuyệt vọng tìm kiếm một câu trả lời nơi anh. Suốt trọn vẹn những năm tháng ấu thơ đầy giông bão, tôi luôn tìm thấy mọi câu trả lời trấn an mà mình cần nơi nét mặt của người anh trai. Trong cái nhếch mép kín đáo mỗi khi anh cố nén một nụ cười ấm áp, hay cái cách má anh khẽ lúm đồng tiền mỗi khi anh nhai nhai cơ miệng lúc trầm ngâm suy tính. Chỉ có một lần duy nhất trong đời tôi nhớ là mình chỉ nhận lại được một cái nhìn hoàn toàn trống rỗng từ anh; một lần duy nhất khi tôi quay sang nhìn Cooper và bàng hoàng nhận thức được, với một nỗi khiếp đảm tột cùng trào dâng trong huyết quản, rằng ngay cả người anh trai mạnh mẽ này cũng hoàn toàn bất lực không thể cứu giúp, rằng trên cõi đời này chẳng còn một ai đủ sức dang tay cứu vớt chúng tôi nữa. Đó chính là cái buổi sáng định mệnh trong phòng khách ngôi nhà cũ năm nào, khi hai anh em ngồi khoanh chân bên nhau trên sàn gỗ, đôi mắt được soi rọi bởi ánh sáng xanh ma quái phát ra từ màn hình tivi, câm lặng lắng nghe lời trần tình của cha về con quỷ bóng đêm đang gặm nhấm linh hồn ông, tiếng xiềng chân lách cách, và giọt nước mắt trơ trẽn lăn xuống làm hoen ố trang sổ tay pháp lý của ông.
 
   
 

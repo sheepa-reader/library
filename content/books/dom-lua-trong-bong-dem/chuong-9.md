@@ -506,7 +506,7 @@ Tôi quyết định chôn chặt bí mật này trong lòng, không muốn anh 
 
   
 
-Tôi mỉm cười đáp lại, nhấc ly vang lên ngang cằm làm điệu chào. Câu khẩu ngữ đồng dao thuở ấu thơ thốt ra từ miệng người anh trai sắp bước sang tuổi trung niên chưa bao giờ phai nhạt, dẫu nó gợi lên một cảm giác có phần lệch nhịp khi nghe những từ ngữ con trẻ vang lên bằng chất giọng trầm đục phong trần, kéo tuột tôi trở về những thập niên xưa cũ, cái thời cuộc sống của hai đứa còn trong trẻo, êm đềm và tự do tự tại. Thế nhưng đồng thời, câu nói ấy lại hợp cảnh đến nhói lòng, bởi lẽ thế giới ngây thơ của hai anh em tôi dường như đã vĩnh viễn ngừng quay kể từ cái mùa hè hai mươi năm về trước. Chúng tôi bị giam cầm trong dòng thời gian đóng băng ấy, mãi mãi là những đứa trẻ tật nguyền tâm lý. Hệt như số phận của những cô gái xấu số năm nào.
+Tôi mỉm cười đáp lại, nhấc ly vang lên ngang cằm làm điệu chào. Câu khẩu ngữ đồng dao thuở ấu thơ thốt ra từ miệng người anh trai sắp bước sang tuổi trung niên chưa bao giờ phai nhạt, dẫu nó gợi lên một cảm giác có phần lệch nhịp khi nghe những từ ngữ con trẻ vang lên bằng chất giọng thiếu niên năm nào, kéo tuột tôi trở về những thập niên xưa cũ, cái thời cuộc sống của hai đứa còn trong trẻo, êm đềm và tự do tự tại. Thế nhưng đồng thời, câu nói ấy lại hợp cảnh đến nhói lòng, bởi lẽ thế giới ngây thơ của hai anh em tôi dường như đã vĩnh viễn ngừng quay kể từ cái mùa hè hai mươi năm về trước. Chúng tôi bị giam cầm trong dòng thời gian đóng băng ấy, mãi mãi là những đứa trẻ tật nguyền tâm lý. Hệt như số phận của những cô gái xấu số năm nào.
 
   
 

@@ -170,7 +170,7 @@ Khóe mắt tôi cay xè. Cả đời này tôi chưa từng tìm được câu 
 
   
 
-“Vậy nên khi em kể lại đêm ông ấy bị cảnh sát giải đi, về việc ông không hề chống cự, không hề có ý định chạy trốn,” Daniel rướn người lại gần, lông mày nhướng lên với hy vọng mong manh rằng tôi sẽ tự mình vỡ lẽ. Rằng tôi sẽ tự chắp nối được sự thật nghiệt ngã này, để ngòi nổ phát ra ngay trong tâm trí tôi thay vì phải thốt ra từ chính miệng anh. “Và cái cách mà trước lúc bị áp giải ra xe, ông chỉ ngoái lại thì thào đúng ba từ ấy.”
+“Vậy nên khi em kể lại đêm ông ấy bị cảnh sát giải đi, về việc ông không hề chống cự, không hề có ý định chạy trốn,” Daniel rướn người lại gần, lông mày nhướng lên với hy vọng mong manh rằng tôi sẽ tự mình vỡ lẽ. Rằng tôi sẽ tự chắp nối được sự thật nghiệt ngã này, để ngòi nổ phát ra ngay trong tâm trí tôi thay vì phải thốt ra từ chính miệng anh. “Và cái cách mà trước lúc bị áp giải ra xe, ông chỉ ngoái lại thì thào hai từ ấy.”
 
   
 
@@ -182,7 +182,7 @@ Bố đang tha thiết dặn dò, đang van xin anh trai tôi:
 
   
 
-*Hãy sống làm người tốt.*
+*Cư xử cho tốt.*
 
   
 
@@ -258,4 +258,4 @@ Tôi mở miệng, để cho từng thanh âm sắc lạnh tự do tuôn ra:
 
   
 
-“Đôi khi con nghĩ, thứ bóng tối đó chính là quỷ dữ.”
+“Đôi khi tôi nghĩ, thứ đó chính là quỷ dữ.”

@@ -2,9 +2,9 @@
 
 CHÚ THÍCH
 
-  1 •  Friedrich Nietzsche: Triết gia người Đức thế kỷ 19, nổi tiếng với các lý thuyết triết học như “Siêu nhân” (Übermensch), ý chí quyền lực, và sự phê phán tôn giáo truyền thống.
+  1 • MFA (Master of Fine Arts): Bằng Thạc sĩ Mỹ thuật, văn bằng sau đại học phổ biến tại Hoa Kỳ dành cho các ngành nghệ thuật thị giác, biểu diễn và viết sáng tạo.
 
-  2 • Southern Gothic: Một nhánh của văn học Gothic Mỹ, lấy bối cảnh miền Nam Hoa Kỳ và sử dụng các yếu tố u uất, lập dị hoặc kỳ bí để phản ánh những vấn đề sâu xa của xã hội.
+  2 • Friedrich Nietzsche: Triết gia người Đức thế kỷ 19, nổi tiếng với các lý thuyết triết học như “Siêu nhân” (Übermensch), ý chí quyền lực, và sự phê phán tôn giáo truyền thống.
 
   3 • Chuỗi hạt Mân Côi (Rosary): Một chuỗi hạt được các tín hữu Công giáo sử dụng làm phương tiện đếm kinh trong các nghi thức cầu nguyện tuần hoàn kính Đức Mẹ Maria.
 
@@ -44,7 +44,7 @@ CHÚ THÍCH
 
   21 • New Orleans: Thành phố lớn nhất và là cảng biển lớn của tiểu bang Louisiana, nổi tiếng thế giới nhờ di sản văn hóa đa dạng, âm nhạc Jazz độc đáo, ẩm thực Creole phong phú và lễ hội đường phố Mardi Gras.
 
-  22 • Mississippi: Con sông lớn thứ hai tại Hoa Kỳ xét về lưu vực và chiều dài, chảy dọc từ bang Minnesota đổ ra vịnh Mexico, đóng vai trò huyết mạch trong lịch sử và giao thương nước Mỹ.
+  22 • Mississippi: Một tiểu bang nằm ở vùng Đông Nam Hoa Kỳ, giáp ranh trực tiếp với bang Louisiana về phía tây và phía nam, thủ phủ là thành phố Jackson.
 
   23 • Blistex: Thương hiệu nổi tiếng toàn cầu của Mỹ chuyên sản xuất các sản phẩm y tế và dưỡng ẩm để chăm sóc, bảo vệ môi.
 

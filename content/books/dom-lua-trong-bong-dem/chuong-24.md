@@ -78,7 +78,7 @@ Có lẽ trên thân xác nạn nhân còn cài cắm những manh mối đặc 
 
   
 
-Bầu không khí bên trong khoang xe lúc này ngột ngạt và nóng hầm hập gần ba mươi độ C, thế nhưng chẳng hiểu sao chân lông gà trên khắp cánh tay tôi vẫn dựng đứng vì ớn lạnh. Tôi tra chìa nổ máy, để mặc cho luồng gió lạnh từ điều hòa thốc thẳng vào mặt làm tung bay mái tóc rối bời. Ánh mắt tôi vô thức liếc sang hộc đựng đồ phía trước ghế phụ, sực nhớ ra lọ thuốc Xanax mà mình đã lấy trộm vào tuần trước. Tôi mường tượng lại cảm giác đặt viên thuốc đắng ngắt lên đầu lưỡi, vị chát tê dại nơi cuống họng trước khi hoạt chất an thần ngấm sâu vào huyết quản, làm giãn từng thớ cơ đang căng cứng và ru ngủ tâm trí đang gào thét của tôi. Tôi vội vã bật nắp hộc đồ, lọ nhựa màu cam lập tức lăn lộc cộc ra phía trước. Tôi chộp lấy nó, xoay vần chiếc lọ trong lòng bàn tay. Vặn mở nắp rồi trút một viên thuốc nhỏ màu trắng vào lòng bàn tay.
+Bầu không khí bên trong khoang xe lúc này ngột ngạt và nóng hầm hập gần ba mươi độ C, thế nhưng chẳng hiểu sao lông tay tôi vẫn dựng đứng vì ớn lạnh. Tôi tra chìa nổ máy, để mặc cho luồng gió lạnh từ điều hòa thốc thẳng vào mặt làm tung bay mái tóc rối bời. Ánh mắt tôi vô thức liếc sang hộc đựng đồ phía trước ghế phụ, sực nhớ ra lọ thuốc Xanax mà mình đã lấy trộm vào tuần trước. Tôi mường tượng lại cảm giác đặt viên thuốc đắng ngắt lên đầu lưỡi, vị chát tê dại nơi cuống họng trước khi hoạt chất an thần ngấm sâu vào huyết quản, làm giãn từng thớ cơ đang căng cứng và ru ngủ tâm trí đang gào thét của tôi. Tôi vội vã bật nắp hộc đồ, lọ nhựa màu cam lập tức lăn lộc cộc ra phía trước. Tôi chộp lấy nó, xoay vần chiếc lọ trong lòng bàn tay. Vặn mở nắp rồi trút một viên thuốc nhỏ màu trắng vào lòng bàn tay.
 
   
 

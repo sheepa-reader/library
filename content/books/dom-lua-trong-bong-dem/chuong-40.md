@@ -58,7 +58,7 @@ Một giọng đàn bà bất ngờ the thé vang lên từ bên trong nhà, the
 
   
 
-“Phóng viên của cái tờ báo quái quỷ gì cơ?” người phụ nữ hỏi lại, đôi mắt sắc lẹm đảo qua đảo lại đầy cảnh giác giữa Aaron và tôi. Ánh mắt bà ta dừng lại trân trân trên khuôn mặt tôi suốt vài giây, vầng trán nhăn nheo nhíu chặt lại làm lộ rõ một vệt bóng tím sẫm kỳ dị hiện lên bên cánh mũi phải. Đôi tròng mắt bà ta vàng vọt và đục ngầu, tựa như ngay cả tuyến lệ cũng đã bị tàn phá nặng nề bởi làn khói độc nicotine lưu cữu trong căn nhà. “Cậu bảo cậu làm việc cho báo chí à?”
+“Phóng viên của cái tờ báo quái quỷ gì cơ?” người phụ nữ hỏi lại, đôi mắt sắc lẹm đảo qua đảo lại đầy cảnh giác giữa Aaron và tôi. Ánh mắt bà ta dừng lại trân trân trên khuôn mặt tôi suốt vài giây, vầng trán nhăn nheo nhíu chặt lại làm lộ rõ một vệt bóng tím sẫm kỳ dị hiện lên bên cánh mũi phải. Đôi tròng mắt bà ta sền sệt và vàng ệch như dung dịch tẩy rửa Goo Gone, tựa như ngay cả tuyến lệ cũng đã bị tàn phá nặng nề bởi làn khói độc nicotine lưu cữu trong căn nhà. “Cậu bảo cậu làm việc cho báo chí à?”
 
   
 
@@ -90,7 +90,7 @@ Hai chúng tôi nối gót bước vào bên trong, và sự bừa bộn nhơ nh
 
   
 
-“Ngồi tạm xuống đó đi,” bà ta chỉ tay về phía chiếc ghế sofa dài. Aaron và tôi đưa mắt nhìn nhau đầy ái ngại trong tích tắc, rồi cùng nhìn xuống chiếc ghế nỉ bụi bặm, chật vật tìm kiếm một khoảng vải trống hiếm hoi không bị vùi lấp dưới đống báo cũ và quần áo cáu bẩn. Tôi quyết định ngồi đại xuống một mép ghế, tiếng giấy báo vụn nát kêu rào rạo dưới sức nặng cơ thể tôi nghe lớn một cách bất thường giữa gian phòng tĩnh mịch. Bà ta kéo chiếc ghế gỗ ngồi đối diện với chiếc bàn trà bừa bộn rồi với tay lấy một bao thuốc lá trên mặt bàn (dường như trong căn nhà này bao thuốc lá vứt vương vãi ở khắp mọi ngóc ngách tựa như những chiếc kính lão của người già), rút một điếu thuốc đưa lên kẹp giữa đôi môi mỏng dính nhợt nhạt. Bà ta quẹt bánh xe bật lửa ga, châm lửa rồi rít một hơi thật sâu đầy thèm khát trước khi phả thẳng một luồng khói xám xịt cay xè về phía hai chúng tôi. “Nào, hai người muốn đào bới điều gì ở tôi?”
+“Ngồi tạm xuống đó đi,” bà ta chỉ tay về phía chiếc ghế sofa dài. Aaron và tôi đưa mắt nhìn nhau đầy ái ngại trong tích tắc, rồi cùng nhìn xuống chiếc ghế nỉ bụi bặm, chật vật tìm kiếm một khoảng vải trống hiếm hoi không bị vùi lấp dưới đống báo cũ và quần áo cáu bẩn. Tôi quyết định ngồi đại xuống một mép ghế, tiếng giấy báo vụn nát kêu rào rạo dưới sức nặng cơ thể tôi nghe lớn một cách bất thường giữa gian phòng tĩnh mịch. Bà ta kéo chiếc ghế gỗ ngồi đối diện với chiếc bàn trà bừa bộn rồi với tay lấy một cây thuốc lá trên mặt bàn (dường như trong căn nhà này các cây thuốc lá vứt vương vãi ở khắp mọi ngóc ngách tựa như những chiếc kính lão của người già), rút một điếu thuốc đưa lên kẹp giữa đôi môi mỏng dính nhợt nhạt. Bà ta quẹt bánh xe bật lửa ga, châm lửa rồi rít một hơi thật sâu đầy thèm khát trước khi phả thẳng một luồng khói xám xịt cay xè về phía hai chúng tôi. “Nào, hai người muốn đào bới điều gì ở tôi?”
 
   
 

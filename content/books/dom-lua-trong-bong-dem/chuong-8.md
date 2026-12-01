@@ -250,7 +250,7 @@ Tôi mỉm cười nhìn cô bé, quan sát thói quen vô thức quấn lọn t
 
  
 
-“Trốn nhà đi chơi đêm,” Shannon đảo tròn mắt. “Bọn tớ bắt quả tang quả tang con bé đang trèo qua cửa sổ phòng ngủ lúc nửa đêm. Nó còn bện cả một sợi dây thừng bằng ga trải giường nữa chứ, hệt như trong mấy bộ phim quái đản. Không ngã gãy cổ là may phúc ba đời rồi.”
+“Trốn nhà đi chơi đêm,” Shannon đảo tròn mắt. “Bọn tớ bắt quả tang con bé đang trèo qua cửa sổ phòng ngủ lúc nửa đêm. Nó còn bện cả một sợi dây thừng bằng ga trải giường nữa chứ, hệt như trong mấy bộ phim quái đản. Không ngã gãy cổ là may phúc ba đời rồi.”
 
  
 
@@ -346,7 +346,7 @@ Tôi bật cười khúc khích. Lúc này hai chúng tôi đã bước ra tới
 
  
 
-“Tôi chuẩn bị mở phòng khám tư. Tôi là nhà tâm lý học lâm sàng.”
+“Tôi chuẩn bị mở phòng khám tư. Tôi là bác sĩ tâm lý y khoa.”
 
  
 

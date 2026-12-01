@@ -146,7 +146,7 @@ Một cơn buồn nôn tởm lợm cuộn trào nơi cuống họng tôi. Tôi c
 
   
 
-“Không hề,” tôi lắc đầu dứt khoát. “Tôi mới chỉ vừa kê đơn thử nghiệm cho con bé một liều lượng rất nhỏ vào chiều thứ Sáu hôm đó. Thế nhưng chắc chắn con bé chưa kịp uống viên nào.”
+“Không hề,” tôi lắc đầu dứt khoát. “Tôi mới chỉ kê đơn cho con bé thôi. Nhưng con bé chưa kịp uống viên nào cả.”
 
   
 

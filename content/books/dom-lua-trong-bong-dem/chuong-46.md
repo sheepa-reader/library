@@ -110,11 +110,11 @@ Lời nói nghẹn lại. Tôi sực nhớ lại trình tự của đêm hôm �
 
   
 
-Tôi nhớ lại buổi sáng khi mình tỉnh giấc, một ngày sau đó, lúc Aaron đã rời đi tự bao giờ. Tôi gọi cho Shannon, nghe tiếng con bé nấc nghẹn trong nước mắt.
+Tôi nhớ lại buổi sáng khi mình tỉnh giấc, một ngày sau đó, lúc Aaron đã rời đi tự bao giờ. Tôi gọi cho Shannon, nghe tiếng chị ấy nấc nghẹn trong nước mắt.
 
   
 
-*Riley mất tích rồi chị ơi.*
+*Riley mất tích rồi em ơi.*
 
   
 
@@ -166,7 +166,11 @@ Hắn đứng chết trân, im lặng như tờ. Toát ra từ con người hắ
 
   
 
-“Tôi chẳng là ai cả,” cuối cùng hắn mở miệng. “Những chuyện này là do cô làm đấy à?”
+“Tôi chẳng là ai cả,” cuối cùng hắn nói.
+
+  
+
+“Chính anh đã làm chuyện này sao?”
 
   
 
@@ -254,7 +258,7 @@ Tôi nhớ lại cách mình đã kết liễu đời ông ta. Trong tâm tưở
 
   
 
-Tiếng súng xé toạc màn đêm trước cả khi mắt tôi kịp định hình, trước khi não bộ kịp nhận thức xem mình vừa làm gì. Mọi thứ diễn ra tựa hồ như tôi đang đứng ngoài chứng kiến một kẻ khác hành động: cánh tay tôi vung ra từ miệng túi xách, khẩu súng ngắn siết chặt trong lòng bàn tay. Một phát súng khô khốc nổ vang như pháo tết, cổ tay tôi giật nảy ngược về sau. Một tia lửa lóe lên chói lòa trong bóng tối, chân hắn loạng choạng giật lùi trên nền sàn gỗ. Hắn sững sờ cúi nhìn vũng máu đỏ tươi đang loang nhanh trên bụng, rồi ngước nhìn tôi bằng ánh mắt bàng hoàng, chết lặng. Ánh trăng lạnh lẽo rọi thẳng vào đôi mắt hắn, dại đi và lạc thần. Đôi môi ướt đẫm máu đỏ từ từ hé mở như cố trăn trối điều gì.
+Tiếng súng xé toạc màn đêm trước cả khi mắt tôi kịp định hình, trước khi não bộ kịp nhận thức xem mình vừa làm gì. Mọi thứ diễn ra tựa hồ như tôi đang đứng ngoài chứng kiến một kẻ khác hành động: cánh tay tôi vung ra từ miệng túi xách, khẩu súng ngắn siết chặt trong lòng bàn tay. Một phát súng khô khốc nổ vang như pháo, cổ tay tôi giật nảy ngược về sau. Một tia lửa lóe lên chói lòa trong bóng tối, chân hắn loạng choạng giật lùi trên nền sàn gỗ. Hắn sững sờ cúi nhìn vũng máu đỏ tươi đang loang nhanh trên bụng, rồi ngước nhìn tôi bằng ánh mắt bàng hoàng, chết lặng. Ánh trăng lạnh lẽo rọi thẳng vào đôi mắt hắn, dại đi và lạc thần. Đôi môi ướt đẫm máu đỏ từ từ hé mở như cố trăn trối điều gì.
 
   
 

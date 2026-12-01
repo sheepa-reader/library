@@ -22,7 +22,7 @@ Tôi chết trân nhìn ông ta thêm một nhịp nữa, chớp chớp mắt li
 
   
 
-Tôi đưa mắt liếc qua bờ vai vạm vỡ của ông ta, nhìn về phía chiếc xe bán tải đang đỗ nơi lối đi lát đá trước hiên, bên sườn xe có in logo quen thuộc của Công ty TNHH Hệ thống An ninh Alarm. Hóa ra Daniel đã chủ động bấm máy gọi cho bên họ ngay khi vừa bước lên xe hơi rời khỏi nhà, một cử chỉ ngọt ngào đầy thiện chí và quan tâm, thế nhưng vô tình lại dẫn lối cho con quái vật Bert Rhodes tiến thẳng đến tận hang ổ của tôi. Daniel hoàn toàn không hề hay biết rằng anh vừa tự tay đẩy vị hôn thê của mình vào một tình thế ngàn cân treo sợi tóc. Tôi nhìn trân trân vào người đàn ông bước ra từ dĩ vãng tang thương này, người lúc này đang kiên nhẫn nấn ná trước bậc thềm nhà tôi, nhã nhặn chờ đợi được chủ nhà mở lời mời bước vào trong. Một sự thật chấn động bỗng bừng sáng trong tâm trí tôi.
+Tôi đưa mắt liếc qua bờ vai vạm vỡ của ông ta, nhìn về phía chiếc xe đang đỗ nơi lối đi trước nhà, bên sườn xe có in logo của *Hệ thống An ninh Alarm*. Hóa ra Daniel đã chủ động bấm máy gọi cho bên họ ngay khi vừa bước lên xe hơi rời khỏi nhà, một cử chỉ ngọt ngào đầy thiện chí và quan tâm, thế nhưng vô tình lại dẫn lối cho con quái vật Bert Rhodes tiến thẳng đến tận hang ổ của tôi. Daniel hoàn toàn không hề hay biết rằng anh vừa tự tay đẩy vị hôn thê của mình vào một tình thế ngàn cân treo sợi tóc. Tôi nhìn trân trân vào người đàn ông bước ra từ dĩ vãng tang thương này, người lúc này đang kiên nhẫn nấn ná trước bậc thềm nhà tôi, nhã nhặn chờ đợi được chủ nhà mở lời mời bước vào trong. Một sự thật chấn động bỗng bừng sáng trong tâm trí tôi.
 
   
 
@@ -102,7 +102,7 @@ Bất thình lình, một nỗi khiếp sợ mới lại ùa đến bóp nghẹt
 
   
 
-Tôi đón lấy tập bìa kẹp hồ sơ rồi nhìn trân trân vào tờ đơn đặt hàng trong khi bóng dáng ông ta rảo bước ra sân tiến về phía chiếc xe bán tải. Rõ ràng tôi tuyệt đối không thể đặt bút ký tên thật của mình vào đây. Cái tên thật đầy vết nhơ ấy chắc chắn sẽ khiến ông ta giật mình nhận ra ngay tắp lự. Vì vậy, tôi quyết định ký tên là Elizabeth Briggs, dùng tên đệm của mình ghép với họ của Daniel, rồi trao trả lại tập hồ sơ cho ông ta ngay khi ông ta xách thùng đồ nghề bước trở vào trong. Tôi lặng lẽ quan sát ánh mắt ông ta lướt qua nét chữ ký của mình trước khi tôi lùi bước quay trở lại chiếc ghế sofa.
+Tôi đón lấy tập bìa kẹp hồ sơ rồi nhìn trân trân vào tờ đơn đặt hàng trong khi bóng dáng ông ta rảo bước ra sân tiến về phía chiếc xe. Rõ ràng tôi tuyệt đối không thể đặt bút ký tên thật của mình vào đây. Cái tên thật đầy vết nhơ ấy chắc chắn sẽ khiến ông ta giật mình nhận ra ngay tắp lự. Vì vậy, tôi quyết định ký tên là Elizabeth Briggs, dùng tên đệm của mình ghép với họ của Daniel, rồi trao trả lại tập hồ sơ cho ông ta ngay khi ông ta xách thùng đồ nghề bước trở vào trong. Tôi lặng lẽ quan sát ánh mắt ông ta lướt qua nét chữ ký của mình trước khi tôi lùi bước quay trở lại chiếc ghế sofa.
 
   
 
@@ -154,7 +154,7 @@ Tôi chết sững tại chỗ, câu trả lời bất ngờ như một gáo nư
 
   
 
-“Tôi... tôi xin lỗi,” tôi khó nhọc nuốt khan một ngụm nước bọt. “Tôi hoàn toàn không hiểu bác đang ám chỉ điều gì.”
+“Tôi... tôi xin lỗi,” tôi khó nhọc nuốt khan một ngụm nước bọt. “Tôi hoàn toàn không hiểu ông đang ám chỉ điều gì.”
 
   
 
@@ -210,7 +210,7 @@ Tôi chết lặng câm nín khi từng lời thù hận độc địa ấy dộ
 
   
 
-“Tôi chưa từng bao giờ bao biện cho tội ác của cha mình!” tôi run rẩy thanh minh. “Tôi chưa từng có ý định trục lợi từ bất cứ thảm kịch nào. Những tội ác tày trời mà ông ta đã gây ra... thực sự là không thể nào dung thứ được. Bản thân tôi cũng ghê tởm ông ta không kém gì bác!”
+“Tôi chưa từng bao giờ bao biện cho tội ác của cha mình!” tôi run rẩy thanh minh. “Tôi chưa từng có ý định trục lợi từ bất cứ thảm kịch nào. Những tội ác tày trời mà ông ta đã gây ra... thực sự là không thể nào dung thứ được. Bản thân tôi cũng ghê tởm ông ta không kém gì ông!”
 
   
 
@@ -218,7 +218,7 @@ Tôi chết lặng câm nín khi từng lời thù hận độc địa ấy dộ
 
   
 
-Tôi nuốt khan một ngụm nước bọt nghẹn đắng nơi cuống họng. Tôi đã phạm phải một sai lầm chết người khi đánh giá quá thấp Bert Rhodes. Mời con người này bước chân vào nhà là một quyết định xuẩn ngốc. Cố tình đóng vai thám tử nghiệp dư để tra khảo ông ta lại càng là một nước cờ đại bại. Ông ta không chỉ đơn thuần nhận ra tôi, mà ông ta đã nắm thấu toàn bộ chân tơ kẽ tóc cuộc sống của tôi từ lâu. Ông ta đã âm thầm điều tra về tôi hệt như cái cách tôi đang nhọc công lùng sục thông tin về ông ta, thế nhưng ông ta đã đi trước tôi một bước từ rất, rất lâu về trước. Ông ta biết rõ về phòng khám của tôi, về văn phòng làm việc của tôi. Rất có thể điều đó đồng nghĩa với việc ông ta đã sớm nắm được Lacey chính là bệnh nhân của tôi, và ông ta đã phục kích sẵn ở đó, kiên nhẫn rình rập vào cái buổi chiều thứ Sáu định mệnh khi con bé bước chân ra ngoài đường rồi bốc hơi vĩnh viễn.
+Tôi nuốt khan một ngụm nước bọt nghẹn đắng nơi cuống họng. Tôi đã phạm phải một sai lầm chết người khi đánh giá quá thấp Bert Rhodes. Mời con người này bước chân vào nhà là một quyết định xuẩn ngốc. Cố tình đóng vai thám tử nghiệp dư để tra khảo ông ta lại càng là một nước cờ đại bại. Ông ta không chỉ đơn thuần nhận ra tôi, mà ông ta đã nắm thấu toàn bộ chân tơ kẽ tóc cuộc sống của tôi từ lâu. Ông ta đã âm thầm điều tra về tôi hệt như cái cách tôi đang nhọc công lùng sục thông tin về ông ta, thế nhưng ông ta đã đi trước tôi một bước từ rất, rất lâu về trước. Ông ta biết rõ về phòng khám của tôi, về văn phòng làm việc của tôi. Rất có thể điều đó đồng nghĩa với việc ông ta đã sớm nắm được Lacey chính là bệnh nhân của tôi, và ông ta đã phục kích sẵn ở đó, kiên nhẫn rình rập vào cái ngày con bé bước chân ra ngoài đường rồi bốc hơi vĩnh viễn.
 
   
 
@@ -234,7 +234,7 @@ Tôi nuốt khan một ngụm nước bọt nghẹn đắng nơi cuống họng.
 
   
 
-“Chị Lena từng là người bạn thân thiết nhất của cháu!” tôi nấc nghẹn gọi tên người đã khuất, giọng lạc đi vì xúc động. “Bác Rhodes ơi, chị ấy từng là người bạn tốt của cháu mà! Bác không phải là người duy nhất trên cõi đời này mất đi người thân yêu vào cái mùa hè năm ấy đâu!”
+“Lena từng là người bạn thân thiết nhất của tôi!” tôi nấc nghẹn gọi tên người đã khuất, giọng lạc đi vì xúc động. “Ông Rhodes ơi, chị ấy từng là người bạn tốt của tôi mà! Ông không phải là người duy nhất trên cõi đời này mất đi người thân yêu vào cái mùa hè năm ấy đâu!”
 
   
 
@@ -242,7 +242,7 @@ Nét mặt cuồng nộ của ông ta bỗng chốc khựng lại, ánh mắt s�
 
   
 
-“Cháu thành thật cúi đầu xin lỗi bác vì tất cả những bi kịch tàn khốc đã giáng xuống đầu chị Lena,” tôi nói, cẩn trọng lùi lại một bước nhỏ để nới rộng khoảng cách an toàn giữa hai người. “Thật lòng cháu vô cùng đau xót. Không một ngày nào trôi qua mà cháu thôi nghĩ về chị ấy cả.”
+“Tôi thành thật xin lỗi ông vì tất cả những gì đã xảy ra với Lena,” tôi nói, cẩn trọng lùi lại một bước nhỏ để nới rộng khoảng cách an toàn giữa hai người. “Thật lòng tôi vô cùng đau xót. Không một ngày nào trôi qua mà cháu thôi nghĩ về chị ấy cả.”
 
   
 
@@ -266,4 +266,4 @@ Nét mặt cuồng nộ của ông ta bỗng chốc khựng lại, ánh mắt s�
 
   
 
-“Tôi đang nói về người cha khốn kiếp của cô cơ,” ông ta rằn từng tiếng sắc lạnh như nhát dao lam cạo vào xương tủy. “Tôi đang nói về cái cảm giác ngây ngất khi tự tay tước đoạt sinh mạng của một con người.”
+“Tôi đang nói về người cha khốn kiếp của cô cơ,” ông ta gằn từng tiếng sắc lạnh như nhát dao lam cạo vào xương tủy. “Tôi đang nói về cái cảm giác ngây ngất khi tự tay tước đoạt sinh mạng của một con người.”

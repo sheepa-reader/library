@@ -10,7 +10,7 @@ Và trong tâm trí tôi lúc ấy chỉ còn lại hình bóng của Lena.
 
  
 
-Tôi lái xe một mạch về thẳng phòng khám sau khi rời khỏi Nghĩa trang Cypress; tôi không tài nào chịu đựng nổi thêm một giây phút nào nữa. Tôi không chịu nổi những âm thanh ồn ã: tiếng ve sầu râm ran nhức óc, tiếng đế giày dẫm lên cỏ khô rào rạo, thỉnh thoảng lại xen lẫn tiếng khạc nhổ của ai đó trong đoàn người, tiếng muỗi vo ve bám riết nối tiếp bằng một cú đập bốp chát chúa vào da thịt từ phía xa xa. Người phụ nữ mặc quần túi hộp màu kaki dường như ngộ nhận rằng hai chúng tôi giờ đã là một cặp bài trùng sau khi viên cảnh sát cầm vật chứng vừa tìm thấy được niêm phong cẩn thận trong túi zip rời đi. Bà đứng bật dậy từ tư thế ngồi chồm hổm, hai tay chống hông, nhìn tôi với ánh mắt đầy kỳ vọng, cứ như thể tôi sẽ là người chỉ đường dẫn lối cho bà biết phải đi đâu tiếp theo để săn lùng manh mối mới. Vào khoảnh khắc ấy, tôi cảm thấy mình chẳng khác nào một kẻ đột nhập trơ trẽn, một kẻ không có quyền được hiện diện tại nơi này. Tựa như tôi đang đóng một vai diễn gượng gạo trong một thước phim tài liệu, giả vờ làm một con người hoàn toàn xa lạ với chính bản thân. Thế là tôi lẳng lặng quay lưng bước đi mà không buông thêm một lời nào. Tôi có thể cảm nhận rõ những ánh mắt dò xét đang dán chặt sau lưng mình cho đến tận khi tôi chui tọt vào khoang xe rồi nhấn ga phóng vút đi, mà ngay cả lúc ấy, tôi vẫn có cảm giác rờn rợn như thể có ai đó đang lẩn khuất theo dõi mình từng li từng tí.
+Tôi lái xe một mạch về thẳng phòng khám sau khi rời khỏi Nghĩa trang Cypress; tôi không tài nào chịu đựng nổi thêm một giây phút nào nữa. Tôi không chịu nổi những âm thanh ồn ã: tiếng ve sầu râm ran nhức óc, tiếng đế giày dẫm lên cỏ khô rào rạo, thỉnh thoảng lại xen lẫn tiếng khạc nhổ của ai đó trong đoàn người, tiếng muỗi vo ve bám riết nối tiếp bằng một cú đập bốp chát chúa vào da thịt từ phía xa xa. Người phụ nữ mặc quần túi hộp màu kaki dường như ngộ nhận rằng hai chúng tôi giờ đã là một cặp bài trùng sau khi viên cảnh sát cầm vật chứng vừa tìm thấy được niêm phong cẩn thận trong túi zip rời đi. Bà đứng bật dậy từ tư thế ngồi chồm hổm, hai tay chống hông, nhìn tôi với ánh mắt đầy kỳ vọng, cứ như thể tôi sẽ là người chỉ đường dẫn lối cho bà biết phải đi đâu tiếp theo để săn lùng manh mối mới. Vào khoảnh khắc ấy, tôi cảm thấy mình chẳng khác nào một kẻ đột nhập trơ trẽn, một kẻ không có quyền được hiện diện tại nơi này. Tựa như tôi đang đóng một vai diễn gượng gạo trong một bộ phim, giả vờ làm một con người hoàn toàn xa lạ với chính bản thân. Thế là tôi lẳng lặng quay lưng bước đi mà không buông thêm một lời nào. Tôi có thể cảm nhận rõ những ánh mắt dò xét đang dán chặt sau lưng mình cho đến tận khi tôi chui tọt vào khoang xe rồi nhấn ga phóng vút đi, mà ngay cả lúc ấy, tôi vẫn có cảm giác rờn rợn như thể có ai đó đang lẩn khuất theo dõi mình từng li từng tí.
 
  
 
@@ -46,7 +46,7 @@ Tôi ngả người lún sâu hơn vào đệm ghế. Suốt hai mươi năm đ�
 
  
 
-Thế rồi cụm từ ấy xuất hiện: *kẻ sát nhân hàng loạt*. Nghe sao mà chính thống và rùng rợn đến thế. Chẳng hiểu vì lý do gì mà tôi chưa từng một lần nghĩ cha mình lại là một kẻ sát nhân hàng loạt cho đến khi nhìn thấy cụm từ ấy tràn ngập trên khắp các trang báo, đóng dấu vĩnh viễn lên danh xưng của ông ta. Khái niệm ấy dường như quá đỗi tàn nhẫn và xa lạ đối với người cha hiền từ, ăn nói nhỏ nhẹ trong ký ức của tôi. Chính ông là người đã kiên nhẫn dạy tôi tập đi xe đạp, vừa chạy bộ theo sát bên cạnh vừa lấy tay giữ chặt ghi-đông. Lần đầu tiên ông buông tay ra, tôi đã loạng choạng đâm sầm vào hàng rào, đập thẳng mặt vào thanh gỗ và thấy đau buốt nơi gò má. Tôi nhớ ông đã hớt hải chạy lại bế xốc tôi vào lòng, nhớ hơi ấm dịu dàng của chiếc khăn ướt khi ông chậm rãi chấm lên vết rách rỉ máu dưới mí mắt tôi. Ông lấy ống tay áo lau khô nước mắt cho tôi, rồi cúi xuống hôn lên mái tóc rối bời. Sau đó, ông nhẹ nhàng thắt chặt quai mũ bảo hiểm lại rồi động viên tôi thử lại lần nữa. Bố luôn đắp chăn cho tôi mỗi tối, tự tay viết những câu chuyện cổ tích ngộ nghĩnh trước giờ đi ngủ, cạo râu thành những bộ ria mép hoạt hình kỳ dị chỉ để nhìn tôi ôm bụng cười ngặt nghẽo đến trào cả nước mắt khi ông bước ra khỏi phòng tắm, làm bộ ngơ ngác giả vờ không hiểu vì sao tôi lại cười nghiêng ngả như thế. Người đàn ông ấm áp ấy không thể nào là một con quái vật sát nhân hàng loạt được. Kẻ sát nhân hàng loạt đâu có làm những việc dịu dàng như thế... đúng không?
+Thế rồi cụm từ ấy xuất hiện: *kẻ sát nhân hàng loạt*. Nghe sao mà chính thống và rùng rợn đến thế. Chẳng hiểu vì lý do gì mà tôi chưa từng một lần nghĩ cha mình lại là một kẻ sát nhân hàng loạt cho đến khi nhìn thấy cụm từ ấy tràn ngập trên khắp các trang báo, đóng dấu vĩnh viễn lên danh xưng của ông ta. Khái niệm ấy dường như quá đỗi tàn nhẫn và xa lạ đối với người cha hiền từ, ăn nói nhỏ nhẹ trong ký ức của tôi. Chính ông là người đã kiên nhẫn dạy tôi tập đi xe đạp, vừa chạy bộ theo sát bên cạnh vừa lấy tay giữ chặt ghi-đông. Lần đầu tiên ông buông tay ra, tôi đã loạng choạng đâm sầm vào hàng rào, đập thẳng mặt vào thanh gỗ và thấy đau buốt nơi gò má. Tôi nhớ ông đã hớt hải chạy lại bế xốc tôi vào lòng, nhớ hơi ấm dịu dàng của chiếc khăn ướt khi ông chậm rãi chấm lên vết rách rỉ máu dưới mí mắt tôi. Ông lấy ống tay áo lau khô nước mắt cho tôi, rồi cúi xuống hôn lên mái tóc rối bời. Sau đó, ông nhẹ nhàng thắt chặt quai mũ bảo hiểm lại rồi động viên tôi thử lại lần nữa. Bố luôn đắp chăn cho tôi mỗi tối, tự tay viết những câu chuyện cổ tích ngộ nghĩnh trước giờ đi ngủ, cạo râu thành những bộ ria mép hoạt hình kỳ dị chỉ để nhìn tôi ôm bụng cười ngặt nghẽo đến trào cả nước mắt khi ông bước ra khỏi phòng tắm, làm bộ ngơ ngác giả vờ không hiểu vì sao tôi lại úp mặt vào đệm ghế khóc nức nở, nước mắt giàn giụa như thế. Người đàn ông ấm áp ấy không thể nào là một con quái vật sát nhân hàng loạt được. Kẻ sát nhân hàng loạt đâu có làm những việc dịu dàng như thế... đúng không?
 
  
 
@@ -58,7 +58,7 @@ Tôi vẫn nhớ như in cái cách ông ta nhìn xoáy vào cơ thể cô ấy 
 
  
 
-Phiên tòa xét xử ông ta được phát sóng trực tiếp trên truyền hình; tôi biết rất rõ vì chính mắt tôi đã theo dõi. Ban đầu mẹ cấm tiệt hai anh em tôi xem, bà đuổi tôi và Cooper ra khỏi phòng khách mỗi khi chúng tôi mon men lại gần và bắt gặp bà đang ngồi co quắp dưới sàn, mũi gần như dí sát vào màn hình. *Trẻ con không được xem mấy thứ này,* bà thường gắt gỏng như vậy. *Ra ngoài vườn chơi cho thoáng đi.* Bà hành xử như thể đó chỉ là một bộ phim kinh dị dán nhãn R thông thường, chứ không phải phiên tòa luận tội người cha ruột của chúng tôi vì tội ác diệt chủng hàng loạt.
+Phiên tòa xét xử ông ta được phát sóng trực tiếp trên truyền hình; tôi biết rất rõ vì chính mắt tôi đã theo dõi. Ban đầu mẹ cấm tiệt hai anh em tôi xem, bà đuổi tôi và Cooper ra khỏi phòng khách mỗi khi chúng tôi mon men lại gần và bắt gặp bà đang ngồi co quắp dưới sàn, mũi gần như dí sát vào màn hình. *Trẻ con không được xem mấy thứ này,* bà thường gắt gỏng như vậy. *Ra ngoài vườn chơi cho thoáng đi.* Bà hành xử như thể đó chỉ là một bộ phim kinh dị dán nhãn R thông thường, chứ không phải phiên tòa luận tội người cha ruột của chúng tôi vì tội giết người.
 
  
 
@@ -66,7 +66,7 @@ Thế nhưng rồi đến một ngày, ngay cả sự ngăn cấm ấy cũng s�
 
  
 
-Tiếng chuông cửa bất ngờ vang lên chói tai, tôi vẫn còn nhớ rõ âm thanh ấy dội vang khắp căn nhà vốn đã chìm trong tang tóc và câm lặng bấy lâu, làm rung chuyển chiếc đồng hồ quả lắc tạo nên một tiếng vè vè kim loại khiến chân lông gà trên cánh tay tôi dựng đứng. Cả ba mẹ con đều lập tức ngừng bặt mọi cử động, nín thở nhìn trân trân ra phía cửa chính. Từ lâu đã chẳng còn ai đến thăm gia đình chúng tôi nữa; mà những kẻ từng ghé qua thì cũng đã vứt bỏ phép lịch sự tối thiểu ấy từ lâu rồi. Họ chỉ đến để gào thét, ném đồ đạc bừa bãi, hoặc tệ hơn nữa là lén lút trong im lặng không một tiếng động. Suốt một thời gian dài, chúng tôi liên tục phát hiện ra những dấu chân lạ in hằn khắp khuôn viên nhà, vết tích của những kẻ tò mò bệnh hoạn ban đêm lén lút băng qua sân rồi áp mặt vào cửa kính nhòm ngó vào bên trong. Cảnh tượng ấy biến gia đình tôi thành một bộ sưu tập dị hợm bị đem ra trưng bày sau tủ kính viện bảo tàng, một nơi bị ma ám và kỳ quái. Tôi nhớ rõ cái ngày cuối cùng tôi bắt quả tang một kẻ rình mò, khi tôi đi ngược lên con đường mòn đất đỏ và nhìn thấy gáy một gã đang dán mắt nhìn qua khe cửa sổ, đinh ninh rằng trong nhà không có ai. Tôi nhớ mình đã xắn tay áo lên, lao thục mạng về phía hắn trong cơn phẫn uất tột cùng, chẳng có gì ngoài luồng adrenaline cuồng nộ đang thúc đẩy tôi lao tới.
+Tiếng chuông cửa bất ngờ vang lên chói tai, tôi vẫn còn nhớ rõ âm thanh ấy dội vang khắp căn nhà vốn đã chìm trong tang tóc và câm lặng bấy lâu, làm rung chuyển chiếc đồng hồ quả lắc tạo nên một tiếng vè vè kim loại khiến lông tay tôi dựng đứng. Cả ba mẹ con đều lập tức ngừng bặt mọi cử động, nín thở nhìn trân trân ra phía cửa chính. Từ lâu đã chẳng còn ai đến thăm gia đình chúng tôi nữa; mà những kẻ từng ghé qua thì cũng đã vứt bỏ phép lịch sự tối thiểu ấy từ lâu rồi. Họ chỉ đến để gào thét, ném đồ đạc bừa bãi, hoặc tệ hơn nữa là lén lút trong im lặng không một tiếng động. Suốt một thời gian dài, chúng tôi liên tục phát hiện ra những dấu chân lạ in hằn khắp khuôn viên nhà, vết tích của những kẻ tò mò bệnh hoạn ban đêm lén lút băng qua sân rồi áp mặt vào cửa kính nhòm ngó vào bên trong. Cảnh tượng ấy biến gia đình tôi thành một bộ sưu tập dị hợm bị đem ra trưng bày sau tủ kính viện bảo tàng, một nơi bị ma ám và kỳ quái. Tôi nhớ rõ cái ngày cuối cùng tôi bắt quả tang một kẻ rình mò, khi tôi đi ngược lên con đường mòn đất đỏ và nhìn thấy gáy một gã đang dán mắt nhìn qua khe cửa sổ, đinh ninh rằng trong nhà không có ai. Tôi nhớ mình đã xắn tay áo lên, lao thục mạng về phía hắn trong cơn phẫn uất tột cùng, chẳng có gì ngoài luồng adrenaline cuồng nộ đang thúc đẩy tôi lao tới.
 
  
 
@@ -74,7 +74,7 @@ Tiếng chuông cửa bất ngờ vang lên chói tai, tôi vẫn còn nhớ rõ
 
  
 
-“Không ai cả,” thằng bé lắp bắp run rẩy. “Tôi... tôi chỉ tò mò thôi mà.”
+“Không ai cả,” thằng bé lắp bắp run rẩy. “Tôi... tôi chẳng là ai cả.”
 
  
 
@@ -134,7 +134,7 @@ Bà giật nảy đầu lên, tựa như lời nói của ông vừa cắt đứ
 
  
 
-Mẹ quay lại nhìn tôi và Cooper vẫn đang ngồi bệt trên tấm thảm phòng khách, ngón tay tôi lúc ấy đang vô thức cạy cạy vào lỗ thủng cháy xém do tàn thuốc lá của cha rơi trúng ngày bị bắt. Hai anh em ngoan ngoãn đứng dậy, lặng lẽ lướt qua gian bếp rồi bước lên cầu thang. Thế nhưng khi lên tới trước cửa phòng ngủ, chúng tôi cố tình đóng sầm cửa lại thật mạnh, rồi lập tức rón rén nhón chân quay trở lại chiếu nghỉ đầu cầu thang, ngồi thu lu trên bậc gỗ trên cùng để nghe ngóng.
+Mẹ quay lại nhìn tôi và Cooper vẫn đang ngồi bệt trên tấm thảm phòng khách, ngón tay tôi lúc ấy đang vô thức cạy cạy vào lỗ thủng cháy xém do tẩu thuốc của cha rơi trúng. Hai anh em ngoan ngoãn đứng dậy, lặng lẽ lướt qua gian bếp rồi bước lên cầu thang. Thế nhưng khi lên tới trước cửa phòng ngủ, chúng tôi cố tình đóng sầm cửa lại thật mạnh, rồi lập tức rón rén nhón chân quay trở lại chiếu nghỉ đầu cầu thang, ngồi thu lu trên bậc gỗ trên cùng để nghe ngóng.
 
  
 
@@ -166,7 +166,7 @@ Mẹ thở hắt ra một hơi, chiếc ghế gỗ trong bếp rít lên ken ké
 
  
 
-“Tara King,” tôi lẩm bẩm trong miệng, tò mò muốn biết cảm giác khi phát âm cái tên xa lạ ấy ra đầu môi. Tôi chưa từng nghe ai nhắc đến cái tên Tara King bao giờ. Bàn tay Cooper bất thình lình vung sang, vỗ mạnh vào mu bàn tay tôi.
+“Tara King,” tôi lẩm bẩm trong miệng, tò mò muốn biết cảm giác khi phát âm cái tên xa lạ ấy ra đầu môi. Tôi chưa từng nghe ai nhắc đến cái tên Tara King bao giờ. Bàn tay Cooper bất thình lình vung sang, vỗ mạnh vào cánh tay tôi.
 
  
 
@@ -178,7 +178,7 @@ Gian bếp phía dưới bỗng chìm vào im lặng, hai anh em tôi nín thở
 
  
 
-“Tara King vốn là một đứa trẻ hư hỏng bỏ nhà đi bụi,” cuối cùng bà lên tiếng thanh minh. “Con bé đã tuyên bố với cha mẹ nó rằng nó sẽ bỏ đi. Nó để lại một bức thư tuyệt mệnh gần một năm trời trước khi những vụ án mùa hè này bắt đầu. Vụ đó hoàn toàn không trùng khớp với phương thức gây án.”
+“Tara King vốn là một đứa trẻ hư hỏng bỏ nhà đi bụi,” cuối cùng bà lên tiếng thanh minh. “Con bé đã tuyên bố với cha mẹ nó rằng nó sẽ bỏ đi. Nó để lại một mảnh giấy nhắn gần một năm trời trước khi những vụ án mùa hè này bắt đầu. Vụ đó hoàn toàn không trùng khớp với phương thức gây án.”
 
  
 
@@ -386,7 +386,7 @@ Tôi câm nín, hình ảnh suy sụp đến thảm thương của người đà
 
  
 
-Vào giây phút cay đắng ấy, tôi hiểu rằng bài báo đã được kẻ ta định hình sẵn trong đầu từ trước; chẳng một lời thanh minh nào của tôi có thể xoay chuyển nổi góc nhìn thiên kiến độc địa ấy. Tàn nhẫn hơn cả là họ đã trích dẫn chính những lời giãi bày của tôi, tiếng nói của một chuyên gia tâm lý học, đồng thời cũng là giọt máu của kẻ sát nhân, để củng cố cho những định kiến mù quáng tàn nhẫn của họ. Để chứng minh cho cái kết luận ghê tởm mà họ đã định sẵn.
+Vào giây phút cay đắng ấy, tôi hiểu rằng bài báo đã được người ta định hình sẵn trong đầu từ trước; chẳng một lời thanh minh nào của tôi có thể xoay chuyển nổi góc nhìn thiên kiến độc địa ấy. Tàn nhẫn hơn cả là họ đã trích dẫn chính những lời giãi bày của tôi, tiếng nói của một chuyên gia tâm lý học, đồng thời cũng là giọt máu của kẻ sát nhân, để củng cố cho những định kiến mù quáng tàn nhẫn của họ. Để chứng minh cho cái kết luận ghê tởm mà họ đã định sẵn.
 
  
 

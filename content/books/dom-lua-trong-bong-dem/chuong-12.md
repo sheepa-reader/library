@@ -18,7 +18,7 @@ Thế nhưng tôi thì nhớ Lena. Không phải sự tưởng nhớ hời hợt
 
   
 
-Cô ấy ồn ào, bỗ bã, và chửi thề thành thạo theo cái cách tôi chỉ từng chứng kiến đúng một lần khi cha tôi vô tình bập chiếc rìu trong xưởng mộc xén đứt đầu ngón tay cái. Những lời lẽ tục tĩu tuôn ra từ khuôn miệng xinh xắn ấy hoàn toàn đối nghịch với vẻ ngoài thanh thuần, và chính sự tương phản kỳ lạ ấy lại càng khiến cô trở nên mê hoặc. Cô cao ráo, mảnh khảnh, với vòng một nảy nở có phần mất cân đối so với vóc dáng lêu nghêu như con trai ở tuổi mười lăm. Cô cởi mở, rạng rỡ, sở hữu mái tóc vàng óng ả như cánh hoa hướng dương lúc nào cũng được tết gọn gàng thành hai bím kiểu Pháp. Mỗi bước chân cô đi qua đều thu hút mọi ánh nhìn ngưỡng mộ và cô biết rõ điều đó; sự chú ý của đám đông chỉ càng tiếp thêm cho cô sự tự tin tột độ, trái ngược hoàn toàn với cảm giác chỉ muốn thu mình vào vỏ ốc của tôi. Những ánh mắt dồn về phía Lena càng khiến cô tỏa sáng rực rỡ hơn, kiêu hãnh ngẩng cao đầu sải bước đầy kiêu hãnh.
+Cô ấy ồn ào, bỗ bã, và chửi thề thành thạo theo cái cách tôi chỉ từng chứng kiến đúng một lần khi cha tôi vô tình bập chiếc rìu trong xưởng mộc xén đứt đầu ngón tay cái. Những lời lẽ tục tĩu tuôn ra từ khuôn miệng xinh xắn ấy hoàn toàn đối nghịch với vẻ ngoài thanh thuần, và chính sự tương phản kỳ lạ ấy lại càng khiến cô trở nên mê hoặc. Cô cao ráo, mảnh khảnh, với vòng một nảy nở có phần mất cân đối so với vóc dáng lêu nghêu như con trai ở tuổi mười lăm. Cô cởi mở, rạng rỡ, sở hữu mái tóc vàng óng ả như cánh hoa hướng dương lúc nào cũng được tết gọn gàng thành hai bím kiểu Pháp. Mỗi bước chân cô đi qua đều thu hút mọi ánh nhìn ngưỡng mộ và cô biết rõ điều đó; sự chú ý của đám đông chỉ càng tiếp thêm cho cô sự tự tin tột độ, trái ngược hoàn toàn với cảm giác chỉ muốn thu mình vào vỏ ốc của tôi. Những ánh mắt dồn về phía Lena càng khiến cô tỏa sáng rực rỡ hơn, ngẩng cao đầu sải bước đầy kiêu hãnh.
 
   
 
@@ -82,7 +82,7 @@ Tôi đứng trân trân nhìn ông ta ngồi sau lớp lưới sắt ngăn các
 
   
 
-Suốt những tháng ngày đen tối sau đó, lần duy nhất tôi được nhìn thấy mặt cha mình là qua màn hình ti vi. Gọng kính rạn vỡ của ông ta lúc nào cũng cụp xuống nhìn trân trân vào nền đất, hai cổ tay bị khóa chặt bằng chiếc còng số tám ngoặt ngược ra sau lưng, làn da quanh khớp còng hằn lên những vệt tím đỏ. Tôi dán chặt mũi vào màn hình, chứng kiến dòng người giận dữ đứng chật kín hai bên con phố dẫn đến tòa án. Họ giơ cao những tấm biển tự chế viết nguệch ngoạc những lời lẽ nguyền rủa ghê tởm, gầm thét xỉ vả mỗi khi ông ta bị áp giải bước qua.
+Suốt những tháng ngày đen tối sau đó, lần duy nhất tôi được nhìn thấy mặt cha mình là qua màn hình ti vi. Gọng kính rạn vỡ của ông ta lúc nào cũng cụp xuống nhìn trân trân vào nền đất, hai cổ tay bị khóa chặt bằng chiếc còng số tám ngoặt ngược ra sau lưng, làn da quanh khớp còng hằn lên những vệt tím đỏ. Tôi dán chặt mũi vào màn hình, chứng kiến dòng người giận dữ đứng chật kín hai bên con phố dẫn đến tòa án. Họ giơ cao những tấm biển tự chế viết nguệch ngoạc những lời lẽ nguyền rủa ghê tởm, gầm thét sỉ vả mỗi khi ông ta bị áp giải bước qua.
 
   
 

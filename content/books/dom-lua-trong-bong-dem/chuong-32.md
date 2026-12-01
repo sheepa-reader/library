@@ -6,7 +6,7 @@ Tôi thức giấc bởi mùi mỡ thịt ba rọi xông khói nổ lách tách 
 
   
 
-Tôi khẽ gạt lớp chăn mỏng, rón rén bước từng bước chân không tiếng động xuống đầu cầu thang, lắng tai nghe tiếng anh vừa nấu nướng vừa khe khẽ ngân nga câu hát. Tiếng ngân nga quen thuộc ấy vọng lại, khẳng định chắc chắn rằng anh thực sự đang bận rộn dưới tầng một, có lẽ đang lăng xăng đi lại quanh bếp trong chiếc tạp dề kẻ ca-rô của tôi, tay thoăn thoắt lật những chiếc bánh kếp điểm hạt sô-cô-la chip có vẽ những hình thù ngộ nghĩnh bên trên. Một chú mèo có hàng ria mép vẽ bằng tăm tre, một khuôn mặt cười toe toét, hay một hình trái tim căng tràn. Tôi lẳng lặng thụt lùi bước chân trở lại phòng ngủ, kéo trượt cánh cửa tủ quần áo của hai đứa ra.
+Tôi khẽ gạt lớp chăn mỏng, rón rén bước từng bước chân không tiếng động xuống đầu cầu thang, lắng tai nghe tiếng anh vừa nấu nướng vừa khe khẽ ngân nga câu hát. Tiếng ngân nga quen thuộc ấy vọng lại, khẳng định chắc chắn rằng anh thực sự đang bận rộn dưới tầng một, có lẽ đang lăng xăng đi lại quanh bếp trong chiếc tạp dề kẻ ca-rô, tay thoăn thoắt lật những chiếc bánh kếp điểm hạt sô-cô-la chip có vẽ những hình thù ngộ nghĩnh bên trên. Một chú mèo có hàng ria mép vẽ bằng tăm tre, một khuôn mặt cười toe toét, hay một hình trái tim căng tràn. Tôi lẳng lặng thụt lùi bước chân trở lại phòng ngủ, kéo trượt cánh cửa tủ quần áo của hai đứa ra.
 
   
 
@@ -26,7 +26,7 @@ Thậm chí trước đây tôi chưa từng một lần mảy may nghĩ đến 
 
   
 
-Tôi nhấc chiếc áo nỉ có in logo trường LSU mà tôi nhớ như in là mình đã ném trùm lên chiếc hộp nhung đêm qua, rồi vội vã thò tay vào định tóm lấy nó... thế nhưng góc sàn ấy hoàn toàn trống trơn. Chiếc hộp gỗ bỗng chốc đã không cánh mà bay. Tôi điên cuồng gạt tung đống quần áo bẩn, vơ từng nắm đồ hiệu đắt tiền ném phắt sang một bên. Mười đầu ngón tay tôi quờ quạng khắp mặt sàn gỗ, hy vọng sẽ chạm phải chiếc hộp đang nằm khuất lấp dưới một chiếc quần jeans, một chiếc thắt lưng da cuộn tròn hay một chiếc giày lạc lõng nào đó.
+Tôi nhấc chiếc áo nỉ có in logo trường LSU mà tôi nhớ như in là mình đã ném trùm lên chiếc hộp nhung đêm qua, rồi vội vã thò tay vào định tóm lấy nó... thế nhưng góc sàn ấy hoàn toàn trống trơn. Chiếc hộp bỗng chốc đã không cánh mà bay. Tôi điên cuồng gạt tung đống quần áo bẩn, vơ từng nắm đồ hiệu đắt tiền ném phắt sang một bên. Mười đầu ngón tay tôi quờ quạng khắp mặt sàn gỗ, hy vọng sẽ chạm phải chiếc hộp đang nằm khuất lấp dưới một chiếc quần jeans, một chiếc thắt lưng da cuộn tròn hay một chiếc giày lạc lõng nào đó.
 
   
 

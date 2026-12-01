@@ -14,7 +14,7 @@ Tôi cúi nhìn tờ giấy chỉ đường đặt trên đùi, nơi những ng�
 
   
 
-Tôi bước xuống xe, khẽ khàng đóng cửa lại. Đi dọc lối mòn lát đá rồi bước lên bậc thềm hiên, tôi đưa tay gõ nhẹ hai nhịp lên cánh cửa gỗ thông dày được quét sơn xanh nhạt, chính giữa móc một vòng hoa bện bằng rơm khô. Bên trong vang lên tiếng bước chân lịch kịch cùng tiếng trò chuyện rì rầm. Cánh cửa bật mở, một người phụ nữ trẻ xuất hiện trước mắt tôi. Cô mặc chiếc quần jeans giản dị cùng áo ba lỗ trắng, chân xỏ đôi dép lê êm ái. Trên môi cô là một nụ cười cởi mở, chiếc khăn lau bát vắt hờ trên bờ vai trần.
+Tôi bước xuống xe, đóng sầm cửa lại. Đi dọc lối mòn lát đá rồi bước lên bậc thềm hiên, tôi đưa tay gõ nhẹ hai nhịp lên cánh cửa gỗ thông dày được quét sơn xanh nhạt, chính giữa móc một vòng hoa bện bằng rơm khô. Bên trong vang lên tiếng bước chân lịch kịch cùng tiếng trò chuyện rì rầm. Cánh cửa bật mở, một người phụ nữ trẻ xuất hiện trước mắt tôi. Cô mặc chiếc quần jeans giản dị cùng áo ba lỗ trắng, chân xỏ đôi dép lê êm ái. Trên môi cô là một nụ cười cởi mở, chiếc khăn lau bát vắt hờ trên bờ vai trần.
 
   
 

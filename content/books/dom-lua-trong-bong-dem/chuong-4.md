@@ -4,7 +4,7 @@ Tôi từng nghĩ mình biết quái vật là gì.
 
   
 
-Khi còn là một cô bé, tôi thường hình dung chúng là những chiếc bóng bí ẩn rình rập sau những lớp quần áo treo trên móc, dưới gầm giường, hay sâu trong những cánh rừng. Chúng là một sự hiện diện mà tôi có thể cảm nhận rõ rệt bằng xương bằng thịt ngay sau lưng mình, cứ thế nhích lại gần hơn khi tôi đi bộ từ trường về nhà dưới ánh hoàng hôn đỏ rực. Tôi không biết phải diễn tả cảm giác đó thế nào, chỉ biết chắc chắn rằng chúng đang ở đó, bằng một cách nào đó. Cơ thể tôi có thể cảm nhận được chúng, cảm nhận được hiểm nguy, giống như cái cách da gà bạn dựng ngược lên ngay trước khi một bàn tay bất thình lình đặt lên bờ vai không chút phòng bị, cái khoảnh khắc bạn nhận ra cảm giác gai người không thể xua tan nấy chính là một ánh mắt đang găm chặt vào sau gáy mình, ẩn nấp sau những tán cây bụi rậm rạp.
+Khi còn là một cô bé, tôi thường hình dung chúng là những chiếc bóng bí ẩn rình rập sau những lớp quần áo treo trên móc, dưới gầm giường, hay sâu trong những cánh rừng. Chúng là một sự hiện diện mà tôi có thể cảm nhận rõ rệt bằng xương bằng thịt ngay sau lưng mình, cứ thế nhích lại gần hơn khi tôi đi bộ từ trường về nhà dưới ánh hoàng hôn đỏ rực. Tôi không biết phải diễn tả cảm giác đó thế nào, chỉ biết chắc chắn rằng chúng đang ở đó, bằng một cách nào đó. Cơ thể tôi có thể cảm nhận được chúng, cảm nhận được hiểm nguy, giống như cái cách da gà bạn dựng ngược lên ngay trước khi một bàn tay bất thình lình đặt lên bờ vai không chút phòng bị, cái khoảnh khắc bạn nhận ra cảm giác gai người không thể xua tan ấy chính là một ánh mắt đang găm chặt vào sau gáy mình, ẩn nấp sau những tán cây bụi rậm rạp.
 
   
 
@@ -32,7 +32,7 @@ Hoặc ít ra, tôi đã từng nghĩ thế.
 
   
 
-Học cách sợ hãi đáng lẽ phải là một quá trình tiến hóa chậm rãi—một sự chuyển biến từ từ từ hình ảnh ông già Noel ở trung tâm thương mại địa phương cho đến ông ba bị dưới gầm giường; từ bộ phim dán nhãn R mà người trông trẻ cho phép bạn xem cho đến gã đàn ông ngồi bất động trong chiếc xe ô tô có kính màu tối, nhìn chằm chằm vào bạn lâu hơn một nhịp khi bạn đi bộ trên vỉa hè lúc chập choạng tối. Nhìn gã nhích lại gần hơn qua khóe mắt, cảm nhận nhịp tim tăng dần từ lồng ngực lên cổ họng rồi lan ra sau hốc mắt. Đó là một quá trình học hỏi, một sự tiến triển liên tục từ mối đe dọa mơ hồ này sang mối đe dọa khác, với mức độ nguy hiểm của sự việc sau luôn chân thực hơn sự việc trước.
+Học cách sợ hãi đáng lẽ phải là một quá trình tiến hóa chậm rãi, một sự chuyển biến từ từ từ hình ảnh ông già Noel ở trung tâm thương mại địa phương cho đến ông ba bị dưới gầm giường; từ bộ phim dán nhãn R mà người trông trẻ cho phép bạn xem cho đến gã đàn ông ngồi bất động trong chiếc xe ô tô có kính màu tối, nhìn chằm chằm vào bạn lâu hơn một nhịp khi bạn đi bộ trên vỉa hè lúc chập choạng tối. Nhìn gã nhích lại gần hơn qua khóe mắt, cảm nhận nhịp tim tăng dần từ lồng ngực lên cổ họng rồi lan ra sau hốc mắt. Đó là một quá trình học hỏi, một sự tiến triển liên tục từ mối đe dọa mơ hồ này sang mối đe dọa khác, với mức độ nguy hiểm của sự việc sau luôn chân thực hơn sự việc trước.
 
   
 

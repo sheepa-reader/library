@@ -34,7 +34,7 @@ Tôi dồn hết can đảm bước nốt bước cuối cùng tới cửa chín
 
   
 
-Cuối cùng, tôi ngước mắt nhìn lên bảng điều khiển an ninh gắn trên tường ngay phía trên đầu, chiếc đèn tín hiệu đang phát ra luồng sáng xanh rực rỡ. Tôi gượng đứng dậy, bấm mã số trên bàn phím rồi nhấn nút Kích hoạt, nhìn biểu tượng ổ khóa nhỏ chuyển từ màu đỏ sang màu xanh an toàn. Tôi thở hắt ra một hơi, dẫu cho không tài nào ngăn nổi cảm giác rằng mọi biện pháp phòng vệ này đều hoàn toàn vô nghĩa. Biết đâu gã đã cố tình thi công cẩu thả. Gã hoàn toàn có thể bỏ qua vài vị trí then chốt, hay thậm chí cài đặt sẵn một mã ghi đè bí mật. Daniel muốn lắp đặt hệ thống an ninh này chỉ vì muốn tôi cảm thấy bình yên hơn, thế nhưng vào lúc này, chưa bao giờ trong đời tôi cảm thấy khiếp sợ tột cùng đến mức này.
+Cuối cùng, tôi ngước mắt nhìn lên bảng điều khiển an ninh gắn trên tường ngay phía trên đầu, màn hình đang phát sáng rực rỡ. Tôi gượng đứng dậy, bấm mã số trên bàn phím rồi nhấn nút Kích hoạt, nhìn biểu tượng ổ khóa nhỏ chuyển từ màu đỏ sang màu xanh an toàn. Tôi thở hắt ra một hơi, dẫu cho không tài nào ngăn nổi cảm giác rằng mọi biện pháp phòng vệ này đều hoàn toàn vô nghĩa. Biết đâu gã đã cố tình thi công cẩu thả. Gã hoàn toàn có thể bỏ qua vài vị trí then chốt, hay thậm chí cài đặt sẵn một mã ghi đè bí mật. Daniel muốn lắp đặt hệ thống an ninh này chỉ vì muốn tôi cảm thấy bình yên hơn, thế nhưng vào lúc này, chưa bao giờ trong đời tôi cảm thấy khiếp sợ tột cùng đến mức này.
 
   
 
@@ -202,7 +202,7 @@ Tôi thở phào một hơi nặng nhọc, đưa tay vuốt lại mái tóc rố
 
   
 
-“Một chuỗi vòng tay đính hạt gỗ có mặt thánh giá bằng bạc. Chính mắt tôi đã nhìn thấy nó ngự trên cổ tay con bé tại văn phòng làm việc của tôi. Con bé đeo nó để che đi vết sẹo tự hại. Thế nhưng khi tôi quan sát thi thể con bé tại nhà xác sáng nay... chiếc vòng ấy đã hoàn toàn bốc hơi.”
+“Một chuỗi vòng tay đính hạt có mặt thánh giá kim loại. Chính mắt tôi đã nhìn thấy nó ngự trên cổ tay con bé tại văn phòng làm việc của tôi. Con bé đeo nó để che đi vết sẹo. Thế nhưng khi tôi quan sát thi thể con bé tại nhà xác sáng nay... chiếc vòng ấy đã hoàn toàn bốc hơi.”
 
   
 
@@ -334,7 +334,7 @@ Tôi toan đứng dậy khỏi ghế để ra về thì vị thám tử lại ng
 
   
 
-“Bert Rhodes. Ông nên viết hoa tên của ông ta vào sổ tay điều tra đi.”
+“Bert Rhodes. Ông nên ghi lại tên ông ta vào sổ tay đi.”
 
   
 

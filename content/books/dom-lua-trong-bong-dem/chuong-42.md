@@ -30,7 +30,7 @@ Tôi bàng hoàng ngước nhìn Aaron, tầm nhìn nhòe nhoẹt trong làn nư
 
   
 
-Tôi không dám tin vào sự thật rằng bản thân lại đang đứng ở chốn này. Trong căn phòng thời thơ ấu của anh.
+*Anh không thể tin nổi mình đang ngồi đây. Cùng với em.*
 
   
 
@@ -198,7 +198,7 @@ Tôi khẽ gật đầu thú nhận, từng giọt nước mắt mặn chát lă
 
   
 
-“Tôi đã tận mắt tìm thấy một sợi dây chuyền cất giấu nơi góc tủ quần áo của chúng tôi!” tôi nói trong hơi thở dốc dồn dập. “Một sợi dây chuyền ngọc trai giống hệt với món trang sức mà Aubrey Gravino đã đeo vào cái ngày con bé bị bắt cóc biến mất!”
+“Tôi đã tận mắt tìm thấy một sợi dây chuyền cất giấu nơi góc tủ quần áo của chúng tôi!” tôi nói trong hơi thở dốc dồn dập. “Một sợi dây chuyền giống hệt với món trang sức mà Aubrey Gravino đã đeo vào cái ngày con bé bị bắt cóc biến mất!”
 
   
 
@@ -286,11 +286,11 @@ Tôi đón lấy tờ biên lai từ tay anh, kẹp mép giấy giữa hai đầ
 
   
 
-Aaron bàng hoàng ngẩng phắt đầu lên. Anh quay sang nhìn trừng trừng vào mặt tôi, hai hàng lông mày nhướng cao lên vì kinh ngạc: “Nơi đang giam giữ cha cô?”
+Aaron ngẩng phắt đầu lên. Anh quay sang nhìn tôi, hai hàng lông mày nhướng cao.
 
   
 
-“Chính xác là như vậy.”
+“Nơi ở của cha em.”
 
   
 
@@ -358,11 +358,7 @@ Màn đêm bên ngoài đã hoàn toàn đen đặc khi hai chúng tôi buông n
 
   
 
-Aaron lập tức chống tay ngồi bật dậy, tấm lưng trần vạm vỡ tựa vào thành đầu giường. Anh quay đầu nhìn xoáy vào mắt tôi:
-
-  
-
-“Em đang tự dồn mình vào một ý nghĩ điên rồ đấy Chloe.”
+Aaron chống tay ngồi dậy, tấm lưng trần tựa vào thành đầu giường. Anh quay đầu nhìn sang tôi.
 
   
 
@@ -374,7 +370,7 @@ Aaron lập tức chống tay ngồi bật dậy, tấm lưng trần vạm vỡ 
 
   
 
-“Nguy hiểm ở chỗ nào cơ chứ? Ông ta hiện đang bị biệt giam sau song sắt kiên cố của nhà tù liên bang cơ mà Aaron. Ông ta làm sao có thể vươn tay ra ngoài làm hại được em?”
+“Nguy hiểm ở chỗ nào cơ chứ? Ông ta hiện đang bị biệt giam sau song sắt kiên cố của nhà tù cơ mà Aaron. Ông ta làm sao có thể vươn tay ra ngoài làm hại được em?”
 
   
 

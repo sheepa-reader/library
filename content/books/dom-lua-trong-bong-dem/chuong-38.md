@@ -162,7 +162,7 @@ Trong khoảnh khắc nghiệt ngã ấy (đứng sững nơi bậu cửa phòng
 
   
 
-Thám tử Thomas buông một tiếng thở dài thườn thượt, và tôi không tài nào ngăn nổi cảm giác thấy bản thân thật thảm hại và ngu xuẩn, chẳng khác nào một đứa trẻ con bị người lớn bắt quả tang đang dại dột nốc nước súc miệng để tìm kiếm men say. Trong lòng tôi lúc này không hề có sự giận dữ, mà chỉ toàn là nỗi thất vọng cùng cực về chính mình. Tôi im lặng chờ đợi ông ta sẽ buông ra những lời phán xét cay độc, thế nhưng viên thám tử chỉ tiếp tục nhìn xoáy vào mặt tôi bằng đôi mắt sắc lạnh đầy nghi vấn.
+Thám tử Thomas buông một tiếng thở dài thườn thượt, và tôi không tài nào ngăn nổi cảm giác thấy bản thân thật thảm hại và ngu xuẩn, chẳng khác nào một đứa trẻ con bị người lớn bắt quả tang đang dại dột nốc nước súc miệng để tìm kiếm men say. *Tôi không giận, tôi chỉ thất vọng thôi.* Tôi im lặng chờ đợi ông ta sẽ buông ra những lời phán xét cay độc, thế nhưng viên thám tử chỉ tiếp tục nhìn xoáy vào mặt tôi bằng đôi mắt sắc lạnh đầy nghi vấn.
 
   
 
@@ -194,7 +194,7 @@ Cổ họng tôi bỗng chốc nghẹn ứ lại, và tâm trí tôi lập tức
 
   
 
-“Một manh mối giả tạo còn độc hại và nguy hiểm hơn gấp vạn lần việc không có manh mối nào!” Thám tử Thomas đanh giọng đáp trả. “Lực lượng điều tra chúng tôi đã phải phung phí trọn vẹn gần một tuần lễ quý báu chỉ để bám theo cái đuôi của gã đàn ông đó. Một tuần lễ vàng son mà lẽ ra chúng tôi có thể tập trung quân số để lùng sục những kẻ khả nghi thực sự. Giờ đây tôi không hề quy chụp rằng cô mang dã tâm phá hoại cuộc điều tra, tôi tin rằng cô chỉ đang cố gắng làm những gì mà tâm trí cô ngộ nhận là đúng đắn nhất, thế nhưng nếu cô thực sự muốn nghe một lời khuyên chân thành từ tôi, tôi nghĩ cô nên nghiêm túc cân nhắc việc tìm kiếm sự trợ giúp tâm thần chuyên sâu đi.”
+“Một manh mối giả tạo còn độc hại và nguy hiểm hơn gấp vạn lần việc không có manh mối nào!” Thám tử Thomas đanh giọng đáp trả. “Lực lượng điều tra chúng tôi đã phải phung phí trọn vẹn gần một tuần lễ quý báu chỉ để bám theo cái đuôi của gã đàn ông đó. Một tuần lễ vàng son mà lẽ ra chúng tôi có thể tập trung quân số để lùng sục những kẻ khả nghi thực sự. Giờ đây tôi không hề quy chụp rằng cô mang dã tâm phá hoại cuộc điều tra, tôi tin rằng cô chỉ đang cố gắng làm những gì mà tâm trí cô ngộ nhận là đúng đắn nhất, thế nhưng nếu cô thực sự muốn nghe một lời khuyên chân thành từ tôi, tôi nghĩ cô nên nghiêm túc cân nhắc việc tìm kiếm sự giúp đỡ đi.”
 
   
 
@@ -210,7 +210,7 @@ Tiếng gào thét van lơn của Cooper đêm hôm ấy lại văng vẳng dộ
 
   
 
-Một bầu không khí im lặng chết chóc bỗng chốc trùm lên gian phòng làm việc chật hẹp, và đôi tai tôi ngỡ như có thể nghe rõ cả tiếng thở gấp gáp của Melissa ngoài sảnh chờ, người hẳn lúc này đang áp sát tai vào khe cửa gỗ đóng kín. Tôi đoan chắc cô trợ lý đã nuốt trọn không sót một chữ nào trong cuộc đối thoại căng thẳng nãy giờ. Và rất có thể cả bệnh nhân của ca hẹn đầu tiên cũng đã có mặt ngoài sảnh. Tôi bất giác mường tượng ra cảnh đôi tròng mắt của vị thân chủ ấy mở to bàng hoàng khi vô tình nghe lỏm được một sĩ quan cảnh sát đang gay gắt khuyên chính bác sĩ tâm lý của mình nên đi khám tâm thần.
+Một bầu không khí im lặng chết chóc bỗng chốc trùm lên gian phòng làm việc chật hẹp, và đôi tai tôi ngỡ như có thể nghe rõ cả tiếng thở gấp gáp của Melissa ngoài sảnh chờ, người hẳn lúc này đang áp sát tai vào khe cửa gỗ đóng kín. Tôi đoan chắc cô trợ lý đã nuốt trọn không sót một chữ nào trong cuộc đối thoại căng thẳng nãy giờ. Và rất có thể cả bệnh nhân của ca hẹn đầu tiên cũng đã có mặt ngoài sảnh. Tôi bất giác mường tượng ra cảnh đôi tròng mắt của vị thân chủ ấy mở to bàng hoàng khi vô tình nghe lỏm được một sĩ quan cảnh sát đang gay gắt khuyên chính bác sĩ tâm lý của mình nên tìm kiếm sự giúp đỡ.
 
   
 

@@ -206,7 +206,7 @@ Một cảm giác ớn lạnh bỗng chạy dọc sống lưng tôi, những s�
 
   
 
-“Thế có gã bạn trai cũ phiền toái nào mà anh cần phải dè chừng không đấy?”
+“Thế có ông anh trai hay bảo bọc thái quá nào mà anh cần phải dè chừng không đấy?”
 
   
 

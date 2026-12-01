@@ -10,23 +10,23 @@ Tôi rời khỏi bàn làm việc vào đúng 12 giờ 02 phút trưa (tôi kh�
 
   
 
-“Thứ Hai tuần tới chị vẫn quay lại làm việc bình thường chứ ạ?” Melissa đứng dậy hỏi với theo.
+“Thứ Hai tuần tới bác sĩ vẫn quay lại làm việc bình thường chứ ạ?” Melissa đứng dậy hỏi với theo.
 
   
 
-“Ừ, thứ Hai chị có mặt,” tôi quay đầu lại, cố gượng nặn ra một nụ cười thật tự nhiên. “Chị chỉ tranh thủ đi mua sắm vài món đồ chuẩn bị cho đám cưới thôi. Thu xếp nốt mấy khâu chuẩn bị cuối cùng ấy mà.”
+“Ừ, thứ Hai tôi có mặt,” tôi quay đầu lại, cố gượng nặn ra một nụ cười thật tự nhiên. “Tôi chỉ tranh thủ đi mua sắm vài món đồ chuẩn bị cho đám cưới thôi. Thu xếp nốt mấy khâu chuẩn bị cuối cùng ấy mà.”
 
   
 
-“Vâng ạ,” cô bé đáp, ánh mắt vẫn chăm chú quan sát tôi đầy vẻ dò xét. “Chị sang New Orleans. Ban nãy chị có nói vậy mà.”
+“Vâng ạ,” cô bé đáp, ánh mắt vẫn chăm chú quan sát tôi đầy vẻ dò xét. “Bác sĩ sang New Orleans. Ban nãy bác sĩ có nói vậy mà.”
 
   
 
-“Đúng rồi em.” Tôi cố công vắt óc tìm kiếm một câu nói xã giao nào đó nghe thật bình thản, thế nhưng sự im lặng ngượng ngùng cứ thế kéo dài giữa hai người, bức bối và khó chịu đến lạ kỳ. “Thôi, nếu không còn vướng mắc gì nữa thì...”
+“Đúng rồi.” Tôi cố công vắt óc tìm kiếm một câu nói xã giao nào đó nghe thật bình thản, thế nhưng sự im lặng ngượng ngùng cứ thế kéo dài giữa hai người, bức bối và khó chịu đến lạ kỳ. “Thôi, nếu không còn vướng mắc gì nữa thì...”
 
   
 
-“Chị Chloe này,” cô bé cất tiếng gọi, hai ngón tay bồn chồn mân mê lớp biểu bì da quanh móng. Melissa xưa nay chưa từng bao giờ gọi thẳng tên riêng của tôi tại nơi làm việc; cô bé luôn tuân thủ nghiêm ngặt ranh giới giữa quan hệ cấp trên và đời tư cá nhân. Rõ ràng, những lời cô bé chuẩn bị thốt ra lúc này hoàn toàn mang sắc thái riêng tư. “Mọi chuyện của chị vẫn ổn thỏa cả chứ ạ? Rốt cuộc là chị đang phải đối mặt với chuyện gì vậy?”
+“Chloe này,” cô bé cất tiếng gọi, hai ngón tay bồn chồn mân mê lớp biểu bì da quanh móng. Melissa xưa nay chưa từng bao giờ gọi thẳng tên riêng của tôi tại nơi làm việc; cô bé luôn tuân thủ nghiêm ngặt ranh giới giữa quan hệ cấp trên và đời tư cá nhân. Rõ ràng, những lời cô bé chuẩn bị thốt ra lúc này hoàn toàn mang sắc thái riêng tư. “Mọi chuyện của chị vẫn ổn thỏa cả chứ ạ? Rốt cuộc là chị đang phải đối mặt với chuyện gì vậy?”
 
   
 

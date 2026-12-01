@@ -6,7 +6,7 @@ Tôi đứng nhìn chiếc xe của Daniel từ từ lùi ra khỏi lối vào n
 
   
 
-Tôi khép then cửa lại và đảo mắt nhìn quanh căn nhà trống trải. Vẫn còn vài chiếc ly nằm rải rác trên bàn từ tàn tiệc tối qua, những vỏ chai rượu rỗng nhét chật ních thùng rác tái chế trong góc bếp, và mấy con ruồi, dường như vừa sinh sôi chỉ sau một đêm, đang vo ve quanh miệng chai dính dớp cặn vang. Tôi bắt đầu thu dọn, gom đống bát đĩa bẩn đặt vào chiếc bồn rửa bằng sứ trắng kiểu trang trại, cố lờ đi cơn đau đầu như búa bổ, di chứng nặng nề từ sự kết hợp tai hại giữa thuốc ngủ và rượu cồn.
+Tôi khép then cửa lại và đảo mắt nhìn quanh căn nhà trống trải. Vẫn còn vài chiếc ly nằm rải rác trên bàn từ tàn tiệc tối qua, những vỏ chai rượu rỗng nhét chật ních thùng rác tái chế trong góc bếp, và mấy con ruồi, dường như vừa sinh sôi chỉ sau một đêm, đang vo ve quanh miệng chai dính dớp cặn vang. Tôi bắt đầu thu dọn, gom đống bát đĩa bẩn đặt vào chiếc bồn rửa bằng sứ trắng kiểu trang trại, cố lờ đi cơn đau đầu như búa bổ, di chứng nặng nề từ sự kết hợp tai hại giữa thuốc an thần và rượu cồn.
 
   
 

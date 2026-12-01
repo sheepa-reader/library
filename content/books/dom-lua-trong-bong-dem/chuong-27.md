@@ -62,15 +62,19 @@ Từng chữ rành rọt ấy dội thẳng vào màng nhĩ tôi, và ngay lập
 
   
 
-“Chi tiết đó có thể chỉ là một sự trùng hợp ngẫu nhiên thôi,” Aaron trầm giọng nói. “Hoặc cũng có thể không.”
+“Chi tiết đó có thể chỉ là một sự trùng hợp ngẫu nhiên thôi,” Aaron trầm giọng nói.
 
   
 
-“Giữa một gã nát rượu vũ phu hay nổi cơn tam bành với một kẻ sát nhân hàng loạt vẫn là một khoảng cách rất lớn đấy anh,” tôi phân tích.
+“Hoặc cũng có thể không,” tôi đáp.
 
   
 
-“Thế nhưng mức độ bạo lực của ông ta hoàn toàn có thể đang leo thang theo thời gian,” tôi tự cất lời phản bác lại chính mình. “Mười lăm năm liên tục dính líu đến các tiền án hành hung chính là minh chứng rõ ràng nhất cho thấy ông ta hoàn toàn có khả năng trượt dài vào những tội ác kinh hoàng hơn. Ông ta đã tấn công vợ mình theo đúng cái cách mà con gái ruột của ông ta từng bị bóp nghẹt thanh quản năm xưa, Aaron à. Cũng giống hệt như cái cách Aubrey và Lacey bị siết cổ sát hại...”
+“Giữa một gã nát rượu vũ phu với một kẻ sát nhân hàng loạt vẫn là một khoảng cách rất lớn.”
+
+  
+
+“Nhưng mức độ bạo lực của ông ta hoàn toàn có thể đang leo thang theo thời gian,” tôi nói. “Mười lăm năm liên tục dính líu đến các tiền án hành hung chính là minh chứng rõ ràng nhất cho thấy ông ta hoàn toàn có khả năng trượt dài vào những tội ác kinh hoàng hơn. Ông ta đã tấn công vợ mình theo đúng cái cách mà con gái ruột của ông ta từng bị bóp nghẹt thanh quản năm xưa, Aaron à. Cũng giống hệt như cái cách Aubrey và Lacey bị siết cổ sát hại...”
 
   
 

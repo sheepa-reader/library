@@ -202,7 +202,7 @@ Toàn thân tôi lập tức xoay phắt người lại, sẵn sàng cắm đầ
 
   
 
-Đó là một chiếc mái chèo thuyền bằng nhựa tổng hợp.
+Đó là một chiếc mái chèo thuyền.
 
   
 
@@ -290,7 +290,7 @@ Thế rồi bất thình lình, từ một cõi hư vô xa xăm, từng lời tr
 
   
 
-Tôi hoàn toàn không hề có bất kỳ mối dây liên hệ nào với cô bé ấy cả. Tôi chưa từng quen biết Aubrey Gravino. Tôi ra sức gồng mình dập tắt thanh âm ám ảnh ấy, thế nhưng chẳng hiểu vì lý do ma xui quỷ khiến nào, tôi không tài nào tống khứ hình ảnh của nạn nhân ra khỏi tâm trí mình. Tôi không thể nào xua tan hình bóng của cô bé xấu số ấy: đôi mắt to tròn được kẻ viền đen lem luốc cá tính cùng mái tóc màu nâu tro buông xõa ngang vai. Đôi cánh tay dài mảnh khảnh khẳng khiu. Và làn da rám nắng bánh mật khỏe khoắn của tuổi mười lăm.
+Tôi hoàn toàn không hề có bất kỳ mối dây liên hệ nào với cô bé ấy cả. Tôi chưa từng quen biết Aubrey Gravino. Tôi ra sức gồng mình dập tắt thanh âm ám ảnh ấy, thế nhưng chẳng hiểu vì lý do ma xui quỷ khiến nào, tôi không tài nào tống khứ hình ảnh của nạn nhân ra khỏi tâm trí mình. Tôi không thể nào xua tan hình bóng của cô bé xấu số ấy: đôi mắt to tròn được kẻ viền đen lem luốc cá tính cùng mái tóc màu nâu tro buông xõa ngang vai. Đôi cánh tay dài mảnh khảnh khẳng khiu. Và làn da rám nắng khỏe khoắn tuổi trẻ.
 
   
 

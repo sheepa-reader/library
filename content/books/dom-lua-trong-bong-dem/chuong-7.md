@@ -18,7 +18,7 @@ Mùa hè Louisiana.
 
  
 
-Một cụm từ gợi lên quá nhiều nỗi niềm. Tôi lớn lên ở mảnh đất này. À, không hẳn là ở chốn này. Không phải tại Baton Rouge. Nhưng đúng là ở Louisiana. Một thị trấn nhỏ bé mang tên Breaux Bridge, nơi được mệnh danh là Thủ phủ Tôm hùm đất của Thế giới. Chẳng hiểu vì cớ gì mà người dân chúng tôi lại tự hào về danh xưng ấy đến thế. Cũng giống như cái cách người ta ở thị trấn Cawker City thuộc tiểu bang Kansas tự hào về cuộn dây thừng khổng lồ nặng hơn hai tấn của họ vậy. Nó đem lại chút ý nghĩa bề nổi cho một vùng đất vốn dĩ bình lặng và chẳng có gì nổi bật.
+Một cụm từ gợi lên quá nhiều nỗi niềm. Tôi lớn lên ở mảnh đất này. À, không hẳn là ở chốn này. Không phải tại Baton Rouge. Nhưng đúng là ở Louisiana. Một thị trấn nhỏ bé mang tên Breaux Bridge, nơi được mệnh danh là Thủ phủ Tôm rồng của Thế giới. Chẳng hiểu vì cớ gì mà người dân chúng tôi lại tự hào về danh xưng ấy đến thế. Cũng giống như cái cách người ta ở thị trấn Cawker City thuộc tiểu bang Kansas tự hào về cuộn dây thừng khổng lồ nặng hơn hai tấn của họ vậy. Nó đem lại chút ý nghĩa bề nổi cho một vùng đất vốn dĩ bình lặng và chẳng có gì nổi bật.
 
  
 
@@ -190,7 +190,7 @@ Tôi lái xe thêm chừng vài phút. Chiếc túi xách đặt bên ghế ph�
 
  
 
-“Thực ra tôi là vị hôn thê của anh ấy, cô có cần tôi đọc lại địa chỉ nhà lưu trên hệ thống không?”
+*Thực ra tôi là vị hôn thê của anh ấy, cô có cần tôi đọc lại địa chỉ nhà lưu trên hệ thống không?*
 
  
 

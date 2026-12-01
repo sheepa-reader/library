@@ -222,7 +222,7 @@ Tâm trí tôi lại quay quắt dội về hình ảnh người cha ruột năm
 
   
 
-Liệu trong cái buổi chiều thứ Sáu định mệnh ấy, Lacey có từng vô tình hé lộ điều gì có thể cứu sống mạng mạng của chính con bé hay không? Liệu chính mắt tôi có từng bắt gặp một kẻ khả nghi nào đó lởn vởn quanh tòa nhà văn phòng hôm đó mà bản thân lại vô tâm bỏ qua hay không? Lại một lần nữa nhắm mắt làm ngơ như năm xưa sao?
+Liệu trong cái buổi chiều thứ Sáu định mệnh ấy, Lacey có từng vô tình hé lộ điều gì có thể cứu sống tính mạng của chính con bé hay không? Liệu chính mắt tôi có từng bắt gặp một kẻ khả nghi nào đó lởn vởn quanh tòa nhà văn phòng hôm đó mà bản thân lại vô tâm bỏ qua hay không? Lại một lần nữa nhắm mắt làm ngơ như năm xưa sao?
 
   
 

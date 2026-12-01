@@ -78,7 +78,7 @@ Tôi tấp xe vào một chỗ trống ven đường rồi rảo bước tiến 
 
   
 
-Tôi lách người ngồi vào một chiếc bàn khuất trong góc phòng, cố tình chọn vị trí đối diện thẳng với cửa ra vào. Mười đầu ngón tay tôi bồn chồn gõ nhịp liên hồi lên vành ly sứ, tôi phải tự ép mình giữ yên đôi tay, dẫu cho luồng căng thẳng tột độ đang râm ran tỏa ra từ từng lỗ chân lông. Và rồi tôi kiên nhẫn ngồi đợi.
+Tôi lách người ngồi vào một chiếc bàn khuất trong góc phòng, cố tình chọn vị trí đối diện thẳng với cửa ra vào. Mười đầu ngón tay tôi bồn chồn gõ nhịp liên hồi lên vành ly, tôi phải tự ép mình giữ yên đôi tay, dẫu cho luồng căng thẳng tột độ đang râm ran tỏa ra từ từng lỗ chân lông. Và rồi tôi kiên nhẫn ngồi đợi.
 
   
 

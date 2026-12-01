@@ -114,4 +114,4 @@ Tôi khẽ gật đầu, lặng nhìn bóng lưng anh quay người rảo bướ
 
   
 
-Khoảng mười lăm phút sau khi Daniel bước ra khỏi phòng tắm, tôi vội vã nhắm nghiền hai mắt lại vờ như đã chìm sâu vào giấc ngủ. Tôi phải vận dụng toàn bộ ý chí để cơ thể không run lên bần bật khi cảm nhận làn da trần ẩm ướt của anh áp sát vào lưng mình, khi bàn tay to lớn của anh bắt đầu chậm rãi xoa bóp gáy tôi, hay khi anh khẽ khàng chui ra khỏi lớp chăn vài phút sau đó, rón rén bước từng bước chân không tiếng động ngang qua phòng ngủ rồi nhẹ nhàng đưa tay kéo cánh cửa tủ quần áo khép chặt lại.
+Khi Daniel bước ra khỏi phòng tắm, tôi vội vã nhắm nghiền hai mắt lại vờ như đã chìm sâu vào giấc ngủ. Tôi phải vận dụng toàn bộ ý chí để cơ thể không run lên bần bật khi cảm nhận làn da trần ẩm ướt của anh áp sát vào lưng mình, khi bàn tay to lớn của anh bắt đầu chậm rãi xoa bóp gáy tôi, hay khi anh khẽ khàng chui ra khỏi lớp chăn vài phút sau đó, rón rén bước từng bước chân không tiếng động ngang qua phòng ngủ rồi nhẹ nhàng đưa tay kéo cánh cửa tủ quần áo khép chặt lại.

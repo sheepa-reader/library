@@ -454,7 +454,7 @@ Chị làm ngơ câu hỏi của tôi, giật mạnh mép thẻ thêm vài nhị
 
   
 
-“Xong phim!”
+“Xong rồi đây!”
 
   
 
@@ -526,7 +526,7 @@ Aaron chìm vào im lặng tuyệt đối, kiên nhẫn chờ đợi tôi nói t
 
   
 
-“Con bé đã bị lấy mất một chiếc vòng tay,” tôi nói từng lời một. “Và vào cái ngày ở Nghĩa trang Cypress, chính mắt tôi đã nhặt được một chiếc hoa tai bị đánh rơi. Chiếc hoa tai ấy thuộc về bộ trang sức của Aubrey Gravino. Thoạt đầu tôi cứ ngỡ chiếc hoa tai chỉ vô tình rơi rớt trong lúc hung thủ lôi kéo thi thể, thế nhưng sau đó tôi nhận ra nó là một phần trong bộ phụ kiện đồng bộ của con bé. Aubrey còn đeo một chiếc dây chuyền mặt ngọc trai nữa. Tôi chưa từng nhìn thấy thi thể của Aubrey Gravino, thế nhưng nếu như con bé cũng được tìm thấy trong tình trạng không còn chiếc vòng cổ trên người...”
+“Con bé đã bị lấy mất một chiếc vòng tay,” tôi nói từng lời một. “Và vào cái ngày ở Nghĩa trang Cypress, chính mắt tôi đã nhặt được một chiếc hoa tai bị đánh rơi. Chiếc hoa tai ấy thuộc về bộ trang sức của Aubrey Gravino. Thoạt đầu tôi cứ ngỡ chiếc hoa tai chỉ vô tình rơi rớt trong lúc hung thủ lôi kéo thi thể, thế nhưng sau đó tôi nhận ra nó là một phần trong bộ phụ kiện đồng bộ của con bé. Aubrey còn đeo một chiếc dây chuyền đồng bộ nữa. Tôi chưa từng nhìn thấy thi thể của Aubrey Gravino, thế nhưng nếu như con bé cũng được tìm thấy trong tình trạng không còn chiếc vòng cổ trên người...”
 
   
 
@@ -610,7 +610,7 @@ Aaron gật gù đầy đăm chiêu, khẽ thở ra một luồng hơi dài qua 
 
   
 
-“Chuẩn xác,” Aaron đáp rành rọt. “Xét về mặt phân loại tâm lý học tội phạm, có hai nhóm kẻ bắt chước điển hình. Nhóm thứ nhất là những kẻ tôn sùng con quái vật đi trước, chúng sao chép tội ác như một hình thức dâng hiến và vinh danh kẻ thủ ác tiền nhiệm. Còn nhóm thứ hai là những kẻ mang mối thù hằn sâu sắc với kẻ sát nhân (có thể do xung đột tư tưởng hoặc đơn giản là chúng cho rằng tên sát nhân kia đã được truyền thông thổi phồng quá mức và muốn chứng minh mình có thể làm tinh vi hơn), thế nên chúng tái hiện lại tội ác năm xưa như một đòn khiêu khích để cướp lấy hào quang sợ hãi về phía mình. Nhưng dù thuộc nhóm nào đi chăng nữa, đối với chúng đó đều là một cuộc chơi tâm lý。”
+“Chuẩn xác,” Aaron đáp rành rọt. “Xét về mặt phân loại tâm lý học tội phạm, có hai nhóm kẻ bắt chước điển hình. Nhóm thứ nhất là những kẻ tôn sùng con quái vật đi trước, chúng sao chép tội ác như một hình thức dâng hiến và vinh danh kẻ thủ ác tiền nhiệm. Còn nhóm thứ hai là những kẻ mang mối thù hằn sâu sắc với kẻ sát nhân (có thể do xung đột tư tưởng hoặc đơn giản là chúng cho rằng tên sát nhân kia đã được truyền thông thổi phồng quá mức và muốn chứng minh mình có thể làm tinh vi hơn), thế nên chúng tái hiện lại tội ác năm xưa như một đòn khiêu khích để cướp lấy hào quang sợ hãi về phía mình. Nhưng dù thuộc nhóm nào đi chăng nữa, đối với chúng đó đều là một cuộc chơi tâm lý.”
 
   
 

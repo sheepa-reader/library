@@ -162,7 +162,9 @@ Tôi thấy căm ghét chính mình ngay khi buột miệng thốt ra câu hỏi
 
  
 
-“Chloe này,” anh ta đổi giọng. “Ý tôi là Bác sĩ Davis.”
+“Chloe,” anh ta nói.
+
+“Bác sĩ Davis.”
 
  
 

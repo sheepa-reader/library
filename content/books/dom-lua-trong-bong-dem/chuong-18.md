@@ -206,7 +206,7 @@ Câu hỏi ấy giáng một đòn chí mạng thẳng vào lồng ngực tôi, 
 
   
 
-“Có chứ,” tôi đáp, giọng run rẩy rõ rệt. Tôi liếc mắt nhìn xuống ngăn kéo bàn làm việc, nơi cất giấu kho thuốc an thần cứu mạng chỉ cách tầm tay chừng vài phân. Tôi cần một viên thuốc ngay lúc này. Tôi phải có một viên để trấn an thần kinh đang run rẩy. “Dĩ nhiên là tôi sẽ nói. Nếu cô bé có buông ra bất kỳ lời lẽ nào làm dấy lên nghi ngờ rằng bản thân đang gặp nguy hiểm, tôi đã lập tức chủ động trình báo cho cơ quan công an từ lâu rồi.”
+“Có chứ,” tôi đáp, giọng run rẩy rõ rệt. Tôi liếc mắt nhìn xuống ngăn kéo bàn làm việc, nơi cất giấu kho thuốc an thần cứu mạng chỉ cách tầm tay chừng vài phân. Tôi cần một viên thuốc ngay lúc này. Tôi phải có một viên để trấn an thần kinh đang run rẩy. “Dĩ nhiên là tôi sẽ nói. Nếu cô bé có buông ra bất kỳ lời lẽ nào làm dấy lên nghi ngờ rằng bản thân đang gặp nguy hiểm, tôi đã lập tức chủ động trình báo cho cảnh sát từ lâu rồi.”
 
   
 
@@ -230,7 +230,7 @@ Tôi dứt khoát đứng dậy khỏi ghế làm việc, một cử chỉ phi n
 
   
 
-Hai người đàn ông lại đưa mắt nhìn nhau một nhịp rồi đồng loạt đứng dậy. Tiếng chân ghế sắt miết trên nền sàn gỗ rít lên ken két khiến chân lông gà trên cánh tay tôi dựng đứng.
+Hai người đàn ông lại đưa mắt nhìn nhau một nhịp rồi đồng loạt đứng dậy. Tiếng chân ghế sắt miết trên nền sàn gỗ rít lên ken két khiến lông tay tôi dựng đứng.
 
   
 
