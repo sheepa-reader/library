@@ -100,7 +100,7 @@ Vị Chấp sự nhìn bà đầy cảnh giác. Tôi tranh thủ quan sát các 
 
   
 
-“À, tôi đã gặp đủ loại Thăng Hoa Thể trong đời,” Ana nói. “Nhưng mới chỉ có ba người từng hôn tay tôi khi chào hỏi, và tất cả bọn họ đều là Thấu Tâm Sư. Đó là một cử chỉ mà tôi luôn phản hồi rất tích cực, nhưng hầu hết những người khác đều không có lá gan đó! Thế nhưng họ lại cảm nhận được tôi muốn điều đó, như thể họ đọc được chính xác suy nghĩ của tôi vậy.”
+“À, tôi đã gặp đủ loại Thăng Hoa Thể trong đời,” Ana nói. “Nhưng mới chỉ có bốn người từng hôn tay tôi khi chào hỏi, và tất cả bọn họ đều là Thấu Tâm Sư. Đó là một cử chỉ mà tôi luôn phản hồi rất tích cực, nhưng hầu hết những người khác đều không có lá gan đó! Thế nhưng họ lại cảm nhận được tôi muốn điều đó, như thể họ đọc được chính xác suy nghĩ của tôi vậy.”
 
   
 

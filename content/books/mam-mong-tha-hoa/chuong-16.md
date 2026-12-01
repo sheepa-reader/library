@@ -96,15 +96,7 @@ Tôi rùng mình nhưng không đáp lời.
 
   
 
-Đôi mắt màu vàng của Ana híp lại sắc lẹm như lưỡi dao. “Cậu biết đấy, từng có một đề xuất hoàng gia ta đọc khoảng mười năm trước nhắc đến tủy xương… Một nhóm người thuộc Bộ Sinh dược từng vô cùng lo ngại về Tấm Màn Chắn, họ tuyên bố rằng toàn bộ hệ thống chiết xuất chất phản ứng và tiền chất của chúng ta cực kỳ mong manh.”
-
-  
-
-“Dĩ nhiên là đúng như vậy rồi!”
-
-  
-
-“Chúng ta khá giống những bộ tộc ở các vùng hoang dã cổ xưa, những kẻ chỉ có thể săn thú vào mùa mưa và phải tìm đủ mọi cách kinh tởm để giữ cho thịt không ôi hỏng suốt những tháng khô hạn. Thay vì cứ mỗi mùa mưa lại phải kéo một con Thủy Quái Leviathan chết về Yarrowdale để rút sạch huyết dịch của nó, những người thuộc Bộ Sinh dược này đã đề xuất cắt lấy một phần tủy của nó rồi mang vào nội địa, để nó, có lẽ vậy!, tiếp tục tiết ra máu. Nhờ đó biến toàn bộ quy trình gớm ghiếc chết tiệt này trở nên thừa thãi.”
+Đôi mắt màu vàng của Ana híp lại sắc lẹm như lưỡi dao. “Cậu biết đấy, từng có một đề xuất hoàng gia ta đọc khoảng mười năm trước nhắc đến tủy xương… Một nhóm người thuộc Bộ Sinh dược từng vô cùng lo ngại về Tấm Màn Chắn, họ tuyên bố rằng toàn bộ hệ thống chiết xuất chất phản ứng và tiền chất của chúng ta cực kỳ mong manh. Dĩ nhiên là đúng như vậy rồi! Chúng ta khá giống những bộ tộc ở các vùng hoang dã cổ xưa, những kẻ chỉ có thể săn thú vào mùa mưa và phải tìm đủ mọi cách kinh tởm để giữ cho thịt không ôi hỏng suốt những tháng khô hạn. Thay vì cứ mỗi mùa mưa lại phải kéo một con Thủy Quái Leviathan chết về Yarrowdale để rút sạch huyết dịch của nó, những người thuộc Bộ Sinh dược này đã đề xuất cắt lấy một phần tủy của nó rồi mang vào nội địa, để nó, có lẽ vậy!, tiếp tục tiết ra máu. Nhờ đó biến toàn bộ quy trình gớm ghiếc chết tiệt này trở nên thừa thãi.”
 
   
 

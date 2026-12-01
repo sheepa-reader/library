@@ -220,11 +220,11 @@ Malo rùng mình. “Thật kỳ lạ khi nghe giọng điệu của bà ấy th
 
   
 
-“Nhưng cả hai người đều nhận ra điều đó ám chỉ điều gì rồi, đúng không?” Ana hỏi. “Bởi ta tin rằng khi được sinh ra bởi người mẹ gốc Rathras tại Thượng Thành, Pyktis đã bị mang đi, có lẽ bởi mẹ hắn, hoặc những kẻ hầu cận của đức vua, rồi được đăng ký hộ tịch chính thức tại lãnh hạt Rathras. Điều đó giải thích cho sự mơ hồ về năm sinh của hắn! Và ta nghĩ ở nơi xa xôi ấy, hắn đã được nuôi dạy để trở thành hai con người cùng một lúc.”
+“Nhưng cả hai người đều nhận ra điều đó ám chỉ điều gì rồi, đúng không?” Ana hỏi. “Bởi ta tin rằng khi được sinh ra bởi người mẹ gốc Rathras tại Thượng Thành, Pyktis đã bị mang đi, có lẽ bởi mẹ hắn, hoặc những kẻ hầu cận của đức vua, rồi được đăng ký hộ tịch chính thức tại lãnh hạt Rathras. Điều đó giải thích cho sự mơ hồ về năm sinh của hắn! Và ta nghĩ ở nơi xa xôi ấy, hắn đã được nuôi dạy để trở thành hai con người cùng một lúc.
 
   
 
-Một học viên xuất chúng, cần mẫn trong trường đào tạo của Bộ Sinh dược, kẻ hoàn toàn có thể trà trộn như một người bản địa vùng Rathras… và rồi, khi ở bên gia đình thân cận, hắn lại là một vương tử bí mật của một vương quốc diệu kỳ xa xăm, nơi người cha mang dòng máu quân vương đang ngóng đợi hắn trở về. Mỗi đêm, họ rót vào tai hắn những câu chuyện mê hoặc, và hắn đã rèn giũa toàn bộ bản ngã của mình chỉ vì một mục đích duy nhất.” Bà chép miệng. “Ngay từ khi bắt đầu cuộc tìm kiếm, ta đã nói rằng hắn trông giống như một kẻ đang mang trên mình một sứ mệnh… thế nhưng ngay cả ta cũng không ngờ đến mức này.”
+“Một học viên xuất chúng, cần mẫn trong trường đào tạo của Bộ Sinh dược, kẻ hoàn toàn có thể trà trộn như một người bản địa vùng Rathras… và rồi, khi ở bên gia đình thân cận, hắn lại là một vương tử bí mật của một vương quốc diệu kỳ xa xăm, nơi người cha mang dòng máu quân vương đang ngóng đợi hắn trở về. Mỗi đêm, họ rót vào tai hắn những câu chuyện mê hoặc, và hắn đã rèn giũa toàn bộ bản ngã của mình chỉ vì một mục đích duy nhất.” Bà chép miệng. “Ngay từ khi bắt đầu cuộc tìm kiếm, ta đã nói rằng hắn trông giống như một kẻ đang mang trên mình một sứ mệnh… thế nhưng ngay cả ta cũng không ngờ đến mức này.”
 
   
 

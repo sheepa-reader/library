@@ -278,7 +278,7 @@ Những chiếc đèn sâu mai bên ngoài chao đảo khi chiếc xe rẽ ngo�
 
   
 
-“Trong lúc đó Trưởng quan sẽ làm gì?” Tôi hỏi. “Có bản báo cáo, bữa ăn hay điều gì tôi có thể trợ giúp cho ngài không?”
+“Trong lúc đó Trưởng quan sẽ làm gì?” tôi hỏi. “Có bản báo cáo, bữa ăn hay điều gì tôi có thể trợ giúp cho ngài không?”
 
   
 

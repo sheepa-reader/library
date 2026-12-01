@@ -99,11 +99,7 @@ Biển gầm gào bên ngoài bờ đê. Mùi muối biển lấp đầy căn ph
 
   
 
-Nghỉ ngơi đi,
-
-  
-
-Ana đã bảo tôi như vậy, và không làm gì khác.
+*Nghỉ ngơi đi,* Ana đã bảo tôi như vậy, *và không làm gì khác.*
 
   
 

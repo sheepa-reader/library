@@ -50,7 +50,7 @@ Một cánh cửa, rồi một lối đi ngắn; tiếp đó là một cánh c�
 
   
 
-“Tôi hiểu rồi, Militis.”
+“Tôi hiểu rồi, Binh sĩ.”
 
   
 
@@ -134,11 +134,7 @@ Tôi ngước lên, và họ bước vào phòng.
 
   
 
-Ấn tượng đầu tiên
-
-  
-
-…điều kỳ lạ nhất ở họ chính là trang phục, nếu thứ đó thực sự có thể gọi là y phục. Từ cổ xuống đến đầu gối, họ chẳng hề mặc áo sơ mi, áo gi-lê da hay quần bó, mà khoác lên mình thứ thoạt nhìn như một đống hỗn độn vô hình vô dạng gồm giấy tờ và giấy da. Tôi nheo mắt nhìn và nhận ra những mảnh giấy ấy được đính vào lớp áo choàng lót bên trong bằng dây chỉ, đinh ghim hoặc keo dán, với đủ kích cỡ và chủng loại không đồng nhất: có vô số màu sắc cùng các sắc độ giấy khác nhau, mảnh thì to bản phẳng phiu, mảnh thì nhàu nát co cụm, lại có mảnh chẳng qua chỉ là một góc rách vụn. Toàn bộ các trang giấy đều phủ kín những nét vẽ nguệch ngoạc, văn tự và con số, các phương trình, phép tính cùng những đoạn văn bản, tất thảy đều được viết bằng thứ bút tro đen nhòe nhoẹt.
+Ấn tượng đầu tiên, điều kỳ lạ nhất ở họ chính là trang phục, nếu thứ đó thực sự có thể gọi là y phục. Từ cổ xuống đến đầu gối, họ chẳng hề mặc áo sơ mi, áo gi-lê da hay quần bó, mà khoác lên mình thứ thoạt nhìn như một đống hỗn độn vô hình vô dạng gồm giấy tờ và giấy da. Tôi nheo mắt nhìn và nhận ra những mảnh giấy ấy được đính vào lớp áo choàng lót bên trong bằng dây chỉ, đinh ghim hoặc keo dán, với đủ kích cỡ và chủng loại không đồng nhất: có vô số màu sắc cùng các sắc độ giấy khác nhau, mảnh thì to bản phẳng phiu, mảnh thì nhàu nát co cụm, lại có mảnh chẳng qua chỉ là một góc rách vụn. Toàn bộ các trang giấy đều phủ kín những nét vẽ nguệch ngoạc, văn tự và con số, các phương trình, phép tính cùng những đoạn văn bản, tất thảy đều được viết bằng thứ bút tro đen nhòe nhoẹt.
 
   
 
@@ -354,7 +350,7 @@ Người đàn ông tiếp lời: “Phải. Hắn đã được tìm thấy. H�
 
   
 
-Người phụ nữ: “Chúng tôi đã *sẵn sàng* chờ đón anh, người của Bộ Tư pháp. Chúng tôi có thể tiết lộ rất nhiều điều. Chỉ cần, hãy nói cho chúng tôi biết. Hắn đã làm gì ở ngoài kia? Hắn có an sau và nguyên vẹn không?”
+Người phụ nữ: “Chúng tôi đã *sẵn sàng* chờ đón anh, người của Bộ Tư pháp. Chúng tôi có thể tiết lộ rất nhiều điều. Chỉ cần, hãy nói cho chúng tôi biết. Hắn đã làm gì ở ngoài kia? Hắn có an toàn và nguyên vẹn không?”
 
   
 

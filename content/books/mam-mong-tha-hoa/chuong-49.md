@@ -370,7 +370,7 @@ Cuộc chiến kết thúc nhanh chóng sau đó, nhưng đối với tâm trí 
 
   
 
-Đoàn xe kéo dài dằng dặc trước mắt tôi. Theo quan sát của tôi, phần lớn hàng hóa trên xe là kho báu của xứ Yarrow, thế nhưng khi rảo bước dọc theo chiếc kiệu, tôi chợt phát hiện vài chiếc hòm gỗ có vẻ ngoài vô cùng khác lạ. Đó là những chiếc hòm do chính Đế quốc chế tạo, bởi chỉ có các chuyến hàng của hoàng gia mới sử dụng dây leo Fretvine để gia cố theo cách này. Tôi bước lại gần, nheo mắt dưới ánh sáng lờ mờ, rồi nhìn thấy một biểu tượng được đóng dấu trên vách hòm: huy hiệu của Bộ Sinh dược, hình giọt máu nằm gọn trong một khung lục giác.
+Đoàn xe kéo dài dằng dặc trước mắt tôi. Theo quan sát của tôi, phần lớn hàng hóa trên xe là kho báu của xứ Yarrow, thế nhưng khi rảo bước dọc theo chiếc kiệu, tôi chợt phát hiện vài chiếc hòm gỗ có vẻ ngoài vô cùng khác lạ. Đó là những chiếc hòm do chính Đế quốc chế tạo, bởi chỉ có các chuyến hàng của đế quốc mới sử dụng dây leo Fretvine để gia cố theo cách này. Tôi bước lại gần, nheo mắt dưới ánh sáng lờ mờ, rồi nhìn thấy một biểu tượng được đóng dấu trên vách hòm: huy hiệu của Bộ Sinh dược, hình giọt máu nằm gọn trong một khung lục giác.
 
   
 
@@ -440,7 +440,7 @@ Tôi bật dậy ngay lập tức khi sực nhớ ra. “Những hòm dược ch
 
   
 
-“Dược chất sao?”
+“Thuốc thử sao?”
 
   
 

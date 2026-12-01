@@ -382,7 +382,7 @@ Tôi đi lang thang giữa các cột vật tổ và đống đá xếp quanh ha
 
   
 
-Thế nhưng những dây leo ấy còn được tô điểm bởi nhiều thứ hơn là chỉ có lá cây. Một số được buộc những dải ruy băng vào các đoạn xoắn. Số khác lại được xỏ vào xương xẩu hay thậm chí là bùa hộ mệnh cùng linh phù. Vài sợi dây còn mang những bức vẽ trên da thú hoặc giấy da thô, cuộn tròn lại và nhét vào giữa những lọn dây uốn lượn.
+Thế nhưng những dây leo ấy còn được tô điểm bởi nhiều thứ hơn là chỉ có lá cây. Một số được buộc những dải ruy băng vào các đoạn xoắn. Số khác lại được xỏ vào xương xẩu hay thậm chí là đồng talint cùng linh phù. Vài sợi dây còn mang những bức vẽ trên da thú hoặc giấy da thô, cuộn tròn lại và nhét vào giữa những lọn dây uốn lượn.
 
   
 

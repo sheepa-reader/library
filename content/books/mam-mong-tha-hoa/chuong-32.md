@@ -94,7 +94,7 @@ Tôi nhìn cô, lòng có chút xao xuyến nhưng vẫn đầy lưỡng lự. �
 
   
 
-Cô hơi đảo mắt một chút, rồi bước thêm một bước nữa tới sát bên tôi. “Bầu bạn, có không?” Cô hỏi. “Hay không?”
+Cô hơi đảo mắt một chút—*Hắn không đời nào nghĩ mình có thể dịch được thứ đó chứ*—rồi bước thêm một bước nữa tới sát bên tôi. “Bầu bạn, có không?” Cô hỏi. “Hay không?”
 
   
 

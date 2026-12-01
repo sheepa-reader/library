@@ -36,7 +36,7 @@ Malo rút ra một cuộn giấy da, bước nhanh tới và đưa cho bà. “�
 
   
 
-Tôi quan sát kỹ Malo trong khi Ana nghiên cứu cuộn giấy. Cô không chỉ vội vàng tìm lại bộ lễ phục Sinh dược của mình, màu đỏ thẫm với viền màu nâu và những chiếc cầu vai bằng da màu nâu sáng, mà dường như còn thoa dầu lên tóc rồi chải ngược ra sau thành một dòng bóng mượt. Trông cô mặc bộ lễ phục này chẳng thoải mái chút nào, tựa như một con mèo sallow rơi xuống sông, và dáng vẻ của cô cũng chẳng khá khẩm hơn bởi sự thật hiển nhiên là cô đang nôn nao kinh khủng sau cơn say.
+Tôi quan sát kỹ Malo trong khi Ana nghiên cứu cuộn giấy. Cô không chỉ vội vàng tìm lại bộ lễ phục Sinh dược của mình, màu đỏ thẫm với viền màu nâu và những chiếc cầu vai bằng da màu nâu sáng, mà dường như còn thoa dầu lên tóc rồi chải ngược ra sau thành một dòng bóng mượt. Trông cô mặc bộ lễ phục này chẳng thoải mái chút nào, tựa như một con mèo vàng xám rơi xuống sông, và dáng vẻ của cô cũng chẳng khá khẩm hơn bởi sự thật hiển nhiên là cô đang nôn nao kinh khủng sau cơn say.
 
   
 

@@ -174,11 +174,7 @@ Tôi giữ im lặng.
 
   
 
-Bà cười khúc khích nhỏ nhẹ. “Ôi, cậu nhóc này… cậu không nhận ra rằng mình sắp sửa được gửi đến nơi có lẽ là thứ *hai*…
-
-  
-
-…nơi nguy hiểm nhất Đế quốc? Tất cả chỉ vì một kẻ thủ ác đê tiện nào đó đang đe dọa đến tận nền móng của nền văn minh chúng ta? Cậu *thực sự* cho rằng những nhiệm vụ này tầm thường đến thế sao?”
+Bà cười khúc khích nhỏ nhẹ. “Ôi, cậu nhóc này… cậu không nhận ra rằng mình sắp sửa được gửi đến nơi nguy hiểm thứ *hai* của Đế quốc? Tất cả chỉ vì một kẻ thủ ác đê tiện nào đó đang đe dọa đến tận nền móng của nền văn minh chúng ta? Cậu *thực sự* cho rằng những nhiệm vụ này tầm thường đến thế sao?”
 
   
 

@@ -270,7 +270,7 @@ Tôi mím môi, vì bản thân khả năng nắm bắt phép tắc xã hội c�
 
   
 
-“Ta chưa hiểu cái hành động vỗ chân đó có ý nghĩa gì,” Ana tiếp tục. “Trừ khi gã đó mắc phải loại bệnh tật nào đó. Nhưng một câu hỏi cuối cùng thôi, Din, để giúp tôi dựng lại hiện trường trong đầu… Người bưu tá nói rằng toàn bộ các phòng ở phía tháp bị nghiêng đều rất khó bảo trì. Đúng chứ?”
+“Ta chưa hiểu cái hành động vỗ chân đó có ý nghĩa gì,” Ana tiếp tục. “Trừ khi gã đó mắc phải loại bệnh tật nào đó. Nhưng một câu hỏi cuối cùng thôi, Din, để giúp tôi dựng lại hiện trường trong đầu… Người gác cổng nói rằng toàn bộ các phòng ở phía tháp bị nghiêng đều rất khó bảo trì. Đúng chứ?”
 
   
 

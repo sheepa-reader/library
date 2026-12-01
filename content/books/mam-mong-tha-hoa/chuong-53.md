@@ -208,11 +208,11 @@ Pyktis không nói gì. Hắn chỉ nhìn chằm chằm vào Ana bằng ánh m�
 
   
 
-Bởi vì nếu mánh khóe đó thành công một lần, nó chắc chắn có thể thành công lần thứ hai! Và hắn đã làm đúng như vậy, lôi cái xác ra khỏi lớp rêu vào đúng thời điểm, rồi đặt nó vào một chiếc rương trong hầm mộ hoàng gia. Bởi vì đó là lúc hắn đưa phần thứ hai trong kế hoạch của mình vào cuộc: Tổng trấn Darhi, kẻ mà hắn đã chuẩn bị để làm con tốt thí từ nhiều năm qua.
+“Bởi vì nếu mánh khóe đó thành công một lần, nó chắc chắn có thể thành công lần thứ hai! Và hắn đã làm đúng như vậy, lôi cái xác ra khỏi lớp rêu vào đúng thời điểm, rồi đặt nó vào một chiếc rương trong hầm mộ hoàng gia. Bởi vì đó là lúc hắn đưa phần thứ hai trong kế hoạch của mình vào cuộc: Tổng trấn Darhi, kẻ mà hắn đã chuẩn bị để làm con tốt thí từ nhiều năm qua.”
 
   
 
-“Ngươi đã nuôi dưỡng lòng tham và sự thèm khát của Darhi,” Ana nói với Pyktis. “Một việc dễ dàng đối với một con rắn như gã! Nhưng rồi ngươi đã sắp đặt các manh mối đúng như vậy.”
+“Ngươi đã nuôi dưỡng lòng tham và sự thèm khát của Darhi,” Ana nói với Pyktis. “Một việc dễ dàng đối với một con rắn như gã! Ngươi thậm chí còn biết trước cuối cùng gã sẽ phản bội ngươi. Nhưng rồi ngươi đã sắp đặt các manh mối đúng như vậy.”
 
   
 
@@ -264,11 +264,11 @@ Pyktis khẽ giật mình, nhưng đôi mắt lạnh lẽo, chết chóc của h
 
   
 
-“Vũ khí của ngươi không nằm trên Tấm Màn Chắn,” Ana nói. “Chưa từng nằm ở đó! Nó được giấu ở bến cảng Yarrowdale, ngay tại cầu cảng nơi tàu thủy nang sẽ thả neo đầu tiên. Có lẽ nó đã được giấu ở đó suốt nhiều tuần qua rồi.”
+“Vũ khí của ngươi không nằm trên Tấm Màn Chắn,” Ana nói. “Chưa từng nằm ở đó! Nó được giấu ở bến cảng Yarrowdale, ngay tại cầu cảng nơi tàu thủy nang sẽ thả neo đầu tiên. Có lẽ nó đã được giấu ở đó suốt nhiều tuần qua rồi.
 
   
 
-Có lẽ là trước cả khi ngươi bắt cóc Sujedo nữa kìa! Ta đoán ngươi đã lẻn vào trang viên bí mật nhỏ bé của Darhi và trộm các chất phản ứng trước cả thời điểm đó.
+“Có lẽ là trước cả khi ngươi bắt cóc Sujedo nữa kìa! Ta đoán ngươi đã lẻn vào trang viên bí mật nhỏ bé của Darhi và trộm các chất phản ứng trước cả thời điểm đó.
 
   
 
@@ -276,7 +276,7 @@ Rất xuất sắc! Thế nhưng Thống lĩnh Thelenai đã đến đó lục s
 
   
 
-Bà ấy vừa bắn một quả pháo hiệu màu đỏ vút lên bầu trời cách đây vài phút, báo động cho chúng ta biết rằng bà ấy đã tìm thấy thứ vũ khí đang chực chờ của ngươi.” Bà mỉm cười một cách lười nhác. “Ta đoán thứ đó được ngụy trang thành một loại nhu yếu phẩm thông thường nào đó mà họ sẽ bốc lên thuyền… mà không hề nhận ra mình đang mang theo tử thần. Nói ta nghe xem, ta đoán có đúng không?”
+“Bà ấy vừa bắn một quả pháo hiệu màu đỏ vút lên bầu trời cách đây vài phút, báo động cho chúng ta biết rằng bà ấy đã tìm thấy thứ vũ khí đang chực chờ của ngươi.” Bà mỉm cười một cách lười nhác. “Ta đoán thứ đó được ngụy trang thành một loại nhu yếu phẩm thông thường nào đó mà họ sẽ bốc lên thuyền… mà không hề nhận ra mình đang mang theo tử thần. Nói ta nghe xem, ta đoán có đúng không?”
 
   
 

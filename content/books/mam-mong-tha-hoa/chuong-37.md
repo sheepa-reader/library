@@ -466,7 +466,7 @@ Tôi khựng lại, thầm kinh hãi trước sự thờ ơ của gã đối v�
 
   
 
-Gã mỉm cười, một nụ cười khá lạnh lẽo. “Tôi là cháu gọi bằng bác của Ngài. Đó là lý do tại sao tôi vẽ những vệt sơn màu xanh lá cây này, cậu thấy đấy.”
+Gã mỉm cười, một nụ cười khá lạnh lẽo. “Tôi là cháu họ của Ngài. Đó là lý do tại sao tôi vẽ những vệt sơn màu xanh lá cây này, cậu thấy đấy.”
 
   
 
@@ -576,7 +576,7 @@ Tôi nhíu mày hoang mang, nhưng rồi nhận ra mình quả thực có thấy
 
   
 
-“Cảm ơn cậu. Tốt. Rất tốt…” Rồi bà cúi đầu và im lặng một lúc lâu trước khi cuối cùng lên tiếng: “Làm ơn bảo người cho Hiệu úy Gorthaus vào.”
+“Cảm ơn cậu. Tốt. Rất tốt…” Rồi bà cúi đầu và im lặng một lúc lâu trước khi cuối cùng lên tiếng: “Làm ơn bảo Darhi cho Hiệu úy Gorthaus vào.”
 
   
 

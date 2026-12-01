@@ -16,7 +16,7 @@ Thuở ký ức còn chưa thành hình, trước khi lịch sử được ghi c
 
   
 
-Rồi người dân Thung lũng Khanum cũng thấu triệt được bí thuật thao túng sinh thể, những mật pháp được tinh luyện từ chính dòng máu của hải quái.
+Rồi người dân Thung lũng Khanum cũng thấu triệt được bí thuật thao túng sinh thể, rễ và cành, những mật pháp được tinh luyện từ chính dòng máu của hải quái.
 
   
 

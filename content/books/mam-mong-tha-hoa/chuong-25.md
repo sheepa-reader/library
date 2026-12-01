@@ -228,6 +228,10 @@ Khi trận đánh kết thúc, chúng tôi hạ sát mười một kẻ và làm
 
   
 
+“Để mặc họ thối rữa thế này thật chẳng phải đạo chút nào.”
+
+  
+
 “Nếu chúng ta có đào mồ chôn cất họ, khu rừng này rốt cuộc cũng sẽ hủy hoại tất cả,” cô nói. “Tốt hơn hết là cứ giao họ lại cho cây cỏ và dây leo. Dù sao thì đó cũng là thế giới của chúng.”
 
   

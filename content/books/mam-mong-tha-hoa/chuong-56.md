@@ -214,7 +214,7 @@ Tôi quan sát toàn bộ khung cảnh trước mắt. Ana đang ngồi dưới 
 
   
 
-“Cao quý ư? Xì.” Malo nhổ toẹt một bãi. “Từ bao đời nay chẳng còn thứ gì cao quý nữa rồi. Nhưng dù nó từng là cái thớ gì đi chăng nữa, thì giờ đây tất cả cũng đang sụp đổ thành một đống tro tàn thối nát.”
+“Cao quý ư? Xì.” Malo nhổ toẹt một bãi. “Từ bao đời nay chẳng còn thứ gì cao quý nữa rồi. Nhưng dù nó từng là cái thứ gì đi chăng nữa, thì giờ đây tất cả cũng đang sụp đổ thành một đống tro tàn thối nát.”
 
   
 
@@ -374,7 +374,7 @@ Cuối cùng tôi không thể chịu đựng thêm được nữa. “Ồ, đ�
 
   
 
-Lúc ấy, tôi hình dung ra anh: Đại úy Strovi, vóc dáng cao lớn và vạm vỡ, nhưng lúc nào cũng đứng tựa lưng một cách uể oải vào tường hoặc cánh cửa, gương mặt nở nụ cười xuề xòa, và đôi mắt thì vô cùng thấu hiểu. Chính anh là người đã nói với tôi nhiều nhất về sự tận hiến, ngay tại Thành Talagray đó, vậy mà chỉ đến tận bây giờ, sau một thời gian dài xa cách anh, tôi mới thực sự thấu hiểu được ý nghĩa của nó.
+Lúc ấy, tôi hình dung ra anh: Kepheus, vóc dáng cao lớn và vạm vỡ, nhưng lúc nào cũng đứng tựa lưng một cách uể oải vào tường hoặc cánh cửa, gương mặt nở nụ cười xuề xòa, và đôi mắt thì vô cùng thấu hiểu. Chính anh là người đã nói với tôi nhiều nhất về sự tận hiến, ngay tại Thành Talagray đó, vậy mà chỉ đến tận bây giờ, sau một thời gian dài xa cách anh, tôi mới thực sự thấu hiểu được ý nghĩa của nó.
 
   
 

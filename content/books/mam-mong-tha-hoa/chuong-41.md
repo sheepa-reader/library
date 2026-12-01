@@ -42,7 +42,7 @@ Thống lĩnh Thelenai gật đầu, mái đầu trọc của bà ánh lên sắ
 
   
 
-“Tôi có lời khai,” Ana nói. “Và cả những suy đoán nữa. Một tên buôn lậu đã khai rằng, trong những cuộc gặp gỡ đầu tiên, Pyktis đã mang một món tiền lớn đến cho thị tộc của hắn nhằm mua chuộc sự phục tùng. Nhưng làm sao gã có thể kiếm được một món hời như thế, trừ phi đã đến Thượng Thành lấy nó trước? Điều đó đồng nghĩa với việc gã đã gặp gỡ nội gián của mình ở đó từ trước khi trở thành Bạch Vương xứ đầm lầy, như danh xưng người ta gọi gã sau này. Nhưng từ một kẻ vừa thoát khỏi thảm họa mà nhảy vọt lên tận lâu đài quyền quý thì quả là một bước tiến quá xa, đúng chứ? Trên thực tế, điều đó làm dấy lên đủ mọi câu hỏi vô cùng thực tế.
+“Tôi có lời khai,” Ana nói. “Và cả những suy đoán nữa. Một tên buôn lậu đã khai rằng, trong những cuộc gặp gỡ đầu tiên, Pyktis đã mang một món tiền lớn đến cho thị tộc của hắn nhằm mua chuộc sự phục tùng. Nhưng làm sao gã có thể kiếm được một món tiền lớn như thế, trừ phi đã đến Thượng Thành lấy nó trước? Điều đó đồng nghĩa với việc gã đã gặp gỡ nội gián của mình ở đó từ trước khi trở thành Bạch Vương xứ đầm lầy, như danh xưng người ta gọi gã sau này. Nhưng từ một kẻ vừa thoát khỏi thảm họa mà nhảy vọt lên tận lâu đài quyền quý thì quả là một bước tiến quá xa, đúng chứ? Trên thực tế, điều đó làm dấy lên đủ mọi câu hỏi vô cùng thực tế.
 
   
 
@@ -70,7 +70,7 @@ Thelenai chớp đôi mắt to tròn, sẫm màu. “Tôi đồng tình,” bà 
 
   
 
-Ana nở nụ cười toe toét đầy điên dại. “Tôi lại nghĩ khác, thưa Thống lĩnh. Gã đã hành động quá nhanh cho một động cơ như thế. Quả thực, tôi không nghĩ thảm họa giáng xuống Tấm Màn Chắn vào năm 1127 chỉ là một tai nạn. Nó cũng chẳng đơn thuần nhằm mục đích ngụy tạo cái chết của Pyktis, thay vào đó, tôi tin rằng đó là một nỗ lực hòng hủy diệt toàn bộ Tấm Màn Chắn.
+Ana nở nụ cười toe toét đầy điên dại. “Tôi lại nghĩ khác, thưa Thống lĩnh. Gã đã hành động quá nhanh cho một động cơ như thế. Quả thực, tôi không nghĩ thảm họa giáng xuống Tấm Màn Chắn vào năm 1127 chỉ là một tai nạn. Nó cũng chẳng đơn thuần nhằm mục đích ngụy tạo cái chết của Pyktis, thay vào đó, tôi tin rằng đó là một nỗ lực hòng hủy diệt toàn bộ Tấm Màn. Chắn.
 
   
 

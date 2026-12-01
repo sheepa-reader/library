@@ -336,11 +336,11 @@ Tôi đặt kiện hàng xuống trước mặt Ana. “Tôi nghĩ bà sẽ thí
 
   
 
-Bà nhíu mày, ngơ ngác, trước khi gương mặt bà bừng sáng, và trong một khoảnh khắc, dường như bà đã quên sạch tất cả những gì chúng tôi vừa tranh cãi. “Chà! Có phải nó không? Ôi, trời ơi…” Bà vỗ tay, sướng rên như một cô cừu nhỏ, rồi bóc lớp vải rêu ra để lộ một cây đàn lia Pithia nhỏ nhắn, chế tác tinh xảo. “Ôi, tuyệt vời. *Tuyệt vời!*” Bà nhấc nó lên, lên dây một chút, rồi đặt xuống sàn bên cạnh cây đàn kia của bà. Sau đó, bà đồng thời chơi cùng một chuỗi hợp âm trên cả hai cây đàn bằng tay trái và tay phải, tạo nên một giai điệu ám ảnh đến kỳ lạ. “Xuất sắc làm sao. Cậu có biết rằng tấu đôi đàn lia là một trong những nghệ thuật cổ xưa của Yarrow không, Din?”
+Bà nhíu mày, ngơ ngác, trước khi gương mặt bà bừng sáng, và trong một khoảnh khắc, dường như bà đã quên sạch tất cả những gì chúng tôi vừa tranh cãi. “Chà! Có phải nó không? Ôi, trời ơi…” Bà vỗ tay, hớn hở như một thiếu nữ, rồi bóc lớp vải rêu ra để lộ một cây đàn lia Pithia nhỏ nhắn, chế tác tinh xảo. “Ôi, tuyệt vời. *Tuyệt vời!*” Bà nhấc nó lên, lên dây một chút, rồi đặt xuống sàn bên cạnh cây đàn kia của bà. Sau đó, bà đồng thời chơi cùng một chuỗi hợp âm trên cả hai cây đàn bằng tay trái và tay phải, tạo nên một giai điệu ám ảnh đến kỳ lạ. “Xuất sắc làm sao. Cậu có biết rằng tấu đôi đàn lia là một trong những nghệ thuật cổ xưa của Yarrow không, Din?”
 
   
 
-Tôi khời lại đống lửa trong bếp lò và bắt đầu pha một ấm trà khác, lần này là cho chính mình. “Thế sao, thưa Học sĩ?”
+Tôi khơi lại đống lửa trong bếp lò và bắt đầu pha một ấm trà khác, lần này là cho chính mình. “Thế sao, thưa Học sĩ?”
 
   
 
