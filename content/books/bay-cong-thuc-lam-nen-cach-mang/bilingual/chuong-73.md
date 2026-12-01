@@ -68,7 +68,9 @@
 
 <p class="para-en">But then, the war—</p>
 
-<p class="para-vi-sub">Nhưng rồi, chiến tranh...</p>
+<p class="para-vi-sub">Nhưng rồi, chiến tranh...
+
+✦ ✦ ✦</p>
 
 <p class="para-en">“I think we can skip the intervening years,” the archivist interrupts. “We know what came next well enough.”</p>
 
@@ -76,7 +78,7 @@
 
 <p class="para-en">“Okay, then. If I count correctly,” the Butcher announces, facing the back of his cell with his arms crossed behind him, “thus concludes twenty score counts murder, one count regicide, one count blasphemy, and one count cannibalism.”</p>
 
-<p class="para-vi-sub">“Được thôi. Nếu tôi đếm không nhầm,” tôi cất lời, quay mặt về phía vách sau của buồng giam với hai tay khoanh sau lưng, “vậy là kết thúc bốn trăm tội danh giết người, một tội sát quân, một tội báng bổ, và một tội ăn thịt đồng loại.”</p>
+<p class="para-vi-sub">“Được thôi. Nếu tôi đếm không nhầm,” Đồ Tể cất lời, quay mặt về phía vách sau của buồng giam với hai tay khoanh sau lưng, “vậy là kết thúc bốn trăm tội danh giết người, một tội sát quân, một tội báng bổ, và một tội ăn thịt đồng loại.”</p>
 
 <p class="para-en">The archivist draws a pocket watch from the folds of her skirt. “Am I correct in assuming, then, that your final defense, beneath the Rite, is that of sovereign exemption? Your marriage to Cori invalidates all crimes?”</p>
 
@@ -92,7 +94,7 @@
 
 <p class="para-en">“That’s a completely different story,” the Butcher argues. “For it to make sense, we’ll have to go over the time I spent outside Ranch, the Butcher’s Apprentice, the drakephon, the Sourcerers… Gods, we’ll have to go over what led me to the Source. Telling that would take another day.”</p>
 
-<p class="para-vi-sub">“Đó lại là một câu chuyện hoàn toàn khác,” tôi phản bác. “Để hiểu được ngọn ngành, chúng ta sẽ phải kể lại toàn bộ quãng thời gian tôi ở bên ngoài Ranch, thời còn là thợ mổ tập sự, chuyện quái long Drakephon, các Ma Pháp Ẩm Thực Sư... Trời đất ạ, chúng ta sẽ còn phải lần lại những gì đã dẫn dắt tôi đến với Cội Nguồn. Kể hết chuyện đó sẽ mất toi thêm một ngày nữa đấy.”</p>
+<p class="para-vi-sub">“Đó lại là một câu chuyện hoàn toàn khác,” Đồ Tể phản bác. “Để hiểu được ngọn ngành, chúng ta sẽ phải kể lại toàn bộ quãng thời gian tôi ở bên ngoài Ranch, thời còn là thợ mổ tập sự, chuyện quái long Drakephon, các Ma Pháp Ẩm Thực Sư... Trời đất ạ, chúng ta sẽ còn phải lần lại những gì đã dẫn dắt tôi đến với Cội Nguồn. Kể hết chuyện đó sẽ mất toi thêm một ngày nữa đấy.”</p>
 
 <p class="para-en">“You touched it?”</p>
 
@@ -104,7 +106,7 @@
 
 <p class="para-en">“About time,” the Butcher says.</p>
 
-<p class="para-vi-sub">“Đến lúc rồi đấy,” tôi nói.</p>
+<p class="para-vi-sub">“Đến lúc rồi đấy,” Đồ Tể nói.</p>
 
 <p class="para-en">entremet vii</p>
 
@@ -116,7 +118,7 @@
 
 <p class="para-en">“Where is what?” the Butcher mocks.</p>
 
-<p class="para-vi-sub">“Cái gì ở đâu cơ?” Tôi giễu cợt.</p>
+<p class="para-vi-sub">“Cái gì ở đâu cơ?” Đồ Tể giễu cợt.</p>
 
 <p class="para-en">“You know what! You said it was in Fen’s Plateau.”</p>
 
@@ -124,7 +126,7 @@
 
 <p class="para-en">The Butcher approaches the cell door and carefully removes, one after the other, a pair of contacts from his eyes. “Oh, it was.” Eyes like wildfire, burning with Endurance.</p>
 
-<p class="para-vi-sub">Tôi tiến lại gần cửa phòng giam rồi cẩn thận tháo từng chiếc kính áp tròng ra khỏi mắt. “Ồ, nó <i>từng</i> ở đó đấy chứ.” Đôi mắt tôi rực sáng tựa ngọn lửa hoang, thiêu đốt bằng uy lực của Sức bền ma thuật.</p>
+<p class="para-vi-sub">Đồ Tể tiến lại gần cửa phòng giam rồi cẩn thận tháo từng chiếc kính áp tròng ra khỏi mắt. “Ồ, nó <i>từng</i> ở đó đấy chứ.” Đôi mắt anh rực sáng tựa ngọn lửa hoang, thiêu đốt bằng uy lực của Sức bền ma thuật.</p>
 
 <p class="para-en">“How?” the Commander gasps. “Your hair! We took your hair!”</p>
 
@@ -132,7 +134,7 @@
 
 <p class="para-en">His gaze flicks to the archivist, but before the scholar can speak, the Butcher tosses a small compact through the bars, and all watch as it clatters across the floor.</p>
 
-<p class="para-vi-sub">Ánh mắt lão đảo nhanh về phía Nữ Lưu Trữ Viên, nhưng trước khi cô kịp lên tiếng, tôi đã ném một chiếc hộp phấn nhỏ qua chấn song sắt. Tất cả cùng trố mắt nhìn nó lăn lóc, phát ra tiếng leng keng trên sàn.</p>
+<p class="para-vi-sub">Ánh mắt lão đảo nhanh về phía Nữ Lưu Trữ Viên, nhưng trước khi cô kịp lên tiếng, Đồ Tể đã ném một chiếc hộp phấn nhỏ qua chấn song sắt. Tất cả cùng trố mắt nhìn nó lăn lóc, phát ra tiếng leng keng trên sàn.</p>
 
 <p class="para-en">The archivist’s eyes bulge, recognizing the container that holds the lockpicks stowed always in her skirt folds. Her mind grows suddenly fuzzy as if there’s something she’s been forced to forget. Was that possible?</p>
 
@@ -140,7 +142,7 @@
 
 <p class="para-en">“I promised that I would see the Panchons and all that sat at that king’s table die for what they did to my mothers,” he reminds them, drawing attention back to his blazing eyes. With his kick, the cell door slams open, metal ringing against metal as it bangs on its hinges.</p>
 
-<p class="para-vi-sub">“Tôi từng thề sẽ tận mắt chứng kiến lũ Panchon cùng tất cả những kẻ từng ngồi vào bàn tiệc của tên vua đó phải đền mạng vì những gì chúng đã gây ra cho hai mẹ của tôi,” tôi nhắc nhở họ, kéo sự chú ý của họ trở lại đôi mắt rực lửa của mình. Bằng một cú đạp, cánh cửa phòng giam bật tung ra, kim loại va đập chói tai khi chao đảo trên bản lề.</p>
+<p class="para-vi-sub">“Tôi từng thề sẽ tận mắt chứng kiến lũ Panchon cùng tất cả những kẻ từng ngồi vào bàn tiệc của tên vua đó phải đền mạng vì những gì chúng đã gây ra cho hai mẹ của tôi,” tôi anh nhắc nhở họ, kéo sự chú ý của họ trở lại đôi mắt rực lửa của mình. Bằng một cú đạp, cánh cửa phòng giam bật tung ra, kim loại va đập chói tai khi chao đảo trên bản lề.</p>
 
 <p class="para-en">The Commander, for all his skill in war and bravado, freezes. The archivist rises. But neither is fast enough.</p>
 
@@ -148,7 +150,7 @@
 
 <p class="para-en">As if he’s eaten Sleepless Salad, the Butcher moves like a blur, leaping the archivist’s interposed table, and landing on Thymen with a tight grip around his throat.</p>
 
-<p class="para-vi-sub">Như thể vừa ăn món Salad tỉnh táo, tôi lao đi thoăn thoắt tựa một vệt mờ, phóng qua chiếc bàn chắn ngang của Nữ Lưu Trữ Viên, rồi ập thẳng vào Thymen, bàn tay siết chặt lấy yết hầu lão.</p>
+<p class="para-vi-sub">Như thể vừa ăn món Salad tỉnh táo, Đồ Tể lao đi thoăn thoắt tựa một vệt mờ, phóng qua chiếc bàn chắn ngang của Nữ Lưu Trữ Viên, rồi ập thẳng vào Thymen, bàn tay siết chặt lấy yết hầu lão.</p>
 
 <p class="para-en">“You think I would be captured? That I would let myself fall? That I’d sit for even a minute in this place without more Endurance than your pathetic body could even contemplate?”</p>
 

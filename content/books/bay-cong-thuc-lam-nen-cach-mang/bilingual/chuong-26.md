@@ -96,11 +96,11 @@
 
 <p class="para-en">“Oh, this?” he drawled, raising it before my eyes. “But a gift from a friend far to the south. Did you know, down there, small emphon—no bigger than you or me—feed only on these gems?”</p>
 
-<p class="para-vi-sub">“Ồ, cái này sao?” Ông ngân dài giọng, đưa khối tinh thể lên trước mắt tôi. “Chỉ là món quà từ một người bạn ở tận phương Nam thôi. Cậu có biết, ở phương Nam, những con quái thú bò mộng Emphon nhỏ cỡ như cậu hay ta chỉ ăn toàn đá quý không?”</p>
+<p class="para-vi-sub">“Ồ, cái này sao?” Ông ngân dài giọng, đưa khối tinh thể lên trước mắt tôi. “Chỉ là món quà từ một người bạn ở tận phương Nam thôi. Cậu có biết, ở phương Nam, những con emphon nhỏ cỡ như cậu hay ta chỉ ăn toàn đá quý không?”</p>
 
 <p class="para-en">“Emphon eat rocks?”</p>
 
-<p class="para-vi-sub"><i>“Quái thú bò mộng Emphon mà lại ăn đá sao?”</i></p>
+<p class="para-vi-sub"><i>“Emphon mà lại ăn đá sao?”</i></p>
 
 <p class="para-en">“Caprishells, they’re called.” He caught candlelight in the prism of the crystals, splaying a blue-green wash of color over my face. “This is called endurmite.”</p>
 

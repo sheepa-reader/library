@@ -39,7 +39,7 @@ Và tôi đã thành công.
 
 “Bởi vì mùi và vị của vạn vật trong cảm nhận của mỗi người đều không giống nhau,” Nữ Lưu Trữ Viên đáp lời, vẻ mặt đã bắt đầu vỡ lẽ. “Và các Đại công thức ma thuật sẽ mang hương vị cùng mùi thơm chuẩn xác theo đúng chủ ý của người tạo ra chúng.”
 
-“Cho cô điểm tối đa đấy,” tôi cất tiếng tán thưởng đầy mỉa mai. “Giờ thì đừng ngắt lời nữa. Tôi ghét cay ghét đắng đoạn này và chỉ muốn kể cho xong mà thôi.”
+“Cho cô điểm tối đa đấy,” Đồ Tể cất tiếng tán thưởng đầy mỉa mai. “Giờ thì đừng ngắt lời nữa. Tôi ghét cay ghét đắng đoạn này và chỉ muốn kể cho xong mà thôi.”
 
 
 ---

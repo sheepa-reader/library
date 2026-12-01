@@ -82,7 +82,7 @@ Tôi vội vã chuẩn bị trạm nấu nướng của mình, phớt lờ nhữ
 
 Mọi chuyện còn khiến tôi cảm thấy bẽ mặt hơn cả tháp bát đĩa chất đống kia.
 
-Bà từng nói bài học ấy mang ngụ ý sâu xa, nghĩa là khao khát tri thức trong tôi vẫn chưa được lấp đầy. Ít nhất, tôi không phải là kẻ duy nhất không nắm bắt được thông điệp đó. Về sau, khi mang đĩa thức ăn đến chỗ tôi, Bayle cũng thừa nhận điều tương tự.
+Bà từng nói bài học ấy mang ngụ ý sâu xa, nghĩa là chắc chắn nó có một mục đích chết tiệt nào đó. Ít nhất, tôi không phải là kẻ duy nhất không nắm bắt được thông điệp đó. Về sau, khi mang đĩa thức ăn đến chỗ tôi, Bayle cũng thừa nhận điều tương tự.
 
 “Bà ấy đúng là ác quỷ máu lạnh, lúc nào cũng thích đặt câu hỏi thay vì cho chúng ta câu trả lời. Ít nhất Chikor và Sagen còn giảng giải rõ ràng cho mấy đứa ngốc như chúng mình. Tớ chịu chết, chẳng tài nào hiểu nổi hôm nay chúng ta phải học cái gì, còn cậu thì sao?”
 
@@ -262,8 +262,8 @@ Một lúc sau, Nữ Lưu Trữ Viên ngả người ra sau bàn làm việc, đ
 
 “Đừng có nói nhảm nữa. Đừng có cố diễn đạt văn hoa về Cori nữa, với lý do rằng ‘mọi câu chuyện hay đều cần sự lãng mạn’.”
 
-“Hầu như câu chuyện hay nào cũng cần có chút lãng mạn,” tôi kiên quyết khẳng định. “Bởi lẽ trái tim thúc đẩy chúng ta <i>làm</i> những điều mà lý trí chẳng thể, và chính từ <i>những hành động ấy</i>, những phát kiến quan trọng nhất mới ra đời.”
+“Hầu như câu chuyện hay nào cũng cần có chút lãng mạn,” anh kiên quyết khẳng định. “Bởi lẽ trái tim thúc đẩy chúng ta <i>làm</i> những điều mà lý trí chẳng thể, và chính từ <i>những hành động ấy</i>, những phát kiến quan trọng nhất mới ra đời.”
 
 “Nếu chuyện này chẳng đi đến đâu, tôi sẽ thiêu rụi toàn bộ những trang giấy này,” Nữ Lưu Trữ Viên thề. “Tôi không hiểu vì sao anh lại bận tâm đến việc ghi chép lại chúng đến thế, nhưng tôi chẳng thể nghĩ ra lý do nào khác khiến anh viện tới Nghi Lễ ngoài yêu cầu đó. Đó sẽ là việc cuối cùng tôi làm, và tôi sẽ thực hiện điều ấy với tất cả sự tự hào.”
 
-“Được rồi, cô muốn đi thẳng vào vấn đề chính chứ?” Tôi quay trở lại chỗ ngồi trên sàn đá lạnh lẽo của buồng giam. “Vậy thì có lẽ chúng ta nên nhanh chóng điểm qua một vài nội dung.”
+“Được rồi, cô muốn đi thẳng vào vấn đề chính chứ?” Đồ Tể quay trở lại chỗ ngồi trên sàn đá lạnh lẽo của buồng giam. “Vậy thì có lẽ chúng ta nên nhanh chóng điểm qua một vài nội dung.”

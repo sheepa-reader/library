@@ -94,7 +94,7 @@ Cậu ấy gật đầu dứt khoát, vẫn không dám nhìn thẳng vào mắt
 
 “Vậy tình bạn giữa chúng ta có thật không?” Tôi hỏi.
 
-“Ngay từ cuối ngày đầu tiên ở Học viện. Khi cậu nhường cho tôi que kem của mình, dù tôi thấy rõ cậu thèm thuồng đến nhường nào. Mặt trời thiêu đốt ơi, bạn hiền à, làm sao tôi có thể không kết bạn với cậu cho được?” Cả những bữa trưa ở quán rượu. “Rồi cậu còn liều mạng cứu tôi thoát khỏi nanh vuốt của lũ Thợ Săn Mặt Nạ. Cậu đưa tôi về căn hộ của các mẹ. Tôi đã thề sẽ chết vì cậu, hệt như Ander từng chết vì tôi. Cậu hoàn toàn xứng đáng với điều đó.”
+“Ngay từ cuối ngày đầu tiên ở Học viện. Khi cậu nhường cho tôi que kem của mình, dù tôi thấy rõ cậu thèm thuồng đến nhường nào. Mặt trời thiêu đốt ơi, bạn hiền à, làm sao tôi có thể không kết bạn với cậu cho được? Cả những bữa trưa ở quán rượu. Rồi cậu còn liều mạng cứu tôi thoát khỏi nanh vuốt của lũ Thợ Săn Mặt Nạ. Cậu đưa tôi về căn hộ của các mẹ. Tôi đã thề sẽ chết vì cậu, hệt như Ander từng chết vì tôi. Cậu hoàn toàn xứng đáng với điều đó.”
 
 “Tôi không muốn bất kỳ ai phải chết vì tôi nữa.” Giọng tôi nghẹn lại, rồi từng tiếng nấc bật ra. “Tôi đã mất các mẹ rồi, Laven.”
 

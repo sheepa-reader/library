@@ -16,7 +16,7 @@ Phải tốn chút sức lực, tôi mới ngồi lại xuống ghế. “Có bi
 
 “Phải rồi, ừm, tôi có thể cho người đưa cô bé đến đây, nếu anh muốn?”
 
-Tôi xua tay, tỏ vẻ dửng dưng. “Đó chỉ là sự trùng hợp thôi. Hơn nữa, chính những gì chú Rish nói tiếp theo mới làm sáng tỏ toàn bộ tình hình về món Ớt ma thuật kiểm soát tâm trí. Cô vẫn muốn biết về Cội Nguồn, đúng không?”
+Anh xua tay, tỏ vẻ dửng dưng. “Đó chỉ là sự trùng hợp thôi. Hơn nữa, chính những gì chú Rish nói tiếp theo mới làm sáng tỏ toàn bộ tình hình về món Ớt ma thuật kiểm soát tâm trí. Cô vẫn muốn biết về Cội Nguồn, đúng không?”
 
 “Nếu anh khăng khăng muốn kể.”
 

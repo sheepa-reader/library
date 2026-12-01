@@ -80,7 +80,7 @@ Bàn tay Nữ Lưu Trữ Viên siết chặt quanh thân bút. “Thứ đó mà
 
 “Thì đúng rồi. Món đó do chính anh làm ra mà.”
 
-“Chính xác.” Tôi khựng lại một thoáng. “Cô vẫn chưa hiểu đâu. Rồi khi chúng ta kể đến đoạn tôi ăn món Ớt ma thuật kiểm soát tâm trí, cô sẽ vỡ lẽ ra thôi. Giờ thì, cho tôi biết phần của cô đi.”
+“Chính xác.” Anh khựng lại một thoáng. “Cô vẫn chưa hiểu đâu. Rồi khi chúng ta kể đến đoạn tôi ăn món Ớt ma thuật kiểm soát tâm trí, cô sẽ vỡ lẽ ra thôi. Giờ thì, cho tôi biết phần của cô đi.”
 
 Không hài lòng với câu trả lời, Nữ Lưu Trữ Viên định lên tiếng phản bác, nhưng người lính gác đã quay trở lại cùng một mẩu giấy nhắn từ viên Chỉ huy. Đọc xong nội dung mẩu giấy, một nụ cười chợt hé trên gương mặt mệt mỏi của cô.
 

@@ -50,7 +50,7 @@ Nhưng oái ăm thay, nó khó thật. Tôi căm giận sự thật rằng đây
 
 Chính điều này giúp tôi vỡ lẽ ra rằng: <i>thịt</i> không phải là tất cả. Ta chẳng thể chỉ đơn thuần nhồi nhét thêm thịt là sẽ trở nên mạnh mẽ hơn. Dĩ nhiên, bài học ấy tôi đã từng kinh qua từ nhiều tháng trước, khi loay hoay sáng tạo một Đại công thức ma thuật từ tảng bắp quái thú Bò sát Carnephon đánh cắp được. Nhưng nói theo cách ngôn của xứ Semoli, lúc ấy tôi chỉ đang thử vận may một cách vô định. Còn giờ đây, tôi nhận ra ngay cả sự hoàn hảo về kỹ thuật cũng chẳng thể bảo chứng cho bất cứ điều gì.
 
-Mối hoài nghi ấy thôi thúc tôi băn khoăn: <i>Rốt cuộc người ta đã làm cách nào để chế biến thịt quái thú bò mộng Emphon thành một Đại công thức ma thuật?</i>
+Mối hoài nghi ấy thôi thúc tôi băn khoăn: <i>Rốt cuộc người ta đã làm cách nào để chế biến thịt emphon thành một Đại công thức ma thuật?</i>
 
 Nhưng tôi chẳng có nhiều thời gian để thắc mắc, bởi nhà vua đã nhanh chóng hiện thực hóa lời đe dọa của hắn. Sau khi nghe từng người trình bày thành phẩm rồi tuôn ra những lời phê bình cay nghiệt và tàn nhẫn, hắn đuổi tất cả ra ngoài, chỉ giữ lại Đầu Bếp Ilantra và tôi để nói chuyện riêng.
 
@@ -161,11 +161,11 @@ Với mối đe dọa từ Vyson cùng gã nhà vua vốn sẵn sàng tấn côn
 
 Nữ Lưu Trữ Viên phớt lờ câu hỏi. “Và anh đã trả lời một cách thành thật chứ? Anh đã chạm vào nó rồi sao?”
 
-Một tiếng thở dài thoát ra từ lồng ngực tôi, hệt như hơi tàn của kẻ sắp chết. “Cô thích hỏi đi hỏi lại cùng một câu hỏi lắm à? Tôi thề đấy, cô chẳng khá hơn lão ta là bao. Hay tôi nên đối xử với cô hệt như cách tôi từng đối xử với lão nhỉ?”
+Một tiếng thở dài thoát ra từ lồng ngực Đồ Tể, hệt như hơi tàn của kẻ sắp chết. “Cô thích hỏi đi hỏi lại cùng một câu hỏi lắm à? Tôi thề đấy, cô chẳng khá hơn lão ta là bao. Hay tôi nên đối xử với cô hệt như cách tôi từng đối xử với lão nhỉ?”
 
 “Cứ tự nhiên. Quỳ xuống đây và cầu xin cho những mạng sống vô nghĩa khác nữa đi.”
 
-Đôi mắt tôi lóe lên từ bên trong lồng sắt. “Chúng không hề vô nghĩa.”
+Đôi mắt anh lóe lên từ bên trong lồng sắt. “Chúng không hề vô nghĩa.”
 
 “Anh cứ khăng khăng thế đi. Nhưng làm ơn nhanh lên cho. Tôi chắc anh đang sốt ruột đến mức muốn chìm đắm vào việc kể lể về cô nàng Cori hoàn hảo cùng mối tình thời thiếu niên sến súa đến phát bực của hai người rồi chứ gì.”
 
@@ -173,4 +173,4 @@ Một tiếng thở dài thoát ra từ lồng ngực tôi, hệt như hơi tàn
 
 <i>“Cái gì?”</i> Nữ Lưu Trữ Viên suýt đánh rơi chiếc bút. <i>“Cutler thì có thể biết gì về Cội Nguồn cơ chứ?”</i>
 
-“Lắng nghe cho kỹ vào,” tôi nhại lại.
+“Lắng nghe cho kỹ vào,” Đồ Tể nhại lại.

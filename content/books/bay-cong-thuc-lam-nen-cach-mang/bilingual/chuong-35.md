@@ -100,7 +100,7 @@
 
 <p class="para-en">It made me wonder how one took emphon and turned it into a greater recipe.</p>
 
-<p class="para-vi-sub">Mối hoài nghi ấy thôi thúc tôi băn khoăn: <i>Rốt cuộc người ta đã làm cách nào để chế biến thịt quái thú bò mộng Emphon thành một Đại công thức ma thuật?</i></p>
+<p class="para-vi-sub">Mối hoài nghi ấy thôi thúc tôi băn khoăn: <i>Rốt cuộc người ta đã làm cách nào để chế biến thịt emphon thành một Đại công thức ma thuật?</i></p>
 
 <p class="para-en">But I wouldn’t get long to wonder because the king made good on his threat. When everyone had presented their results and he’d critiqued them, his words sharp and cruel, he dismissed everyone but Chef and me for a private conversation.</p>
 
@@ -319,7 +319,7 @@
 
 <p class="para-en">Asigh escapes the Butcher like a dying breath. “Do you enjoy asking the same question repeatedly? I swear, you’re no better than he was. Should I treat you the way I treated him?”</p>
 
-<p class="para-vi-sub">Một tiếng thở dài thoát ra từ lồng ngực tôi, hệt như hơi tàn của kẻ sắp chết. “Cô thích hỏi đi hỏi lại cùng một câu hỏi lắm à? Tôi thề đấy, cô chẳng khá hơn lão ta là bao. Hay tôi nên đối xử với cô hệt như cách tôi từng đối xử với lão nhỉ?”</p>
+<p class="para-vi-sub">Một tiếng thở dài thoát ra từ lồng ngực Đồ Tể, hệt như hơi tàn của kẻ sắp chết. “Cô thích hỏi đi hỏi lại cùng một câu hỏi lắm à? Tôi thề đấy, cô chẳng khá hơn lão ta là bao. Hay tôi nên đối xử với cô hệt như cách tôi từng đối xử với lão nhỉ?”</p>
 
 <p class="para-en">“Be my guest. Get on your knees and beg for more meaningless lives.”</p>
 
@@ -327,7 +327,7 @@
 
 <p class="para-en">The Butcher’s eyes flash from within his cage. “They weren’t meaningless.”</p>
 
-<p class="para-vi-sub">Đôi mắt tôi lóe lên từ bên trong lồng sắt. “Chúng không hề vô nghĩa.”</p>
+<p class="para-vi-sub">Đôi mắt anh lóe lên từ bên trong lồng sắt. “Chúng không hề vô nghĩa.”</p>
 
 <p class="para-en">“So you insist. But let’s hurry this up. I’m sure you’re eager to overindulge about your perfect Cori and your insufferable teen insta-love.”</p>
 
@@ -343,4 +343,4 @@
 
 <p class="para-en">“Listen closely,” the Butcher mocks.</p>
 
-<p class="para-vi-sub">“Lắng nghe cho kỹ vào,” tôi nhại lại.</p>
+<p class="para-vi-sub">“Lắng nghe cho kỹ vào,” Đồ Tể nhại lại.</p>

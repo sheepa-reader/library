@@ -160,7 +160,7 @@
 
 <p class="para-en">“Exactly.” He pauses a moment. “You still don’t get it. Well, once we get to me eating the chili, you will. Now, show me yours.”</p>
 
-<p class="para-vi-sub">“Chính xác.” Tôi khựng lại một thoáng. “Cô vẫn chưa hiểu đâu. Rồi khi chúng ta kể đến đoạn tôi ăn món Ớt ma thuật kiểm soát tâm trí, cô sẽ vỡ lẽ ra thôi. Giờ thì, cho tôi biết phần của cô đi.”</p>
+<p class="para-vi-sub">“Chính xác.” Anh khựng lại một thoáng. “Cô vẫn chưa hiểu đâu. Rồi khi chúng ta kể đến đoạn tôi ăn món Ớt ma thuật kiểm soát tâm trí, cô sẽ vỡ lẽ ra thôi. Giờ thì, cho tôi biết phần của cô đi.”</p>
 
 <p class="para-en">Unsatisfied with the answer, the archivist considers protest, but the guard returns with a note from the Commander, and its content brings a smile to the archivist’s weary face.</p>
 

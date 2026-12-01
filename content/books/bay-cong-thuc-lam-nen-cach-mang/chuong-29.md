@@ -8,7 +8,7 @@ Cổ họng tôi đau rát, nhói lên từng cơn buốt nhọn khi tôi cố c
 
 “Tôi cũng chẳng hiểu chuyện gì vừa xảy ra nữa,” tôi nói. “Có phải tôi bị ngộ độc thực phẩm không?”
 
-Bà bật cười một tiếng đầy nhạo báng: “Cậu thực sự không biết.”
+Bà bật cười một tiếng đầy nhạo báng: “Ngươi thực sự không biết.”
 
 “Biết gì cơ chứ?”
 
@@ -136,7 +136,7 @@ Trong cơn tê dại, tôi lảo đảo đứng dậy. Xử lý xong cô ta, gã
 
 Sống lưng Nữ Lưu Trữ Viên bật thẳng dậy theo mệnh lệnh, nhưng đó không phải tiếng quát của Đồ Tể. Chủ nhân của tiếng quát bước vào phòng trong bộ trang phục lụa là lộng lẫy nhất, nhưng đã bị bồ hóng làm cho nhem nhuốc.
 
-“Luật pháp dung thứ cho trò hề này, nhưng ta sẽ không lãng phí hàng giờ liền để nghe hai người huyên thuyên trong lúc những kẻ nịnh bợ lầm đường lạc lối đang mưu sát ta, còn quái điểu gryphon máu của Empheron thì đang bay trinh sát ngang qua.” Từng lời của Nữ Hoàng tràn ngập uy quyền và sức nặng. Trong căn phòng chật chội ấy, mùi thịt ngoại lai thoang thoảng gợi nhắc về Đại công thức đã ban sức mạnh cho các mệnh lệnh của cô. Đôi mắt cô sầm xuống khi nhìn Nữ Lưu Trữ Viên. “Cô làm ta thất vọng.”
+“Luật pháp dung thứ cho trò hề này, nhưng ta sẽ không lãng phí hàng giờ liền để nghe hai người huyên thuyên trong lúc những kẻ nịnh bợ lầm đường lạc lối đang mưu sát ta, còn con điểu sư chết tiệt của Empheron thì đang bay trinh sát ngang qua.” Từng lời của Nữ Hoàng tràn ngập uy quyền và sức nặng. Trong căn phòng chật chội ấy, mùi thịt ngoại lai thoang thoảng gợi nhắc về Đại công thức đã ban sức mạnh cho các mệnh lệnh của cô. Đôi mắt cô sầm xuống khi nhìn Nữ Lưu Trữ Viên. “Cô làm ta thất vọng.”
 
 “Và Bệ hạ làm hàng triệu người thất vọng,” Đồ Tể đáp trả thay cho Nữ Lưu Trữ Viên, dù cô chẳng hề muốn điều đó. “Hay Bệ hạ không nghe thấy cách họ đang chiến đấu vì vị vua thực sự của mình?”
 

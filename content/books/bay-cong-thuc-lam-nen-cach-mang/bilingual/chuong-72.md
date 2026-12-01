@@ -32,7 +32,7 @@
 
 <p class="para-en">Icaught snippets of conversation about a mounting defense, people missing, and tallies of deaths and destruction. My escort brought me to the Tribunal chamber. The throne, as ever, sat empty on the far side while Vanil, the white-haired Herd leader, and Crooked Rish sat beside it.</p>
 
-<p class="para-vi-sub">Tôi nghe thấy những mẩu đối thoại rời rạc về việc củng cố phòng thủ, danh sách những người mất tích, cùng những con số thống kê về người chết và sự tàn phá. Người hộ tống đưa tôi vào phòng Phán Quyết. Chiếc ngai vàng ở phía xa vẫn trống không như mọi khi, trong khi Vanil, vị thủ lĩnh tóc trắng của Bầy Đàn, đang ngồi ngay bên cạnh chú Rish.</p>
+<p class="para-vi-sub">Tôi nghe thấy những mẩu đối thoại rời rạc về việc củng cố phòng thủ, danh sách những người mất tích, cùng những con số thống kê về người chết và sự tàn phá. Người hộ tống đưa tôi vào phòng Phán Quyết. Chiếc ngai vàng ở phía xa vẫn trống không như mọi khi, trong khi Vanil, vị thủ lĩnh tóc trắng của Bầy Đàn và chú Rish đang ngồi ngay bên cạnh.</p>
 
 <p class="para-en">Rish’s agent eased me into a chair below the table and backed away a respectful distance before addressing the group.</p>
 
@@ -199,7 +199,7 @@
 
 <p class="para-en">“Surprise,” the Butcher says again.</p>
 
-<p class="para-vi-sub">“Bất ngờ chưa,” tôi nhắc lại một lần nữa.</p>
+<p class="para-vi-sub">“Bất ngờ chưa,” Đồ Tể nhắc lại một lần nữa.</p>
 
 <p class="para-en">“That can’t be.”</p>
 
@@ -223,7 +223,7 @@
 
 <p class="para-en">The Butcher glares. “You know exactly what happened at our wedding.”</p>
 
-<p class="para-vi-sub">Tôi trừng mắt nhìn cô: “Cô biết thừa chuyện gì đã xảy ra trong đám cưới của chúng tôi mà.”</p>
+<p class="para-vi-sub">Đồ Tể trừng mắt nhìn cô: “Cô biết thừa chuyện gì đã xảy ra trong đám cưới của chúng tôi mà.”</p>
 
 <p class="para-en">“As I recall, it was interrupted.”</p>
 
@@ -231,7 +231,7 @@
 
 <p class="para-en">“We married,” he says forcefully.</p>
 
-<p class="para-vi-sub">“Chúng tôi đã thành vợ chồng,” tôi gằn giọng đầy dứt khoát.</p>
+<p class="para-vi-sub">“Chúng tôi đã thành vợ chồng,” anh gằn giọng đầy dứt khoát.</p>
 
 
 ---

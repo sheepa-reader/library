@@ -190,7 +190,7 @@
 
 <p class="para-en">Bessa’s head swung on us faster than the deduction lights could swoop. Her roar filled the air with the scent of her venom, a tangy seductive citrus, and the cadaverous stench of her throat. The volume of air leaving her lungs stripped the blood from my suit like a dust storm. Large yellow eyes fixed on us. The pain in them… I see them sharper than the faces of the people I’d kill. Those black, serpentine slits surrounded by yellow.</p>
 
-<p class="para-vi-sub">Đầu Bessa quật về phía chúng tôi nhanh hơn cả những luồng đèn trừ lương có thể lia tới. Tiếng gầm của nó tràn ngập không khí bằng mùi nọc độc — một mùi cam chanh chua chua đầy quyến rũ — và mùi hôi thối như xác chết từ cổ họng nó. Luồng khí khổng lồ thoát ra từ phổi nó quét sạch máu trên bộ đồ của tôi như một trận bão cát. Đôi mắt vàng to lớn dán chặt vào chúng tôi. Nỗi đau trong đôi mắt ấy… Tôi nhìn thấy chúng rõ hơn cả gương mặt của những người mà tôi sẽ giết. Những khe đồng tử đen dài như rắn, bao quanh bởi sắc vàng.</p>
+<p class="para-vi-sub">Đầu Bessa quật về phía chúng tôi nhanh hơn cả những luồng đèn trừ lương có thể lia tới. Tiếng gầm của nó tràn ngập không khí bằng mùi nọc độc, một mùi cam chanh chua chua đầy quyến rũ — và mùi hôi thối như xác chết từ cổ họng nó. Luồng khí khổng lồ thoát ra từ phổi nó quét sạch máu trên bộ đồ của tôi như một trận bão cát. Đôi mắt vàng to lớn dán chặt vào chúng tôi. Nỗi đau trong đôi mắt ấy… Tôi nhìn thấy chúng rõ hơn cả gương mặt của những người mà tôi sẽ giết. Những khe đồng tử đen dài như rắn, bao quanh bởi sắc vàng.</p>
 
 <p class="para-en">Ifroze.</p>
 
@@ -198,7 +198,7 @@
 
 <p class="para-en">Meg leaped forward to the platform’s edge, hefting her flatsaw in one hand and my cleaversaw in the other. The strength, famines and locusts, I was a fool not to recognize it then—how anyone could lift both.</p>
 
-<p class="para-vi-sub">Chị Meg lao tới mép bệ làm việc, một tay xách chiếc cưa phẳng, tay kia xách đao cưa đồ tể của tôi. Sức mạnh ấy — thề có nạn đói và châu chấu — sao lúc đó tôi lại ngu ngốc không nhận ra, làm sao một người có thể nhấc nổi cả hai thứ cùng lúc.</p>
+<p class="para-vi-sub">Chị Meg lao tới mép bệ làm việc, một tay xách chiếc cưa phẳng, tay kia xách đao cưa đồ tể của tôi. Sức mạnh ấy, thề có nạn đói và châu chấu, sao lúc đó tôi lại ngu ngốc không nhận ra, làm sao một người có thể nhấc nổi cả hai thứ cùng lúc.</p>
 
 <p class="para-en">Bessa flinched back against the too-familiar knowledge of their bite.</p>
 

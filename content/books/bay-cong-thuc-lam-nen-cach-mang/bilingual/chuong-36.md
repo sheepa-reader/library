@@ -4,7 +4,7 @@
 
 <p class="para-en">On the night of the autumn equinox, the largest of the twelve emphon flies directly over Ranch, crossing from the northwest to the southeast, like clockwork. Its passage signifies the start of hurricane season, when a storm could whip off Panchon’s east coast without warning and decimate Commons and fields alike. I always found it odd that we celebrated its arrival, but I realize now that common celebrated the season. Hurricanes could come, but rain almost always came in its wake, and that meant coolness, water, and reprieve for common working the arid fields that grew our survival.</p>
 
-<p class="para-vi-sub"><span class="drop-2">V</span>ào đêm thu phân, quái long Drakephon lớn nhất trong số mười hai con sẽ bay thẳng qua Ranch, cắt ngang từ Tây Bắc xuống Đông Nam, chuẩn xác như một cỗ máy. Sự xuất hiện của nó báo hiệu mùa bão bắt đầu, khi những cơn giông có thể quét qua bờ biển phía đông của Panchon mà không hề báo trước, tàn phá cả dân thường lẫn mùa màng đồng ruộng. Tôi vẫn luôn thấy thật kỳ quặc khi người ta lại ăn mừng sự xuất hiện của nó, nhưng giờ tôi mới hiểu rằng tầng lớp Thứ Phẩm ăn mừng cả mùa vụ ấy. Bão tố có thể kéo về, nhưng ngay sau đó hầu như luôn là những cơn mưa tầm tã trút xuống. Điều đó đồng nghĩa với bầu không khí mát mẻ, nguồn nước dồi dào và sự cứu rỗi cho những thường dân đang nai lưng trên các cánh đồng khô cằn để gieo mầm cho sự sinh tồn của chúng tôi.</p>
+<p class="para-vi-sub"><span class="drop-2">V</span>ào đêm thu phân, con emphon lớn nhất trong số mười hai con sẽ bay thẳng qua Ranch, cắt ngang từ Tây Bắc xuống Đông Nam, chuẩn xác như một cỗ máy. Sự xuất hiện của nó báo hiệu mùa bão bắt đầu, khi những cơn giông có thể quét qua bờ biển phía đông của Panchon mà không hề báo trước, tàn phá cả dân thường lẫn mùa màng đồng ruộng. Tôi vẫn luôn thấy thật kỳ quặc khi người ta lại ăn mừng sự xuất hiện của nó, nhưng giờ tôi mới hiểu rằng tầng lớp Thứ Phẩm ăn mừng cả mùa vụ ấy. Bão tố có thể kéo về, nhưng ngay sau đó hầu như luôn là những cơn mưa tầm tã trút xuống. Điều đó đồng nghĩa với bầu không khí mát mẻ, nguồn nước dồi dào và sự cứu rỗi cho những thường dân đang nai lưng trên các cánh đồng khô cằn để gieo mầm cho sự sinh tồn của chúng tôi.</p>
 
 <p class="para-en">The combination of Rare telescopes and the plateau’s altitude made it the best place to observe the Flyover. The district’s narrow streets thronged with Rare, many of which had traveled hundreds of kilometers to celebrate, drink, and spend money earned on our backs. Even with my cleaversaw and height, I had trouble pushing through to Cutler’s, and by the time I made it, I was worried I’d miss my first—and maybe only—chance at ever actually seeing the Flyover.</p>
 
@@ -207,7 +207,7 @@
 
 <p class="para-en">“I don’t need you for either,” the Butcher counters. “They’re both in my hands.”</p>
 
-<p class="para-vi-sub">“Tôi chẳng cần cô can dự vào chuyện nào cả,” tôi đáp trả. “Cả hai thứ giờ đều nằm trong tay tôi rồi.”</p>
+<p class="para-vi-sub">“Tôi chẳng cần cô can dự vào chuyện nào cả,” anh đáp trả. “Cả hai thứ giờ đều nằm trong tay tôi rồi.”</p>
 
 <p class="para-en">“I could unlock the cage.”</p>
 
@@ -231,7 +231,7 @@
 
 <p class="para-en">“This isn’t a negotiation,” the Butcher counters.</p>
 
-<p class="para-vi-sub">“Đây không phải là một cuộc thương lượng,” tôi đáp. “Cô biết hay không?”</p>
+<p class="para-vi-sub">“Đây không phải là một cuộc thương lượng,” anh đáp. “Cô biết hay không?”</p>
 
 <p class="para-en">“Do you?”</p>
 
@@ -247,7 +247,7 @@
 
 <p class="para-en">The Butcher laughs. “Fitting. Have you or anyone else in this bullshit court used it to look into the Empheron? Can it be killed?”</p>
 
-<p class="para-vi-sub">Tôi bật cười. “Hợp đấy. Cô hay bất kỳ kẻ nào khác trong cái triều đình khốn nạn này đã dùng nó để nhìn thấu Empheron chưa? Liệu nó có thể bị tiêu diệt không?”</p>
+<p class="para-vi-sub">Anh bật cười. “Hợp đấy. Cô hay bất kỳ kẻ nào khác trong cái triều đình khốn nạn này đã dùng nó để nhìn thấu Empheron chưa? Liệu nó có thể bị tiêu diệt không?”</p>
 
 <p class="para-en">The archivist sighs in relief. Thank the Source. “You’re lucky I’m trusted, Butcher. Yes, the queen’s intimately familiar with the Empheron. And yes, it can.”</p>
 

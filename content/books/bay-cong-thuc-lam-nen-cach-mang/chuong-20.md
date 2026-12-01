@@ -38,7 +38,7 @@ Tôi thở dài, khệ nệ xách đống đồ đạc lên tầng sáu. Bắp c
 
 Căn phòng này vẫn rộng rãi hơn bất kỳ nơi nào tôi từng sống. Tôi tự hào sải bước đi quanh một vòng. <i>Tôi đã tự tay giành lấy nơi này nhờ sáng tạo ra một Đại công thức ma thuật.</i>
 
-<i>Chính tôi đã làm được điều đó. Tôi, một thằng nhóc thợ mổ tập sự xuất thân từ Khu Thứ Phẩm Số 3.</i> Đây là lần đầu tiên kể từ khi tỉnh dậy trong bệnh viện hoàng cung, tôi thực sự có thời gian để tận hưởng thành quả này. Không còn phải xẻ thịt những sinh vật yếu ớt vô hại. Không còn phải đắn đo từng đồng xem liệu mình có đủ tiền mua nổi một chiếc bánh churro hay không. Tôi sắp được đắm mình trong thế giới ẩm thực, sống cùng nó, nấu nướng nó. Tôi đang đứng ngay trước ngưỡng cửa cuộc đời mơ ước: trở thành một Đầu Bếp thực thụ. Chỉ trong vòng một tháng, từ một kẻ chưa từng được nếm thử thịt quái thú bò mộng Emphon, tôi đã khám phá ra bí mật về nó mà chưa một ai trên đời từng biết đến.
+<i>Chính tôi đã làm được điều đó. Tôi, một thằng nhóc thợ mổ tập sự xuất thân từ Khu Thứ Phẩm Số 3.</i> Đây là lần đầu tiên kể từ khi tỉnh dậy trong bệnh viện hoàng cung, tôi thực sự có thời gian để tận hưởng thành quả này. Không còn phải xẻ thịt những sinh vật yếu ớt vô hại. Không còn phải đắn đo từng đồng xem liệu mình có đủ tiền mua nổi một chiếc bánh churro hay không. Tôi sắp được đắm mình trong thế giới ẩm thực, sống cùng nó, nấu nướng nó. Tôi đang đứng ngay trước ngưỡng cửa cuộc đời mơ ước: trở thành một Đầu Bếp thực thụ. Chỉ trong vòng một tháng, từ một kẻ chưa từng được nếm thử thịt emphon, tôi đã khám phá ra bí mật về nó mà chưa một ai trên đời từng biết đến.
 
 Thế nhưng, vẫn có một lý do giải thích tại sao chưa từng có ai làm được điều đó, một lý do mà tôi chưa bao giờ thực sự cho phép bản thân đào sâu suy nghĩ: thứ gia vị của Ruda. Tôi đã sắm trọn vai một kẻ Thứ Phẩm kiên cường, cắn răng không hé nửa lời với bất kỳ ai, nhưng tôi biết nói gì với họ đây? <i>Rằng một thương nhân bí ẩn đã trao cho tôi thứ gia vị vô danh, và tôi đã dùng nó để tạo ra một Đại công thức ma thuật với những định lượng mà ngay cả bản thân tôi cũng chẳng tài nào nhớ nổi ư?</i>
 
@@ -78,7 +78,7 @@ Tôi vò nát mẩu giấy rồi đưa mắt nhìn về phía chiếc lò nướ
 
 Thế là tôi xắn tay vào bếp. Trong lúc chờ nồi cơm sôi, tôi nhận ra mình cần phải có một kế hoạch, hoặc chí ít là những bước đi đầu tiên. Một điểm tựa để tôi bấu víu khi cố gắng nhảy ra khỏi chảo dầu sôi nhằm sống trong lửa.
 
-Tôi vẫn chưa thực sự hiểu thấu về cơn đói khát. Chưa hề. Bởi vậy, kế hoạch trước mắt là: Đến lớp. Đến chỗ Đầu Bếp Ilantra. Phụ việc cho chú Cutler để kiếm thêm vài đồng vàng knuckle.
+Tôi vẫn chưa thực sự biết cái quái gì cả. Chưa hề. Bởi vậy, kế hoạch trước mắt là: Đến lớp. Đến chỗ Đầu Bếp Ilantra. Phụ việc cho chú Cutler để kiếm thêm vài đồng vàng knuckle.
 
 Và trên hết: phải học.
 

@@ -56,7 +56,7 @@ Lưỡi đao của tôi chém ngọt qua trán, sống mũi và đôi môi hắn
 
 Tôi luống cuống bò nhoài tới, gieo người qua mép tường rồi nhìn xuống bốn tầng lầu, nơi hai mẹ của tôi đang nằm bất động bên dưới.
 
-Má Asabi ngã đè lên Mẹ Sesa. Một cánh tay của Má ôm lấy eo người kia, cánh tay còn lại kê phía sau đầu. Nếu tự dối lòng mình, tôi có thể vờ như hai mẹ chỉ đang ôm nhau chìm vào giấc ngủ. Nhưng tôi không thể, nhất là sau khi chính tôi đã mang tai họa này giáng xuống đầu họ. Càng không thể khi máu của hai mẹ đang hòa vào nhau, loang rộng dần quanh thi thể trên nền đất khô nóng của vườn xương rồng hoàng cung.
+Mẹ Sesa ngã đè lên Má Asabi. Một cánh tay của Má ôm lấy eo người kia, cánh tay còn lại kê phía sau đầu. Nếu tự dối lòng mình, tôi có thể vờ như hai mẹ chỉ đang ôm nhau chìm vào giấc ngủ. Nhưng tôi không thể, nhất là sau khi chính tôi đã mang tai họa này giáng xuống đầu họ. Càng không thể khi máu của hai mẹ đang hòa vào nhau, loang rộng dần quanh thi thể trên nền đất khô nóng của vườn xương rồng hoàng cung.
 
 Thế nên, tôi tự tìm lấy niềm an ủi rằng ngay cả trong cái chết, hai mẹ vẫn ôm chặt lấy nhau.
 
@@ -88,7 +88,7 @@ Kẻ sẵn sàng hy sinh những người mẹ của mình.
 
 <b>Món chuyển vị VI<br/>Những cái tên</b>
 
-Chỉ bằng một cái phẩy tay, Đồ Tể giải trừ mệnh lệnh. Nhanh như cắt, Nữ Lưu Trữ Viên đảo mắt quanh phòng tìm kiếm bóng ma của chú Cutler nhưng chẳng thấy gì, rồi chấp bút viết vội một mẩu tin cho người lính gác đang đợi bên ngoài cánh cửa. Đồ Tể chẳng buồn ngăn cô lại. Khi Nữ Lưu Trữ Viên quay trở lại bàn, Đồ Tể uống một ngụm nước đầy thỏa mãn, cạn sạch ly. Giữa những ngọn lửa khởi nghĩa hắt ánh sáng đỏ rực qua khung cửa sổ, những giọt nước cuối cùng đọng lại trên môi anh trông đỏ thắm tựa như bột rễ trời hay máu tươi.
+Chỉ bằng một cái phẩy tay, Đồ Tể giải trừ mệnh lệnh. Nhanh như cắt, Nữ Lưu Trữ Viên đảo mắt quanh phòng tìm kiếm bóng ma của chú Cutler nhưng chẳng thấy gì, rồi chấp bút viết vội một mẩu tin cho người lính gác đang đợi bên ngoài cánh cửa. Đồ Tể chẳng buồn ngăn cô lại, điều đó càng khiến Nữ Lưu Trữ Viên lo lắng hơn. Khi Nữ Lưu Trữ Viên quay trở lại bàn, Đồ Tể uống một ngụm nước đầy thỏa mãn, cạn sạch ly. Giữa những ngọn lửa khởi nghĩa hắt ánh sáng đỏ rực qua khung cửa sổ, những giọt nước cuối cùng đọng lại trên môi anh trông đỏ thắm tựa như bột rễ trời hay máu tươi.
 
 Sự im lặng kéo dài giữa hai người, dành cho mỗi bên khoảng lặng cần thiết. Với Đồ Tể, đó là sự tiếc thương trong đôi mắt nhắm nghiền. Dù đã mười năm đằng đẵng trôi qua, ký ức ấy vẫn như gọng kìm siết chặt lấy cổ họng anh. Còn với Nữ Lưu Trữ Viên, đây là một thắng lợi. Cuối cùng cô đã có được điều mình hằng khao khát: vị trí của Cội Nguồn.
 
@@ -128,17 +128,17 @@ Cô không kìm được một cái rùng mình, sống lưng khẽ ớn lạnh 
 
 “Anh nghĩ vậy sao? Không, hoàn toàn không. Thủ đoạn của hắn trước sau như một. Cũng giống như với anh, hắn xích người bạn đời của tôi lại để đảm bảo tôi phải tuyệt đối phục tùng.”
 
-“Nhà vua không phải là người bạn đời bí ẩn đó sao?” Tôi không giấu nổi vẻ ngạc nhiên.
+“Nhà vua không phải là người bạn đời bí ẩn đó sao?” Đồ Tể không giấu nổi vẻ ngạc nhiên.
 
 “Dĩ nhiên là không. Tên vua đó chỉ là một kẻ vũ phu tàn bạo.”
 
 “Nhưng ngay cả cảnh ân ái, cô còn chẳng thể nghe hết cơ mà.”
 
-Nữ Lưu Trữ Viên lườm tôi:
+Nữ Lưu Trữ Viên lườm anh:
 
 “Có những vết thương chỉ trông như thể liên quan đến nhau thôi, Đồ Tể.”
 
-Tôi nhún vai:
+Anh nhún vai:
 
 “Đồ Tể thì chuyên rạch miệng vết thương. Vậy người đó là ai?”
 
@@ -148,23 +148,23 @@ Tôi nhún vai:
 
 “Vậy thì, anh có câu trả lời rồi đấy.”
 
-Tôi lặng im quan sát cô một lúc lâu. Liệu tôi có dám dấn bước để tìm kiếm câu trả lời?
+Đồ Tể lặng im quan sát cô một lúc lâu. Liệu anh có dám dấn bước để tìm kiếm câu trả lời?
 
-“Rốt cuộc thì cô và Dyl đã ở đâu khi chuyện đó xảy ra?” Tôi hỏi. “Sau này Vanil kể với tôi rằng hai người đã rời đi trong êm đẹp khi ông ấy chia sẻ giả thuyết của tôi. Nhưng ông ấy lại mất dấu cả hai khi giao chiến với Wensoan.”
+“Rốt cuộc thì cô và Dyl đã ở đâu khi chuyện đó xảy ra?” anh hỏi. “Sau này Vanil kể với tôi rằng hai người đã rời đi trong êm đẹp khi ông ấy chia sẻ giả thuyết của tôi. Nhưng ông ấy lại mất dấu cả hai khi giao chiến với Wensoan.”
 
 “Trên đỉnh Cao nguyên Fen, quan sát qua thấu kính viễn vọng.”
 
-Cơn giận trong tôi như chực bùng lên sau mí mắt.
+Cơn giận của Đồ Tể như chực bùng lên sau mí mắt.
 
 “Các người đã ở đó bao lâu?”
 
 “Đủ lâu để biết anh đã nói dối ở điểm nào trong cuộc chạm trán đó. Nhưng tôi tin điều anh thực sự muốn biết là khi nào chúng tôi rời đi, và câu trả lời là: ngay khi biết chắc nhà vua đã chết.”
 
-Tôi nhếch môi cười khẩy.
+Đồ Tể nhếch môi cười khẩy.
 
 “Nói dối? Tôi không hiểu cô đang nói gì.”
 
-Nữ Lưu Trữ Viên không cắn câu. Câu chuyện tôi kể dẫu rất khôn khéo, nhưng vẫn chưa đủ để xá tội cho tôi theo đúng Nghi Lễ. Hẳn cô biết tôi đến đây vì một mục đích khác, dẫu chưa rõ là gì, nhưng thú thực cô cũng chẳng bận tâm. Sau chừng ấy năm đằng đẵng, cuối cùng cô cũng biết Cội Nguồn nằm ở đâu.
+Nữ Lưu Trữ Viên không cắn câu. Câu chuyện anh kể dẫu rất khôn khéo, nhưng vẫn chưa đủ để xá tội cho anh theo đúng Nghi Lễ. Hẳn Đồ Tể biết cô đến đây vì một mục đích khác, dẫu chưa rõ là gì, nhưng thú thực cô cũng chẳng bận tâm. Sau chừng ấy năm đằng đẵng, cuối cùng cô cũng biết Cội Nguồn nằm ở đâu.
 
 “Nếu các người rời đi ngay sau đó, vậy thì vẫn còn một hai điều bất ngờ dành cho cô đấy.”
 
@@ -176,4 +176,4 @@ Nữ Lưu Trữ Viên không cắn câu. Câu chuyện tôi kể dẫu rất kh�
 
 Nữ Lưu Trữ Viên đặt cây bút xuống rồi cất lời, quyết định không ghi chép lại những lời này. Khi ấy, người trả lời không còn là vị Nữ Lưu Trữ Viên nữa, mà là nhà sử học ẩn mình sau tấm mặt nạ suốt bao năm qua. Yenne Corzon, người đầu tiên và cũng là người cuối cùng mang cái tên này. Tôi chỉ gật đầu, không hề ngước mắt lên, nhưng chăm chú lắng nghe người từng là đồng minh của mình cất lời.
 
-“Cô từng hỏi tại sao những người ủng hộ lại gọi tôi là Vua Đầu Bếp,” tôi nhắc lại. “Tôi đã nói với cô rằng có hai loại vua: những kẻ sinh ra đã là vua và những kẻ cướp lấy ngai vàng. Trong khoảng trống quyền lực sau cái chết của nhà vua, tôi chẳng thuộc về loại nào cả. Tôi <i>vẫn</i> chẳng thuộc về loại nào cả. Tôi chưa bao giờ là vị Thủ Lĩnh thất lạc mà Vanil từng hứa hẹn, tôi chưa từng ham muốn chiếm đoạt ngai vàng, và chưa bao giờ tôi ít tha thiết với việc lãnh đạo đến thế, nhất là khi còn đang đau buồn chịu tang hai mẹ của mình. Nhưng có những kẻ khác lại muốn. Và chính họ đã đưa tôi bước xuống khỏi mái nhà.”
+“Cô từng hỏi tại sao những người ủng hộ lại gọi tôi là Vua Đầu Bếp,” anh nhắc lại. “Tôi đã nói với cô rằng có hai loại vua: những kẻ sinh ra đã là vua và những kẻ cướp lấy ngai vàng. Trong khoảng trống quyền lực sau cái chết của nhà vua, tôi chẳng thuộc về loại nào cả. Tôi <i>vẫn</i> chẳng thuộc về loại nào cả. Tôi chưa bao giờ là vị Thủ Lĩnh thất lạc mà Vanil từng hứa hẹn, tôi chưa từng ham muốn chiếm đoạt ngai vàng, và chưa bao giờ tôi ít tha thiết với việc lãnh đạo đến thế, nhất là khi còn đang đau buồn chịu tang hai mẹ của mình. Nhưng có những kẻ khác lại muốn. Và chính họ đã đưa tôi bước xuống khỏi mái nhà.”

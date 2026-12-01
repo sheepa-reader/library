@@ -14,7 +14,7 @@
 
 <p class="para-en">“Tremendously unique; what fantasy needs at the moment.”</p>
 
-<p class="para-vi-sub">“Tác phẩm đầu tay của Ryan Rose chắc chắn sẽ khơi dậy sự thèm ăn của bạn bằng hệ thống ma thuật nền tảng nấu nướng, đồng thời làm thỏa mãn vị giác của bạn qua cách từng món ăn được Bếp trưởng bày biện. Nếu bạn yêu thích ẩm thực hảo hạng, cảm giác kỳ ảo kinh điển và những nét chấm phá duyên dáng về nghệ thuật ẩm thực, cuốn sách này sinh ra để dành cho bạn.”</p>
+<p class="para-vi-sub">“Tác phẩm đầu tay của Ryan Rose chắc chắn sẽ khơi dậy sự thèm ăn của bạn bằng hệ thống ma thuật nền tảng nấu nướng, đồng thời làm thỏa mãn vị giác của bạn qua cách từng món ăn được bày biện. Nếu bạn yêu thích ẩm thực hảo hạng, cảm giác kỳ ảo kinh điển và những nét chấm phá duyên dáng về nghệ thuật ẩm thực, cuốn sách này sinh ra để dành cho bạn.”</p>
 
 <p class="para-vi-sub">━ R. R. Virdi, tác giả bộ sách Tales of Tremaine</p>
 
@@ -26,7 +26,7 @@
 
 <p class="para-en">“Ryan Rose’s debut is sure to whet your appetite with its cooking-based magic system, and please your palate with how its courses are served. If you enjoy good food, classic fantasy feeling, and charming nods to the culinary, this is for you.”</p>
 
-<p class="para-vi-sub">“Sống động, rực rỡ và chân thực đến gai người, cuốn sách dệt nên một câu chuyện ly kỳ về lòng trung thành trắc trở cùng cuộc tàn sát mang tính cách mạng qua lời kể không đáng tin đầy hứng khởi của Đồ Tể Paprick. Văn phong của Rose đậm đà kết cấu, phong vị cùng nét hài hước sắc sảo, mang tới một bữa tiệc giác quan sắc lẹm cùng thứ phong vị tinh tế thấm đẫm ý thức xã hội. Và đừng quên những quái thú bò mộng emphon ma thuật, ngon lành nhưng không kém phần quái dị!”</p>
+<p class="para-vi-sub">“Sống động, rực rỡ và chân thực đến gai người, cuốn sách dệt nên một câu chuyện ly kỳ về lòng trung thành trắc trở cùng cuộc tàn sát mang tính cách mạng qua lời kể không đáng tin đầy hứng khởi của Đồ Tể Paprick. Văn phong của Rose đậm đà kết cấu, phong vị cùng nét hài hước sắc sảo, mang tới một bữa tiệc giác quan sắc lẹm cùng thứ phong vị tinh tế thấm đẫm ý thức xã hội. Và đừng quên những quái thú khổng lồ kaiju ma thuật, ngon lành nhưng không kém phần quái dị!”</p>
 
 <p class="para-vi-sub">━ David Wragg, tác giả bộ sách Articles of Faith</p>
 

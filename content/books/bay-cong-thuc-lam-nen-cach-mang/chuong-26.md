@@ -48,9 +48,9 @@ Lời nói ấy cay đắng vô cùng, và tôi khao khát được bóp chặt 
 
 Tôi chỉ tay vào cụm tinh thể đang nhô ra: “Cái gì thế kia ạ?”
 
-“Ồ, cái này sao?” Ông ngân dài giọng, đưa khối tinh thể lên trước mắt tôi. “Chỉ là món quà từ một người bạn ở tận phương Nam thôi. Cậu có biết, ở phương Nam, những con quái thú bò mộng Emphon nhỏ cỡ như cậu hay ta chỉ ăn toàn đá quý không?”
+“Ồ, cái này sao?” Ông ngân dài giọng, đưa khối tinh thể lên trước mắt tôi. “Chỉ là món quà từ một người bạn ở tận phương Nam thôi. Cậu có biết, ở phương Nam, những con emphon nhỏ cỡ như cậu hay ta chỉ ăn toàn đá quý không?”
 
-<i>“Quái thú bò mộng Emphon mà lại ăn đá sao?”</i>
+<i>“Emphon mà lại ăn đá sao?”</i>
 
 “Chúng được gọi là Caprishell.” Ông hứng ánh nến qua lăng kính tinh thể, hắt một vệt sáng màu xanh lam pha lục lên mặt tôi. “Thứ này gọi là quặng Endurmite.”
 

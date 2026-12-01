@@ -4,7 +4,7 @@
 
 <span class="drop-2">C</span>húng tôi mang những tài liệu đó giao cho Vanil, rồi ông ấy lại chuyển cho Crooked Rish để giải mã. Mật mã là một khái niệm hoàn toàn mới mẻ đối với tôi, và tôi chẳng hề hứng thú gì với việc học nó. Mất hàng tuần để giải mã ư? Tôi không thể kiên nhẫn chờ đợi suốt mấy tuần trời chỉ để biết trong đó viết những gì. Nhỡ đâu chúng là kế hoạch tấn công thì sao?
 
-Thế rồi, bằng thứ sự khôn ngoan cạn kiệt đến tận cùng của mình, Vanil quyết định rằng tôi cần phải ngừng ngay việc chạy rông khắp thành phố để “giết người”, đó là từ của ông ta dùng chứ chẳng phải của tôi, trước khi hành động ấy đẩy cuộc cách mạng vào nguy cơ sụp đổ. “Hãy đi mua đồ dùng học tập và chuẩn bị cho học kỳ tiếp theo tại Học viện đi.” Bởi vì, tôi xin nhắc lại một lần nữa, đây vẫn là lời của ông ta: nếu tôi muốn khám phá ra Đại công thức tối thượng Ớt ma thuật kiểm soát tâm trí, tôi bắt buộc phải học.
+Thế rồi, bằng thứ sự khôn ngoan chết tiệt vô hạn của mình, Vanil quyết định rằng tôi cần phải ngừng ngay việc chạy rông khắp thành phố để “giết người”, đó là từ của ông ta dùng chứ chẳng phải của tôi, trước khi hành động ấy đẩy cuộc cách mạng vào nguy cơ sụp đổ. “Hãy đi mua đồ dùng học tập và chuẩn bị cho học kỳ tiếp theo tại Học viện đi.” Bởi vì, tôi xin nhắc lại một lần nữa, đây vẫn là lời của ông ta: nếu tôi muốn khám phá ra Đại công thức tối thượng Ớt ma thuật kiểm soát tâm trí, tôi bắt buộc phải học.
 
 Học tập! Nghĩa là tôi sẽ bị giam lỏng tại Phố Mây, tốt nhất là quanh quẩn ở Học viện, và lý tưởng nhất đối với ông ta là ru rú trong căn hộ của chính mình cho đến khi cuộc điều tra về cái chết của Vyson lắng xuống. “Cấm cả việc lùng bắt bọn Thợ Săn Mặt Nạ nốt. Chúng ta không thể mạo hiểm vì anh được.”
 
@@ -35,7 +35,7 @@ Nữ Lưu Trữ Viên rút ra một tờ giấy. “Đây là bản tuyên thệ
 
 “Tôi có một giả thuyết đấy, Đồ Tể. Nếu những gì anh nói là sự thật, nếu quả thực anh chưa từng chạm vào Cội Nguồn như anh khẳng định, thì có lẽ Macen đã làm điều đó. Anh có thể là biểu tượng của Bầy Đàn, và anh chắc chắn đã khuất phục được con quái thú bò mộng đó, <i>Bessa</i>, nhưng chính Macen mới là người sáng chế ra Gia vị ướp Emphon. Macen mới là người khám phá ra khái niệm Sự Tăng Cường Ma Thuật.”
 
-“Sự Tăng Cường Ma Thuật ư? Chúng ta còn chưa bàn đến phần đó mà cô đã muốn phủ nhận công lao của tôi rồi sao? Định bỏ đói tôi đấy à?”
+“Sự Tăng Cường Ma Thuật ư? Chúng ta còn chưa bàn đến phần đó mà cô đã muốn phủ nhận công lao của tôi rồi sao? Chết tiệt thật.”
 
 “Anh đang nói dối, hết lần này đến lần khác đều là nói dối.”
 
@@ -51,14 +51,14 @@ Tôi hít một hơi thật sâu, cố lấy lại bình tĩnh. “Nếu tôi đ
 
 “Lại thêm những lời dối trá. Anh sẽ chẳng đời nào kể cho tôi. Nhất là sau những gì tôi đã làm.”
 
-“Có lẽ vậy, nhưng cô không thể tưởng tượng nổi tôi đã tuyệt vọng đến nhường nào đâu.” Tôi liếc nhìn khung cửa sổ đang tối dần. “Hoặc là khói đang dày lên, hoặc là màn đêm sắp buông xuống. Cô có muốn ở lại đây suốt đêm không? Cô có muốn có mặt ở đây khi Empheron xuất hiện không?”
+“Có lẽ vậy, nhưng cô không thể tưởng tượng nổi tôi đã tuyệt vọng đến nhường nào đâu.” Anh liếc nhìn khung cửa sổ đang tối dần. “Hoặc là khói đang dày lên, hoặc là màn đêm sắp buông xuống. Cô có muốn ở lại đây suốt đêm không? Cô có muốn có mặt ở đây khi Empheron xuất hiện không?”
 
 Nữ Lưu Trữ Viên đứng dậy. “Tôi cần ra ngoài một lát. Nếu anh vẫn khăng khăng nói dối cho đến phút chót, hãy tranh thủ thời gian này để ôn lại kịch bản đi. Anh đang sơ hở nhiều lắm đấy.”
 
-Khi cô bước ra ngoài, tôi giơ chiếc cốc rỗng về phía người lính gác còn lại. “Thêm chút nước được không, bạn hiền? Cổ họng tôi khô khốc rồi.”
+Khi cô bước ra ngoài, Đồ Tể giơ chiếc cốc rỗng về phía người lính gác còn lại. “Thêm chút nước được không, bạn hiền? Cổ họng tôi khô khốc rồi.”
 
 “Tôi không để anh ở lại một mình đâu,” cô ta đáp.
 
 “À, chà, dẫu sao thì cũng đáng để thử.”
 
-Và thế là tôi cứ chờ, chờ mãi cho đến khi Nữ Lưu Trữ Viên quay trở lại, lòng không khỏi bất an khi nhận ra thời gian thực sự đang chống lại mình.
+Và thế là anh cứ chờ, chờ mãi cho đến khi Nữ Lưu Trữ Viên quay trở lại, lòng không khỏi bất an khi nhận ra thời gian thực sự đang chống lại mình.

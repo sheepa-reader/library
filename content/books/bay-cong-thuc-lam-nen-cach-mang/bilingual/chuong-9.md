@@ -185,7 +185,7 @@
 
 <p class="para-en">He snorts. “No, I think it’s the same as before. You want the Source, and you’ve heard I touched it. Tell me, old friend, do you think I touched it before you left? Is that why you’re here?”</p>
 
-<p class="para-vi-sub">Tôi khịt mũi: “Không, tôi nghĩ mọi chuyện vẫn như trước thôi. Cô muốn Cội Nguồn, và cô nghe nói tôi đã chạm vào nó. Nói tôi nghe xem, người bạn cũ, cô có nghĩ tôi đã chạm vào nó <i>trước</i> khi cô rời đi không? Có phải vì thế mà cô ở đây?”</p>
+<p class="para-vi-sub">Anh khịt mũi: “Không, tôi nghĩ mọi chuyện vẫn như trước thôi. Cô muốn Cội Nguồn, và cô nghe nói tôi đã chạm vào nó. Nói tôi nghe xem, người bạn cũ, cô có nghĩ tôi đã chạm vào nó <i>trước</i> khi cô rời đi không? Có phải vì thế mà cô ở đây?”</p>
 
 <p class="para-en">“You’re delaying,” the archivist counters. “You think you can distract from the verdict of your guilt by pushing me? I’ll call a Defense Branch officer in here and have you whipped, Butcher.”</p>
 
@@ -201,4 +201,4 @@
 
 <p class="para-en">He leans back. “You always were so dull. Fine.”</p>
 
-<p class="para-vi-sub">Tôi ngả người ra sau: “Cô lúc nào cũng tẻ nhạt như vậy. Được rồi.”</p>
+<p class="para-vi-sub">Anh ngả người ra sau: “Cô lúc nào cũng tẻ nhạt như vậy. Được rồi.”</p>

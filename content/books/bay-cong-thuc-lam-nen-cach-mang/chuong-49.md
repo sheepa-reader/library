@@ -46,7 +46,7 @@ Nhận được cái gật đầu cho phép từ Vanil, Cori thuật lại toàn
 
 “Bọn chúng đã biết thành phần đó có trong công thức rồi,” bà Ruda đắc ý nói. “Tôi đã kể cho chúng nghe vào đêm hôm ấy. À, tôi sẽ đợi mọi người trả lại những thứ đã bị đánh cắp đấy nhé.”
 
-“Bà đã lấy đi thanh đao cưa đồ tể...”
+“Bà đã lấy mất số tiền đồng xu của cháu rồi...”
 
 “Chuyện đó để sau hãy tính,” Vanil xoa dịu. “Hiện tại, chúng ta đang nắm thế chủ động. Bọn chúng đã tàn sát toàn bộ Tiền Tuyến và đinh ninh rằng mình đã chiến thắng.”
 

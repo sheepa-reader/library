@@ -10,7 +10,7 @@
 
 <p class="para-en">My moms and I squeezed into our kitchen, barely a distinguishable room in the tenement apartment. Only enough counter space for a butcher’s block and a ceramic planter pot my mom Asabi had rescued from Meg’s balcony the summer prior. We’d filled the planter with three wooden spoons, the good spatula, the bad spatula, a slotted spoon, and a pair of tongs that I had to scrape free of rust before each use. The icebox was more like a waterbox, and we didn’t even have a thermometer. Still, we were lucky to have an oven at all—interior apartments didn’t.</p>
 
-<p class="para-vi-sub">Hai mẹ và tôi chen chúc trong gian bếp, nơi thực chất chẳng thể coi là một căn phòng riêng biệt trong căn hộ chung cư tồi tàn này. Mặt bếp chỉ vừa đủ chỗ cho một chiếc thớt gỗ dày dặn và chiếc chậu gốm mà Má Asabi đã nhặt về từ ban công nhà chị Meg vào mùa hè năm ngoái. Chúng tôi tận dụng chiếc chậu đó để cắm ba chiếc thìa gỗ, một chiếc xẻng lật loại tốt, một chiếc xẻng lật <i>đã cùn</i>, một chiếc muôi thủng và chiếc kẹp gắp mà lần nào dùng tôi cũng phải cạo sạch lớp rỉ sét. Chiếc thùng đá giữ lạnh trông giống thùng chứa nước hơn, và chúng tôi thậm chí còn chẳng có nổi một chiếc nhiệt kế. Dẫu vậy, cả nhà vẫn may mắn chán vì còn có lò nướng, những căn hộ nằm sâu phía trong tòa nhà làm gì có được đặc ân này.</p>
+<p class="para-vi-sub">Hai mẹ và tôi chen chúc trong gian bếp, nơi thực chất chẳng thể coi là một căn phòng riêng biệt trong căn hộ chung cư tồi tàn này. Mặt bếp chỉ vừa đủ chỗ cho một chiếc thớt gỗ dày dặn và chiếc chậu gốm mà Má Asabi đã nhặt về từ ban công nhà chị Meg vào mùa hè năm ngoái. Chúng tôi tận dụng chiếc chậu đó để cắm ba chiếc thìa gỗ, một chiếc xẻng lật loại tốt, một chiếc xẻng lật <i>loại dở</i>, một chiếc muôi thủng và chiếc kẹp gắp mà lần nào dùng tôi cũng phải cạo sạch lớp rỉ sét. Chiếc thùng đá giữ lạnh trông giống thùng chứa nước hơn, và chúng tôi thậm chí còn chẳng có nổi một chiếc nhiệt kế. Dẫu vậy, cả nhà vẫn may mắn chán vì còn có lò nướng, những căn hộ nằm sâu phía trong tòa nhà làm gì có được đặc ân này.</p>
 
 <p class="para-en">Of the ten thousand apartments in Common-3, the giant multi-block tenement we lived in, only a tenth were exteriors, and my moms had saved and scraped for forty years to earn ours. Despite their indentures. So yeah, it was small, but we loved it there, and we used it.</p>
 
@@ -102,7 +102,7 @@
 
 <p class="para-en">Remembering Mother’s lessons, I brought the broth to a simmer, delicately sliced the shank strips against the grain, and lay them in a pan with oil and lime juice to get them tender. Onion and butter aromas floated within a citrusy hickory smoke, perfumed with beets. Astoundingly unlike the ingredients in the pan. It was my first time smelling emphon, and I twitched to consume it raw.</p>
 
-<p class="para-vi-sub">Nhớ lời Mẹ dạy, tôi hạ nhỏ lửa cho nồi nước dùng sôi liu riu, khéo léo thái những dải thịt bắp ngược thớ, rồi xếp chúng vào chảo cùng chút dầu và nước cốt chanh để thịt được mềm. Hương hành tây và bơ hòa quyện trong làn khói gỗ hồ đào thoang thoảng vị cam chanh, xen lẫn vị ngọt dịu của củ dền. Thật kinh ngạc khi mùi hương này chẳng giống chút nào với những nguyên liệu đang nằm trong chảo. Đây là lần đầu tiên tôi được ngửi mùi thịt quái thú bò mộng Emphon, và khắp người tôi râm ran nỗi khát khao muốn nuốt chửng lấy nó ngay khi còn sống.</p>
+<p class="para-vi-sub">Nhớ lời Mẹ dạy, tôi hạ nhỏ lửa cho nồi nước dùng sôi liu riu, khéo léo thái những dải thịt bắp ngược thớ, rồi xếp chúng vào chảo cùng chút dầu và nước cốt chanh để thịt được mềm. Hương hành tây và bơ hòa quyện trong làn khói gỗ hồ đào thoang thoảng vị cam chanh, xen lẫn vị ngọt dịu của củ dền. Thật kinh ngạc khi mùi hương này chẳng giống chút nào với những nguyên liệu đang nằm trong chảo. Đây là lần đầu tiên tôi được ngửi mùi thịt emphon, và khắp người tôi râm ran nỗi khát khao muốn nuốt chửng lấy nó ngay khi còn sống.</p>
 
 <p class="para-en">“Windows, swe’me,” Mother instructed Mom.</p>
 
@@ -114,7 +114,7 @@
 
 <p class="para-en">Mom scampered to the windows and threw them open. Emphon drew noses, and we didn’t need anyone inside Common-3 knowing we had it. Better it head outside.</p>
 
-<p class="para-vi-sub">Má lật đật chạy đến bên các ô cửa sổ rồi đẩy tung ra. Mùi thịt quái thú bò mộng Emphon rất dễ đánh động những chiếc mũi thính nhạy, và chúng tôi không muốn bất kỳ ai trong Khu Thứ Phẩm Số 3 biết rằng mình đang có thứ này. Thà để mùi hương bay tỏa ra đường còn hơn.</p>
+<p class="para-vi-sub">Má lật đật chạy đến bên các ô cửa sổ rồi đẩy tung ra. Mùi thịt emphon rất dễ đánh động những chiếc mũi thính nhạy, và chúng tôi không muốn bất kỳ ai trong Khu Thứ Phẩm Số 3 biết rằng mình đang có thứ này. Thà để mùi hương bay tỏa ra đường còn hơn.</p>
 
 <p class="para-en">As Mom crossed the small kitchen back to us, her crooked smile set lines into her eyes. My eyes, brown as mesquite wood. Her salt and pepper hair pulled back, revealing the dark smile of a scar along her lower neck. The pot’s steam collected a visible ray of sunlight, one of the day’s last, and the light struck her back through the window, giving her too-thin frame a glow.</p>
 
@@ -240,7 +240,7 @@
 
 <p class="para-en">Since then, I’ve learned every greater recipe hits different. The First Flavor stops there, providing only Endurance. Emphon Milk also heals wounds and resets bones. The greater that bears my name would—well, we’re getting there. But what of Shank Stew? What else would it do?</p>
 
-<p class="para-vi-sub">Mãi về sau tôi mới nhận ra rằng mỗi Đại công thức ma thuật lại mang đến một cảm giác hoàn toàn khác biệt. Hương Vị Đầu Tiên chỉ dừng lại ở việc bồi đắp Sức bền ma thuật. Sữa Emphon còn giúp chữa lành vết thương và nối liền xương gãy. Đại công thức mang tên tôi thì... ồ, rồi chúng ta sẽ nói đến chuyện đó sau. Nhưng còn Súp bắp bò phóng hỏa - Đại công thức 7 thì sao? Nó còn có thể làm được điều gì nữa?</p>
+<p class="para-vi-sub">Mãi về sau tôi mới nhận ra rằng mỗi Đại công thức ma thuật lại mang đến một cảm giác hoàn toàn khác biệt. Hương Vị Đầu Tiên chỉ dừng lại ở việc bồi đắp Sức bền ma thuật. Sữa Emphon còn giúp chữa lành vết thương và nối liền xương gãy. Đại công thức mang tên tôi thì... ồ, rồi chúng ta sẽ nói đến chuyện đó sau. Nhưng còn Súp bắp bò thì sao? Nó còn có thể làm được điều gì nữa?</p>
 
 <p class="para-en">Eager to know, I scarfed the rest of my stew and mopped my bowl with the bread. I ate until I was fit to pop, and then I ate more. I didn’t want to eat too little to get the full benefits. My moms laughed, enjoying their Endurance in slow serenity, forty years of knots unwinding from their shoulders. They were calm and thankful. I was ravenous with jealous rage. Anger that this was forbidden. That common would never know fullness, let alone this.</p>
 
@@ -260,7 +260,7 @@
 
 <p class="para-en">Clearly understanding her wife, Mom strode back into the kitchen, lighter and stronger than ever on her thin frame, and curious, I followed.</p>
 
-<p class="para-vi-sub">Mẹ tôi cười khúc khích: “Mẹ nghĩ chúng ta có thể tìm ra vài cách sử dụng thứ này tốt hơn là thiêu rụi cả khu Thứ Phẩm đấy, con yêu.”</p>
+<p class="para-vi-sub">Mẹ tôi cười khúc khích: “Mẹ nghĩ chúng ta có thể tìm ra vài cách sử dụng thứ này tốt hơn là thiêu rụi cả khu Thứ Phẩm đấy, mình ơi.”</p>
 
 <p class="para-en">The tongs lay where I left them in the drying rack. Already, little bits of red speckled the tarnishing metal.</p>
 

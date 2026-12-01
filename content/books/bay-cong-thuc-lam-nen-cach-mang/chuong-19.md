@@ -4,7 +4,7 @@
 
 <span class="drop-2">Đ</span>úng như lời đe dọa, đám lính canh áp giải tôi xuất hiện vào buổi sáng. Chúng rêu rao rằng việc này nhằm bảo vệ tôi, thế nhưng khi cả nhóm đến cổng dẫn lên Cao nguyên Fen, một khu Thượng Phẩm, chúng vẫn phải xác nhận lại với đội tuần tra tại cổng và viên giám sát xem tôi có thực sự được phép đi qua hay không, bất chấp việc tôi có thể trình ra thẻ căn cước Thượng Phẩm.
 
-Vào một ngày khác, hẳn tôi đã thích thú ngắm nhìn sự ghê tởm lan tràn như bơ chảy trên mặt đám lính tuần khi tôi bước qua, nhưng đêm qua tôi ngủ không trọn giấc. Sau tất cả những chuyện đã xảy ra, tôi không tài nào trấn tĩnh nổi mớ suy nghĩ xáo trộn trong đầu: nỗi phấn khích trước cơ hội được học để trở thành một Đầu Bếp, nỗi sợ hãi rằng chúng sẽ phát hiện ra chuyện tôi lén ăn trộm thịt quái thú bò mộng Emphon, cùng những ký ức về phán quyết của Hội đồng Phán quyết cứ lặp đi lặp lại không ngừng. Nhưng có một điều tôi không thể gạt bỏ khỏi tâm trí: mối nghi ngờ của Đầu Bếp Ilantra rằng Hoppus Florento cũng đang toan tính điều gì đó. Tôi đã quên bẵng ông ta trong lúc trò chuyện với Vanil và Cori; để rồi khi phải hứng chịu cú đấm từ đám lính áp giải thay cho Thống Lĩnh Wensoan, việc Florento không hề lộ rõ động cơ lại mang đến cảm giác như một mối đe dọa còn đáng sợ hơn.
+Vào một ngày khác, hẳn tôi đã thích thú ngắm nhìn sự ghê tởm lan tràn như bơ chảy trên mặt đám lính tuần khi tôi bước qua, nhưng đêm qua tôi ngủ không trọn giấc. Sau tất cả những chuyện đã xảy ra, tôi không tài nào trấn tĩnh nổi mớ suy nghĩ xáo trộn trong đầu: nỗi phấn khích trước cơ hội được học để trở thành một Đầu Bếp, nỗi sợ hãi rằng chúng sẽ phát hiện ra chuyện tôi lén ăn trộm thịt emphon, cùng những ký ức về phán quyết của Hội đồng Phán quyết cứ lặp đi lặp lại không ngừng. Nhưng có một điều tôi không thể gạt bỏ khỏi tâm trí: mối nghi ngờ của Đầu Bếp Ilantra rằng Hoppus Florento cũng đang toan tính điều gì đó. Tôi đã quên bẵng ông ta trong lúc trò chuyện với Vanil và Cori; để rồi khi phải hứng chịu cú đấm từ đám lính áp giải thay cho Thống Lĩnh Wensoan, việc Florento không hề lộ rõ động cơ lại mang đến cảm giác như một mối đe dọa còn đáng sợ hơn.
 
 <i>Còn chuyện chúng gặng hỏi về hai người mẹ của tôi thì sao? Liệu các mẹ có gặp nguy hiểm không? Chúng có định ép Má phải thừa nhận từng sinh ra tôi với một gã Thượng Phẩm nào đó chăng?</i>
 
@@ -64,7 +64,7 @@ Tôi làm theo lời ông, hơi loạng choạng một chút vì bất ngờ tr�
 
 “Trông gầy gò mảnh khảnh thế mà khỏe hơn ta tưởng đấy,” ông nhận xét bằng giọng cộc lốc đến mức tôi chẳng thể đoán nổi đó là lời khen hay tiếng chê bai. “Mi định theo ngành gì? Binh lính à?”
 
-“Đầu Bếp ạ,” tôi đính chính.
+“Ẩm thực ạ,” tôi đính chính.
 
 “Nếu mi hỏi ta, thì đó đúng là sự lãng phí thời gian.”
 

@@ -174,7 +174,7 @@
 
 <p class="para-en">The sarcasm emboldened me to slice away a forearm-long chunk of rib and cut it into a half-dozen cubes to split between us. So much more delicate than the slices that I’d taken off the shank. Marble glistened in the fibers, so seductively juicy I nearly took a bite right there to explore the flavor and begin getting a taste for it. But I restrained myself, shoving the meat away.</p>
 
-<p class="para-vi-sub">Sự mỉa mai đó đã tiếp thêm can đảm cho tôi xẻ một tảng sườn dài bằng cả cánh tay, rồi pha thành nửa tá khối vuông để chia đều cho hai đứa. Chúng mềm mại hơn nhiều so với những lát thịt tôi đã lạng ra từ phần bắp chân. Những vân mỡ lấp lánh trong từng thớ thịt, mọng nước đầy quyến rũ đến mức tôi suýt nữa đã cắn một miếng ngay tại chỗ để thưởng thức hương vị. Nhưng tôi đã kiềm chế lại, đẩy miếng thịt ra xa.</p>
+<p class="para-vi-sub">Sự mỉa mai đó đã tiếp thêm can đảm cho tôi xẻ một tảng sườn dài bằng cả cánh tay, rồi pha thành nửa tá khối vuông để chia đều cho hai đứa. Chúng mềm mại hơn nhiều so với những lát thịt tôi đã lạng ra từ phần bắp chân. Những vân mỡ lấp lánh trong từng thớ thịt, mọng nước đầy quyến rũ đến mức tôi suýt nữa đã cắn một miếng ngay tại chỗ để thưởng thức hương vị và bắt đầu làm quen với nó. Nhưng tôi đã kiềm chế lại, đẩy miếng thịt ra xa.</p>
 
 <p class="para-en">Cori did not.</p>
 

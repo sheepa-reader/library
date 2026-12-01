@@ -64,7 +64,7 @@ Khuấy đều khi đang sôi cho đến khi muối và đường tan hoàn toà
 
 Cho ớt vào khuấy đều và để ngấm trong 15 phút.
 
-Thái thịt quái thú bò mộng Emphon thành các khối vuông 2cm rồi ướp đá trong 10 phút.
+Thái thịt emphon thành các khối vuông 2cm rồi ướp đá trong 10 phút.
 
 Nghiền quả bơ ổi thành hỗn hợp sền sệt nhưng vẫn giữ lại vài miếng nhỏ.
 
@@ -72,9 +72,9 @@ Chiên ngập dầu nụ bạch hoa trên lửa lớn. Vớt ra bằng thìa có
 
 Làm sốt aioli chipotle bằng cách đánh đều tất cả các nguyên liệu với nhau.
 
-Lấy thịt quái thú bò mộng Emphon ra và dùng tay băm đến độ thô vừa ý.
+Lấy thịt emphon ra và dùng tay băm đến độ thô vừa ý.
 
-Trộn đều thịt quái thú bò mộng Emphon, ớt jalapeño ngâm chua, cà chua, hẹ tây đỏ, nụ bạch hoa cùng 2 thìa canh sốt aioli trong một chiếc bát sứ nhỏ (ramekin).
+Trộn đều thịt emphon, ớt jalapeño ngâm chua, cà chua, hẹ tây đỏ, nụ bạch hoa cùng 2 thìa canh sốt aioli trong một chiếc bát sứ nhỏ (ramekin).
 
 Chần trứng và nướng chín lát bánh mì men chua.
 

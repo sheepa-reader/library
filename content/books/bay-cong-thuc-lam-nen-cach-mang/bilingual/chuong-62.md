@@ -91,7 +91,7 @@
 
 <p class="para-en">“You sound bitter,” the Butcher observes.</p>
 
-<p class="para-vi-sub">“Nghe cô có vẻ cay cú đấy,” tôi nhận xét.</p>
+<p class="para-vi-sub">“Nghe cô có vẻ cay cú đấy,” Đồ Tể nhận xét.</p>
 
 <p class="para-en">“Apologies, oh great Chef King, please do tell me how you freed us all. Pretty please, with a cherry on top?”</p>
 

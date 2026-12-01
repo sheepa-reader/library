@@ -42,7 +42,7 @@ Những tiếng rì rầm phấn khích rộ lên khắp hàng ngũ nhân viên.
 
 Ba người phục vụ đi tới từng khu vực bếp và đặt xuống đĩa bít tết nhỏ làm từ thịt quái thú Bò sát Carnephon, được trang trí vô cùng đẹp mắt. Dù bụng vẫn no căng vì món Đại công thức ma thuật vừa chế biến cho phe kháng chiến, miệng tôi vẫn ứa nước bọt trước hương sả thơm lừng cùng những vệt cháy xém hình kim cương hoàn hảo trên vỉ nướng. Những thớ gân màu tím tái lấp lánh giữa các vệt xém cạnh, bóng bẩy dưới lớp bơ rưới lên trên. Khốn kiếp thật, tôi thèm nếm thử vô cùng, nhưng dạ dày lại co thắt theo bản năng mỗi khi nảy ra ý nghĩ đó.
 
-Dù chỉ là một đĩa salad đơn thuần, đây vẫn là một phần ăn tối trọn vẹn, mà thịt quái thú bò mộng Emphon lại luôn mang đến cảm giác no nê kéo dài mà không loại thực phẩm nào sánh được. Gần như chẳng ai có thể nhồi nhét thêm bất cứ thứ gì suốt nhiều giờ sau một bữa ăn có thịt quái thú bò mộng Emphon, huống chi là phải ăn tiếp chính loại thịt đó. Oái ăm thay, tôi lại đang đeo kính áp tròng. Chẳng mấy chốc, mắt của mọi người sẽ rực lên ánh vàng bơ của Sức bền ma thuật; nếu không tìm cách nuốt trọn chỗ thức ăn này rồi lén tháo kính áp tròng ra trước khi đống chén bát bẩn tràn ngập bồn rửa, tôi chắc chắn sẽ rơi vào thế cực kỳ nguy hiểm.
+Dù chỉ là một đĩa salad đơn thuần, đây vẫn là một phần ăn tối trọn vẹn, mà thịt emphon lại luôn mang đến cảm giác no nê kéo dài mà không loại thực phẩm nào sánh được. Gần như chẳng ai có thể nhồi nhét thêm bất cứ thứ gì suốt nhiều giờ sau một bữa ăn có thịt emphon, huống chi là phải ăn tiếp chính loại thịt đó. Oái ăm thay, tôi lại đang đeo kính áp tròng. Chẳng mấy chốc, mắt của mọi người sẽ rực lên ánh vàng bơ của Sức bền ma thuật; nếu không tìm cách nuốt trọn chỗ thức ăn này rồi lén tháo kính áp tròng ra trước khi đống chén bát bẩn tràn ngập bồn rửa, tôi chắc chắn sẽ rơi vào thế cực kỳ nguy hiểm.
 
 “Thưa anh?” Người phục vụ ngập ngừng lên tiếng khi thấy tôi chưa nhận lấy phần ăn.
 
@@ -63,7 +63,7 @@ Tôi gượng gạo gật đầu rồi tiếp tục ăn cho bằng sạch đĩa.
 
 “Tôi sẽ không bị lung lay bởi những lời tuyên truyền của anh đâu, Đồ Tể.”
 
-“Tôi không hề...” Tôi bỏ dở câu nói. “Nghe này, như tôi đã nói, đó là đêm tôi sẽ không bao giờ quên vì vô số lý do.”
+“Tôi không hề...” Anh bỏ dở câu nói. “Nghe này, như tôi đã nói, đó là đêm tôi sẽ không bao giờ quên vì vô số lý do.”
 
 “Điều đó là không thể nào. Anh chắc chắn đang nói dối.”
 
@@ -71,7 +71,7 @@ Tôi gượng gạo gật đầu rồi tiếp tục ăn cho bằng sạch đĩa.
 
 “Không!” Cô ngắt lời. “Thế là quá...”
 
-“<i>Nghe đây!</i>” Tôi gắt lên.
+“<i>Nghe đây!</i>” anh gắt lên.
 
 Cơ mặt căng cứng chực giật giật, đôi môi của cô mím chặt lại.
 
@@ -102,7 +102,7 @@ Một người phục vụ đẩy khay chất đầy bát đĩa dính súp kem k
 
 Dạ dày tôi lại quặn lên trước ý nghĩ phải nuốt thêm bất kỳ thứ gì, nhưng tôi tự nhủ mình chỉ nếm thử rồi nhổ ra ngay.
 
-Sự hoài nghi trong tôi lập tức tan biến như miếng thịt mềm mại vừa chạm vào đầu lưỡi. Nhà vua hoàn toàn có lý khi đưa ra mệnh lệnh đó. Đầu Bếp Ilantra đúng là một thiên tài. Món súp béo ngậy vị bơ, đan xen hương thơm thoang thoảng của rau củ xào nền, vị chua dịu nhẹ quyện cùng nét ngọt ngào từ chút rượu vang trắng tráng chảo, tất cả hòa quyện tạo nên một kết cấu sánh mịn vô cùng. Hương vị ấy ôm trọn lấy từng thớ thịt mượt mà. Tôi ngỡ ngàng trước sự đối lập hoàn toàn giữa hương vị tuyệt hảo này và mùi hương của nó.
+Sự hoài nghi trong tôi lập tức tan biến như miếng thịt mềm mại vừa chạm vào đầu lưỡi. Nhà vua hoàn toàn có lý khi gọi món này. Đầu Bếp Ilantra đúng là một thiên tài. Món súp béo ngậy vị bơ, đan xen hương thơm thoang thoảng của rau củ xào nền, vị chua dịu nhẹ quyện cùng nét ngọt ngào từ chút rượu vang trắng tráng chảo, tất cả hòa quyện tạo nên một kết cấu sánh mịn vô cùng. Hương vị ấy ôm trọn lấy từng thớ thịt mượt mà. Tôi ngỡ ngàng trước sự đối lập hoàn toàn giữa hương vị tuyệt hảo này và mùi hương của nó.
 
 Nếu là người am hiểu về ẩm thực, bạn hẳn sẽ biết hầu như mọi món ăn đều có mùi hương hòa quyện chặt chẽ với vị giác. Phần lớn những gì ta tưởng là hương vị, thực chất lại là mùi hương đọng lại nơi vòm họng. Chỉ có các Đại công thức ma thuật mới tạo ra sự phân tách rạch ròi này, quái thú bò mộng Emphon và một thứ nữa cũng có đặc tính tương tự. Những người bị dị ứng thực phẩm thường ngửi thấy mùi thức ăn theo một cách rất khác. Món ăn đó sẽ không tỏa ra mùi hương mời gọi (đó vốn là cơ chế tự bảo vệ tự nhiên của cơ thể).
 

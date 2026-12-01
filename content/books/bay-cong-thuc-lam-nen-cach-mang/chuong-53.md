@@ -1,6 +1,6 @@
 *Món Thứ Năm • Kiểm Soát Ớt Cay*
 
-# 44 Cuốn sách bọc da
+# 44 Bọc da
 
 <span class="drop-2">T</span>ôi học thuộc làu từng chi tiết của món Ớt ma thuật kiểm soát tâm trí, trước khi trao nó cho Yenne, người lúc này đang khao khát đọc đến tột cùng. Đợi cô nghiền ngẫm xong, tôi mới thu sách lại, dù việc đòi lại từ tay cô chẳng dễ dàng chút nào. Tôi trầm ngâm suy tính xem mình sẽ nói những gì với chú Cutler vào sáng mai. Đêm nay Yenne cũng chẳng còn thông tin gì để đóng góp thêm, vậy nên cô quay về căn nhà chung sống cùng Dyl.
 
@@ -20,7 +20,7 @@ Khi tôi quay lại, Cori đã rút thanh cưa phẳng khỏi bao và săm soi c
 
 “Đoạn nếu Vanil dùng món ớt đó, anh sẽ rời khỏi Bầy Đàn.”
 
-Tôi nhún vai: “Anh tin vào lý tưởng của Bầy Đàn, nhưng phương thức thì... Trở thành một biểu tượng phỏng có ích gì nếu chính anh còn chẳng tin vào những điều biểu tượng ấy đại diện?”
+Anh nhún vai: “Anh tin vào lý tưởng của Bầy Đàn, nhưng phương thức thì... Trở thành một biểu tượng phỏng có ích gì nếu chính anh còn chẳng tin vào những điều biểu tượng ấy đại diện?”
 
 “Được rồi, sát thủ của em. Lại bắt đầu văn vẻ rồi đấy.” Cori tra thanh cưa phẳng vào bao rồi thò tay vào túi xách của mình. Từ bên trong, em lấy ra một bọc đồ được gói ghém cẩn thận. “Em mua món này tặng sinh nhật anh, nhưng trước đây chẳng có cơ hội nào để đưa. Giờ thì em không muốn bỏ lỡ nữa. Hai mẹ đã giúp em lấy số đo rồi, nên chắc chắn sẽ vừa vặn.”
 

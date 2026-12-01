@@ -77,7 +77,7 @@
 
 <p class="para-en">“We’ve never met,” I said, thrown slightly, but I managed to recall my manners and produced a spiced almond from my greeting pouch for her. “I saw you last time, but from afar. I’m Paprick, but we need to go before Be—the bull knocks the building down.”</p>
 
-<p class="para-vi-sub">“Chúng ta chưa từng gặp nhau,” tôi đáp, thoáng chút ngỡ ngàng, nhưng vẫn kịp nhớ lại phép tắc lịch sự mà rút từ túi đồ chào hỏi ra một hạt hạnh nhân ướp gia vị đưa về phía bà. “Lần trước tôi có thấy bà, nhưng chỉ nhìn từ đằng xa. Tôi là Paprick, chúng ta phải rời khỏi đây ngay trước khi Be... con bò mộng ấy san phẳng tòa nhà này.”</p>
+<p class="para-vi-sub">“Chúng ta chưa từng gặp nhau,” anh đáp, thoáng chút ngỡ ngàng, nhưng vẫn kịp nhớ lại phép tắc lịch sự mà rút từ túi đồ chào hỏi ra một hạt hạnh nhân ướp gia vị đưa về phía bà. “Lần trước tôi có thấy bà, nhưng chỉ nhìn từ đằng xa. Tôi là Paprick, chúng ta phải rời khỏi đây ngay trước khi Be... con bò mộng ấy san phẳng tòa nhà này.”</p>
 
 <p class="para-en">She waggled a finger and pointed at my eyes, ignoring the almond. “No, no. Not that.” Her words were slow as molasses, grinding against the urgency of my task. “Death,” she decided. “It has its hold on them.”</p>
 
@@ -153,7 +153,7 @@
 
 <p class="para-en">Ihadn’t meant to knock him so hard, but his comment stoked something in me. “No common should watch a Common fall either. But here we are, Old Man.”</p>
 
-<p class="para-vi-sub">Tôi không cố ý xô ông mạnh đến thế, nhưng lời của ông đã châm ngòi cho một ngọn lửa bùng lên bên trong tôi: “Cũng chẳng có người Thứ Phẩm nào nên giương mắt nhìn một người Thứ Phẩm khác ngã xuống cả. Nhưng chúng ta vẫn đang trơ mắt ra đấy thôi, ông già.”</p>
+<p class="para-vi-sub">Tôi không cố ý xô ông mạnh đến thế, nhưng lời của ông đã châm ngòi cho một ngọn lửa bùng lên bên trong tôi: “Cũng chẳng có người Thứ Phẩm nào nên giương mắt nhìn một Khu Thứ Phẩm sụp đổ cả. Nhưng chúng ta vẫn đang trơ mắt ra đấy thôi, ông già.”</p>
 
 <p class="para-en">Banan’s mouth opened in shock. I’d never spoken to him that way. Famines, I can think of only one person who ever spoke to Banan like that, and he was family. But I didn’t care. I turned back to Ruda. “I want that—”</p>
 
@@ -245,7 +245,7 @@
 
 <p class="para-en">My eager hand extended the skewered emphon into the fire. I nearly fainted at the sizzling crackle of charring meat. A breeze whirled around me, shifting the smoke away to leave only the smell. My knees weakened. My tongue drowned in saliva. And my hand burned.</p>
 
-<p class="para-vi-sub">Đôi tay nôn nóng đưa xiên thịt quái thú bò mộng Emphon vào ngọn lửa. Tôi suýt ngất lịm đi trước tiếng xèo xèo lách tách của miếng thịt bắt đầu xém cạnh. Một luồng gió xoáy cuộn quanh tôi, thổi bạt làn khói đen đi và để lại hương thơm ngào ngạt đến nghẹt thở. Đầu gối tôi mềm nhũn. Miệng tôi ứa đầy nước miếng. Và đôi bàn tay tôi bắt đầu <i>bốc cháy</i>.</p>
+<p class="para-vi-sub">Đôi tay nôn nóng đưa xiên thịt emphon vào ngọn lửa. Tôi suýt ngất lịm đi trước tiếng xèo xèo lách tách của miếng thịt bắt đầu xém cạnh. Một luồng gió xoáy cuộn quanh tôi, thổi bạt làn khói đen đi và để lại hương thơm ngào ngạt đến nghẹt thở. Đầu gối tôi mềm nhũn. Miệng tôi ứa đầy nước miếng. Và đôi bàn tay tôi bắt đầu <i>bốc cháy</i>.</p>
 
 <p class="para-en">Melting leather shrank into my palm after the first minute. Blisters cracked my fingers, shaking my hands well beyond safety. The skewer’s smell should’ve been overburdened by ashen gloves and charred flesh, but it was as fresh as lime in the air, intoxicating as the finest wine.</p>
 
@@ -325,7 +325,7 @@
 
 <p class="para-en">“You’ve seen me in that state,” he says, tilting his head to the side.</p>
 
-<p class="para-vi-sub">“Cô từng tận mắt thấy tôi trong trạng thái đó rồi mà,” tôi đáp, khẽ nghiêng đầu sang một bên.</p>
+<p class="para-vi-sub">“Cô từng tận mắt thấy tôi trong trạng thái đó rồi mà,” anh đáp, khẽ nghiêng đầu sang một bên.</p>
 
 <p class="para-en">“My skepticism isn’t of your growth. I object to the sequence of events, to the conveniences and emotions that pushed you toward your so-called discovery. Am I to ignore that you didn’t once think about your mothers in all this chaos? Asabi would’ve been three blocks from the Factory when Bessa escaped. You didn’t think about her? Didn’t rush to Common-3 to see them safe?”</p>
 
@@ -333,7 +333,7 @@
 
 <p class="para-en">Aflash of anger channels more Endurance into the Butcher’s eyes, making them glow in the darkness of his cell. “Starve, locust. Maybe I don’t want to talk about my moms. I don’t have to explain my grief.”</p>
 
-<p class="para-vi-sub">Một tia giận dữ bùng lên, truyền thêm Sức bền ma thuật vào đôi mắt tôi, khiến chúng rực sáng trong bóng tối mịt mùng của phòng giam. “Nhịn đói đi, đồ châu chấu. Có thể tôi không muốn nhắc tới các mẹ của mình. Tôi không có nghĩa vụ phải giải thích nỗi đau của bản thân cho cô.”</p>
+<p class="para-vi-sub">Một tia giận dữ bùng lên, truyền thêm Sức bền ma thuật vào đôi mắt Đồ Tể, khiến chúng rực sáng trong bóng tối mịt mùng của phòng giam. “Nhịn đói đi, đồ châu chấu. Có thể tôi không muốn nhắc tới các mẹ của mình. Tôi không có nghĩa vụ phải giải thích nỗi đau của bản thân cho cô.”</p>
 
 <p class="para-en">“Fine, but your story ignores any exploration of the ruin, and there remain no records of a Macen Common-1 dying that day or any other since. Inconsistency after inconsistency!”</p>
 
@@ -349,7 +349,7 @@
 
 <p class="para-en">His yellow eyes lift with a smile. “Is that how you think it works?”</p>
 
-<p class="para-vi-sub">Tôi ngước đôi mắt vàng óng lên nhìn cô cùng một nụ cười: “Cô nghĩ mọi chuyện diễn ra như thế sao?”</p>
+<p class="para-vi-sub">Anh ngước đôi mắt vàng óng lên nhìn cô cùng một nụ cười: “Cô nghĩ mọi chuyện diễn ra như thế sao?”</p>
 
 <p class="para-en">“You would have me believe that emotion and flavors pushed you at the right moments toward discovering a greater, and ignore the whispers? Was the Source talking to you somehow?”</p>
 
@@ -365,7 +365,7 @@
 
 <p class="para-en">“Nothing about the Source.” His grin widens. “It was instinct.”</p>
 
-<p class="para-vi-sub">“Chẳng có từ nào nhắc đến Cội Nguồn cả.” Nụ cười của tôi càng mở rộng hơn. “Đó hoàn toàn là bản năng.”</p>
+<p class="para-vi-sub">“Chẳng có từ nào nhắc đến Cội Nguồn cả.” Nụ cười của anh càng mở rộng hơn. “Đó hoàn toàn là bản năng.”</p>
 
 <p class="para-en">“Who gave you the greater? Rish? Ruda?”</p>
 
@@ -373,7 +373,7 @@
 
 <p class="para-en">The Butcher’s eyes cut with disgust. “She wishes.”</p>
 
-<p class="para-vi-sub">Ánh mắt tôi lóe lên sự ghê tởm: “Cô ta nằm mơ đi.”</p>
+<p class="para-vi-sub">Ánh mắt Đồ Tể lóe lên sự ghê tởm: “Cô ta nằm mơ đi.”</p>
 
 <p class="para-en">“Then your mother? Macen made the mushroom tacos. Was this passed down from their family, too?”</p>
 
@@ -393,7 +393,7 @@
 
 <p class="para-en">Glowering at his accusation, the archivist lifts the pen. “You may recall that I was present for some of what came next. History won’t be the only tool I have to dismantle your lies. Experience has its benefits.”</p>
 
-<p class="para-vi-sub">Trừng mắt nhìn tôi trước lời mỉa mai ấy, Nữ Lưu Trữ Viên nhấc cây bút lên. “Có thể anh vẫn còn nhớ, tôi cũng từng hiện diện trong một vài sự kiện sắp tới. Lịch sử sẽ không phải là công cụ duy nhất mà tôi có để vạch trần những lời dối trá của anh đâu. Trải nghiệm thực tế cũng có cái lợi của nó.”</p>
+<p class="para-vi-sub">Trừng mắt nhìn anh trước lời mỉa mai ấy, Nữ Lưu Trữ Viên nhấc cây bút lên. “Có thể anh vẫn còn nhớ, tôi cũng từng hiện diện trong một vài sự kiện sắp tới. Lịch sử sẽ không phải là công cụ duy nhất mà tôi có để vạch trần những lời dối trá của anh đâu. Trải nghiệm thực tế cũng có cái lợi của nó.”</p>
 
 <p class="para-en">And its curses, too.</p>
 
@@ -401,4 +401,4 @@
 
 <p class="para-en">He smiles. “I was twenty meters tall.”</p>
 
-<p class="para-vi-sub">Tôi mỉm cười. “Khi ấy tôi cao tới hai mươi mét cơ đấy.”</p>
+<p class="para-vi-sub">Anh mỉm cười. “Khi ấy tôi cao tới hai mươi mét cơ đấy.”</p>

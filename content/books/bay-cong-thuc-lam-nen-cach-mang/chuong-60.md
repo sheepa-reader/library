@@ -82,13 +82,13 @@ Trộn đều tất cả các nguyên liệu.
 
 Nổi lửa, có thể nướng trên vỉ hoặc trực tiếp trên ngọn lửa trần.
 
-Làm mềm thịt quái thú bò mộng Emphon bằng cách dùng nĩa xăm hoặc đập dập thớ thịt để gia vị ngấm sâu, sau đó áo đều một lớp dầu ăn cho đến khi bề mặt thịt óng ả.
+Làm mềm thịt emphon bằng cách dùng nĩa xăm hoặc đập dập thớ thịt để gia vị ngấm sâu, sau đó áo đều một lớp dầu ăn cho đến khi bề mặt thịt óng ả.
 
 Đặt thịt sang một bên.
 
 Đánh đều các nguyên liệu của Gia vị ướp Emphon dạng khô trong một chiếc bát cỡ vừa.
 
-Cho phần thịt quái thú bò mộng Emphon đã tẩm dầu vào bát gia vị khô, xoa bóp thật kỹ để gia vị ngấm sâu vào thịt trong khoảng 30 giây. Lượng gia vị ướp dư sẽ còn lại một ít.
+Cho phần thịt emphon đã tẩm dầu vào bát gia vị khô, xoa bóp thật kỹ để gia vị ngấm sâu vào thịt trong khoảng 30 giây. Lượng gia vị ướp dư sẽ còn lại một ít.
 
 Xiên dứt khoát và chặt tay từng miếng thịt vào que gỗ táo, sau đó gác lên ngọn lửa và xoay đều tay liên tục. Nướng trong khoảng 4–6 phút.
 

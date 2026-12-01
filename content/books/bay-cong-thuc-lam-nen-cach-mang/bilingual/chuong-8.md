@@ -185,7 +185,7 @@
 
 <p class="para-en">“I’m sorry,” the Butcher lies. “Does the mass murderer have something to say about how I exercise my Rite?”</p>
 
-<p class="para-vi-sub">“Tôi xin lỗi,” tôi nói dối, “kẻ sát nhân hàng loạt đang có ý kiến về cách tôi tiến hành Nghi Lễ sao?”</p>
+<p class="para-vi-sub">“Tôi xin lỗi,” Đồ Tể nói dối, “kẻ sát nhân hàng loạt đang có ý kiến về cách tôi tiến hành Nghi Lễ sao?”</p>
 
 <p class="para-en">“No,” the archivist grumbles.</p>
 
@@ -204,7 +204,7 @@
 
 <p class="para-en">“Seventeen,” I lied, rounding up for obvious reasons. “You?”</p>
 
-<p class="para-vi-sub">“Mười bảy,” tôi nói dối, làm tròn lên vì những lý do hiển nhiên. “Còn cô?”</p>
+<p class="para-vi-sub">“Mười bảy,” anh nói dối, làm tròn lên vì những lý do hiển nhiên. “Còn cô?”</p>
 
 <p class="para-en">“A bit older.” She teased the words out as if to say, “Too old for you.”</p>
 

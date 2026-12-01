@@ -48,7 +48,7 @@
 
 <p class="para-en">It seemed a strange, sudden question. I shrugged. “I could tell you all the inventory they keep and how the dishes are done.”</p>
 
-<p class="para-vi-sub">Đó dường như là một câu hỏi quá đỗi đột ngột. Tôi nhún vai: “Cháu chỉ có thể kể cho ông nghe về danh mục hàng tồn kho mà họ lưu giữ, cùng cách dọn dẹp đống bát đĩa bẩn.”</p>
+<p class="para-vi-sub">Đó dường như là một câu hỏi quá đỗi đột ngột. Anh nhún vai: “Cháu chỉ có thể kể cho ông nghe về danh mục hàng tồn kho mà họ lưu giữ, cùng cách dọn dẹp đống bát đĩa bẩn.”</p>
 
 <p class="para-en">Vanil brought my attention to a nearby tree. “This tree produces a sticky blood called sap that can be boiled and refined into the most exquisite syrup. Would you like to try it?”</p>
 

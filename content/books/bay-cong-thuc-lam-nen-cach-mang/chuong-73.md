@@ -36,9 +36,11 @@ Sáu tháng sau cái chết của nhà vua, cha mẹ của Cori trở về Ranch
 
 Nhưng rồi, chiến tranh...
 
+✦ ✦ ✦
+
 “Tôi nghĩ chúng ta có thể bỏ qua những năm tháng xen giữa,” Nữ Lưu Trữ Viên ngắt lời. “Chúng ta đều đã nắm quá rõ những gì xảy ra tiếp theo rồi.”
 
-“Được thôi. Nếu tôi đếm không nhầm,” tôi cất lời, quay mặt về phía vách sau của buồng giam với hai tay khoanh sau lưng, “vậy là kết thúc bốn trăm tội danh giết người, một tội sát quân, một tội báng bổ, và một tội ăn thịt đồng loại.”
+“Được thôi. Nếu tôi đếm không nhầm,” Đồ Tể cất lời, quay mặt về phía vách sau của buồng giam với hai tay khoanh sau lưng, “vậy là kết thúc bốn trăm tội danh giết người, một tội sát quân, một tội báng bổ, và một tội ăn thịt đồng loại.”
 
 Nữ Lưu Trữ Viên rút chiếc đồng hồ bỏ túi từ các nếp gấp váy ra. “Vậy tôi hiểu có đúng không, rằng lời bào chữa cuối cùng của anh, dưới sự chuẩn thuận của Nghi Lễ, chính là quyền miễn trừ quân chủ? Cuộc hôn nhân của anh với Cori sẽ xóa bỏ mọi tội trạng?”
 
@@ -46,35 +48,35 @@ Nữ Lưu Trữ Viên rút chiếc đồng hồ bỏ túi từ các nếp gấp 
 
 “Vậy thì hãy bỏ qua để đến thẳng đám cưới của anh đi. Tôi không nhớ là nó đã được hoàn tất đâu.”
 
-“Đó lại là một câu chuyện hoàn toàn khác,” tôi phản bác. “Để hiểu được ngọn ngành, chúng ta sẽ phải kể lại toàn bộ quãng thời gian tôi ở bên ngoài Ranch, thời còn là thợ mổ tập sự, chuyện quái long Drakephon, các Ma Pháp Ẩm Thực Sư... Trời đất ạ, chúng ta sẽ còn phải lần lại những gì đã dẫn dắt tôi đến với Cội Nguồn. Kể hết chuyện đó sẽ mất toi thêm một ngày nữa đấy.”
+“Đó lại là một câu chuyện hoàn toàn khác,” Đồ Tể phản bác. “Để hiểu được ngọn ngành, chúng ta sẽ phải kể lại toàn bộ quãng thời gian tôi ở bên ngoài Ranch, thời còn là thợ mổ tập sự, chuyện quái long Drakephon, các Ma Pháp Ẩm Thực Sư... Trời đất ạ, chúng ta sẽ còn phải lần lại những gì đã dẫn dắt tôi đến với Cội Nguồn. Kể hết chuyện đó sẽ mất toi thêm một ngày nữa đấy.”
 
 “Anh đã chạm vào nó ư?”
 
 Trước khi tôi kịp nói thêm, cánh cửa bật mở. Thống Lĩnh Thymen Wensoan bước vào, mồ hôi nhễ nhại cùng nét mặt xám xịt hằn sâu vết dấu tuổi tác.
 
-“Đến lúc rồi đấy,” tôi nói.
+“Đến lúc rồi đấy,” Đồ Tể nói.
 
 <b>Món chuyển vị VII<br/>Vĩ thanh</b>
 
 “Nó ở đâu?” Viên Thống lĩnh gặng hỏi.
 
-“Cái gì ở đâu cơ?” Tôi giễu cợt.
+“Cái gì ở đâu cơ?” Đồ Tể giễu cợt.
 
 “Mày biết thừa là cái gì rồi! Mày bảo nó ở Cao nguyên Fen mà.”
 
-Tôi tiến lại gần cửa phòng giam rồi cẩn thận tháo từng chiếc kính áp tròng ra khỏi mắt. “Ồ, nó <i>từng</i> ở đó đấy chứ.” Đôi mắt tôi rực sáng tựa ngọn lửa hoang, thiêu đốt bằng uy lực của Sức bền ma thuật.
+Đồ Tể tiến lại gần cửa phòng giam rồi cẩn thận tháo từng chiếc kính áp tròng ra khỏi mắt. “Ồ, nó <i>từng</i> ở đó đấy chứ.” Đôi mắt anh rực sáng tựa ngọn lửa hoang, thiêu đốt bằng uy lực của Sức bền ma thuật.
 
 “Làm sao có thể?” Viên Thống lĩnh há hốc mồm. “Tóc của mày! Bọn tao đã cắt sạch tóc mày rồi cơ mà!”
 
-Ánh mắt lão đảo nhanh về phía Nữ Lưu Trữ Viên, nhưng trước khi cô kịp lên tiếng, tôi đã ném một chiếc hộp phấn nhỏ qua chấn song sắt. Tất cả cùng trố mắt nhìn nó lăn lóc, phát ra tiếng leng keng trên sàn.
+Ánh mắt lão đảo nhanh về phía Nữ Lưu Trữ Viên, nhưng trước khi cô kịp lên tiếng, Đồ Tể đã ném một chiếc hộp phấn nhỏ qua chấn song sắt. Tất cả cùng trố mắt nhìn nó lăn lóc, phát ra tiếng leng keng trên sàn.
 
 Mắt Nữ Lưu Trữ Viên trợn tròn khi nhận ra chiếc hộp đựng bộ dụng cụ cạy khóa vốn luôn được giấu kín trong nếp váy của mình. Đầu óc cô bỗng chốc mụ mị đi, tựa như có điều gì đó cô đã bị ép buộc phải quên lãng. Liệu chuyện đó có thể xảy ra sao?
 
-“Tôi từng thề sẽ tận mắt chứng kiến lũ Panchon cùng tất cả những kẻ từng ngồi vào bàn tiệc của tên vua đó phải đền mạng vì những gì chúng đã gây ra cho hai mẹ của tôi,” tôi nhắc nhở họ, kéo sự chú ý của họ trở lại đôi mắt rực lửa của mình. Bằng một cú đạp, cánh cửa phòng giam bật tung ra, kim loại va đập chói tai khi chao đảo trên bản lề.
+“Tôi từng thề sẽ tận mắt chứng kiến lũ Panchon cùng tất cả những kẻ từng ngồi vào bàn tiệc của tên vua đó phải đền mạng vì những gì chúng đã gây ra cho hai mẹ của tôi,” tôi anh nhắc nhở họ, kéo sự chú ý của họ trở lại đôi mắt rực lửa của mình. Bằng một cú đạp, cánh cửa phòng giam bật tung ra, kim loại va đập chói tai khi chao đảo trên bản lề.
 
 Viên Thống lĩnh, dù thiện chiến và hung hăng ngút trời, bỗng chết sững. Nữ Lưu Trữ Viên đứng bật dậy. Thế nhưng, chẳng ai trong số họ kịp trở tay.
 
-Như thể vừa ăn món Salad tỉnh táo, tôi lao đi thoăn thoắt tựa một vệt mờ, phóng qua chiếc bàn chắn ngang của Nữ Lưu Trữ Viên, rồi ập thẳng vào Thymen, bàn tay siết chặt lấy yết hầu lão.
+Như thể vừa ăn món Salad tỉnh táo, Đồ Tể lao đi thoăn thoắt tựa một vệt mờ, phóng qua chiếc bàn chắn ngang của Nữ Lưu Trữ Viên, rồi ập thẳng vào Thymen, bàn tay siết chặt lấy yết hầu lão.
 
 “Ngươi nghĩ tôi sẽ chịu bị bắt sao? Rằng <i>tôi</i> sẽ để bản thân thất thế ư? Rằng tôi sẽ ngồi dù chỉ một phút ở cái xó này mà không nắm giữ lượng Sức bền ma thuật vượt xa mức cái thân xác thảm hại của ngươi có thể tưởng tượng sao?”
 

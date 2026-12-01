@@ -32,7 +32,7 @@ Và ông đã làm thế thật, thường xuyên với đủ mọi chiêu trò.
 
 Chính nhờ vậy, chú Cutler đã truyền dạy cho tôi Đại công thức ma thuật giúp tôi giữ lại mạng sống của mình.
 
-“Trông mi cứ như vừa ngã vào đống than hồng, bị một con điểu sư quắp ra, rồi ném thẳng vào bãi phân bò bison vậy,” ông nói khi tôi bước vào sau một đêm đặc biệt muộn ở Nhà hàng Học viện. Một bữa tiệc sinh nhật của giới Thượng Phẩm đói khát.
+“Trông mi cứ như vừa ngã vào đống than hồng, bị một con điểu sư quắp ra, rồi ném thẳng vào bãi phân bò bison vậy,” ông nói khi tôi bước vào sau một đêm đặc biệt muộn ở Nhà hàng Học viện. Một bữa tiệc sinh nhật chết tiệt của giới Thượng Phẩm.
 
 Mới chỉ ba tiếng trôi qua kể từ lúc tôi rời khỏi nơi đó. Tôi đã thức trắng chứ không dám chợp mắt vì sợ lỡ mất ca làm. Muốn giải thoát các mẹ khỏi khu Thứ Phẩm, tôi phải chắt chiu từng đồng vàng knuckle từ chỗ chú Cutler. “Cháu cũng rất vui được gặp ông.”
 
@@ -70,7 +70,7 @@ Trong suốt thời gian làm việc cùng chú Cutler, ông chỉ nhìn tôi b�
 
 “Sự công bằng.”
 
-Ông không hề đụng một miếng salad nào, điều đó suýt nữa khiến tôi sượng lại. Nhưng làm sao tôi có thể cưỡng lại nổi? Mùi hương của món ăn giống như... Ở môn Lý thuyết Hương vị, chúng tôi thường bàn luận về “sự Hoàn Hảo”. Mọi thứ trên đời đều có một “sự Hoàn Hảo” riêng. Một quả táo Hoàn Hảo. Một miếng khoai tây chiên Hoàn Hảo. Về mặt lý thuyết, thậm chí còn tồn tại cả một vị đắng Hoàn Hảo, thứ đắng đến mức thuần khiết và rõ rệt, chẳng còn gì có thể đắng hơn, lột tả trọn vẹn bản chất của sự đắng cay. Món salad này tỏa ra hương thơm như một quả chanh Hoàn Hảo: vị chua rực rỡ, tràn đầy sức sống, len lỏi khắp cuống lưỡi đang ứa nước miếng, quyện cùng chút ngọt ngào dịu nhẹ giữ cho vị giác luôn tỉnh táo. Chiếc nĩa của tôi đâm xuyên qua lớp rau xanh và thịt quái thú bò mộng Emphon dễ dàng như thể găm vào một đám mây. Khi tôi đưa miếng thức ăn vào miệng, kết cấu tinh tế của nó tan ra trên lưỡi như một cơn mưa rào tưới mát. Nhưng hương vị lại bùng nổ tựa một tia sét, khiến các ngón tay tôi run lên khi vị thịt quái thú bò mộng Emphon hòa quyện trọn vẹn cùng nấc cay chua nồng nàn. Thật không thể tin nổi! Và tôi cảm thấy bản thân hoàn toàn <i>tỉnh táo</i>.
+Ông không hề đụng một miếng salad nào, điều đó suýt nữa khiến tôi sượng lại. Nhưng làm sao tôi có thể cưỡng lại nổi? Mùi hương của món ăn giống như... Ở môn Lý thuyết Hương vị, chúng tôi thường bàn luận về “sự Hoàn Hảo”. Mọi thứ trên đời đều có một “sự Hoàn Hảo” riêng. Một quả táo Hoàn Hảo. Một miếng khoai tây chiên Hoàn Hảo. Về mặt lý thuyết, thậm chí còn tồn tại cả một vị đắng Hoàn Hảo, thứ đắng đến mức thuần khiết và rõ rệt, chẳng còn gì có thể đắng hơn, lột tả trọn vẹn bản chất của sự đắng cay. Món salad này tỏa ra hương thơm như một quả chanh Hoàn Hảo: vị chua rực rỡ, tràn đầy sức sống, len lỏi khắp cuống lưỡi đang ứa nước miếng, quyện cùng chút ngọt ngào dịu nhẹ giữ cho vị giác luôn tỉnh táo. Chiếc nĩa của tôi đâm xuyên qua lớp rau xanh và thịt emphon dễ dàng như thể găm vào một đám mây. Khi tôi đưa miếng thức ăn vào miệng, kết cấu tinh tế của nó tan ra trên lưỡi như một cơn mưa rào tưới mát. Nhưng hương vị lại bùng nổ tựa một tia sét, khiến các ngón tay tôi run lên khi vị thịt emphon hòa quyện trọn vẹn cùng nấc cay chua nồng nàn. Thật không thể tin nổi! Và tôi cảm thấy bản thân hoàn toàn <i>tỉnh táo</i>.
 
 “Giờ thấy thế nào rồi?” Ông hỏi khi đôi mắt tôi lóe lên vì Sức bền ma thuật.
 
@@ -96,7 +96,7 @@ Tôi định lên tiếng phản đối, nhưng ông đã gạt đi.
 
 “Thế thì thật bất công,” tôi phản đối.
 
-“Không thể phủ nhận. Nhưng ngộ nhỡ có tên Thượng Phẩm kiêu ngạo nào đó bước vào đây rồi đánh mi hoặc đốt rụi nơi này vì mấy lời đồn đại thì sao? Ta sẽ phải bận tâm về chuyện đó suốt thời gian đi vắng chết tiệt này, và ta không thể để điều đó xảy ra. Ngày mai thì càng không.” Ông đẩy lưỡi vào môi. “Tiếc quá, thằng nhóc.”
+“Không thể phủ nhận. Nhưng ngộ nhỡ có tên Thượng Phẩm kiêu ngạo nào đó bước vào đây rồi đánh mi hoặc đốt rụi nơi này vì mấy lời đồn đại thì sao? Ta sẽ phải bận tâm về chuyện đó suốt thời gian đi vắng chết tiệt này, và ta không thể để điều đó xảy ra. Ngày mai thì càng không.” Ông đẩy lưỡi vào môi. “Xin lỗi nhé, nhóc.”
 
 <i>Tôi nuốt ngược lời cãi bướng có thể khiến mình bị sa thải hoàn toàn.</i> Đây là lần đầu tiên ông thể hiện bất kỳ dấu hiệu nào cho thấy ông biết tôi thuộc tầng lớp Thứ Phẩm, chưa nói đến việc chủ động nhắc đến chuyện đó. Và dù cứ mười giây ông lại sỉ nhục tôi một lần, ông chưa bao giờ thực sự có ý xấu.
 

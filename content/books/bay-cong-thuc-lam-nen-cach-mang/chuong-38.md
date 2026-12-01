@@ -16,7 +16,7 @@ Tôi thừa biết những mối nguy hiểm rình rập tại Học viện. “
 
 <i>Tôi chưa từng nghĩ đến chuyện này.</i> “Mấy vụ bạo loạn nghiêm trọng đến thế cơ à?”
 
-Yenne khựng lại khi đang pha chế hỗn hợp. “Một nửa số nhà máy ở Cánh Đồng Cỏ Cao đã biến thành đống đổ nát. Nhà vua thề sẽ treo cổ tất cả những kẻ bị nghi ngờ nổi loạn. Lính Mổ Xẻ tràn ngập khắp các con phố. Đến anh cũng phải tự nhận ra điều đó chứ.”
+Yenne khựng lại khi đang pha chế hỗn hợp. “Một nửa số nhà máy ở Cánh Đồng Khô Cằn đã biến thành đống đổ nát. Nhà vua thề sẽ treo cổ tất cả những kẻ bị nghi ngờ nổi loạn. Lính Mổ Xẻ tràn ngập khắp các con phố. Đến anh cũng phải tự nhận ra điều đó chứ.”
 
 Cori khẽ dầm bát cháo của mình. “Mọi chuyện đã vượt quá tầm kiểm soát so với dự tính của Vanil rồi.”
 

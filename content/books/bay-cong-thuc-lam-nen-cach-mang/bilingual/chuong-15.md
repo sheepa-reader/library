@@ -70,7 +70,7 @@
 
 <p class="para-en">“The palace, ma’am.”</p>
 
-<p class="para-vi-sub">“Thưa Đầu Bếp, trong cung điện ạ.”</p>
+<p class="para-vi-sub">“Thưa bà, trong cung điện ạ.”</p>
 
 <p class="para-en">She scowled. Famines, was she made for scowling, the old bat. “Chef,” she corrected. “You will address me as Chef or Chef Ilantra.”</p>
 
@@ -334,7 +334,7 @@
 
 <p class="para-en">It was the Dean who spoke, which surprised me. “At what temperature does bull emphon become medium-rare?”</p>
 
-<p class="para-vi-sub">Người lên tiếng tiếp theo là Viện trưởng Dyl, điều đó khiến tôi vô cùng ngạc nhiên: “Ở nhiệt độ nào thì thịt quái thú bò mộng Emphon đạt mức chín tái?”</p>
+<p class="para-vi-sub">Người lên tiếng tiếp theo là Viện trưởng Dyl, điều đó khiến tôi vô cùng ngạc nhiên: “Ở nhiệt độ nào thì thịt emphon đạt mức chín tái?”</p>
 
 <p class="para-en">Ihonestly looked to Chef thinking the question was for her. She scowled back at me and lifted an eyebrow, daring me to answer.</p>
 
@@ -386,7 +386,7 @@
 
 <p class="para-en">Endurium? That was the stuff in emphon meat that gave people magic. They could measure that?</p>
 
-<p class="para-vi-sub">Năng lượng ma thuật Endurium? Đó là thứ tinh chất ẩn trong thịt quái thú bò mộng Emphon giúp con người đánh thức ma thuật. Bọn họ thậm chí có thể đong đếm được cả thứ đó sao?</p>
+<p class="para-vi-sub">Năng lượng ma thuật Endurium? Đó là thứ tinh chất ẩn trong thịt emphon giúp con người đánh thức ma thuật. Bọn họ thậm chí có thể đong đếm được cả thứ đó sao?</p>
 
 <p class="para-en">“I don’t know,” I admitted.</p>
 
@@ -450,7 +450,7 @@
 
 <p class="para-en">“It’s community,” I suggested. “We set schedules and holidays around meals, gather around tables, form bonds over tastes. Without it, we’d be no different than animals. But it’s also… identity? I mean, what I consider good food and what you consider good food defines us. Even when we disagree on good, people unite around some meals because they’re important or sacred or traditional or whatever. It’s community identity, too. Rare eat things common don’t. It defines us.”</p>
 
-<p class="para-vi-sub">“Đó là sự gắn kết cộng đồng,” tôi cất lời. “Chúng ta sắp xếp thời gian biểu và những dịp lễ hội xoay quanh các bữa ăn, cùng quây quần bên bàn ăn, tạo dựng mối dây liên kết thông qua hương vị. Nếu không có điều đó, chúng ta chẳng khác nào loài cầm thú. Nhưng đó còn là... bản sắc. Ý tôi là, những gì tôi coi là món ngon và những gì quý vị coi là món ngon sẽ định hình nên con người chúng ta. Ngay cả khi bất đồng về khái niệm ngon dở, mọi người vẫn xích lại gần nhau quanh mâm cơm vì nó quan trọng, thiêng liêng, mang tính truyền thống hay bất cứ điều gì tương tự. Đó cũng chính là bản sắc. Tầng lớp Thượng Phẩm ăn những thứ mà Thứ Phẩm không bao giờ được chạm tới. Điều đó định hình nên mỗi chúng ta.”</p>
+<p class="para-vi-sub">“Đó là sự gắn kết cộng đồng,” tôi cất lời. “Chúng ta sắp xếp thời gian biểu và những dịp lễ hội xoay quanh các bữa ăn, cùng quây quần bên bàn ăn, tạo dựng mối dây liên kết thông qua hương vị. Nếu không có điều đó, chúng ta chẳng khác nào loài cầm thú. Nhưng đó còn là... bản sắc. Ý tôi là, những gì tôi coi là món ngon và những gì quý vị coi là món ngon sẽ định hình nên con người chúng ta. Ngay cả khi bất đồng về khái niệm ngon dở, mọi người vẫn xích lại gần nhau quanh mâm cơm vì nó quan trọng, thiêng liêng, mang tính truyền thống hay bất cứ điều gì tương tự. Đó cũng chính là bản sắc cộng đồng. Tầng lớp Thượng Phẩm ăn những thứ mà Thứ Phẩm không bao giờ được chạm tới. Điều đó định hình nên mỗi chúng ta.”</p>
 
 <p class="para-en">My answer wouldn’t win awards for cleverness or oration. It was a rambling jumble. But it was my truth, and if I was going to die on the fate of one question, I’d speak it.</p>
 
@@ -462,7 +462,7 @@
 
 <p class="para-en">Truthfully, I never let myself think about it. A small part of me occasionally whispered that Mother might have transitioned. But I looked so much like Mom and nothing like Mother. So I didn’t let myself think about it. I chose to be what they wanted me to be. Their child and their child only. I never asked.</p>
 
-<p class="para-vi-sub">Thú thật, tôi chưa bao giờ để bản thân bận tâm về chuyện đó. Đôi khi, một góc nhỏ trong tâm trí lại thì thầm rằng có lẽ Mẹ từng là phụ nữ chuyển giới. Nhưng tôi trông giống hệt Má và chẳng có nét nào giống Mẹ cả. Vì vậy, tôi không cho phép mình nghĩ ngợi thêm. Tôi chọn trở thành hình mẫu mà hai người mong muốn ở tôi: đứa con của riêng họ, và chỉ của riêng họ mà thôi. Tôi chưa từng mở lời gặng hỏi.</p>
+<p class="para-vi-sub">Thú thật, tôi chưa bao giờ để bản thân bận tâm về chuyện đó. Đôi khi, một góc nhỏ trong tâm trí lại thì thầm rằng có lẽ Mẹ đã chuyển giới. Nhưng tôi trông giống hệt Má và chẳng có nét nào giống Mẹ cả. Vì vậy, tôi không cho phép mình nghĩ ngợi thêm. Tôi chọn trở thành hình mẫu mà hai người mong muốn ở tôi: đứa con của riêng họ, và chỉ của riêng họ mà thôi. Tôi chưa từng mở lời gặng hỏi.</p>
 
 <p class="para-en">“I swear.”</p>
 
@@ -502,7 +502,7 @@
 
 <p class="para-en">“What?” the High Consumer shrieked, but before she could do anything, Chef said impassively, “With a vote of three to two, the Tribunal finds Paprick Common-3 not guilty, on the grounds of enrollment at the Culinary Academy, retroactive of his discovery of the yet unnamed greater recipe for emphon-like size and growth.”</p>
 
-<p class="para-vi-sub">“Cái gì?” Đại Thụ Hưởng rít lên, nhưng trước khi bà ta kịp phản ứng, Đầu Bếp đã thản nhiên tuyên bố: “Với tỷ lệ ba phiếu thuận và hai phiếu chống, Hội đồng Phán quyết tuyên án Paprick Thứ Phẩm Số 3 vô tội, dựa trên cơ sở được tuyển nhận vào Học viện Ẩm thực Hoàng gia, có hiệu lực truy hồi kể từ thời điểm phát hiện ra Đại công thức ma thuật chưa đặt tên giúp tăng trưởng kích thước như quái thú Emphon.”</p>
+<p class="para-vi-sub">“Cái gì?” Đại Thụ Hưởng rít lên, nhưng trước khi bà ta kịp phản ứng, Đầu Bếp đã thản nhiên tuyên bố: “Với tỷ lệ ba phiếu vô tội và hai phiếu có tội, Hội đồng Phán quyết tuyên án Paprick Thứ Phẩm Số 3 vô tội, dựa trên cơ sở được tuyển nhận vào Học viện Ẩm thực Hoàng gia, có hiệu lực truy hồi kể từ thời điểm phát hiện ra Đại công thức ma thuật chưa đặt tên giúp tăng trưởng kích thước như quái thú Emphon.”</p>
 
 <p class="para-en">Icouldn’t believe it. Despite missing three of the questions, I wasn’t going to die. I was going to be a Chef.</p>
 

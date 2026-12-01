@@ -24,7 +24,7 @@ Chú Rish hơi cúi đầu chào rồi quay gót trở lại lối đi chúng t�
 
 Ông ra hiệu cho tôi rảo bước đi cùng khi tiến sâu hơn vào trong: “Nói cho ta biết đi, Paprick. Cháu đã nắm được những gì về Nhà hàng Học viện của Đầu Bếp Ilantra rồi?”
 
-Đó dường như là một câu hỏi quá đỗi đột ngột. Tôi nhún vai: “Cháu chỉ có thể kể cho ông nghe về danh mục hàng tồn kho mà họ lưu giữ, cùng cách dọn dẹp đống bát đĩa bẩn.”
+Đó dường như là một câu hỏi quá đỗi đột ngột. Anh nhún vai: “Cháu chỉ có thể kể cho ông nghe về danh mục hàng tồn kho mà họ lưu giữ, cùng cách dọn dẹp đống bát đĩa bẩn.”
 
 Vanil hướng sự chú ý của tôi vào một thân cây gần đó: “Cái cây này tiết ra một thứ nhựa dính quánh như máu. Khi đun sôi và tinh luyện, nó sẽ cho ra thứ si-rô tinh tế nhất trần đời. Cháu có muốn thử không?”
 

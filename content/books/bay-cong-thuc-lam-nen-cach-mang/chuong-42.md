@@ -68,7 +68,7 @@ Khi Vyson đứng trên thân thể một người đàn ông nhân hậu, ngư�
 
 Sẽ không còn sự chấp nhận nào nữa. Không còn sự thụ động nào nữa.
 
-Tôi từng tham gia vào những cuộc bạo loạn trên Cầu Vượt.
+Tôi từng tham gia vào những cuộc bạo loạn vào ngày lễ Duyệt Binh.
 
 Đã đến lúc tôi phải dẫn dắt họ.
 
@@ -122,7 +122,7 @@ Vyson gật đầu dứt khoát. Tôi liền giật chiếc giẻ ngáng miệng
 
 “Kẻ nào đã làm chuyện này với mày?” Yenne cất lời hỏi trước khi tôi kịp đưa ra câu hỏi tiếp theo.
 
-Vyson dường như đắn đo nhìn Yenne một lúc lâu, như thể cân nhắc xem có nên trả lời hay không. Thế nhưng, ngay khi cô miết gót giày lên chữ F trong từ “thất bại”, giọng hắn lập tức trở nên hoảng hốt: “Thợ Săn Mặt Nạ! Và Bệ hạ.”
+Vyson dường như đắn đo nhìn Yenne một lúc lâu, như thể cân nhắc xem có nên trả lời hay không. Thế nhưng, ngay khi cô miết gót giày lên chữ T trong từ “thất bại”, giọng hắn lập tức trở nên hoảng hốt: “Thợ Săn Mặt Nạ! Và Bệ hạ.”
 
 Lời xác nhận rằng nhà vua có nhúng tay vào chỉ càng thổi bùng ngọn lửa căm hờn trong tôi. Hắn đã bán chúng tôi làm nô dịch ngay từ khoảnh khắc chúng tôi cất tiếng khóc chào đời. Giờ đây hắn lại muốn lấy mạng chúng tôi nữa sao? Vì cái gì cơ chứ?
 

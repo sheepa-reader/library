@@ -12,7 +12,7 @@
 
 <p class="para-en">As I walked through the streets, I saw carvers painting over murals of me. “Stand Tall” written beneath them.</p>
 
-<p class="para-vi-sub">Rảo bước qua những con phố, tôi nhìn thấy những người thợ xẻ thịt đang vẽ các bức bích họa khắc họa hình ảnh của mình. Bên dưới là dòng chữ: “Hãy đứng thẳng!”.</p>
+<p class="para-vi-sub">Rảo bước qua những con phố, tôi nhìn thấy những Lính Mổ Xẻ đang sơn đè để xóa các bức bích họa về mình. Bên dưới là dòng chữ: “Hãy đứng thẳng!”.</p>
 
 <p class="para-en">As I stuck to the alleys, I heard whispered conversations through broken windows. “Tomorrow, we stand tall! Screw the overseers by slowing the conveyor, start some fights, anything. Who’s with me?”</p>
 

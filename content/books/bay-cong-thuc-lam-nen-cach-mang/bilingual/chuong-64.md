@@ -122,7 +122,7 @@
 
 <p class="para-en">The king smiled ruefully, drawing out the moment such that fear fueled my limbs and my muscles twitched with anticipation. “Of course! My apologies. Would someone be so kind as to tap one of the exile kegs from the basement?”</p>
 
-<p class="para-vi-sub">Nhà vua nở nụ cười ngậm ngùi. Hắn cố tình kéo dài từng giây từng phút khiến nỗi sợ hãi châm chích khắp tứ chi tôi, các thớ cơ giật lên vì căng thẳng tột cùng. “Dĩ nhiên rồi! Ta bỏ quá cho đấy. Có ai hảo tâm xuống tầng hầm khui một thùng máu của lũ lưu đày lên đây không?”</p>
+<p class="para-vi-sub">Nhà vua nở nụ cười ngậm ngùi. Hắn cố tình kéo dài từng giây từng phút khiến nỗi sợ hãi châm chích khắp tứ chi tôi, các thớ cơ giật lên vì căng thẳng tột cùng. “Dĩ nhiên rồi! Thứ lỗi cho ta nhé. Có ai hảo tâm xuống tầng hầm khui một thùng máu của lũ lưu đày lên đây không?”</p>
 
 <p class="para-en">A Seeker disappeared, and my gut roiled. Kegs. There were kegs of exile blood. I don’t know how I had the capacity to feel more loss at that point. So many had died.</p>
 
@@ -237,7 +237,7 @@
 
 <p class="para-en">He shakes his head, disgusted with himself. “Really, though, I was starving angry, seeing red, absolutely raving. I lost my moms. I didn’t want to live. I didn’t want to leave Cori in a world where she became the king’s plaything. I thought it was better if we all died. If she gorged, well, at least we tried. “If I’m guilty of anything, it’s that I bet Cori’s life on my revenge.”</p>
 
-<p class="para-vi-sub">Tôi lắc đầu, ghê tởm chính bản thân mình. “Thế nhưng thực lòng mà nói, lúc đó tôi đang phát điên vì giận dữ, hai mắt đỏ ngầu, hoàn toàn cuồng loạn. Tôi đã mất đi hai mẹ. Tôi chẳng còn thiết tha sống nữa. Tôi không muốn bỏ lại Cori trong một thế giới nơi em trở thành món đồ chơi tiêu khiển của nhà vua. Tôi từng nghĩ thà rằng tất cả chúng tôi cùng chết còn hơn. Nếu em ấy ăn ngấu nghiến đến phát cuồng, chà, ít nhất chúng tôi cũng đã cố gắng. Nếu tôi có tội tình gì, thì đó là việc tôi đã đem mạng sống của Cori ra đặt cược cho mối thù của chính mình.”</p>
+<p class="para-vi-sub">Anh lắc đầu, ghê tởm chính bản thân mình. “Thế nhưng thực lòng mà nói, lúc đó tôi đang phát điên vì giận dữ, hai mắt đỏ ngầu, hoàn toàn cuồng loạn. Tôi đã mất đi hai mẹ. Tôi chẳng còn thiết tha sống nữa. Tôi không muốn bỏ lại Cori trong một thế giới nơi em trở thành món đồ chơi tiêu khiển của nhà vua. Tôi từng nghĩ thà rằng tất cả chúng tôi cùng chết còn hơn. Nếu em ấy ăn ngấu nghiến đến phát cuồng, chà, ít nhất chúng tôi cũng đã cố gắng. Nếu tôi có tội tình gì, thì đó là việc tôi đã đem mạng sống của Cori ra đặt cược cho mối thù của chính mình.”</p>
 
 <p class="para-en">“I hope you die crushed by that shame,” the archivist says pithily. “It was that risk that proved it to me. You were what the king claimed you would be. A bloodthirsty butcher who put himself above all else.”</p>
 
@@ -245,7 +245,7 @@
 
 <p class="para-en">The Butcher laughs. “Starve. I don’t need your forgiveness, or anyone else’s. Let us be done with this.”</p>
 
-<p class="para-vi-sub">Tôi bật cười. “Chết đói đi. Tôi chẳng cần sự tha thứ của cô, hay của bất kỳ ai khác. Mau kết thúc chuyện này thôi.”</p>
+<p class="para-vi-sub">Đồ Tể bật cười. “Chết đói đi. Tôi chẳng cần sự tha thứ của cô, hay của bất kỳ ai khác. Mau kết thúc chuyện này thôi.”</p>
 
 
 ---

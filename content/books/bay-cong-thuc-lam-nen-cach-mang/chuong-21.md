@@ -60,7 +60,7 @@ Tôi theo chân cậu ta bước vào một giảng đường nhỏ. Ở hàng g
 
 “Hử. Không ngờ bà ấy lại đứng lớp ở đây,” Laven thì thầm bên cạnh tôi.
 
-Tôi dõi theo ánh mắt của Laven khi cậu vẫy tay chào một thiếu nữ ở dãy ghế phía sau. Cô có lẽ lớn hơn chúng tôi một tuổi, nhưng chỉ cần nhìn thoáng qua vẻ nghiêm nghị, sắc sảo đầy vẻ dò xét ấy cũng đủ khiến tôi thấy bản thân còn quá đỗi non nớt. <i>Cô tạo cho tôi cảm giác về mẫu người luôn nhìn người lớn bằng ánh mắt kèn cựa và nhìn đám thiếu niên đồng trang lứa bằng sự chịu đựng đầy thờ ơ. Cứ như thể cô đã khao khát được làm người lớn ngay từ hơi thở đầu đời.</i> Những chiếc kẹp kim loại giữ mái tóc gợn sóng nhuộm hai sắc xanh lá và hồng của lông vũ quái thú bò mộng Emphon thành một búi tóc rối. Từng lọn tóc tỉa tầng bất đối xứng ôm lấy khuôn miệng góc cạnh, sắc sảo, được điểm tô bằng màu son tiệp màu với mái tóc: môi trên màu xanh lá, môi dưới màu hồng. Trái lại, trang phục của cô lại vô cùng mực thước: chiếc áo sơ mi bằng vải lanh trắng kết hợp cùng chân váy xếp ly cạp cao dài chấm mắt cá chân, chất vải màu đen nhám đến mức các nếp gấp như chìm hẳn vào nhau.
+Tôi dõi theo ánh mắt của Laven khi cậu vẫy tay chào một thiếu nữ ở dãy ghế phía sau. Cô có lẽ lớn hơn chúng tôi một tuổi, nhưng chỉ cần nhìn thoáng qua vẻ nghiêm nghị, sắc sảo đầy vẻ dò xét ấy cũng đủ khiến tôi thấy bản thân còn quá đỗi non nớt. <i>Cô tạo cho tôi cảm giác về mẫu người luôn nhìn người lớn bằng ánh mắt kèn cựa và nhìn đám thiếu niên đồng trang lứa bằng sự chịu đựng đầy thờ ơ. Cứ như thể cô đã khao khát được làm người lớn ngay từ hơi thở đầu đời.</i> Những chiếc kẹp kim loại giữ mái tóc gợn sóng nhuộm hai sắc xanh lá và hồng của lông vũ emphon thành một búi tóc rối. Từng lọn tóc tỉa tầng bất đối xứng ôm lấy khuôn miệng góc cạnh, sắc sảo, được điểm tô bằng màu son tiệp màu với mái tóc: môi trên màu xanh lá, môi dưới màu hồng. Trái lại, trang phục của cô lại vô cùng mực thước: chiếc áo sơ mi bằng vải lanh trắng kết hợp cùng chân váy xếp ly cạp cao dài chấm mắt cá chân, chất vải màu đen nhám đến mức các nếp gấp như chìm hẳn vào nhau.
 
 “Đây là Yenne, cô ấy,” Laven giới thiệu. “Yenne, đây là Paprick, cậu ấy.”
 
@@ -128,13 +128,13 @@ Khi quay lại chỗ, tôi mới cay đắng nhận ra bà vừa làm một vi�
 
 “Đúng là hạng cặn bã mang thân phận khế ước.”
 
-“Cậu từng xẻ thịt quái thú bò mộng Emphon thật sao?” Laven quay sang hỏi, giọng thoáng vẻ kinh ngạc.
+“Cậu từng xẻ thịt emphon thật sao?” Laven quay sang hỏi, giọng thoáng vẻ kinh ngạc.
 
 “Công việc đó chẳng có gì tốt đẹp cả,” tôi đáp, cố hiểu xem tại sao một quý tộc thuộc tầng lớp Thượng Phẩm như cậu lại bận tâm đến điều đó.
 
 Ilantra cất giọng cắt ngang lời Laven: “Các trò vừa thấy một thành viên trong đội sở hữu những kiến thức thực tế mà các trò còn thiếu. Có thể các trò tự huyễn hoặc rằng mớ kinh nghiệm đó là vô dụng. Nhưng thực tế <i>không phải vậy</i>. Ta có thể khẳng định ngay lúc này rằng Paprick Bessa là học viên có nền tảng tiến bộ nhất trong lớp học này. Nếu có ai bất mãn với điều đó, các trò cứ việc theo chân cô gái lúc nãy bước ra ngoài.”
 
-Thêm sáu người nữa lập tức đứng dậy bỏ đi. Từng kẻ bước ngang qua đều hếch mũi nhìn tôi đầy khinh bỉ, khiến máu trong người tôi sôi lên sùng sục. Nhưng tôi không hề giận họ, bởi tôi đã quá nhẵn mặt với hạng người này. <i>Điều khiến tôi phẫn nộ chính là Ilantra. Bà không chỉ đơn thuần chế giễu tôi vì tội mất tập trung, mà còn cố tình biến tôi thành bia đỡ đạn, đẩy tôi vào thế đối đầu với cả nửa cái học viện đang đói khát này.</i>
+Thêm sáu người nữa lập tức đứng dậy bỏ đi. Từng kẻ bước ngang qua đều hếch mũi nhìn tôi đầy khinh bỉ, khiến máu trong người tôi sôi lên sùng sục. Nhưng tôi không hề giận họ, bởi tôi đã quá nhẵn mặt với hạng người này. <i>Điều khiến tôi phẫn nộ chính là Ilantra. Bà không chỉ đơn thuần chế giễu tôi vì tội mất tập trung, mà còn cố tình biến tôi thành bia đỡ đạn, đẩy tôi vào thế đối đầu với cả nửa cái học viện chết tiệt này.</i>
 
 “Tốt,” bà nói, đưa mắt sắc lẹm nhìn khắp căn phòng. “Bây giờ, hãy đặt dao của các trò ra mặt bàn. Chúng ta sẽ điểm qua công dụng của từng loại. Bessa, trò đã tỏ ra thông minh như vậy thì hãy đọc tên từng con dao cho cả lớp nghe.”
 

@@ -86,7 +86,7 @@ Chà, cô không hề sai. Đã nhiều thế kỷ trôi qua kể từ khi hoàn
 
 Cô bước lại gần hơn. “Tôi đến Ranch chẳng phải vì sự an toàn được đồn thổi của nơi này đâu.”
 
-Sự mỉa mai đó đã tiếp thêm can đảm cho tôi xẻ một tảng sườn dài bằng cả cánh tay, rồi pha thành nửa tá khối vuông để chia đều cho hai đứa. Chúng mềm mại hơn nhiều so với những lát thịt tôi đã lạng ra từ phần bắp chân. Những vân mỡ lấp lánh trong từng thớ thịt, mọng nước đầy quyến rũ đến mức tôi suýt nữa đã cắn một miếng ngay tại chỗ để thưởng thức hương vị. Nhưng tôi đã kiềm chế lại, đẩy miếng thịt ra xa.
+Sự mỉa mai đó đã tiếp thêm can đảm cho tôi xẻ một tảng sườn dài bằng cả cánh tay, rồi pha thành nửa tá khối vuông để chia đều cho hai đứa. Chúng mềm mại hơn nhiều so với những lát thịt tôi đã lạng ra từ phần bắp chân. Những vân mỡ lấp lánh trong từng thớ thịt, mọng nước đầy quyến rũ đến mức tôi suýt nữa đã cắn một miếng ngay tại chỗ để thưởng thức hương vị và bắt đầu làm quen với nó. Nhưng tôi đã kiềm chế lại, đẩy miếng thịt ra xa.
 
 Cori thì không.
 

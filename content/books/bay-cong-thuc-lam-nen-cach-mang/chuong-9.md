@@ -93,7 +93,7 @@ Tối hôm đó, chúng tôi quay trở lại với những món ăn đạm bạ
 
 “Tôi muốn sự thật.”
 
-Tôi khịt mũi: “Không, tôi nghĩ mọi chuyện vẫn như trước thôi. Cô muốn Cội Nguồn, và cô nghe nói tôi đã chạm vào nó. Nói tôi nghe xem, người bạn cũ, cô có nghĩ tôi đã chạm vào nó <i>trước</i> khi cô rời đi không? Có phải vì thế mà cô ở đây?”
+Anh khịt mũi: “Không, tôi nghĩ mọi chuyện vẫn như trước thôi. Cô muốn Cội Nguồn, và cô nghe nói tôi đã chạm vào nó. Nói tôi nghe xem, người bạn cũ, cô có nghĩ tôi đã chạm vào nó <i>trước</i> khi cô rời đi không? Có phải vì thế mà cô ở đây?”
 
 “Anh đang trì hoãn đấy,” Nữ Lưu Trữ Viên phản bác. “Anh nghĩ mình có thể đánh lạc hướng khỏi bản án tội lỗi bằng cách dồn ép tôi sao? Tôi sẽ gọi một sĩ quan của Cục Phòng vệ Sức bền vào đây và cho người quất roi anh đấy, Đồ Tể.”
 
@@ -101,4 +101,4 @@ Tôi khịt mũi: “Không, tôi nghĩ mọi chuyện vẫn như trước thôi
 
 “Đủ rồi với mấy trò đùa của anh!”
 
-Tôi ngả người ra sau: “Cô lúc nào cũng tẻ nhạt như vậy. Được rồi.”
+Anh ngả người ra sau: “Cô lúc nào cũng tẻ nhạt như vậy. Được rồi.”

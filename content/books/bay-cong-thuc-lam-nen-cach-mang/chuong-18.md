@@ -270,11 +270,11 @@ Và trong vài phút ngắn ngủi ấy, tôi quên đi cả thế giới, hoàn
 
 “Những điểm cần làm rõ,” Nữ Lưu Trữ Viên lên tiếng hỏi, giơ cây bút lên không trung và nhìn thẳng vào mắt tôi, khi tôi cuối cùng cũng thoát khỏi trạng thái Sức bền ma thuật. “Đêm đó Vanil có nói gì về cha của anh không? Ý tôi là, ngoài những gì anh vừa kể.”
 
-“Tôi không có cha.” Giọng tôi lạnh lùng đến mức có thể làm vỡ đá. “Tôi chỉ có các mẹ.”
+“Tôi không có cha.” Giọng Đồ Tể lạnh lùng đến mức có thể làm vỡ đá. “Tôi chỉ có các mẹ.”
 
 “Được rồi... Vậy chuyện gì đã xảy ra với di hài của Bessa?” Nữ Lưu Trữ Viên nhanh chóng hỏi, hy vọng có thể khiến tôi mất cảnh giác.
 
-Tôi hầu như không hề dao động khi nghe nhắc đến chuyện đó.
+Anh hầu như không hề dao động khi nghe nhắc đến chuyện đó.
 
 “Những người nổi dậy đã róc những gì họ có thể từ thi thể nó. Sau đó nó bị giới Thượng Phẩm xẻ thịt, lọc mất cả tám phần thịt ngay trong đêm. Tại sao cô lại hỏi thế?”
 
@@ -294,7 +294,7 @@ Khao khát khiến giọng Nữ Lưu Trữ Viên yếu dần, chỉ còn là m�
 
 “Cả hai chúng ta đều biết Nữ hoàng của cô sẽ không đời nào dung thứ cho tội ác của tôi. Tôi vừa thừa nhận mình đã gia nhập phe phiến quân, và chỉ riêng điều đó thôi cũng đủ để tôi phải nhận án tử vào ngày mai. Nhưng tôi ở đây là có lý do, và cuốn sách đó sẽ đem lại câu trả lời cho những ai cần đến.”
 
-Đôi mắt Nữ Lưu Trữ Viên nheo lại khi thấy tôi lơ đãng nhai lọn tóc quá dài của mình. “Có phải anh đã cố tình để bị bắt không?”
+Đôi mắt Nữ Lưu Trữ Viên nheo lại khi thấy Đồ Tể lơ đãng nhai lọn tóc quá dài của mình. “Có phải anh đã cố tình để bị bắt không?”
 
 “Chúng ta không thể cứ thế nhảy cóc đến đoạn cuối được! Phần tiếp theo này mới là nơi cuộc vui thực sự bắt đầu, nơi mọi bí mật dần hé lộ. Đó chẳng phải là lý do cô có mặt ở đây sao? Những bí mật.”
 

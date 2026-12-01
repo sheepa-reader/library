@@ -264,7 +264,7 @@
 
 <p class="para-en">Icouldn’t give that information away too willingly. Not only would it be suspicious, it would appear naïve to someone who clearly valued intelligence and knowledge above all else. And I hadn’t forgotten the message I’d found in my apartment that first day either. I couldn’t be sure who’d sent it, and I could think of only one follow-up question to revealing I knew a source: Have you used it?</p>
 
-<p class="para-vi-sub">Tôi không thể để lộ thông tin quý giá đó quá dễ dàng. Làm vậy không chỉ dấy lên mối nghi ngờ, mà còn biến tôi thành kẻ ngây thơ trước một người luôn coi trọng tri thức hơn mọi thứ trên đời. Và tôi cũng chưa hề quên bức thông điệp bí ẩn tìm thấy trong căn hộ vào ngày đầu tiên. Tôi không thể biết chắc ai là kẻ đã gửi nó, và tôi chỉ hình dung ra một câu hỏi duy nhất mà người ta sẽ chất vấn sau khi tôi thừa nhận mình biết về một Cội Nguồn: Anh đã dùng nó chưa?</p>
+<p class="para-vi-sub">Tôi không thể để lộ thông tin quý giá đó quá dễ dàng. Làm vậy không chỉ dấy lên mối nghi ngờ, mà còn biến tôi thành kẻ ngây thơ trước một người luôn coi trọng tri thức hơn mọi thứ trên đời. Và tôi cũng chưa hề quên bức thông điệp bí ẩn tìm thấy trong căn hộ vào ngày đầu tiên. Tôi không thể biết chắc ai là kẻ đã gửi nó, và tôi chỉ hình dung ra một câu hỏi duy nhất mà người ta sẽ chất vấn sau khi tôi thừa nhận mình biết về một nguồn quặng: Anh đã dùng nó chưa?</p>
 
 <p class="para-en">“I think we both know it would be unwise for me to share that so readily,” I said. The statement felt weird in my mouth. Political and so unlike me. Rare.</p>
 

@@ -50,7 +50,7 @@
 
 <p class="para-vi-sub">Chú cười lớn, tự đẩy chiếc xe lăn vào trong gian lều rồi kéo tấm bạt che lại phía sau. “Chú không chắc là cháu được phép nói những lời sỗ sàng đó đâu đấy.”</p>
 
-<p class="para-en">Ifrowned. “I—”</p>
+<p class="para-en">Ifrowned. “I,”</p>
 
 <p class="para-vi-sub">Tôi cau mày. “Cháu...”</p>
 
@@ -68,7 +68,7 @@
 
 <p class="para-en">Irolled my eyes. “Can you keep this a secret? And not from my moms or from the Rare or from anyone else I already know you can keep quiet around. From the Herd.”</p>
 
-<p class="para-vi-sub">Tôi đảo mắt thở dài. “Chú giữ kín chuyện này giúp cháu được chứ? Không phải giấu các mẹ cháu, đám Thượng Phẩm, hay bất kỳ ai mà cháu biết là chú có thể giữ kín — mà là giấu Bầy Đàn.”</p>
+<p class="para-vi-sub">Tôi đảo mắt thở dài. “Chú giữ kín chuyện này giúp cháu được chứ? Không phải giấu các mẹ cháu, đám Thượng Phẩm, hay bất kỳ ai mà cháu biết là chú có thể giữ kín , mà là giấu Bầy Đàn.”</p>
 
 <p class="para-en">“It pains Crooked Rish that you would even ask, but I appreciate the necessity. Yes, you can rest assured your words will remain locked in my brain’s vault. It is not a cheap lock, though, Pappy.”</p>
 
@@ -166,7 +166,7 @@
 
 <p class="para-vi-sub">“Làm ơn đừng gọi tôi như thế nữa.”</p>
 
-<p class="para-en">“What is that doing here?” Yenne demanded, pointing at the mask. “Vanil ordered—”</p>
+<p class="para-en">“What is that doing here?” Yenne demanded, pointing at the mask. “Vanil ordered,”</p>
 
 <p class="para-vi-sub">“Thứ này làm gì ở đây vậy?” Yenne chất vấn, ngón tay chỉ thẳng vào chiếc mặt nạ. “Vanil đã hạ lệnh...”</p>
 
@@ -210,7 +210,7 @@
 
 <p class="para-vi-sub">“Cháu đoán là bà ta chẳng có thật đâu,” tôi cay đắng đáp.</p>
 
-<p class="para-en">“She was a genius and a fury. Under her rule, Ranch defeated the Duckbill Kingdom—weird name, I know—and expanded west, closing the Empire of the Badgeboar into its coastal mountains.”</p>
+<p class="para-en">“She was a genius and a fury. Under her rule, Ranch defeated the Duckbill Kingdom,weird name, I know,and expanded west, closing the Empire of the Badgeboar into its coastal mountains.”</p>
 
 <p class="para-vi-sub">“Bà ấy từng là một bậc kỳ tài và là hiện thân của cơn cuồng nộ tột cùng. Dưới thời trị vì của bà, Ranch đã đánh bại Vương quốc Mỏ Vịt (cái tên nghe lạ hoắc lạ huơ, chú biết mà) rồi bành trướng thẳng về phía Tây, dồn ép Đế quốc Badgeboar phải co cụm lại nơi những dãy núi ven biển của họ.”</p>
 
@@ -228,7 +228,7 @@
 
 <p class="para-en">“Her victory cost sixty years of careful tactical attack,” Crooked Rish continued. “And the day it was secured, her son poisoned her with the gorge, sneaking extra emphon into her victory feast. He claimed the throne and the victory for himself.”</p>
 
-<p class="para-vi-sub">“Thắng lợi của bà ấy phải đánh đổi bằng sáu mươi năm tiến công chiến thuật đầy tỉ mỉ,” chú Rish tiếp tục. “Và ngay trong ngày khải hoàn, chính đứa con trai đã đầu độc bà bằng cách gây bội thực ma thuật, lén lút bỏ một lượng lớn thịt quái thú bò mộng Emphon vào bữa tiệc ăn mừng chiến thắng. Hắn cướp đoạt ngai vàng lẫn chiến công hiển hách ấy về cho riêng mình.”</p>
+<p class="para-vi-sub">“Thắng lợi của bà ấy phải đánh đổi bằng sáu mươi năm tiến công chiến thuật đầy tỉ mỉ,” chú Rish tiếp tục. “Và ngay trong ngày khải hoàn, chính đứa con trai đã đầu độc bà bằng cách gây bội thực ma thuật, lén lút bỏ một lượng lớn thịt emphon vào bữa tiệc ăn mừng chiến thắng. Hắn cướp đoạt ngai vàng lẫn chiến công hiển hách ấy về cho riêng mình.”</p>
 
 <p class="para-en">“What does this have to do with masks and legends?” I asked.</p>
 
@@ -254,7 +254,7 @@
 
 <p class="para-vi-sub">“Thật không thể tin nổi là mình lại không nghĩ ra điều đó sớm hơn!”</p>
 
-<p class="para-en">The outburst, the clumsiness—it was very unlike her, but Rish continued, and I gave him my attention.</p>
+<p class="para-en">The outburst, the clumsiness,it was very unlike her, but Rish continued, and I gave him my attention.</p>
 
 <p class="para-vi-sub">Vừa thốt lên, cô vừa vung tay hất văng một cuốn sổ cái trên bàn làm việc của chú Rish xuống sàn. Khẽ thở dài một tiếng thật sâu, cô cúi xuống nhặt nó lên rồi đặt lại ngay ngắn vào chỗ cũ. Cơn bộc phát bất chợt cùng sự vụng về ấy quả thực rất khác với phong thái điềm tĩnh thường ngày của cô. Nhưng chú Rish vẫn tiếp tục câu chuyện, và tôi dồn trọn vẹn sự chú ý vào chú.</p>
 
@@ -398,7 +398,7 @@
 
 <p class="para-vi-sub">Vanil hướng mắt về phía Nhà Kính trong thoáng chốc, đăm chiêu suy nghĩ:</p>
 
-<p class="para-en">“You’ve been reckless as of late. Leading the riot. Killing a teacher. Now you ask for help to steal a new source of endurium—yes, Yenne informed me. Dare I ask from where?”</p>
+<p class="para-en">“You’ve been reckless as of late. Leading the riot. Killing a teacher. Now you ask for help to steal a new source of endurium,yes, Yenne informed me. Dare I ask from where?”</p>
 
 <p class="para-vi-sub">“Dạo gần đây hai cô cậu đã quá liều lĩnh rồi. Cầm đầu cuộc bạo động. Sát hại cả một giảng viên. Giờ thì lại đòi chi viện để đánh cắp một nguồn năng lượng ma thuật Endurium mới, đúng thế, Yenne đã báo lại việc đó cho ta rồi. Liệu ta có quyền được biết nơi hai người định ra tay không?”</p>
 

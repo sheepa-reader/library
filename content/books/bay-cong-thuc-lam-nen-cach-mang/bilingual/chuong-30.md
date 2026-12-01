@@ -128,7 +128,7 @@
 
 <p class="para-en">Cut emphon into 2cm cubes and pack in ice for 10 minutes.</p>
 
-<p class="para-vi-sub">Thái thịt quái thú bò mộng Emphon thành các khối vuông 2cm rồi ướp đá trong 10 phút.</p>
+<p class="para-vi-sub">Thái thịt emphon thành các khối vuông 2cm rồi ướp đá trong 10 phút.</p>
 
 <p class="para-en">Mash guavacado into a chunky paste.</p>
 
@@ -144,11 +144,11 @@
 
 <p class="para-en">Remove emphon and hand chop to desired texture.</p>
 
-<p class="para-vi-sub">Lấy thịt quái thú bò mộng Emphon ra và dùng tay băm đến độ thô vừa ý.</p>
+<p class="para-vi-sub">Lấy thịt emphon ra và dùng tay băm đến độ thô vừa ý.</p>
 
 <p class="para-en">Combine emphon, pickled jalapeño, tomato, shallot, capers, and 2 tablespoons of aioli in a ramekin.</p>
 
-<p class="para-vi-sub">Trộn đều thịt quái thú bò mộng Emphon, ớt jalapeño ngâm chua, cà chua, hẹ tây đỏ, nụ bạch hoa cùng 2 thìa canh sốt aioli trong một chiếc bát sứ nhỏ (ramekin).</p>
+<p class="para-vi-sub">Trộn đều thịt emphon, ớt jalapeño ngâm chua, cà chua, hẹ tây đỏ, nụ bạch hoa cùng 2 thìa canh sốt aioli trong một chiếc bát sứ nhỏ (ramekin).</p>
 
 <p class="para-en">Poach egg and toast sourdough.</p>
 

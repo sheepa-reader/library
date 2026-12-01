@@ -6,7 +6,7 @@
 
 Tôi hoàn toàn chưa chuẩn bị tâm lý cho những đổi thay ở các khu Thứ Phẩm.
 
-Rảo bước qua những con phố, tôi nhìn thấy những người thợ xẻ thịt đang vẽ các bức bích họa khắc họa hình ảnh của mình. Bên dưới là dòng chữ: “Hãy đứng thẳng!”.
+Rảo bước qua những con phố, tôi nhìn thấy những Lính Mổ Xẻ đang sơn đè để xóa các bức bích họa về mình. Bên dưới là dòng chữ: “Hãy đứng thẳng!”.
 
 Lách mình qua các con hẻm nhỏ, tôi nghe thấy những tiếng thì thầm vọng ra từ ô cửa sổ vỡ nát: “Ngày mai, chúng ta sẽ đứng thẳng! Mặc kệ lũ giám sát, cứ làm chậm băng chuyền lại, khơi mào vài trận ẩu đả, làm bất cứ trò gì cũng được. Ai đi cùng tôi?”
 

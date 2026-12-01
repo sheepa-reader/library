@@ -172,11 +172,11 @@
 
 <p class="para-en">“Good, you got my message,” the Butcher says, noting the ghostly figure.</p>
 
-<p class="para-vi-sub">“Tốt lắm, cô đã nhận được lời nhắn của tôi,” tôi cất tiếng, đưa mắt nhìn bóng hình ma quái.</p>
+<p class="para-vi-sub">“Tốt lắm, cô đã nhận được lời nhắn của tôi,” Đồ Tể cất tiếng, đưa mắt nhìn bóng hình ma quái.</p>
 
 <p class="para-en">The archivist scrambles to get the guards, but the Butcher raises a hand. Endurance blazes in his eyes as he says, “You aren’t going anywhere. Keep writing.” N</p>
 
-<p class="para-vi-sub">Nữ Lưu Trữ Viên hoảng hốt toan chạy đi gọi lính gác, nhưng tôi giơ tay lên ngăn lại. Ánh vàng rực của Sức bền ma thuật bùng cháy nơi đáy mắt khi tôi cất giọng: “Cô không đi đâu hết. Viết tiếp đi.”</p>
+<p class="para-vi-sub">Nữ Lưu Trữ Viên hoảng hốt toan chạy đi gọi lính gác, nhưng anh giơ tay lên ngăn lại. Ánh vàng rực của Sức bền ma thuật bùng cháy nơi đáy mắt khi tôi cất giọng: “Cô không đi đâu hết. Viết tiếp đi.”</p>
 
 
 ---

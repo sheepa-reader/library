@@ -92,7 +92,7 @@
 
 <p class="para-en">“You already took my kn—”</p>
 
-<p class="para-vi-sub">“Bà đã lấy đi thanh đao cưa đồ tể...”</p>
+<p class="para-vi-sub">“Bà đã lấy mất số tiền đồng xu của cháu rồi...”</p>
 
 <p class="para-en">“There will be time later,” Vanil placated. “For now, we have an advantage. They decimated the entire Front and think they’ve won.”</p>
 

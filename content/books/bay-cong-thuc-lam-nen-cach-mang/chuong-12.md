@@ -39,7 +39,7 @@ Chợ Gia Vị Hắc Ám hoàn toàn vắng bóng khách hàng. Rõ ràng toàn 
 
 “Ánh mắt của ngươi trông quen lắm,” người phụ nữ cất tiếng nhận xét khi bước chân tôi chậm lại. Bà chẳng hề nhúc nhích khỏi chiếc ghế đặt giữa gian hàng, cũng không buồn nhấc đôi ủng đang gác trên chiếc hòm gỗ xuống.
 
-“Chúng ta chưa từng gặp nhau,” tôi đáp, thoáng chút ngỡ ngàng, nhưng vẫn kịp nhớ lại phép tắc lịch sự mà rút từ túi đồ chào hỏi ra một hạt hạnh nhân ướp gia vị đưa về phía bà. “Lần trước tôi có thấy bà, nhưng chỉ nhìn từ đằng xa. Tôi là Paprick, chúng ta phải rời khỏi đây ngay trước khi Be... con bò mộng ấy san phẳng tòa nhà này.”
+“Chúng ta chưa từng gặp nhau,” anh đáp, thoáng chút ngỡ ngàng, nhưng vẫn kịp nhớ lại phép tắc lịch sự mà rút từ túi đồ chào hỏi ra một hạt hạnh nhân ướp gia vị đưa về phía bà. “Lần trước tôi có thấy bà, nhưng chỉ nhìn từ đằng xa. Tôi là Paprick, chúng ta phải rời khỏi đây ngay trước khi Be... con bò mộng ấy san phẳng tòa nhà này.”
 
 Bà ngoắc ngoắc ngón tay rồi chỉ thẳng vào mắt tôi, hoàn toàn phớt lờ hạt hạnh nhân. “Không, không. Không phải chuyện đó.” Giọng nói của bà chậm rãi tựa dòng mật ngọt đang chảy, trái ngược hoàn toàn với nỗi gấp gáp đang bủa vây lấy tôi. “Cái chết,” bà phán. “Nó đang bám chặt lấy đôi mắt ngươi.”
 
@@ -77,7 +77,7 @@ Crooked Rish chau mày ở phía sau. Liệu họ có quay lại để kiểm tr
 
 “Cháu bị cái quái gì thế hả?” Ông gặng hỏi. “Con trai của Sesa không được phép hành xử như vậy.”
 
-Tôi không cố ý xô ông mạnh đến thế, nhưng lời của ông đã châm ngòi cho một ngọn lửa bùng lên bên trong tôi: “Cũng chẳng có người Thứ Phẩm nào nên giương mắt nhìn một người Thứ Phẩm khác ngã xuống cả. Nhưng chúng ta vẫn đang trơ mắt ra đấy thôi, ông già.”
+Tôi không cố ý xô ông mạnh đến thế, nhưng lời của ông đã châm ngòi cho một ngọn lửa bùng lên bên trong tôi: “Cũng chẳng có người Thứ Phẩm nào nên giương mắt nhìn một Khu Thứ Phẩm sụp đổ cả. Nhưng chúng ta vẫn đang trơ mắt ra đấy thôi, ông già.”
 
 Lão Banan há hốc mồm kinh ngạc. Tôi chưa bao giờ nói chuyện với ông bằng giọng điệu ấy. Khốn khiếp, tôi chỉ nhớ nổi một người duy nhất từng ăn nói với Lão Banan như thế, và người đó là người trong nhà. Nhưng tôi chẳng bận tâm nữa. Tôi quay phắt lại phía Ruda: “Tôi muốn thứ...”
 
@@ -123,7 +123,7 @@ Gian hàng của Lão Banan có tên Ngọn Thương và Bạc Hà vẫn còn t�
 
 Tôi xiên cả hai miếng thịt sườn quái thú bò mộng Emphon đã tẩm ướp vào que, rồi tìm thấy một chiếc thùng đang bùng cháy thành cột lửa rực sáng. Mùi hương bốc lên từ ngọn lửa tựa như thỏi nam châm hút chặt lấy tôi.
 
-Đôi tay nôn nóng đưa xiên thịt quái thú bò mộng Emphon vào ngọn lửa. Tôi suýt ngất lịm đi trước tiếng xèo xèo lách tách của miếng thịt bắt đầu xém cạnh. Một luồng gió xoáy cuộn quanh tôi, thổi bạt làn khói đen đi và để lại hương thơm ngào ngạt đến nghẹt thở. Đầu gối tôi mềm nhũn. Miệng tôi ứa đầy nước miếng. Và đôi bàn tay tôi bắt đầu <i>bốc cháy</i>.
+Đôi tay nôn nóng đưa xiên thịt emphon vào ngọn lửa. Tôi suýt ngất lịm đi trước tiếng xèo xèo lách tách của miếng thịt bắt đầu xém cạnh. Một luồng gió xoáy cuộn quanh tôi, thổi bạt làn khói đen đi và để lại hương thơm ngào ngạt đến nghẹt thở. Đầu gối tôi mềm nhũn. Miệng tôi ứa đầy nước miếng. Và đôi bàn tay tôi bắt đầu <i>bốc cháy</i>.
 
 Lớp da thuộc tan chảy, co quắt lại rồi bám chặt vào lòng bàn tay tôi chỉ sau một phút đầu tiên. Những vết phồng rộp nứt toác trên các ngón tay, khiến hai bàn tay tôi run rẩy dữ dội vượt quá ngưỡng chịu đựng. Đáng lẽ mùi của xiên thịt phải bị lấn át bởi mùi găng tay cháy thành tro và mùi da thịt khét lẹt, nhưng hương thơm tỏa ra lại tươi mát tựa làn hương chanh vương vấn trong không khí, say đắm lòng người như thứ rượu vang hảo hạng nhất.
 
@@ -163,11 +163,11 @@ Tôi đã cao tới hai mươi mét.
 
 “Anh tưởng tôi là kẻ ngốc chắc?” Nữ Lưu Trữ Viên ngắt lời.
 
-“Cô từng tận mắt thấy tôi trong trạng thái đó rồi mà,” tôi đáp, khẽ nghiêng đầu sang một bên.
+“Cô từng tận mắt thấy tôi trong trạng thái đó rồi mà,” anh đáp, khẽ nghiêng đầu sang một bên.
 
 “Sự hoài nghi của tôi không nằm ở chiều cao của anh. Tôi phản đối trình tự của các sự kiện, phản đối những sự trùng hợp ngẫu nhiên và mớ cảm xúc quá đỗi thuận tiện đã đưa anh tới cái gọi là phát hiện của mình. Chẳng lẽ tôi phải nhắm mắt làm ngơ trước việc anh không hề mảy may nghĩ đến hai người mẹ giữa toàn bộ mớ hỗn loạn đó sao? Má Asabi hẳn chỉ cách Xưởng của Nhà Vua có ba dãy nhà khi Bessa xổng chuồng. Anh không hề nghĩ đến bà ấy? Không lao ngay về Khu Thứ Phẩm Số 3 để xem hai người họ có an toàn hay không?”
 
-Một tia giận dữ bùng lên, truyền thêm Sức bền ma thuật vào đôi mắt tôi, khiến chúng rực sáng trong bóng tối mịt mùng của phòng giam. “Nhịn đói đi, đồ châu chấu. Có thể tôi không muốn nhắc tới các mẹ của mình. Tôi không có nghĩa vụ phải giải thích nỗi đau của bản thân cho cô.”
+Một tia giận dữ bùng lên, truyền thêm Sức bền ma thuật vào đôi mắt Đồ Tể, khiến chúng rực sáng trong bóng tối mịt mùng của phòng giam. “Nhịn đói đi, đồ châu chấu. Có thể tôi không muốn nhắc tới các mẹ của mình. Tôi không có nghĩa vụ phải giải thích nỗi đau của bản thân cho cô.”
 
 “Được thôi, nhưng câu chuyện của anh lại bỏ qua việc tìm kiếm tàn tích, và cũng chẳng hề có hồ sơ nào ghi chép về việc Chú Macen Khu Thứ Phẩm Số 1 qua đời vào ngày hôm đó hay bất kỳ ngày nào sau đó. Hết điểm bất hợp lý này lại đến điểm bất hợp lý khác!”
 
@@ -175,7 +175,7 @@ Một tia giận dữ bùng lên, truyền thêm Sức bền ma thuật vào đ�
 
 “Và tôi phản đối những lời dối trá trắng trợn này!” Nữ Lưu Trữ Viên phải hét lên để át đi một tiếng nổ lớn vừa làm rung chuyển các ô cửa sổ bọc sắt. “Tôi sẽ không để bản thân bị lôi lên tận xà nhà chỉ để làm bàn đạp cho huyền thoại của anh đâu. Tôi muốn <i>sự thật</i>. Cội Nguồn đã truyền dạy Đại công thức ma thuật cho anh như thế nào?”
 
-Tôi ngước đôi mắt vàng óng lên nhìn cô cùng một nụ cười: “Cô nghĩ mọi chuyện diễn ra như thế sao?”
+Anh ngước đôi mắt vàng óng lên nhìn cô cùng một nụ cười: “Cô nghĩ mọi chuyện diễn ra như thế sao?”
 
 “Anh muốn tôi tin rằng chỉ bằng cảm xúc và hương vị, đúng vào thời khắc then chốt đó, anh đã tự mình khám phá ra một Đại công thức mà hoàn toàn phớt lờ những tiếng thì thầm ư? Có phải Cội Nguồn đã trò chuyện với anh bằng cách nào đó, đúng không?”
 
@@ -183,11 +183,11 @@ Chậm rãi, tôi gượng người rời khỏi bức tường, bước lại g
 
 “Tôi xin trích lại nguyên văn: ‘Các hương vị cuộn trào qua tâm trí tôi như thứ bia rẻ tiền, làm tê liệt mọi giác quan, thì thầm một lời hứa hẹn về sức mạnh.’” Nữ Lưu Trữ Viên gõ mạnh những đầu ngón tay lên từng trang sách.
 
-“Chẳng có từ nào nhắc đến Cội Nguồn cả.” Nụ cười của tôi càng mở rộng hơn. “Đó hoàn toàn là bản năng.”
+“Chẳng có từ nào nhắc đến Cội Nguồn cả.” Nụ cười của anh càng mở rộng hơn. “Đó hoàn toàn là bản năng.”
 
 “Ai đã trao cho anh Đại công thức? Rish? Hay Ruda?”
 
-Ánh mắt tôi lóe lên sự ghê tởm: “Cô ta nằm mơ đi.”
+Ánh mắt Đồ Tể lóe lên sự ghê tởm: “Cô ta nằm mơ đi.”
 
 “Vậy thì là Mẹ anh? Chú Macen từng làm món bánh taco nấm. Liệu bí thuật này cũng được kế thừa từ gia đình họ sao?”
 
@@ -197,8 +197,8 @@ Chậm rãi, tôi gượng người rời khỏi bức tường, bước lại g
 
 “Còn cô thì đang thêu dệt quá đà. Tôi đã bảo với cô rằng đây là câu chuyện của <i>tôi</i>, chứ không phải cuốn sách chứa toàn những lời cuồng tín nhảm nhí của cô. Nếu cô thực sự muốn có câu trả lời, cô nên thử tập trung lắng nghe xem sao. Xưa nay cô vốn rất giỏi việc đó mà.”
 
-Trừng mắt nhìn tôi trước lời mỉa mai ấy, Nữ Lưu Trữ Viên nhấc cây bút lên. “Có thể anh vẫn còn nhớ, tôi cũng từng hiện diện trong một vài sự kiện sắp tới. Lịch sử sẽ không phải là công cụ duy nhất mà tôi có để vạch trần những lời dối trá của anh đâu. Trải nghiệm thực tế cũng có cái lợi của nó.”
+Trừng mắt nhìn anh trước lời mỉa mai ấy, Nữ Lưu Trữ Viên nhấc cây bút lên. “Có thể anh vẫn còn nhớ, tôi cũng từng hiện diện trong một vài sự kiện sắp tới. Lịch sử sẽ không phải là công cụ duy nhất mà tôi có để vạch trần những lời dối trá của anh đâu. Trải nghiệm thực tế cũng có cái lợi của nó.”
 
 Và cả những lời nguyền của nó nữa.
 
-Tôi mỉm cười. “Khi ấy tôi cao tới hai mươi mét cơ đấy.”
+Anh mỉm cười. “Khi ấy tôi cao tới hai mươi mét cơ đấy.”

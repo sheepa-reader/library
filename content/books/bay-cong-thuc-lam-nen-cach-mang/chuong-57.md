@@ -140,7 +140,7 @@ Laven đặt một bàn tay lên vai tôi.
 
 Tôi đói thật, đói khát được đấm vào thứ gì đó, được gào thét, được trút sạch nỗi bức bối cùng cực này ra. Tôi cảm thấy sợ hãi khủng khiếp, bất lực khủng khiếp.
 
-Cori nâng đầu tôi lên rồi khẽ xoay nhẹ sang hướng khác, tránh khỏi bãi chiến trường đẫm máu, hướng về phía một con bò mộng đực non nằm chết bên cạnh những ngọn lửa: “Một chút thịt quái thú bò mộng Emphon thì sao? Sao anh không cho họ thấy những gì anh đã học được đi?”
+Cori nâng đầu tôi lên rồi khẽ xoay nhẹ sang hướng khác, tránh khỏi bãi chiến trường đẫm máu, hướng về phía một con bò mộng đực non nằm chết bên cạnh những ngọn lửa: “Một chút thịt emphon thì sao? Sao anh không cho họ thấy những gì anh đã học được đi?”
 
 Ánh mắt tôi chuyển sang nhìn vào mắt em.
 

@@ -112,7 +112,7 @@
 
 <p class="para-en">Mom had fallen atop Mother. One of her arms was around Mother’s waist. The other was behind her head. If I lied to myself, I could pretend they were holding each other in their sleep. But I couldn’t, not after I’d brought this on them. Not as their blood pooled together, growing wider and wider around their bodies on the hot, dry earth of the palace cacti garden.</p>
 
-<p class="para-vi-sub">Má Asabi ngã đè lên Mẹ Sesa. Một cánh tay của Má ôm lấy eo người kia, cánh tay còn lại kê phía sau đầu. Nếu tự dối lòng mình, tôi có thể vờ như hai mẹ chỉ đang ôm nhau chìm vào giấc ngủ. Nhưng tôi không thể, nhất là sau khi chính tôi đã mang tai họa này giáng xuống đầu họ. Càng không thể khi máu của hai mẹ đang hòa vào nhau, loang rộng dần quanh thi thể trên nền đất khô nóng của vườn xương rồng hoàng cung.</p>
+<p class="para-vi-sub">Mẹ Sesa ngã đè lên Má Asabi. Một cánh tay của Má ôm lấy eo người kia, cánh tay còn lại kê phía sau đầu. Nếu tự dối lòng mình, tôi có thể vờ như hai mẹ chỉ đang ôm nhau chìm vào giấc ngủ. Nhưng tôi không thể, nhất là sau khi chính tôi đã mang tai họa này giáng xuống đầu họ. Càng không thể khi máu của hai mẹ đang hòa vào nhau, loang rộng dần quanh thi thể trên nền đất khô nóng của vườn xương rồng hoàng cung.</p>
 
 <p class="para-en">So I took solace that even in death, they embraced.</p>
 
@@ -170,7 +170,7 @@
 
 <p class="para-en">Quickly, the archivist surveys the room for Cutler’s ghost, finding nothing, and pens a message for the guard waiting beyond the door. The Butcher doesn’t deign to stop her, which only worries the archivist more. As the archivist returns to the desk, the Butcher takes a satisfied gulp of water, emptying his cup. With flames of rebellion shedding red light through the window, the last drops clinging to the Butcher’s lips look almost as red as skyroot powder or blood.</p>
 
-<p class="para-vi-sub">Chỉ bằng một cái phẩy tay, Đồ Tể giải trừ mệnh lệnh. Nhanh như cắt, Nữ Lưu Trữ Viên đảo mắt quanh phòng tìm kiếm bóng ma của chú Cutler nhưng chẳng thấy gì, rồi chấp bút viết vội một mẩu tin cho người lính gác đang đợi bên ngoài cánh cửa. Đồ Tể chẳng buồn ngăn cô lại. Khi Nữ Lưu Trữ Viên quay trở lại bàn, Đồ Tể uống một ngụm nước đầy thỏa mãn, cạn sạch ly. Giữa những ngọn lửa khởi nghĩa hắt ánh sáng đỏ rực qua khung cửa sổ, những giọt nước cuối cùng đọng lại trên môi anh trông đỏ thắm tựa như bột rễ trời hay máu tươi.</p>
+<p class="para-vi-sub">Chỉ bằng một cái phẩy tay, Đồ Tể giải trừ mệnh lệnh. Nhanh như cắt, Nữ Lưu Trữ Viên đảo mắt quanh phòng tìm kiếm bóng ma của chú Cutler nhưng chẳng thấy gì, rồi chấp bút viết vội một mẩu tin cho người lính gác đang đợi bên ngoài cánh cửa. Đồ Tể chẳng buồn ngăn cô lại, điều đó càng khiến Nữ Lưu Trữ Viên lo lắng hơn. Khi Nữ Lưu Trữ Viên quay trở lại bàn, Đồ Tể uống một ngụm nước đầy thỏa mãn, cạn sạch ly. Giữa những ngọn lửa khởi nghĩa hắt ánh sáng đỏ rực qua khung cửa sổ, những giọt nước cuối cùng đọng lại trên môi anh trông đỏ thắm tựa như bột rễ trời hay máu tươi.</p>
 
 <p class="para-en">Silence stretches beneath them, allowing each the moment they require. For the Butcher, it’s mourning with eyes closed. Even after ten long years, the memory is a vice grip on his throat. For the archivist, it’s victory. She finally has what she wants. The location of the Source.</p>
 
@@ -250,7 +250,7 @@
 
 <p class="para-en">“The king wasn’t the mysterious partner?” The Butcher’s surprise is apparent.</p>
 
-<p class="para-vi-sub">“Nhà vua không phải là người bạn đời bí ẩn đó sao?” Tôi không giấu nổi vẻ ngạc nhiên.</p>
+<p class="para-vi-sub">“Nhà vua không phải là người bạn đời bí ẩn đó sao?” Đồ Tể không giấu nổi vẻ ngạc nhiên.</p>
 
 <p class="para-en">“Of course not. The king was a brute.”</p>
 
@@ -262,7 +262,7 @@
 
 <p class="para-en">The archivist glares.</p>
 
-<p class="para-vi-sub">Nữ Lưu Trữ Viên lườm tôi:</p>
+<p class="para-vi-sub">Nữ Lưu Trữ Viên lườm anh:</p>
 
 <p class="para-en">“Some wounds only seem related, Butcher.”</p>
 
@@ -270,7 +270,7 @@
 
 <p class="para-en">He shrugs.</p>
 
-<p class="para-vi-sub">Tôi nhún vai:</p>
+<p class="para-vi-sub">Anh nhún vai:</p>
 
 <p class="para-en">“Butchers open wounds. So who was it?”</p>
 
@@ -290,11 +290,11 @@
 
 <p class="para-en">For a long moment, the Butcher considers her. Does he dare push further? Seek the answer?</p>
 
-<p class="para-vi-sub">Tôi lặng im quan sát cô một lúc lâu. Liệu tôi có dám dấn bước để tìm kiếm câu trả lời?</p>
+<p class="para-vi-sub">Đồ Tể lặng im quan sát cô một lúc lâu. Liệu anh có dám dấn bước để tìm kiếm câu trả lời?</p>
 
 <p class="para-en">“Where were you and Dyl when it happened, anyway?” he asks. “Vanil told me later that you two left amicably when he shared my theory. But he lost you both when he fought Wensoan.”</p>
 
-<p class="para-vi-sub">“Rốt cuộc thì cô và Dyl đã ở đâu khi chuyện đó xảy ra?” Tôi hỏi. “Sau này Vanil kể với tôi rằng hai người đã rời đi trong êm đẹp khi ông ấy chia sẻ giả thuyết của tôi. Nhưng ông ấy lại mất dấu cả hai khi giao chiến với Wensoan.”</p>
+<p class="para-vi-sub">“Rốt cuộc thì cô và Dyl đã ở đâu khi chuyện đó xảy ra?” anh hỏi. “Sau này Vanil kể với tôi rằng hai người đã rời đi trong êm đẹp khi ông ấy chia sẻ giả thuyết của tôi. Nhưng ông ấy lại mất dấu cả hai khi giao chiến với Wensoan.”</p>
 
 <p class="para-en">“Atop Fen’s Plateau, watching through a telescopic lens.”</p>
 
@@ -302,7 +302,7 @@
 
 <p class="para-en">The Butcher’s anger seems to glow through his eyelids.</p>
 
-<p class="para-vi-sub">Cơn giận trong tôi như chực bùng lên sau mí mắt.</p>
+<p class="para-vi-sub">Cơn giận của Đồ Tể như chực bùng lên sau mí mắt.</p>
 
 <p class="para-en">“How long were you there?”</p>
 
@@ -314,7 +314,7 @@
 
 <p class="para-en">The Butcher smirks.</p>
 
-<p class="para-vi-sub">Tôi nhếch môi cười khẩy.</p>
+<p class="para-vi-sub">Đồ Tể nhếch môi cười khẩy.</p>
 
 <p class="para-en">“Lied? I don’t know what you mean.”</p>
 
@@ -322,7 +322,7 @@
 
 <p class="para-en">The archivist doesn’t indulge his bait. The story he told was clever, but not enough to exonerate him under the Rite. Surely the Butcher knows that, here for a different purpose. What that is, the archivist isn’t yet sure, but frankly, she doesn’t care. After all these years, she finally knows where the Source is.</p>
 
-<p class="para-vi-sub">Nữ Lưu Trữ Viên không cắn câu. Câu chuyện tôi kể dẫu rất khôn khéo, nhưng vẫn chưa đủ để xá tội cho tôi theo đúng Nghi Lễ. Hẳn cô biết tôi đến đây vì một mục đích khác, dẫu chưa rõ là gì, nhưng thú thực cô cũng chẳng bận tâm. Sau chừng ấy năm đằng đẵng, cuối cùng cô cũng biết Cội Nguồn nằm ở đâu.</p>
+<p class="para-vi-sub">Nữ Lưu Trữ Viên không cắn câu. Câu chuyện anh kể dẫu rất khôn khéo, nhưng vẫn chưa đủ để xá tội cho anh theo đúng Nghi Lễ. Hẳn Đồ Tể biết cô đến đây vì một mục đích khác, dẫu chưa rõ là gì, nhưng thú thực cô cũng chẳng bận tâm. Sau chừng ấy năm đằng đẵng, cuối cùng cô cũng biết Cội Nguồn nằm ở đâu.</p>
 
 <p class="para-en">“If you left right after, then there’s still a surprise or two left for you.”</p>
 
@@ -346,4 +346,4 @@
 
 <p class="para-en">“You asked why I should be called Chef King by my supporters,” he reminds. “I told you that there are two types of kings: those born into it and those that seize it. In the vacuum of the king’s death, I was neither. I am neither. I was never the lost princeps Vanil promised, I never had any desire to seize a throne, and I never wanted to lead less than as I mourned my moms. But there were others who did. And it was they who brought me down from the roof.”</p>
 
-<p class="para-vi-sub">“Cô từng hỏi tại sao những người ủng hộ lại gọi tôi là Vua Đầu Bếp,” tôi nhắc lại. “Tôi đã nói với cô rằng có hai loại vua: những kẻ sinh ra đã là vua và những kẻ cướp lấy ngai vàng. Trong khoảng trống quyền lực sau cái chết của nhà vua, tôi chẳng thuộc về loại nào cả. Tôi <i>vẫn</i> chẳng thuộc về loại nào cả. Tôi chưa bao giờ là vị Thủ Lĩnh thất lạc mà Vanil từng hứa hẹn, tôi chưa từng ham muốn chiếm đoạt ngai vàng, và chưa bao giờ tôi ít tha thiết với việc lãnh đạo đến thế, nhất là khi còn đang đau buồn chịu tang hai mẹ của mình. Nhưng có những kẻ khác lại muốn. Và chính họ đã đưa tôi bước xuống khỏi mái nhà.”</p>
+<p class="para-vi-sub">“Cô từng hỏi tại sao những người ủng hộ lại gọi tôi là Vua Đầu Bếp,” anh nhắc lại. “Tôi đã nói với cô rằng có hai loại vua: những kẻ sinh ra đã là vua và những kẻ cướp lấy ngai vàng. Trong khoảng trống quyền lực sau cái chết của nhà vua, tôi chẳng thuộc về loại nào cả. Tôi <i>vẫn</i> chẳng thuộc về loại nào cả. Tôi chưa bao giờ là vị Thủ Lĩnh thất lạc mà Vanil từng hứa hẹn, tôi chưa từng ham muốn chiếm đoạt ngai vàng, và chưa bao giờ tôi ít tha thiết với việc lãnh đạo đến thế, nhất là khi còn đang đau buồn chịu tang hai mẹ của mình. Nhưng có những kẻ khác lại muốn. Và chính họ đã đưa tôi bước xuống khỏi mái nhà.”</p>

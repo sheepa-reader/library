@@ -16,7 +16,7 @@ Tôi cất lời cảm ơn rồi để cô dìu mình bước về phía cánh c
 
 Trong khoảng thời gian tôi chìm đắm trong đau thương trên mái nhà, thế giới vẫn tiếp tục vận hành. Những bức tường của cung điện chật ních các thành viên Bầy Đàn trong bộ đồng phục mới. Kể cả người hộ tống tôi, tất cả đều mặc những bộ giáp giống đến rợn người với quân phục của Lính Mổ Xẻ, chỉ khác là thay vì chiếc huy hiệu của nhà vua, đồng phục của họ mang biểu tượng chạm khắc hình đầu quái thú bò mộng Emphon nằm cạnh một quái thú lợn lòi Badgeboar. Hình ảnh đó trông thật quen thuộc, nhưng tôi không sao nhớ nổi mình đã từng gặp ở đâu.
 
-Tôi nghe thấy những mẩu đối thoại rời rạc về việc củng cố phòng thủ, danh sách những người mất tích, cùng những con số thống kê về người chết và sự tàn phá. Người hộ tống đưa tôi vào phòng Phán Quyết. Chiếc ngai vàng ở phía xa vẫn trống không như mọi khi, trong khi Vanil, vị thủ lĩnh tóc trắng của Bầy Đàn, đang ngồi ngay bên cạnh chú Rish.
+Tôi nghe thấy những mẩu đối thoại rời rạc về việc củng cố phòng thủ, danh sách những người mất tích, cùng những con số thống kê về người chết và sự tàn phá. Người hộ tống đưa tôi vào phòng Phán Quyết. Chiếc ngai vàng ở phía xa vẫn trống không như mọi khi, trong khi Vanil, vị thủ lĩnh tóc trắng của Bầy Đàn và chú Rish đang ngồi ngay bên cạnh.
 
 Điệp viên của chú Rish dìu tôi ngồi xuống một chiếc ghế bên dưới bàn, rồi lùi lại một khoảng cách đầy cung kính trước khi cất lời với mọi người:
 
@@ -101,7 +101,7 @@ Cori tháo đai thanh cưa phẳng rồi trao vỏ bao cho tôi. Khắc sâu tr�
 
 Ngòi bút của Nữ Lưu Trữ Viên khựng lại, vạch một đường xiên xẹo trên mặt giấy: “Cái gì cơ?”
 
-“Bất ngờ chưa,” tôi nhắc lại một lần nữa.
+“Bất ngờ chưa,” Đồ Tể nhắc lại một lần nữa.
 
 “Không thể nào có chuyện đó được.”
 
@@ -113,11 +113,11 @@ Ngòi bút của Nữ Lưu Trữ Viên khựng lại, vạch một đường xi�
 
 “Tôi sẽ phải xác minh tính xác thực về nguồn gốc xuất thân của Cori nhà anh,” Nữ Lưu Trữ Viên lên tiếng. “Và điều đó chỉ có hiệu lực nếu hai người đã kết hôn. Các người đã cưới nhau chưa?”
 
-Tôi trừng mắt nhìn cô: “Cô biết thừa chuyện gì đã xảy ra trong đám cưới của chúng tôi mà.”
+Đồ Tể trừng mắt nhìn cô: “Cô biết thừa chuyện gì đã xảy ra trong đám cưới của chúng tôi mà.”
 
 “Theo như tôi nhớ, hôn lễ đó đã bị gián đoạn giữa chừng.”
 
-“Chúng tôi đã thành vợ chồng,” tôi gằn giọng đầy dứt khoát.
+“Chúng tôi đã thành vợ chồng,” anh gằn giọng đầy dứt khoát.
 
 
 ---

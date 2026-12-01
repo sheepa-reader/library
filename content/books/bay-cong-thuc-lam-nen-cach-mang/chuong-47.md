@@ -34,7 +34,7 @@ Tôi nhìn chú đầy ngờ vực. “Làm sao chú biết được chuyện đ
 
 “Ồ, Pappy ơi, chú Rish này có tai mắt ở cả những nơi người ta ngỡ chỉ toàn là vách đá.”
 
-Tôi đảo mắt thở dài. “Chú giữ kín chuyện này giúp cháu được chứ? Không phải giấu các mẹ cháu, đám Thượng Phẩm, hay bất kỳ ai mà cháu biết là chú có thể giữ kín — mà là giấu Bầy Đàn.”
+Tôi đảo mắt thở dài. “Chú giữ kín chuyện này giúp cháu được chứ? Không phải giấu các mẹ cháu, đám Thượng Phẩm, hay bất kỳ ai mà cháu biết là chú có thể giữ kín , mà là giấu Bầy Đàn.”
 
 “Chú cảm thấy nhói lòng khi cháu phải dặn dò như thế, nhưng chú hiểu sự cần thiết của nó. Được rồi, cháu có thể yên tâm rằng mọi lời cháu nói sẽ được khóa chặt trong két sắt tâm trí chú. Dù rằng chiếc ổ khóa ấy không hề rẻ chút nào đâu, Pappy.”
 
@@ -114,7 +114,7 @@ Thế nhưng chú Rish vẫn giữ đúng lời hứa sẽ khai sáng cho chúng
 
 Vừa nói, cô vừa bước đến tựa người vào chiếc bàn làm việc của chú Rish ở góc phòng.
 
-“Thắng lợi của bà ấy phải đánh đổi bằng sáu mươi năm tiến công chiến thuật đầy tỉ mỉ,” chú Rish tiếp tục. “Và ngay trong ngày khải hoàn, chính đứa con trai đã đầu độc bà bằng cách gây bội thực ma thuật, lén lút bỏ một lượng lớn thịt quái thú bò mộng Emphon vào bữa tiệc ăn mừng chiến thắng. Hắn cướp đoạt ngai vàng lẫn chiến công hiển hách ấy về cho riêng mình.”
+“Thắng lợi của bà ấy phải đánh đổi bằng sáu mươi năm tiến công chiến thuật đầy tỉ mỉ,” chú Rish tiếp tục. “Và ngay trong ngày khải hoàn, chính đứa con trai đã đầu độc bà bằng cách gây bội thực ma thuật, lén lút bỏ một lượng lớn thịt emphon vào bữa tiệc ăn mừng chiến thắng. Hắn cướp đoạt ngai vàng lẫn chiến công hiển hách ấy về cho riêng mình.”
 
 “Chuyện này thì liên quan gì đến chiếc mặt nạ và những truyền thuyết ạ?” Tôi gặng hỏi.
 

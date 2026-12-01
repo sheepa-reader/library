@@ -8,7 +8,7 @@
 
 <p class="para-en">And then, in his infinite starving wisdom, Vanil decided that I needed to stop running around the city killing people—his words, not mine—before it put the revolution in jeopardy. “Buy your school supplies and prepare for another term at the Culinary Academy.”</p>
 
-<p class="para-vi-sub">Thế rồi, bằng thứ sự khôn ngoan cạn kiệt đến tận cùng của mình, Vanil quyết định rằng tôi cần phải ngừng ngay việc chạy rông khắp thành phố để “giết người”, đó là từ của ông ta dùng chứ chẳng phải của tôi, trước khi hành động ấy đẩy cuộc cách mạng vào nguy cơ sụp đổ. “Hãy đi mua đồ dùng học tập và chuẩn bị cho học kỳ tiếp theo tại Học viện đi.” Bởi vì, tôi xin nhắc lại một lần nữa, đây vẫn là lời của ông ta: nếu tôi muốn khám phá ra Đại công thức tối thượng Ớt ma thuật kiểm soát tâm trí, tôi bắt buộc phải học.</p>
+<p class="para-vi-sub">Thế rồi, bằng thứ sự khôn ngoan chết tiệt vô hạn của mình, Vanil quyết định rằng tôi cần phải ngừng ngay việc chạy rông khắp thành phố để “giết người”, đó là từ của ông ta dùng chứ chẳng phải của tôi, trước khi hành động ấy đẩy cuộc cách mạng vào nguy cơ sụp đổ. “Hãy đi mua đồ dùng học tập và chuẩn bị cho học kỳ tiếp theo tại Học viện đi.” Bởi vì, tôi xin nhắc lại một lần nữa, đây vẫn là lời của ông ta: nếu tôi muốn khám phá ra Đại công thức tối thượng Ớt ma thuật kiểm soát tâm trí, tôi bắt buộc phải học.</p>
 
 <p class="para-en">Because, and again, his words, if I was going to discover the Chili Control recipe, I needed to study. Study. And I would be confined to the Clouds, preferably the Academy, and even more preferably my apartment, until the investigation into Vyson’s death died down. “No searching for the Seekers either. We can’t risk you.”</p>
 
@@ -67,7 +67,7 @@
 
 <p class="para-en">“Enhancement? We haven’t gotten there yet, and you already want to discredit me for it? Starve.”</p>
 
-<p class="para-vi-sub">“Sự Tăng Cường Ma Thuật ư? Chúng ta còn chưa bàn đến phần đó mà cô đã muốn phủ nhận công lao của tôi rồi sao? Định bỏ đói tôi đấy à?”</p>
+<p class="para-vi-sub">“Sự Tăng Cường Ma Thuật ư? Chúng ta còn chưa bàn đến phần đó mà cô đã muốn phủ nhận công lao của tôi rồi sao? Chết tiệt thật.”</p>
 
 <p class="para-en">“You’re lying, continuously.”</p>
 
@@ -99,7 +99,7 @@
 
 <p class="para-en">“Probably, but you have no idea how desperate I’ve become.” The Butcher glances at the darkening window. “Either the smoke’s thickening or night approaches. Do you want to be here through the night? Do you want to be here when the Empheron arrives?”</p>
 
-<p class="para-vi-sub">“Có lẽ vậy, nhưng cô không thể tưởng tượng nổi tôi đã tuyệt vọng đến nhường nào đâu.” Tôi liếc nhìn khung cửa sổ đang tối dần. “Hoặc là khói đang dày lên, hoặc là màn đêm sắp buông xuống. Cô có muốn ở lại đây suốt đêm không? Cô có muốn có mặt ở đây khi Empheron xuất hiện không?”</p>
+<p class="para-vi-sub">“Có lẽ vậy, nhưng cô không thể tưởng tượng nổi tôi đã tuyệt vọng đến nhường nào đâu.” Anh liếc nhìn khung cửa sổ đang tối dần. “Hoặc là khói đang dày lên, hoặc là màn đêm sắp buông xuống. Cô có muốn ở lại đây suốt đêm không? Cô có muốn có mặt ở đây khi Empheron xuất hiện không?”</p>
 
 <p class="para-en">The archivist stands. “I have need of the facilities. If you insist on lying for the remainder, take this time to rehearse. You’re slipping.”</p>
 
@@ -107,7 +107,7 @@
 
 <p class="para-en">As the archivist exits, the Butcher waggles the empty cup to the remaining guard.</p>
 
-<p class="para-vi-sub">Khi cô bước ra ngoài, tôi giơ chiếc cốc rỗng về phía người lính gác còn lại. “Thêm chút nước được không, bạn hiền? Cổ họng tôi khô khốc rồi.”</p>
+<p class="para-vi-sub">Khi cô bước ra ngoài, Đồ Tể giơ chiếc cốc rỗng về phía người lính gác còn lại. “Thêm chút nước được không, bạn hiền? Cổ họng tôi khô khốc rồi.”</p>
 
 <p class="para-en">“More water, mate? I’m parched.”</p>
 
@@ -119,4 +119,4 @@
 
 <p class="para-en">And so he waits, and waits, and waits, until finally the archivist returns, and he worries that time really is against him now.</p>
 
-<p class="para-vi-sub">Và thế là tôi cứ chờ, chờ mãi cho đến khi Nữ Lưu Trữ Viên quay trở lại, lòng không khỏi bất an khi nhận ra thời gian thực sự đang chống lại mình.</p>
+<p class="para-vi-sub">Và thế là anh cứ chờ, chờ mãi cho đến khi Nữ Lưu Trữ Viên quay trở lại, lòng không khỏi bất an khi nhận ra thời gian thực sự đang chống lại mình.</p>

@@ -32,7 +32,7 @@
 
 <p class="para-en">Yenne stopped preparing the concoction. “Half the factories in the Arid Fields are in ruins. The king promises girders for all suspected rioters. Carvers flock the streets. Even you can do that maths.”</p>
 
-<p class="para-vi-sub">Yenne khựng lại khi đang pha chế hỗn hợp. “Một nửa số nhà máy ở Cánh Đồng Cỏ Cao đã biến thành đống đổ nát. Nhà vua thề sẽ treo cổ tất cả những kẻ bị nghi ngờ nổi loạn. Lính Mổ Xẻ tràn ngập khắp các con phố. Đến anh cũng phải tự nhận ra điều đó chứ.”</p>
+<p class="para-vi-sub">Yenne khựng lại khi đang pha chế hỗn hợp. “Một nửa số nhà máy ở Cánh Đồng Khô Cằn đã biến thành đống đổ nát. Nhà vua thề sẽ treo cổ tất cả những kẻ bị nghi ngờ nổi loạn. Lính Mổ Xẻ tràn ngập khắp các con phố. Đến anh cũng phải tự nhận ra điều đó chứ.”</p>
 
 <p class="para-en">Cori prodded at her porridge. “Things got further out of hand than Vanil intended.” “They were planned?”</p>
 

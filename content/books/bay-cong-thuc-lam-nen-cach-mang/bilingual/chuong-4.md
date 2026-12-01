@@ -137,11 +137,11 @@
 
 <p class="para-en">For his part, the Butcher slumps nonchalantly behind the bars between them. Flagrant as ever in his casual approach to death. The archivist hates it. Or perhaps, still hates him. He who reeks of memory. Sweat and chicory. Smoke.</p>
 
-<p class="para-vi-sub">Về phần mình, Đồ tể uể oải tựa người sau chấn song sắt ngăn cách đôi bên, vẫn ngạo nghễ như mọi khi trong vẻ thản nhiên coi thường cái chết. Nữ Lưu Trữ Viên căm ghét thái độ ấy; hay đúng hơn, cô vẫn căm ghét anh: kẻ nồng nặc mùi ký ức, mùi mồ hôi, rau diếp xoăn và khói lửa.</p>
+<p class="para-vi-sub">Về phần mình, Đồ tể uể oải tựa người sau chấn song sắt ngăn cách đôi bên, vẫn ngạo nghễ như mọi khi trong vẻ thản nhiên coi thường cái chết. Nữ Lưu Trữ Viên căm ghét thái độ ấy; hay đúng hơn, cô vẫn căm ghét anh: kẻ nồng nặc mùi ký ức, mùi mồ hôi, rễ diếp xoăn và khói lửa.</p>
 
 <p class="para-en">“I knew you’d bite,” the Butcher says. “Curiosity was always your dish.”</p>
 
-<p class="para-vi-sub">“Tôi biết cô sẽ cắn câu mà,” Đồ tể lên tiếng. Tính hiếu kỳ xưa nay vốn là điểm yếu của cô.</p>
+<p class="para-vi-sub">“Tôi biết cô sẽ cắn câu mà,” Đồ tể lên tiếng. “Tính hiếu kỳ xưa nay vốn là món khoái khẩu của cô.”</p>
 
 <p class="para-en">“I care little what you think of me, Butcher.” A lie and both know it. But ever his mothers’ son, the Butcher graces the archivist with an opening rather than objecting to the statement.</p>
 

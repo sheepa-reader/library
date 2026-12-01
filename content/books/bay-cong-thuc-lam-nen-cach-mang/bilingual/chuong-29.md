@@ -16,7 +16,7 @@
 
 <p class="para-en">She laughed cruelly. “You really didn’t know.”</p>
 
-<p class="para-vi-sub">Bà bật cười một tiếng đầy nhạo báng: “Cậu thực sự không biết.”</p>
+<p class="para-vi-sub">Bà bật cười một tiếng đầy nhạo báng: “Ngươi thực sự không biết.”</p>
 
 <p class="para-en">“Know what?”</p>
 
@@ -266,7 +266,7 @@
 
 <p class="para-en">“The law abides this farce, but I will not waste hours listening to the two of you prattle while deluded sycophants attempt to kill me and the Empheron’s bloody gryphon conduct flyby reconnaissance.” Her Majesty’s words drip with power and duty. In such a small room, the smell of foreign meat hints at the greater recipe that gives power to her commands. Her eyes darken as they confront the archivist. “You disappoint me.”</p>
 
-<p class="para-vi-sub">“Luật pháp dung thứ cho trò hề này, nhưng ta sẽ không lãng phí hàng giờ liền để nghe hai người huyên thuyên trong lúc những kẻ nịnh bợ lầm đường lạc lối đang mưu sát ta, còn quái điểu gryphon máu của Empheron thì đang bay trinh sát ngang qua.” Từng lời của Nữ Hoàng tràn ngập uy quyền và sức nặng. Trong căn phòng chật chội ấy, mùi thịt ngoại lai thoang thoảng gợi nhắc về Đại công thức đã ban sức mạnh cho các mệnh lệnh của cô. Đôi mắt cô sầm xuống khi nhìn Nữ Lưu Trữ Viên. “Cô làm ta thất vọng.”</p>
+<p class="para-vi-sub">“Luật pháp dung thứ cho trò hề này, nhưng ta sẽ không lãng phí hàng giờ liền để nghe hai người huyên thuyên trong lúc những kẻ nịnh bợ lầm đường lạc lối đang mưu sát ta, còn con điểu sư chết tiệt của Empheron thì đang bay trinh sát ngang qua.” Từng lời của Nữ Hoàng tràn ngập uy quyền và sức nặng. Trong căn phòng chật chội ấy, mùi thịt ngoại lai thoang thoảng gợi nhắc về Đại công thức đã ban sức mạnh cho các mệnh lệnh của cô. Đôi mắt cô sầm xuống khi nhìn Nữ Lưu Trữ Viên. “Cô làm ta thất vọng.”</p>
 
 <p class="para-en">“And you disappoint millions,” the Butcher retorts on the archivist’s unwilling behalf. “Or can’t you hear how they fight for their true king?”</p>
 

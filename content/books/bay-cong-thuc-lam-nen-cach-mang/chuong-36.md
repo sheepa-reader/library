@@ -2,7 +2,7 @@
 
 # 29 Những gì Cutler biết
 
-<span class="drop-2">V</span>ào đêm thu phân, quái long Drakephon lớn nhất trong số mười hai con sẽ bay thẳng qua Ranch, cắt ngang từ Tây Bắc xuống Đông Nam, chuẩn xác như một cỗ máy. Sự xuất hiện của nó báo hiệu mùa bão bắt đầu, khi những cơn giông có thể quét qua bờ biển phía đông của Panchon mà không hề báo trước, tàn phá cả dân thường lẫn mùa màng đồng ruộng. Tôi vẫn luôn thấy thật kỳ quặc khi người ta lại ăn mừng sự xuất hiện của nó, nhưng giờ tôi mới hiểu rằng tầng lớp Thứ Phẩm ăn mừng cả mùa vụ ấy. Bão tố có thể kéo về, nhưng ngay sau đó hầu như luôn là những cơn mưa tầm tã trút xuống. Điều đó đồng nghĩa với bầu không khí mát mẻ, nguồn nước dồi dào và sự cứu rỗi cho những thường dân đang nai lưng trên các cánh đồng khô cằn để gieo mầm cho sự sinh tồn của chúng tôi.
+<span class="drop-2">V</span>ào đêm thu phân, con emphon lớn nhất trong số mười hai con sẽ bay thẳng qua Ranch, cắt ngang từ Tây Bắc xuống Đông Nam, chuẩn xác như một cỗ máy. Sự xuất hiện của nó báo hiệu mùa bão bắt đầu, khi những cơn giông có thể quét qua bờ biển phía đông của Panchon mà không hề báo trước, tàn phá cả dân thường lẫn mùa màng đồng ruộng. Tôi vẫn luôn thấy thật kỳ quặc khi người ta lại ăn mừng sự xuất hiện của nó, nhưng giờ tôi mới hiểu rằng tầng lớp Thứ Phẩm ăn mừng cả mùa vụ ấy. Bão tố có thể kéo về, nhưng ngay sau đó hầu như luôn là những cơn mưa tầm tã trút xuống. Điều đó đồng nghĩa với bầu không khí mát mẻ, nguồn nước dồi dào và sự cứu rỗi cho những thường dân đang nai lưng trên các cánh đồng khô cằn để gieo mầm cho sự sinh tồn của chúng tôi.
 
 Sự kết hợp giữa những chiếc kính viễn vọng của tầng lớp Thượng Phẩm và độ cao của vùng cao nguyên đã biến nơi đây thành địa điểm lý tưởng nhất để chiêm ngưỡng đường bay của quái thú. Các con hẻm chật hẹp trong khu phố đông nghẹt người thuộc tầng lớp Thượng Phẩm, phần lớn bọn họ đã vượt hàng cây số chỉ để ăn mừng, chè chén say sưa và tiêu xài những đồng tiền thấm đẫm mồ hôi nước mắt của chúng tôi. Dù mang theo thanh đao cưa đồ tể cùng lợi thế chiều cao, tôi vẫn phải chật vật chen chúc mới đến được cửa hàng của chú Cutler. Khi bước chân tới nơi, tôi thầm lo mình sẽ bỏ lỡ cơ hội đầu tiên, và có lẽ cũng là duy nhất, để được tận mắt chứng kiến quái thú bay qua bầu trời.
 
@@ -105,7 +105,7 @@ Nữ Lưu Trữ Viên run rẩy vì hồi hộp.
 
 Một tiếng nổ nữa lại vọng vào từ bên ngoài.
 
-“Tôi chẳng cần cô can dự vào chuyện nào cả,” tôi đáp trả. “Cả hai thứ giờ đều nằm trong tay tôi rồi.”
+“Tôi chẳng cần cô can dự vào chuyện nào cả,” anh đáp trả. “Cả hai thứ giờ đều nằm trong tay tôi rồi.”
 
 “Tôi có thể mở khóa cái lồng đó.”
 
@@ -117,7 +117,7 @@ Một tiếng nổ nữa lại vọng vào từ bên ngoài.
 
 “Anh cần Tiên tri để làm gì?”
 
-“Đây không phải là một cuộc thương lượng,” tôi đáp. “Cô biết hay không?”
+“Đây không phải là một cuộc thương lượng,” anh đáp. “Cô biết hay không?”
 
 “Biết.”
 
@@ -125,7 +125,7 @@ Một tiếng nổ nữa lại vọng vào từ bên ngoài.
 
 “Tôi xin thề trước Cội Nguồn.”
 
-Tôi bật cười. “Hợp đấy. Cô hay bất kỳ kẻ nào khác trong cái triều đình khốn nạn này đã dùng nó để nhìn thấu Empheron chưa? Liệu nó có thể bị tiêu diệt không?”
+Anh bật cười. “Hợp đấy. Cô hay bất kỳ kẻ nào khác trong cái triều đình khốn nạn này đã dùng nó để nhìn thấu Empheron chưa? Liệu nó có thể bị tiêu diệt không?”
 
 Nữ Lưu Trữ Viên thở phào nhẹ nhõm. Tạ ơn Cội Nguồn. “Anh thật may mắn vì tôi là người được tin cậy đấy, Đồ Tể. Có, Nữ Hoàng nắm rất rõ về Empheron. Và đúng vậy, nó có thể bị tiêu diệt.”
 

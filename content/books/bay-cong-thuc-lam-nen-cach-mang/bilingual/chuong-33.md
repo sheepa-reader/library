@@ -164,7 +164,7 @@
 
 <p class="para-en">She’d told us there was a point, and that meant there starving was. At least I wasn’t the only one who missed it. As he brought his dishes to me after, Bayle admitted the same.</p>
 
-<p class="para-vi-sub">Bà từng nói bài học ấy mang ngụ ý sâu xa, nghĩa là khao khát tri thức trong tôi vẫn chưa được lấp đầy. Ít nhất, tôi không phải là kẻ duy nhất không nắm bắt được thông điệp đó. Về sau, khi mang đĩa thức ăn đến chỗ tôi, Bayle cũng thừa nhận điều tương tự.</p>
+<p class="para-vi-sub">Bà từng nói bài học ấy mang ngụ ý sâu xa, nghĩa là chắc chắn nó có một mục đích chết tiệt nào đó. Ít nhất, tôi không phải là kẻ duy nhất không nắm bắt được thông điệp đó. Về sau, khi mang đĩa thức ăn đến chỗ tôi, Bayle cũng thừa nhận điều tương tự.</p>
 
 <p class="para-en">“Bloody evil, she is, always asking questions rather than telling us the answers. At least Chikor and Sagen spell it out for us thick ones. I haven’t the foggiest what we were supposed to learn from this, you?”</p>
 
@@ -512,7 +512,7 @@
 
 <p class="para-en">“Most good stories do need romance,” he insists. “Because the heart makes us do things that the brain cannot, and it’s in those actions that the most important discoveries are made.”</p>
 
-<p class="para-vi-sub">“Hầu như câu chuyện hay nào cũng cần có chút lãng mạn,” tôi kiên quyết khẳng định. “Bởi lẽ trái tim thúc đẩy chúng ta <i>làm</i> những điều mà lý trí chẳng thể, và chính từ <i>những hành động ấy</i>, những phát kiến quan trọng nhất mới ra đời.”</p>
+<p class="para-vi-sub">“Hầu như câu chuyện hay nào cũng cần có chút lãng mạn,” anh kiên quyết khẳng định. “Bởi lẽ trái tim thúc đẩy chúng ta <i>làm</i> những điều mà lý trí chẳng thể, và chính từ <i>những hành động ấy</i>, những phát kiến quan trọng nhất mới ra đời.”</p>
 
 <p class="para-en">“If this comes to nothing, I will burn those pages,” vows the archivist. “I don’t know why you care they be written, but I can think of no other reason that you’d invoke the Rite than to demand it. It’ll be the last thing I do, and I’ll do it proudly.”</p>
 
@@ -520,4 +520,4 @@
 
 <p class="para-en">“Fine, you want the meat and potatoes?” The Butcher returns to his seat on the cold, stone floor of his prison. “Then perhaps we should cover some ground quickly.”</p>
 
-<p class="para-vi-sub">“Được rồi, cô muốn đi thẳng vào vấn đề chính chứ?” Tôi quay trở lại chỗ ngồi trên sàn đá lạnh lẽo của buồng giam. “Vậy thì có lẽ chúng ta nên nhanh chóng điểm qua một vài nội dung.”</p>
+<p class="para-vi-sub">“Được rồi, cô muốn đi thẳng vào vấn đề chính chứ?” Đồ Tể quay trở lại chỗ ngồi trên sàn đá lạnh lẽo của buồng giam. “Vậy thì có lẽ chúng ta nên nhanh chóng điểm qua một vài nội dung.”</p>

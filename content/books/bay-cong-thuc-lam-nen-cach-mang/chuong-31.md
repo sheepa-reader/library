@@ -79,7 +79,7 @@ Tôi cố gắng xóa nhòa nỗi kinh hoàng ấy bằng những ký ức đẹ
 
 “Điều này có cần thiết không?” Nữ Lưu Trữ Viên chen vào, giọng đầy khó chịu. “Chẳng phải anh sắp có một cuộc trò chuyện quan trọng sao?”
 
-“Một câu chuyện hay cần phải có yếu tố lãng mạn chứ,” tôi đáp. “Và đúng vậy, tôi nghĩ điều đó rất cần thiết để cô hiểu tôi đã hoảng loạn đến nhường nào. Tôi không chỉ giết gã đó rồi lập tức trở thành Đồ Tể như cách Nữ Hoàng của cô vẫn tự vẽ ra. Tôi đã đau xót vì hắn. Dù tôi chẳng quen biết gì hắn. Dù hắn là kẻ đã tấn công tôi trước.”
+“Một câu chuyện hay cần phải có yếu tố lãng mạn chứ,” anh đáp. “Và đúng vậy, tôi nghĩ điều đó rất cần thiết để cô hiểu tôi đã hoảng loạn đến nhường nào. Tôi không chỉ giết gã đó rồi lập tức trở thành Đồ Tể như cách Nữ Hoàng của cô vẫn tự vẽ ra. Tôi đã đau xót vì hắn. Dù tôi chẳng quen biết gì hắn. Dù hắn là kẻ đã tấn công tôi trước.”
 
 “Thôi đi.”
 
@@ -198,7 +198,7 @@ Vanil buồn bã lắc đầu: “Cậu đã phát minh ra một Đại công th
 
 “Đó là một lời đe dọa sao?” hắn hỏi, chuyển câu hỏi ngược lại về phía tôi.
 
-Vanil lạnh lùng nhìn tôi: “Cậu không thể đồng ý giúp bảo vệ thường dân khỏi những kẻ Thượng Phẩm đeo mặt nạ hay sao?” “Tất nhiên là tôi muốn làm thế,” tôi đáp. “Nhưng cậu chẳng ở vị thế nào để đưa ra đe dọa đâu. Suy nghĩ kỹ xem, hậu quả sẽ là gì? Cậu định rời bỏ Bầy Đàn sao? Định tố giác chúng ta với nhà vua ư? Làm hại tất cả những người thuộc tầng lớp Thứ Phẩm này sao?”
+“Ông không thể đồng ý giúp bảo vệ người Thứ Phẩm khỏi những kẻ Thượng Phẩm đeo mặt nạ hay sao?” tôi nói. “Tất nhiên là ta muốn làm thế,” Vanil đáp. “Nhưng cậu chẳng ở vị thế nào để đưa ra đe dọa đâu. Suy nghĩ kỹ xem, hậu quả sẽ là gì? Cậu định rời bỏ Bầy Đàn sao? Định tố giác chúng ta với nhà vua ư? Làm hại tất cả những người thuộc tầng lớp Thứ Phẩm này sao?”
 
 “Không,” tôi thừa nhận.
 

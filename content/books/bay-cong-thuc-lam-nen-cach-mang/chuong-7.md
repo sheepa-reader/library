@@ -4,7 +4,7 @@
 
 <span class="drop-2">“N</span>ấu ăn chẳng phải là ma thuật nếu con biết nó vận hành ra sao đâu,” Mẹ Sesa vừa nói vừa trêu chọc qua vai tôi.
 
-Hai mẹ và tôi chen chúc trong gian bếp, nơi thực chất chẳng thể coi là một căn phòng riêng biệt trong căn hộ chung cư tồi tàn này. Mặt bếp chỉ vừa đủ chỗ cho một chiếc thớt gỗ dày dặn và chiếc chậu gốm mà Má Asabi đã nhặt về từ ban công nhà chị Meg vào mùa hè năm ngoái. Chúng tôi tận dụng chiếc chậu đó để cắm ba chiếc thìa gỗ, một chiếc xẻng lật loại tốt, một chiếc xẻng lật <i>đã cùn</i>, một chiếc muôi thủng và chiếc kẹp gắp mà lần nào dùng tôi cũng phải cạo sạch lớp rỉ sét. Chiếc thùng đá giữ lạnh trông giống thùng chứa nước hơn, và chúng tôi thậm chí còn chẳng có nổi một chiếc nhiệt kế. Dẫu vậy, cả nhà vẫn may mắn chán vì còn có lò nướng, những căn hộ nằm sâu phía trong tòa nhà làm gì có được đặc ân này.
+Hai mẹ và tôi chen chúc trong gian bếp, nơi thực chất chẳng thể coi là một căn phòng riêng biệt trong căn hộ chung cư tồi tàn này. Mặt bếp chỉ vừa đủ chỗ cho một chiếc thớt gỗ dày dặn và chiếc chậu gốm mà Má Asabi đã nhặt về từ ban công nhà chị Meg vào mùa hè năm ngoái. Chúng tôi tận dụng chiếc chậu đó để cắm ba chiếc thìa gỗ, một chiếc xẻng lật loại tốt, một chiếc xẻng lật <i>loại dở</i>, một chiếc muôi thủng và chiếc kẹp gắp mà lần nào dùng tôi cũng phải cạo sạch lớp rỉ sét. Chiếc thùng đá giữ lạnh trông giống thùng chứa nước hơn, và chúng tôi thậm chí còn chẳng có nổi một chiếc nhiệt kế. Dẫu vậy, cả nhà vẫn may mắn chán vì còn có lò nướng, những căn hộ nằm sâu phía trong tòa nhà làm gì có được đặc ân này.
 
 Trong số mười ngàn căn hộ tại Khu Thứ Phẩm Số 3, khu chung cư khổng lồ gồm nhiều dãy nhà mà chúng tôi đang sinh sống, chỉ có một phần mười là những căn hộ hướng ra ngoài trời. Hai người mẹ của tôi đã phải chắt bóp, dành dụm suốt bốn mươi năm trời mới mua nổi căn hộ này, bất chấp những bản khế ước lao dịch đè nặng trên vai. Đúng vậy, nơi này tuy nhỏ bé, nhưng chúng tôi yêu tổ ấm của mình và luôn <i>tận dụng</i> nó trọn vẹn nhất.
 
@@ -50,13 +50,13 @@ Khi hương thơm ngào ngạt lan tỏa khắp gian phòng, tôi chuẩn bị m
 
 Sự thật là chúng tôi cũng chẳng bận tâm đến thế. Cả nửa tháng trời chúng tôi mới kham nổi một bữa thịt bò rừng, mà đây lại không phải là những mẩu thịt thừa ôi thiu của giới Thượng Phẩm, mà là thịt quái thú bò mộng <i>Emphon</i> thực thụ. Thứ thịt được xẻ từ những quái thú khổng lồ lang thang khắp cõi, giẫm đạp con người như cỏ rác. Người ta đồn rằng hương vị của nó không gì sánh bằng. Dù có ma thuật hay không, chúng tôi vẫn thèm thuồng đến ứa nước miếng. Và khi biết chị Meg đã phải đánh đổi những gì để mang nó về cho tôi, tôi buộc phải trân trọng món quà ấy, dẫu trong lòng vẫn còn giận chị vô cùng.
 
-Nhớ lời Mẹ dạy, tôi hạ nhỏ lửa cho nồi nước dùng sôi liu riu, khéo léo thái những dải thịt bắp ngược thớ, rồi xếp chúng vào chảo cùng chút dầu và nước cốt chanh để thịt được mềm. Hương hành tây và bơ hòa quyện trong làn khói gỗ hồ đào thoang thoảng vị cam chanh, xen lẫn vị ngọt dịu của củ dền. Thật kinh ngạc khi mùi hương này chẳng giống chút nào với những nguyên liệu đang nằm trong chảo. Đây là lần đầu tiên tôi được ngửi mùi thịt quái thú bò mộng Emphon, và khắp người tôi râm ran nỗi khát khao muốn nuốt chửng lấy nó ngay khi còn sống.
+Nhớ lời Mẹ dạy, tôi hạ nhỏ lửa cho nồi nước dùng sôi liu riu, khéo léo thái những dải thịt bắp ngược thớ, rồi xếp chúng vào chảo cùng chút dầu và nước cốt chanh để thịt được mềm. Hương hành tây và bơ hòa quyện trong làn khói gỗ hồ đào thoang thoảng vị cam chanh, xen lẫn vị ngọt dịu của củ dền. Thật kinh ngạc khi mùi hương này chẳng giống chút nào với những nguyên liệu đang nằm trong chảo. Đây là lần đầu tiên tôi được ngửi mùi thịt emphon, và khắp người tôi râm ran nỗi khát khao muốn nuốt chửng lấy nó ngay khi còn sống.
 
 “Mở cửa sổ ra đi mình ơi,” Mẹ bảo Má.
 
 Mẹ có vóc dáng cao hơn, mái tóc đỏ rực tựa sắc củ dền và những vết tàn nhang trải dài từ nửa mặt bên trái xuống tận đầu ngón tay. Một vết sẹo loang lổ màu trắng, minh chứng cho hình phạt tàn khốc từ tên giám thị, làm bạc phếch cả nửa mặt bên phải của Mẹ; thế nhưng nụ cười của Mẹ, nghiêm nghị mà đong đầy yêu thương, luôn khiến người ta quên đi vết sẹo ấy. Mỗi khi Mẹ gọi Má bằng cái tên âu yếm đó, giọng Mẹ lại ngân nga như hát. Tôi có thể miêu tả cả ngàn hương vị khác nhau, nhưng tôi chịu không thể phân biệt nổi giọng alto với bất kỳ tông giọng nào khác mà người ta hay gọi. Giọng của Mẹ trong trẻo như tiếng chuông gió.
 
-Má lật đật chạy đến bên các ô cửa sổ rồi đẩy tung ra. Mùi thịt quái thú bò mộng Emphon rất dễ đánh động những chiếc mũi thính nhạy, và chúng tôi không muốn bất kỳ ai trong Khu Thứ Phẩm Số 3 biết rằng mình đang có thứ này. Thà để mùi hương bay tỏa ra đường còn hơn.
+Má lật đật chạy đến bên các ô cửa sổ rồi đẩy tung ra. Mùi thịt emphon rất dễ đánh động những chiếc mũi thính nhạy, và chúng tôi không muốn bất kỳ ai trong Khu Thứ Phẩm Số 3 biết rằng mình đang có thứ này. Thà để mùi hương bay tỏa ra đường còn hơn.
 
 Khi Má bước qua căn bếp nhỏ quay lại phía chúng tôi, nụ cười hiền hậu hơi lệch làm hằn sâu những nếp nhăn nơi khóe mắt bà. Đôi mắt ấy giống hệt mắt tôi, một màu nâu sẫm như gỗ keo. Mái tóc hoa râm của bà búi cao về phía sau, để lộ vệt sẹo dài sẫm màu tựa như một nụ cười u tối chạy dọc dưới cổ. Làn hơi nước từ chiếc nồi quyện vào một tia nắng hiếm hoi chiếu qua cửa sổ, một trong những tia nắng cuối cùng của ngày rọi thẳng vào lưng bà, khiến vóc dáng gầy gò quá mức ấy như tỏa ra một vầng sáng ấm áp.
 
@@ -122,7 +122,7 @@ Thế nhưng, cảm giác ùa vào các giác quan khi tôi cắn miếng bánh 
 
 Khi miếng bánh mì trôi xuống dạ dày, một luồng nhiệt lượng ấm áp liền lan tỏa khắp tứ chi tôi. Đôi cánh tay rã rời bỗng chốc căng tràn sức sống khi từng thớ cơ được tiếp thêm sinh lực. Mọi giác quan trở nên sắc bén lạ thường, còn tâm trí tôi lắng dịu, gạt bỏ từng mối bận tâm xao nhãng sang một bên để trả lại sự tập trung cao độ. Sức mạnh ấy, sự minh mẫn ấy, chính là Sức bền ma thuật.
 
-Mãi về sau tôi mới nhận ra rằng mỗi Đại công thức ma thuật lại mang đến một cảm giác hoàn toàn khác biệt. Hương Vị Đầu Tiên chỉ dừng lại ở việc bồi đắp Sức bền ma thuật. Sữa Emphon còn giúp chữa lành vết thương và nối liền xương gãy. Đại công thức mang tên tôi thì... ồ, rồi chúng ta sẽ nói đến chuyện đó sau. Nhưng còn Súp bắp bò phóng hỏa - Đại công thức 7 thì sao? Nó còn có thể làm được điều gì nữa?
+Mãi về sau tôi mới nhận ra rằng mỗi Đại công thức ma thuật lại mang đến một cảm giác hoàn toàn khác biệt. Hương Vị Đầu Tiên chỉ dừng lại ở việc bồi đắp Sức bền ma thuật. Sữa Emphon còn giúp chữa lành vết thương và nối liền xương gãy. Đại công thức mang tên tôi thì... ồ, rồi chúng ta sẽ nói đến chuyện đó sau. Nhưng còn Súp bắp bò thì sao? Nó còn có thể làm được điều gì nữa?
 
 Vì nôn nóng muốn biết, tôi ngấu nghiến phần súp còn lại rồi dùng mẩu bánh mì vét sạch đáy bát. Tôi ăn đến mức ngỡ như bụng mình sắp nổ tung, nhưng vẫn tiếp tục ăn. Tôi không muốn vì ăn quá ít mà bỏ lỡ toàn bộ công dụng của nó. Hai người mẹ của tôi bật cười, chậm rãi tận hưởng Sức bền ma thuật trong niềm thanh thản, khi gánh nặng đè trĩu suốt bốn mươi năm qua dần được trút bỏ khỏi đôi vai. Họ bình yên và tràn ngập lòng biết ơn. Còn trong tôi lại cồn cào một cơn giận dữ đầy đố kỵ. Cơn giận trước việc thứ sức mạnh diệu kỳ này bị cấm đoán; trước thực tế nghiệt ngã rằng những phận đời thuộc tầng lớp Thứ Phẩm sẽ chẳng bao giờ biết đến cảm giác no đủ, chứ đừng nói đến việc chạm tay vào phép màu <i>này</i>.
 
@@ -132,7 +132,7 @@ Khi tôi còn đang mải giải mã thứ cảm giác ấy, hình ảnh tên gi
 
 Phải mất một thoáng tôi mới nhận ra mình cần chủ động kìm hãm luồng năng lượng đang cuộn trào từ dạ dày lên bàn tay. Ngay khoảnh khắc tôi làm được điều đó, ngọn lửa liền tắt ngúm.
 
-Mẹ tôi cười khúc khích: “Mẹ nghĩ chúng ta có thể tìm ra vài cách sử dụng thứ này tốt hơn là thiêu rụi cả khu Thứ Phẩm đấy, con yêu.”
+Mẹ tôi cười khúc khích: “Mẹ nghĩ chúng ta có thể tìm ra vài cách sử dụng thứ này tốt hơn là thiêu rụi cả khu Thứ Phẩm đấy, mình ơi.”
 
 Hiểu rõ ý người bạn đời của mình, má sải bước quay lại gian bếp. Dáng người gầy guộc của má giờ đây trông nhẹ nhõm và khỏe khoắn hơn bao giờ hết. Lòng đầy tò mò, tôi liền rảo bước theo sau.
 

@@ -34,7 +34,7 @@ Người đàn ông để râu khẽ cười khúc khích trong lúc lật sang 
 
 “Đừng có cợt nhả thế, Hoppus,” vị Đầu Bếp quở trách, giọng sắc lẹm như tiếng roi quất. Thế nhưng người đàn ông để râu chỉ cười khẩy một tiếng rồi lại cắm cúi quay về với đống giấy tờ của mình. Bà dồn trọn sự chú ý vào tôi. “Ngươi có biết mình đang ở đâu không?” Giọng bà đã dịu đi đôi chút, tựa hồ chiếc bàn nạo phô mai bớt phần thô ráp khi thay đổi mắt lưới.
 
-“Thưa Đầu Bếp, trong cung điện ạ.”
+“Thưa bà, trong cung điện ạ.”
 
 Bà nhíu mày đầy giận dữ. Cầu cho dịch bệnh tha cho con, bà già khó tính này sinh ra trên đời chỉ để cau có thôi hay sao ấy. “Là Đầu Bếp,” bà uốn nắn tôi. “Ngươi phải gọi ta là Đầu Bếp, hoặc Đầu Bếp Ilantra.”
 
@@ -166,7 +166,7 @@ Hóa ra gã chính là kẻ đã cứu mạng tôi. “Hối hận vì đã cứ
 
 Gã nheo mắt nhìn tôi nhưng không nói nửa lời, chỉ lùi lại, bỏ mặc tôi với ý nghĩ muốn lao thẳng ra phía khung cửa sổ khổng lồ kia rồi gieo mình xuống dưới. Thế nhưng, nỗi sợ vô hình về độ cao thăm thẳm cùng niềm hy vọng mãnh liệt rằng mình thực sự có cơ hội trở thành một Đầu Bếp đã giữ chân tôi lại.
 
-Người lên tiếng tiếp theo là Viện trưởng Dyl, điều đó khiến tôi vô cùng ngạc nhiên: “Ở nhiệt độ nào thì thịt quái thú bò mộng Emphon đạt mức chín tái?”
+Người lên tiếng tiếp theo là Viện trưởng Dyl, điều đó khiến tôi vô cùng ngạc nhiên: “Ở nhiệt độ nào thì thịt emphon đạt mức chín tái?”
 
 Tôi bất giác nhìn sang Đầu Bếp vì ngỡ rằng câu hỏi đó dành cho bà. Nhưng bà chỉ cau mày nhìn lại tôi rồi nhướng một bên lông mày, tựa như đang thách thức tôi mở miệng.
 
@@ -192,7 +192,7 @@ Bà khịt mũi. Tôi không thể đoán được đó là sự chế giễu ha
 
 “Có bao nhiêu gam năng lượng ma thuật Endurium trong một lít sữa Emphon?” Dyl tiếp tục truy vấn.
 
-Năng lượng ma thuật Endurium? Đó là thứ tinh chất ẩn trong thịt quái thú bò mộng Emphon giúp con người đánh thức ma thuật. Bọn họ thậm chí có thể đong đếm được cả thứ đó sao?
+Năng lượng ma thuật Endurium? Đó là thứ tinh chất ẩn trong thịt emphon giúp con người đánh thức ma thuật. Bọn họ thậm chí có thể đong đếm được cả thứ đó sao?
 
 “Tôi không biết,” tôi thú nhận.
 
@@ -224,13 +224,13 @@ Tôi vắt óc nhớ lại những gì mình biết về bà, song kết quả g
 
 Nhưng theo một khía cạnh nào đó, tầng lớp Thứ Phẩm cũng vậy... Bà muốn nắm giữ Đại công thức ma thuật đã biến tôi trở nên khổng lồ nhường này, nhưng không phải vì bà tin rằng nó sẽ mang lại quyền lực cho mình. Mà bởi vì... Đầu óc tôi chợt bừng sáng. Đó cũng chính là lý do tôi từng khao khát tạo ra một công thức như thế.
 
-“Đó là sự gắn kết cộng đồng,” tôi cất lời. “Chúng ta sắp xếp thời gian biểu và những dịp lễ hội xoay quanh các bữa ăn, cùng quây quần bên bàn ăn, tạo dựng mối dây liên kết thông qua hương vị. Nếu không có điều đó, chúng ta chẳng khác nào loài cầm thú. Nhưng đó còn là... bản sắc. Ý tôi là, những gì tôi coi là món ngon và những gì quý vị coi là món ngon sẽ định hình nên con người chúng ta. Ngay cả khi bất đồng về khái niệm ngon dở, mọi người vẫn xích lại gần nhau quanh mâm cơm vì nó quan trọng, thiêng liêng, mang tính truyền thống hay bất cứ điều gì tương tự. Đó cũng chính là bản sắc. Tầng lớp Thượng Phẩm ăn những thứ mà Thứ Phẩm không bao giờ được chạm tới. Điều đó định hình nên mỗi chúng ta.”
+“Đó là sự gắn kết cộng đồng,” tôi cất lời. “Chúng ta sắp xếp thời gian biểu và những dịp lễ hội xoay quanh các bữa ăn, cùng quây quần bên bàn ăn, tạo dựng mối dây liên kết thông qua hương vị. Nếu không có điều đó, chúng ta chẳng khác nào loài cầm thú. Nhưng đó còn là... bản sắc. Ý tôi là, những gì tôi coi là món ngon và những gì quý vị coi là món ngon sẽ định hình nên con người chúng ta. Ngay cả khi bất đồng về khái niệm ngon dở, mọi người vẫn xích lại gần nhau quanh mâm cơm vì nó quan trọng, thiêng liêng, mang tính truyền thống hay bất cứ điều gì tương tự. Đó cũng chính là bản sắc cộng đồng. Tầng lớp Thượng Phẩm ăn những thứ mà Thứ Phẩm không bao giờ được chạm tới. Điều đó định hình nên mỗi chúng ta.”
 
 Câu trả lời của tôi ắt hẳn chẳng thể đoạt giải thưởng nào về sự khôn khéo hay tài hùng biện; nó chỉ là một mớ suy nghĩ dông dài, vụng về. Nhưng đó là sự thật trong lòng tôi, và nếu số phận định đoạt rằng tôi phải chết chỉ vì một câu hỏi duy nhất, tôi thà chọn nói ra sự thật ấy.
 
 “Ngươi có dám lấy tính mạng mình ra thề rằng ngươi không hề biết cha mình là ai không?” Viện trưởng Dyl gặng hỏi.
 
-Thú thật, tôi chưa bao giờ để bản thân bận tâm về chuyện đó. Đôi khi, một góc nhỏ trong tâm trí lại thì thầm rằng có lẽ Mẹ từng là phụ nữ chuyển giới. Nhưng tôi trông giống hệt Má và chẳng có nét nào giống Mẹ cả. Vì vậy, tôi không cho phép mình nghĩ ngợi thêm. Tôi chọn trở thành hình mẫu mà hai người mong muốn ở tôi: đứa con của riêng họ, và chỉ của riêng họ mà thôi. Tôi chưa từng mở lời gặng hỏi.
+Thú thật, tôi chưa bao giờ để bản thân bận tâm về chuyện đó. Đôi khi, một góc nhỏ trong tâm trí lại thì thầm rằng có lẽ Mẹ đã chuyển giới. Nhưng tôi trông giống hệt Má và chẳng có nét nào giống Mẹ cả. Vì vậy, tôi không cho phép mình nghĩ ngợi thêm. Tôi chọn trở thành hình mẫu mà hai người mong muốn ở tôi: đứa con của riêng họ, và chỉ của riêng họ mà thôi. Tôi chưa từng mở lời gặng hỏi.
 
 “Tôi xin thề.”
 
@@ -250,7 +250,7 @@ Nhịp tim của tôi đập dồn dập. Vẫn còn một cơ hội.
 
 Không hề xao nhãng khỏi những phép tính của mình, vị thủ quỹ ngáp dài một tiếng. Khoảnh khắc ấy dường như kéo dài ra theo từng xăng-ti-mét của khuôn miệng há hốc. Dứt cơn ngáp, ông tự gật đầu với chính mình: “Vô tội.”
 
-“Cái gì?” Đại Thụ Hưởng rít lên, nhưng trước khi bà ta kịp phản ứng, Đầu Bếp đã thản nhiên tuyên bố: “Với tỷ lệ ba phiếu thuận và hai phiếu chống, Hội đồng Phán quyết tuyên án Paprick Thứ Phẩm Số 3 vô tội, dựa trên cơ sở được tuyển nhận vào Học viện Ẩm thực Hoàng gia, có hiệu lực truy hồi kể từ thời điểm phát hiện ra Đại công thức ma thuật chưa đặt tên giúp tăng trưởng kích thước như quái thú Emphon.”
+“Cái gì?” Đại Thụ Hưởng rít lên, nhưng trước khi bà ta kịp phản ứng, Đầu Bếp đã thản nhiên tuyên bố: “Với tỷ lệ ba phiếu vô tội và hai phiếu có tội, Hội đồng Phán quyết tuyên án Paprick Thứ Phẩm Số 3 vô tội, dựa trên cơ sở được tuyển nhận vào Học viện Ẩm thực Hoàng gia, có hiệu lực truy hồi kể từ thời điểm phát hiện ra Đại công thức ma thuật chưa đặt tên giúp tăng trưởng kích thước như quái thú Emphon.”
 
 Tôi không thể tin vào tai mình. Dù trả lời sai ba câu hỏi, tôi vẫn giữ được mạng sống.
 

@@ -64,7 +64,7 @@ Có mười ba hàng dao, tương ứng với từng loại mà Đầu Bếp Ila
 
 “Hai phần ớt ư?” Tôi nghẹn giọng. “Tôi sẽ cần thêm máu.”
 
-Nhà vua nở nụ cười ngậm ngùi. Hắn cố tình kéo dài từng giây từng phút khiến nỗi sợ hãi châm chích khắp tứ chi tôi, các thớ cơ giật lên vì căng thẳng tột cùng. “Dĩ nhiên rồi! Ta bỏ quá cho đấy. Có ai hảo tâm xuống tầng hầm khui một thùng máu của lũ lưu đày lên đây không?”
+Nhà vua nở nụ cười ngậm ngùi. Hắn cố tình kéo dài từng giây từng phút khiến nỗi sợ hãi châm chích khắp tứ chi tôi, các thớ cơ giật lên vì căng thẳng tột cùng. “Dĩ nhiên rồi! Thứ lỗi cho ta nhé. Có ai hảo tâm xuống tầng hầm khui một thùng máu của lũ lưu đày lên đây không?”
 
 Một tên Thợ Săn Mặt Nạ thoắt biến mất, khiến bụng dạ tôi quặn thắt. Từng thùng. Lũ chúng chứa cả những thùng đầy máu của những người bị lưu đày. Đến nước này, tôi chẳng hiểu sao bản thân vẫn còn sức để gánh thêm nỗi mất mát nào nữa. Đã có quá nhiều người phải bỏ mạng.
 
@@ -123,11 +123,11 @@ Tiếng thở dài của Đồ Tể khiến Nữ Lưu Trữ Viên giật mình. 
 
 “Đó chẳng phải lần đầu tiên tôi làm một chuyện điên rồ,” anh thừa nhận, “nhưng nó hoàn toàn có thể trở thành lần cuối cùng của tôi, lần cuối cùng của Cori, và cũng là lần cuối cùng của Laven. Tôi đã tự nhủ rằng điều đó xứng đáng. Dù sao thì cũng chẳng ai trong chúng tôi có cơ hội sống sót qua ngày hôm ấy. Hiển nhiên rồi, nhà vua đang say men chiến thắng tại Cánh Đồng Cỏ Cao, quá kiêu ngạo đến mức không nhận ra rằng việc lợi dụng tôi chẳng hề gieo rắc được nỗi sợ hãi tột cùng như hắn mong muốn. Nhưng rốt cuộc, hắn vẫn sẽ phải đem chúng tôi ra làm gương.”
 
-Tôi lắc đầu, ghê tởm chính bản thân mình. “Thế nhưng thực lòng mà nói, lúc đó tôi đang phát điên vì giận dữ, hai mắt đỏ ngầu, hoàn toàn cuồng loạn. Tôi đã mất đi hai mẹ. Tôi chẳng còn thiết tha sống nữa. Tôi không muốn bỏ lại Cori trong một thế giới nơi em trở thành món đồ chơi tiêu khiển của nhà vua. Tôi từng nghĩ thà rằng tất cả chúng tôi cùng chết còn hơn. Nếu em ấy ăn ngấu nghiến đến phát cuồng, chà, ít nhất chúng tôi cũng đã cố gắng. Nếu tôi có tội tình gì, thì đó là việc tôi đã đem mạng sống của Cori ra đặt cược cho mối thù của chính mình.”
+Anh lắc đầu, ghê tởm chính bản thân mình. “Thế nhưng thực lòng mà nói, lúc đó tôi đang phát điên vì giận dữ, hai mắt đỏ ngầu, hoàn toàn cuồng loạn. Tôi đã mất đi hai mẹ. Tôi chẳng còn thiết tha sống nữa. Tôi không muốn bỏ lại Cori trong một thế giới nơi em trở thành món đồ chơi tiêu khiển của nhà vua. Tôi từng nghĩ thà rằng tất cả chúng tôi cùng chết còn hơn. Nếu em ấy ăn ngấu nghiến đến phát cuồng, chà, ít nhất chúng tôi cũng đã cố gắng. Nếu tôi có tội tình gì, thì đó là việc tôi đã đem mạng sống của Cori ra đặt cược cho mối thù của chính mình.”
 
 “Tôi hy vọng anh sẽ chết trong nỗi nhục nhã đè nát cõi lòng,” Nữ Lưu Trữ Viên sắc lạnh cất lời. “Chính canh bạc liều lĩnh ấy đã chứng minh cho tôi thấy điều đó. Anh đúng là kẻ như nhà vua từng tuyên bố: một tên đồ tể khát máu chỉ biết đặt bản thân lên trên hết thảy mọi điều.”
 
-Tôi bật cười. “Chết đói đi. Tôi chẳng cần sự tha thứ của cô, hay của bất kỳ ai khác. Mau kết thúc chuyện này thôi.”
+Đồ Tể bật cười. “Chết đói đi. Tôi chẳng cần sự tha thứ của cô, hay của bất kỳ ai khác. Mau kết thúc chuyện này thôi.”
 
 
 ---

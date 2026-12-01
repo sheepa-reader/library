@@ -94,11 +94,11 @@ Và con quái thú rống lên.
 
 Quái thú Bò sát Carnephon khi ấy và cho đến tận bây giờ vẫn là niềm kiêu hãnh của người dân chúng tôi. Cặp đùi hộ pháp nâng đỡ một khung thân đồ sộ tựa bò rừng cùng chiếc cổ ngắn ken dày những thớ cơ vững chãi không kém. Mỗi bàn chân trước linh hoạt có bốn ngón, móng vuốt cứng như Endurium và sắc bén đủ để xé toạc cả những tấm thép dày. Cặp vó sau nặng trịch như những khối chì đúc. Một cú giẫm của nó không chỉ cướp đi sinh mạng một người mà còn nghiền nát xương tủy, dồn ép áp lực khiến máu vọt tung qua da như bong bóng nổ tung. Nhưng dù là móng vuốt hay guốc sắt, chẳng thứ gì đáng sợ đến mức khiếp hãi bằng cái đầu của nó: cặp sừng húc dài đủ để xiên cọc năm người đàn ông cùng lúc, cùng bốn chiếc răng nanh sắc hơn cả một chiếc cưa phẳng.
 
-Đầu Bessa quật về phía chúng tôi nhanh hơn cả những luồng đèn trừ lương có thể lia tới. Tiếng gầm của nó tràn ngập không khí bằng mùi nọc độc — một mùi cam chanh chua chua đầy quyến rũ — và mùi hôi thối như xác chết từ cổ họng nó. Luồng khí khổng lồ thoát ra từ phổi nó quét sạch máu trên bộ đồ của tôi như một trận bão cát. Đôi mắt vàng to lớn dán chặt vào chúng tôi. Nỗi đau trong đôi mắt ấy… Tôi nhìn thấy chúng rõ hơn cả gương mặt của những người mà tôi sẽ giết. Những khe đồng tử đen dài như rắn, bao quanh bởi sắc vàng.
+Đầu Bessa quật về phía chúng tôi nhanh hơn cả những luồng đèn trừ lương có thể lia tới. Tiếng gầm của nó tràn ngập không khí bằng mùi nọc độc, một mùi cam chanh chua chua đầy quyến rũ — và mùi hôi thối như xác chết từ cổ họng nó. Luồng khí khổng lồ thoát ra từ phổi nó quét sạch máu trên bộ đồ của tôi như một trận bão cát. Đôi mắt vàng to lớn dán chặt vào chúng tôi. Nỗi đau trong đôi mắt ấy… Tôi nhìn thấy chúng rõ hơn cả gương mặt của những người mà tôi sẽ giết. Những khe đồng tử đen dài như rắn, bao quanh bởi sắc vàng.
 
 Tôi chết lặng.
 
-Chị Meg lao tới mép bệ làm việc, một tay xách chiếc cưa phẳng, tay kia xách đao cưa đồ tể của tôi. Sức mạnh ấy — thề có nạn đói và châu chấu — sao lúc đó tôi lại ngu ngốc không nhận ra, làm sao một người có thể nhấc nổi cả hai thứ cùng lúc.
+Chị Meg lao tới mép bệ làm việc, một tay xách chiếc cưa phẳng, tay kia xách đao cưa đồ tể của tôi. Sức mạnh ấy, thề có nạn đói và châu chấu, sao lúc đó tôi lại ngu ngốc không nhận ra, làm sao một người có thể nhấc nổi cả hai thứ cùng lúc.
 
 Bessa co rúm lại trước nỗi đau quá quen thuộc do lưỡi cưa của chúng gây ra.
 

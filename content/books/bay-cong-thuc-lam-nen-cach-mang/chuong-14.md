@@ -20,7 +20,7 @@ Dù vẫn đang bị một kẻ thuộc tầng lớp Thượng Phẩm trói ch�
 
 “Sữa Emphon đấy. Uống hết đi.”
 
-Tôi uống cạn mà không chút thắc mắc. Chỉ đến khi ma thuật ngấm vào người, tôi mới nhận ra mình dại dột đến nhường nào. Tầng lớp Thượng Phẩm xử tử dân Thứ Phẩm chỉ vì dám ăn thịt quái thú bò mộng Emphon hay uống sữa của chúng. Trừ khi tôi là phù thủy xứ Olearth, bằng không việc tôi từng ăn thịt Emphon để hóa thành khổng lồ vốn đã là trọng tội đủ để bị treo cổ trên xà nhà. Mẹ kiếp, tôi lại đang nạp thêm thứ ma thuật này vào người. Ngay trước mặt cô ta.
+Tôi uống cạn mà không chút thắc mắc. Chỉ đến khi ma thuật ngấm vào người, tôi mới nhận ra mình dại dột đến nhường nào. Tầng lớp Thượng Phẩm xử tử dân Thứ Phẩm chỉ vì dám ăn thịt emphon hay uống sữa của chúng. Trừ khi tôi là phù thủy xứ Olearth, bằng không việc tôi từng ăn thịt Emphon để hóa thành khổng lồ vốn đã là trọng tội đủ để bị treo cổ trên xà nhà. Mẹ kiếp, tôi lại đang nạp thêm thứ ma thuật này vào người. Ngay trước mặt cô ta.
 
 Nhưng khốn nạn thật, cảm giác ấy sảng khoái đến vô cùng. Những làn sóng mát lạnh râm ran lan dọc theo mạch máu theo từng nhịp đập của tim. Cổ họng tôi không chỉ dịu cơn khát, mà còn ngứa râm ran khi các vết rách và vết bầm tím bắt đầu tự lành. Những chiếc xương sườn bị gãy giật nhẹ rồi khớp trở lại đúng vị trí, một cơn tê dại mát lành đang chữa lành từng phần xương thịt.
 
@@ -50,7 +50,7 @@ Cô ta lại khẽ cười khúc khích. “Cậu bị gãy ba xương sườn v
 
 “May mắn?” Cô ta nhíu mày. “Người thuộc tầng lớp Thượng Phẩm không bao giờ chỉ ăn may. Cậu đã được Đấng Tiêu Thụ ban phước đấy.”
 
-Tôi cố lục lọi trong trí nhớ chút kiến thức ít ỏi về tôn giáo của tầng lớp Thượng Phẩm và vị thần của họ: Đấng Tiêu Thụ. Tôi nhớ mang máng điều gì đó về việc con người được tạo ra theo hình mẫu của Ngài, sở hữu quai hàm chắc khỏe cùng dạ dày sâu không đáy. Như vậy sẽ thuận tiện hơn nhiều cho việc ngấu nghiến thịt quái thú bò mộng Emphon, đại loại thế.
+Tôi cố lục lọi trong trí nhớ chút kiến thức ít ỏi về tôn giáo của tầng lớp Thượng Phẩm và vị thần của họ: Đấng Tiêu Thụ. Tôi nhớ mang máng điều gì đó về việc con người được tạo ra theo hình mẫu của Ngài, sở hữu quai hàm chắc khỏe cùng dạ dày sâu không đáy. Như vậy sẽ thuận tiện hơn nhiều cho việc ngấu nghiến thịt emphon, đại loại thế.
 
 Tôi bạnh quai hàm, bắt chước điệu bộ của những kẻ giám sát ở xưởng mổ. Nếu tôi làm hỏng chuyện này, tính mạng của các mẹ có thể sẽ gặp nguy hiểm. “Vâng, thưa bà. Tôi được ban cho một cái dạ dày không đáy đấy. Thứ lỗi, đầu óc tôi lúc này hơi rối bời.”
 

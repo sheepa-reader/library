@@ -2,7 +2,7 @@
 
 # 17 Nhà hàng Học viện
 
-<span class="drop-2">C</span>ó ba phân khúc nhà hàng ở Ranch, hoặc bốn nếu bạn hỏi một người thuộc tầng lớp Thứ Phẩm. Cấp bậc thấp nhất trong số đó là các quán ăn Thứ Phẩm, những tiệm bán đồ mang về nhỏ lẻ hoạt động chui lủi bên trong khu Thứ Phẩm. Không giống như Má tôi, người bán bánh mì ngoài chợ, các đầu bếp của quán ăn Thứ Phẩm bán đồ ăn trực tiếp từ gian bếp nhà mình. Bữa ăn của họ thường là bánh mì kẹp gói trong lá cọ hoặc những muôi cơm múc thẳng vào chiếc bát mà thực khách mang tới tận cửa. Chẳng ai dám dùng thịt bò rừng xay hay xúc xích rắn chuông vì sợ chuốc lấy rắc rối không đáng có, chứ chưa nói đến thịt quái thú bò mộng Emphon. Thực đơn của họ hoàn toàn là đồ chay.
+<span class="drop-2">C</span>ó ba phân khúc nhà hàng ở Ranch, hoặc bốn nếu bạn hỏi một người thuộc tầng lớp Thứ Phẩm. Cấp bậc thấp nhất trong số đó là các quán ăn Thứ Phẩm, những tiệm bán đồ mang về nhỏ lẻ hoạt động chui lủi bên trong khu Thứ Phẩm. Không giống như Má tôi, người bán bánh mì ngoài chợ, các đầu bếp của quán ăn Thứ Phẩm bán đồ ăn trực tiếp từ gian bếp nhà mình. Bữa ăn của họ thường là bánh mì kẹp gói trong lá cọ hoặc những muôi cơm múc thẳng vào chiếc bát mà thực khách mang tới tận cửa. Chẳng ai dám dùng thịt bò rừng xay hay xúc xích rắn chuông vì sợ chuốc lấy rắc rối không đáng có, chứ chưa nói đến thịt emphon. Thực đơn của họ hoàn toàn là đồ chay.
 
 Về mặt chính thức, ba phân khúc nhà hàng được công nhận gồm có xe đồ ăn, quán ăn tại chỗ và nhà hàng cao cấp. Thỉnh thoảng, người ta có thể tìm thấy vài món chế biến từ quái thú bò mộng Emphon theo công thức sơ cấp tại một quán ăn tại chỗ, nhưng chỉ các nhà hàng cao cấp mới được phép phục vụ các Đại công thức ma thuật. Để được đứng bếp trong một nhà hàng cao cấp, bạn bắt buộc phải là một Đầu Bếp có chứng chỉ của Học viện Ẩm thực, hoặc chí ít cũng phải là học viên đang theo học tại đây.
 
@@ -52,7 +52,7 @@ Tôi cảm ơn sự thẳng thắn của chị, rồi cả hai cùng bước t�
 
 Chị khẽ cười khúc khích: “Háo hức quá nhỉ? Nghe này, trên tất cả mọi thứ, căn bếp này vận hành nhờ tính hiệu quả. Mỗi khu vực đều cần một chuyên gia đảm trách, và hiện tại khu nào cũng có người rồi, ngoại trừ một nơi.”
 
-Tôi ngoảnh lại nhìn những vỉ nướng trống không. <i>Dù sao thì tôi cũng đã tự mình khám phá ra một Đại công thức ma thuật. Điều đó đồng nghĩa với việc tôi đủ sức vượt trội hơn tất cả những người khác. Và nếu có ai đó được giao nấu thịt quái thú bò mộng Emphon ở nơi ấy, điều này hoàn toàn hợp lý.</i>
+Tôi ngoảnh lại nhìn những vỉ nướng trống không. <i>Dù sao thì tôi cũng đã tự mình khám phá ra một Đại công thức ma thuật. Điều đó đồng nghĩa với việc tôi đủ sức vượt trội hơn tất cả những người khác. Và nếu có ai đó được giao nấu thịt emphon ở nơi ấy, điều này hoàn toàn hợp lý.</i>
 
 “Trước khi phòng ăn mở cửa,” Winta thông báo, “cậu sẽ phụ trách kiểm kê kho.” Chị rút tấm bảng kẹp hồ sơ trên cửa xuống rồi đặt vào tay tôi. “Hãy kiểm tra kỹ xem toàn bộ nguyên liệu cho thực đơn tối nay đã được chuẩn bị đủ số lượng cần thiết chưa. Nếu thiếu thứ gì hoặc có món nào bị hỏng, hãy báo cho tôi, tôi sẽ cử người chạy việc đến đại lý bán buôn để lấy thêm.”
 

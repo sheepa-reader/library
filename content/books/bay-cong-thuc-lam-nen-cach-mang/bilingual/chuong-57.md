@@ -280,7 +280,7 @@
 
 <p class="para-en">Cori cradled my head and turned it slightly away from the battlefield, to where a young bull lay dead beside flames. “How about some carnephon? How about you show them what you’ve learned?”</p>
 
-<p class="para-vi-sub">Cori nâng đầu tôi lên rồi khẽ xoay nhẹ sang hướng khác, tránh khỏi bãi chiến trường đẫm máu, hướng về phía một con bò mộng đực non nằm chết bên cạnh những ngọn lửa: “Một chút thịt quái thú bò mộng Emphon thì sao? Sao anh không cho họ thấy những gì anh đã học được đi?”</p>
+<p class="para-vi-sub">Cori nâng đầu tôi lên rồi khẽ xoay nhẹ sang hướng khác, tránh khỏi bãi chiến trường đẫm máu, hướng về phía một con bò mộng đực non nằm chết bên cạnh những ngọn lửa: “Một chút thịt emphon thì sao? Sao anh không cho họ thấy những gì anh đã học được đi?”</p>
 
 <p class="para-en">My eyes drifted to hers.</p>
 

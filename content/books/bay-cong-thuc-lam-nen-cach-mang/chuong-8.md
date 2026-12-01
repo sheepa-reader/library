@@ -93,7 +93,7 @@ Tôi bước hụt và suýt vấp ngã khi những suy nghĩ về việc chuy�
 
 Nữ Lưu Trữ Viên rên rỉ.
 
-“Tôi xin lỗi,” tôi nói dối, “kẻ sát nhân hàng loạt đang có ý kiến về cách tôi tiến hành Nghi Lễ sao?”
+“Tôi xin lỗi,” Đồ Tể nói dối, “kẻ sát nhân hàng loạt đang có ý kiến về cách tôi tiến hành Nghi Lễ sao?”
 
 “Không,” Nữ Lưu Trữ Viên càu nhàu.
 
@@ -104,7 +104,7 @@ Nữ Lưu Trữ Viên rên rỉ.
 
 “Tôi đùa thôi,” Cori khúc khích cười sau một nhịp ngập ngừng. “Mà anh bao nhiêu tuổi rồi?”
 
-“Mười bảy,” tôi nói dối, làm tròn lên vì những lý do hiển nhiên. “Còn cô?”
+“Mười bảy,” anh nói dối, làm tròn lên vì những lý do hiển nhiên. “Còn cô?”
 
 “Lớn hơn anh một chút.” Cô thong thả buông từng chữ, như thể muốn nói: Hơi già dặn so với anh đấy.
 

@@ -8,7 +8,7 @@
 
 <p class="para-en">On another day, I would’ve enjoyed the disgust spreading like warm butter across the faces of the patrols as I passed, but I’d slept poorly. With all that had happened, I couldn’t still my thoughts. Excitement at the possibility of learning to be a Chef, fear that they’d discover I’d been stealing emphon, memories of the Tribunal’s judgment playing over and over. One thing I couldn’t shake was Chef Ilantra’s suspicion that Hoppus Florento was up to something, too. I’d forgotten him while speaking with Vanil and Cori, and as I took a punch from my escorts on behalf of Commander Wensoan, Florento’s lack of obvious motive felt like a bigger threat.</p>
 
-<p class="para-vi-sub">Vào một ngày khác, hẳn tôi đã thích thú ngắm nhìn sự ghê tởm lan tràn như bơ chảy trên mặt đám lính tuần khi tôi bước qua, nhưng đêm qua tôi ngủ không trọn giấc. Sau tất cả những chuyện đã xảy ra, tôi không tài nào trấn tĩnh nổi mớ suy nghĩ xáo trộn trong đầu: nỗi phấn khích trước cơ hội được học để trở thành một Đầu Bếp, nỗi sợ hãi rằng chúng sẽ phát hiện ra chuyện tôi lén ăn trộm thịt quái thú bò mộng Emphon, cùng những ký ức về phán quyết của Hội đồng Phán quyết cứ lặp đi lặp lại không ngừng. Nhưng có một điều tôi không thể gạt bỏ khỏi tâm trí: mối nghi ngờ của Đầu Bếp Ilantra rằng Hoppus Florento cũng đang toan tính điều gì đó. Tôi đã quên bẵng ông ta trong lúc trò chuyện với Vanil và Cori; để rồi khi phải hứng chịu cú đấm từ đám lính áp giải thay cho Thống Lĩnh Wensoan, việc Florento không hề lộ rõ động cơ lại mang đến cảm giác như một mối đe dọa còn đáng sợ hơn.</p>
+<p class="para-vi-sub">Vào một ngày khác, hẳn tôi đã thích thú ngắm nhìn sự ghê tởm lan tràn như bơ chảy trên mặt đám lính tuần khi tôi bước qua, nhưng đêm qua tôi ngủ không trọn giấc. Sau tất cả những chuyện đã xảy ra, tôi không tài nào trấn tĩnh nổi mớ suy nghĩ xáo trộn trong đầu: nỗi phấn khích trước cơ hội được học để trở thành một Đầu Bếp, nỗi sợ hãi rằng chúng sẽ phát hiện ra chuyện tôi lén ăn trộm thịt emphon, cùng những ký ức về phán quyết của Hội đồng Phán quyết cứ lặp đi lặp lại không ngừng. Nhưng có một điều tôi không thể gạt bỏ khỏi tâm trí: mối nghi ngờ của Đầu Bếp Ilantra rằng Hoppus Florento cũng đang toan tính điều gì đó. Tôi đã quên bẵng ông ta trong lúc trò chuyện với Vanil và Cori; để rồi khi phải hứng chịu cú đấm từ đám lính áp giải thay cho Thống Lĩnh Wensoan, việc Florento không hề lộ rõ động cơ lại mang đến cảm giác như một mối đe dọa còn đáng sợ hơn.</p>
 
 <p class="para-en">And what about when they’d asked about my moms? Were they in danger? Were they going to try to force Mom to admit to having me with some starving Rare?</p>
 
@@ -128,7 +128,7 @@
 
 <p class="para-en">“What’re you going for? Military?”</p>
 
-<p class="para-vi-sub">“Đầu Bếp ạ,” tôi đính chính.</p>
+<p class="para-vi-sub">“Ẩm thực ạ,” tôi đính chính.</p>
 
 <p class="para-en">“Culinary,” I corrected. “Waste of time if you ask me.”</p>
 

@@ -130,7 +130,7 @@
 
 <p class="para-en">Iraced up the central staircase of the Academy, knocking sniveling Rare aside, becoming the common they feared as I kept a hand on my cleaver. I made them see me in my rage. Fear the assaults I’d learned to expect from overseers and carvers. My fury didn’t quiet when I made it to the Teachers’</p>
 
-<p class="para-vi-sub">Tôi từng tham gia vào những cuộc bạo loạn trên Cầu Vượt.</p>
+<p class="para-vi-sub">Tôi từng tham gia vào những cuộc bạo loạn vào ngày lễ Duyệt Binh.</p>
 
 <p class="para-en">Wing on the thirteenth floor.</p>
 
@@ -238,7 +238,7 @@
 
 <p class="para-en">Vyson seemed to consider Yenne for a long time, as if debating whether to answer. When she pushed the heel of her shoe into the F in failure, however, his voice became urgent. “The Seekers! And His Majesty.”</p>
 
-<p class="para-vi-sub">Vyson dường như đắn đo nhìn Yenne một lúc lâu, như thể cân nhắc xem có nên trả lời hay không. Thế nhưng, ngay khi cô miết gót giày lên chữ F trong từ “thất bại”, giọng hắn lập tức trở nên hoảng hốt: “Thợ Săn Mặt Nạ! Và Bệ hạ.”</p>
+<p class="para-vi-sub">Vyson dường như đắn đo nhìn Yenne một lúc lâu, như thể cân nhắc xem có nên trả lời hay không. Thế nhưng, ngay khi cô miết gót giày lên chữ T trong từ “thất bại”, giọng hắn lập tức trở nên hoảng hốt: “Thợ Săn Mặt Nạ! Và Bệ hạ.”</p>
 
 <p class="para-en">Confirmation that the king was involved only stoked the flames of my anger. The man already sold us into indenture the moment we were born. Now he kills us too? For what?</p>
 

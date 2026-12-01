@@ -8,7 +8,7 @@
 
 <p class="para-en">Ihad to pare a fruit platter into flowers for Knifecraft, disarm Vyson blindfolded in Military Matters, correctly identify the tastebud breakdown of obscure flavors like piquant and name a baker’s dozen of sources for TOF, and demonstrate a brain-breaking spherification technique in Alchemic Gastronomy. None as frustrating as the propaganda paper I had to write for History and Logic. Without Laven, Yenne, or Sleepless Salad, I wouldn’t have survived.</p>
 
-<p class="para-vi-sub">Ởmôn Nghệ thuật Dao Kéo, tôi phải cắt tỉa một đĩa hoa quả thành hình những bông hoa; môn Quân sự yêu cầu tôi bịt mắt tước vũ khí của Vyson; còn môn Ẩm thực Giả kim đòi hỏi tôi nhận diện chính xác các tầng vị giác mơ hồ như vị cay nồng, kể tên cả chục nguồn gốc của môn Lý thuyết Hương vị, <i>đồng thời</i> thực hiện một kỹ thuật tạo cầu phân tử vô cùng phức tạp. Thế nhưng, chẳng môn nào gây ức chế bằng bài luận tuyên truyền tôi phải hoàn thành cho môn Lịch sử và Logic. Nếu không có Laven, Yenne cùng món Salad tỉnh táo, chắc chắn tôi đã chẳng thể vượt qua nổi.</p>
+<p class="para-vi-sub">Ởmôn Nghệ thuật Dao Kéo, tôi phải cắt tỉa một đĩa hoa quả thành hình những bông hoa; môn Quân sự yêu cầu tôi bịt mắt tước vũ khí của Vyson; còn môn Ẩm thực Giả kim đòi hỏi tôi nhận diện chính xác các tầng vị giác mơ hồ như vị cay nồng, kể tên mười ba nguồn gốc của môn Lý thuyết Hương vị, <i>đồng thời</i> thực hiện một kỹ thuật tạo cầu phân tử vô cùng phức tạp. Thế nhưng, chẳng môn nào gây ức chế bằng bài luận tuyên truyền tôi phải hoàn thành cho môn Lịch sử và Logic. Nếu không có Laven, Yenne cùng món Salad tỉnh táo, chắc chắn tôi đã chẳng thể vượt qua nổi.</p>
 
 <p class="para-en">Meanwhile, Laven discovered a few interesting things about Ruda’s spice, the most important being a paper so thoroughly redacted that only the description of the spice’s flavor revealed the paper’s relevance. Thankfully, the byline hadn’t been redacted, so we knew Dean Dyl authored it, which was a lead he could pursue.</p>
 
@@ -55,7 +55,7 @@
 
 <p class="para-en">He shrugs. “The only disappointment appears to be your guards. If I were you, I’d start thinking about what might happen if real soldiers show up.”</p>
 
-<p class="para-vi-sub">Tôi nhún vai: “Sự thất vọng duy nhất có lẽ nằm ở lực lượng lính gác của cô. Nếu tôi là cô, tôi sẽ bắt đầu suy nghĩ đến những gì có thể xảy ra nếu một đội quân thực thụ xuất hiện.”</p>
+<p class="para-vi-sub">Anh nhún vai: “Sự thất vọng duy nhất có lẽ nằm ở lực lượng lính gác của cô. Nếu tôi là cô, tôi sẽ bắt đầu suy nghĩ đến những gì có thể xảy ra nếu một đội quân thực thụ xuất hiện.”</p>
 
 <p class="para-en">The archivist stiffens. “Alert the commander. There may be more happening here.”</p>
 
@@ -67,7 +67,7 @@
 
 <p class="para-en">With a frown, the archivist motions for the Butcher to continue. The Source, the archivist remembers. It’s all that matters.</p>
 
-<p class="para-vi-sub">Nhíu mày lại, Nữ Lưu Trữ Viên ra hiệu cho tôi tiếp tục câu chuyện. <i>Cội Nguồn</i>, cô thầm tự nhủ, <i>đó mới là điều duy nhất quan trọng.</i></p>
+<p class="para-vi-sub">Nhíu mày lại, Nữ Lưu Trữ Viên ra hiệu cho Đồ Tể tiếp tục câu chuyện. <i>Cội Nguồn</i>, cô thầm tự nhủ, <i>đó mới là điều duy nhất quan trọng.</i></p>
 
 <p class="para-en">“You were saying, Butcher?”</p>
 

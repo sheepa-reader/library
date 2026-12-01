@@ -188,7 +188,7 @@
 
 <p class="para-en">“By the end of that first day in AG. When you gave me your ice cream even though I could see how much you wanted it? Scalding suns, mate, I couldn’t help but be your friend. All those pub lunches. Then you went and bloody saved me from the Seekers. Brought me to your mums’ flat. I swore I’d die for you like Ander died for me. You deserve that.”</p>
 
-<p class="para-vi-sub">“Ngay từ cuối ngày đầu tiên ở Học viện. Khi cậu nhường cho tôi que kem của mình, dù tôi thấy rõ cậu thèm thuồng đến nhường nào. Mặt trời thiêu đốt ơi, bạn hiền à, làm sao tôi có thể không kết bạn với cậu cho được?” Cả những bữa trưa ở quán rượu. “Rồi cậu còn liều mạng cứu tôi thoát khỏi nanh vuốt của lũ Thợ Săn Mặt Nạ. Cậu đưa tôi về căn hộ của các mẹ. Tôi đã thề sẽ chết vì cậu, hệt như Ander từng chết vì tôi. Cậu hoàn toàn xứng đáng với điều đó.”</p>
+<p class="para-vi-sub">“Ngay từ cuối ngày đầu tiên ở Học viện. Khi cậu nhường cho tôi que kem của mình, dù tôi thấy rõ cậu thèm thuồng đến nhường nào. Mặt trời thiêu đốt ơi, bạn hiền à, làm sao tôi có thể không kết bạn với cậu cho được? Cả những bữa trưa ở quán rượu. Rồi cậu còn liều mạng cứu tôi thoát khỏi nanh vuốt của lũ Thợ Săn Mặt Nạ. Cậu đưa tôi về căn hộ của các mẹ. Tôi đã thề sẽ chết vì cậu, hệt như Ander từng chết vì tôi. Cậu hoàn toàn xứng đáng với điều đó.”</p>
 
 <p class="para-en">“I don’t want anyone else to die for me.” I started to sob. “I lost my moms, Laven.”</p>
 

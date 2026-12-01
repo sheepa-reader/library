@@ -76,7 +76,7 @@
 
 <p class="para-en">I’d done that. Me. A factory boy from Common-3. It was the first time since waking up in the palace hospital that I really got to appreciate that. No more butchering powerless creatures. No more calculations to see if I could afford a churro. I was about to be surrounded by food, living in it, cooking. I was on the literal doorstep of my dream: chefdom. In a month, I’d gone from never eating emphon to discovering something about it that no one had.</p>
 
-<p class="para-vi-sub"><i>Chính tôi đã làm được điều đó. Tôi, một thằng nhóc thợ mổ tập sự xuất thân từ Khu Thứ Phẩm Số 3.</i> Đây là lần đầu tiên kể từ khi tỉnh dậy trong bệnh viện hoàng cung, tôi thực sự có thời gian để tận hưởng thành quả này. Không còn phải xẻ thịt những sinh vật yếu ớt vô hại. Không còn phải đắn đo từng đồng xem liệu mình có đủ tiền mua nổi một chiếc bánh churro hay không. Tôi sắp được đắm mình trong thế giới ẩm thực, sống cùng nó, nấu nướng nó. Tôi đang đứng ngay trước ngưỡng cửa cuộc đời mơ ước: trở thành một Đầu Bếp thực thụ. Chỉ trong vòng một tháng, từ một kẻ chưa từng được nếm thử thịt quái thú bò mộng Emphon, tôi đã khám phá ra bí mật về nó mà chưa một ai trên đời từng biết đến.</p>
+<p class="para-vi-sub"><i>Chính tôi đã làm được điều đó. Tôi, một thằng nhóc thợ mổ tập sự xuất thân từ Khu Thứ Phẩm Số 3.</i> Đây là lần đầu tiên kể từ khi tỉnh dậy trong bệnh viện hoàng cung, tôi thực sự có thời gian để tận hưởng thành quả này. Không còn phải xẻ thịt những sinh vật yếu ớt vô hại. Không còn phải đắn đo từng đồng xem liệu mình có đủ tiền mua nổi một chiếc bánh churro hay không. Tôi sắp được đắm mình trong thế giới ẩm thực, sống cùng nó, nấu nướng nó. Tôi đang đứng ngay trước ngưỡng cửa cuộc đời mơ ước: trở thành một Đầu Bếp thực thụ. Chỉ trong vòng một tháng, từ một kẻ chưa từng được nếm thử thịt emphon, tôi đã khám phá ra bí mật về nó mà chưa một ai trên đời từng biết đến.</p>
 
 <p class="para-en">But there was also the reason why no one had, the one that I hadn’t really let myself think about: Ruda’s spice. I’d played the part of the strong, willful common, refusing to tell anyone, but what could I have told them? That a mysterious merchant had a spice with no name, and I’d used that to make a greater with measurements I could barely remember?</p>
 
@@ -156,7 +156,7 @@
 
 <p class="para-en">Ididn’t know a starving thing yet. Not really. So that became the plan. Go to class. Go to Chef’s. Help out Cutler for some extra knuckles.</p>
 
-<p class="para-vi-sub">Tôi vẫn chưa thực sự hiểu thấu về cơn đói khát. Chưa hề. Bởi vậy, kế hoạch trước mắt là: Đến lớp. Đến chỗ Đầu Bếp Ilantra. Phụ việc cho chú Cutler để kiếm thêm vài đồng vàng knuckle.</p>
+<p class="para-vi-sub">Tôi vẫn chưa thực sự biết cái quái gì cả. Chưa hề. Bởi vậy, kế hoạch trước mắt là: Đến lớp. Đến chỗ Đầu Bếp Ilantra. Phụ việc cho chú Cutler để kiếm thêm vài đồng vàng knuckle.</p>
 
 <p class="para-en">Above all: learn.</p>
 

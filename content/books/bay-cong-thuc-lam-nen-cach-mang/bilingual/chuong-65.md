@@ -75,7 +75,7 @@
 
 <p class="para-en">“Full marks for you,” the Butcher cheers sarcastically. “Now, no more interruptions. I hate this part and I’d rather be done with it.”</p>
 
-<p class="para-vi-sub">“Cho cô điểm tối đa đấy,” tôi cất tiếng tán thưởng đầy mỉa mai. “Giờ thì đừng ngắt lời nữa. Tôi ghét cay ghét đắng đoạn này và chỉ muốn kể cho xong mà thôi.”</p>
+<p class="para-vi-sub">“Cho cô điểm tối đa đấy,” Đồ Tể cất tiếng tán thưởng đầy mỉa mai. “Giờ thì đừng ngắt lời nữa. Tôi ghét cay ghét đắng đoạn này và chỉ muốn kể cho xong mà thôi.”</p>
 
 
 ---

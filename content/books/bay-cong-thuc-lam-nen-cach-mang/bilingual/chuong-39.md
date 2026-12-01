@@ -34,7 +34,7 @@
 
 <p class="para-vi-sub">“Tôi không thể tự hồi phục khi lưỡi dao vẫn còn cắm trong người.”</p>
 
-<p class="para-en">“One, two—”</p>
+<p class="para-en">“One, two,”</p>
 
 <p class="para-vi-sub">“Một, hai...”</p>
 
@@ -122,7 +122,7 @@
 
 <p class="para-vi-sub">Mẹ liếc nhìn ba chúng tôi một cái rồi vội vã lao ra cửa. “Để mẹ đi gọi Cay-Anna.”</p>
 
-<p class="para-en">“Pappy, boil wraps,” Mom commanded. “You—sorry dear, I don’t know your name—there’s tequila hidden under our bed.”</p>
+<p class="para-en">“Pappy, boil wraps,” Mom commanded. “You,sorry dear, I don’t know your name,there’s tequila hidden under our bed.”</p>
 
 <p class="para-vi-sub">“Pappy, đi đun khăn gạc mau!” Mẹ ra lệnh. “Còn con, xin lỗi cục cưng nhé, mẹ không biết tên con, nhưng dưới gầm giường nhà mình có một chai tequila đấy.”</p>
 
@@ -152,7 +152,7 @@
 
 <p class="para-en">So what did they do? They blamed it on the common rioters! Hoppus Florento was quoted promising ransom and hellfire in equal measure to whoever had Laven. The High Consumer and the Commander preached equal disappointment that their friend, the great Missiloan-starred Chef, had been murdered, though the Commander’s version had more to do with disappointment that she wouldn’t see the return of the bulls he’d captured than their supposed friendship. As if they didn’t bemoan her at the Tribunal. As if the Commander’s own military personnel hadn’t been involved. Even the king released a statement, claiming that any common found guilty of involvement would drop from girders over and over until the corpse was no longer distinguishable from the stained streets below the courthouse.</p>
 
-<p class="para-vi-sub">Hoppus Florento được báo chí trích lời rằng ông hứa hẹn sẽ mang cả tiền chuộc lẫn ngọn lửa địa ngục đến cho bất cứ kẻ nào đang giam giữ Laven. Người Tiêu Thụ Tối Cao và Thống Lĩnh Wensoan cùng đăng đàn bày tỏ niềm thất vọng sâu sắc trước việc người bạn của họ, Đầu Bếp lừng danh đoạt sao Missoloan, bị sát hại. Dù vậy, những lời lẽ của Thống Lĩnh Wensoan nghe có vẻ tiếc nuối việc mất đi những con quái thú mà ông ta từng bắt giữ hơn là tình bạn giữa hai người. Cứ như thể họ chưa từng than khóc cho bà tại Hội đồng. Cứ như thể lực lượng quân đội dưới quyền ông ta hoàn toàn không nhúng tay vào. Thậm chí Nhà vua còn đưa ra một tuyên bố cứng rắn: bất kỳ thường dân nào bị kết tội liên quan đến vụ việc sẽ bị treo cổ trên thanh xà nhà hết lần này đến lần khác cho đến khi thi thể của họ không còn phân biệt được với những con đường vấy máu bên dưới Hội đồng Phán quyết.</p>
+<p class="para-vi-sub">Hoppus Florento được báo chí trích lời rằng ông hứa hẹn sẽ mang cả tiền chuộc lẫn ngọn lửa địa ngục đến cho bất cứ kẻ nào đang giam giữ Laven. Người Tiêu Thụ Tối Cao và Thống Lĩnh Wensoan cùng đăng đàn bày tỏ niềm thất vọng sâu sắc trước việc người bạn của họ, Đầu Bếp lừng danh đoạt sao Missoloan, bị sát hại. Dù vậy, những lời lẽ của Thống Lĩnh Wensoan nghe có vẻ tiếc nuối việc mất đi những con quái thú mà ông ta từng bắt giữ hơn là tình bạn giữa hai người. Cứ như thể họ chưa từng than khóc cho bà tại Hội đồng. Cứ như thể lực lượng quân đội dưới quyền ông ta hoàn toàn không nhúng tay vào. Thậm chí Nhà vua còn đưa ra một tuyên bố cứng rắn: bất kỳ thường dân nào bị kết tội liên quan đến vụ việc sẽ bị thả rơi từ thanh xà nhà hết lần này đến lần khác cho đến khi thi thể của họ không còn phân biệt được với những con đường vấy máu bên dưới Hội đồng Phán quyết.</p>
 
 <p class="para-en">Days passed, nightmares plagued, and even cooking couldn’t calm me down. When I sliced bread, I crushed it into crumbs. I burned peppers over the stove just to watch them burn. I’d never wasted food in my life, but I was so starving mad. Mad at the cultists. Mad at the Rare. Mad because there was to be a funeral and mourning feast later in the week for Ilantra, but Vanil forbade me from going. Like he deserved to forbid me anything. He’d asked me to trust him with the cultists!</p>
 
@@ -182,7 +182,7 @@
 
 <p class="para-vi-sub">“Testosterone đã thỏa mãn chưa?”</p>
 
-<p class="para-en">Yenne stood beside the door to my moms’ apartment. She wore one of Mom’s dresses—a remarkably plain ankle-length sleeveless gray thing, its neckline shallow but wide and revealing much of her bandaged shoulder. It was an eerie sight compared to the Rare clothes she so often wore. As if it didn’t belong on her. “When you’re finished renovating that flat, let me know. I want to know who’s behind all this.”</p>
+<p class="para-en">Yenne stood beside the door to my moms’ apartment. She wore one of Mom’s dresses,a remarkably plain ankle-length sleeveless gray thing, its neckline shallow but wide and revealing much of her bandaged shoulder. It was an eerie sight compared to the Rare clothes she so often wore. As if it didn’t belong on her. “When you’re finished renovating that flat, let me know. I want to know who’s behind all this.”</p>
 
 <p class="para-vi-sub">Yenne đứng bên cạnh cửa căn hộ của các mẹ tôi. Cô mặc một trong những chiếc váy của Mẹ, chiếc đầm xám sát nách giản dị dài chạm mắt cá chân, cổ áo khoét cạn nhưng rộng, để lộ gần trọn bờ vai đang quấn băng. Trông cô thật lạ lẫm so với những bộ âu phục Thượng Phẩm thường ngày. Cứ như thể món đồ ấy vốn chẳng hề thuộc về cô.</p>
 
@@ -282,7 +282,7 @@
 
 <p class="para-vi-sub">“Tôi xin lỗi,” tôi nói, kéo sự chú ý của cậu về phía mình. “Lẽ ra cậu không nên dính vào chuyện này. Cậu tới đó chỉ vì muốn giúp tôi.”</p>
 
-<p class="para-en">“Paprick.” He struggled for words temporarily. “After that, I—I felt this pressure against my mind. It was like a voice, whispering that I should want them to kill me because…”</p>
+<p class="para-en">“Paprick.” He struggled for words temporarily. “After that, I,I felt this pressure against my mind. It was like a voice, whispering that I should want them to kill me because…”</p>
 
 <p class="para-vi-sub">“Paprick.” Cậu ngập ngừng giây lát, chật vật tìm từ ngữ diễn đạt. “Sau đó, tôi... tôi cảm thấy có một áp lực khủng khiếp đè nặng lên tâm trí. Giống như có một giọng nói thì thầm xui khiến rằng tôi nên để mặc cho chúng giết chết mình đi, bởi vì...”</p>
 

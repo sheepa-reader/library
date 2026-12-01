@@ -42,7 +42,7 @@
 
 <p class="para-en">Idid so without questioning it. When the magic set in, I realized how stupid that was. Rare executed common for eating emphon—and drinking their milk. Unless I was a sorcerer of Olearth, I’d consumed emphon to grow big, which was illegal enough for me to fall from a girder. Famines and locusts, I was consuming more. Right in front of her.</p>
 
-<p class="para-vi-sub">Tôi uống cạn mà không chút thắc mắc. Chỉ đến khi ma thuật ngấm vào người, tôi mới nhận ra mình dại dột đến nhường nào. Tầng lớp Thượng Phẩm xử tử dân Thứ Phẩm chỉ vì dám ăn thịt quái thú bò mộng Emphon hay uống sữa của chúng. Trừ khi tôi là phù thủy xứ Olearth, bằng không việc tôi từng ăn thịt Emphon để hóa thành khổng lồ vốn đã là trọng tội đủ để bị treo cổ trên xà nhà. Mẹ kiếp, tôi lại đang nạp thêm thứ ma thuật này vào người. Ngay trước mặt cô ta.</p>
+<p class="para-vi-sub">Tôi uống cạn mà không chút thắc mắc. Chỉ đến khi ma thuật ngấm vào người, tôi mới nhận ra mình dại dột đến nhường nào. Tầng lớp Thượng Phẩm xử tử dân Thứ Phẩm chỉ vì dám ăn thịt emphon hay uống sữa của chúng. Trừ khi tôi là phù thủy xứ Olearth, bằng không việc tôi từng ăn thịt Emphon để hóa thành khổng lồ vốn đã là trọng tội đủ để bị treo cổ trên xà nhà. Mẹ kiếp, tôi lại đang nạp thêm thứ ma thuật này vào người. Ngay trước mặt cô ta.</p>
 
 <p class="para-en">But famines, it felt good. Cool waves pulsed down my arteries with each heartbeat. My throat was more than quenched; it tickled as lacerations and bruises healed. My broken ribs twitched and refit into place, cool numbness rebuilding them.</p>
 
@@ -102,7 +102,7 @@
 
 <p class="para-en">Igrasped desperately for knowledge of the Rare religion and their god, the Consumer. I remembered something about being made in Their image with strong jaws and deep stomachs. That much better to eat emphon with, or something.</p>
 
-<p class="para-vi-sub">Tôi cố lục lọi trong trí nhớ chút kiến thức ít ỏi về tôn giáo của tầng lớp Thượng Phẩm và vị thần của họ: Đấng Tiêu Thụ. Tôi nhớ mang máng điều gì đó về việc con người được tạo ra theo hình mẫu của Ngài, sở hữu quai hàm chắc khỏe cùng dạ dày sâu không đáy. Như vậy sẽ thuận tiện hơn nhiều cho việc ngấu nghiến thịt quái thú bò mộng Emphon, đại loại thế.</p>
+<p class="para-vi-sub">Tôi cố lục lọi trong trí nhớ chút kiến thức ít ỏi về tôn giáo của tầng lớp Thượng Phẩm và vị thần của họ: Đấng Tiêu Thụ. Tôi nhớ mang máng điều gì đó về việc con người được tạo ra theo hình mẫu của Ngài, sở hữu quai hàm chắc khỏe cùng dạ dày sâu không đáy. Như vậy sẽ thuận tiện hơn nhiều cho việc ngấu nghiến thịt emphon, đại loại thế.</p>
 
 <p class="para-en">Iflexed my jaw like I saw the overseers do at the factory. If I messed this up, my moms’ lives might be on the line. “Yes, ma’am. Blessed with a deep stomach. Sorry, my mind’s a little jumbled.”</p>
 

@@ -1,6 +1,6 @@
 <p class="para-vi-sub">*Món Thứ Năm • Kiểm Soát Ớt Cay*</p>
 
-# 44 Cuốn sách bọc da
+# 44 Bọc da
 
 <p class="para-en">Icommitted Chili Control to memory before handing it over to Yenne, who was desperate to read it. When she was finished, I took it back—which was easier said than done—and contemplated what I was going to say to Cutler in the morning. There was nothing more for Yenne to contribute that night, so she headed back to the home she shared with Dyl.</p>
 
@@ -40,7 +40,7 @@
 
 <p class="para-en">Ishrugged. “I believe in the Herd’s mission, but the methods… What’s the point of being a symbol if I don’t believe in the symbolism?”</p>
 
-<p class="para-vi-sub">Tôi nhún vai: “Anh tin vào lý tưởng của Bầy Đàn, nhưng phương thức thì... Trở thành một biểu tượng phỏng có ích gì nếu chính anh còn chẳng tin vào những điều biểu tượng ấy đại diện?”</p>
+<p class="para-vi-sub">Anh nhún vai: “Anh tin vào lý tưởng của Bầy Đàn, nhưng phương thức thì... Trở thành một biểu tượng phỏng có ích gì nếu chính anh còn chẳng tin vào những điều biểu tượng ấy đại diện?”</p>
 
 <p class="para-en">“Alright, killer. Gettin’ all poetic.” Cori sheathed the flatsaw and reached into her bag. From within, she produced a wrapped parcel. “I got this for you for your birthday, but I never got the chance. I don’t want to miss it now. Your moms helped me with the size, so it should fit.”</p>
 

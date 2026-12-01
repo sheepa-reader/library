@@ -534,7 +534,7 @@
 
 <p class="para-en">“I have no father.” The Butcher’s voice could’ve shattered ice. “Only mothers.”</p>
 
-<p class="para-vi-sub">“Tôi không có cha.” Giọng tôi lạnh lùng đến mức có thể làm vỡ đá. “Tôi chỉ có các mẹ.”</p>
+<p class="para-vi-sub">“Tôi không có cha.” Giọng Đồ Tể lạnh lùng đến mức có thể làm vỡ đá. “Tôi chỉ có các mẹ.”</p>
 
 <p class="para-en">“Right… What happened to Bessa’s remains?” the archivist asks quickly, hoping to catch the Butcher off-guard.</p>
 
@@ -542,7 +542,7 @@
 
 <p class="para-en">He barely twitches at the mention.</p>
 
-<p class="para-vi-sub">Tôi hầu như không hề dao động khi nghe nhắc đến chuyện đó.</p>
+<p class="para-vi-sub">Anh hầu như không hề dao động khi nghe nhắc đến chuyện đó.</p>
 
 <p class="para-en">“The rebels cut what they could from her. Then she was harvested by the Rare, all eight cuts taken overnight. Why?”</p>
 
@@ -582,7 +582,7 @@
 
 <p class="para-en">The archivist’s eyes narrow as the Butcher chews idly on his too-long hair. “Did you let yourself get captured?”</p>
 
-<p class="para-vi-sub">Đôi mắt Nữ Lưu Trữ Viên nheo lại khi thấy tôi lơ đãng nhai lọn tóc quá dài của mình. “Có phải anh đã cố tình để bị bắt không?”</p>
+<p class="para-vi-sub">Đôi mắt Nữ Lưu Trữ Viên nheo lại khi thấy Đồ Tể lơ đãng nhai lọn tóc quá dài của mình. “Có phải anh đã cố tình để bị bắt không?”</p>
 
 <p class="para-en">“We can’t just skip to the end! This next part is where the fun begins, where all the secrets start to come out. That’s what you’re here for, isn’t it? The secrets.”</p>
 

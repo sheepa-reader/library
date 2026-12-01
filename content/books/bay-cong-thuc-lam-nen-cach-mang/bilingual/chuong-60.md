@@ -164,7 +164,7 @@
 
 <p class="para-en">Ignite flames, whether in a grill or open.</p>
 
-<p class="para-vi-sub">Làm mềm thịt quái thú bò mộng Emphon bằng cách dùng nĩa xăm hoặc đập dập thớ thịt để gia vị ngấm sâu, sau đó áo đều một lớp dầu ăn cho đến khi bề mặt thịt óng ả.</p>
+<p class="para-vi-sub">Làm mềm thịt emphon bằng cách dùng nĩa xăm hoặc đập dập thớ thịt để gia vị ngấm sâu, sau đó áo đều một lớp dầu ăn cho đến khi bề mặt thịt óng ả.</p>
 
 <p class="para-en">Tenderize emphon, forking or tenderizing the meat for rub to sink in deeply, and dredge in oil until slick. <br/>Set aside.</p>
 
@@ -176,7 +176,7 @@
 
 <p class="para-en">Transfer oiled emphon into the dry rub bowl and work rub into meat for approximately 30 seconds. There will be leftover rub.</p>
 
-<p class="para-vi-sub">Cho phần thịt quái thú bò mộng Emphon đã tẩm dầu vào bát gia vị khô, xoa bóp thật kỹ để gia vị ngấm sâu vào thịt trong khoảng 30 giây. Lượng gia vị ướp dư sẽ còn lại một ít.</p>
+<p class="para-vi-sub">Cho phần thịt emphon đã tẩm dầu vào bát gia vị khô, xoa bóp thật kỹ để gia vị ngấm sâu vào thịt trong khoảng 30 giây. Lượng gia vị ướp dư sẽ còn lại một ít.</p>
 
 <p class="para-en">Firmly drive one skewer through the meat and prop over flame, rotating regularly. Cook 4–6 minutes.</p>
 

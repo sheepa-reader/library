@@ -86,9 +86,9 @@ Hành lang bên trong tĩnh lặng đến rợn người, chỉ có tiếng th�
 
 Nữ Lưu Trữ Viên giật bắn mình khi nhìn thấy hình bóng trong suốt của Jives Cutler đang lơ lửng ngay trong phòng.
 
-“Tốt lắm, cô đã nhận được lời nhắn của tôi,” tôi cất tiếng, đưa mắt nhìn bóng hình ma quái.
+“Tốt lắm, cô đã nhận được lời nhắn của tôi,” Đồ Tể cất tiếng, đưa mắt nhìn bóng hình ma quái.
 
-Nữ Lưu Trữ Viên hoảng hốt toan chạy đi gọi lính gác, nhưng tôi giơ tay lên ngăn lại. Ánh vàng rực của Sức bền ma thuật bùng cháy nơi đáy mắt khi tôi cất giọng: “Cô không đi đâu hết. Viết tiếp đi.”
+Nữ Lưu Trữ Viên hoảng hốt toan chạy đi gọi lính gác, nhưng anh giơ tay lên ngăn lại. Ánh vàng rực của Sức bền ma thuật bùng cháy nơi đáy mắt khi tôi cất giọng: “Cô không đi đâu hết. Viết tiếp đi.”
 
 
 ---

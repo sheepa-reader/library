@@ -2,7 +2,7 @@
 
 # 8 Cặp Sừng
 
-<span class="drop-2">C</span>ặp sừng ấy thu hút đôi chút sự chú ý, âu cũng là điều dễ hiểu. Nhưng mọi chuyện diễn ra chậm hơn người ta tưởng.
+<span class="drop-2">Đ</span>iều đó thu hút đôi chút sự chú ý, âu cũng là điều dễ hiểu. Nhưng mọi chuyện diễn ra chậm hơn người ta tưởng.
 
 Lửa cháy lan từ toa xe này sang toa xe khác, cuồn cuộn quét qua quảng trường. Hàng chục cuộc giao tranh nhỏ lẻ thoắt ẩn thoắt hiện trong màn sương mù cùng những tia chớp và cầu lửa; khói bốc lên ngùn ngụt khắp nơi khiến bầu không khí nồng nặc mùi hôi thối. Bessa hất văng hàng chục Lính Mổ Xẻ cùng quân phiến loạn, những kẻ vừa tàn sát lẫn nhau vừa ra sức khống chế cơn cuồng loạn dữ dội của nó, trong khi những người Thứ Phẩm mắc kẹt bên dưới gào thét thảm thiết khi bị chà đạp dưới móng guốc.
 

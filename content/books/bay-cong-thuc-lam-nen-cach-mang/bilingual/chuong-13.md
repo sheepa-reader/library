@@ -6,7 +6,7 @@
 
 <p class="para-en">It attracted some attention, understandably. But slower than you would think.</p>
 
-<p class="para-vi-sub"><span class="drop-2">C</span>ặp sừng ấy thu hút đôi chút sự chú ý, âu cũng là điều dễ hiểu. Nhưng mọi chuyện diễn ra chậm hơn người ta tưởng.</p>
+<p class="para-vi-sub"><span class="drop-2">Đ</span>iều đó thu hút đôi chút sự chú ý, âu cũng là điều dễ hiểu. Nhưng mọi chuyện diễn ra chậm hơn người ta tưởng.</p>
 
 <p class="para-en">Fires jumped from wagon to wagon, racing across the plaza. A dozen more isolated skirmishes flitted through the haze in flashes of lightning and fireballs, smoke rising from everywhere and filling the world with an acrid stench. Bessa bucked a dozen carvers and rebels who fought each other while they attempted to wrestle control of her stampede, and trapped common screamed as they were trampled underfoot.</p>
 

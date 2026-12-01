@@ -4,7 +4,7 @@
 
 <span class="drop-2">C</span>hỉ còn hai tuần nữa là đến lễ Duyệt binh trên không, nhưng chèn vào giữa khoảng thời gian ngắn ngủi ấy là các kỳ thi cuối kỳ được thiết kế nhằm loại bỏ một nửa số học viên trong lớp chúng tôi. Nếu trượt dù chỉ một môn, tôi có nguy cơ bị đày trở lại tầng lớp Thứ Phẩm, đấy là trong trường hợp tôi không bị thủ tiêu để diệt đầu mối cho những bí mật mà mình đang nắm giữ.
 
-Ởmôn Nghệ thuật Dao Kéo, tôi phải cắt tỉa một đĩa hoa quả thành hình những bông hoa; môn Quân sự yêu cầu tôi bịt mắt tước vũ khí của Vyson; còn môn Ẩm thực Giả kim đòi hỏi tôi nhận diện chính xác các tầng vị giác mơ hồ như vị cay nồng, kể tên cả chục nguồn gốc của môn Lý thuyết Hương vị, <i>đồng thời</i> thực hiện một kỹ thuật tạo cầu phân tử vô cùng phức tạp. Thế nhưng, chẳng môn nào gây ức chế bằng bài luận tuyên truyền tôi phải hoàn thành cho môn Lịch sử và Logic. Nếu không có Laven, Yenne cùng món Salad tỉnh táo, chắc chắn tôi đã chẳng thể vượt qua nổi.
+Ởmôn Nghệ thuật Dao Kéo, tôi phải cắt tỉa một đĩa hoa quả thành hình những bông hoa; môn Quân sự yêu cầu tôi bịt mắt tước vũ khí của Vyson; còn môn Ẩm thực Giả kim đòi hỏi tôi nhận diện chính xác các tầng vị giác mơ hồ như vị cay nồng, kể tên mười ba nguồn gốc của môn Lý thuyết Hương vị, <i>đồng thời</i> thực hiện một kỹ thuật tạo cầu phân tử vô cùng phức tạp. Thế nhưng, chẳng môn nào gây ức chế bằng bài luận tuyên truyền tôi phải hoàn thành cho môn Lịch sử và Logic. Nếu không có Laven, Yenne cùng món Salad tỉnh táo, chắc chắn tôi đã chẳng thể vượt qua nổi.
 
 Trong khi đó, Laven đã khám phá ra vài điều thú vị về loại gia vị của Ruda, quan trọng nhất là một tài liệu bị kiểm duyệt kỹ đến mức chỉ còn mỗi phần mô tả hương vị mới hé lộ mối liên hệ với văn bản. May thay, phần tên tác giả vẫn chưa bị xóa mất, nhờ đó chúng tôi biết được Viện trưởng Dyl chính là người chấp bút, một manh mối đắt giá để cậu ấy tiếp tục theo đuổi.
 
@@ -29,13 +29,13 @@ Một phút sau, một người lính gác khác thở hổn hển bước vào 
 
 “Tốt,” Nữ Lưu Trữ Viên đáp, rồi quay sang nhìn Đồ Tể. “Thất vọng lắm sao?”
 
-Tôi nhún vai: “Sự thất vọng duy nhất có lẽ nằm ở lực lượng lính gác của cô. Nếu tôi là cô, tôi sẽ bắt đầu suy nghĩ đến những gì có thể xảy ra nếu một đội quân thực thụ xuất hiện.”
+Anh nhún vai: “Sự thất vọng duy nhất có lẽ nằm ở lực lượng lính gác của cô. Nếu tôi là cô, tôi sẽ bắt đầu suy nghĩ đến những gì có thể xảy ra nếu một đội quân thực thụ xuất hiện.”
 
 Nữ Lưu Trữ Viên cứng đờ người: “Báo động cho chỉ huy ngay. Có lẽ mọi chuyện đang diễn ra ở đây phức tạp hơn chúng ta tưởng.”
 
 “Rõ!” Người lính gác đáp rồi nghiêm cẩn giơ tay chào.
 
-Nhíu mày lại, Nữ Lưu Trữ Viên ra hiệu cho tôi tiếp tục câu chuyện. <i>Cội Nguồn</i>, cô thầm tự nhủ, <i>đó mới là điều duy nhất quan trọng.</i>
+Nhíu mày lại, Nữ Lưu Trữ Viên ra hiệu cho Đồ Tể tiếp tục câu chuyện. <i>Cội Nguồn</i>, cô thầm tự nhủ, <i>đó mới là điều duy nhất quan trọng.</i>
 
 “Anh vừa nói đến đâu rồi nhỉ, Đồ Tể?”
 

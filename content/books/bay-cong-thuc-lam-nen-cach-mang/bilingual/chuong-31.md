@@ -155,7 +155,7 @@
 
 <p class="para-en">“A good story needs romance,” he replies. “And yeah, I do think it’s necessary for you to understand how shaken I was. I didn’t just kill that man and become ‘The Butcher’ like your queen pretends. I grieved for him. Even though I didn’t know him. Even though he attacked me.”</p>
 
-<p class="para-vi-sub">“Một câu chuyện hay cần phải có yếu tố lãng mạn chứ,” tôi đáp. “Và đúng vậy, tôi nghĩ điều đó rất cần thiết để cô hiểu tôi đã hoảng loạn đến nhường nào. Tôi không chỉ giết gã đó rồi lập tức trở thành Đồ Tể như cách Nữ Hoàng của cô vẫn tự vẽ ra. Tôi đã đau xót vì hắn. Dù tôi chẳng quen biết gì hắn. Dù hắn là kẻ đã tấn công tôi trước.”</p>
+<p class="para-vi-sub">“Một câu chuyện hay cần phải có yếu tố lãng mạn chứ,” anh đáp. “Và đúng vậy, tôi nghĩ điều đó rất cần thiết để cô hiểu tôi đã hoảng loạn đến nhường nào. Tôi không chỉ giết gã đó rồi lập tức trở thành Đồ Tể như cách Nữ Hoàng của cô vẫn tự vẽ ra. Tôi đã đau xót vì hắn. Dù tôi chẳng quen biết gì hắn. Dù hắn là kẻ đã tấn công tôi trước.”</p>
 
 <p class="para-en">“Spare me.”</p>
 
@@ -390,7 +390,7 @@
 
 <p class="para-en">“Can’t you just agree to help protect common from these masked Rare?” “Of course I want to do that. But you’re in no place to be making threats. Think about it. What’s the ‘or else?’ Are you going to leave the Herd? Tell the king about us? Hurt all these common?”</p>
 
-<p class="para-vi-sub">Vanil lạnh lùng nhìn tôi: “Cậu không thể đồng ý giúp bảo vệ thường dân khỏi những kẻ Thượng Phẩm đeo mặt nạ hay sao?” “Tất nhiên là tôi muốn làm thế,” tôi đáp. “Nhưng cậu chẳng ở vị thế nào để đưa ra đe dọa đâu. Suy nghĩ kỹ xem, hậu quả sẽ là gì? Cậu định rời bỏ Bầy Đàn sao? Định tố giác chúng ta với nhà vua ư? Làm hại tất cả những người thuộc tầng lớp Thứ Phẩm này sao?”</p>
+<p class="para-vi-sub">“Ông không thể đồng ý giúp bảo vệ người Thứ Phẩm khỏi những kẻ Thượng Phẩm đeo mặt nạ hay sao?” tôi nói. “Tất nhiên là ta muốn làm thế,” Vanil đáp. “Nhưng cậu chẳng ở vị thế nào để đưa ra đe dọa đâu. Suy nghĩ kỹ xem, hậu quả sẽ là gì? Cậu định rời bỏ Bầy Đàn sao? Định tố giác chúng ta với nhà vua ư? Làm hại tất cả những người thuộc tầng lớp Thứ Phẩm này sao?”</p>
 
 <p class="para-en">“No,” I admitted.</p>
 

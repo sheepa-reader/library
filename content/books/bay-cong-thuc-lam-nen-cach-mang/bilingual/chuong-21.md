@@ -114,7 +114,7 @@
 
 <p class="para-en">Ifollowed his gaze as he waved to a young woman in the back row. She was maybe a year older than us, but one look at her serious, observant demeanor made me feel even younger. She struck me as the kind of person that looked at adults with jealousy and other teenagers with suffering indifference. Like she’d wanted to be an adult since she could breathe. Metal pins held her wavy hair, dyed the green and pink of emphon feathers, into a messy bun. The asymmetric layers framed a sharp, angular mouth sporting lipstick that matched her hair: top lip green, bottom pink. In contrast, her clothes were perfectly neat: a white linen blouse and a high-waisted pleated skirt—its matte so black the folds seemed to run into each other—that fell to the ankle.</p>
 
-<p class="para-vi-sub">Tôi dõi theo ánh mắt của Laven khi cậu vẫy tay chào một thiếu nữ ở dãy ghế phía sau. Cô có lẽ lớn hơn chúng tôi một tuổi, nhưng chỉ cần nhìn thoáng qua vẻ nghiêm nghị, sắc sảo đầy vẻ dò xét ấy cũng đủ khiến tôi thấy bản thân còn quá đỗi non nớt. <i>Cô tạo cho tôi cảm giác về mẫu người luôn nhìn người lớn bằng ánh mắt kèn cựa và nhìn đám thiếu niên đồng trang lứa bằng sự chịu đựng đầy thờ ơ. Cứ như thể cô đã khao khát được làm người lớn ngay từ hơi thở đầu đời.</i> Những chiếc kẹp kim loại giữ mái tóc gợn sóng nhuộm hai sắc xanh lá và hồng của lông vũ quái thú bò mộng Emphon thành một búi tóc rối. Từng lọn tóc tỉa tầng bất đối xứng ôm lấy khuôn miệng góc cạnh, sắc sảo, được điểm tô bằng màu son tiệp màu với mái tóc: môi trên màu xanh lá, môi dưới màu hồng. Trái lại, trang phục của cô lại vô cùng mực thước: chiếc áo sơ mi bằng vải lanh trắng kết hợp cùng chân váy xếp ly cạp cao dài chấm mắt cá chân, chất vải màu đen nhám đến mức các nếp gấp như chìm hẳn vào nhau.</p>
+<p class="para-vi-sub">Tôi dõi theo ánh mắt của Laven khi cậu vẫy tay chào một thiếu nữ ở dãy ghế phía sau. Cô có lẽ lớn hơn chúng tôi một tuổi, nhưng chỉ cần nhìn thoáng qua vẻ nghiêm nghị, sắc sảo đầy vẻ dò xét ấy cũng đủ khiến tôi thấy bản thân còn quá đỗi non nớt. <i>Cô tạo cho tôi cảm giác về mẫu người luôn nhìn người lớn bằng ánh mắt kèn cựa và nhìn đám thiếu niên đồng trang lứa bằng sự chịu đựng đầy thờ ơ. Cứ như thể cô đã khao khát được làm người lớn ngay từ hơi thở đầu đời.</i> Những chiếc kẹp kim loại giữ mái tóc gợn sóng nhuộm hai sắc xanh lá và hồng của lông vũ emphon thành một búi tóc rối. Từng lọn tóc tỉa tầng bất đối xứng ôm lấy khuôn miệng góc cạnh, sắc sảo, được điểm tô bằng màu son tiệp màu với mái tóc: môi trên màu xanh lá, môi dưới màu hồng. Trái lại, trang phục của cô lại vô cùng mực thước: chiếc áo sơ mi bằng vải lanh trắng kết hợp cùng chân váy xếp ly cạp cao dài chấm mắt cá chân, chất vải màu đen nhám đến mức các nếp gấp như chìm hẳn vào nhau.</p>
 
 <p class="para-en">“This is Yenne. She and her,” Laven introduced. “Yenne, this is Paprick, he and him.”</p>
 
@@ -250,7 +250,7 @@
 
 <p class="para-en">“You butchered emphon?” Laven asked with a tone that approached awe.</p>
 
-<p class="para-vi-sub">“Cậu từng xẻ thịt quái thú bò mộng Emphon thật sao?” Laven quay sang hỏi, giọng thoáng vẻ kinh ngạc.</p>
+<p class="para-vi-sub">“Cậu từng xẻ thịt emphon thật sao?” Laven quay sang hỏi, giọng thoáng vẻ kinh ngạc.</p>
 
 <p class="para-en">“It’s not pretty work,” I said, trying to understand why a Rare would care.</p>
 
@@ -262,7 +262,7 @@
 
 <p class="para-en">Six more left. Each one turned their noses up at me as they did, and I boiled in my seat. But not at them. Them I was used to. But Ilantra? She hadn’t merely mocked me for not paying attention, she’d made sure to make half the starving school hated me.</p>
 
-<p class="para-vi-sub">Thêm sáu người nữa lập tức đứng dậy bỏ đi. Từng kẻ bước ngang qua đều hếch mũi nhìn tôi đầy khinh bỉ, khiến máu trong người tôi sôi lên sùng sục. Nhưng tôi không hề giận họ, bởi tôi đã quá nhẵn mặt với hạng người này. <i>Điều khiến tôi phẫn nộ chính là Ilantra. Bà không chỉ đơn thuần chế giễu tôi vì tội mất tập trung, mà còn cố tình biến tôi thành bia đỡ đạn, đẩy tôi vào thế đối đầu với cả nửa cái học viện đang đói khát này.</i></p>
+<p class="para-vi-sub">Thêm sáu người nữa lập tức đứng dậy bỏ đi. Từng kẻ bước ngang qua đều hếch mũi nhìn tôi đầy khinh bỉ, khiến máu trong người tôi sôi lên sùng sục. Nhưng tôi không hề giận họ, bởi tôi đã quá nhẵn mặt với hạng người này. <i>Điều khiến tôi phẫn nộ chính là Ilantra. Bà không chỉ đơn thuần chế giễu tôi vì tội mất tập trung, mà còn cố tình biến tôi thành bia đỡ đạn, đẩy tôi vào thế đối đầu với cả nửa cái học viện chết tiệt này.</i></p>
 
 <p class="para-en">“Good,” she said, surveying the rest of the room. “Now, place your knives before you. We’re going to cover the uses of each. Bessa, since you’re so smart, you can tell us their names.”</p>
 

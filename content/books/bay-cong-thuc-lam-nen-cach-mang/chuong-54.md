@@ -159,7 +159,9 @@ Em ngừng tay đánh bóng thanh cưa phẳng. “Theo một cách nào đó th
 
 Em đưa mắt nhìn về nơi tôi giấu cuộn giấy. “Cái ác không trực tiếp tìm đến anh nhiều bằng việc nó làm tê liệt thế giới quanh anh. Ý em là, hãy nhìn vào Ớt ma thuật kiểm soát tâm trí mà xem. Lần cuối cùng có ai dùng nó để thực sự làm hại người khác là khi nào?” Em cau mày. “Không tính vụ tấn công ở Tiền Tuyến.”
 
-“Anh không biết,” tôi thừa nhận. “Cả trăm năm nay rồi không có. Người Thứ Phẩm cứ thế sống trong nỗi sợ hãi nó, cứ chôn chân tại chỗ cho đến khi Ranch trở thành nơi như bây giờ.”
+“Anh không biết,” tôi thừa nhận.
+
+“Cả trăm năm nay rồi không có. Người Thứ Phẩm cứ thế sống trong nỗi sợ hãi nó, cứ chôn chân tại chỗ cho đến khi Ranch trở thành nơi như bây giờ.”
 
 “Mẹ từng bảo rằng cứu chữa là việc thiện,” Cori tiếp lời. “Em luôn đồng tình, nhưng em nghĩ đến tận bây giờ mình mới <i>thực sự</i> hiểu. Đó không phải là một công việc tốt đẹp theo kiểu anh nấu được món ăn ngon. Đó là việc làm hướng thiện. Mẹ dạy em cách chữa trị để khi mẹ cần, em có thể chăm sóc mẹ, và để em có thể dạy lại cho người khác. Rồi những người đó lại có thể truyền dạy tiếp. Cứ thế cho đến khi mọi người đều có thể làm điều thiện bằng cách tương trợ và chỉ dạy lẫn nhau.”
 

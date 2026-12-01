@@ -84,7 +84,7 @@
 
 <p class="para-en">Even if it was only a salad, it was a dinner portion, and emphon leaves you satiated in a way that nothing else does. It’s nearly impossible to eat anything within a few hours of eating an emphon dinner, let alone more emphon. And I had my contacts in. Shortly, everyone’s eyes would be Enduring, but unless I managed to somehow swallow this food and get my contacts out unnoticed before all those dishes rushed back to my sink, I would be in suspicious circumstance.</p>
 
-<p class="para-vi-sub">Dù chỉ là một đĩa salad đơn thuần, đây vẫn là một phần ăn tối trọn vẹn, mà thịt quái thú bò mộng Emphon lại luôn mang đến cảm giác no nê kéo dài mà không loại thực phẩm nào sánh được. Gần như chẳng ai có thể nhồi nhét thêm bất cứ thứ gì suốt nhiều giờ sau một bữa ăn có thịt quái thú bò mộng Emphon, huống chi là phải ăn tiếp chính loại thịt đó. Oái ăm thay, tôi lại đang đeo kính áp tròng. Chẳng mấy chốc, mắt của mọi người sẽ rực lên ánh vàng bơ của Sức bền ma thuật; nếu không tìm cách nuốt trọn chỗ thức ăn này rồi lén tháo kính áp tròng ra trước khi đống chén bát bẩn tràn ngập bồn rửa, tôi chắc chắn sẽ rơi vào thế cực kỳ nguy hiểm.</p>
+<p class="para-vi-sub">Dù chỉ là một đĩa salad đơn thuần, đây vẫn là một phần ăn tối trọn vẹn, mà thịt emphon lại luôn mang đến cảm giác no nê kéo dài mà không loại thực phẩm nào sánh được. Gần như chẳng ai có thể nhồi nhét thêm bất cứ thứ gì suốt nhiều giờ sau một bữa ăn có thịt emphon, huống chi là phải ăn tiếp chính loại thịt đó. Oái ăm thay, tôi lại đang đeo kính áp tròng. Chẳng mấy chốc, mắt của mọi người sẽ rực lên ánh vàng bơ của Sức bền ma thuật; nếu không tìm cách nuốt trọn chỗ thức ăn này rồi lén tháo kính áp tròng ra trước khi đống chén bát bẩn tràn ngập bồn rửa, tôi chắc chắn sẽ rơi vào thế cực kỳ nguy hiểm.</p>
 
 <p class="para-en">“Sir?” my server asked hesitantly when I didn’t take the meal.</p>
 
@@ -123,7 +123,7 @@
 
 <p class="para-en">“I’m not ly—” He cuts himself off. “Look, like I said, it was a night I won’t forget for many reasons.”</p>
 
-<p class="para-vi-sub">“Tôi không hề...” Tôi bỏ dở câu nói. “Nghe này, như tôi đã nói, đó là đêm tôi sẽ không bao giờ quên vì vô số lý do.”</p>
+<p class="para-vi-sub">“Tôi không hề...” Anh bỏ dở câu nói. “Nghe này, như tôi đã nói, đó là đêm tôi sẽ không bao giờ quên vì vô số lý do.”</p>
 
 <p class="para-en">“It’s impossible. You must be lying.”</p>
 
@@ -139,7 +139,7 @@
 
 <p class="para-en">“Listen!” he commands.</p>
 
-<p class="para-vi-sub">“<i>Nghe đây!</i>” Tôi gắt lên.</p>
+<p class="para-vi-sub">“<i>Nghe đây!</i>” anh gắt lên.</p>
 
 <p class="para-en">Face strained and twitching, the archivist’s lips snap shut.</p>
 
@@ -198,7 +198,7 @@
 
 <p class="para-en">My doubt dissolved like the delicate flesh over my tongue. The king was right to order this. Ilantra was a genius. It was buttery with hints of the mirepoix that started the pot, slightly acidic and sweet with the white wine that deglazed it, and so creamy. All punched on top of a meat, soft and smooth. I marveled at how unlike the smell it was.</p>
 
-<p class="para-vi-sub">Sự hoài nghi trong tôi lập tức tan biến như miếng thịt mềm mại vừa chạm vào đầu lưỡi. Nhà vua hoàn toàn có lý khi đưa ra mệnh lệnh đó. Đầu Bếp Ilantra đúng là một thiên tài. Món súp béo ngậy vị bơ, đan xen hương thơm thoang thoảng của rau củ xào nền, vị chua dịu nhẹ quyện cùng nét ngọt ngào từ chút rượu vang trắng tráng chảo, tất cả hòa quyện tạo nên một kết cấu sánh mịn vô cùng. Hương vị ấy ôm trọn lấy từng thớ thịt mượt mà. Tôi ngỡ ngàng trước sự đối lập hoàn toàn giữa hương vị tuyệt hảo này và mùi hương của nó.</p>
+<p class="para-vi-sub">Sự hoài nghi trong tôi lập tức tan biến như miếng thịt mềm mại vừa chạm vào đầu lưỡi. Nhà vua hoàn toàn có lý khi gọi món này. Đầu Bếp Ilantra đúng là một thiên tài. Món súp béo ngậy vị bơ, đan xen hương thơm thoang thoảng của rau củ xào nền, vị chua dịu nhẹ quyện cùng nét ngọt ngào từ chút rượu vang trắng tráng chảo, tất cả hòa quyện tạo nên một kết cấu sánh mịn vô cùng. Hương vị ấy ôm trọn lấy từng thớ thịt mượt mà. Tôi ngỡ ngàng trước sự đối lập hoàn toàn giữa hương vị tuyệt hảo này và mùi hương của nó.</p>
 
 <p class="para-en">Now, if you know about food, you know that almost everything has a smell that mingles with its taste. Most of what we think is taste is actually smell in the back of our throat. Greater recipes are the only things that have a dichotomy. Well, emphon and one other thing. People who are allergic to foods tend to smell them differently. Those foods don’t smell inviting. It’s the body’s means of protecting itself.</p>
 

@@ -70,4 +70,4 @@
 
 <p class="para-en">Expected Endurance Effect(s): Endurance, 6–8 hours</p>
 
-<p class="para-vi-sub"><b>Hiệu ứng Sức bền ma thuật dự kiến:</b> Duy trì trong 6 – 8 giờ.</p>
+<p class="para-vi-sub"><b>Hiệu ứng Sức bền ma thuật dự kiến:</b> Sức bền ma thuật, duy trì trong 6 – 8 giờ.</p>

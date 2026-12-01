@@ -142,7 +142,7 @@ Em đảo mắt rồi nằm xuống bên cạnh tôi. “Chỉ là núm ngực t
 
 Tôi ho khan, mặt đỏ bừng vì ngượng ngùng. “Ừ, đúng thế. Nhưng chúng ta, ừm, có thể...”
 
-Cori khịt mũi cười, cắt đứt dòng suy nghĩ hoảng loạn của tôi. “Bình tĩnh nào, đồ sát thủ, chúng ta có làm gì đâu. Trời nóng nực thế này, nếu anh không muốn chịu khổ trong cái áo phông ngột ngạt, thì tại sao em lại phải chịu đựng chứ?” Em dịch người lại gần, áp sát lưng vào tôi. Hơi ấm lan tỏa khắp cơ thể tôi. Dù vẫn còn đau đớn, thân thể tôi vẫn râm ran phản ứng, một phản ứng hoàn toàn mâu thuẫn với lý do cởi áo cho đỡ nóng. Tôi ngập ngừng nuốt khan khi miễn cưỡng đứng dậy, áp sát vào lưng dưới của Cori, nhưng em không hề lên tiếng phản đối. Em vòng tay ra sau lưng, tìm thấy tay tôi rồi kéo quàng qua bụng mình, ôm siết lấy tôi thật chặt.
+Cori khịt mũi cười, cắt đứt dòng suy nghĩ hoảng loạn của tôi. “Bình tĩnh nào, đồ sát thủ, chúng ta có làm gì đâu. Trời nóng nực thế này, nếu anh không muốn chịu khổ trong cái áo phông ngột ngạt, thì tại sao em lại phải chịu đựng chứ?” Em dịch người lại gần, áp sát lưng vào tôi. Hơi ấm lan tỏa khắp cơ thể tôi. Dù vẫn còn đau đớn, thân thể tôi vẫn râm ran phản ứng, một phản ứng hoàn toàn mâu thuẫn với lý do cởi áo cho đỡ nóng. Tôi ngập ngừng nuốt khan khi cương cứng ngoài ý muốn và áp sát vào lưng dưới của Cori, nhưng em không hề lên tiếng phản đối. Em vòng tay ra sau lưng, tìm thấy tay tôi rồi kéo quàng qua bụng mình, ôm siết lấy tôi thật chặt.
 
 “Ngủ ngon nhé, sát thủ,” em thì thầm.
 

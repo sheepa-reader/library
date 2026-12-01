@@ -69,9 +69,9 @@ Người ta giẫm đạp, la hét. Tầng lớp Thứ Phẩm mở đường má
 
 Nhiều giờ sau, trong phòng giam bụi bặm nhuộm đỏ bởi ánh lửa ngùn ngụt bên ngoài cung điện, Nữ Lưu Trữ Viên khẽ nhịp mũi chân, trĩu nặng mặc cảm trách nhiệm và thắc thỏm âu lo trước Nghi Lễ sắp sửa định đoạt sinh mạng của hai con người. Ngồi thẳng lưng trong tư thế mực thước chuẩn mực, cô cố tỏ ra tự tin rồi nhấc quản bút lên để bắt đầu.
 
-Về phần mình, Đồ tể uể oải tựa người sau chấn song sắt ngăn cách đôi bên, vẫn ngạo nghễ như mọi khi trong vẻ thản nhiên coi thường cái chết. Nữ Lưu Trữ Viên căm ghét thái độ ấy; hay đúng hơn, cô vẫn căm ghét anh: kẻ nồng nặc mùi ký ức, mùi mồ hôi, rau diếp xoăn và khói lửa.
+Về phần mình, Đồ tể uể oải tựa người sau chấn song sắt ngăn cách đôi bên, vẫn ngạo nghễ như mọi khi trong vẻ thản nhiên coi thường cái chết. Nữ Lưu Trữ Viên căm ghét thái độ ấy; hay đúng hơn, cô vẫn căm ghét anh: kẻ nồng nặc mùi ký ức, mùi mồ hôi, rễ diếp xoăn và khói lửa.
 
-“Tôi biết cô sẽ cắn câu mà,” Đồ tể lên tiếng. Tính hiếu kỳ xưa nay vốn là điểm yếu của cô.
+“Tôi biết cô sẽ cắn câu mà,” Đồ tể lên tiếng. “Tính hiếu kỳ xưa nay vốn là món khoái khẩu của cô.”
 
 “Tôi chẳng mấy bận tâm anh nghĩ gì về tôi đâu, Đồ tể.” Đó là một lời nói dối, và cả hai đều hiểu rõ. Nhưng đúng với bản tính của một đứa con được hai người mẹ nuôi nấng, Đồ tể mở ra một lối thoát cho Nữ Lưu Trữ Viên thay vì vạch trần lời nói ấy.
 

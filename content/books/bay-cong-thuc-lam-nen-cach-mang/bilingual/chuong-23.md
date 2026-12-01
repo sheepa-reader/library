@@ -4,7 +4,7 @@
 
 <p class="para-en">There were three classifications of restaurants in Ranch, or four if you asked a common. The lowest of the four were the commonsaries—small takeout joints run illegally within the Commons. Unlike Mom, who sold bread at market, the commonsary chefs sold meals straight from their kitchens, usually sandwiches wrapped in palm leaves or rice dishes spooned directly into a bowl that you brought to the apartment door. None dared use ground bison or rattlesnake sausage at all in fear of attracting the wrong attention, let alone emphon. They were purely vegetarian.</p>
 
-<p class="para-vi-sub"><span class="drop-2">C</span>ó ba phân khúc nhà hàng ở Ranch, hoặc bốn nếu bạn hỏi một người thuộc tầng lớp Thứ Phẩm. Cấp bậc thấp nhất trong số đó là các quán ăn Thứ Phẩm, những tiệm bán đồ mang về nhỏ lẻ hoạt động chui lủi bên trong khu Thứ Phẩm. Không giống như Má tôi, người bán bánh mì ngoài chợ, các đầu bếp của quán ăn Thứ Phẩm bán đồ ăn trực tiếp từ gian bếp nhà mình. Bữa ăn của họ thường là bánh mì kẹp gói trong lá cọ hoặc những muôi cơm múc thẳng vào chiếc bát mà thực khách mang tới tận cửa. Chẳng ai dám dùng thịt bò rừng xay hay xúc xích rắn chuông vì sợ chuốc lấy rắc rối không đáng có, chứ chưa nói đến thịt quái thú bò mộng Emphon. Thực đơn của họ hoàn toàn là đồ chay.</p>
+<p class="para-vi-sub"><span class="drop-2">C</span>ó ba phân khúc nhà hàng ở Ranch, hoặc bốn nếu bạn hỏi một người thuộc tầng lớp Thứ Phẩm. Cấp bậc thấp nhất trong số đó là các quán ăn Thứ Phẩm, những tiệm bán đồ mang về nhỏ lẻ hoạt động chui lủi bên trong khu Thứ Phẩm. Không giống như Má tôi, người bán bánh mì ngoài chợ, các đầu bếp của quán ăn Thứ Phẩm bán đồ ăn trực tiếp từ gian bếp nhà mình. Bữa ăn của họ thường là bánh mì kẹp gói trong lá cọ hoặc những muôi cơm múc thẳng vào chiếc bát mà thực khách mang tới tận cửa. Chẳng ai dám dùng thịt bò rừng xay hay xúc xích rắn chuông vì sợ chuốc lấy rắc rối không đáng có, chứ chưa nói đến thịt emphon. Thực đơn của họ hoàn toàn là đồ chay.</p>
 
 <p class="para-en">Officially, the three were food wagons, sit-downs, and houses. Occasionally, you could find lesser recipe emphon at a sit-down, but only houses could serve greater recipes. To cook in a house, you had to be a Culinary Academy-licensed Chef or a student of the Culinary Academy.</p>
 
@@ -104,7 +104,7 @@
 
 <p class="para-en">Ilooked back at the empty grills. I had discovered a greater, after all. That meant was I easily more talented than everyone else. And if someone was cooking emphon there, it made sense.</p>
 
-<p class="para-vi-sub">Tôi ngoảnh lại nhìn những vỉ nướng trống không. <i>Dù sao thì tôi cũng đã tự mình khám phá ra một Đại công thức ma thuật. Điều đó đồng nghĩa với việc tôi đủ sức vượt trội hơn tất cả những người khác. Và nếu có ai đó được giao nấu thịt quái thú bò mộng Emphon ở nơi ấy, điều này hoàn toàn hợp lý.</i></p>
+<p class="para-vi-sub">Tôi ngoảnh lại nhìn những vỉ nướng trống không. <i>Dù sao thì tôi cũng đã tự mình khám phá ra một Đại công thức ma thuật. Điều đó đồng nghĩa với việc tôi đủ sức vượt trội hơn tất cả những người khác. Và nếu có ai đó được giao nấu thịt emphon ở nơi ấy, điều này hoàn toàn hợp lý.</i></p>
 
 <p class="para-en">“Before the dining room opens,” Winta informed, “you’ll be on stock inventory.” She pulled a clipboard off the door and put it in my hands. “Double-check all ingredients for the night’s menu are stocked in the quantities needed. If something is missing or bad, notify me and I’ll send the runner to the wholesale for more.”</p>
 

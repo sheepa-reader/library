@@ -132,7 +132,7 @@ Chúng tôi dừng bước trước cánh cửa gắn tấm biển đề chữ V
 
 “Nói ngắn gọn thì là ‘mọi thứ’,” họ đáp. “Cụ thể hơn, tôi tìm hiểu phương thức vận hành của năng lượng ma thuật Endurium qua lăng kính của giả kim thuật, nhân chủng học và triết học. Nhưng điều quan trọng hơn cả, tôi muốn quay lại câu nói lúc nãy của cậu. Còn nguồn năng lượng ma thuật Endurium nào khác nữa cơ chứ?”
 
-Tôi không thể để lộ thông tin quý giá đó quá dễ dàng. Làm vậy không chỉ dấy lên mối nghi ngờ, mà còn biến tôi thành kẻ ngây thơ trước một người luôn coi trọng tri thức hơn mọi thứ trên đời. Và tôi cũng chưa hề quên bức thông điệp bí ẩn tìm thấy trong căn hộ vào ngày đầu tiên. Tôi không thể biết chắc ai là kẻ đã gửi nó, và tôi chỉ hình dung ra một câu hỏi duy nhất mà người ta sẽ chất vấn sau khi tôi thừa nhận mình biết về một Cội Nguồn: Anh đã dùng nó chưa?
+Tôi không thể để lộ thông tin quý giá đó quá dễ dàng. Làm vậy không chỉ dấy lên mối nghi ngờ, mà còn biến tôi thành kẻ ngây thơ trước một người luôn coi trọng tri thức hơn mọi thứ trên đời. Và tôi cũng chưa hề quên bức thông điệp bí ẩn tìm thấy trong căn hộ vào ngày đầu tiên. Tôi không thể biết chắc ai là kẻ đã gửi nó, và tôi chỉ hình dung ra một câu hỏi duy nhất mà người ta sẽ chất vấn sau khi tôi thừa nhận mình biết về một nguồn quặng: Anh đã dùng nó chưa?
 
 “Tôi nghĩ cả hai chúng ta đều hiểu rằng sẽ thật thiếu khôn ngoan nếu tôi chia sẻ điều đó một cách dễ dàng như vậy,” tôi nói. Lời lẽ thốt ra nghe thật lạ lẫm nơi đầu môi. Chúng mang đầy vẻ toan tính chính trị và hoàn toàn không giống con người tôi chút nào. Thật hiếm hoi.
 

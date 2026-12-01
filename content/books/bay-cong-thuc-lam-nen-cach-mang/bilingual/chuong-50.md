@@ -32,7 +32,7 @@
 
 <p class="para-en">The Butcher waves a hand, nonchalant. “It’s a coincidence. Besides, it’s what Rish said next that clarified the whole Chili Control situation. You still want to know about the Source, don’t you?”</p>
 
-<p class="para-vi-sub">Tôi xua tay, tỏ vẻ dửng dưng. “Đó chỉ là sự trùng hợp thôi. Hơn nữa, chính những gì chú Rish nói tiếp theo mới làm sáng tỏ toàn bộ tình hình về món Ớt ma thuật kiểm soát tâm trí. Cô vẫn muốn biết về Cội Nguồn, đúng không?”</p>
+<p class="para-vi-sub">Anh xua tay, tỏ vẻ dửng dưng. “Đó chỉ là sự trùng hợp thôi. Hơn nữa, chính những gì chú Rish nói tiếp theo mới làm sáng tỏ toàn bộ tình hình về món Ớt ma thuật kiểm soát tâm trí. Cô vẫn muốn biết về Cội Nguồn, đúng không?”</p>
 
 <p class="para-en">“If you insist.”</p>
 

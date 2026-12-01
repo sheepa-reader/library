@@ -315,7 +315,9 @@
 
 <p class="para-en">“Not in a hundred years. Common just lived in fear of it. Stayed rooted in place until Ranch became Ranch. Mama used to say that healing is good work. I always agreed, but I don’t think I understood until now. It ain’t good work like you make good food. It’s work that is good. She taught me to heal so that when she needed healing, I could provide care, and so that I could teach others. And then they could teach. So on until everyone could do good by helping each other and teaching.” Cori offered me a surprisingly shy smile, pulling her hair out of her eyes. “I’m rambling.”</p>
 
-<p class="para-vi-sub">“Anh không biết,” tôi thừa nhận. “Cả trăm năm nay rồi không có. Người Thứ Phẩm cứ thế sống trong nỗi sợ hãi nó, cứ chôn chân tại chỗ cho đến khi Ranch trở thành nơi như bây giờ.”</p>
+<p class="para-vi-sub">“Anh không biết,” tôi thừa nhận.
+
+“Cả trăm năm nay rồi không có. Người Thứ Phẩm cứ thế sống trong nỗi sợ hãi nó, cứ chôn chân tại chỗ cho đến khi Ranch trở thành nơi như bây giờ.”</p>
 
 <p class="para-en">As I held her gaze, I reflected on the night I’d invented Emphon Rub. I’d done it because I wanted to help the city. But what had I done to help it since? Though I couldn’t see it, I could feel the weight of the scroll nearby. The smell of freshly baked bread filled my nostrils, reminding me of Shank Stew with my moms, of the fire that I could literally summon from within me to affect change.</p>
 

@@ -47,7 +47,7 @@ Từ phía cuối đám đông, ai đó cất tiếng hô vang câu hát cuối 
 
 Nữ Lưu Trữ Viên ngáp dài một tiếng. “Anh đã tự tâng bốc bản thân xong chưa, hay là còn định nhồi nhét thêm cho tôi đống chuyện nhảm nhí nữa đây? Có lẽ là kể về chuyện họ kiệu anh vào hoàng cung ra sao chăng? Rằng họ tung hô anh là anh hùng, huyền thoại, đấng cứu thế, hoàng tử, cùng bất kỳ thứ dối trá nào mà Vanil đã thuyết phục họ tin vào? Hay là thay vào đó, chúng ta có thể chuyển ngay sang bữa đại tiệc rồi kết thúc câu chuyện này cho xong?”
 
-“Nghe cô có vẻ cay cú đấy,” tôi nhận xét.
+“Nghe cô có vẻ cay cú đấy,” Đồ Tể nhận xét.
 
 “Thứ lỗi cho tôi nhé, ôi Vua Đầu Bếp vĩ đại, làm ơn hãy kể cho tôi nghe anh đã giải phóng tất cả chúng tôi như thế nào đi. Làm ơn làm phước đấy, được chưa nào?”
 

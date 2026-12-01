@@ -34,4 +34,4 @@ Cho cỏ bò cùng tỏi vào chảo, phi đến khi dậy mùi thơm trong kho�
 
 Lấy bít tết ra khỏi lò và để thịt nghỉ 10 phút trước khi dọn lên bàn.
 
-<b>Hiệu ứng Sức bền ma thuật dự kiến:</b> Duy trì trong 6 – 8 giờ.
+<b>Hiệu ứng Sức bền ma thuật dự kiến:</b> Sức bền ma thuật, duy trì trong 6 – 8 giờ.
