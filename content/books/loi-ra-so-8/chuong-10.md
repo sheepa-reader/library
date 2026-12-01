@@ -1,17 +1,16 @@
 # Chương 8: Một Lối Ra Số 8 Khác
 
-“Lần cuối rồi…” 
-Nhìn thấy bảng chỉ dẫn 【Lối ra số 8】, tôi lẩm bẩm.
+<span class="drop-2">“L</span>ần cuối rồi…” <br/>Nhìn thấy bảng chỉ dẫn 【Lối ra số 8】, tôi lẩm bẩm.
 
 Đã bao nhiêu tiếng trôi qua kể từ khi tôi bị dòng sóng thần cuốn đi rồi nhỉ?
 
-Nuốt chửng bởi cơn sóng thần rồi ngất đi, tôi tỉnh lại trong hành lang trắng toát, phẳng lặng như mới. Vẫn là con đường quen thuộc mọi khi, không nước, cũng chẳng có chút mảnh vỡ nào, nhưng quần áo tôi ướt sũng, trong miệng bám đầy cát. Điều đó chứng minh cơn sóng thần vừa rồi tuyệt đối không phải giấc mơ.
+Nuốt chửng bởi cơn sóng thần rồi ngất đi, tôi tỉnh lại, một lần nữa vẫn nằm trong hành lang trắng toát. Vẫn là con đường quen thuộc mọi khi, không nước, cũng chẳng có chút mảnh vỡ nào, nhưng quần áo tôi ướt sũng, trong miệng bám đầy cát. Điều đó chứng minh cơn sóng thần vừa rồi tuyệt đối không phải giấc mơ.
 
 Tôi dáo dác tìm kiếm bóng dáng cậu bé, nhưng dọc cả hành lang chẳng thấy bóng dáng cậu đâu.
 
 Cơn sóng thần vừa rồi chắc chắn là một “dị thường”. Tôi lập tức quay đầu đi ngược lại, nhưng thứ đập vào mắt nơi đó lại là bảng chỉ dẫn 【Lối ra số 0】.
 
-Sự tuyệt vọng khi bị đưa trở lại vạch số không đè nặng tâm trí, nhưng vừa nhìn chiếc bùa vỏ sò nằm trong túi áo, tôi liền xốc lại tinh thần. Đó không phải là giấc mơ. Cuộc gặp gỡ với cậu bé nơi hành lang này là thực, và cả tương lai sắp sửa tới nữa.
+Sự tuyệt vọng khi bị đưa trở lại vạch số không đè nặng tâm trí, nhưng khi sờ thấy chiếc bùa vỏ sò vẫn nằm trong túi áo, tôi liền xốc lại tinh thần. Đó không phải là giấc mơ. Cuộc gặp gỡ với cậu bé nơi hành lang này là thực, và cả tương lai sắp sửa tới nữa.
 
 Việc tôi cứu cậu bé khỏi cơn sóng thần nơi đường hầm ngầm này. Việc đứa con trong bụng cô ấy chào đời. Việc tôi sống như một người cha ở tương lai. Điều gì xảy ra trước, theo trình tự nào, giờ đây tôi không còn biết nữa, và biết đâu tất cả chỉ là những sự kiện ở các thế giới song song. Nhưng tôi tin chắc, chúng đều có mối liên hệ mật thiết. Cuộc đời mà tôi khao khát chỉ có thể nằm ở tận cùng của những lựa chọn chất chồng, sau bao trăn trở dằn vặt suy tính xem nên tiến bước hay quay đầu.
 
@@ -21,23 +20,23 @@ Lạc mất cậu bé, tôi lại đơn độc bắt đầu cuộc tìm kiếm d
 
 Nhưng thế là, cuối cùng cũng tới hồi kết.
 
-Rẽ qua góc ngoặt, hiện ra trước mắt vẫn là hành lang dài trắng toát quen thuộc. Trên trần nhà là bảng hiệu 【← Lối ra 8】.
+Rẽ qua góc ngoặt, hiện ra trước mắt vẫn là hành lang trắng vô tận quen thuộc. Trên trần nhà, bảng hiệu 【<i>↑</i> Lối ra số 8】 đang tỏa sáng.
 
-“Lối ra 8… nha khoa… Escher… văn phòng tư pháp… phòng khám thẩm mỹ…”
+“Nha khoa… triển lãm Escher… văn phòng tư pháp… phòng khám thẩm mỹ…”
 
-Tôi căng mắt quan sát cẩn trọng hơn hẳn mọi khi để xem có “dị thường” nào không. Vừa rẽ qua góc, người đàn ông từ phía đối diện bước lại gần. Vừa quan sát dáng vẻ ông ta, vừa lướt mắt qua tờ áp phích việc làm thu nhập cao và biển phép lịch sự trên tàu điện ngầm, thì tiếng bước chân ở phía sau tôi bỗng dừng hẳn.
+Tôi căng mắt quan sát cẩn trọng hơn hẳn mọi khi để xem có “dị thường” nào không. Vừa rẽ qua góc, tôi thấy ông chú bước lại gần. Vừa quan sát dáng vẻ ông ta, vừa lướt mắt qua tờ áp phích việc làm thêm và biển phép lịch sự trên tàu điện ngầm, thì tiếng bước chân ở phía sau tôi bỗng dừng hẳn.
 
 Thận trọng ngoảnh lại, tôi bắt gặp người đàn ông đang đăm đăm nhìn tôi với nụ cười tựa như dán một chiếc mặt nạ cao su lên mặt.
 
-Đó là một “dị thường” mang lại cảm giác hoài niệm lạ kỳ.
+Đó là một “dị thường” quen thuộc.
 
 “Một mình sao? Có ai ở đó à?”
 
-Khi gặp cậu bé, đáp lại câu hỏi của tôi, cậu đã chỉ tay về phía người đàn ông trung niên. Lúc ấy, tôi đã trót thốt lên rằng “ông ta không còn là con người nữa”. Thế nhưng biết đâu, ông ấy cũng từng có khoảng thời gian giống như tôi, giằng xé giãy giụa tìm đường thoát khỏi nơi này, vật lộn đối mặt với tội lỗi của bản thân trong đớn đau dằn vặt. Có lẽ cậu bé đã nhìn thấy ông ấy khi ông vẫn còn là “con người”. Nếu vậy, ranh giới giữa tôi và ông ấy chỉ mỏng tựa sợi chỉ. Tôi cũng có thể bị nuốt chửng vào đường hầm ngầm này, mang số phận bước đi vô định như một robot được lập trình sẵn.
+Khi gặp cậu bé, đáp lại câu hỏi của tôi, cậu đã chỉ tay về phía ông chú. Lúc ấy, tôi đã trót thốt lên rằng “ông ta hầu như không còn là con người nữa”. Nhưng có lẽ tôi đã lầm. Biết đâu, ông ấy cũng từng có khoảng thời gian giống như tôi, giằng xé giãy giụa tìm đường thoát khỏi nơi này, vật lộn đối mặt với tội lỗi của bản thân trong đớn đau dằn vặt. Có lẽ cậu bé đã nhìn thấy ông ấy khi ông vẫn còn là “con người”. Nếu vậy, ranh giới giữa tôi và ông ấy chỉ mỏng tựa sợi chỉ. Tôi cũng có thể bị nuốt chửng vào đường hầm ngầm này, mang số phận bước đi vô định như một robot được lập trình sẵn.
 
 “Là dị thường… đúng không ông?”
 
-Tôi cất tiếng hỏi người đàn ông trung niên đang đăm đăm nhìn mình với nụ cười đông cứng.
+Tôi cất tiếng hỏi ông chú đang đăm đăm nhìn mình với nụ cười đông cứng.
 
 Tròng mắt đen của ông ấy hoàn toàn mất tiêu cự, không thể hé lộ chút cảm xúc nào. Tôi đăm đăm nhìn sâu vào màn đen thăm thẳm đó. Nơi sâu thẳm nhất, tôi thoáng thấy một vệt sáng mờ ảo. Giữa vùng sáng ấy, hai chú chim đang vỗ cánh bay đi. Phải chăng đây chính là khung cảnh cuối cùng ông ấy nhìn thấy với tư cách một “con người”? Biết đâu ông ấy vẫn đang miệt mài bước đi, mang theo giấc mơ về thế giới ngập tràn ánh sáng tươi đẹp bên ngoài.
 
@@ -51,15 +50,11 @@ Nếu có thể bước ra từ 【Lối ra số 8】, tôi muốn thoát khỏi
 
 Trước khi ngoặt qua góc đường, tôi ngoảnh đầu nhìn lại.
 
-Dưới tấm biển 【← Lối ra 8】 hắt lên ánh sáng vàng rực, người đàn ông trung niên vẫn đứng đó, nụ cười rạng rỡ đọng nguyên trên môi.
+Dưới tấm biển 【↑ Lối ra số 8】 hắt lên ánh sáng vàng rực, ông chú vẫn đứng đó, nụ cười toe toét đông cứng vẫn đọng nguyên trên mặt.
 
 “Tạm biệt.”
 
 Nhìn nụ cười ấy, dâng tràn trong tôi một làn sóng dội cay sống mũi. Đã bao lần tôi và ông ấy lướt qua nhau nơi này? Có lẽ trong đời, tôi sẽ chẳng bao giờ chạm mặt một người nhiều lần đến thế nữa. Trong hành lang ngầm trắng xóa vắng lặng này, tôi mới bàng hoàng nhận ra, sự hiện diện của ông ấy từ bao giờ đã trở thành điểm tựa tâm hồn duy nhất của tôi.
-
-“Cảm ơn ông.”
-
-Cùng lời thì thầm trào dâng, tôi vẫy tay thật mạnh về phía ông ấy.
 
 Rồi tôi bước qua góc ngoặt.
 
@@ -71,7 +66,7 @@ Bởi lẽ hiện ra trước mắt không phải là cầu thang đi lên, mà 
 
 Đây là “dị thường”, hay chính là lối ra thực sự?
 
-Không thể suy đoán, tôi ngập ngừng do dự ghé mắt nhìn xuống lối cầu thang.
+Không thể suy đoán, tôi ngập ngừng, đi tới đi lui, ghé mắt nhìn xuống lối cầu thang tối mờ.
 
 “Phải làm sao đây…”
 
@@ -89,23 +84,23 @@ Dần dần, tiếng ríp của máy soát vé, tiếng đoàn tàu ngầm rầm
 
 Liệu từ đây, họ có bước vào vòng lặp vô tận của con đường ngầm ấy? Ở nơi đó, họ sẽ đối mặt với những “dị thường” nào, phải soi chiếu những tội lỗi gì? Liệu họ có thể chạm tới 【Lối ra số 8】? Hay tất cả chỉ là một mê cung mà một mình tôi từng lỡ chân lạc lối?
 
-Tôi rút chiếc tai nghe từ trong túi, lần lượt đeo vào tai phải rồi tai trái, bấm số gọi cho người yêu. Bước qua cửa soát vé, tôi thả từng bước xuống dãy cầu thang dài dẫn xuống sân ga. Ba tiếng tút, bốn tiếng tút, năm tiếng tút… Tiếng chuông kéo dài vô vọng, cô ấy vẫn không nhấc máy. Sân ga dần hiện ra trước mắt. Sáu tiếng tút, bảy tiếng tút. Hòa cùng giai điệu bản *Boléro*, đoàn tàu điện ngầm trượt bánh lao vào sân ga. Tôi tắt máy, bước vào toa tàu.
+Tôi rút chiếc tai nghe từ trong túi, lần lượt đeo vào tai phải rồi tai trái, bấm số gọi cho người yêu. Bước qua cửa soát vé, tôi thả từng bước xuống dãy cầu thang dài dẫn xuống sân ga. Ba tiếng tút, bốn tiếng tút, năm tiếng tút… Tiếng chuông kéo dài vô vọng, cô ấy vẫn không nhấc máy. Sân ga dần hiện ra trước mắt. Sáu tiếng tút, bảy tiếng tút. Hòa cùng giai điệu bản <i>Boléro</i>, đoàn tàu điện ngầm trượt bánh lao vào sân ga. Tôi tắt máy, bước vào toa tàu.
 
-Lách qua đám đông chật nêm, tôi nắm lấy thanh tay vịn trước cánh cửa đối diện. Giai điệu *Boléro* lại vang lên, đoàn tàu bắt đầu chuyển động rời ga. Khi tàu lao vào đường hầm tối om, tôi mở ứng dụng nhắn tin.
+Lách qua đám đông chật nêm, tôi nắm lấy thanh tay vịn trước cánh cửa đối diện. Giai điệu <i>Boléro</i> lại vang lên, đoàn tàu bắt đầu chuyển động rời ga. Khi tàu lao vào đường hầm tối om, tôi mở ứng dụng nhắn tin.
 
-“Anh tính sao đây?”
+<i>“Tính sao đây?”</i>
 
-Dòng tin nhắn của cô ấy đập xé tan khoảng lặng. Đang lúng túng chưa biết đáp lại thế nào, mắt vẫn đăm đăm dán vào màn hình, tôi chợt nghe thấy tiếng khóc xé lòng tựa như tiếng trẻ sơ sinh cất tiếng chào đời.
+Dòng tin nhắn của cô ấy sáng lên trên màn hình. Đang lúng túng chưa biết đáp lại thế nào, mắt vẫn đăm đăm dán vào màn hình, tôi chợt nghe thấy tiếng khóc xé lòng tựa như tiếng trẻ sơ sinh cất tiếng chào đời.
 
 Tôi tháo tai nghe, ngoảnh mặt về phía phát ra âm thanh. Nơi hàng ghế ưu tiên, một đứa bé đang gào khóc nức nở trong lòng người mẹ tiều tụy. Toàn bộ toa tàu ngầm chật ních người, nhưng những hành khách đang bám tay nắm hay cột vịn đều cúi gằm mặt dán mắt vào màn hình điện thoại, bất động dửng dưng như thể tiếng khóc ấy hoàn toàn không tồn tại.
 
-“Ồn ào chết đi được!”
+“Bắt cái thứ đó im đi!”
 
 Tôi bất giác rụt cổ. Thận trọng ngoảnh lại nhìn về phía tiếng quát, tôi thấy một người đàn ông mặc âu phục đứng đối diện hai mẹ con đang lớn tiếng quát tháo. Anh ta hất mái tóc bù xù, lắc lư cơ thể mệt mỏi trong bộ âu phục nhàu nhĩ rồi tiếp tục gào lên.
 
-“Bộ không thấy làm phiền người khác hả!? Khỉ thật… Đã làm mẹ thì mau bắt nó nín đi chứ!”
+“Ai cũng phát ngán vì nó rồi! Đã làm mẹ thì mau bắt nó nín đi chứ!”
 
-Tôi bất giác trừng lớn mắt. Đây là một giấc mơ, hay lại là một “dị thường” xuất hiện giữa hiện thực? Cảm giác lặp đi lặp lại này vượt xa khái niệm *déjà vu*. Máu trong người như rút sạch, tôi quay phắt mặt nhìn thẳng về phía trước.
+Tôi bất giác trừng lớn mắt. Đây là một giấc mơ, hay lại là một “dị thường” xuất hiện giữa hiện thực? Cảm giác lặp đi lặp lại này vượt xa khái niệm <i>déjà vu</i>. Máu trong người như rút sạch, tôi quay lại nhìn về phía cửa sổ.
 
 Tấm kính cửa sổ toa tàu phản chiếu khuôn mặt tôi đang cầm chiếc tai nghe màu trắng trên tay. Làn da tái nhợt vô thần, đôi môi khô nứt, và dưới đôi mắt đỏ ngầu hằn sâu những quầng thâm dày.
 
@@ -121,14 +116,14 @@ Gương mặt đăm đăm nhìn vào màn đêm ngoài cửa sổ tàu lại ph�
 
 Nơi này là thực tại không có lối thoát, hay là cánh cổng dẫn đến tương lai?
 
-Tiếng tàu chạy rầm rập tựa như nhịp phách của bản *Boléro*, dội thẳng vào màng nhĩ. Dù lặp đi lặp lại, nó vẫn đang cuồn cuộn leo dốc, tiến dần lên phía trên.
+Tiếng tàu chạy rầm rập tựa như nhịp phách của bản <i>Boléro</i>, dội thẳng vào màng nhĩ. Dù lặp đi lặp lại, nó vẫn đang cuồn cuộn leo dốc, tiến dần lên phía trên.
 
 “Không được bỏ sót bất kỳ dị thường nào.”
 
 Lẩm bẩm câu đó, tôi trân trân nhìn vào chính hình bóng của mình mà bấy lâu nay tôi vẫn vờ như không thấy, nén lại cơn ho chực trào nơi cổ họng rồi hít một hơi thật sâu.
 
-“Phải rời khỏi đây từ Lối Ra Số 8.”
+“Phải rời khỏi đây từ Lối ra số 8.”
 
-Lách qua đám đông hành khách chật nêm, tôi lao thẳng đến chỗ người đàn ông đang quát tháo rồi giơ tay ra chắn trước mặt đứa trẻ.
+Lách qua đám đông hành khách chật nêm, tôi lao thẳng đến chỗ người đàn ông đang quát tháo
 
 EXIT

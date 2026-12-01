@@ -1,7 +1,6 @@
 # Chương 6: Biển
 
-Tôi đưa tay che ánh mặt trời chói chang. 
-Qua kẽ năm ngón tay, những vệt sáng vàng óng rọi thẳng xuống.
+<span class="drop-2">T</span>ôi đưa tay che ánh mặt trời chói chang. <br/>Qua kẽ năm ngón tay, những vệt sáng vàng óng rọi thẳng xuống.
 
 Từ bên cạnh vang lên tiếng cười.
 
@@ -9,7 +8,7 @@ Từ bên cạnh vang lên tiếng cười.
 
 Quay sang nhìn, cô ấy đang đứng ngay bên cạnh.
 
-Người yêu tôi trao nụ cười dịu dàng về phía tôi. Mùi mặn mòi của biển xộc vào mũi, nhắc nhở tôi rằng đây là bờ biển. Trên bãi cát thoai thoải phản chiếu bầu trời, tôi và cô ấy đứng sóng vai bên nhau.
+Người yêu tôi trao nụ cười dịu dàng về phía tôi. Mùi mặn mòi của biển xộc vào mũi, nhắc nhở tôi rằng đây là bờ biển. Tôi và cô ấy đứng sóng vai bên nhau trên bãi cát thoai thoải, mặt nước phản chiếu bầu trời như tấm gương.
 
 Theo hướng mắt tôi là bóng dáng một đứa trẻ đang đùa nghịch bên mép nước. Là bé gái hay bé trai nhỉ? Gương mặt ấy chìm trong ánh ngược sáng gắt nên không thể thấy rõ. Mặt nước hứng lấy ánh mặt trời, lấp lánh như những lớp vảy cá.
 
@@ -17,7 +16,7 @@ Theo hướng mắt tôi là bóng dáng một đứa trẻ đang đùa nghịch
 
 Bóng dáng đứa trẻ vẫy tay về phía tôi.
 
-Gọi bố… là đang gọi mình sao? Trong cơn bối rối, tôi nhìn sang cô ấy đứng bên cạnh.
+Gọi bố… là đang gọi <i>mình</i> sao? Trong cơn bối rối, tôi nhìn sang cô ấy đứng bên cạnh.
 
 “Tính sao đây anh?”
 
@@ -29,7 +28,7 @@ Khi tôi nặn ra một nụ cười đầy hoang mang, cô ấy ghé sát thì 
 
 “Đi chứ? Hay không đi?”
 
-Quả nhiên trong thế giới này, tôi chính là bố. Vẫn chìm trong cơn bối rối khi ngắm nhìn cô ấy, đứa trẻ vừa nhặt thứ gì đó trên bãi cát bỗng lon ton chạy về phía chúng tôi.
+Quả nhiên trong thế giới này, tôi chính là bố. Vẫn chìm trong cơn bối rối khi nhìn cô ấy, đứa trẻ cầm thứ gì đó bằng cả hai tay bỗng lon ton chạy về phía chúng tôi.
 
 “Mẹ ơi, nhìn này.”
 
@@ -43,7 +42,7 @@ Cô ấy mỉm cười nhìn chiếc vỏ ốc rồi gợi ý.
 
 Đứa trẻ giơ chiếc vỏ ốc lên cho tôi xem với nụ cười rạng rỡ như muốn nói rằng nó cực kỳ thích ý tưởng đó.
 
-“Bùa hộ mệnh của bố này!”
+“Bố ơi, nhìn này! Bùa hộ mệnh của con này!”
 
 Tôi ngồi thụp xuống, nhìn thẳng vào khuôn mặt của đứa trẻ.
 
@@ -51,11 +50,11 @@ Thứ hiện ra trước mắt tôi chính là đôi mắt trong veo, thẳng th
 
 “Ơ…?”
 
-Tôi chết sững trước hình bóng đứa con trai hiện diện ngay trước mắt. Đây là tương lai tôi từng thấy khi bị dòng nước cuốn đi ở lối đi ngầm, hay là…
+Tôi không thốt nên lời. Đây có thực sự là con trai tôi không? Đây là tương lai tôi từng thấy sau khi bị sóng cuốn đi trong lối đi ngầm ấy, hay là một điều hoàn toàn khác?
 
-Tôi bất chợt nhớ đến câu chuyện ‘Giấc mộng hồ điệp’ của Trang Tử từng đọc ở ngôi trường trung học bên bờ biển ngày trước. Ông từng mơ mình là một con bướm chao đảo dập dờn. Đến khi tỉnh giấc mà vẫn chưa biết mình là ai, ông chẳng thể phân biệt nổi liệu mình mơ hóa thành bướm, hay con bướm đang mơ thấy mình.
+Tôi bất chợt nhớ đến câu chuyện ‘Giấc mộng hồ điệp’ của Trang Tử từng đọc ở ngôi trường trung học bên bờ biển ngày trước. Ông từng mơ mình là một con bướm chao đảo dập dờn bay lượn giữa không trung, tự do nhẹ nhàng, hoàn toàn không biết mình là con người. Đến khi tỉnh giấc mà vẫn chưa biết mình là ai, ông chẳng thể phân biệt nổi liệu mình mơ hóa thành bướm, hay con bướm đang mơ thấy mình.
 
-“Tính sao đây?” Câu hỏi của người yêu về đứa con của mình, về tương lai mà tôi đã chọn, phải chăng giờ đây đang thực sự hiện hữu ngay trước mắt?
+“Tính sao đây?” cô ấy từng hỏi tôi. Và giờ đây, tương lai mà tôi đã chọn đang đứng hiện hữu ngay trước mắt tôi.
 
 Lẽ ra tôi phải đang chứng kiến tương lai, vậy mà cảm giác hoài niệm ấy lại xa xôi tựa thuở nào, khiến nước mắt tôi chực trào.
 
@@ -73,7 +72,7 @@ Hóa ra, tôi đã từng gặp đứa trẻ này.
 
 Bỏ mặc tôi vẫn đang nhòe lệ, con trai quay trở lại mép nước.
 
-“Bố này, bình tĩnh lại đi chứ.”
+“Anh này, anh có sao không?” cô ấy hỏi khẽ.
 
 Vừa đứng dậy vừa lau nước mắt bằng tay áo sơ mi, cô ấy nắm lấy cánh tay tôi.
 
@@ -81,7 +80,7 @@ Vừa đứng dậy vừa lau nước mắt bằng tay áo sơ mi, cô ấy nắ
 
 “Anh sao thế?”
 
-“Lắm lúc, anh chẳng còn biết nữa.”
+“Lắm lúc, anh chỉ thấy mình lạc lối.”
 
 Cô ấy cười trừ.
 
@@ -97,7 +96,7 @@ Tiếng đùa nghịch của cậu bé bên mép nước hòa lẫn vào tiếng
 
 Đứng bên cạnh tôi, cô ấy hướng ánh mắt trìu mến về phía con trai rồi nói tiếp.
 
-“Rồi sẽ có lúc, thằng bé cũng sẽ bảo vệ anh.”
+Với một nụ cười thoáng qua, cô ấy nói tiếp: “Rồi sẽ có lúc, thằng bé cũng sẽ bảo vệ anh.”
 
 Lời nói nghe tựa như một “lời tiên tri về quá khứ”. Tôi bảo vệ thằng bé, và thằng bé cũng sẽ bảo vệ tôi.
 
@@ -121,6 +120,6 @@ Một con sóng lớn ập vào chân chúng tôi. Bọt nước bắn tung tóe
 
 “Á, nguy hiểm!”
 
-Theo phản xạ, tôi luồn hai tay vào nách thằng bé, dồn lực bám chắc gót chân xuống nền cát rồi nhấc bổng nó lên thật cao.
+Theo phản xạ, tôi luồn hai tay vào nách thằng bé, ghì chặt các ngón chân xuống nền cát rồi nhấc bổng nó lên thật cao.
 
 Đôi chân nhỏ bé của thằng bé rời khỏi mặt nước, bay vút lên thoát khỏi những ngọn sóng bạc đầu đang chồm tới. Cơ thể đứa trẻ mà tôi nhấc bổng lên dần tan hòa vào vòng hào quang rực rỡ của vầng thái dương vàng óng.

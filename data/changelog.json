@@ -1,5 +1,93 @@
 [
   {
+    "id": "log-20261201-06",
+    "timestamp": "2026-12-01T12:18:00+07:00",
+    "bookId": "loi-ra-so-8",
+    "bookTitle": "Lối Ra Số 8",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Cập nhật bản hiệu chỉnh mới nhất tác phẩm Lối Ra Số 8 (Genki Kawamura)",
+    "description": "Đồng bộ trọn bộ 11 chương đọc trực tuyến, hệ thống hình ảnh minh họa và file tải EPUB chính thức của Lối Ra Số 8 (8番出口 / The Exit 8 - Genki Kawamura) khớp hoàn toàn với phiên bản vừa được rà soát và hiệu đính."
+  },
+  {
+    "id": "log-20261201-05",
+    "timestamp": "2026-12-01T12:10:00+07:00",
+    "bookId": "mam-mong-tha-hoa",
+    "bookTitle": "Mầm Mống Tha Hóa",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Kiểm định đối chiếu & sửa lỗi toàn diện tác phẩm Mầm Mống Tha Hóa (Robert Jackson Bennett)",
+    "description": "Chuẩn hóa bản dịch, dấu câu, cấu trúc điều hướng và file EPUB của tác phẩm Mầm Mống Tha Hóa (A Drop of Corruption - Robert Jackson Bennett) cùng hệ thống đọc trực tuyến."
+  },
+  {
+    "id": "log-20261201-04",
+    "timestamp": "2026-12-01T10:25:00+07:00",
+    "bookId": "dom-lua-trong-bong-dem",
+    "bookTitle": "Đốm Lửa Trong Bóng Đêm",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Kiểm định đối chiếu & sửa lỗi toàn diện tác phẩm Đốm Lửa Trong Bóng Đêm (Stacy Willingham)",
+    "description": "Sửa lỗi dịch thuật, chuẩn hóa hệ thống chú thích và cấu trúc EPUB của tác phẩm Đốm Lửa Trong Bóng Đêm (A Flicker in the Dark - Stacy Willingham) trên cả bản tải về và đọc trực tuyến."
+  },
+  {
+    "id": "log-20261201-03",
+    "timestamp": "2026-12-01T09:30:00+07:00",
+    "bookId": "duong-ve-mien-diu-em",
+    "bookTitle": "Đường Về Miền Dịu Êm",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Kiểm định song ngữ & đồng bộ toàn diện tác phẩm Đường Về Miền Dịu Êm (Annie Hartnett)",
+    "description": "Cập nhật và đồng bộ trọn vẹn bản đọc trực tuyến tiếng Việt, đọc song ngữ Anh-Việt cùng file tải EPUB (bản thường và bản song ngữ) của Đường Về Miền Dịu Êm (The Road to Tender Hearts - Annie Hartnett)."
+  },
+  {
+    "id": "log-20261201-02",
+    "timestamp": "2026-12-01T09:03:00+07:00",
+    "bookId": "tam-huong-vi-cua-su-phan-boi",
+    "bookTitle": "Tám Hương Vị Của Sự Phản Bội",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Kiểm định song ngữ & đồng bộ toàn diện tác phẩm Tám Hương Vị Của Sự Phản Bội (Ryan Rose)",
+    "description": "Rà soát sửa lỗi và đồng bộ hoàn chỉnh bản đọc trực tuyến tiếng Việt, đọc song ngữ Anh-Việt cùng file tải EPUB (bản thường và bản song ngữ) của Tám Hương Vị Của Sự Phản Bội (Eight Tastes of Treachery - Ryan Rose)."
+  },
+  {
+    "id": "log-20261201-01",
+    "timestamp": "2026-12-01T08:39:00+07:00",
+    "bookId": "bay-cong-thuc-lam-nen-cach-mang",
+    "bookTitle": "Bảy Công Thức Làm Nên Cách Mạng",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Hiệu đính & đồng bộ song ngữ tác phẩm Bảy Công Thức Làm Nên Cách Mạng (Ryan Rose)",
+    "description": "Cập nhật trọn bộ 75 chương đọc trực tuyến tiếng Việt, đọc song ngữ Anh-Việt cùng file tải EPUB (bản thường và bản song ngữ) của tác phẩm Bảy Công Thức Làm Nên Cách Mạng (Seven Recipes for Revolution - Ryan Rose)."
+  },
+  {
+    "id": "log-20261130-08",
+    "timestamp": "2026-11-30T21:39:00+07:00",
+    "bookId": "chiec-chen-hoen-o",
+    "bookTitle": "Chiếc Chén Hoen Ố",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Kiểm định & hiệu đính câu chữ tác phẩm Chiếc Chén Hoen Ố (Robert Jackson Bennett)",
+    "description": "Rà soát sửa lỗi diễn đạt, thuật ngữ và đồng bộ bản đọc trực tuyến tiếng Việt cùng file tải EPUB của tác phẩm Chiếc Chén Hoen Ố (The Tainted Cup - Robert Jackson Bennett)."
+  },
+  {
+    "id": "log-20261130-07",
+    "timestamp": "2026-11-30T15:55:00+07:00",
+    "bookId": "su-sup-do-cua-thap-babel",
+    "bookTitle": "Sự Sụp Đổ Của Tháp Babel",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Hiệu chỉnh bản dịch & ra mắt song ngữ tác phẩm Sự Sụp Đổ Của Tháp Babel (Josiah Bancroft)",
+    "description": "Cập nhật trọn bộ 71 chương đọc trực tuyến tiếng Việt (bổ sung Hồi kết), đồng bộ bản đọc song ngữ Anh-Việt cùng cả hai phiên bản EPUB tải về của Sự Sụp Đổ Của Tháp Babel (The Fall of Babel - Josiah Bancroft)."
+  },
+  {
     "id": "log-20261130-04",
     "timestamp": "2026-11-30T12:35:00+07:00",
     "bookId": "vua-phu-kieu",
@@ -42,6 +130,28 @@
     "badgeClass": "badge-chapter",
     "title": "Rà soát sửa lỗi toàn diện bản dịch & đồng bộ song ngữ tác phẩm Senlin: Vượt Tháp",
     "description": "Cập nhật trọn bộ 50 chương đọc trực tuyến tiếng Việt, đọc song ngữ Anh-Việt cùng file tải về EPUB (bản thường và bản song ngữ) của tác phẩm Senlin: Vượt Tháp (Senlin Ascends - Josiah Bancroft) theo phiên bản vừa được hiệu đính và sửa lỗi toàn diện."
+  },
+  {
+    "id": "log-20261130-06",
+    "timestamp": "2026-11-30T08:05:00+07:00",
+    "bookId": "tam-tru-noi-dia-nguc",
+    "bookTitle": "Tạm Trú Nơi Địa Ngục",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Kiểm định song ngữ & đồng bộ toàn diện tác phẩm Tạm Trú Nơi Địa Ngục (Steven L. Peck)",
+    "description": "Rà soát sửa lỗi và đồng bộ bản đọc trực tuyến tiếng Việt, đọc song ngữ Anh-Việt cùng file tải EPUB (bản thường và bản song ngữ) của Tạm Trú Nơi Địa Ngục (A Short Stay in Hell - Steven L. Peck)."
+  },
+  {
+    "id": "log-20261130-05",
+    "timestamp": "2026-11-30T07:15:00+07:00",
+    "bookId": "toi-nguoi-chua-tung-biet-toi-dan-ong",
+    "bookTitle": "Tôi, Người Chưa Từng Biết Tới Đàn Ông",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Kiểm định song ngữ & đồng bộ toàn diện tác phẩm Tôi, Người Chưa Từng Biết Tới Đàn Ông (Jacqueline Harpman)",
+    "description": "Rà soát sửa lỗi và đồng bộ bản đọc trực tuyến tiếng Việt, đọc song ngữ Anh-Việt cùng file tải EPUB (bản thường và bản song ngữ) của Tôi, Người Chưa Từng Biết Tới Đàn Ông (I Who Have Never Known Men - Jacqueline Harpman)."
   },
   {
     "id": "log-20261129-06",
@@ -319,17 +429,6 @@
     "description": "Chính thức ra mắt độc giả tiểu thuyết 'Đường Về Miền Dịu Êm' (The Road to Tender Hearts) của nữ nhà văn Annie Hartnett trọn vẹn 53 chương cùng Lời đề từ, Bối cảnh và Lời cảm ơn. Hỗ trợ đầy đủ trải nghiệm đọc đơn ngữ tiếng Việt chuẩn biên tập và song ngữ Anh - Việt đối chiếu chuẩn xác 1-1 từng đoạn văn, tải trọn vẹn 2 bản EPUB chất lượng cao."
   },
   {
-    "id": "log-20261115-02",
-    "timestamp": "2026-11-15T19:47:00+07:00",
-    "bookId": "mam-mong-tha-hoa",
-    "bookTitle": "Mầm Mống Tha Hóa (A Drop of Corruption)",
-    "type": "chapter_update",
-    "typeName": "Cập nhật Ebook",
-    "badgeClass": "badge-chapter",
-    "title": "Cập nhật nội dung Chương 45 & đồng bộ lại file EPUB tải về",
-    "description": "Hiệu chỉnh, hoàn thiện biên dịch và cấu trúc văn bản Chương 45 cuốn Mầm Mống Tha Hóa trên web reader, đồng thời đóng gói và đồng bộ lại file EPUB tiếng Việt tải về mới nhất."
-  },
-  {
     "id": "log-20261115-01",
     "timestamp": "2026-11-15T21:30:00+07:00",
     "bookId": "su-sup-do-cua-thap-babel",
@@ -339,6 +438,17 @@
     "badgeClass": "badge-book",
     "title": "Phát hành Tập 4 (Hồi kết) - Biên Niên Sử Tháp Babel",
     "description": "Chính thức hoàn thành và phát hành trọn vẹn 70 chương của Tập 4 'Sự Sụp Đổ Của Tháp Babel' (The Fall of Babel) của Josiah Bancroft. Khép lại hành trình kỳ vĩ của Thomas Senlin và thủy thủ đoàn tàu State of Art."
+  },
+  {
+    "id": "log-20261115-02",
+    "timestamp": "2026-11-15T19:47:00+07:00",
+    "bookId": "mam-mong-tha-hoa",
+    "bookTitle": "Mầm Mống Tha Hóa (A Drop of Corruption)",
+    "type": "chapter_update",
+    "typeName": "Cập nhật Ebook",
+    "badgeClass": "badge-chapter",
+    "title": "Cập nhật nội dung Chương 45 & đồng bộ lại file EPUB tải về",
+    "description": "Hiệu chỉnh, hoàn thiện biên dịch và cấu trúc văn bản Chương 45 cuốn Mầm Mống Tha Hóa trên web reader, đồng thời đóng gói và đồng bộ lại file EPUB tiếng Việt tải về mới nhất."
   },
   {
     "id": "log-20261114-02",
