@@ -1,5 +1,180 @@
 [
   {
+    "id": "mot-con-them-khat",
+    "title": "Một Cơn Thèm Khát",
+    "originalTitle": "A Certain Hunger",
+    "author": "Chelsea G. Summers",
+    "authorId": "chelsea-g-summers",
+    "translator": "Sheepa",
+    "year": 2026,
+    "category": "Kinh Dị • Tâm Lý • Đen Tối • Trào Phúng",
+    "tags": [
+      "Kinh Dị",
+      "Tâm Lý",
+      "Đen Tối",
+      "Trào Phúng"
+    ],
+    "genres": [
+      "Kinh Dị",
+      "Tâm Lý",
+      "Đen Tối",
+      "Trào Phúng"
+    ],
+    "status": "completed",
+    "statusText": "Hoàn thành",
+    "cover": "content/books/mot-con-them-khat/cover.jpg",
+    "icon": "public/icons/glyph_sheep_love_book.png",
+    "description": "“Có những cơn đói không bao giờ được lấp đầy bằng bánh mì, rượu vang hay một bàn tiệc sang trọng — mà chỉ thỏa mãn khi người đàn bà sành ăn ấy nếm được hương vị của kẻ đã bóp nghẹt trái tim mình.”\n\nGiữa thế giới ẩm thực tinh tế, quyến rũ và đầy dục vọng của A Certain Hunger, nhà phê bình ẩm thực Dorothy Daniels không chỉ đánh giá từng thớ thịt, từng lớp sốt hay từng giọt rượu — cô biến chính những người đàn ông đi qua đời mình thành những \"món ăn\" đặc biệt nhất. Cuốn tiểu thuyết của Chelsea G. Summers là một lời tự thú lạnh lùng, sắc sảo và khiêu khích, nơi sự sành ăn tột bậc hòa quyện với bản năng săn mồi của một kẻ sát nhân hàng loạt không chút hối lỗi.",
+    "downloads": {
+      "epub": "content/downloads/mot-con-them-khat.epub",
+      "pdf": "",
+      "bilingual": "content/downloads/mot-con-them-khat-song-ngu.epub",
+      "bilingualEpub": "content/downloads/mot-con-them-khat-song-ngu.epub"
+    },
+    "hasBilingual": true,
+    "publishedAt": "2026-12-02",
+    "rating": {
+      "score": 3.68,
+      "count": "75.6k"
+    },
+    "awards": [
+      "Đề cử The Strand Critics Awards (2021) — Tiểu thuyết đầu tay xuất sắc nhất (Best Debut Novel)",
+      "Danh sách rút gọn (Shortlist) VCU Cabell First Novelist Award (2021)"
+    ],
+    "downloadCountstart": 50,
+    "downloadCount": 50,
+    "chapters": [
+      {
+        "id": "chuong-1",
+        "title": "Chương 1: Thức uống hồi sinh xác chết số 2",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-1.md"
+      },
+      {
+        "id": "chuong-2",
+        "title": "Chương 2: Củ cải vàng nướng",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-2.md"
+      },
+      {
+        "id": "chuong-3",
+        "title": "Chương 3: Khoai Tây Chiên",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-3.md"
+      },
+      {
+        "id": "chuong-4",
+        "title": "Chương 4: Tofu",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-4.md"
+      },
+      {
+        "id": "chuong-5",
+        "title": "Chương 5: Jolly Time",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-5.md"
+      },
+      {
+        "id": "chuong-6",
+        "title": "Chương 6: Bánh mì kẹp lòng bò Lampredotto",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-6.md"
+      },
+      {
+        "id": "chuong-7",
+        "title": "Chương 7: Nấm truffle",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-7.md"
+      },
+      {
+        "id": "chuong-8",
+        "title": "Chương 8: Thăn mông nướng",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-8.md"
+      },
+      {
+        "id": "chuong-9",
+        "title": "Chương 9: Bánh mì chuối",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-9.md"
+      },
+      {
+        "id": "chuong-10",
+        "title": "Chương 10: Bánh tart sung và chanh",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-10.md"
+      },
+      {
+        "id": "chuong-11",
+        "title": "Chương 11: Món lưỡi hầm ô liu",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-11.md"
+      },
+      {
+        "id": "chuong-12",
+        "title": "Chương 12: Thức ăn ủ chua",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-12.md"
+      },
+      {
+        "id": "chuong-13",
+        "title": "Chương 13: Ức và Sách bò",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-13.md"
+      },
+      {
+        "id": "chuong-14",
+        "title": "Chương 14: Bít tết",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-14.md"
+      },
+      {
+        "id": "chuong-15",
+        "title": "Chương 15: Tôm Địa Trung Hải",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-15.md"
+      },
+      {
+        "id": "chuong-16",
+        "title": "Chương 16: Súp",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-16.md"
+      },
+      {
+        "id": "chuong-17",
+        "title": "Chương 17: Vịt",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-17.md"
+      },
+      {
+        "id": "chuong-18",
+        "title": "Chương 18: Hot Dog",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-18.md"
+      },
+      {
+        "id": "chuong-19",
+        "title": "Chương 19: Baked Alaska",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-19.md"
+      },
+      {
+        "id": "chuong-20",
+        "title": "Lời cảm ơn",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-20.md",
+        "noDropcap": true
+      },
+      {
+        "id": "chuong-21",
+        "title": "Chú thích",
+        "part": "",
+        "path": "content/books/mot-con-them-khat/chuong-21.md",
+        "noDropcap": true
+      }
+    ]
+  },
+  {
     "id": "dua-con-cam-ky",
     "title": "Đứa Con Cấm Kỵ",
     "originalTitle": "禁忌の子 (Kinki no Ko - Forbidden Child)",

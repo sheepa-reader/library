@@ -290,5 +290,19 @@
     "notableWorks": [
       "Đứa Con Cấm Kỵ (禁忌の子)"
     ]
+  },
+  {
+    "id": "chelsea-g-summers",
+    "name": "Chelsea G. Summers",
+    "country": "Hoa Kỳ",
+    "birthYear": "",
+    "genres": [
+      "Kinh Dị",
+      "Tâm Lý",
+      "Trào Phúng",
+      "Đen Tối"
+    ],
+    "bio": "Chelsea G. Summers — cây bút phê bình văn hóa, ẩm thực và xã hội người Mỹ; A Certain Hunger là tiểu thuyết đầu tay gây tiếng vang mạnh mẽ nhờ sự giao thoa táo bạo giữa ẩm thực, dục vọng và tâm lý tội phạm.",
+    "avatar": "public/authors/chelsea-g-summers.png"
   }
 ]
