@@ -1,0 +1,2 @@
+# Sự Thật
+*TRUTH*

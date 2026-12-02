@@ -304,5 +304,18 @@
     ],
     "bio": "Chelsea G. Summers — cây bút phê bình văn hóa, ẩm thực và xã hội người Mỹ; A Certain Hunger là tiểu thuyết đầu tay gây tiếng vang mạnh mẽ nhờ sự giao thoa táo bạo giữa ẩm thực, dục vọng và tâm lý tội phạm.",
     "avatar": "public/authors/chelsea-g-summers.png"
+  },
+  {
+    "id": "daniel-kraus",
+    "name": "Daniel Kraus",
+    "country": "Hoa Kỳ",
+    "birthYear": "1975",
+    "genres": [
+      "Kinh Dị",
+      "Sinh Tồn",
+      "Tâm Lý"
+    ],
+    "bio": "Daniel Kraus là nhà văn người Mỹ nổi tiếng với dòng tiểu thuyết kinh dị – sinh tồn và hợp tác đồng sáng tác cùng Guillermo del Toro (The Shape of Water, Trollhunters). Whalefall (2023) là tác phẩm được đề cử nhiều giải thưởng và chuyển thể điện ảnh.",
+    "avatar": ""
   }
 ]
