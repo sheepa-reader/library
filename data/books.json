@@ -12550,5 +12550,523 @@
       "Tâm Lý",
       "Hài Hước"
     ]
+  },
+  {
+    "id": "ngay-xua-cu",
+    "title": "Ngày Xưa Cũ",
+    "originalTitle": "Yesteryear",
+    "series": "",
+    "volume": "",
+    "author": "Caro Claire Burke",
+    "translator": "Sheepa",
+    "year": "2026",
+    "category": "Trào Phúng • Tâm Lý • Giật Gân",
+    "tags": [
+      "Trào Phúng",
+      "Tâm Lý",
+      "Giật Gân"
+    ],
+    "status": "completed",
+    "statusText": "Hoàn thành",
+    "cover": "content/books/ngay-xua-cu/cover.jpg",
+    "icon": "public/icons/glyph_book_magic_sparkles.png",
+    "description": "“Tôi là một người phụ nữ Cơ Đốc hoàn hảo. Cô gái trong mơ phiên bản Mỹ bước ra từ những ảo mộng sâu thẳm và đen tối nhất của quốc gia này. Người mẹ mà mọi phụ nữ đều muốn trở thành, và người vợ mà mọi người đàn ông đều khao khát được trở về nhà cùng.”\n\nCó bao giờ bạn tự hỏi, điều gì sẽ xảy ra nếu một \"bà nội trợ truyền thống\" triệu người theo dõi trên Instagram bỗng nhiên thức dậy ngay trong chính giấc mơ hoài cổ mà cô ta rao giảng mỗi ngày—nhưng không có đèn vòng livestream, không có đội ngũ bảo mẫu giấu sau ống kính, và cũng chẳng có nút \"tạm dừng\" để thoát vai? Ngày Xưa Cũ (Yesteryear) của Caro Claire Burke mở ra bằng một cú trượt chân rợn người như thế: biến hào quang màu kem pastel của mạng xã hội thành một cơn ác mộng trần trụi giữa vùng biên viễn thế kỷ 19.",
+    "downloads": {
+      "epub": "public/books/ngay-xua-cu/ngay-xua-cu.epub",
+      "pdf": "",
+      "bilingualEpub": "public/books/ngay-xua-cu/ngay-xua-cu-song-ngu.epub",
+      "bilingual": "public/books/ngay-xua-cu/ngay-xua-cu-song-ngu.epub"
+    },
+    "chapters": [
+      {
+        "id": "chuong-1",
+        "title": "PHẦN MỘT QUÁ KHỨ",
+        "part": "Phần Một: Quá Khứ",
+        "path": "content/books/ngay-xua-cu/chuong-1.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-1.md",
+        "noDropcap": true
+      },
+      {
+        "id": "chuong-2",
+        "title": "Phần Một | Quá Khứ",
+        "part": "Phần Một: Quá Khứ",
+        "path": "content/books/ngay-xua-cu/chuong-2.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-2.md",
+        "noDropcap": true
+      },
+      {
+        "id": "chuong-3",
+        "title": "PHẦN HAI HIỆN TẠI",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-3.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-3.md",
+        "noDropcap": true
+      },
+      {
+        "id": "chuong-4",
+        "title": "Chương 1",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-4.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-4.md"
+      },
+      {
+        "id": "chuong-5",
+        "title": "Chương 2",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-5.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-5.md"
+      },
+      {
+        "id": "chuong-6",
+        "title": "Chương 3",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-6.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-6.md"
+      },
+      {
+        "id": "chuong-7",
+        "title": "Chương 4",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-7.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-7.md"
+      },
+      {
+        "id": "chuong-8",
+        "title": "Chương 5",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-8.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-8.md"
+      },
+      {
+        "id": "chuong-9",
+        "title": "Chương 6",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-9.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-9.md"
+      },
+      {
+        "id": "chuong-10",
+        "title": "Chương 7",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-10.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-10.md"
+      },
+      {
+        "id": "chuong-11",
+        "title": "Chương 8",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-11.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-11.md"
+      },
+      {
+        "id": "chuong-12",
+        "title": "Chương 9",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-12.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-12.md"
+      },
+      {
+        "id": "chuong-13",
+        "title": "Chương 10",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-13.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-13.md"
+      },
+      {
+        "id": "chuong-14",
+        "title": "Chương 11",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-14.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-14.md"
+      },
+      {
+        "id": "chuong-15",
+        "title": "Chương 12",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-15.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-15.md"
+      },
+      {
+        "id": "chuong-16",
+        "title": "Chương 13",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-16.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-16.md"
+      },
+      {
+        "id": "chuong-17",
+        "title": "Chương 14",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-17.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-17.md"
+      },
+      {
+        "id": "chuong-18",
+        "title": "Chương 15",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-18.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-18.md"
+      },
+      {
+        "id": "chuong-19",
+        "title": "Chương 16",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-19.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-19.md"
+      },
+      {
+        "id": "chuong-20",
+        "title": "Chương 17",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-20.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-20.md"
+      },
+      {
+        "id": "chuong-21",
+        "title": "Chương 18",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-21.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-21.md"
+      },
+      {
+        "id": "chuong-22",
+        "title": "Chương 19",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-22.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-22.md"
+      },
+      {
+        "id": "chuong-23",
+        "title": "Chương 20",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-23.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-23.md"
+      },
+      {
+        "id": "chuong-24",
+        "title": "Chương 21",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-24.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-24.md"
+      },
+      {
+        "id": "chuong-25",
+        "title": "Chương 22",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-25.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-25.md"
+      },
+      {
+        "id": "chuong-26",
+        "title": "Chương 23",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-26.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-26.md"
+      },
+      {
+        "id": "chuong-27",
+        "title": "Chương 24",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-27.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-27.md"
+      },
+      {
+        "id": "chuong-28",
+        "title": "Chương 25",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-28.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-28.md"
+      },
+      {
+        "id": "chuong-29",
+        "title": "Chương 26",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-29.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-29.md"
+      },
+      {
+        "id": "chuong-30",
+        "title": "Chương 27",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-30.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-30.md"
+      },
+      {
+        "id": "chuong-31",
+        "title": "Chương 28",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-31.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-31.md"
+      },
+      {
+        "id": "chuong-32",
+        "title": "Chương 29",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-32.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-32.md"
+      },
+      {
+        "id": "chuong-33",
+        "title": "Chương 30",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-33.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-33.md"
+      },
+      {
+        "id": "chuong-34",
+        "title": "Chương 31",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-34.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-34.md"
+      },
+      {
+        "id": "chuong-35",
+        "title": "Chương 32",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-35.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-35.md"
+      },
+      {
+        "id": "chuong-36",
+        "title": "Chương 33",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-36.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-36.md"
+      },
+      {
+        "id": "chuong-37",
+        "title": "Chương 34",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-37.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-37.md"
+      },
+      {
+        "id": "chuong-38",
+        "title": "Chương 35",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-38.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-38.md"
+      },
+      {
+        "id": "chuong-39",
+        "title": "Chương 36",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-39.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-39.md"
+      },
+      {
+        "id": "chuong-40",
+        "title": "Chương 37",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-40.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-40.md"
+      },
+      {
+        "id": "chuong-41",
+        "title": "Chương 38",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-41.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-41.md"
+      },
+      {
+        "id": "chuong-42",
+        "title": "Chương 39",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-42.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-42.md"
+      },
+      {
+        "id": "chuong-43",
+        "title": "Chương 40",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-43.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-43.md"
+      },
+      {
+        "id": "chuong-44",
+        "title": "Chương 41",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-44.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-44.md"
+      },
+      {
+        "id": "chuong-45",
+        "title": "Chương 42",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-45.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-45.md"
+      },
+      {
+        "id": "chuong-46",
+        "title": "Chương 43",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-46.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-46.md"
+      },
+      {
+        "id": "chuong-47",
+        "title": "Chương 44",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-47.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-47.md"
+      },
+      {
+        "id": "chuong-48",
+        "title": "Chương 45",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-48.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-48.md"
+      },
+      {
+        "id": "chuong-49",
+        "title": "Chương 46",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-49.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-49.md"
+      },
+      {
+        "id": "chuong-50",
+        "title": "Chương 47",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-50.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-50.md"
+      },
+      {
+        "id": "chuong-51",
+        "title": "Chương 48",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-51.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-51.md"
+      },
+      {
+        "id": "chuong-52",
+        "title": "Chương 49",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-52.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-52.md"
+      },
+      {
+        "id": "chuong-53",
+        "title": "Chương 50",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-53.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-53.md"
+      },
+      {
+        "id": "chuong-54",
+        "title": "Chương 51",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-54.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-54.md"
+      },
+      {
+        "id": "chuong-55",
+        "title": "Chương 52",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-55.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-55.md"
+      },
+      {
+        "id": "chuong-56",
+        "title": "Chương 53",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-56.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-56.md"
+      },
+      {
+        "id": "chuong-57",
+        "title": "Chương 54",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-57.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-57.md"
+      },
+      {
+        "id": "chuong-58",
+        "title": "Chương 55",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-58.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-58.md"
+      },
+      {
+        "id": "chuong-59",
+        "title": "Chương 56",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-59.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-59.md"
+      },
+      {
+        "id": "chuong-60",
+        "title": "Chương 57",
+        "part": "Phần Hai: Hiện Tại",
+        "path": "content/books/ngay-xua-cu/chuong-60.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-60.md"
+      },
+      {
+        "id": "chuong-61",
+        "title": "PHẦN BA TƯƠNG LAI",
+        "part": "Phần Ba: Tương Lai",
+        "path": "content/books/ngay-xua-cu/chuong-61.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-61.md",
+        "noDropcap": true
+      },
+      {
+        "id": "chuong-62",
+        "title": "Phần Ba | Tương Lai",
+        "part": "Phần Ba: Tương Lai",
+        "path": "content/books/ngay-xua-cu/chuong-62.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-62.md"
+      },
+      {
+        "id": "chuong-63",
+        "title": "VĨ THANH NĂM NĂM SAU",
+        "part": "Phần Kết",
+        "path": "content/books/ngay-xua-cu/chuong-63.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-63.md",
+        "noDropcap": true
+      },
+      {
+        "id": "chuong-64",
+        "title": "Vĩ Thanh | Năm Năm Sau",
+        "part": "Phần Kết",
+        "path": "content/books/ngay-xua-cu/chuong-64.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-64.md"
+      },
+      {
+        "id": "chuong-65",
+        "title": "LỜI CẢM ƠN",
+        "part": "Phần Kết",
+        "path": "content/books/ngay-xua-cu/chuong-65.md",
+        "bilingualPath": "content/books/ngay-xua-cu/bilingual/chuong-65.md",
+        "noDropcap": true
+      },
+      {
+        "id": "chuong-66",
+        "title": "Chú thích",
+        "part": "Phần Kết",
+        "path": "content/books/ngay-xua-cu/chuong-66.md",
+        "bilingualPath": "",
+        "noDropcap": true
+      }
+    ],
+    "publishedAt": "2026-12-04",
+    "rating": {
+      "score": 3.81,
+      "count": "1,235.0k"
+    },
+    "awards": [
+      "Đề cử Giải Phát hiện Barnes & Noble (Barnes & Noble Discover Prize, 2026)",
+      "Giải thưởng Độc giả Goodreads (Goodreads Choice Award) — Tiểu thuyết, Tiểu thuyết Đầu tay và Đề cử Sách nói (2026)",
+      "Đề cử Sách của Năm Waterstones (Waterstones Book of the Year, 2026)",
+      "Đề cử Sách của Năm She Reads Best of Award (2026)",
+      "Đề cử Giải Sách của Năm Barnes & Noble (2026)"
+    ],
+    "hasBilingual": true,
+    "downloadCountstart": 0,
+    "downloadCount": 0,
+    "genres": [
+      "Trào Phúng",
+      "Tâm Lý",
+      "Giật Gân"
+    ]
   }
 ]

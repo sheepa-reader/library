@@ -331,5 +331,18 @@
     ],
     "bio": "Sally Hepworth (sinh năm 1980 tại Melbourne, Úc) là nữ nhà văn bán chạy theo danh sách New York Times, nổi tiếng với dòng tiểu thuyết trinh thám – tâm lý gia đình (domestic suspense / suburban noir) giàu kịch tính và hóm hỉnh đen tối. Các tác phẩm tiêu biểu của bà gồm The Mother-in-Law, The Good Sister (đoạt giải Davitt Award 2021), The Soulmate, Darling Girls và Mad Mabel.",
     "avatar": "public/authors/sally-hepworth.png"
+  },
+  {
+    "id": "caro-claire-burke",
+    "name": "Caro Claire Burke",
+    "country": "Hoa Kỳ",
+    "birthYear": "",
+    "genres": [
+      "Trào Phúng",
+      "Tâm Lý",
+      "Giật Gân"
+    ],
+    "bio": "Caro Claire Burke là nhà văn và nhà sản xuất nội dung người Mỹ, tốt nghiệp Thạc sĩ Mỹ thuật tại chương trình Bennington Writing Seminars và là đồng dẫn chương trình podcast văn hóa – chính trị Diabolical Lies. Ngày Xưa Cũ (Yesteryear, 2026) là tiểu thuyết đầu tay của cô, nhanh chóng đứng đầu danh sách bán chạy New York Times và giành nhiều giải thưởng uy tín.",
+    "avatar": "public/authors/caro-claire-burke.png"
   }
 ]
