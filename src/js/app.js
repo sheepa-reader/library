@@ -3959,7 +3959,7 @@
   let downloadPasscodes = ['thesheepa', 'sheepa', 'sheepa2024', 'sheepa2025', 'sheepa2026'];
   let bookPasscodesMap = {};
   let libraryTelegramUrl = 'https://t.me/thesheepa';
-  let libraryFacebookUrl = 'https://www.facebook.com/apeehseht/';
+  let libraryFacebookUrl = 'https://www.facebook.com/profile.php?id=61571055844317';
   let libraryPollApiUrl = '';
 
   async function loadLibrarySettings() {
