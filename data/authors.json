@@ -317,5 +317,19 @@
     ],
     "bio": "Daniel Kraus là nhà văn người Mỹ nổi tiếng với dòng tiểu thuyết kinh dị – sinh tồn và hợp tác đồng sáng tác cùng Guillermo del Toro (The Shape of Water, Trollhunters). Whalefall (2023) là tác phẩm được đề cử Giải Sách Los Angeles Times và giành Giải Alex của Hiệp hội Thư viện Hoa Kỳ.",
     "avatar": "public/authors/daniel-kraus.png"
+  },
+  {
+    "id": "sally-hepworth",
+    "name": "Sally Hepworth",
+    "country": "Úc",
+    "birthYear": "1980",
+    "genres": [
+      "Bí Ẩn",
+      "Tâm Lý",
+      "Giật Gân",
+      "Hài Hước"
+    ],
+    "bio": "Sally Hepworth (sinh năm 1980 tại Melbourne, Úc) là nữ nhà văn bán chạy theo danh sách New York Times, nổi tiếng với dòng tiểu thuyết trinh thám – tâm lý gia đình (domestic suspense / suburban noir) giàu kịch tính và hóm hỉnh đen tối. Các tác phẩm tiêu biểu của bà gồm The Mother-in-Law, The Good Sister (đoạt giải Davitt Award 2021), The Soulmate, Darling Girls và Mad Mabel.",
+    "avatar": "public/authors/sally-hepworth.png"
   }
 ]

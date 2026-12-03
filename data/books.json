@@ -11912,5 +11912,643 @@
       "Tâm Lý",
       "Phiêu Lưu"
     ]
+  },
+  {
+    "id": "mabel-dien",
+    "title": "Mabel Điên",
+    "originalTitle": "Mad Mabel",
+    "series": "",
+    "volume": "",
+    "author": "Sally Hepworth",
+    "translator": "Sheepa",
+    "year": "2025",
+    "category": "Bí Ẩn • Tâm Lý • Hài Hước",
+    "tags": [
+      "Bí Ẩn",
+      "Tâm Lý",
+      "Hài Hước"
+    ],
+    "status": "completed",
+    "statusText": "Hoàn thành",
+    "cover": "content/books/mabel-dien/cover.jpg",
+    "icon": "public/icons/glyph_book_magic_sparkles.png",
+    "description": "“Có những cái tên vừa vang lên đã khiến cả một vùng quê phải dè chừng: không phải vì phép thuật hay ma thuật cao siêu, mà vì sự ngang tàng, bốc đồng và bản lĩnh 'không ngán ai' của một cô gái dám sống khác đi.”\n\nTrong không gian kỳ ảo, pha trộn chút sắc thái phiêu lưu – châm biếm đầy cá tính của Mabel Điên, nhân vật chính không đi theo khuôn mẫu nữ anh hùng dịu dàng hay tuân phục định mệnh. Tác phẩm mang đến một làn gió tươi mới, gai góc và đầy sức sống, xoay quanh một cô gái mang nét \"điên\" có chủ đích — cái \"điên\" của sự tự do, sự bướng bỉnh không chịu khuất phục trước những quy tắc gò bó xung quanh.",
+    "downloads": {
+      "epub": "public/books/mabel-dien/mabel-dien.epub",
+      "pdf": "",
+      "bilingualEpub": "public/books/mabel-dien/mabel-dien-song-ngu.epub",
+      "bilingual": "public/books/mabel-dien/mabel-dien-song-ngu.epub"
+    },
+    "chapters": [
+      {
+        "id": "chuong-1",
+        "title": "Chương 1",
+        "part": "Mở đầu",
+        "path": "content/books/mabel-dien/chuong-1.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-1.md",
+        "noDropcap": true
+      },
+      {
+        "id": "chuong-2",
+        "title": "Lời mở đầu",
+        "part": "Mở đầu",
+        "path": "content/books/mabel-dien/chuong-2.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-2.md",
+        "noDropcap": true
+      },
+      {
+        "id": "chuong-3",
+        "title": "Chương 1",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-3.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-3.md"
+      },
+      {
+        "id": "chuong-4",
+        "title": "Chương 2",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-4.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-4.md"
+      },
+      {
+        "id": "chuong-5",
+        "title": "Chương 3",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-5.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-5.md"
+      },
+      {
+        "id": "chuong-6",
+        "title": "Chương 4",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-6.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-6.md"
+      },
+      {
+        "id": "chuong-7",
+        "title": "Chương 5",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-7.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-7.md"
+      },
+      {
+        "id": "chuong-8",
+        "title": "Chương 6",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-8.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-8.md"
+      },
+      {
+        "id": "chuong-9",
+        "title": "Chương 7",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-9.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-9.md"
+      },
+      {
+        "id": "chuong-10",
+        "title": "Chương 8",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-10.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-10.md"
+      },
+      {
+        "id": "chuong-11",
+        "title": "Chương 9",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-11.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-11.md"
+      },
+      {
+        "id": "chuong-12",
+        "title": "Chương 10",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-12.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-12.md"
+      },
+      {
+        "id": "chuong-13",
+        "title": "Chương 11",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-13.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-13.md"
+      },
+      {
+        "id": "chuong-14",
+        "title": "Chương 12",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-14.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-14.md"
+      },
+      {
+        "id": "chuong-15",
+        "title": "Chương 13",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-15.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-15.md"
+      },
+      {
+        "id": "chuong-16",
+        "title": "Chương 14",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-16.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-16.md"
+      },
+      {
+        "id": "chuong-17",
+        "title": "Chương 15",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-17.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-17.md"
+      },
+      {
+        "id": "chuong-18",
+        "title": "Chương 16",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-18.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-18.md"
+      },
+      {
+        "id": "chuong-19",
+        "title": "Chương 17",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-19.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-19.md"
+      },
+      {
+        "id": "chuong-20",
+        "title": "Chương 18",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-20.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-20.md"
+      },
+      {
+        "id": "chuong-21",
+        "title": "Chương 19",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-21.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-21.md"
+      },
+      {
+        "id": "chuong-22",
+        "title": "Chương 20",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-22.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-22.md"
+      },
+      {
+        "id": "chuong-23",
+        "title": "Chương 21",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-23.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-23.md"
+      },
+      {
+        "id": "chuong-24",
+        "title": "Chương 22",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-24.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-24.md"
+      },
+      {
+        "id": "chuong-25",
+        "title": "Chương 23",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-25.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-25.md"
+      },
+      {
+        "id": "chuong-26",
+        "title": "Chương 24",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-26.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-26.md"
+      },
+      {
+        "id": "chuong-27",
+        "title": "Chương 25",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-27.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-27.md"
+      },
+      {
+        "id": "chuong-28",
+        "title": "Chương 26",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-28.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-28.md"
+      },
+      {
+        "id": "chuong-29",
+        "title": "Chương 27",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-29.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-29.md"
+      },
+      {
+        "id": "chuong-30",
+        "title": "Chương 28",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-30.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-30.md"
+      },
+      {
+        "id": "chuong-31",
+        "title": "Chương 29",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-31.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-31.md"
+      },
+      {
+        "id": "chuong-32",
+        "title": "Chương 30",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-32.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-32.md"
+      },
+      {
+        "id": "chuong-33",
+        "title": "Chương 31",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-33.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-33.md"
+      },
+      {
+        "id": "chuong-34",
+        "title": "Chương 32",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-34.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-34.md"
+      },
+      {
+        "id": "chuong-35",
+        "title": "Chương 33",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-35.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-35.md"
+      },
+      {
+        "id": "chuong-36",
+        "title": "Chương 34",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-36.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-36.md"
+      },
+      {
+        "id": "chuong-37",
+        "title": "Chương 35",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-37.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-37.md"
+      },
+      {
+        "id": "chuong-38",
+        "title": "Chương 36",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-38.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-38.md"
+      },
+      {
+        "id": "chuong-39",
+        "title": "Chương 37",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-39.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-39.md"
+      },
+      {
+        "id": "chuong-40",
+        "title": "Chương 38",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-40.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-40.md"
+      },
+      {
+        "id": "chuong-41",
+        "title": "Chương 39",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-41.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-41.md"
+      },
+      {
+        "id": "chuong-42",
+        "title": "Chương 40",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-42.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-42.md"
+      },
+      {
+        "id": "chuong-43",
+        "title": "Chương 41",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-43.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-43.md"
+      },
+      {
+        "id": "chuong-44",
+        "title": "Chương 42",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-44.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-44.md"
+      },
+      {
+        "id": "chuong-45",
+        "title": "Chương 43",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-45.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-45.md"
+      },
+      {
+        "id": "chuong-46",
+        "title": "Chương 44",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-46.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-46.md"
+      },
+      {
+        "id": "chuong-47",
+        "title": "Chương 45",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-47.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-47.md"
+      },
+      {
+        "id": "chuong-48",
+        "title": "Chương 46",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-48.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-48.md"
+      },
+      {
+        "id": "chuong-49",
+        "title": "Chương 47",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-49.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-49.md"
+      },
+      {
+        "id": "chuong-50",
+        "title": "Chương 48",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-50.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-50.md"
+      },
+      {
+        "id": "chuong-51",
+        "title": "Chương 49",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-51.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-51.md"
+      },
+      {
+        "id": "chuong-52",
+        "title": "Chương 50",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-52.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-52.md"
+      },
+      {
+        "id": "chuong-53",
+        "title": "Chương 51",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-53.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-53.md"
+      },
+      {
+        "id": "chuong-54",
+        "title": "Chương 52",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-54.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-54.md"
+      },
+      {
+        "id": "chuong-55",
+        "title": "Chương 53",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-55.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-55.md"
+      },
+      {
+        "id": "chuong-56",
+        "title": "Chương 54",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-56.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-56.md"
+      },
+      {
+        "id": "chuong-57",
+        "title": "Chương 55",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-57.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-57.md"
+      },
+      {
+        "id": "chuong-58",
+        "title": "Chương 56",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-58.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-58.md"
+      },
+      {
+        "id": "chuong-59",
+        "title": "Chương 57",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-59.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-59.md"
+      },
+      {
+        "id": "chuong-60",
+        "title": "Chương 58",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-60.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-60.md"
+      },
+      {
+        "id": "chuong-61",
+        "title": "Chương 59",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-61.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-61.md"
+      },
+      {
+        "id": "chuong-62",
+        "title": "Chương 60",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-62.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-62.md"
+      },
+      {
+        "id": "chuong-63",
+        "title": "Chương 61",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-63.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-63.md"
+      },
+      {
+        "id": "chuong-64",
+        "title": "Chương 62",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-64.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-64.md"
+      },
+      {
+        "id": "chuong-65",
+        "title": "Chương 63",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-65.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-65.md"
+      },
+      {
+        "id": "chuong-66",
+        "title": "Chương 64",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-66.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-66.md"
+      },
+      {
+        "id": "chuong-67",
+        "title": "Chương 65",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-67.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-67.md"
+      },
+      {
+        "id": "chuong-68",
+        "title": "Chương 66",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-68.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-68.md"
+      },
+      {
+        "id": "chuong-69",
+        "title": "Chương 67",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-69.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-69.md"
+      },
+      {
+        "id": "chuong-70",
+        "title": "Chương 68",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-70.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-70.md"
+      },
+      {
+        "id": "chuong-71",
+        "title": "Chương 69",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-71.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-71.md"
+      },
+      {
+        "id": "chuong-72",
+        "title": "Chương 70",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-72.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-72.md"
+      },
+      {
+        "id": "chuong-73",
+        "title": "Chương 71",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-73.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-73.md"
+      },
+      {
+        "id": "chuong-74",
+        "title": "Chương 72",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-74.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-74.md"
+      },
+      {
+        "id": "chuong-75",
+        "title": "Chương 73",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-75.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-75.md"
+      },
+      {
+        "id": "chuong-76",
+        "title": "Chương 74",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-76.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-76.md"
+      },
+      {
+        "id": "chuong-77",
+        "title": "Chương 75",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-77.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-77.md"
+      },
+      {
+        "id": "chuong-78",
+        "title": "Chương 76",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-78.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-78.md"
+      },
+      {
+        "id": "chuong-79",
+        "title": "Chương 77",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-79.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-79.md"
+      },
+      {
+        "id": "chuong-80",
+        "title": "Chương 78",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-80.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-80.md"
+      },
+      {
+        "id": "chuong-81",
+        "title": "Chương 79",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-81.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-81.md"
+      },
+      {
+        "id": "chuong-82",
+        "title": "Chương 80",
+        "part": "Nội dung chính",
+        "path": "content/books/mabel-dien/chuong-82.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-82.md"
+      },
+      {
+        "id": "chuong-83",
+        "title": "LỜI CẢM ƠN",
+        "part": "Phần kết",
+        "path": "content/books/mabel-dien/chuong-83.md",
+        "bilingualPath": "content/books/mabel-dien/bilingual/chuong-83.md",
+        "noDropcap": true
+      },
+      {
+        "id": "chuong-84",
+        "title": "Chú thích",
+        "part": "Phần kết",
+        "path": "content/books/mabel-dien/chuong-84.md",
+        "bilingualPath": "",
+        "noDropcap": true
+      }
+    ],
+    "publishedAt": "2026-12-03",
+    "rating": {
+      "score": 4.37,
+      "count": "491.8k"
+    },
+    "awards": [
+      "Giải Sách Công nghiệp Úc (ABIA) — Sách nói và Tiểu thuyết phổ thông (2026)",
+      "Đề cử Giải thưởng Độc giả Goodreads (Goodreads Choice Award) — Bí ẩn / Giật gân và Sách nói (2026)"
+    ],
+    "hasBilingual": true,
+    "downloadCountstart": 0,
+    "downloadCount": 0,
+    "genres": [
+      "Bí Ẩn",
+      "Tâm Lý",
+      "Hài Hước"
+    ]
   }
 ]
