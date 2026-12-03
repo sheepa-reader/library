@@ -1,5 +1,16 @@
 [
   {
+    "id": "log-20261204-01",
+    "timestamp": "2026-12-04T02:30:00+07:00",
+    "bookId": "",
+    "bookTitle": "Hệ thống Sheepa Library",
+    "type": "chapter_update",
+    "typeName": "Cập nhật hệ thống",
+    "badgeClass": "badge-chapter",
+    "title": "Tinh gọn giao diện & cập nhật kênh liên hệ Facebook mới",
+    "description": "Gỡ bỏ mục Đề xuất sách và Tiến độ dịch khỏi thanh điều hướng để giao diện gọn gàng hơn, đồng thời cập nhật đường dẫn trang Facebook liên hệ chính thức của Sheepa Library."
+  },
+  {
     "id": "log-20261202-01",
     "timestamp": "2026-12-02T10:05:00+07:00",
     "bookId": "mot-con-them-khat",
