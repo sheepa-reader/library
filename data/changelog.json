@@ -1,14 +1,36 @@
 [
   {
     "id": "log-20261204-01",
-    "timestamp": "2026-12-04T02:30:00+07:00",
-    "bookId": "",
-    "bookTitle": "Hệ thống Sheepa Library",
-    "type": "chapter_update",
-    "typeName": "Cập nhật hệ thống",
-    "badgeClass": "badge-chapter",
-    "title": "Tinh gọn giao diện & cập nhật kênh liên hệ Facebook mới",
-    "description": "Gỡ bỏ mục Đề xuất sách và Tiến độ dịch khỏi thanh điều hướng để giao diện gọn gàng hơn, đồng thời cập nhật đường dẫn trang Facebook liên hệ chính thức của Sheepa Library."
+    "timestamp": "2026-12-04T02:01:00+07:00",
+    "bookId": "ngay-xua-cu",
+    "bookTitle": "Ngày Xưa Cũ",
+    "type": "new_book",
+    "typeName": "Tác phẩm mới",
+    "badgeClass": "badge-new",
+    "title": "Ra mắt tác phẩm Ngày Xưa Cũ (Yesteryear - Caro Claire Burke)",
+    "description": "Phát hành trọn bộ 66 chương đọc trực tuyến tiếng Việt, đọc song ngữ Anh-Việt cùng hai phiên bản tải về EPUB (bản thường và bản song ngữ) của tiểu thuyết Ngày Xưa Cũ (Yesteryear - Caro Claire Burke)."
+  },
+  {
+    "id": "log-20261203-01",
+    "timestamp": "2026-12-03T12:44:00+07:00",
+    "bookId": "mabel-dien",
+    "bookTitle": "Mabel Điên",
+    "type": "new_book",
+    "typeName": "Tác phẩm mới",
+    "badgeClass": "badge-new",
+    "title": "Ra mắt tác phẩm Mabel Điên (Mad Mabel - Sally Hepworth)",
+    "description": "Phát hành trọn bộ 84 chương đọc trực tuyến tiếng Việt, đọc song ngữ Anh-Việt cùng hai phiên bản tải về EPUB (bản thường và bản song ngữ) của tiểu thuyết tâm lý gia đình Mabel Điên (Mad Mabel - Sally Hepworth)."
+  },
+  {
+    "id": "log-20261202-02",
+    "timestamp": "2026-12-02T14:31:00+07:00",
+    "bookId": "ca-voi-chim-day",
+    "bookTitle": "Cá Voi Chìm Đáy",
+    "type": "new_book",
+    "typeName": "Tác phẩm mới",
+    "badgeClass": "badge-new",
+    "title": "Ra mắt tác phẩm Cá Voi Chìm Đáy (Whalefall - Daniel Kraus)",
+    "description": "Phát hành trọn bộ 192 chương đọc trực tuyến tiếng Việt, đọc song ngữ Anh-Việt cùng hai phiên bản tải về EPUB (bản thường và bản song ngữ) của tác phẩm sinh tồn nghẹt thở Cá Voi Chìm Đáy (Whalefall - Daniel Kraus)."
   },
   {
     "id": "log-20261202-01",
@@ -20,6 +42,28 @@
     "badgeClass": "badge-new",
     "title": "Ra mắt tác phẩm Một Cơn Thèm Khát (A Certain Hunger - Chelsea G. Summers)",
     "description": "Phát hành trọn bộ 21 chương đọc trực tuyến tiếng Việt, đọc song ngữ Anh-Việt cùng hai phiên bản tải về EPUB (bản thường và bản song ngữ) của tiểu thuyết kinh dị tâm lý Một Cơn Thèm Khát."
+  },
+  {
+    "id": "log-20261201-07",
+    "timestamp": "2026-12-01T19:06:00+07:00",
+    "bookId": "dua-con-cam-ky",
+    "bookTitle": "Đứa Con Cấm Kỵ",
+    "type": "new_book",
+    "typeName": "Tác phẩm mới",
+    "badgeClass": "badge-new",
+    "title": "Phát hành bản hiệu chỉnh tác phẩm Đứa Con Cấm Kỵ (Yamaguchi Mio)",
+    "description": "Cập nhật trọn bộ 10 chương đọc trực tuyến tiếng Việt và file tải EPUB đã qua kiểm định chất lượng cho tiểu thuyết trinh thám y khoa Đứa Con Cấm Kỵ (禁忌の子 - Yamaguchi Mio)."
+  },
+  {
+    "id": "log-20261201-08",
+    "timestamp": "2026-12-01T16:15:00+07:00",
+    "bookId": "thuong-vu-mau",
+    "bookTitle": "Thương Vụ Máu",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Kiểm định đối chiếu & sửa lỗi toàn diện tác phẩm Thương Vụ Máu (Robert Jackson Bennett)",
+    "description": "Rà soát dấu ngắt cảnh, chuẩn hóa thuật ngữ, sửa lỗi chính tả và đồng bộ cấu trúc EPUB cùng toàn bộ 37 chương đọc trực tuyến của tác phẩm Thương Vụ Máu (A Trade of Blood - Robert Jackson Bennett)."
   },
   {
     "id": "log-20261201-05",
