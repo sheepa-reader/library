@@ -1,5 +1,16 @@
 [
   {
+    "id": "log-20261205-01",
+    "timestamp": "2026-12-05T20:28:00+07:00",
+    "bookId": "mot-con-them-khat",
+    "bookTitle": "Một Cơn Thèm Khát",
+    "type": "chapter_update",
+    "typeName": "Hiệu đính & Tái xuất bản",
+    "badgeClass": "badge-chapter",
+    "title": "Hiệu chỉnh bản dịch & đồng bộ song ngữ tác phẩm Một Cơn Thèm Khát (Chelsea G. Summers)",
+    "description": "Cập nhật trọn bộ 21 chương đọc trực tuyến tiếng Việt, đọc song ngữ Anh-Việt cùng file tải về EPUB (bản thường và bản song ngữ) của tác phẩm Một Cơn Thèm Khát (A Certain Hunger - Chelsea G. Summers)."
+  },
+  {
     "id": "log-20261204-01",
     "timestamp": "2026-12-04T02:01:00+07:00",
     "bookId": "ngay-xua-cu",

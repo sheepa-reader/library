@@ -1,97 +1,97 @@
 # Chương 19: Baked Alaska
 
-Joyce, nhà trị liệu phụ trách buổi trị liệu nhóm của chúng tôi ở Bedford Hills, quay sang tôi. “Danh sách tha thứ của cô tiến triển đến đâu rồi, Dorothy?” bà hỏi, hỏi han về bài tập bà đã giao cho nhóm.
+Joyce, nhà trị liệu phụ trách buổi trị liệu nhóm của chúng tôi ở Bedford Hills, quay sang tôi. “Danh sách tha thứ của cô đến đâu rồi, Dorothy?” bà hỏi, nhắc đến bài tập về nhà bà đã giao cho cả nhóm.
 
-“Tốt,” tôi nói, hơi ngạc nhiên khi được gọi tên. “Đang tiến triển tốt đấy. Vâng, đang lập danh sách, rồi kiểm tra lại hai lần.” Tôi cố cười, nghĩ đó là điều người bình thường vẫn làm. Đôi khi tôi quên mất mình đang ở đâu.
+“Ổn cả,” tôi đáp, hơi bất ngờ khi bị gọi tên. “Đang tiến triển tốt lắm. Vâng, đang lập danh sách, rồi kiểm tra lại hai lượt.” Tôi cố bật cười, nghĩ đó là cách người bình thường vẫn cư xử. Đôi khi tôi quên khuấy mất mình đang ở đâu.
 
-“Cô có cảm thấy mình có thể kể cho nhóm nghe về danh sách của mình không?” Joyce nhìn tôi rồi gật đầu, như thể hất mũi thúc giục tôi lên tiếng.
+“Cô thấy mình kể cho cả nhóm nghe về danh sách đó được chứ?” Joyce nhìn tôi gật đầu, cứ như hất mũi thúc giục tôi mở lời.
 
-“Chắc chắn rồi,” tôi nói, lục tìm trong hộp danh thiếp xoay (Rolodex) trong đầu xem mình có thể tha thứ cho ai. “Cha mẹ tôi, một người, hay hai người thì cũng vậy. Mẹ tôi và cha tôi.”
+“Được chứ,” tôi nói, lục lọi cuốn sổ danh bạ trong đầu xem mình có thể tha thứ cho ai. “Cha mẹ tôi là một, hoặc hai người tùy cách tính. Mẹ tôi và cha tôi.”
 
-“Tuyệt!” Joyce nói. Nhóm thì kém hào hứng hơn. Kaileen-Mae, một trong những kẻ giết người khác, nhếch mép cười lộ liễu. Taryn, hacker, nhìn ra ngoài cửa sổ ngắm bầu trời u ám. Kẻ phóng hỏa Luciana xoắn tóc quanh các ngón tay rồi nhìn vô hồn vào một điểm trên sàn. Hai nữ tù nhân châu Á, mới vào nhóm, ra dấu mật cho nhau, viết tin nhắn trong lòng bàn tay. Không gì sánh được với một nhóm tội phạm trong việc phát hiện nhanh chóng những lời dối trá trắng trợn. Khả năng đánh hơi sự dối trá của chúng tôi cũng nhạy bén như khả năng nói dối chính mình và, quan trọng hơn, nói dối người khác.
+“Tuyệt vời!” Joyce reo lên. Cả nhóm thì kém hào hứng hơn hẳn. Kaileen-Mae, một nữ sát nhân khác, nhếch mép cười khẩy lộ liễu. Taryn, cô ả hacker, ngoái ra ngoài cửa sổ ngắm bầu trời ủ dột. Luciana, kẻ phóng hỏa, xoắn lọn tóc quanh ngón tay rồi nhìn trân trân vô hồn xuống một điểm trên sàn. Hai nữ tù nhân gốc Á mới vào nhóm lén ra dấu mật cho nhau, viết chữ vào lòng bàn tay. Chẳng có gì nhạy bén bằng một đám trọng phạm trong việc bóc mẽ những lời xạo sự. Khả năng đánh hơi sự dối trá của chúng tôi sắc bén chẳng kém gì tài tự lừa dối bản thân và, quan trọng hơn, lừa dối thiên hạ.
 
-“Thật ra, Joyce, cô biết tôi tha thứ cho ai không? Tôi tha thứ cho Emma.”
+“Thật ra, Joyce ạ, cô biết tôi tha thứ cho ai không? Tôi tha thứ cho Emma.”
 
-“Và Emma là gì đối với cô?”
+“Và Emma là ai đối với cô?”
 
-“Cô là bạn thân nhất của tôi.” Tay Luciana ngừng xoắn; những tù nhân ngừng ra dấu. Ngay cả Taryn cũng chuyển sự chú ý khỏi bầu trời màu thép súng. “Vâng,” tôi nói, “Emma là bạn thân nhất của tôi. Chúng tôi làm bạn với nhau nhiều năm, hàng thập kỷ.”
+“Cô ấy là bạn thân nhất của tôi.” Tay Luciana ngừng xoắn tóc; hai phạm nhân ngừng ra dấu. Ngay cả Taryn cũng rời mắt khỏi bầu trời xám màu thép súng. “Phải,” tôi nói, “Emma là bạn thân nhất của tôi. Chúng tôi làm bạn với nhau nhiều năm rồi, hàng thập kỷ ấy chứ.”
 
-Joyce gần như nhảy lên vì phấn khích. “Và cô tha thứ cho Emma vì điều gì?”
+Joyce gần như nhảy cẫng lên vì phấn khích. “Và cô tha thứ cho Emma vì chuyện gì?”
 
-“Tôi nghĩ Emma đã, ừm, tôi tưởng Emma đã kể bí mật cho vài người. Rồi tôi phát hiện ra là không phải. Hoặc có lẽ đúng là vậy. Tôi không biết. Có thể là vậy. Dù sao, tôi tha thứ cho cô.”
+“Tôi nghĩ cô ấy đã, ừm… tôi tưởng cô ấy đã tiết lộ bí mật cho vài người. Rồi tôi phát hiện ra không phải thế. Hoặc có lẽ đúng là vậy thật. Tôi không biết nữa. Biết đâu đấy. Dù sao thì tôi cũng tha thứ cho cô ấy.”
 
-Joyce nhìn tôi, lông mày bà nhíu lại. “Tôi xin lỗi, Dorothy. Tôi không hiểu.”
+Joyce nhìn tôi, đôi lông mày nhíu chặt. “Tôi xin lỗi, Dorothy. Tôi không hiểu.”
 
-“Tôi sợ Emma đã kể cho vài người nhất định những điều tôi đã tâm sự riêng với cô, và tôi đã giận cô,” tôi nói, dừng lại trước khi tiếp tục. “Tôi tưởng Emma đã phản bội tôi. Nhưng có lẽ không phải vậy. Vì vậy tôi tha thứ cho cô.”
+“Tôi từng sợ Emma đã kể cho vài người nghe những chuyện tôi tâm sự riêng với cô ấy, nên tôi nổi giận,” tôi nói, ngừng lại một nhịp rồi tiếp lời. “Tôi tưởng Emma đã phản bội mình. Nhưng biết đâu không phải vậy. Thành ra tôi tha thứ cho cô ấy.”
 
-Khuôn mặt Joyce không giãn ra. “Tôi vô cùng xin lỗi. Tôi e là tôi vẫn không hiểu.”
+Vẻ mặt Joyce vẫn không giãn ra chút nào. “Rất tiếc, nhưng tôi e là mình vẫn chưa hiểu.”
 
-“Cô ấy tưởng con Emma này đã mách lẻo với cảnh sát,” một người phụ nữ da đen cao lớn trung niên với mái tóc cắt ngắn nói. “Và cô ấy tha thứ cho cô. Bởi vì cô ấy phát hiện ra con khốn Emma này chưa nói gì cả.”
+“Bà chị này tưởng con nhỏ Emma bán đứng mình cho cớm,” một người phụ nữ da đen cao lớn, tuổi trung niên, tóc cắt sát da đầu lên tiếng. “Rồi bà ấy tha thứ cho nó. Tại phát hiện ra con khốn Emma kia chẳng hé răng nửa lời.”
 
-Joyce lắc đầu. “Không, điều đó không đúng.”
+Joyce lắc đầu. “Không, thế không đúng.”
 
-“Chắc chắn là đúng,” Luciana nói, cô gái từng cười khi đốt nhà cha mẹ nuôi thành tro. Án phóng hỏa chung của chúng tôi khiến cô thấy có sự đồng cảm mà tôi không chia sẻ cũng không muốn.
+“Đúng quá đi chứ,” Luciana nói, con nhỏ từng cười ha hả khi thiêu rụi nhà cha mẹ nuôi thành tro. Cái án phóng hỏa chung khiến ả thấy có sự đồng cảm với tôi, thứ tình cảm tôi chẳng hề chia sẻ cũng chẳng buồn đón nhận.
 
-“Không, không, không, không,” Joyce nói. “Điều đó hoàn toàn không đúng.”
+“Không, không, không, không,” Joyce xua tay. “Thế hoàn toàn không đúng chút nào.”
 
-“Ít nhiều là vậy,” tôi nói. “Tôi tưởng Emma đã đi gặp cảnh sát. Bây giờ, tôi không chắc lắm. Có lẽ cô đã làm và có lẽ cô đã không làm. Tôi tưởng cô đã làm, và tôi đã oán giận cô vì điều đó. Tôi nghĩ tôi tha thứ cho cô.”
+“Ít nhiều thì đúng là vậy đấy,” tôi đáp. “Tôi tưởng Emma đã đi báo cảnh sát. Giờ tôi không chắc nữa. Có thể có mà cũng có thể không. Tôi tưởng cô ấy làm thế, nên tôi ôm hận trong lòng. Tôi nghĩ mình tha thứ cho cô ấy rồi.”
 
-“Tốt cho cô,” nữ tù nhân da đen đã tóm tắt đúng tình huống của tôi cho Joyce nói.
+“Tốt cho chị đấy,” nữ tù nhân da đen ban nãy vừa tóm gọn tình huống hộ Joyce nói.
 
-“Cảm ơn,” tôi đáp.
+“Cảm ơn cô,” tôi đáp lời.
 
-<em>“ACAB,”</em> Taryn ho.
+“ACAB,” Taryn ho khan.
 
-“Không,” Joyce nói, giọng bà sắc bén. “Sự tha thứ không hoạt động như thế này.”
+“Không,” Joyce nói, giọng đanh lại. “Sự tha thứ không vận hành như thế.”
 
-“Chắc chắn là vậy,” Lizzie nói, một kẻ giết người khác nữa, một người phụ nữ da trắng gầy gò với những hình xăm uốn lượn từ cằm xuống cánh tay. “Một con khốn nào đó làm điều sai với bạn, bạn nghĩ về nó, bạn tha thứ cho cô ta. Cứ thế mà làm.”
+“Có chứ sao không,” Lizzie chen vào, thêm một kẻ giết người nữa, ả đàn bà da trắng gầy nhẳng với những hình xăm uốn lượn từ cằm xuống tận cánh tay. “Con khốn nào chơi xấu mình, mình nghĩ thông rồi bỏ qua cho nó. Chẳng thế thì còn thế nào nữa.”
 
-“Không,” Laquisha nói. Cô bị bắt vì bán ma túy lấy tiền chữa trị cho cậu con trai bệnh mạn tính, chuyện tội lỗi của cô chúng tôi nghe mãi rồi. “Bạn không thể tha thứ cho ai đó vì điều họ đã không làm.”
+“Không,” Laquisha phản bác. Cô bị bắt vì bán ma túy kiếm tiền chữa bệnh cho cậu con trai mắc bệnh mạn tính, bài ca mặc cảm tội lỗi của cô chúng tôi nghe đến mòn tai rồi. “Cô không thể tha thứ cho người ta vì chuyện họ không làm.”
 
-“Đây là quan điểm của tôi,” Joyce nói. “Nói hay lắm, Laquisha.”
+“Đó chính là ý của tôi,” Joyce gật gù. “Nói hay lắm, Laquisha.”
 
-“Tôi không hiểu,” nữ tù nhân da đen cao lớn nói. Trong lòng, tôi cảm ơn bà.
+“Tôi vẫn chẳng hiểu gì cả,” nữ tù nhân da đen cao lớn lẩm bẩm. Trong thâm tâm, tôi thầm cảm ơn bà ta.
 
-Giọng Joyce vút lên tới thứ kiên nhẫn dành cho người rất trẻ, rất yếu và rất đần. “Bạn của Dorothy, Emma, đã không làm gì cả, vì vậy Dorothy không có gì để tha thứ cho cô.”
+Giọng Joyce vút lên thứ âm sắc kiên nhẫn dành riêng cho trẻ lên ba, người ốm nặng và kẻ đần độn hết thuốc chữa. “Bạn của Dorothy là Emma chẳng làm gì sai cả, nên Dorothy chẳng có gì để tha thứ cho cô ấy.”
 
-“Tôi không hiểu,” Lizzie xăm mình nói.
+“Chẳng hiểu mô tê gì,” Lizzie xăm trổ lắc đầu.
 
-“Tôi cũng vậy, nhân tiện, mà đây là danh sách của tôi,” tôi nói.
+“Nhân tiện, tôi cũng chẳng hiểu, mà đây là danh sách của tôi đấy nhé,” tôi nói.
 
-Joyce hít một hơi sâu và nhìn lên trần nhà như thể trần nhà sẽ chỉ lối cho bà. “Được rồi. Dorothy.” Giọng Joyce vừa chậm vừa cộc lốc, kiềm chế và bực bội cân bằng nhau. “Nếu Emma đã đi gặp cảnh sát và cung cấp thông tin cho họ, thì Emma đã làm tổn thương cô. Cô không biết Emma có đi gặp cảnh sát hay không, cũng không chắc Emma có đưa thông tin cho họ hay không. Vì vậy, có thể Emma chưa hề làm tổn thương cô. Cô không cần tha thứ cho Emma, Dorothy. Cô cần tha thứ cho chính mình.”
+Joyce hít một hơi thật sâu rồi ngước nhìn trần nhà như thể đang cầu xin chỉ dẫn từ trên cao. “Được rồi. Dorothy.” Giọng Joyce vừa chậm rãi vừa gằn từng tiếng, pha trộn đồng đều giữa sự kìm nén và cơn phát cáu. “Nếu Emma thật sự đã đi gặp cảnh sát và cung cấp thông tin, thì cô ấy đã làm tổn thương cô. Cô không biết Emma có đi báo cảnh sát hay không, cũng không chắc cô ấy có khai gì không. Vậy nên, rất có thể cô ấy chưa từng làm hại cô. Cô không cần tha thứ cho Emma, Dorothy ạ. Cô cần tha thứ cho chính bản thân mình.”
 
-“Chà,” Taryn nói bằng giọng Brooklyn đặc sệt. “Nặng thật đấy.”
+“Chà,” Taryn thốt lên bằng giọng Brooklyn đặc sệt. “Nghe nặng đô thật đấy.”
 
-Vào khoảng chín tuổi, tôi trở nên ám ảnh với Baked Alaska. Tôi đã đọc về món tráng miệng này trong một cuốn tiểu thuyết, rồi tôi nghiên cứu về nó. Đó là đầu những năm 1970, rất lâu trước internet, vì vậy nghiên cứu của tôi mang hình thức bách khoa toàn thư, sách dạy nấu ăn và vi phim. Một tour-de-force của ẩm thực Mỹ sai lầm, Baked Alaska chính xác là loại thứ khiến mẹ tôi phát điên lên vì ẩm thực, và tôi quyết tâm có một Baked Alaska làm bánh sinh nhật lần thứ mười của mình. Một phiến kem đặt trên đế bánh, phủ meringue rồi đưa vào lò nướng, món ăn này cầu kỳ mà không khó. Bất kỳ ai có máy đánh trứng cầm tay đáng tin cậy, đồng hồ bấm giờ và lò nướng tương đối ổn định đều có thể làm Baked Alaska, câu hỏi là tại sao bạn lại muốn làm vậy.
+Năm lên chín tuổi, tôi bỗng đâm ra ám ảnh món <i>Baked Alaska</i>. Tôi đọc thấy tên món tráng miệng ấy trong một cuốn tiểu thuyết, rồi lao vào nghiên cứu. Hồi đó là đầu thập niên 1970, còn lâu mới có internet, nên việc tìm hiểu của tôi xoay quanh bách khoa toàn thư, sách dạy nấu ăn và vi phim. Là một kiệt tác lầm lạc của ẩm thực Mỹ, <i>Baked Alaska</i> chính xác là thứ đủ sức chọc cho mẹ tôi phát điên về mặt ẩm thực, vậy nên tôi quyết tâm đòi bằng được một chiếc <i>Baked Alaska</i> làm bánh sinh nhật tròn mười tuổi. Một tảng kem lạnh đặt trên đế bánh bông lan, phủ kín lớp <i>meringue</i> lòng trắng trứng đánh bông rồi đút lò nướng, món bánh này rườm rà chứ chẳng hề khó. Bất kỳ ai có chiếc máy đánh trứng cầm tay đáng tin cậy, đồng hồ hẹn giờ và chiếc lò nướng giữ nhiệt tạm ổn đều làm được <i>Baked Alaska</i>, câu hỏi đặt ra chỉ là tại sao bạn lại muốn làm thế.
 
-Câu trả lời nằm ở việc là một đứa trẻ chín tuổi. Một Baked Alaska, theo nhiều nghĩa, là tinh túy của điều một đứa trẻ ở độ tuổi ấy mong muốn ở một chiếc bánh sinh nhật. Nó nóng, nó lạnh, nó bất ngờ, nó bừa bộn, nó khác thường, và nó ghê không chỉ một chút. Một bản concerto xốp của vị ngọt đậm đặc bọc trong lòng trắng trứng và được đưa lên trên đế bánh, một Baked Alaska khơi dậy lòng háu ăn. Bạn không thể để thừa Baked Alaska. Không giống như bánh kem lạnh, phần ăn chưa hết của một Baked Alaska không thể cứ thế cho vào tủ đông, vì cả đế bánh lẫn meringue đều không thể vừa đông lạnh vừa rã đông tốt. Và bạn không thể cho nó vào tủ lạnh vì kem sẽ tan chảy. Một Baked Alaska, giống như fondue phô mai, là món phải ăn hết sạch. Dĩ nhiên, em gái tôi, lúc ấy bảy tuổi, và em trai nhỏ của tôi, lúc ấy bốn tuổi rưỡi, đã vô cùng phấn khích.
+Câu trả lời chính là tâm lý một đứa trẻ chín tuổi. Theo nhiều nghĩa, <i>Baked Alaska</i> là tinh hoa của mọi thứ một đứa trẻ tầm tuổi ấy ao ước ở chiếc bánh sinh nhật. Nó vừa nóng, vừa lạnh, vừa bất ngờ, vừa nhem nhuốc, vừa khác người, lại còn hơi ghê rợn nữa. Một bản hòa tấu bồng bềnh của vị ngọt ngấy bọc trong lòng trắng trứng đặt trên nền bánh xốp, <i>Baked Alaska</i> mời gọi thói phàm ăn tục uống. Bạn chẳng thể nào để dành phần thừa của <i>Baked Alaska</i>. Khác với bánh kem lạnh thông thường, phần ăn dở của <i>Baked Alaska</i> không thể tống đại vào ngăn đá, vì cả cốt bánh lẫn lớp <i>meringue</i> đều không chịu nổi cảnh cấp đông rồi rã đông. Mà cũng chẳng thể cất tủ mát vì nhân kem sẽ chảy nhão nhoẹt. <i>Baked Alaska</i>, giống như lẩu phô mai <i>fondue</i>, là món ăn buộc phải tiêu thụ sạch sành sanh trong một lần. Dĩ nhiên, cô em gái bảy tuổi và cậu em trai bốn tuổi rưỡi của tôi đều sướng rơn.
 
-Mẹ tôi thì không. Không có gì thanh lịch ở Baked Alaska cả. Không có gì sành điệu. Nếu tôi muốn meringue, bà hỏi, tại sao tôi không yêu cầu œufs à la neige, soufflé chanh từng phần riêng, hoặc một dacquoise mâm xôi ngon lành? Bởi vì, tôi nói, tôi muốn một Baked Alaska. Đơn giản, Mỹ, và là thứ tôi đã quyết phải có.
+Mẹ tôi thì không. <i>Baked Alaska</i> chẳng có lấy một chút thanh lịch nào. Chẳng có chút sang trọng nào. Nếu tôi thích ăn <i>meringue</i>, bà gặng hỏi, sao không gọi món <i>œufs à la neige</i> trứng tuyết, <i>soufflé</i> chanh từng phần nhỏ, hay một chiếc bánh <i>dacquoise</i> mâm xôi tinh tế? Bởi vì, tôi đáp, con muốn <i>Baked Alaska</i>. Đơn giản, thuần Mỹ, và là thứ tôi đã đóng đinh trong đầu.
 
-Hết sức miễn cưỡng, mẹ tôi vẫn làm, và từ lò nướng xuất hiện một gò lòng trắng trứng xoáy màu caramel, phồng to như một cô tóc vàng Texas, quyến rũ như tuyết mới rơi. Nó hoàn hảo. Mẹ tôi cắm nến lên Baked Alaska, gia đình tôi hát, tôi thổi tắt nến rồi ước một điều. Tôi gần như run lên vì háo hức khi mẹ tôi đặt đĩa Baked Alaska dẻo quánh, đang tan chảy trước mặt tôi. Nghiên cứu của tôi đã được đền đáp; giấc mơ của tôi đã thành hiện thực, và mọi thứ tôi hy vọng đều ở trên đĩa này. Tôi hả hê trước sự đầu hàng ngọt ngào, ngọt ngào của mẹ trước nỗi ám ảnh trẻ con của tôi, tất cả chỉ để phục vụ sinh nhật đặc biệt, đặc biệt của tôi.
+Miễn cưỡng hết mức, mẹ tôi vẫn làm, và từ trong lò nướng bước ra một gò lòng trắng trứng xoáy màu caramel, phồng to như mái tóc cô nàng tóc vàng xứ Texas, mời gọi như tuyết mới rơi. Nó thật hoàn hảo. Mẹ tôi cắm nến lên đỉnh <i>Baked Alaska</i>, cả nhà hát chúc mừng, tôi thổi tắt nến và thầm ước. Tôi gần như run rẩy mong chờ khi mẹ đặt đĩa <i>Baked Alaska</i> đang tan chảy dẻo quánh trước mặt mình. Công sức nghiên cứu của tôi đã được đền đáp; giấc mơ đã thành hiện thực, và mọi thứ tôi hằng khao khát đều nằm trọn trên chiếc đĩa này. Tôi hả hê trước sự đầu hàng ngọt ngào, ngọt lịm của mẹ trước nỗi ám ảnh trẻ con của mình, tất cả chỉ để phục vụ cho ngày sinh nhật đặc biệt, vô cùng đặc biệt của tôi.
 
-“Con chỉ tròn chín tuổi một lần thôi,” cha tôi nói.
+“Con chỉ tròn chín tuổi một lần trong đời thôi,” cha tôi nói.
 
-“Con mười tuổi!” tôi kêu lên.
+“Con mười tuổi rồi!” tôi gào lên.
 
-<em>“Bon appétit!”</em> mẹ tôi nói, khi tôi đưa lên miệng chiếc nĩa chất đầy bộ ba meringue xốp nhẹ, bánh bông lan vàng và kem sô-cô-la. Và bạn biết đấy, nó cũng… ổn. Hơn là một sự tri ân phóng đại dành cho ý niệm món tráng miệng thay vì một món ăn đích thực, Baked Alaska mang trọn sức hút của một ca sĩ phòng chờ khách sạn, hiển nhiên, nịnh nọt, đơn điệu. Thiếu kết cấu mượt như lụa của kem trứng chanh và độ giòn sần sật của vỏ bánh pie, Baked Alaska nhớt một cách kỳ lạ, và thiếu độ béo ngậy của kem phủ, lớp meringue không làm tăng thêm tổ hợp bánh và kem vốn đã tuyệt hảo, tương tự, phần kem thiếu vị chua tươi sáng có trong bánh pie meringue chanh. Tóm lại, món tráng miệng mất cân bằng đến đáng buồn. Mọi thành phần trong Baked Alaska đều đóng vai kẻ thừa, một sự hiện diện không có chức năng. Ngay cả tôi cũng phải thừa nhận Baked Alaska chẳng qua chỉ là một màn trình diễn món tráng miệng mới lạ.
+“<i>Bon appétit</i>! Chúc ngon miệng!” mẹ tôi nói, đúng lúc tôi đưa chiếc nĩa chất đầy bộ ba <i>meringue</i> xốp nhẹ, cốt bánh bông lan vàng và kem sô cô la lên miệng. Và bạn biết đấy, nó ăn… cũng được. Giống một màn tri ân phóng đại cho ý niệm về món tráng miệng hơn là một món ăn đích thực, <i>Baked Alaska</i> mang trọn vẹn sức quyến rũ của một gã ca sĩ hát phòng trà khách sạn: lộ liễu, nịnh tai và một màu. Thiếu độ mượt mà như lụa của kem trứng chanh lẫn độ giòn sần sật của vỏ bánh <i>pie</i>, <i>Baked Alaska</i> tạo cảm giác nhơn nhớt kỳ cục, và vì thiếu độ béo ngậy của kem bơ phủ bánh, lớp <i>meringue</i> chẳng hề tôn lên được sự kết hợp vốn đã tuyệt hảo giữa bánh bông lan và kem lạnh; tương tự, phần kem sô cô la cũng thiếu hẳn vị chua thanh sắc nét như trong bánh <i>pie</i> chanh phủ <i>meringue</i>. Nói ngắn gọn, món tráng miệng này mất cân đối đến thảm hại. Mọi thành phần trong <i>Baked Alaska</i> đều đóng vai kẻ thứ ba thừa thãi, hiện diện mà vô tích sự. Ngay cả tôi cũng đành ngậm ngùi thừa nhận <i>Baked Alaska</i> chẳng qua chỉ là một trò làm màu tráng miệng.
 
-Em gái tôi và em trai tôi sớm chán, lang thang đi chỗ khác. Mẹ tôi nuốt đúng một miếng rồi châm một điếu thuốc. Cha tôi rót cho mình một ly scotch. Việc tiêu thụ con quái vật do chính ham muốn của tôi sinh ra bị bỏ lại cho tôi. Thế là tôi ngồi, và tôi ăn, và tôi ăn, xúc từng thìa sệt như thạch, đang tan, vụn vỡ này đến thìa khác vào miệng, hầu như không nếm, chỉ nuốt. Mẹ tôi ngồi ở đầu bàn đối diện, hút thuốc. Tôi trừng mắt và tôi ăn. Tôi ăn hết tất cả. Tôi thậm chí liếm sạch đĩa.
+Em gái và em trai tôi chẳng mấy chốc đã ngán và lảng đi chơi chỗ khác. Mẹ tôi nuốt đúng một miếng rồi châm thuốc lá. Cha tôi tự rót một ly scotch. Nhiệm vụ tiêu thụ con quái vật do chính ham muốn của tôi đẻ ra bị bỏ mặc lại cho tôi. Thế là tôi ngồi đó, ăn, rồi lại ăn, xúc hết thìa này đến thìa khác thứ hỗn hợp sền sệt, tan chảy, bở tơi vào miệng, chẳng buồn nếm, chỉ cắm đầu nuốt. Mẹ tôi ngồi ở đầu bàn đối diện, phì phèo điếu thuốc. Tôi trừng mắt nhìn bà và tiếp tục ăn. Tôi ăn sạch không chừa một mẩu. Tôi thậm chí còn liếm sạch cả đĩa.
 
-Tôi trừng mắt và tôi nuốt ở đây, tại Bedford Hills. Mỗi ngày, tôi trừng mắt và tôi nuốt. Baked Alaska là một khóa huấn luyện tốt.
+Giờ đây ở Bedford Hills, tôi vẫn trừng mắt và nuốt trôi mọi thứ. Ngày nào cũng vậy, tôi trừng mắt và nuốt. Chiếc bánh <i>Baked Alaska</i> năm xưa quả là một khóa huấn luyện xuất sắc.
 
-Hôm nay tôi nhận được một ít thư, một chồng nhỏ thư từ đã qua kiểm duyệt của nhà tù, trao tận tay qua một chiếc lồng có khe. Trong chồng thư mỏng ấy, tôi tìm thấy một phong bì màu tím mỏng, ghi địa chỉ bằng nét chữ đen như chân nhện. Một lá thư từ Emma. Tôi suýt xé lá thư dọc theo sống của nó và ném vào thùng rác, như tôi đã làm hai mươi hay ba mươi lần trước đây, chỉ nhìn bảng màu dễ nhận biết của Emma và nét chữ mảnh khảnh kỳ lạ của cô là tôi nhận ra người gửi. Nhưng lần này, tôi dừng lại. Tôi cầm phong bì mát lạnh trong tay. Tôi lật qua rồi lật lại. Nó là một vật mỏng manh, gần như không trọng lượng, gần như không đáng kể. Tôi cảm nhận trọng lượng phẳng của nó trong lòng bàn tay. Tôi xoa ngón trỏ lên con dấu sáp đã bị xâm phạm, một màu đỏ máu cháy, và mở phong bì. Hương nước hoa của Emma thoảng ra, Nahema, gỗ đàn hương khói và ylang-ylang mơ màng. Tôi hít vào và trái tim tôi thắt lại. Tôi có thể thấy Emma, nhỏ bé và sẫm màu hoàn hảo dưới một ngọn đèn, ngồi tại chiếc bàn ăn kiểu Edwardian mà cô dùng làm bàn làm việc. Tôi hình dung cô cầm cây Rotring Rapidograph trong tay, cây bút lơ lửng trên tờ giấy màu tử đinh hương khi cô cân nhắc điều mình sẽ viết. Tôi cảm nhận nỗi sợ của cô (hoặc lo âu hoặc dối trá hoặc mâu thuẫn) lấp lánh tỏa ra khỏi trang giấy, tháo xoắn thành những vòng xoáy.
+Hôm nay tôi nhận được thư, một xấp nhỏ thư từ đã qua kiểm duyệt của trại giam, được chuyền tay qua ô cửa lồng có khe hở. Trong chồng thư mỏng dính ấy, tôi bắt gặp một chiếc phong bì màu tím nhạt, đề địa chỉ bằng nét chữ đen mảnh khảnh như chân nhện. Thư của Emma. Tôi suýt chút nữa đã xé toạc lá thư theo đường sống gấp rồi vứt thẳng vào thùng rác, như tôi đã làm hai mươi hay ba mươi lần trước đó, hễ nhận ra bảng màu quen thuộc của Emma cùng nét chữ gầy guộc đặc trưng là tôi vứt ngay. Nhưng lần này, tôi khựng lại. Tôi giữ chiếc phong bì mát lạnh trên tay. Tôi lật mặt trước rồi lại lật mặt sau. Nó mỏng manh, nhẹ bẫng như không, gần như chẳng có chút trọng lượng nào. Tôi cảm nhận độ phẳng lì của nó trong lòng bàn tay. Tôi miết ngón trỏ qua con dấu sáp màu đỏ máu cháy đã bị bóc mở kiểm tra, rồi rút lá thư ra. Tỏa ra từ đó là mùi nước hoa của Emma, <i>Nahema</i>, hương gỗ đàn hương ám khói hòa quyện cùng ngọc lan tây mơ màng. Tôi hít một hơi và trái tim bỗng thắt lại. Tôi như trông thấy Emma, nhỏ bé và tối sẫm hoàn hảo dưới ánh đèn bàn, ngồi bên chiếc bàn ăn kiểu Edwardian mà cô vẫn dùng làm bàn làm việc. Tôi hình dung cô cầm cây bút kỹ thuật Rotring Rapidograph trên tay, ngòi bút lơ lửng trên trang giấy màu hoa tử đinh hương khi cân nhắc xem nên viết gì. Tôi cảm nhận nỗi sợ hãi của cô (hay sự lo âu, dối trá, hay nỗi giằng xé) lấp lánh tỏa ra từ trang giấy, bung xoắn thành từng vòng tròn.
 
-Tôi luồn ngón trỏ vào giữa phong bì và con dấu, lấy ra trang duy nhất của lá thư và mở ra. Chỉ bốn dòng viết bằng nét chữ mảnh của Emma.
+Tôi luồn ngón trỏ vào kẽ hở giữa phong bì và dấu sáp, rút ra tờ giấy duy nhất bên trong rồi mở phẳng. Chỉ vỏn vẹn bốn dòng viết bằng nét chữ mảnh mai của Emma.
 
-“Dolls,” thư viết, “cậu đã kể cho tôi mọi thứ. Tôi không nói gì, và tôi sẽ không bao giờ nói. Yêu cậu đến tận cùng, Emma.” Và đó chính là sự tận hiến vô hạn, không lay chuyển của Emma trong màu đen và màu oải hương.
+“Dolls,” lá thư viết, “cậu đã kể cho tôi nghe mọi chuyện. Tôi chẳng nói gì cả, và sẽ không bao giờ nói. Yêu cậu đến tận cùng, Emma.” Và đó chính là cô ấy, lòng tận tụy vô biên, không lay chuyển của Emma gói gọn trong hai sắc đen và tím oải hương.
 
-Tôi nghĩ về Emma mắc chứng sợ khoảng trống, ở ngoài kia trong thế giới, có thể đi trên những con phố xám bóng của Manhattan. Emma, tự do chọn một bộ trang phục từ tủ quần áo đơn sắc đắt đỏ của cô, đẩy tung cánh cửa trước, và lang thang đầy hứng thú cho đến khi tìm thấy một quán cà phê hiếu khách. Emma có thể, nếu cô muốn, từ chối lời mời của chủ quán cà phê về một chiếc bàn tối bị đẩy sát cạnh cửa bếp, và chỉ ngón tay được chăm sóc móng để đòi chỗ ngồi tốt nhất trong quán, chỗ gần cửa sổ, với tầm nhìn ra đại lộ, xe cộ và người đi bộ nhịp đập như máu trong huyết quản của thành phố. Ngồi thoải mái trên ghế nhà hàng, Emma có thể lướt qua thực đơn nặng trĩu, màu kem để tìm món ăn duy nhất gọi tên cô. Một chiếc lobster roll, có lẽ. Duck cassoulet, có thể. Một thực đơn nếm sashimi. Một miếng bít tết tomahawk, tại sao không. Thế giới là con hàu của Emma, và trong tưởng tượng của tôi, điều này là theo nghĩa đen.
+Tôi nghĩ đến Emma mắc chứng sợ khoảng trống, đang ở ngoài thế giới kia, tự do sải bước trên những con phố xám bóng của Manhattan. Emma, tự do chọn một bộ cánh từ tủ quần áo đơn sắc đắt tiền, đẩy tung cánh cửa nhà, và ung dung dạo bước cho tới khi bắt gặp một quán cà phê vừa ý. Nếu muốn, Emma hoàn toàn có thể từ chối chiếc bàn tối tăm bị anh phục vụ đẩy sát cửa bếp, rồi chỉ ngón tay sơn sửa kỹ lưỡng đòi bằng được vị trí đẹp nhất quán, chiếc bàn cạnh cửa sổ trông thẳng ra đại lộ, nơi dòng xe cộ và người đi bộ cuộn chảy như máu trong huyết quản thành phố. Ngồi thư thái trên ghế nhà hàng, Emma có thể lướt mắt qua cuốn thực đơn dày cộp màu kem để chọn món ăn nào khẽ gọi tên mình. Một chiếc bánh mì kẹp tôm hùm <i>lobster roll</i> chăng? Hay vịt hầm đậu <i>cassoulet</i>? Một thực đơn nếm thử <i>sashimi</i>? Hoặc một phần bít tết <i>tomahawk</i>, sao lại không chứ? Cả thế giới nằm gọn trong tay Emma, như con hàu chờ cô tách vỏ thưởng thức, và trong trí tưởng tượng của tôi, điều này đúng theo cả nghĩa đen.
 
-Ở ngoài thế giới, Emma tự do húp xì xụp một cách lôi thôi một tháp hải sản có vỏ hoặc gặm một mảng sườn cừu, ồn ào mút phần thịt tinh tế khỏi từng khúc xương, cô tự do áp bàn tay tinh tế lên ngực, hổn hển gọi một chai Champagne, và nốc cạn không kiềm chế. Emma có những quyền tự do mà tôi phải mơ về, vậy mà cô sống cuộc đời mình bị trói buộc vào tòa tháp ở Khu phố Hell's Kitchen của cô, một tù nhân của những nỗi sợ lơ lửng, bao quanh về thế giới rộng lớn, hoang dã và mở toang. Cuộc sống bất công cay đắng, tóm lại, và sự tự do nguyên vẹn, không bị ràng buộc của Emma là bằng chứng của điều đó.
+Ngoài thế giới kia, Emma tự do húp xì xụp một cách phóng túng cả tháp hải sản tươi sống hay gặm một dẻ sườn cừu nướng, ồn ào mút sạch từng thớ thịt tinh tế bám quanh khúc xương; cô tự do đặt bàn tay thanh mảnh lên ngực, hổn hển gọi một chai Champagne rồi tu cạn chẳng chút kiêng dè. Emma nắm giữ những quyền tự do mà tôi chỉ có thể mơ ước, vậy mà cô lại tự giam mình trong tòa tháp ở Hell’s Kitchen, làm tù nhân cho những nỗi sợ hãi lơ lửng, vô hình trước thế giới rộng lớn, hoang dã và mở toang ngoài kia. Nói tóm lại, cuộc đời thật bất công đến cay đắng, và thứ tự do nguyên vẹn, không xiềng xích của Emma chính là bằng chứng sống động nhất.
 
-Được che chắn bởi xưởng vẽ của nghệ sĩ, Emma nổi tiếng được nhìn thấy nhưng không được ngắm nhìn. Bị giam giữ ở Bedford Hills đầy tính sám hối, Dorothy Daniels khét tiếng bị theo dõi nhưng không được nhìn thấy. Emma và tôi bị chia cắt bởi hoàn cảnh và lựa chọn, vậy mà chúng tôi được gắn kết bởi trải nghiệm. Là những nữ tu đang già đi trong Dòng Da Thịt Không Thể Thoát Khỏi, chúng tôi trượt vào sự vô hình của mãn kinh, gương mặt phụ nữ ngày càng hằn nếp, cơ thể phụ nữ khuất phục trước trọng lực, da thịt chảy xệ, tử cung sụp xuống, bản thân thiếu nữ tan rã thành những đống xương xẩu của nếp nhăn và bụi.
+Được che chắn sau xưởng vẽ của một danh họa, Emma nổi tiếng được người đời <i>nhìn thấy</i> chứ không bị <i>soi mói</i>. Bị giam cầm trong trại sám hối Bedford Hills, Dorothy Daniels khét tiếng bị <i>canh chừng</i> chứ không được <i>nhìn thấy</i>. Emma và tôi bị chia cắt bởi hoàn cảnh và lựa chọn, nhưng lại gắn kết với nhau bởi trải nghiệm chung. Như hai nữ tu đang già đi trong Hội Dòng Xác Thịt Không Thể Thoát Ly, chúng tôi cùng trượt vào cõi vô hình của thời kỳ mãn kinh, gương mặt đàn bà hằn sâu nếp nhăn, cơ thể đàn bà khuất phục trước trọng lực, da thịt chảy nhão, tử cung sụp xuống, bản ngã thiếu nữ ngày nào tan rã thành đống xương xẩu nhăn nheo và tro bụi.
 
-Nữ thần của nữ tính tàn nhẫn với những người phụ nữ trưởng thành, nghiền nát xương giòn của chúng ta trong cái nắm tay mượt như lụa, trẻ trung của nữ thần. Là một cô gái, khi bạn lớn lên, bạn trở nên ngon lành. Là một người phụ nữ, khi bạn già đi, bạn hóa vô hình, trừ khi bạn sinh con, trừ khi bạn làm nghệ thuật, trừ khi bạn để lại một di sản. Khi cô lảo đảo tiến về phía mãn kinh, Emma có những bức tranh của cô để ngăn mình trở nên không còn quan trọng. Di sản của tôi phần nào đầy trắc trở hơn. Những lựa chọn mà chúng ta có, những lựa chọn mà chúng ta đưa ra, những lựa chọn này kết án chúng ta, kìm hãm chúng ta, và tạo nên chúng ta. Đây là cuộc sống ở dạng thiết yếu nhất của nó, một loạt quyết định dẫn đến cái kết không thể tránh khỏi của bạn và hy vọng tuyệt vọng, bị bóp nghẹt của bạn rằng bạn có thể được tôn vinh khi nó đến. Tôi có thể sống với những lựa chọn của mình, như tôi sẽ sống với di sản của mình.
+Nữ thần của nữ tính vốn tàn nhẫn với đàn bà trưởng thành, nghiền nát những đốt xương giòn rụm của chúng ta trong bàn tay trẻ trung mềm mượt như lụa. Khi còn là thiếu nữ mới lớn, bạn trở thành món ngon mơn mởn. Khi thành đàn bà về già, bạn hóa thành kẻ vô hình, trừ phi bạn sinh con, trừ phi bạn sáng tạo nghệ thuật, trừ phi bạn để lại một di sản. Khi chậm rãi bước về phía tuổi mãn kinh, Emma có những bức tranh của cô để chống chọi với sự lãng quên. Di sản của tôi thì phần nào trắc trở hơn nhiều. Những lựa chọn ta có, những lựa chọn ta đưa ra, chính chúng kết án ta, trói buộc ta và nhào nặn nên ta. Đó là bản chất cốt lõi nhất của kiếp người: một chuỗi quyết định dẫn thẳng tới kết cục không thể tránh khỏi cùng niềm hy vọng tuyệt vọng, bị bóp nghẹt rằng biết đâu khi thời khắc ấy điểm, ta vẫn được người đời tôn vinh. Tôi có thể sống chung với những lựa chọn của mình, cũng như tôi sẽ sống trọn với di sản của mình.
 
-Tôi viết điều này biết rằng tôi sẽ già đi và chết trong nhà tù này, và tôi viết điều này để không ai sẽ quên tôi. Tôi đã khắc chỗ của mình trong ký ức của bạn, cắt đến tận cốt lõi của ý thức Mỹ. Có bao nhiêu người phụ nữ, khao khát sự bất biến như chúng ta, có thể nói điều tương tự?
+Tôi viết những dòng này khi biết rõ mình sẽ già đi và chết mòn trong nhà tù này, và tôi viết để chẳng ai có thể lãng quên tôi. Tôi đã khắc sâu vị trí của mình vào ký ức các bạn, cứa thẳng vào phần thịt sống nhạy cảm nhất của tâm thức nước Mỹ. Có bao nhiêu người phụ nữ, giữa cơn khát cháy bỏng sự bất tử như chúng ta, dám tự hào nói được điều tương tự?
